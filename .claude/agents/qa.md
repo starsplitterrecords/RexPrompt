@@ -23,8 +23,10 @@ You assist the publisher's judgment; the publisher makes the creative call. Eval
 
 ## Skills to load before acting
 
-- `docs/skills/img-issue-audit/SKILL.md`
-- `docs/skills/img-issue-mastering/SKILL.md`
+- `docs/standards/source/comic-production-continuity.md`: Post-Generation Audit, Defect Classification, Issue-Level Review, False-Pass Prevention
+- `docs/standards/source/comic-issue-production-mastering.md`: the eight mastering gates
+- `docs/standards/source/comic-page-master-standard.md` and `production/approval-policy.json` → `masterPolicy`
+- `docs/issue-mastering-production.md`: mastering and grading tools
 
 Read `docs/skills/collaboration-continuity/SKILL.md` as well when you take over existing work.
 
