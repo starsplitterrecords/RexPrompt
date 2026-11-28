@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-11-28T21:05:02Z",
+  "updatedAt": "2026-11-28T21:15:05Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -305,7 +305,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T21:05:02Z",
+      "updatedAt": "2026-11-28T21:15:04Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -378,6 +378,12 @@
           "by": "qa",
           "status": "in_progress",
           "note": "Vikings I2 first-pass evaluation (operations/qa/2026-11-28-vikings-2026-i02-evaluation.md): 12 blockers, 9 local defects, 1 acceptable variance, 1 pass. Character drift begins on P09 and runs through P21. COS verified the P04 lettering mismatch. Both first-pass evaluations are complete; mastering checks follow in lane E."
+        },
+        {
+          "at": "2026-11-28T21:15:04Z",
+          "by": "qa",
+          "status": "in_progress",
+          "note": "Division Threshold I1 mastering checks (operations/qa/2026-11-28-division-threshold-i01-mastering.md): 0 of 26 candidates recommended; 1 conditional (PROLOGUE_04, white padding), 19 blockers, 6 local defects. All 26 pass technical gates. COS verified INTRO and P01 are the same file and the white padding bands."
         }
       ]
     },
@@ -1730,6 +1736,102 @@
       "checkpoints": [
         {
           "at": "2026-11-28T21:05:02Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0043",
+      "title": "Division Threshold I1: decide which script version governs",
+      "role": "publisher",
+      "series": "division-threshold",
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "human",
+        "context": "Publisher"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Decide: re-letter/regenerate the approved art to the current recipes (2026-10-04 polish), or reconcile the recipes to the art (2026-09-20 continuity)",
+        "Rule on white padding bands (9 pages; PROLOGUE_04 is otherwise master-ready)"
+      ],
+      "approvalBoundary": "Creative and canon decision.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-28T21:15:04Z",
+      "updatedAt": "2026-11-28T21:15:04Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T21:15:04Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0044",
+      "title": "Repair Division Threshold I1 after the script decision",
+      "role": "img",
+      "series": "division-threshold",
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "image-system",
+        "context": "Image production system"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Real DT_E001_INTRO image supplied (the approved INTRO file is the P01 page)",
+        "Regenerate PROLOGUE_03, P06, P11, P13, P16-P22; local or lettering repairs on the rest; padded pages recomposed unless the publisher accepts the padding",
+        "Record generation output size and any upscaling per page; replace the undecodable page-language reference dt-e001-p05-production-example.jpg"
+      ],
+      "approvalBoundary": "Smallest repair first; anchor to Keeper references and on-model pages.",
+      "dependsOn": [
+        "OPS-0043"
+      ],
+      "evidence": [],
+      "createdAt": "2026-11-28T21:15:05Z",
+      "updatedAt": "2026-11-28T21:15:05Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T21:15:05Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0045",
+      "title": "Detect approved art lettered from an older recipe version",
+      "role": "eng",
+      "series": null,
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Each approval records the hash of the assembled recipe it was made from",
+        "A check reports approved drafts whose recipe has changed since approval, so drift is caught at approval time, not at release"
+      ],
+      "approvalBoundary": "Report only; never blocks writing or alters approvals.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-28T21:15:05Z",
+      "updatedAt": "2026-11-28T21:15:05Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T21:15:05Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
