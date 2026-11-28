@@ -41,7 +41,7 @@ The effective 23 Issue 2 production units (P01 cover plus 22 interiors) are unch
 
 ## Regression gate
 
-Run `node tools/test_vikings_i02_chef_sanitation.cjs`. It executes the current inline browser assembler and verifies **all 22 pages**; the normalized page data and assembled output are inspected directly. It also checks:
+It executes the current inline browser assembler and verifies **all 22 pages**; the normalized page data and assembled output are inspected directly. It also checks:
 
 - No loss of unique panel action, location, featured character identity, or character-owned dialogue.
 - Original dialogue text/order/ownership, continuity and current artistic layout survive intact.

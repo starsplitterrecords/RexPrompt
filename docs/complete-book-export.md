@@ -35,7 +35,6 @@ Compare PDF page count and order to the complete-book manifest, visually inspect
 
 \`\`\`bash
 node tools/audit_portfolio_books.cjs --check
-node tools/test_book_export_manifest.cjs
 python tools/test_complete_book_export.py
 \`\`\`
 

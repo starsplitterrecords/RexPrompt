@@ -12,7 +12,7 @@ on:
       - 'data/**'
       - 'tools/test_prompt_assembly.cjs'
       - 'tools/validate_canonical_source_integrity.cjs'
-      - 'tools/test_series_loader_registry.cjs'
+      - 'tools/audit_all_series_production.cjs'
       - '.github/workflows/validate-prompt-assembly.yml'
   pull_request:
     paths:
@@ -21,7 +21,7 @@ on:
       - 'data/**'
       - 'tools/test_prompt_assembly.cjs'
       - 'tools/validate_canonical_source_integrity.cjs'
-      - 'tools/test_series_loader_registry.cjs'
+      - 'tools/audit_all_series_production.cjs'
       - '.github/workflows/validate-prompt-assembly.yml'
   workflow_dispatch:
 permissions:
@@ -35,7 +35,7 @@ jobs:
         with:
           node-version: '22'
       - name: Every registered show loads
-        run: node tools/test_series_loader_registry.cjs
+        run: node tools/audit_all_series_production.cjs > /dev/null
       - name: Canonical sources are intact
         run: node tools/validate_canonical_source_integrity.cjs
       - name: Assembled prompts keep dialogue and panel instructions
