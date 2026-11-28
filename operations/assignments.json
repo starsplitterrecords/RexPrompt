@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-11-28T21:03:23Z",
+  "updatedAt": "2026-11-28T21:05:02Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -305,7 +305,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T21:03:23Z",
+      "updatedAt": "2026-11-28T21:05:02Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -372,6 +372,12 @@
           "by": "qa",
           "status": "in_progress",
           "note": "Rex Fleet I2 first-pass evaluation (operations/qa/2026-11-28-rex-fleet-i02-evaluation.md): 6 blockers, 12 local defects, 3 acceptable variance, 3 pass. COS verified the P05 'go'/'Sol' lettering error and the cast page being Issue 1's. Vikings I2 evaluation pending."
+        },
+        {
+          "at": "2026-11-28T21:05:02Z",
+          "by": "qa",
+          "status": "in_progress",
+          "note": "Vikings I2 first-pass evaluation (operations/qa/2026-11-28-vikings-2026-i02-evaluation.md): 12 blockers, 9 local defects, 1 acceptable variance, 1 pass. Character drift begins on P09 and runs through P21. COS verified the P04 lettering mismatch. Both first-pass evaluations are complete; mastering checks follow in lane E."
         }
       ]
     },
@@ -399,7 +405,7 @@
       ],
       "evidence": [],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T21:03:23Z",
+      "updatedAt": "2026-11-28T21:05:02Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -418,6 +424,12 @@
           "by": "web",
           "status": "blocked",
           "note": "Blocked on OPS-0038: Rex Fleet I2 release candidate (Visions #164) staged; QA found 6 blockers needing image-system repair. Vikings I2 (Visions #165) awaits its QA."
+        },
+        {
+          "at": "2026-11-28T21:05:02Z",
+          "by": "web",
+          "status": "blocked",
+          "note": "Vikings I2 release candidate (Visions #165) is also blocked: OPS-0041 repairs needed."
         }
       ],
       "blockedBy": {
@@ -1655,6 +1667,69 @@
       "checkpoints": [
         {
           "at": "2026-11-28T21:03:23Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0041",
+      "title": "Repair Vikings I2 blockers and local defects from QA",
+      "role": "img",
+      "series": "vikings-2026",
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "image-system",
+        "context": "Image production system"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "P04 lettering and First Male Kin restored; P05 Bjorn/Gunnar swap fixed",
+        "P09 Second Male Kin look restored, then P11-P21 rebuilt as one short run anchored to Issue 1 released pages and on-model P02-P08 and P22",
+        "Wrong-speaker tails (14 lines) and answer-before-question order on P07/P10/P11/P20 corrected; P23 window placement and invented 5B signage fixed",
+        "Each repaired page re-approved by the publisher and re-registered"
+      ],
+      "approvalBoundary": "Find the first causal defect (P09) and repair forward; do not use drifted pages as references.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-28T21:05:02Z",
+      "updatedAt": "2026-11-28T21:05:02Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T21:05:02Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0042",
+      "title": "Vikings I2 creative calls from QA",
+      "role": "publisher",
+      "series": "vikings-2026",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "human",
+        "context": "Publisher"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Decide: Bjorn's Issue 2 costume (fur mantle and brooch) accepted or a substitution; cover top-band redesign accepted or reverted; whether Issue 2 needs a credits and rights page like Issue 1"
+      ],
+      "approvalBoundary": "Creative decisions only.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-28T21:05:02Z",
+      "updatedAt": "2026-11-28T21:05:02Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T21:05:02Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
