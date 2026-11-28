@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-11-28T16:56:28Z",
+  "updatedAt": "2026-11-28T17:17:59Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -9,7 +9,7 @@
       "role": "eng",
       "series": null,
       "priority": "P1",
-      "status": "blocked",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": "Claude Code session"
@@ -23,9 +23,11 @@
       ],
       "approvalBoundary": "Repository hygiene only; deleted tips are recorded so any branch can be restored.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "Publisher ran prune.sh on RexPrompt 2026-11-28; verified 98 remote branches remain (main + 97 unmerged), none of the 390 recorded branches present; auto-delete of head branches confirmed working"
+      ],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T16:40:02Z",
+      "updatedAt": "2026-11-28T17:07:44Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -44,14 +46,20 @@
           "by": "eng",
           "status": "blocked",
           "note": "Blocked on publisher: Publisher runs operations/branch-prune/prune.sh (dry run verified: 390 RexPrompt, 29 Visions). Then turn on 'Automatically delete head branches' in both repos."
+        },
+        {
+          "at": "2026-11-28T17:07:44Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Scope narrowed to RexPrompt; Visions split to its own task"
+        },
+        {
+          "at": "2026-11-28T17:07:44Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
-      ],
-      "blockedBy": {
-        "on": "publisher",
-        "kind": "access",
-        "detail": "Publisher runs operations/branch-prune/prune.sh (dry run verified: 390 RexPrompt, 29 Visions). Then turn on 'Automatically delete head branches' in both repos.",
-        "since": "2026-11-28T16:40:02Z"
-      }
+      ]
     },
     {
       "id": "OPS-0002",
@@ -282,7 +290,7 @@
       "role": "qa",
       "series": null,
       "priority": "P1",
-      "status": "blocked",
+      "status": "in_progress",
       "executor": {
         "platform": "claude-code",
         "context": "Claude Code session"
@@ -297,7 +305,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-11-28T17:17:59Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -310,14 +318,26 @@
           "by": "qa",
           "status": "blocked",
           "note": "Blocked"
+        },
+        {
+          "at": "2026-11-28T17:10:08Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Publisher approved the evidence contract 2026-11-28: per book, check native resolution, colour profile, image decoding, exact lettering, continuity, reader test and complete-book assembly; record results in production/portfolio-quality-evidence.json. No numeric print specification exists, so technical checks record measured values rather than pass/fail. QA evaluates and records; the publisher makes the creative call."
+        },
+        {
+          "at": "2026-11-28T17:12:57Z",
+          "by": "qa",
+          "status": "in_progress",
+          "note": "Header scan 2026-11-28: 90 of 289 approved drafts meet the 2400x3840 sRGB PNG master standard; most Rex Fleet and Vikings pages are 992x1586 (about 150 PPI at comic trim). 67 of 289 carry an ICC profile. Creative criteria exist only as summaries in docs/skills; the detailed source standards are not in the repository."
+        },
+        {
+          "at": "2026-11-28T17:17:59Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Publisher decision 2026-11-28: the 2400x3840 master standard is not required for web release; record measured resolution as evidence, not as a blocker."
         }
-      ],
-      "blockedBy": {
-        "on": "publisher",
-        "kind": "publisher-decision",
-        "detail": "Approve the QA/mastering and export evidence contract (open decision 3). No print specification is established.",
-        "since": "2026-11-28T15:00:00Z"
-      }
+      ]
     },
     {
       "id": "OPS-0008",
@@ -343,13 +363,19 @@
       ],
       "evidence": [],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-11-28T17:17:59Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned from the 2026-11-28 weekly audit and repository review"
+        },
+        {
+          "at": "2026-11-28T17:17:59Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Publisher decision 2026-11-28: web quality is acceptable for releasing Rex Fleet I2 and Vikings 2026 I2; print-resolution masters are deferred."
         }
       ]
     },
@@ -607,7 +633,7 @@
       "role": "cos",
       "series": null,
       "priority": "P3",
-      "status": "blocked",
+      "status": "in_progress",
       "executor": {
         "platform": "chatgpt",
         "context": "COS Visions Production Operations"
@@ -621,7 +647,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-11-28T17:08:21Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -634,14 +660,14 @@
           "by": "cos",
           "status": "blocked",
           "note": "Blocked"
+        },
+        {
+          "at": "2026-11-28T17:08:21Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Publisher decision 2026-11-28: archived chats use the [Arc] prefix (not (arch)). visions-chat-organization skill updated. Open, non-blocking: whether a series code may precede the role code (title guidance example 'AZR POD Writing Issue 4')."
         }
-      ],
-      "blockedBy": {
-        "on": "publisher",
-        "kind": "publisher-decision",
-        "detail": "Resolve (arch) versus [Arc] and the series-code-before-role conflict (open decision 2).",
-        "since": "2026-11-28T15:00:00Z"
-      }
+      ]
     },
     {
       "id": "OPS-0017",
@@ -649,7 +675,7 @@
       "role": "mkt",
       "series": null,
       "priority": "P3",
-      "status": "blocked",
+      "status": "in_progress",
       "executor": {
         "platform": "claude-code",
         "context": "Claude Code session"
@@ -663,7 +689,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-11-28T17:08:47Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -676,14 +702,14 @@
           "by": "mkt",
           "status": "blocked",
           "note": "Blocked"
+        },
+        {
+          "at": "2026-11-28T17:08:47Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Publisher decision 2026-11-28: a single Star Splitter Visions brand account for now, not per-series accounts. Charter drafting can proceed; channels and posting approval rules come back to the publisher."
         }
-      ],
-      "blockedBy": {
-        "on": "publisher",
-        "kind": "publisher-decision",
-        "detail": "Choose brand versus series accounts and channels (open decision 4).",
-        "since": "2026-11-28T15:00:00Z"
-      }
+      ]
     },
     {
       "id": "OPS-0018",
@@ -691,7 +717,7 @@
       "role": "eng",
       "series": null,
       "priority": "P3",
-      "status": "blocked",
+      "status": "in_progress",
       "executor": {
         "platform": "claude-code",
         "context": "Claude Code session"
@@ -705,7 +731,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-11-28T17:12:57Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -718,14 +744,26 @@
           "by": "eng",
           "status": "blocked",
           "note": "Blocked"
+        },
+        {
+          "at": "2026-11-28T17:10:08Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Publisher leaned to Git LFS. COS flagged: drafts are stored from the browser via the GitHub Git Data API and read via raw.githubusercontent.com and Pages, none of which handle LFS. Recommended keeping storage as is and tracking repo size in the weekly audit. Awaiting publisher choice."
+        },
+        {
+          "at": "2026-11-28T17:12:57Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Publisher decision 2026-11-28: plan a future storage solution now; ~300 more pages will arrive soon. Keep current storage until the replacement is ready. Requirement: must keep browser upload, raw readback and Pages serving working."
+        },
+        {
+          "at": "2026-11-28T17:12:57Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Next: ENG proposal comparing (a) separate image-store repositories, same GitHub API and raw URLs, each kept small; (b) object storage with signed uploads; (c) Git LFS with a rebuilt upload path. Weekly audit reports repository size."
         }
-      ],
-      "blockedBy": {
-        "on": "publisher",
-        "kind": "publisher-decision",
-        "detail": "production/drafts is 1.4 GB in plain git. Choose Git LFS or external storage.",
-        "since": "2026-11-28T15:00:00Z"
-      }
+      ]
     },
     {
       "id": "OPS-0019",
@@ -923,6 +961,36 @@
           "by": "cos",
           "status": "review",
           "note": "Submitted for review"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0024",
+      "title": "Prune 29 merged StarSplitterVisions branches",
+      "role": "publisher",
+      "series": null,
+      "priority": "P3",
+      "status": "queued",
+      "executor": {
+        "platform": "human",
+        "context": "Publisher"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Run prune.sh with 2026-11-28-starsplittervisions.tsv in a Visions codespace"
+      ],
+      "approvalBoundary": "Not a blocker; any time.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-28T17:07:44Z",
+      "updatedAt": "2026-11-28T17:07:44Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T17:07:44Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
         }
       ]
     }
