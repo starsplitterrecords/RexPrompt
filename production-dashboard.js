@@ -56,7 +56,9 @@ function draw(m,issueStructure){
    const ap=el('td');ap.append(chip(r.approvedIndexed+' indexed',r.approvedIndexed?'ok':'neutral'));tr.append(ap);
    td(tr,r.notIndexedCount===null?'Unknown':r.notIndexedCount+' unindexed');
    td(tr,r.keeperCoverage.total+' Keeper');
-   const mastering=el('td');mastering.append(chip(r.mastering,r.mastering==='mastered'?'ok':'neutral'));tr.append(mastering);
+   const mastering=el('td');mastering.append(chip(r.mastering,r.mastering==='mastered'?'ok':'neutral'));
+   if(r.masterSummary){const m=r.masterSummary;mastering.append(el('small',`${m['approved-master']} approved masters · ${m['master-candidate']} candidates · ${m['needs-color-profile']} need colour profile · ${m['draft-size']} draft size · ${m['own-standard-pending']} own standard pending`,'muted'))}
+   tr.append(mastering);
    const exp=el('td');exp.append(chip(r.exporterReadiness,r.exporterReadiness==='inventory-complete-not-mastered'?'warn':'neutral'));tr.append(exp);
    const rel=el('td');rel.append(chip(r.published,r.releases.length?'ok':'neutral'));tr.append(rel);
    const detail=el('td');
@@ -91,15 +93,23 @@ function draw(m,issueStructure){
  seriesFilter.onchange=render;query.oninput=render;qualityFilter.onchange=render;render();
 }
 async function load(){
- const inputs=await Promise.all([get('data/shows.json'),get('production/portfolio-recipe-inventory.json'),get('production/drafts/manifest.json'),get('production/references/reference-keeper-manifest.json'),get('production/book-manifests.json'),get('production/released-links.json'),get('production/portfolio-quality-evidence.json'),get('production/visual-sources.json'),get('production/portfolio-source-quality.json'),get('production/issue-structure.json')]);
- const [shows,inventory,draftManifest,referenceManifest,books,releasedLinks,qualityEvidence,visuals,sourceQuality,issueStructure]=inputs;
+ const inputs=await Promise.all([get('data/shows.json'),get('production/portfolio-recipe-inventory.json'),get('production/drafts/manifest.json'),get('production/references/reference-keeper-manifest.json'),get('production/book-manifests.json'),get('production/released-links.json'),get('production/portfolio-quality-evidence.json'),get('production/visual-sources.json'),get('production/portfolio-source-quality.json'),get('production/issue-structure.json'),get('production/masters/manifest.json')]);
+ const [shows,inventory,draftManifest,referenceManifest,books,releasedLinks,qualityEvidence,visuals,sourceQuality,issueStructure,masters]=inputs;
  const release={};
  await Promise.all(Object.entries(visuals.series||{}).map(async([sid,v])=>{
   if(!v.visionsSlug)return;
   const url='https://raw.githubusercontent.com/starsplitterrecords/StarSplitterVisions/main/sites/visions/src/content/series/'+encodeURIComponent(v.visionsSlug)+'.json';
   try{release[sid]=await (async()=>{const r=await fetch(url,{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);return r.json()})()}catch(e){release[sid]={error:String(e)}}
  }));
- return {model:window.RexProductionDashboard.build({shows,inventory,draftManifest,referenceManifest,books,releasedLinks,qualityEvidence,sourceQuality,visionsMetadata:release}),issueStructure};
+ const model=window.RexProductionDashboard.build({shows,inventory,draftManifest,referenceManifest,books,releasedLinks,qualityEvidence,sourceQuality,visionsMetadata:release});
+ // Draft versus master state per issue (approval-policy masterPolicy).
+ const M=window.RexMasterStatus,drafts=draftManifest.drafts||{};
+ const states=M.classifyDrafts({drafts,sourceQuality,issueStructure,shows,masters});
+ for(const r of model.rows){
+  const list=Object.entries(states).filter(([k])=>drafts[k].seriesId===r.seriesId&&(drafts[k].issueId===r.issueId||drafts[k].issueId===r.configurationId)).map(([,s])=>s);
+  r.masterSummary=M.summarize(list);
+ }
+ return {model,issueStructure};
 }
 load().then(({model,issueStructure})=>draw(model,issueStructure)).catch(e=>{$('loadState').textContent='Portfolio data could not be verified: '+e.message;$('loadState').className='error'});
 })();
