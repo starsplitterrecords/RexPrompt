@@ -1,0 +1,30 @@
+name: Approved-bytes lock
+# Fails only if an already-approved production image changed, moved or
+# disappeared. New approvals are locked automatically by the
+# "Refresh production dashboard inventories" workflow (OPS-0026).
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'production/drafts/**'
+      - 'tools/fixtures/approved-draft-blob-locks.json'
+      - 'tools/approved_bytes_lock.cjs'
+      - '.github/workflows/approved-bytes-lock.yml'
+  pull_request:
+    paths:
+      - 'production/drafts/**'
+      - 'tools/fixtures/approved-draft-blob-locks.json'
+      - 'tools/approved_bytes_lock.cjs'
+      - '.github/workflows/approved-bytes-lock.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  lock:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node tools/approved_bytes_lock.cjs check
