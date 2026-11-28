@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-11-28T17:10:08Z",
+  "updatedAt": "2026-11-28T17:12:57Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -305,7 +305,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T17:10:08Z",
+      "updatedAt": "2026-11-28T17:12:57Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -324,6 +324,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "Publisher approved the evidence contract 2026-11-28: per book, check native resolution, colour profile, image decoding, exact lettering, continuity, reader test and complete-book assembly; record results in production/portfolio-quality-evidence.json. No numeric print specification exists, so technical checks record measured values rather than pass/fail. QA evaluates and records; the publisher makes the creative call."
+        },
+        {
+          "at": "2026-11-28T17:12:57Z",
+          "by": "qa",
+          "status": "in_progress",
+          "note": "Header scan 2026-11-28: 90 of 289 approved drafts meet the 2400x3840 sRGB PNG master standard; most Rex Fleet and Vikings pages are 992x1586 (about 150 PPI at comic trim). 67 of 289 carry an ICC profile. Creative criteria exist only as summaries in docs/skills; the detailed source standards are not in the repository."
         }
       ]
     },
@@ -699,7 +705,7 @@
       "role": "eng",
       "series": null,
       "priority": "P3",
-      "status": "blocked",
+      "status": "in_progress",
       "executor": {
         "platform": "claude-code",
         "context": "Claude Code session"
@@ -713,7 +719,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T17:10:08Z",
+      "updatedAt": "2026-11-28T17:12:57Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -732,14 +738,20 @@
           "by": "cos",
           "status": "blocked",
           "note": "Publisher leaned to Git LFS. COS flagged: drafts are stored from the browser via the GitHub Git Data API and read via raw.githubusercontent.com and Pages, none of which handle LFS. Recommended keeping storage as is and tracking repo size in the weekly audit. Awaiting publisher choice."
+        },
+        {
+          "at": "2026-11-28T17:12:57Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Publisher decision 2026-11-28: plan a future storage solution now; ~300 more pages will arrive soon. Keep current storage until the replacement is ready. Requirement: must keep browser upload, raw readback and Pages serving working."
+        },
+        {
+          "at": "2026-11-28T17:12:57Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Next: ENG proposal comparing (a) separate image-store repositories, same GitHub API and raw URLs, each kept small; (b) object storage with signed uploads; (c) Git LFS with a rebuilt upload path. Weekly audit reports repository size."
         }
-      ],
-      "blockedBy": {
-        "on": "publisher",
-        "kind": "publisher-decision",
-        "detail": "production/drafts is 1.4 GB in plain git. Choose Git LFS or external storage.",
-        "since": "2026-11-28T15:00:00Z"
-      }
+      ]
     },
     {
       "id": "OPS-0019",
