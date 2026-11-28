@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-11-28T17:48:14Z",
+  "updatedAt": "2026-11-28T18:25:01Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -901,7 +901,7 @@
       "role": "eng",
       "series": null,
       "priority": "P1",
-      "status": "review",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": "Claude Code session"
@@ -915,10 +915,11 @@
       "approvalBoundary": "Nothing removed without publisher approval of the list.",
       "dependsOn": [],
       "evidence": [
-        "Proposal: operations/validator-review-2026-11-28.md (RexPrompt 48→8 workflows, Visions 11→4). Awaiting publisher approval before anything is removed."
+        "Proposal: operations/validator-review-2026-11-28.md (RexPrompt 48→8 workflows, Visions 11→4). Awaiting publisher approval before anything is removed.",
+        "Merged RexPrompt #400 (a3b171d, 48→9 workflow files incl. manual) and Visions #163 (da1c0e0, 11→5); byte-lock rework #401"
       ],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T17:48:14Z",
+      "updatedAt": "2026-11-28T18:25:01Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -961,6 +962,12 @@
           "by": "eng",
           "status": "review",
           "note": "Publisher approved the review 2026-11-28. RexPrompt removals on branch ops/retire-validators-20261128; Visions removals follow."
+        },
+        {
+          "at": "2026-11-28T18:25:01Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
@@ -1081,7 +1088,7 @@
       "role": "eng",
       "series": null,
       "priority": "P1",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -1095,15 +1102,29 @@
       ],
       "approvalBoundary": "Never modifies approved images.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "Merged RexPrompt #401 as 4b1067c: approved-bytes-lock.yml + tools/approved_bytes_lock.cjs; refresh auto-locks new approvals; 289/289 locked"
+      ],
       "createdAt": "2026-11-28T17:48:14Z",
-      "updatedAt": "2026-11-28T17:48:14Z",
+      "updatedAt": "2026-11-28T18:25:01Z",
       "checkpoints": [
         {
           "at": "2026-11-28T17:48:14Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-11-28T18:25:01Z",
+          "by": "eng",
+          "status": "in_progress",
+          "note": "Started"
+        },
+        {
+          "at": "2026-11-28T18:25:01Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     }
