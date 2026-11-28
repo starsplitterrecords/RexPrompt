@@ -1,8 +1,12 @@
 # Visions Production Control Board
 
-Snapshot: 2026-09-18
+Snapshot: 2026-11-28
 
 This file is an operational snapshot, not a new creative authority.
+
+**Generated from:** `production/drafts/manifest.json` and `data/shows.json` at RexPrompt `e16c703`, via `node tools/audit_all_series_production.cjs` (which now expands nested issues). Released state was read from StarSplitterVisions `main` at `b35d7d8`, from the page folders under `sites/visions/public/images/pages/`, the PDFs under `public/issues/` and `src/content/series/*.json`.
+
+**Boundary:** Approved-draft counts come from the manifest only. They are not a measure of IMG artwork that exists elsewhere, visual continuity, lettering quality, mastering or print readiness. No pixels were inspected for this snapshot.
 
 ## Authority
 
@@ -18,35 +22,50 @@ State terms:
 - **Scripted** means developed writing exists but still requires production review and/or RexPrompt compilation.
 - **Approved draft** means an unpublished image is durably registered in `production/drafts/manifest.json`.
 
+## Portfolio totals
+
+- **Approved-draft records:** 289, all with status `approved-production-draft`. Every referenced image file exists in the repository.
+- **Matched to recipes:** 289 of 289, including the 22 Forces of Darkness, LLC. strips registered as nested issues.
+- **Registered:** 118 show entries (125 issue configurations once nested issues are expanded) across 26 series, 3,534 recipe units in total. Some units are counted twice where a season configuration and its per-issue configurations overlap; Backyard Rockets is the main case.
+- **Keeper references:** 44 reference records.
+
 ## Series board
 
-| Series | Released state | RexPrompt / writing state | Durable approved drafts | Current blocker / next non-image action |
+The approved-draft column is counted against each issue's complete-book manifest (`production/book-manifests.json`), which includes covers and editorial pages. The frontier is the first unit in the issue's reading order with no approved draft.
+
+| Series | Released on Visions `main` | Registered in RexPrompt | Approved drafts | Production frontier / gaps |
 |---|---|---|---|---|
-| **Azure Reach** | Issue 1 released: 22 reader pages + collected PDF. | Season 1 Issues 1–6 are production-ready 22-page scripts. | Issue 2 has 9 noncontiguous approved drafts: P01–P08 and P11. | Reconcile the noncontiguous Issue 2 durable draft state before treating production as continuous. Determine whether P09–P10 and P12–P22 have approved source images to recover or are genuinely unproduced. |
-| **Backyard Rockets** | Issues 1–2 released as the approved 48-page combined edition. The publishing commit intentionally synchronized that collected edition with 47 reader-page assets, so the reader count is not treated as missing release content. | Issues 3–8 have been read sequentially, developmentally reviewed, sanitized and recompiled in the existing encoded production format. Issues 3–6 were preserved except for one Issue 3 panel-fidelity repair; Issues 7–8 received targeted mission/continuity repairs around Sky-Piercer. | None. | Writing/production package is ready for sequential image production from `BR_S1E03_PS_A01_SC01`. |
-| **Low Tide Signal** | Preview only; no released story pages. | Chapters 1–7 are registered as one active P-page contract: 24 / 26 / 28 / 26 / 24 / 24 / 26 pages (178 total). Chapters 4–7 remain encoded enhanced packages. The obsolete eight-page Chapter 1 S-recipe recovery structure has been removed from the active tree. | None. | Recovery reconciliation and the full 178-page developmental read are complete. The sequence is coherent through Chapter 7; the one concrete production inconsistency found in the read (C07 P18 staging named Matt while cast/dialogue required Chris) was corrected. The September recovery attempt never persisted matching approved image binaries, so it does not advance the durable frontier. The dedicated place-naming pass is complete. `the Reach` is retired from visible Low Tide usage. Canonical layers are municipal **Harbor Phase East / Sector 14**, developer **Promise District**, runner slang **Tide Town**, public/media **Low Tide District**, and post-accident **the District**; the final chapter deliberately reduces umbrella naming. The remaining image-preproduction gate is durable visual identity references for the six core characters. |
-| **Rex Fleet** | Issue 1 released: 19 reader pages (18 story pages plus editorial material) + collected PDF. | Issues 2–12 are compiled/registered. Issue 2 has 19 pages; Issue 3 has 30; Issues 4–12 are encoded production packages. | None. | No writing-recovery blocker established. Durable unpublished production state is empty, so the repository frontier is Issue 2 Page 1 unless prior approved work is deliberately recovered and registered. |
-| **Stardust Station** | Issue 1 released: 22 reader pages + collected PDF. | Issues 2–10 are registered. Issues 2–3 are enhanced, sanitized encoded 22-page packages. Issues 4–10 are finished drama-first 22-page packages; season-level developmental review completed 2026-09-18, and Issues 8–10 production structure was recovered so exact dialogue/lettering is separated from panel staging. | None. | No non-image writing blocker found. Production can proceed from Issue 2 Page 1, subject to the normal visual-reference and approval gates. |
-| **Sunforge Outlaw** | Preview only; no released story pages. | Issues 1–12 are compiled. Issue 1 is 22 pages; Issues 2–12 are currently 6 pages each. `series.json` says Issues 13–16 and the final causal answer remain development territory. | None. | Continue dramatic development for Issues 13–16/final causal answer. Also review whether `sourceBoundary.pages = 73` is intentionally historical source metadata or stale relative to the current compiled package; current page files total 88. No durable Sunforge reference pack is configured under `production/references/`. |
-| **Vikings 2026** | Issue 1 released: 26 reader pages + collected PDF. | Issues 2–8 are production-ready. Issues 7–8 are locked 24-page production scripts compiled into active page recipes and assembler-audited. Issue 8 is the Season 1 finale; Issue 9 is not planned. | None. | No current writing/compilation blocker. Personal names for the two male Kin and Carrie's full legal/display name remain optional and non-blocking until a future story page requires them. |
-| **Division Threshold** | Coming-soon catalog entry exists in StarSplitterVisions; no story assets are yet released there. | Issues 1–8 are compiled at 26 pages each. **Issue 1 image production, including the cover, is complete in the dedicated IMG Division project.** | Repository manifest has not yet been reconciled to the completed IMG Division assets. | Actual production frontier is Issue 1 complete. Next non-image action: import/recover the completed Issue 1 pages and cover, reconcile them to final page/recipe IDs, register durable production state, then prepare release and advance to Issue 2. |
-| **Echoes of a Forgotten War** | Unreleased; no Echoes material exists in current StarSplitterVisions `main`. | Issues 1–8 are compiled for sequential page production, 12 pages each. The development-status file explicitly says writing recovery is complete through Issue 8. | None. | No missing-writing blocker. Durable visual reference pack exists. Repository production frontier remains `EFW_S1E01_S01` until a page is approved and stored. New writing would be Issue 9+ or a deliberate enhancement pass, not recovery. |
-| **Shattering** | No corresponding released Visions series established by this audit. | Six issues are productionized as **132 page-level comic recipes** (22 pages each); 52 source scenes remain as provenance/source structure and all 124 original dialogue lines are preserved exactly once. Full six-issue writing/continuity review is complete. | None. | Story/recipe work is production-ready. Structured visual inventory now records **29 historical candidates across 13 source-scene groups**, but none are approved references or drafts and exact page mapping still requires original-pixel inspection. Production frontier remains `SHAT_I01_P01`; the only Shattering blocker is the visual-reference gate. |
-| **Sun Comes Through — The Musical** | No Visions release established. | 16 scene units across 8 movements. The season plan calls the work a **working dramatic map** and each movement a developed outline. | None. | Continue dramatic development first. This is not yet comparable to a page-compiled comic package and should not be pushed into production merely because scene records exist. |
+| **Azure Reach** | Issue 1: 22 reader pages + PDF. | 6 issues, 150 units. | I1: 25/25. I2: 11/25 (P01–P11). | I1 is complete and released. I2 frontier: `AZR_S1E02_P12`. Missing from I2: P12–P22, cover, intro editorial, teaser. |
+| **Backyard Rockets** | Issues 1–2: 21 and 47 reader pages + PDFs (the 48-page combined edition). | Season config plus Issues 1–8. | None. | Frontier `BR_S1E03_PS_A01_SC01`; this was not changed by the manifest. |
+| **Division Threshold** | Coming-soon entry only. | 8 issues, 232 units. | I1: 28/29 (cover, four prologue pages, intro, P01–P22). | I1 is missing only `DT_E001_TEASER`. Next: decide whether the teaser is required, then prepare the I1 release. |
+| **Echoes of a Forgotten War** | Not on Visions. | 8 issues, 306 units (12-page story runs plus covers and editorial). | Covers for I1–I3 and I5–I8; I1 opening editorial. | Story frontier: `EFW_S1E01_S01`. No I4 cover is approved yet. No story page is approved in any issue. |
+| **Forces of Darkness, LLC.** | Not on Visions. | 8 volumes, 200 strips (25 each). | V01: 13/25. V02: 9/25 (S01–S09). | V01 has gaps: S02–S07, S10–S11, S13, S19, S24–S25 are not approved, so V01 is noncontiguous. V02 frontier: `FOD_V02_S10`. S24 was revised on 2026-11-16 and has no approved draft. |
+| **Low Tide Signal** | Coming-soon entry only. | 7 chapters, 199 units. | C1: 4/27 (cover, opening editorial, P02, P03). | Frontier: `LTS_C01_P01`, which comes before the approved P02–P03. No Keeper references exist for this series, so the earlier core-cast reference gate still applies. |
+| **Rex Fleet** | Issue 1: 22 reader pages + PDF. | 12 issues, 314 units. | I1: 22/22. I2: 24/24. I3: 30/35. | I2 is complete and unreleased, so it is the next release candidate. I3 frontier: `RF_I03_P28`. Missing from I3: P28–P30 and two closing editorial pages. |
+| **Rex Fleet — Full Performance** | Not on Visions. | 12 issues, 437 units. | I1: 22/54. | Frontier: `RFFP_I01_P016`. Missing from I1: P016–P044, cover, cast page, closing editorial. |
+| **Shattering** | Not on Visions. | 6 issues, 150 units. | I1: 24/25. | I1 is missing only `SHAT_I01_COVER`. No Keeper references are registered, even though I1 pages are approved. |
+| **Stardust Station** | Issue 1: 22 reader pages + PDF. | 10 issues, 249 units. | I2: 4/25 (P02–P04, P06). | Frontier: `SDS_S1E02_P01`, which comes before the approved pages. I2 is also missing P05 and P07–P22, the cover, editorial and teaser. |
+| **Sunforge Outlaw** | Coming-soon entry only. | 12 issues, 296 units. | I1: 21/25. I2: 1/23 (P02). | I1 frontier: `SUN_S1E01_P21`. Missing from I1: P21–P22, editorial, teaser. I2 has only P02 approved. |
+| **Vikings 2026** | Issue 1: 26 reader pages + PDF. | 12 issues, 296 units. | I1: 18/18. I2: 23/23. I3: 2/21 (P01, P03). | I2 is complete and unreleased, so it is a release candidate. I3 frontier: `VIK_S1E03_P02`. |
+| **Sun Comes Through — The Musical** | Not on Visions. | 16 scene units across 8 movements. | None. | Still in development; not a page-compiled comic package. |
+| **Rex Fleet Academy and spinoff titles** (Anomalies, Between Beacons, Core Worlds, Doctrine of Many Crowns, Navigating Mirrorfold, Physics Lattice, Reach & Resolve, Aegis Vigil, Crimson Warden, Ghostwind Arrow, Glass Horizon, Slip Knife, Stormwell Archive) | Not on Visions. | One issue each, 23–29 units. | None. | No approved drafts. |
 
 ## Cross-project findings
 
-1. **The approved-draft manifest currently contains only Azure Reach Issue 2 material:** nine approved image entries, P01–P08 and P11. Every other series has zero durable recipe-level approved drafts.
-2. **Writing depth is substantially ahead of image-production state.** Multiple series have full seasons or long runs registered in RexPrompt with no unpublished approved image state.
-3. **Registration is not the same as editorial readiness.** Stardust Issues 4–10 have completed season-level developmental review and Issues 8–10 production-structure recovery. Shattering is now page-productionized; the Musical remains a scene-level/development structure.
-4. **Low Tide Signal recovery hygiene has been normalized.** The active package now has a single P-page recipe contract; obsolete recovery markers and the unused S-page package have been removed. No approved Low Tide production image is durably stored.
-5. **Division Threshold's actual production frontier is now Issue 1 complete, including its cover, in the dedicated IMG Division project.** RexPrompt/Visions durability still lags that frontier until those completed image assets are imported/reconciled and registered.
+1. **Approved production now covers 11 series, up from Azure Reach Issue 2 alone in the 2026-09-18 snapshot.** Five issues are complete against their book manifests: Azure Reach I1, Rex Fleet I1 and I2, and Vikings I1 and I2.
+2. **Two complete issues are approved but unreleased:** Rex Fleet I2 and Vikings I2. Division Threshold I1 and Shattering I1 are each one unit short. Release state lags production state.
+3. **Several issues are noncontiguous:** Forces of Darkness V01, Low Tide C1 (P01 missing), Stardust I2 (P01 and P05 missing), Sunforge I2 (only P02) and Vikings I3 (P02 missing). An approved later page does not move the frontier past an earlier gap.
+4. **Derived inventories were frozen from 2026-11-09 to 2026-11-28.** Every run of the refresh workflow failed on a cover-order check that Forces of Darkness, LLC. (a strip series without issue covers) could not pass. The refresh now regenerates without blocking on checks, and the audit tool counts nested-issue series.
+5. **The audit tool flags 327 duplicate-registration warnings,** mostly Backyard Rockets recipes that appear in both the season configuration and a per-issue configuration. These are warnings, not errors.
+6. **Shattering and Low Tide Signal have no registered Keeper references.** Shattering already has approved pages that could serve as references; Low Tide still lacks durable core-cast references.
 
-## Immediate non-image work queue
+## Immediate work queue
 
-1. **Sunforge Outlaw — develop Issues 13–16/final causal answer and reconcile current package metadata where needed.**
-2. **Division Threshold — reconcile/import the completed Issue 1 pages and cover from the IMG Division project, register the durable production state, prepare release, then advance to Issue 2.**
-3. **Azure Reach — reconcile/recover the noncontiguous Issue 2 approved-draft state.**
+1. **Releases:** Prepare Rex Fleet I2 and Vikings I2 for publication, subject to mastering and the release skill's verification gates.
+2. **Division Threshold I1 and Shattering I1:** Each needs one unit (`DT_E001_TEASER`, `SHAT_I01_COVER`). Decide whether it is required for release.
+3. **Gaps:** Reconcile the noncontiguous issues listed in finding 3, either by recovering approved images or by producing the missing units in order.
+4. **Validators:** Classify every workflow and test as keep, merge or retire, for publisher approval (OPS-0022).
+5. **Carried forward from the 2026-09-18 board, not re-verified here:** Sunforge Outlaw Issues 13–16 and the final causal answer remain in development. Sun Comes Through stays in dramatic development.
 
 ## Production-frontier rule
 

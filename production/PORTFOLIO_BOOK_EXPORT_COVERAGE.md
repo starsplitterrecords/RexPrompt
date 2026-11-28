@@ -4,17 +4,17 @@ Generated from live registered source recipes, curated inventories and exact app
 
 ## Summary
 
-- Registered selectors: 125 (includes legacy season aggregates and non-comic selectors; no cover-only selectors)
+- Registered selectors: 118 (includes legacy season aggregates and non-comic selectors; no cover-only selectors)
 - Curated complete-book inventories: 114
-- Full approved draft coverage: 4
-- Curated but missing approved images: 110
-- Uncurated issue/season selectors: 0
-- Auxiliary selectors not representing books: 11
+- Full approved draft coverage: 5
+- Curated but missing approved images: 109
+- Uncurated issue/season selectors: 1
+- Auxiliary selectors not representing books: 3
 
-- Source-evidenced issue structure records: 114
+- Source-evidenced issue structure records: 115
 - Covers ordered in issue reading order: 114
 - Covers found in separate shelf but not yet book-ordered: 0
-- Issue records without a source-established cover: 0
+- Issue records without a source-established cover: 1
 
 Detailed issue roles and ordinal positions: `production/issue-structure.json`. A cast page may be omitted from review PDFs/ZIPs by explicit choice, but not from canonical issue release preparation.
 
@@ -22,6 +22,7 @@ Detailed issue roles and ordinal positions: `production/issue-structure.json`. A
 
 | Series | Registered selector | Inventory | Approved / expected | Blocking reason |
 |---|---|---|---:|---|
+| forces-of-darkness-llc | forces-of-darkness-llc | uncurated | 0 / 200 | cover-not-baked-into-issue-selector, book-cover-not-established |
 | shattering | shattering-i01 | blocked-missing-images | 24 / 25 | missing-approved-images |
 | shattering | shattering-i02 | blocked-missing-images | 0 / 25 | missing-approved-images |
 | shattering | shattering-i03 | blocked-missing-images | 0 / 25 | missing-approved-images |
@@ -44,7 +45,7 @@ Detailed issue roles and ordinal positions: `production/issue-structure.json`. A
 | rex-fleet | rex-fleet-i12 | blocked-missing-images | 0 / 25 | missing-approved-images |
 | rex-fleet-stormwell-archive | rex-fleet-stormwell-archive-i01 | blocked-missing-images | 0 / 23 | missing-approved-images |
 | rex-fleet-glass-horizon | rex-fleet-glass-horizon-i01 | blocked-missing-images | 0 / 25 | missing-approved-images |
-| azure-reach | azure-reach-s1 | blocked-missing-images | 24 / 25 | missing-approved-images |
+| azure-reach | azure-reach-s1 | complete-draft-export-supported | 25 / 25 | — |
 | stardust-station | stardust-station | blocked-missing-images | 0 / 25 | missing-approved-images |
 | stardust-station | stardust-station-e02 | blocked-missing-images | 4 / 25 | missing-approved-images |
 | stardust-station | stardust-station-e03 | blocked-missing-images | 0 / 25 | missing-approved-images |
@@ -72,14 +73,14 @@ Detailed issue roles and ordinal positions: `production/issue-structure.json`. A
 | azure-reach | azure-reach-s1-e04 | blocked-missing-images | 0 / 25 | missing-approved-images |
 | azure-reach | azure-reach-s1-e05 | blocked-missing-images | 0 / 25 | missing-approved-images |
 | azure-reach | azure-reach-s1-e06 | blocked-missing-images | 0 / 25 | missing-approved-images |
-| low-tide-signal | low-tide-signal-c01 | blocked-missing-images | 0 / 27 | missing-approved-images |
+| low-tide-signal | low-tide-signal-c01 | blocked-missing-images | 4 / 27 | missing-approved-images |
 | low-tide-signal | low-tide-signal-c02 | blocked-missing-images | 0 / 29 | missing-approved-images |
 | low-tide-signal | low-tide-signal-c03 | blocked-missing-images | 0 / 31 | missing-approved-images |
 | low-tide-signal | low-tide-signal-c04 | blocked-missing-images | 0 / 29 | missing-approved-images |
 | low-tide-signal | low-tide-signal-c05 | blocked-missing-images | 0 / 27 | missing-approved-images |
 | low-tide-signal | low-tide-signal-c06 | blocked-missing-images | 0 / 27 | missing-approved-images |
 | low-tide-signal | low-tide-signal-c07 | blocked-missing-images | 0 / 29 | missing-approved-images |
-| division-threshold | division-threshold-s1-e01 | blocked-missing-images | 0 / 25 | missing-approved-images |
+| division-threshold | division-threshold-s1-e01 | blocked-missing-images | 28 / 29 | missing-approved-images |
 | division-threshold | division-threshold-s1-e02 | blocked-missing-images | 0 / 29 | missing-approved-images |
 | division-threshold | division-threshold-s1-e03 | blocked-missing-images | 0 / 29 | missing-approved-images |
 | division-threshold | division-threshold-s1-e04 | blocked-missing-images | 0 / 29 | missing-approved-images |
@@ -87,7 +88,7 @@ Detailed issue roles and ordinal positions: `production/issue-structure.json`. A
 | division-threshold | division-threshold-s1-e06 | blocked-missing-images | 0 / 29 | missing-approved-images |
 | division-threshold | division-threshold-s1-e07 | blocked-missing-images | 0 / 29 | missing-approved-images |
 | division-threshold | division-threshold-s1-e08 | blocked-missing-images | 0 / 29 | missing-approved-images |
-| sunforge-outlaw | sunforge-outlaw-s1-e01 | blocked-missing-images | 0 / 25 | missing-approved-images |
+| sunforge-outlaw | sunforge-outlaw-s1-e01 | blocked-missing-images | 21 / 25 | missing-approved-images |
 | sunforge-outlaw | sunforge-outlaw-s1-e02 | blocked-missing-images | 1 / 23 | missing-approved-images |
 | sunforge-outlaw | sunforge-outlaw-s1-e03 | blocked-missing-images | 0 / 23 | missing-approved-images |
 | sunforge-outlaw | sunforge-outlaw-s1-e04 | blocked-missing-images | 0 / 25 | missing-approved-images |
@@ -120,7 +121,7 @@ Detailed issue roles and ordinal positions: `production/issue-structure.json`. A
 | rex-fleet-full-performance | rex-fleet-full-performance-i10 | blocked-missing-images | 0 / 28 | missing-approved-images |
 | rex-fleet-full-performance | rex-fleet-full-performance-i11 | blocked-missing-images | 0 / 24 | missing-approved-images |
 | rex-fleet-full-performance | rex-fleet-full-performance-i12 | blocked-missing-images | 0 / 28 | missing-approved-images |
-| echoes-forgotten-war | echoes-forgotten-war-s1-e01 | blocked-missing-images | 1 / 24 | missing-approved-images |
+| echoes-forgotten-war | echoes-forgotten-war-s1-e01 | blocked-missing-images | 2 / 24 | missing-approved-images |
 | echoes-forgotten-war | echoes-forgotten-war-s1-e02 | blocked-missing-images | 1 / 19 | missing-approved-images |
 | echoes-forgotten-war | echoes-forgotten-war-s1-e03 | blocked-missing-images | 1 / 18 | missing-approved-images |
 | echoes-forgotten-war | echoes-forgotten-war-s1-e04 | blocked-missing-images | 0 / 19 | missing-approved-images |
