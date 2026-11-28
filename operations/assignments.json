@@ -1,0 +1,740 @@
+{
+  "schemaVersion": 1,
+  "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
+  "updatedAt": "2026-11-28T15:00:00Z",
+  "assignments": [
+    {
+      "id": "OPS-0001",
+      "title": "Prune merged branches in RexPrompt and StarSplitterVisions",
+      "role": "eng",
+      "series": null,
+      "priority": "P1",
+      "status": "in_progress",
+      "executor": {
+        "platform": "claude-code",
+        "context": "Claude Code session"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt e16c703 · StarSplitterVisions b35d7d8",
+      "acceptance": [
+        "Only branches whose tip equals a merged PR head or is contained in main are deleted",
+        "Branch-to-SHA record saved before deletion",
+        "Open-PR and unmerged branches preserved"
+      ],
+      "approvalBoundary": "Repository hygiene only; deleted tips are recorded so any branch can be restored.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-11-28T15:00:00Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T15:00:00Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned from the 2026-11-28 weekly audit and repository review"
+        },
+        {
+          "at": "2026-11-28T15:00:00Z",
+          "by": "eng",
+          "status": "in_progress",
+          "note": "Started"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0002",
+      "title": "Count nested-issue series in the all-series production audit",
+      "role": "eng",
+      "series": null,
+      "priority": "P0",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "Claude Code session"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt e16c703 · StarSplitterVisions b35d7d8",
+      "acceptance": [
+        "tools/audit_all_series_production.cjs expands nested issues entries",
+        "Forces of Darkness, LLC. drafts (22) are matched",
+        "All 289 approved records are accounted for"
+      ],
+      "approvalBoundary": "No creative approval, canon change or publication.",
+      "dependsOn": [
+        "OPS-0001"
+      ],
+      "evidence": [],
+      "createdAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-11-28T15:00:00Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T15:00:00Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned from the 2026-11-28 weekly audit and repository review"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0003",
+      "title": "Regenerate recipe inventory and source-quality register",
+      "role": "eng",
+      "series": null,
+      "priority": "P0",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "Claude Code session"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt e16c703 · StarSplitterVisions b35d7d8",
+      "acceptance": [
+        "production/portfolio-recipe-inventory.json matches the current manifest",
+        "portfolio-source-quality.json examines all approved records",
+        "Dashboard and book-export validation pass"
+      ],
+      "approvalBoundary": "Derived files only; approved creative content unchanged.",
+      "dependsOn": [
+        "OPS-0002"
+      ],
+      "evidence": [],
+      "createdAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-11-28T15:00:00Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T15:00:00Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned from the 2026-11-28 weekly audit and repository review"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0004",
+      "title": "Publish the regenerated control board",
+      "role": "prod",
+      "series": null,
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "Claude Code session"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt e16c703 · StarSplitterVisions b35d7d8",
+      "acceptance": [
+        "production/CONTROL_BOARD.md reflects the regenerated inventory",
+        "Frontiers and gaps listed per issue"
+      ],
+      "approvalBoundary": "No creative approval, canon change or publication.",
+      "dependsOn": [
+        "OPS-0003"
+      ],
+      "evidence": [],
+      "createdAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-11-28T15:00:00Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T15:00:00Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned from the 2026-11-28 weekly audit and repository review"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0005",
+      "title": "Locate existing Division Threshold teaser DT_E001_TEASER",
+      "role": "img",
+      "series": "division-threshold",
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "chatgpt",
+        "context": "Division Threshold Image Generation"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt e16c703 · StarSplitterVisions b35d7d8",
+      "acceptance": [
+        "Existing approved teaser found and registered, or confirmed absent with evidence",
+        "No replacement generated before the search is complete"
+      ],
+      "approvalBoundary": "Register only artwork that is already approved.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-11-28T15:00:00Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T15:00:00Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned from the 2026-11-28 weekly audit and repository review"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0006",
+      "title": "Locate existing Shattering Issue 1 cover SHAT_I01_COVER",
+      "role": "img",
+      "series": "shattering",
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "chatgpt",
+        "context": "Shattering Image Generation"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt e16c703 · StarSplitterVisions b35d7d8",
+      "acceptance": [
+        "Existing approved cover found and registered, or confirmed absent with evidence"
+      ],
+      "approvalBoundary": "Register only artwork that is already approved.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-11-28T15:00:00Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T15:00:00Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned from the 2026-11-28 weekly audit and repository review"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0007",
+      "title": "Establish mastering evidence for the five fully covered books",
+      "role": "qa",
+      "series": null,
+      "priority": "P1",
+      "status": "blocked",
+      "executor": {
+        "platform": "claude-code",
+        "context": "Claude Code session"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt e16c703 · StarSplitterVisions b35d7d8",
+      "acceptance": [
+        "Native resolution, colour profile, lettering, continuity and assembly checked per book",
+        "Evidence recorded in production/portfolio-quality-evidence.json"
+      ],
+      "approvalBoundary": "Acceptance evidence only; QA does not repair or approve creative work.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-11-28T15:00:00Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T15:00:00Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned from the 2026-11-28 weekly audit and repository review"
+        },
+        {
+          "at": "2026-11-28T15:00:00Z",
+          "by": "qa",
+          "status": "blocked",
+          "note": "Blocked"
+        }
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "publisher-decision",
+        "detail": "Approve the QA/mastering and export evidence contract (open decision 3). No print specification is established.",
+        "since": "2026-11-28T15:00:00Z"
+      }
+    },
+    {
+      "id": "OPS-0008",
+      "title": "Prepare Rex Fleet Issue 2 and Vikings 2026 Issue 2 release candidates",
+      "role": "web",
+      "series": null,
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "Claude Code session"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt e16c703 · StarSplitterVisions b35d7d8",
+      "acceptance": [
+        "Exact approved assets staged on a release branch",
+        "Collected PDFs built",
+        "Validation and build pass"
+      ],
+      "approvalBoundary": "Release candidate only; merging to main requires publisher authorization.",
+      "dependsOn": [
+        "OPS-0007"
+      ],
+      "evidence": [],
+      "createdAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-11-28T15:00:00Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T15:00:00Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned from the 2026-11-28 weekly audit and repository review"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0009",
+      "title": "Correct the stale Stardust page 020 note in the known-release-defects register",
+      "role": "web",
+      "series": "stardust-station",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "Claude Code session"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt e16c703 · StarSplitterVisions b35d7d8",
+      "acceptance": [
+        "sites/visions/scripts/known-release-defects.json description matches verified recovery state"
+      ],
+      "approvalBoundary": "Documentation only.",
+      "dependsOn": [
+        "OPS-0001"
+      ],
+      "evidence": [],
+      "createdAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-11-28T15:00:00Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T15:00:00Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned from the 2026-11-28 weekly audit and repository review"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0010",
+      "title": "Verify recovery PRs, JPEG decoding and reader/PDF equivalence",
+      "role": "web",
+      "series": null,
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "Claude Code session"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt e16c703 · StarSplitterVisions b35d7d8",
+      "acceptance": [
+        "Every released reader image decodes",
+        "Each PDF matches its reader pages",
+        "Open recovery PRs listed with status"
+      ],
+      "approvalBoundary": "Verification only.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-11-28T15:00:00Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T15:00:00Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned from the 2026-11-28 weekly audit and repository review"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0011",
+      "title": "Hold Forces of Darkness daily-reader PR #160 unmerged",
+      "role": "web",
+      "series": "forces-of-darkness-llc",
+      "priority": "P2",
+      "status": "blocked",
+      "executor": {
+        "platform": "human",
+        "context": "Publisher"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt e16c703 · StarSplitterVisions b35d7d8",
+      "acceptance": [
+        "PR #160 stays unmerged until the publisher decides how Forces of Darkness is shown"
+      ],
+      "approvalBoundary": "Unpublished Forces of Darkness artwork must not be exposed publicly.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-11-28T15:00:00Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T15:00:00Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned from the 2026-11-28 weekly audit and repository review"
+        },
+        {
+          "at": "2026-11-28T15:00:00Z",
+          "by": "web",
+          "status": "blocked",
+          "note": "Blocked"
+        }
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "publisher-decision",
+        "detail": "The previous decision keeps “Artificial Intelligence” a private reader test. Decide whether and how the daily reader may ship.",
+        "since": "2026-11-28T15:00:00Z"
+      }
+    },
+    {
+      "id": "OPS-0012",
+      "title": "Reconcile noncontiguous approved issues",
+      "role": "prod",
+      "series": null,
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "Claude Code session"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt e16c703 · StarSplitterVisions b35d7d8",
+      "acceptance": [
+        "For FOD V01, Low Tide C1, Stardust I2, Sunforge I2 and Vikings I3: each gap is recovered or scheduled in reading order"
+      ],
+      "approvalBoundary": "No creative approval, canon change or publication.",
+      "dependsOn": [
+        "OPS-0003"
+      ],
+      "evidence": [],
+      "createdAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-11-28T15:00:00Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T15:00:00Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned from the 2026-11-28 weekly audit and repository review"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0013",
+      "title": "Register durable core-cast references for Low Tide Signal",
+      "role": "ref",
+      "series": "low-tide-signal",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "chatgpt",
+        "context": "Low Tide Signal Image Generation"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt e16c703 · StarSplitterVisions b35d7d8",
+      "acceptance": [
+        "Six core characters have approved Keeper references"
+      ],
+      "approvalBoundary": "New identities follow the approval policy.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-11-28T15:00:00Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T15:00:00Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned from the 2026-11-28 weekly audit and repository review"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0014",
+      "title": "Register Keeper references for Shattering from approved Issue 1 pages",
+      "role": "ref",
+      "series": "shattering",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "Claude Code session"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt e16c703 · StarSplitterVisions b35d7d8",
+      "acceptance": [
+        "Recurring Shattering identities have Keeper references drawn from approved pages"
+      ],
+      "approvalBoundary": "References only; no redesign.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-11-28T15:00:00Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T15:00:00Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned from the 2026-11-28 weekly audit and repository review"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0015",
+      "title": "Review use of names on the do-not-propose list (Mara, Maya, Thorne)",
+      "role": "can",
+      "series": null,
+      "priority": "P3",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "Claude Code session"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt e16c703 · StarSplitterVisions b35d7d8",
+      "acceptance": [
+        "Each use classified as released canon, unreleased, or exclusion",
+        "Grounded rename options presented for unreleased uses only"
+      ],
+      "approvalBoundary": "No rename without publisher approval.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-11-28T15:00:00Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T15:00:00Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned from the 2026-11-28 weekly audit and repository review"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0016",
+      "title": "Apply chat title and archive conventions",
+      "role": "cos",
+      "series": null,
+      "priority": "P3",
+      "status": "blocked",
+      "executor": {
+        "platform": "chatgpt",
+        "context": "COS Visions Production Operations"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt e16c703 · StarSplitterVisions b35d7d8",
+      "acceptance": [
+        "Every continuing function has one current chat named per the approved convention"
+      ],
+      "approvalBoundary": "No bulk rename without a decision.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-11-28T15:00:00Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T15:00:00Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned from the 2026-11-28 weekly audit and repository review"
+        },
+        {
+          "at": "2026-11-28T15:00:00Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked"
+        }
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "publisher-decision",
+        "detail": "Resolve (arch) versus [Arc] and the series-code-before-role conflict (open decision 2).",
+        "since": "2026-11-28T15:00:00Z"
+      }
+    },
+    {
+      "id": "OPS-0017",
+      "title": "Draft the marketing and distribution charter",
+      "role": "mkt",
+      "series": null,
+      "priority": "P3",
+      "status": "blocked",
+      "executor": {
+        "platform": "claude-code",
+        "context": "Claude Code session"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt e16c703 · StarSplitterVisions b35d7d8",
+      "acceptance": [
+        "Channels, accounts, aliases, calendar and approval rules documented"
+      ],
+      "approvalBoundary": "Nothing posted or announced.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-11-28T15:00:00Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T15:00:00Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned from the 2026-11-28 weekly audit and repository review"
+        },
+        {
+          "at": "2026-11-28T15:00:00Z",
+          "by": "mkt",
+          "status": "blocked",
+          "note": "Blocked"
+        }
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "publisher-decision",
+        "detail": "Choose brand versus series accounts and channels (open decision 4).",
+        "since": "2026-11-28T15:00:00Z"
+      }
+    },
+    {
+      "id": "OPS-0018",
+      "title": "Move production draft binaries out of plain git",
+      "role": "eng",
+      "series": null,
+      "priority": "P3",
+      "status": "blocked",
+      "executor": {
+        "platform": "claude-code",
+        "context": "Claude Code session"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt e16c703 · StarSplitterVisions b35d7d8",
+      "acceptance": [
+        "production/drafts binaries stored via Git LFS or external storage with readback preserved"
+      ],
+      "approvalBoundary": "Approved binaries must stay byte-identical.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-11-28T15:00:00Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T15:00:00Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned from the 2026-11-28 weekly audit and repository review"
+        },
+        {
+          "at": "2026-11-28T15:00:00Z",
+          "by": "eng",
+          "status": "blocked",
+          "note": "Blocked"
+        }
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "publisher-decision",
+        "detail": "production/drafts is 1.4 GB in plain git. Choose Git LFS or external storage.",
+        "since": "2026-11-28T15:00:00Z"
+      }
+    },
+    {
+      "id": "OPS-0019",
+      "title": "Develop Sunforge Outlaw Issues 13–16 and the final causal answer",
+      "role": "wr",
+      "series": "sunforge-outlaw",
+      "priority": "P3",
+      "status": "queued",
+      "executor": {
+        "platform": "chatgpt",
+        "context": "Sunforge Outlaw Writing"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt e16c703 · StarSplitterVisions b35d7d8",
+      "acceptance": [
+        "Dramatic development completed before compilation"
+      ],
+      "approvalBoundary": "Unreleased work; publisher approves direction.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-11-28T15:00:00Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T15:00:00Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned from the 2026-11-28 weekly audit and repository review"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0020",
+      "title": "Operations ledger, agent definitions and operations dashboard",
+      "role": "eng",
+      "series": null,
+      "priority": "P1",
+      "status": "in_progress",
+      "executor": {
+        "platform": "claude-code",
+        "context": "Claude Code session"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt e16c703 · StarSplitterVisions b35d7d8",
+      "acceptance": [
+        "Roles, ledger and validator committed",
+        "Dashboard shows per-role status and who each blocked item waits on",
+        "CI validates the ledger"
+      ],
+      "approvalBoundary": "Operations tooling only.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-11-28T15:00:00Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T15:00:00Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned from the 2026-11-28 weekly audit and repository review"
+        },
+        {
+          "at": "2026-11-28T15:00:00Z",
+          "by": "eng",
+          "status": "in_progress",
+          "note": "Started"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0021",
+      "title": "Weekly production audit for 2026-12-05",
+      "role": "cos",
+      "series": null,
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "Claude Code session"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt e16c703 · StarSplitterVisions b35d7d8",
+      "acceptance": [
+        "Dated report saved",
+        "Findings converted into ledger assignments"
+      ],
+      "approvalBoundary": "Audit only; no creative changes.",
+      "dependsOn": [
+        "OPS-0003"
+      ],
+      "evidence": [],
+      "createdAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-11-28T15:00:00Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T15:00:00Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned from the 2026-11-28 weekly audit and repository review"
+        }
+      ]
+    }
+  ]
+}

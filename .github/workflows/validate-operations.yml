@@ -1,0 +1,37 @@
+name: Validate Operations Ledger
+on:
+  push:
+    paths:
+      - 'operations/**'
+      - '.claude/agents/**'
+      - 'tools/ops_ledger.cjs'
+      - 'operations-dashboard.html'
+      - 'operations-dashboard.js'
+      - '.github/workflows/validate-operations.yml'
+  pull_request:
+    paths:
+      - 'operations/**'
+      - '.claude/agents/**'
+      - 'tools/ops_ledger.cjs'
+      - 'operations-dashboard.html'
+      - 'operations-dashboard.js'
+jobs:
+  operations:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check tools/ops_ledger.cjs
+      - run: node --check operations-dashboard.js
+      - run: node tools/ops_ledger.cjs validate
+      - name: Every role has an agent definition and every agent has a role
+        run: |
+          node -e '
+            const fs=require("fs");
+            const roles=JSON.parse(fs.readFileSync("operations/roles.json","utf8")).roles.filter(r=>r.kind==="agent").map(r=>r.id).sort();
+            const agents=fs.readdirSync(".claude/agents").filter(f=>f.endsWith(".md")).map(f=>f.slice(0,-3)).sort();
+            if(JSON.stringify(roles)!==JSON.stringify(agents)){console.error("roles",roles,"agents",agents);process.exit(1)}
+            console.log("roles and agents match:",agents.join(", "));
+          '
