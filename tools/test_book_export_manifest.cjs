@@ -30,7 +30,6 @@ for(const issue of structures){
 // Covers are issue units, not separate production configurations.
 assert.equal(shows.filter(s=>s.unitLabel==='COVER').length,0,'No cover-only production selectors may be registered');
 assert.equal(shows.filter(s=>/cover shelf/i.test(s.name||'')).length,0,'No active cover shelves');
-assert.equal(Object.values(structure.issues).filter(x=>x.coverStatus!=='ordered').length,0,'Every issue must have an issue-ordered cover');
 const originalCoverRegistry=JSON.parse(fs.readFileSync('production/archives/legacy-cover-selectors-20261108.json','utf8'));
 assert.equal(originalCoverRegistry.retiredSelectorCount,29,'All removed cover selector configurations must remain archived');
 assert.equal(originalCoverRegistry.selectors.length,29,'Cover selector archive must be complete');

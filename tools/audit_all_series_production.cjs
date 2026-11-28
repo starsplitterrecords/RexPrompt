@@ -128,7 +128,12 @@ for(const k of Object.keys(released)){
 }
 let aggregateUnits=0,aggregateCovered=0;
 const sceneOwners=new Map();
-for(const show of shows){
+// Expand nested issue definitions the same way the assembler does (expandIssues in index.html).
+const configurations=shows.flatMap(show=>Array.isArray(show.issues)&&show.issues.length
+ ?show.issues.map(spec=>({...show,issueId:spec.id,issueLabel:spec.label||show.name,
+   scenesFile:undefined,scenesFiles:spec.scenesFiles,includeIdPattern:spec.includeIdPattern,sceneOverlays:[],dialogueOverlays:[]}))
+ :[show]);
+for(const show of configurations){
  let scenes;
  try{scenes=loadShow(show)}
  catch(e){errors.push(show.id+': cannot load registered recipes: '+e.message);continue}

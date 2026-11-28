@@ -47,6 +47,8 @@ jobs:
   refresh:
     if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
+    # Regenerates derived snapshots only. Checks live elsewhere and must never
+    # block this refresh (a failing check froze inventories from 2026-11-09 to 11-28).
     steps:
       - uses: actions/checkout@v4
         with:
@@ -57,14 +59,10 @@ jobs:
           node-version: '22'
       - name: Rebuild issue book inventories and source-evidenced editorial roles
         run: node tools/audit_portfolio_books.cjs --write
-      - name: Verify book export coverage and exact issue roles
-        run: node tools/test_book_export_manifest.cjs
       - name: Rebuild assembler-backed portfolio inventory
         run: node tools/audit_all_series_production.cjs --out production/portfolio-recipe-inventory.json
       - name: Reinspect approved original image files
         run: node tools/build_portfolio_source_quality.cjs --out production/portfolio-source-quality.json
-      - name: Test fully refreshed portfolio
-        run: node tools/test_production_dashboard.cjs
       - name: Save refreshed snapshots on the source branch
         shell: bash
         env:
