@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-11-28T18:25:01Z",
+  "updatedAt": "2026-11-28T19:56:03Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -290,7 +290,7 @@
       "role": "qa",
       "series": null,
       "priority": "P1",
-      "status": "blocked",
+      "status": "in_progress",
       "executor": {
         "platform": "claude-code",
         "context": "Claude Code session"
@@ -305,7 +305,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T17:21:10Z",
+      "updatedAt": "2026-11-28T19:56:02Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -354,14 +354,14 @@
           "by": "qa",
           "status": "blocked",
           "note": "Blocked on publisher: Provide the 'Comic product Rules' and 'Comic Continuity – Canonical' documents so QA can evaluate lettering, continuity and the reader test against your standards."
+        },
+        {
+          "at": "2026-11-28T19:56:02Z",
+          "by": "qa",
+          "status": "in_progress",
+          "note": "Publisher supplied the source standards 2026-11-28 (docs/standards/source/). QA evaluates against comic-production-continuity.md: reader test, recipe fidelity, continuity, composition, lettering; defects graded blocker / local defect / acceptable variance."
         }
-      ],
-      "blockedBy": {
-        "on": "publisher",
-        "kind": "information",
-        "detail": "Provide the 'Comic product Rules' and 'Comic Continuity – Canonical' documents so QA can evaluate lettering, continuity and the reader test against your standards.",
-        "since": "2026-11-28T17:21:10Z"
-      }
+      ]
     },
     {
       "id": "OPS-0008",
@@ -1127,6 +1127,49 @@
           "note": "Verified complete"
         }
       ]
+    },
+    {
+      "id": "OPS-0027",
+      "title": "Adapt the source standards into the agent skills",
+      "role": "cos",
+      "series": null,
+      "priority": "P2",
+      "status": "blocked",
+      "executor": {
+        "platform": "claude-code",
+        "context": "Claude Code session"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher decides the three open items in operations/standards-adaptation-2026-11-28.md",
+        "docs/skills summaries replaced by adapted versions of docs/standards/source/"
+      ],
+      "approvalBoundary": "No change to the publisher's source documents; adaptations only after decisions.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-28T19:56:03Z",
+      "updatedAt": "2026-11-28T19:56:03Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T19:56:03Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-11-28T19:56:03Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on publisher: Decide: (1) does Claude compile only, or may it draft/propose writing for approval; (2) Notion replaced by released canon plus supplied documents; (3) drop sanitization step 8 (validators)."
+        }
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "publisher-decision",
+        "detail": "Decide: (1) does Claude compile only, or may it draft/propose writing for approval; (2) Notion replaced by released canon plus supplied documents; (3) drop sanitization step 8 (validators).",
+        "since": "2026-11-28T19:56:03Z"
+      }
     }
   ]
 }
