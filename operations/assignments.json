@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-11-28T20:00:02Z",
+  "updatedAt": "2026-11-28T20:17:55Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -1194,6 +1194,51 @@
         "detail": "Decision 4: does the 2400x3840 master approval gate apply to new approvals (A) or is it deferred with print (B)?",
         "since": "2026-11-28T20:00:02Z"
       }
+    },
+    {
+      "id": "OPS-0028",
+      "title": "Integrate the reconstructed colour-grading engine into RexPrompt mastering",
+      "role": "eng",
+      "series": null,
+      "priority": "P1",
+      "status": "review",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "A non-identity grade changes actual pixels and native candidates pass the technical gate",
+        "Approved drafts, policies, manifests and grade proofs preserved; integration tests pass"
+      ],
+      "approvalBoundary": "No grading of live issues for release, no master registration, without publisher approval.",
+      "dependsOn": [],
+      "evidence": [
+        "Branch mastering/grade-engine-20261128: tools/series_color.py + tools/grade_issue_masters.py; 18 integration tests pass (Pillow 12.3 and 13.0); bundled suites pass; Rex Fleet I2 demo in operations/qa/2026-11-28-grade-demo (P09/P10 graded, P03/P11 bit-identical holds, technical gate pass)."
+      ],
+      "createdAt": "2026-11-28T20:17:55Z",
+      "updatedAt": "2026-11-28T20:17:55Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T20:17:55Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-11-28T20:17:55Z",
+          "by": "eng",
+          "status": "in_progress",
+          "note": "Started"
+        },
+        {
+          "at": "2026-11-28T20:17:55Z",
+          "by": "eng",
+          "status": "review",
+          "note": "Submitted for review"
+        }
+      ]
     }
   ]
 }

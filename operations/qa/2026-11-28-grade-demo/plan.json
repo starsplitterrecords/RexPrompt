@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "kind": "rexprompt-issue-grade-plan",
+  "issue": "rex-fleet::rex-fleet-i02",
+  "notes": "DEMONSTRATION ONLY (2026-11-28): exercises the engine on the four master-size Rex Fleet I2 pages. Not a proposed or approved look.",
+  "seriesAnchor": "RF_I02_P03",
+  "identityAnchors": ["RF_I02_P03", "RF_I02_P11"],
+  "defaults": {"protect_neutrals": 1},
+  "sceneFamilies": {
+    "fleet-ship-interior": {"anchor": "RF_I02_P03", "grade": {}},
+    "hideout-warm-interior": {"anchor": "RF_I02_P09", "grade": {}},
+    "space-battle": {"anchor": "RF_I02_P10", "grade": {}}
+  },
+  "pages": {
+    "RF_I02_P03": {"sceneFamily": "fleet-ship-interior", "reason": "Hold: series anchor; Fleet red/white and cool exterior read correctly.", "grade": {}},
+    "RF_I02_P09": {"sceneFamily": "hideout-warm-interior", "reason": "Demonstration: ease the olive cast slightly while keeping the motivated warm hideout light and the cyan/red map.", "grade": {"temperature": -0.015, "saturation": 0.95, "hue_saturation": {"yellow": 0.92}}},
+    "RF_I02_P10": {"sceneFamily": "space-battle", "reason": "Demonstration: small contrast lift and calmer blue in the debris field; battle lighting kept.", "grade": {"contrast": 1.04, "hue_saturation": {"blue": 0.94}}},
+    "RF_I02_P11": {"sceneFamily": "fleet-ship-interior", "reason": "Hold: matches the series anchor.", "grade": {}}
+  }
+}

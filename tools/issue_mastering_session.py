@@ -39,7 +39,7 @@ def main():
     parser.add_argument("--out",required=True)
     parser.add_argument("--profiles",default="production/mastering/publication-profiles.json")
     parser.add_argument("--profile",help="Explicit configured profile ID; overrides series mapping")
-    parser.add_argument("--grade-plan",help="Optional explicit grade proposal; NEVER a release master")
+    parser.add_argument("--grade-plan",help="Optional grade proposal: legacy {unit: {brightness, contrast, saturation}} or a rexprompt-issue-grade-plan (apply with tools/grade_issue_masters.py); NEVER a release master")
     parser.add_argument("--native-tiles",action="store_true",help="Produce 1:1 pixel four-tile lettering inspection sheets")
     args=parser.parse_args()
     target=Path(args.out).resolve()
@@ -79,6 +79,11 @@ def main():
     draft=load(ROOT/"production/drafts/manifest.json")["drafts"]
     warnings=machine["warnings"]; records=[]; corrections=[]
     look=load(args.grade_plan) if args.grade_plan else {}
+    engine_plan=isinstance(look,dict) and look.get("kind")=="rexprompt-issue-grade-plan"
+    if engine_plan:
+        if look.get("issue")!=key:
+            parser.error("Grade plan is for "+str(look.get("issue"))+", not "+key)
+        look={u:page.get("grade",{}) for u,page in look.get("pages",{}).items()}
     if not isinstance(look,dict) or set(look)-set(book["units"]):
         parser.error("Grade plan must use existing unit IDs only")
     swatches=[]
@@ -126,11 +131,16 @@ def main():
             instructions.append("Compare with adjacent pages, setting and scene lighting; record intentional difference or approve a specific restrained grade. Do not normalize to issue median.")
         if unit in look:
             grade=look[unit]
-            if not isinstance(grade,dict) or any(k not in ("brightness","contrast","saturation") for k in grade):
-                parser.error("Invalid grade plan for "+unit)
-            if any(type(v) not in (int,float) or not 0.5<=v<=1.5 for v in grade.values()):
-                parser.error("Grade factors must be in [0.5,1.5]")
-            instructions.append("Grade adjustment is proposed ONLY. Make a comparison proof, confirm scene intent, and keep approved original untouched.")
+            if engine_plan:
+                if not isinstance(grade,dict):
+                    parser.error("Invalid grade plan for "+unit)
+                instructions.append("Grade decision recorded in the issue grade plan. Render a preview and native candidates with tools/grade_issue_masters.py, review before/after, and keep the approved original untouched.")
+            else:
+                if not isinstance(grade,dict) or any(k not in ("brightness","contrast","saturation") for k in grade):
+                    parser.error("Invalid grade plan for "+unit)
+                if any(type(v) not in (int,float) or not 0.5<=v<=1.5 for v in grade.values()):
+                    parser.error("Grade factors must be in [0.5,1.5]")
+                instructions.append("Grade adjustment is proposed ONLY. Make a comparison proof, confirm scene intent, and keep approved original untouched.")
         if not instructions:
             instructions.append("Inspect native pixels, full issue continuity, exact lettering, and print geometry; no automatic correction required.")
         # A present ICC is not proof of the intended press ICC.
