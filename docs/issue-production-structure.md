@@ -7,7 +7,7 @@ The canonical publishing hierarchy is Universe → Series → Issue/Chapter → 
 - `data/shows.json` and the registered source recipes establish the available production units and their order.
 - `production/book-manifests.json` is the **curated complete-book reading order** where one exists.
 - `production/issue-structure.json` is the generated, evidence-labeled registry of cover, cast, editorial, teaser, extra end matter, and interstitial roles. It is not a new source of story or an approval to release.
-- `production/book-export-coverage.json` records approved source image coverage independently of creative quality, mastery, and release state.
+- Coverage of approved source images per issue is shown on the production dashboard and printed by `node tools/audit_portfolio_books.cjs`; it is not stored as a separate file.
 - StarSplitterVisions `main` remains the authority for anything already published.
 
 ## Meaning of the structural fields
@@ -28,7 +28,7 @@ A cast unit is distinct from an ordinary story page. The browser review PDF/ZIP 
 
 The current `refresh-production-dashboard.yml` workflow runs:
 
-1. `node tools/audit_portfolio_books.cjs --write` to regenerate the book manifest, issue structure, book-export coverage, and human report from current registered sources and approved original images.
+1. `node tools/audit_portfolio_books.cjs --write` to regenerate the book manifest and issue structure from current registered sources and approved original images.
 2. `node tools/audit_all_series_production.cjs --out production/portfolio-recipe-inventory.json` and the raster source inspection.
 3. `node tools/approved_bytes_lock.cjs update` and an atomic branch commit of the derived snapshots and the lock.
 

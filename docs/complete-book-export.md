@@ -38,7 +38,7 @@ node tools/audit_portfolio_books.cjs --check
 python tools/test_complete_book_export.py
 \`\`\`
 
-The audited source-backed inventories and per-issue blockers are published in \`production/PORTFOLIO_BOOK_EXPORT_COVERAGE.md\` and \`production/book-export-coverage.json\`. Each audit walks all registered shows and their source arrays, including compressed payloads, distinct cover/editorial shelves and book-specific page ordering. It verifies each approved source against its actual image bytes, declared MIME and optional SHA-256. It does not invent missing covers, cast pages or editorial units.
+Per-issue coverage and blockers are shown on the production dashboard and printed by `node tools/audit_portfolio_books.cjs`. Each audit walks all registered shows and their source arrays, including compressed payloads, distinct cover/editorial shelves and book-specific page ordering. It verifies each approved source against its actual image bytes, declared MIME and optional SHA-256. It does not invent missing covers, cast pages or editorial units.
 
 A selector with no defensible complete-book boundary stays **uncurated**. A curated issue missing images stays **blocked** for full offline export and Visions release staging. Incomplete or unverified browser review packages remain conspicuously labeled and list omitted unit IDs. A machine-complete book is **not** a mastered or approved publication.
 

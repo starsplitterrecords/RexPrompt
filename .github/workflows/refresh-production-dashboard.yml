@@ -7,9 +7,7 @@ on:
       - 'production/drafts/**'
       - 'production/references/**'
       - 'production/book-manifests.json'
-      - 'production/book-export-coverage.json'
       - 'production/issue-structure.json'
-      - 'production/PORTFOLIO_BOOK_EXPORT_COVERAGE.md'
       - 'tools/audit_portfolio_books.cjs'
       - 'issue-publishing.js'
       - 'production/released-links.json'
@@ -26,9 +24,7 @@ on:
       - 'production/drafts/**'
       - 'production/references/**'
       - 'production/book-manifests.json'
-      - 'production/book-export-coverage.json'
       - 'production/issue-structure.json'
-      - 'production/PORTFOLIO_BOOK_EXPORT_COVERAGE.md'
       - 'tools/audit_portfolio_books.cjs'
       - 'issue-publishing.js'
       - 'production/released-links.json'
@@ -69,7 +65,7 @@ jobs:
           TARGET_BRANCH: ${{ github.event_name == 'pull_request' && github.head_ref || github.ref_name }}
         run: |
           set -eu
-          git add tools/fixtures/approved-draft-blob-locks.json production/portfolio-recipe-inventory.json production/portfolio-source-quality.json production/book-manifests.json production/book-export-coverage.json production/PORTFOLIO_BOOK_EXPORT_COVERAGE.md production/issue-structure.json
+          git add tools/fixtures/approved-draft-blob-locks.json production/portfolio-recipe-inventory.json production/portfolio-source-quality.json production/book-manifests.json production/issue-structure.json
           if git diff --cached --quiet; then
             echo 'Production snapshot is already current'
             exit 0
