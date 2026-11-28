@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-11-28T17:21:10Z",
+  "updatedAt": "2026-11-28T17:37:50Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -901,7 +901,7 @@
       "role": "eng",
       "series": null,
       "priority": "P1",
-      "status": "queued",
+      "status": "review",
       "executor": {
         "platform": "claude-code",
         "context": "Claude Code session"
@@ -914,9 +914,11 @@
       ],
       "approvalBoundary": "Nothing removed without publisher approval of the list.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "Proposal: operations/validator-review-2026-11-28.md (RexPrompt 48→8 workflows, Visions 11→4). Awaiting publisher approval before anything is removed."
+      ],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T17:21:10Z",
+      "updatedAt": "2026-11-28T17:37:50Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -941,6 +943,18 @@
           "by": "eng",
           "status": "queued",
           "note": "Correction: validate-img-readback.yml fails on main because two approved drafts are genuinely truncated (OPS-0025). Keep that check; it found a real defect that header-only checks missed."
+        },
+        {
+          "at": "2026-11-28T17:37:50Z",
+          "by": "eng",
+          "status": "in_progress",
+          "note": "Started"
+        },
+        {
+          "at": "2026-11-28T17:37:50Z",
+          "by": "eng",
+          "status": "review",
+          "note": "Submitted for review"
         }
       ]
     },
