@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-11-28T17:37:50Z",
+  "updatedAt": "2026-11-28T17:48:14Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -918,7 +918,7 @@
         "Proposal: operations/validator-review-2026-11-28.md (RexPrompt 48→8 workflows, Visions 11→4). Awaiting publisher approval before anything is removed."
       ],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T17:37:50Z",
+      "updatedAt": "2026-11-28T17:48:14Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -955,6 +955,12 @@
           "by": "eng",
           "status": "review",
           "note": "Submitted for review"
+        },
+        {
+          "at": "2026-11-28T17:48:14Z",
+          "by": "eng",
+          "status": "review",
+          "note": "Publisher approved the review 2026-11-28. RexPrompt removals on branch ops/retire-validators-20261128; Visions removals follow."
         }
       ]
     },
@@ -1063,6 +1069,38 @@
       "checkpoints": [
         {
           "at": "2026-11-28T17:21:10Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0026",
+      "title": "Replace the manual byte-lock with an automatic approved-bytes lock",
+      "role": "eng",
+      "series": null,
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "New approvals are added to the baseline automatically",
+        "The check fails only if an already-approved image changes or disappears",
+        "validate-portfolio-regression.yml replaced; no manual baseline step remains"
+      ],
+      "approvalBoundary": "Never modifies approved images.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-28T17:48:14Z",
+      "updatedAt": "2026-11-28T17:48:14Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T17:48:14Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
