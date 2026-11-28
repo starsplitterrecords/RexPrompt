@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-11-28T15:00:00Z",
+  "updatedAt": "2026-11-28T16:40:02Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -25,7 +25,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-11-28T16:40:02Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -38,13 +38,19 @@
           "by": "eng",
           "status": "blocked",
           "note": "Blocked"
+        },
+        {
+          "at": "2026-11-28T16:40:02Z",
+          "by": "eng",
+          "status": "blocked",
+          "note": "Blocked on publisher: Publisher runs operations/branch-prune/prune.sh (dry run verified: 390 RexPrompt, 29 Visions). Then turn on 'Automatically delete head branches' in both repos."
         }
       ],
       "blockedBy": {
         "on": "publisher",
         "kind": "access",
-        "detail": "The session proxy refuses branch deletion. 419 merged branches are listed in operations/branch-prune/; choose how to run the deletion.",
-        "since": "2026-11-28T15:00:00Z"
+        "detail": "Publisher runs operations/branch-prune/prune.sh (dry run verified: 390 RexPrompt, 29 Visions). Then turn on 'Automatically delete head branches' in both repos.",
+        "since": "2026-11-28T16:40:02Z"
       }
     },
     {
@@ -53,7 +59,7 @@
       "role": "eng",
       "series": null,
       "priority": "P0",
-      "status": "queued",
+      "status": "review",
       "executor": {
         "platform": "claude-code",
         "context": "Claude Code session"
@@ -67,15 +73,29 @@
       ],
       "approvalBoundary": "No creative approval, canon change or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "RexPrompt fix/inventory-refresh-20261128 @93474b1: nested issues expanded; 289/289 approved drafts matched"
+      ],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-11-28T16:40:01Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned from the 2026-11-28 weekly audit and repository review"
+        },
+        {
+          "at": "2026-11-28T16:40:01Z",
+          "by": "eng",
+          "status": "in_progress",
+          "note": "Started"
+        },
+        {
+          "at": "2026-11-28T16:40:01Z",
+          "by": "eng",
+          "status": "review",
+          "note": "Submitted for review"
         }
       ]
     },
@@ -85,7 +105,7 @@
       "role": "eng",
       "series": null,
       "priority": "P0",
-      "status": "queued",
+      "status": "review",
       "executor": {
         "platform": "claude-code",
         "context": "Claude Code session"
@@ -101,15 +121,29 @@
       "dependsOn": [
         "OPS-0002"
       ],
-      "evidence": [],
+      "evidence": [
+        "fix/inventory-refresh-20261128 @93474b1: inventories regenerated, 289/289 binaries inspected, 0 integrity issues; refresh workflow no longer blocked by checks (it failed every run 2026-11-09..11-25)"
+      ],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-11-28T16:40:02Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned from the 2026-11-28 weekly audit and repository review"
+        },
+        {
+          "at": "2026-11-28T16:40:01Z",
+          "by": "eng",
+          "status": "in_progress",
+          "note": "Started"
+        },
+        {
+          "at": "2026-11-28T16:40:02Z",
+          "by": "eng",
+          "status": "review",
+          "note": "Submitted for review"
         }
       ]
     },
@@ -119,7 +153,7 @@
       "role": "prod",
       "series": null,
       "priority": "P1",
-      "status": "queued",
+      "status": "review",
       "executor": {
         "platform": "claude-code",
         "context": "Claude Code session"
@@ -134,15 +168,29 @@
       "dependsOn": [
         "OPS-0003"
       ],
-      "evidence": [],
+      "evidence": [
+        "fix/inventory-refresh-20261128 @93474b1: production/CONTROL_BOARD.md snapshot 2026-11-28"
+      ],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-11-28T16:40:02Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned from the 2026-11-28 weekly audit and repository review"
+        },
+        {
+          "at": "2026-11-28T16:40:02Z",
+          "by": "prod",
+          "status": "in_progress",
+          "note": "Started"
+        },
+        {
+          "at": "2026-11-28T16:40:02Z",
+          "by": "prod",
+          "status": "review",
+          "note": "Submitted for review"
         }
       ]
     },
@@ -290,7 +338,7 @@
       "role": "web",
       "series": "stardust-station",
       "priority": "P2",
-      "status": "queued",
+      "status": "review",
       "executor": {
         "platform": "claude-code",
         "context": "Claude Code session"
@@ -302,15 +350,29 @@
       ],
       "approvalBoundary": "Documentation only.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "StarSplitterVisions fix/stale-defect-note-20261128 @4f26eae"
+      ],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-11-28T16:40:02Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned from the 2026-11-28 weekly audit and repository review"
+        },
+        {
+          "at": "2026-11-28T16:40:02Z",
+          "by": "web",
+          "status": "in_progress",
+          "note": "Started"
+        },
+        {
+          "at": "2026-11-28T16:40:02Z",
+          "by": "web",
+          "status": "review",
+          "note": "Submitted for review"
         }
       ]
     },
@@ -758,13 +820,19 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-11-28T16:40:02Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned from the 2026-11-28 weekly audit and repository review"
+        },
+        {
+          "at": "2026-11-28T16:40:02Z",
+          "by": "eng",
+          "status": "queued",
+          "note": "Start with tools/test_production_dashboard.cjs and tools/test_book_export_manifest.cjs: assertions tied to live production numbers break as production advances."
         }
       ]
     },

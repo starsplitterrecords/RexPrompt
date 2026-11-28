@@ -23,11 +23,11 @@ function resolve(ledger, roles) {
     if (a.status === 'blocked' && a.blockedBy) {
       waitingOn.push({ who: a.blockedBy.on, kind: a.blockedBy.kind, detail: a.blockedBy.detail, since: a.blockedBy.since });
     }
-    if (OPEN.has(a.status)) {
+    if (OPEN.has(a.status) && a.status !== 'review') {
       for (const dep of a.dependsOn || []) {
         const d = byId.get(dep);
         if (d && d.status !== 'done') {
-          waitingOn.push({ who: d.role, kind: 'dependency', detail: `${d.id} ${d.title} (${d.status})`, since: a.updatedAt, via: d.id });
+          waitingOn.push({ who: d.status === 'review' ? 'publisher' : d.role, kind: 'dependency', detail: `${d.id} ${d.title} (${d.status === 'review' ? 'in review: awaiting merge' : d.status})`, since: a.updatedAt, via: d.id });
         }
       }
     }
