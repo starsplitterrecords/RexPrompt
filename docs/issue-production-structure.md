@@ -29,9 +29,8 @@ A cast unit is distinct from an ordinary story page. The browser review PDF/ZIP 
 The current `refresh-production-dashboard.yml` workflow runs:
 
 1. `node tools/audit_portfolio_books.cjs --write` to regenerate the book manifest, issue structure, book-export coverage, and human report from current registered sources and approved original images.
-2. `node tools/test_book_export_manifest.cjs` to verify all curated orders and source-backed special roles.
-3. `node tools/audit_all_series_production.cjs --out production/portfolio-recipe-inventory.json` and the raster source inspection.
-4. Dashboard validation and an atomic branch commit of the derived snapshots.
+2. `node tools/audit_all_series_production.cjs --out production/portfolio-recipe-inventory.json` and the raster source inspection.
+3. `node tools/approved_bytes_lock.cjs update` and an atomic branch commit of the derived snapshots and the lock.
 
 The read-only book audit workflow checks these artifacts after committed changes. Neither successful data validation nor an approved draft count establishes artistic acceptance, print-ready mastering, or a public release.
 
@@ -58,7 +57,7 @@ The two legacy season selectors (`backyard-rockets-s1` and `echoes-forgotten-war
 
 **Every cover belongs to its issue configuration.** All 114 curated issue manifests must be recoverable from the issue's own source load, with the cover at position 1. `covers.json` remains a legitimate internal source file and is retained unmodified; a `COVER` assembler configuration is **not** a legitimate separate menu entry.
 
-The 29 original cover-only registry entries were permanently saved, verbatim, in `production/archives/legacy-cover-selectors-20261108.json` before retirement. These archived selectors are **not active shows** and must not be reinstated to inflate series or configuration counts.
+The 29 original cover-only registry entries were permanently saved, verbatim, in `production/archives/legacy-cover-selectors-20261108.json` (now on the `archive/pre-streamline-2026-11-28` branch) before retirement. These archived selectors are **not active shows** and must not be reinstated to inflate series or configuration counts.
 
 The existing cover files are now loaded directly through the appropriate issue selector's `scenesFiles` array (or an issue-local, explicitly filtered cover overlay for other series). All existing cover IDs, artwork, and source instructions remain unchanged. Legacy `scenesFile` fields on these records can remain for old tooling, but `scenesFiles` is authoritative for actual assembly.
 

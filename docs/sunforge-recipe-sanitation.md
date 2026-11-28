@@ -31,6 +31,6 @@ The page-specific field `promptPanelLetteringMode: "indexed"` invokes the determ
 
 ## Tests and workflow
 
-Run `node tools/test_sunforge_recipe_sanitation.cjs`, followed by the established page-assembly tests. CI validates the 260-page inventory; all 1,073 scripted panel beats; all 1,388 dialogue/caption items; location references; complete panel-dialogue mapping; unchanged `pageLayout`; and preserved production brief. It reports the source-vs-chef recipe length change. Invalid or missing data must fail rather than be silently suppressed.
+CI validates the 260-page inventory; all 1,073 scripted panel beats; all 1,388 dialogue/caption items; location references; complete panel-dialogue mapping; unchanged `pageLayout`; and preserved production brief. It reports the source-vs-chef recipe length change. Invalid or missing data must fail rather than be silently suppressed.
 
 This is a **production recipe cleanup**, not a rewrite of story, character canon, or source documents; nor does it replace actual rendered-page quality review.

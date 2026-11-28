@@ -27,7 +27,7 @@ This is the Vikings-only follow-through to [the Issue 2 sanitation contract](che
 
 ## Validation
 
-Run `node tools/test_vikings_season_recipe_sanitation.cjs`, alongside the existing Issue 2 and production tests. The test rejects show-wide prose defaults and checks each existing page-level delivery setting directly in the normalized authoritative source. Issue 2 has a separate check for the normalized source. The regression loads the **live inline browser assembler**, all **285 registered season interior pages**, issue overlays, and the original source. It verifies exact action prose, every dialogue line, scene setting, character and faction handling, story order, continuity and page layout; validates the special exception; checks source panel counts; and confirms no changes on the previously approved issues.
+The test rejects show-wide prose defaults and checks each existing page-level delivery setting directly in the normalized authoritative source. Issue 2 has a separate check for the normalized source. The regression loads the **live inline browser assembler**, all **285 registered season interior pages**, issue overlays, and the original source. It verifies exact action prose, every dialogue line, scene setting, character and faction handling, story order, continuity and page layout; validates the special exception; checks source panel counts; and confirms no changes on the previously approved issues.
 
 The original chef-delivery size reduction at implementation was **13,280 characters across 285 interior pages**, concentrated in Issue 3's structured panels; the prose issues were already comparatively clean. A smaller prompt is not automatically a better page, and actual generated art still requires visual/lettering review.
 

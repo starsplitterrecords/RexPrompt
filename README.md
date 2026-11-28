@@ -220,7 +220,7 @@ Covers and editorial opens/closes intentionally retain their original reference 
 
 Unlike Stardust, Thunderbreak continues to include faction-specific visual guidance when it establishes or differentiates Verge, Fleet, and Shard imagery. Issue 1's previously selective faction suppression is preserved; repeated shelf prose is additionally omitted on Pages 6, 7, 14, and 18, while six visually important pages retain the original faction block. The later mainline issues already omit faction shelf references in their normal interior source data.
 
-Run `node tools/test_rex_fleet_recipe_scopes.cjs` to validate every interior page and verify that cover/editorial recipes, exact dialogue, the scripted panel plan, and preserved faction beats have not been removed. Full story and continuity data remain in RexPrompt.
+Full story and continuity data remain in RexPrompt.
 
 ## Visible-only character references for Shattering, Division Threshold, and Echoes
 
@@ -228,7 +228,7 @@ Shattering (six issues and covers), Division Threshold (eight issues, covers and
 
 Routine `[FACTIONS]` material is suppressed on **Shattering and Division Threshold interior/issue and editorial recipes** via `omitRoutineFactions`. Cover-specific faction art direction is preserved; pages with a special need for faction notes can explicitly use `promptIncludeFactions: true`. Echoes has no faction entries in its issue source, so only its character scoping changes.
 
-Shattering Issue 1 stores its reviewed visual-cast exclusions directly in the affected canonical page records; unpictured co-leads are omitted from image references without changing dialogue. Use `node tools/test_three_series_visual_scope.cjs` to validate every relevant issue, cover, and editorial unit. These source-level reference handles should also control any separate image attachment workflow; plain prompt filtering cannot itself remove manually attached images.
+Shattering Issue 1 stores its reviewed visual-cast exclusions directly in the affected canonical page records; unpictured co-leads are omitted from image references without changing dialogue. These source-level reference handles should also control any separate image attachment workflow; plain prompt filtering cannot itself remove manually attached images.
 
 ## Page-visible image references: Azure Reach, Low Tide, Sunforge and Vikings
 
@@ -236,7 +236,7 @@ These four series opt into `promptVisibleCastOnly: true` and `omitRoutineFaction
 
 When no approved image handle exists (all current Low Tide characters and several Sunforge minor roles), emit a single **name + authored visual description**, not a fabricated handle or a full development biography. Canonical handles are used unchanged where they do exist. Existing unregistered incidental characters do not acquire invented canonical identities.
 
-Authors can narrow a page's actual visible cast with `promptVisibleCharacters` while retaining off-panel speakers in the script. The separate image attachment workflow must respect these references. Run `node tools/test_four_series_visual_scope.cjs` to validate all issues and covers.
+Authors can narrow a page's actual visible cast with `promptVisibleCharacters` while retaining off-panel speakers in the script. The separate image attachment workflow must respect these references.
 
 ## Stardust visual reference scope
 
@@ -256,27 +256,26 @@ Astra could still speak from off panel or be mentioned; her words and exact spea
 
 This is **not** a computer-vision inference or a declaration that every listed person must appear in every panel. Page authors must review whether a character is genuinely visible anywhere on the page; if they are only mentioned or heard off panel, exclude them from the explicit visual cast. The referenced image asset is still managed independently: the assembled prompt filters **reference handles**, and any separate attachment workflow must select images using that same visible cast.
 
-Run `node tools/test_stardust_visual_refs.cjs` to verify all Stardust issues, unchanged dialogue, exact single-reference scoping, and faction exceptions.
 
 ## Opt-in strict panel-lettering sanitation
 
 Pages with duplicate exact dialogue quoted inside the visual panel description may opt into `promptPanelLetteringMode: "indexed"`. The assembler verifies every embedded speaker and exact line against the canonical `dialogueInline`, replaces only the duplicated quotes with numbered dialogue references, and emits unchanged dialogue with its **panel ownership** restored. Any mismatch fails assembly, and legacy pages remain unchanged. This is not a dialogue rewrite or a new layout schema.
 
-Sunforge's issue-wide suppression/decluttering policy, including its character/setting/summary/direction decisions and Issue 3's corrected approach setting, is documented in [Sunforge recipe sanitation](docs/sunforge-recipe-sanitation.md). Verify with `node tools/test_sunforge_recipe_sanitation.cjs`.
+Sunforge's issue-wide suppression/decluttering policy, including its character/setting/summary/direction decisions and Issue 3's corrected approach setting, is documented in [Sunforge recipe sanitation](docs/sunforge-recipe-sanitation.md).
 
 ## Chef-facing recipe sanitation
 
 Page recipes may opt into `promptPanelMode: "clean"` to output readable, numbered panel actions and only the necessary location changes, without leaking raw JSON indexes or repeated locations to the image generator. This is separate from `promptSuppress` and does not alter the stored story, dialogue, continuity or page layout. Pages can also opt into `promptVisibleCastOnly: true` and select `promptVisibleCharacters` to transmit only the established visual reference handles of scene-driving characters, reusing RexPrompt's shared character-reference contract. It validates every panel-to-dialogue reference and rejects unknown panel fields.
 
-The audited **Vikings 2026 Issue 2** rollout stores chef-facing page fields directly in its canonical page data, with 19 unapproved interior pages opted in and approved pages P02–P04 unchanged. See [docs/chef-recipe-sanitation.md](docs/chef-recipe-sanitation.md) and `node tools/test_vikings_i02_chef_sanitation.cjs`.
+The audited **Vikings 2026 Issue 2** rollout stores chef-facing page fields directly in its canonical page data, with 19 unapproved interior pages opted in and approved pages P02–P04 unchanged. See [docs/chef-recipe-sanitation.md](docs/chef-recipe-sanitation.md).
 
-**Vikings-wide rollout:** [Season 1 chef recipe audit](docs/vikings-season-recipe-sanitization.md) protects Issues 1–2, converts Issue 3's 20 structured pages to clean delivery, and numbers/groups original prose panels across Issues 4–12 without rewriting scripts. Run `node tools/test_vikings_season_recipe_sanitation.cjs`.
+**Vikings-wide rollout:** [Season 1 chef recipe audit](docs/vikings-season-recipe-sanitization.md) protects Issues 1–2, converts Issue 3's 20 structured pages to clean delivery, and numbers/groups original prose panels across Issues 4–12 without rewriting scripts.
 
 ## Authored page composition
 
 Pages may optionally include a validated `pageLayout` field for relative panel prominence, splash-with-insets, asymmetry, quiet pacing, negative space, reading flow, and lettering reserves. RexPrompt deterministically emits a `[PAGE COMPOSITION]` section **before** the scripted panel plan; it never drops or rearranges scripted panels or dialogue. Pages without `pageLayout` assemble exactly as before.
 
-The full contract, five sample architectures using real scripted pages, and editorial-phase handoff are documented in [docs/page-layout-contract.md](docs/page-layout-contract.md). Test with `node tools/test_page_layout.cjs`. Layout-density warnings in the assembly UI are advisory only and never rewrite text.
+The full contract, five sample architectures using real scripted pages, and editorial-phase handoff are documented in [docs/page-layout-contract.md](docs/page-layout-contract.md). Layout-density warnings in the assembly UI are advisory only and never rewrite text.
 
 ## Production visuals
 

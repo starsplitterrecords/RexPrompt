@@ -34,14 +34,13 @@ When production recipes, overlays, approved-image manifests, reference manifests
 ```bash
 node tools/audit_all_series_production.cjs --out production/portfolio-recipe-inventory.json
 node tools/build_portfolio_source_quality.cjs --out production/portfolio-source-quality.json
-node tools/test_production_dashboard.cjs
 ```
 
 The dashboard CI reconstructs and compares the complete snapshots against the real files and will fail on a stale inventory, including newly added editorial pages or new book manifests. The files are data caches, **not** a replacement for the assembler. Keep separate series IDs for separate creative editions such as `rex-fleet` and `rex-fleet-full-performance`; do not merge production drafts or publication status across them. Do not edit snapshot counts manually. If another chat changes `production/book-manifests.json` concurrently, rebase and regenerate the snapshots before merging.
 
 ### Verification
 
-1. Run `node tools/test_production_dashboard.cjs` and the all-series audit in GitHub Actions.
+1.
 2. Verify current registered configuration and distinct canonical series counts, real compiled recipe counts, source raster inspection, zero-draft series, book-only issues, and correct scope of published editions.
 3. Confirm Rex Fleet Issue 3 retains all 35 required book slots, including the five not yet indexed as approved drafts; no absent art is described as definitively lost.
 4. Review the main dashboard in a browser and open several exact recipe IDs; verify labels, links, reading order and the user-visible state separation.

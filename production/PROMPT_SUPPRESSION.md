@@ -33,4 +33,4 @@ Echoes `pageLayout` overlays and `page_recipe_scope` overlays are deliberately s
 
 ## Validation
 
-Run `node tools/test_prompt_assembly.cjs`, `node tools/test_editorial_page_scopes.cjs`, `node tools/test_recipe_sanitation_rollout.cjs`, `node tools/test_echoes_page_layout.cjs`, and `python tools/validate_echoes.py`. These tests assert identical scripted panel plans, dialogue, and downstream continuity in actual assembled recipes before/after scoping. Mechanical recipe validation does not mean regenerated artwork has passed visual-quality review.
+Run `node tools/test_prompt_assembly.cjs`. These tests assert identical scripted panel plans, dialogue, and downstream continuity in actual assembled recipes before/after scoping. Mechanical recipe validation does not mean regenerated artwork has passed visual-quality review.

@@ -1,6 +1,6 @@
-name: Approved-bytes lock
-# Fails only if an already-approved production image changed, moved or
-# disappeared. New approvals are locked automatically by the
+name: Approved images
+# Fails if an already-approved production image changed, moved or disappeared,
+# or if any approved image does not fully decode (truncated or corrupt). New approvals are locked automatically by the
 # "Refresh production dashboard inventories" workflow (OPS-0026).
 on:
   push:
@@ -9,12 +9,14 @@ on:
       - 'production/drafts/**'
       - 'tools/fixtures/approved-draft-blob-locks.json'
       - 'tools/approved_bytes_lock.cjs'
+      - 'tools/check_approved_images.py'
       - '.github/workflows/approved-bytes-lock.yml'
   pull_request:
     paths:
       - 'production/drafts/**'
       - 'tools/fixtures/approved-draft-blob-locks.json'
       - 'tools/approved_bytes_lock.cjs'
+      - 'tools/check_approved_images.py'
       - '.github/workflows/approved-bytes-lock.yml'
   workflow_dispatch:
 permissions:
@@ -28,3 +30,8 @@ jobs:
         with:
           node-version: '22'
       - run: node tools/approved_bytes_lock.cjs check
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install "Pillow>=10.4,<14"
+      - run: python tools/check_approved_images.py

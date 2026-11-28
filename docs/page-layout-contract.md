@@ -60,19 +60,15 @@ Any unknown or structurally invalid fields cause **assembly to fail loudly**, no
 - A quiet scene may use equal-size or understated panels; never demand a dominant splash simply to increase visual variety.
 - The contract does not decide artistic layouts automatically. That requires the following **editorial phase B**: issue-by-issue review of character and dramatic beats, adjacent pages, and visual canon. No blanket rollout of one design to every page.
 
-## Testing and examples
-
-Five prototype data records are at `tools/fixtures/page_layout_cases.json`. They reference real scripted Vikings, Stardust Station, and Rex Fleet pages without editing the production page files.
+## Testing
 
 Run:
 
 ```sh
-node tools/test_page_layout.cjs
 node tools/test_prompt_assembly.cjs
-node tools/test_editorial_page_scopes.cjs
 ```
 
-The tests extract and execute the **actual browser assembler**, check five distinct composition forms, verify all original dialogue, panels, and downstream recipe sections stay byte-identical, and reject broken panel references, illegal insets, unknown fields, unsupported suppressions, and unexpected defaults.
+It extracts and executes the **actual browser assembler** and checks that assembled prompts keep every scripted dialogue line and panel instruction. The page-specific layout and scope tests from the original rollout were retired on 2026-11-28; they remain on the `archive/pre-streamline-2026-11-28` branch.
 
 ## Editorial handoff to phase B
 
