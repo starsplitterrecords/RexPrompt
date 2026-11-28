@@ -15,6 +15,8 @@ The publisher supplied eight operating documents, now stored verbatim in `docs/s
 
 ## Conflicts that need a decision
 
+Decided 2026-11-28: item 1 is **Option B**; items 2 and 3 are **yes**. The adapted versions are in `docs/skills/`. Item 4 is open.
+
 1. **Who writes.** `rexprompt-development.md` gives the assistant writing authority: Ingest fills gaps ("the less complete the source is as drama, the more writing authority you may use"), Extend writes the continuation, and Enhance edits the unreleased sequence. Today's direction is that creative development belongs to the publisher and WR compiles only.
    - **Option A:** Claude compiles only; dramatic writing stays with the publisher.
    - **Option B:** Claude may draft or propose (gap-filling, continuations, Enhance notes) for publisher approval, and compiles only what is approved.
