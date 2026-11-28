@@ -27,5 +27,41 @@
     "finalStorage": "production/drafts/<series>/<issue>/<recipe>.<ext>",
     "externalStagingRequired": false,
     "frontierRule": "Production frontier is derived from released canon plus approved production drafts; it is never stored as a chat cursor."
+  },
+  "masterPolicy": {
+    "decidedBy": "publisher",
+    "decidedAt": "2026-11-28",
+    "principle": "A good approved draft may be any size. An approved master must meet the master standard exactly.",
+    "standard": "docs/standards/source/comic-page-master-standard.md",
+    "appliesTo": "Ordinary interior pages. Covers, editorial and other special units, and strips follow their own standards, which are not yet defined; until then they remain approved drafts.",
+    "states": {
+      "approved-draft": "Publisher-approved artwork recorded in production/drafts/manifest.json, at any size. Every approved unit starts here.",
+      "master-candidate": "An approved interior draft that already measures exactly 2400 x 3840, 5:8, PNG, with an embedded colour profile. Derived automatically from production/portfolio-source-quality.json by production-master-core.js; never hand-labelled.",
+      "needs-color-profile": "Master size but no embedded colour profile. Its source colour space must be documented before it can become a candidate; assigning sRGB without evidence is not allowed.",
+      "approved-master": "A master file recorded in production/masters/manifest.json after it passes the mastering quality gates (docs/standards/source/comic-issue-production-mastering.md) and the publisher approves it."
+    },
+    "masterRecord": {
+      "key": "Same key as the approved draft in production/drafts/manifest.json.",
+      "fields": [
+        "image",
+        "sha256",
+        "width",
+        "height",
+        "colorProfile",
+        "technique",
+        "sourceDraft",
+        "qualityGates",
+        "approvedBy",
+        "approvedAt",
+        "evidence"
+      ],
+      "technique": [
+        "native",
+        "normalized",
+        "enhanced-derivative"
+      ],
+      "techniqueRules": "native: the approved draft itself already meets the standard. normalized: cropped or extended to 5:8 without resampling. enhanced-derivative: enlarged or super-resolved; never labelled native."
+    },
+    "preservation": "A normalized or enhanced master is a new file under production/masters/. The approved draft is never overwritten."
   }
 }

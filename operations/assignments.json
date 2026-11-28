@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-11-28T20:00:02Z",
+  "updatedAt": "2026-11-28T20:06:08Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -1140,7 +1140,7 @@
       "role": "cos",
       "series": null,
       "priority": "P2",
-      "status": "blocked",
+      "status": "review",
       "executor": {
         "platform": "claude-code",
         "context": "Claude Code session"
@@ -1153,9 +1153,11 @@
       ],
       "approvalBoundary": "No change to the publisher's source documents; adaptations only after decisions.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "Adapted skills merged (#405); masterPolicy, production/masters/manifest.json, production-master-core.js, tools/master_status.cjs and dashboard counts on branch production/draft-vs-master-20261128"
+      ],
       "createdAt": "2026-11-28T19:56:03Z",
-      "updatedAt": "2026-11-28T20:00:02Z",
+      "updatedAt": "2026-11-28T20:06:08Z",
       "checkpoints": [
         {
           "at": "2026-11-28T19:56:03Z",
@@ -1186,14 +1188,80 @@
           "by": "cos",
           "status": "blocked",
           "note": "Blocked on publisher: Decision 4: does the 2400x3840 master approval gate apply to new approvals (A) or is it deferred with print (B)?"
+        },
+        {
+          "at": "2026-11-28T20:06:08Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Decision 4: a good approved draft may be any size; an approved master must be exactly 2400x3840 5:8 sRGB PNG. Implemented as masterPolicy states."
+        },
+        {
+          "at": "2026-11-28T20:06:08Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Submitted for review"
         }
+      ]
+    },
+    {
+      "id": "OPS-0028",
+      "title": "Define size standards for covers, editorial pages and strips",
+      "role": "publisher",
+      "series": null,
+      "priority": "P3",
+      "status": "queued",
+      "executor": {
+        "platform": "human",
+        "context": "Publisher"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Geometry and format set for covers, editorial/special units and Forces of Darkness strips"
       ],
-      "blockedBy": {
-        "on": "publisher",
-        "kind": "publisher-decision",
-        "detail": "Decision 4: does the 2400x3840 master approval gate apply to new approvals (A) or is it deferred with print (B)?",
-        "since": "2026-11-28T20:00:02Z"
-      }
+      "approvalBoundary": "Until defined, these units stay approved drafts.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-28T20:06:08Z",
+      "updatedAt": "2026-11-28T20:06:08Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T20:06:08Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0029",
+      "title": "Document the colour space of 24 master-size pages with no profile",
+      "role": "img",
+      "series": null,
+      "priority": "P3",
+      "status": "queued",
+      "executor": {
+        "platform": "image-system",
+        "context": "Image production system"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Source colour space documented for the 24 untagged 2400x3840 interior pages (20 Sunforge I1, 4 Vikings I1) so they can become master candidates"
+      ],
+      "approvalBoundary": "Do not assign sRGB without evidence.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-28T20:06:08Z",
+      "updatedAt": "2026-11-28T20:06:08Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T20:06:08Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
     }
   ]
 }
