@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Visions Agent Operations</title>
+<style>
+:root{color-scheme:light dark;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--ok:#25835b;--warn:#b9781e;--bad:#bb2432;--info:#3b6fd1}
+*{box-sizing:border-box}
+body{max-width:1500px;padding:22px 16px;margin:0 auto;line-height:1.48;background:Canvas;color:CanvasText}
+header{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font-size:1.75rem;margin:0}h2{font-size:1.12rem;margin:30px 0 6px}h3{font-size:.95rem;margin:0 0 6px}
+p{max-width:900px;margin:6px 0}a{color:LinkText}
+.muted,small{color:GrayText;font-size:.8rem}
+nav a{margin-left:14px;font-size:.88rem}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:20px 0 4px}
+.metric{border:1px solid GrayText;border-radius:9px;padding:12px}.metric strong{display:block;font-size:1.7rem;font-variant-numeric:tabular-nums}
+.metric.bad{border-color:var(--bad)}.metric.warn{border-color:var(--warn)}
+.chip{display:inline-block;border:1px solid GrayText;border-radius:5px;padding:1px 6px;font-size:.72rem;white-space:nowrap;margin:1px 2px 1px 0}
+.s-blocked{border-color:var(--bad);color:var(--bad)}.s-in_progress{border-color:var(--info);color:var(--info)}
+.s-review{border-color:var(--warn);color:var(--warn)}.s-done{border-color:var(--ok);color:var(--ok)}
+.p-P0{border-color:var(--bad)}.p-P1{border-color:var(--warn)}
+.decisions{display:grid;gap:10px}
+.decision{border:1px solid var(--bad);border-left-width:5px;border-radius:8px;padding:10px 12px}
+.decision p{margin:4px 0}
+.board{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
+.lane{border:1px solid GrayText;border-radius:9px;padding:12px}
+.lane h3 span{font-weight:400;color:GrayText}
+.item{border-top:1px solid color-mix(in srgb,GrayText 45%,Canvas);padding:8px 0;font-size:.86rem}
+.item:first-of-type{border-top:0}
+.chain{font-size:.78rem;color:GrayText}
+.org{display:grid;gap:10px}
+.org-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.role{border:1px solid GrayText;border-radius:8px;padding:10px;background:Canvas;color:CanvasText;text-align:left;font:inherit;cursor:pointer}
+.role:hover,.role[aria-pressed=true]{outline:2px solid LinkText}
+.role.human,.role.external{border-style:dashed}
+.role b{display:block}.role .counts{margin-top:4px}
+.indent{margin-left:24px;border-left:2px solid color-mix(in srgb,GrayText 45%,Canvas);padding-left:12px}
+.filters{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:10px 0}
+label{font-size:.84rem}
+select,input{display:block;background:Canvas;color:CanvasText;border:1px solid GrayText;border-radius:5px;padding:8px;min-width:150px;font:inherit}
+input[type=search]{min-width:240px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.84rem;min-width:860px}
+th,td{padding:8px;border-bottom:1px solid color-mix(in srgb,GrayText 45%,Canvas);text-align:left;vertical-align:top}
+th{white-space:nowrap}
+td.id{font-family:ui-monospace,monospace;white-space:nowrap}
+details summary{cursor:pointer;color:LinkText}
+details ul{margin:4px 0;padding-left:18px}
+.foot{margin:30px 0 20px}
+.error{color:var(--bad)}
+@media (max-width:600px){.indent{margin-left:8px;padding-left:8px}nav a{margin:0 12px 0 0}}
+</style></head>
+<body>
+<header>
+  <div><h1>Visions agent operations</h1><small id="stamp">Loading the operations ledger…</small></div>
+  <nav><a href="production-dashboard.html">Production dashboard</a><a href="index.html">RexPrompt assembler</a></nav>
+</header>
+
+<section id="metrics" class="metrics" aria-label="Ledger totals"></section>
+
+<h2>Needs your decision</h2>
+<p class="muted">Assignments whose chain of blocks ends with the publisher. Downstream work is listed with each decision.</p>
+<div id="decisions" class="decisions"></div>
+
+<h2>Who is blocked on whom</h2>
+<p class="muted">Grouped by the role that has to act next. A block inherited from an unfinished dependency shows its chain.</p>
+<div id="board" class="board"></div>
+
+<h2>Organization</h2>
+<p class="muted">Select a role to filter the ledger. Counts are in progress · blocked · queued · in review.</p>
+<div id="org" class="org"></div>
+
+<h2>Assignment ledger</h2>
+<div class="filters">
+  <label>Role<select id="fRole"></select></label>
+  <label>Status<select id="fStatus"></select></label>
+  <label>Series<select id="fSeries"></select></label>
+  <label>Search<input id="fQuery" type="search" placeholder="OPS-0007, teaser, Rex Fleet…"></label>
+</div>
+<p id="count" class="muted"></p>
+<div class="scroll"><table>
+  <thead><tr><th>ID</th><th>Assignment</th><th>Role</th><th>Status</th><th>Priority</th><th>Executor</th><th>Waiting on</th><th>Details</th></tr></thead>
+  <tbody id="rows"></tbody>
+</table></div>
+
+<p class="foot muted">Source: <code>operations/assignments.json</code> and <code>operations/roles.json</code>, maintained with <code>tools/ops_ledger.cjs</code>. This dashboard records coordination only. It never grants creative approval, mastering or publication.</p>
+<script src="operations-core.js"></script><script src="operations-dashboard.js"></script>
+</body></html>
