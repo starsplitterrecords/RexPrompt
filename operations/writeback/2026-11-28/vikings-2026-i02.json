@@ -1,0 +1,941 @@
+{
+  "book": "vikings-2026::vikings-2026-s1-e02",
+  "date": "2026-11-28",
+  "role": "wr",
+  "mode": "proposal (publisher Option B; nothing compiled)",
+  "sourceRevision": "origin/main 4b087b0",
+  "recipeData": "data/shows/vikings-2026-s1/pages_i02.json",
+  "assembly": "laneB-work/assemble.cjs re-run at 4b087b0; all 23 assembled recipes byte-identical to the laneB set (QA revision 231283a).",
+  "images": "production/drafts/vikings-2026/vikings-2026-s1-e02/vik_s1e02_pNN.png (all approved-production-draft)",
+  "counts": {
+    "ASK": 4,
+    "ADOPT": 2,
+    "FIX-ART": 41
+  },
+  "unitsWithNoDifferences": [
+    "VIK_S1E02_P01",
+    "VIK_S1E02_P02",
+    "VIK_S1E02_P03"
+  ],
+  "notCounted": [
+    "P22 panel 5 DISPLAY: words and period exact; the space before the dash is lost at the line break (typesetting only).",
+    "Incidental prop text consistent with recipes: '5B' door plates (P03-P05, P10), P12 form labels 'APPLICANT (THUMBPRINT)' / 'WITNESS', P13 'LEASE' folder.",
+    "P23 captions: exact and arranged bottom-to-top as the recipe specifies."
+  ],
+  "items": [
+    {
+      "unit": "VIK_S1E02_P04",
+      "panel": 3,
+      "kind": "text+speaker",
+      "recipe": {
+        "fid": "VIK_S1E02_P04_L02",
+        "speaker": "First Male Kin",
+        "text": "Door needs the width."
+      },
+      "lettered": {
+        "speaker": "Bjorn",
+        "text": "Let's block the door. We need something wide enough."
+      },
+      "classification": "ASK",
+      "reason": "Makes the barricade instinct explicit (one reading of the recipe line) and moves it to Bjorn, but drops the clipped household register and the First Male Kin's only line; publisher must choose.",
+      "artFix": "If not adopted: re-letter to recipe text and restore the First Male Kin moving the table (he is absent from the page).",
+      "askRef": "Q1",
+      "n": 1
+    },
+    {
+      "unit": "VIK_S1E02_P04",
+      "panel": 3,
+      "kind": "text",
+      "recipe": {
+        "fid": "VIK_S1E02_P04_L03",
+        "speaker": "Gunnar",
+        "text": "More than that. It opens inward."
+      },
+      "lettered": {
+        "speaker": "Gunnar",
+        "text": "Yes and it is ideal that it opens inward."
+      },
+      "classification": "ASK",
+      "reason": "Only works if Q1 is adopted (agrees with a barricade proposal); as lettered it lacks a comma after 'Yes'.",
+      "artFix": "If not adopted: re-letter to recipe text.",
+      "askRef": "Q1",
+      "n": 2
+    },
+    {
+      "unit": "VIK_S1E02_P04",
+      "panel": 3,
+      "kind": "text",
+      "recipe": {
+        "fid": "VIK_S1E02_P04_L05",
+        "speaker": "Astrid",
+        "text": "Water works."
+      },
+      "lettered": {
+        "speaker": "Astrid",
+        "text": "Water!"
+      },
+      "classification": "ASK",
+      "reason": "Wonder-reading previews P05, but breaks the terse parallel inventory with 'Window opens.'; low stakes.",
+      "artFix": "If not adopted: re-letter to 'Water works.'",
+      "askRef": "Q2",
+      "n": 3
+    },
+    {
+      "unit": "VIK_S1E02_P04",
+      "panel": 3,
+      "kind": "order",
+      "recipe": {
+        "fid": "VIK_S1E02_P04_L05 / VIK_S1E02_P04_L06",
+        "speaker": "Astrid then Second Male Kin",
+        "text": "Water works. / Window opens."
+      },
+      "lettered": {
+        "speaker": "Second Male Kin then Astrid",
+        "text": "Window opens. / Water!"
+      },
+      "classification": "ADOPT",
+      "reason": "Two independent observations; the art reads left to right following figure placement (Kin at window left of Astrid at sink). No meaning change.",
+      "recipeEdit": {
+        "file": "data/shows/vikings-2026-s1/pages_i02.json",
+        "recordId": "VIK_S1E02_P04",
+        "field": "dialogueInline",
+        "change": "Swap array entries fid VIK_S1E02_P04_L05 (Astrid) and VIK_S1E02_P04_L06 (KinMan2) so KinMan2 precedes Astrid. Keep fids unchanged. panelPlan[panel 3].dialogueIndices stays [1,2,3,4,5] (positional)."
+      },
+      "n": 4
+    },
+    {
+      "unit": "VIK_S1E02_P04",
+      "panel": 4,
+      "kind": "text",
+      "recipe": {
+        "fid": "VIK_S1E02_P04_L07",
+        "speaker": "Gunnar",
+        "text": "The rear window opens onto the iron stair."
+      },
+      "lettered": {
+        "speaker": "Gunnar",
+        "text": "In fact it opens onto the iron platform."
+      },
+      "classification": "FIX-ART",
+      "reason": "'Platform' drops the stair that P09 ('second road'), P20 ('The iron goes higher') and P23 ('The iron stairs continue upward') pay off; 'In fact it' has no clear antecedent.",
+      "artFix": "Re-letter to recipe text.",
+      "n": 5
+    },
+    {
+      "unit": "VIK_S1E02_P04",
+      "panel": 4,
+      "kind": "text",
+      "recipe": {
+        "fid": "VIK_S1E02_P04_L08",
+        "speaker": "Carrie",
+        "text": "Emergency use only."
+      },
+      "lettered": {
+        "speaker": "Carrie",
+        "text": "No, uh... it's for emergencies only."
+      },
+      "classification": "ASK",
+      "reason": "'No' answers no proposal on the page and the hesitation softens Carrie's dry, clipped voice; could be a deliberate flustered beat.",
+      "artFix": "If not adopted: re-letter to 'Emergency use only.'",
+      "askRef": "Q3",
+      "n": 6
+    },
+    {
+      "unit": "VIK_S1E02_P05",
+      "panel": 3,
+      "kind": "speaker",
+      "recipe": {
+        "fid": "VIK_S1E02_P05_L02",
+        "speaker": "Gunnar",
+        "text": "And leaves through that hole."
+      },
+      "lettered": {
+        "speaker": "Bjorn-model figure (short hair, short beard)",
+        "text": "And leaves through that hole."
+      },
+      "classification": "FIX-ART",
+      "reason": "Text exact; Bjorn and Gunnar figures are swapped in panels 3-5.",
+      "artFix": "Redraw figure as Gunnar (no lettering change).",
+      "n": 7
+    },
+    {
+      "unit": "VIK_S1E02_P05",
+      "panel": 4,
+      "kind": "speaker",
+      "recipe": {
+        "fid": "VIK_S1E02_P05_L04",
+        "speaker": "Bjorn",
+        "text": "Where is the well?"
+      },
+      "lettered": {
+        "speaker": "Gunnar figure (eye paint, ginger hair)",
+        "text": "Where is the well?"
+      },
+      "classification": "FIX-ART",
+      "reason": "Text exact; panel 4 two-shot draws Gunnar instead of Bjorn.",
+      "artFix": "Redraw figure as Bjorn.",
+      "n": 8
+    },
+    {
+      "unit": "VIK_S1E02_P05",
+      "panel": 4,
+      "kind": "speaker",
+      "recipe": {
+        "fid": "VIK_S1E02_P05_L06",
+        "speaker": "Bjorn",
+        "text": "Then why does water climb five floors when Astrid turns that metal?"
+      },
+      "lettered": {
+        "speaker": "Carrie (tail points to Carrie)",
+        "text": "Then why does water climb five floors when Astrid turns that metal?"
+      },
+      "classification": "FIX-ART",
+      "reason": "Text exact; tail points right to Carrie, so she appears to ask the question she then answers. Not in the QA list.",
+      "artFix": "Re-tail to the Bjorn figure (after redraw).",
+      "n": 9
+    },
+    {
+      "unit": "VIK_S1E02_P05",
+      "panel": 5,
+      "kind": "speaker",
+      "recipe": {
+        "fid": "VIK_S1E02_P05_L11",
+        "speaker": "Gunnar",
+        "text": "The metal under here is warm."
+      },
+      "lettered": {
+        "speaker": "Bjorn-model figure crouched under the sink",
+        "text": "The metal under here is warm."
+      },
+      "classification": "FIX-ART",
+      "reason": "Text exact; crouched figure is Bjorn's model.",
+      "artFix": "Redraw figure as Gunnar.",
+      "n": 10
+    },
+    {
+      "unit": "VIK_S1E02_P06",
+      "panel": 5,
+      "kind": "speaker",
+      "recipe": {
+        "fid": "VIK_S1E02_P06_L13",
+        "speaker": "Carrie",
+        "text": "Astrid, I am not taking six people into one corner store."
+      },
+      "lettered": {
+        "speaker": "Bjorn (tail)",
+        "text": "Astrid, I am not taking six people into one corner store."
+      },
+      "classification": "FIX-ART",
+      "reason": "Text exact; tail lands on Bjorn's head.",
+      "artFix": "Re-tail to Carrie.",
+      "n": 11
+    },
+    {
+      "unit": "VIK_S1E02_P07",
+      "panel": 4,
+      "kind": "order",
+      "recipe": {
+        "fid": "VIK_S1E02_P07_L05 / VIK_S1E02_P07_L08",
+        "speaker": "Carrie then Bjorn",
+        "text": "I'll pay. / You touched two black things. Where is the money?"
+      },
+      "lettered": {
+        "speaker": "Bjorn then Carrie",
+        "text": "You touched two black things. Where is the money? / I'll pay."
+      },
+      "classification": "FIX-ART",
+      "reason": "Bjorn's question reacts to Carrie paying by card; read first it has nothing to react to.",
+      "artFix": "Re-letter: place 'I'll pay.' first.",
+      "n": 12
+    },
+    {
+      "unit": "VIK_S1E02_P07",
+      "panel": 5,
+      "kind": "speaker",
+      "recipe": {
+        "fid": "VIK_S1E02_P07_L12",
+        "speaker": "Bjorn",
+        "text": "How much?"
+      },
+      "lettered": {
+        "speaker": "ambiguous (tail between Bjorn and Gunnar)",
+        "text": "How much?"
+      },
+      "classification": "FIX-ART",
+      "reason": "Text exact; minor, tail does not commit to Bjorn.",
+      "artFix": "Re-tail to Bjorn.",
+      "n": 13
+    },
+    {
+      "unit": "VIK_S1E02_P07",
+      "panel": 5,
+      "kind": "speaker",
+      "recipe": {
+        "fid": "VIK_S1E02_P07_L14",
+        "speaker": "Bjorn",
+        "text": "Then I owe you that."
+      },
+      "lettered": {
+        "speaker": "Carrie (tail)",
+        "text": "Then I owe you that."
+      },
+      "classification": "FIX-ART",
+      "reason": "Text exact; Bjorn's debt line reads as Carrie's.",
+      "artFix": "Re-tail to Bjorn.",
+      "n": 14
+    },
+    {
+      "unit": "VIK_S1E02_P08",
+      "panel": 1,
+      "kind": "order",
+      "recipe": {
+        "fid": "VIK_S1E02_P08_L02 / VIK_S1E02_P08_L03",
+        "speaker": "Second Male Kin then Carrie",
+        "text": "For dinner. / We brought dinner."
+      },
+      "lettered": {
+        "speaker": "possibly Carrie then Second Male Kin",
+        "text": "We brought dinner. / For dinner."
+      },
+      "classification": "FIX-ART",
+      "reason": "Minor: Carrie's second balloon is stacked under her first, left of 'For dinner.', so some readers take it first and the joke inverts.",
+      "artFix": "Re-letter: move 'We brought dinner.' clearly after 'For dinner.'",
+      "n": 15
+    },
+    {
+      "unit": "VIK_S1E02_P08",
+      "panel": 4,
+      "kind": "speaker",
+      "recipe": {
+        "fid": "VIK_S1E02_P08_L11",
+        "speaker": "Carrie",
+        "text": "Nobody touch the pigeon for one minute."
+      },
+      "lettered": {
+        "speaker": "Bjorn (tail)",
+        "text": "Nobody touch the pigeon for one minute."
+      },
+      "classification": "FIX-ART",
+      "reason": "Text exact; tail to Bjorn.",
+      "artFix": "Re-tail to Carrie.",
+      "n": 16
+    },
+    {
+      "unit": "VIK_S1E02_P09",
+      "panel": 3,
+      "kind": "speaker",
+      "recipe": {
+        "fid": "VIK_S1E02_P09_L04",
+        "speaker": "Bjorn",
+        "text": "Then it is a second road from the room."
+      },
+      "lettered": {
+        "speaker": "Gunnar figure (tail)",
+        "text": "Then it is a second road from the room."
+      },
+      "classification": "FIX-ART",
+      "reason": "Text exact; swapped with the next line. Recipe panel 3 is 'Medium on Bjorn ... second road'.",
+      "artFix": "Re-tail to Bjorn.",
+      "n": 17
+    },
+    {
+      "unit": "VIK_S1E02_P09",
+      "panel": 3,
+      "kind": "speaker",
+      "recipe": {
+        "fid": "VIK_S1E02_P09_L05",
+        "speaker": "Gunnar",
+        "text": "A narrow one."
+      },
+      "lettered": {
+        "speaker": "Bjorn (tail)",
+        "text": "A narrow one."
+      },
+      "classification": "FIX-ART",
+      "reason": "Text exact; swapped with previous line.",
+      "artFix": "Re-tail to Gunnar.",
+      "n": 18
+    },
+    {
+      "unit": "VIK_S1E02_P09",
+      "panel": 4,
+      "kind": "speaker",
+      "recipe": {
+        "fid": "VIK_S1E02_P09_L10",
+        "speaker": "Bjorn",
+        "text": "Those are two judgments."
+      },
+      "lettered": {
+        "speaker": "Gunnar figure (Bjorn absent from panel)",
+        "text": "Those are two judgments."
+      },
+      "classification": "FIX-ART",
+      "reason": "Text exact; given to Gunnar.",
+      "artFix": "Re-tail off-panel or add Bjorn.",
+      "n": 19
+    },
+    {
+      "unit": "VIK_S1E02_P09",
+      "panel": 4,
+      "kind": "speaker",
+      "recipe": {
+        "fid": "VIK_S1E02_P09_L11",
+        "speaker": "Carrie",
+        "text": "I am making both."
+      },
+      "lettered": {
+        "speaker": "Second Male Kin (tail)",
+        "text": "I am making both."
+      },
+      "classification": "FIX-ART",
+      "reason": "Text exact; Carrie's ruling reads as the Kin's.",
+      "artFix": "Re-tail to Carrie.",
+      "n": 20
+    },
+    {
+      "unit": "VIK_S1E02_P09",
+      "panel": 5,
+      "kind": "speaker",
+      "recipe": {
+        "fid": "VIK_S1E02_P09_L12",
+        "speaker": "Second Male Kin",
+        "text": "The bird is still food."
+      },
+      "lettered": {
+        "speaker": "Carrie (tail)",
+        "text": "The bird is still food."
+      },
+      "classification": "FIX-ART",
+      "reason": "Text exact; tail to Carrie.",
+      "artFix": "Re-tail to Second Male Kin.",
+      "n": 21
+    },
+    {
+      "unit": "VIK_S1E02_P09",
+      "panel": 5,
+      "kind": "missing",
+      "recipe": {
+        "fid": "VIK_S1E02_P09_L13",
+        "speaker": "Carrie",
+        "text": "The bird is leaving."
+      },
+      "lettered": {
+        "speaker": "(none)",
+        "text": "(not lettered)"
+      },
+      "classification": "FIX-ART",
+      "reason": "Carrie's ruling is the scene's button and motivates the release referenced in P10 ('The bird was released.') and P15 ('Bird released unharmed.'). A dropped line, not a rewrite.",
+      "artFix": "Letter the missing balloon for Carrie in panel 5.",
+      "n": 22
+    },
+    {
+      "unit": "VIK_S1E02_P10",
+      "panel": 4,
+      "kind": "order",
+      "recipe": {
+        "fid": "VIK_S1E02_P10_L08 / VIK_S1E02_P10_L09",
+        "speaker": "Upstairs Neighbor then Astrid",
+        "text": "What is it? / Spicy."
+      },
+      "lettered": {
+        "speaker": "Astrid then Upstairs Neighbor",
+        "text": "Spicy. / What is it?"
+      },
+      "classification": "FIX-ART",
+      "reason": "Answer reads before the question.",
+      "artFix": "Re-letter: 'What is it?' first.",
+      "n": 23
+    },
+    {
+      "unit": "VIK_S1E02_P10",
+      "panel": 4,
+      "kind": "speaker",
+      "recipe": {
+        "fid": "VIK_S1E02_P10_L11",
+        "speaker": "Bjorn",
+        "text": "The bird was released."
+      },
+      "lettered": {
+        "speaker": "Gunnar figure (not in this page's cast)",
+        "text": "The bird was released."
+      },
+      "classification": "FIX-ART",
+      "reason": "Text exact; Bjorn is not drawn in panel 4 and Gunnar is not in the P10 cast.",
+      "artFix": "Redraw figure as Bjorn (or off-panel tail to Bjorn).",
+      "n": 24
+    },
+    {
+      "unit": "VIK_S1E02_P11",
+      "panel": 4,
+      "kind": "order",
+      "recipe": {
+        "fid": "VIK_S1E02_P11_L05 / VIK_S1E02_P11_L06",
+        "speaker": "Carrie then Bjorn",
+        "text": "Don't hit the ceiling. It senses smoke and warns us. / We can see the smoke."
+      },
+      "lettered": {
+        "speaker": "Bjorn then Carrie",
+        "text": "We can see the smoke. / Don't hit the ceiling..."
+      },
+      "classification": "FIX-ART",
+      "reason": "Bjorn's retort reads before the line it answers.",
+      "artFix": "Re-letter: Carrie's line first.",
+      "n": 25
+    },
+    {
+      "unit": "VIK_S1E02_P11",
+      "panel": 5,
+      "kind": "speaker",
+      "recipe": {
+        "fid": "VIK_S1E02_P11_L10",
+        "speaker": "Bjorn",
+        "text": "So it senses smoke but doesn't know what smoke is?"
+      },
+      "lettered": {
+        "speaker": "Bjorn/Gunnar hybrid figure (second clean Bjorn at right)",
+        "text": "So it senses smoke but doesn't know what smoke is?"
+      },
+      "classification": "FIX-ART",
+      "reason": "Text exact; speaker is an unidentifiable hybrid and Bjorn appears twice.",
+      "artFix": "Redraw (drift run).",
+      "n": 26
+    },
+    {
+      "unit": "VIK_S1E02_P12",
+      "panel": 1,
+      "kind": "speaker",
+      "recipe": {
+        "fid": "VIK_S1E02_P12_L03",
+        "speaker": "Carrie",
+        "text": "Different agreement. Same thumb."
+      },
+      "lettered": {
+        "speaker": "Bjorn (tail)",
+        "text": "Different agreement. Same thumb."
+      },
+      "classification": "FIX-ART",
+      "reason": "Text exact; tail to Bjorn.",
+      "artFix": "Re-tail to Carrie.",
+      "n": 27
+    },
+    {
+      "unit": "VIK_S1E02_P13",
+      "panel": 1,
+      "kind": "speaker",
+      "recipe": {
+        "fid": "VIK_S1E02_P13_L01",
+        "speaker": "Bjorn",
+        "text": "He owns the building, and we pay to remain in it."
+      },
+      "lettered": {
+        "speaker": "Carrie (tail)",
+        "text": "He owns the building, and we pay to remain in it."
+      },
+      "classification": "FIX-ART",
+      "reason": "Text exact; tail toward Carrie.",
+      "artFix": "Re-tail to Bjorn.",
+      "n": 28
+    },
+    {
+      "unit": "VIK_S1E02_P13",
+      "panel": 3,
+      "kind": "speaker",
+      "recipe": {
+        "fid": "VIK_S1E02_P13_L07",
+        "speaker": "Gunnar",
+        "text": "And if he fails his agreement?"
+      },
+      "lettered": {
+        "speaker": "Carrie (tail)",
+        "text": "And if he fails his agreement?"
+      },
+      "classification": "FIX-ART",
+      "reason": "Text exact; tail points left to Carrie, so she asks and answers. Not in the QA list. The Gunnar figure is also drifted.",
+      "artFix": "Re-tail to Gunnar; redraw Gunnar.",
+      "n": 29
+    },
+    {
+      "unit": "VIK_S1E02_P13",
+      "panel": 4,
+      "kind": "speaker",
+      "recipe": {
+        "fid": "VIK_S1E02_P13_L09",
+        "speaker": "Gunnar",
+        "text": "Then we should know what he gave us."
+      },
+      "lettered": {
+        "speaker": "drifted Kin-model figure",
+        "text": "Then we should know what he gave us."
+      },
+      "classification": "FIX-ART",
+      "reason": "Text exact; tail correct, but the figure reads as the Kin, not Gunnar.",
+      "artFix": "Redraw figure as Gunnar.",
+      "n": 30
+    },
+    {
+      "unit": "VIK_S1E02_P14",
+      "panel": 4,
+      "kind": "speaker",
+      "recipe": {
+        "fid": "VIK_S1E02_P14_L07",
+        "speaker": "Bjorn",
+        "text": "It was removed."
+      },
+      "lettered": {
+        "speaker": "Carrie (tail)",
+        "text": "It was removed."
+      },
+      "classification": "FIX-ART",
+      "reason": "Text exact; tail to Carrie.",
+      "artFix": "Re-tail to Bjorn.",
+      "n": 31
+    },
+    {
+      "unit": "VIK_S1E02_P15",
+      "panel": 4,
+      "kind": "speaker",
+      "recipe": {
+        "fid": "VIK_S1E02_P15_L05",
+        "speaker": "DTI Floor Supervisor",
+        "text": "Complete the follow-up tomorrow. Another building-safety complaint can trigger reassessment."
+      },
+      "lettered": {
+        "speaker": "off-panel plain balloon (no phone-voice style)",
+        "text": "Complete the follow-up tomorrow. Another building-safety complaint can trigger reassessment."
+      },
+      "classification": "FIX-ART",
+      "reason": "Text exact; minor: panel 1 uses a jagged phone balloon, panel 4 a plain off-panel one, so the source is less clear.",
+      "artFix": "Optional: restyle as phone voice.",
+      "n": 32
+    },
+    {
+      "unit": "VIK_S1E02_P16",
+      "panel": 4,
+      "kind": "speaker",
+      "recipe": {
+        "fid": "VIK_S1E02_P16_L04",
+        "speaker": "Gunnar",
+        "text": "If one person carries the key away, everyone else waits outside."
+      },
+      "lettered": {
+        "speaker": "drifted Kin-model figure",
+        "text": "(exact)"
+      },
+      "classification": "FIX-ART",
+      "reason": "Text and tail correct; figure unidentifiable as Gunnar.",
+      "artFix": "Redraw figure as Gunnar.",
+      "n": 33
+    },
+    {
+      "unit": "VIK_S1E02_P17",
+      "panel": 4,
+      "kind": "speaker",
+      "recipe": {
+        "fid": "VIK_S1E02_P17_L06",
+        "speaker": "Gunnar",
+        "text": "This door hangs lower on one side."
+      },
+      "lettered": {
+        "speaker": "drifted Kin-model figure",
+        "text": "(exact)"
+      },
+      "classification": "FIX-ART",
+      "reason": "Text and tail correct; figure unidentifiable as Gunnar.",
+      "artFix": "Redraw figure as Gunnar.",
+      "n": 34
+    },
+    {
+      "unit": "VIK_S1E02_P18",
+      "panel": 1,
+      "kind": "speaker",
+      "recipe": {
+        "fid": "VIK_S1E02_P18_L01",
+        "speaker": "Gunnar",
+        "text": "Cold air comes through here."
+      },
+      "lettered": {
+        "speaker": "drifted Kin-model figure",
+        "text": "(exact)"
+      },
+      "classification": "FIX-ART",
+      "reason": "Text and tail correct; figure unidentifiable as Gunnar.",
+      "artFix": "Redraw figure as Gunnar.",
+      "n": 35
+    },
+    {
+      "unit": "VIK_S1E02_P18",
+      "panel": 2,
+      "kind": "speaker",
+      "recipe": {
+        "fid": "VIK_S1E02_P18_L06",
+        "speaker": "Bjorn",
+        "text": "Without anyone tending it."
+      },
+      "lettered": {
+        "speaker": "Carrie (tail; Bjorn absent from panel)",
+        "text": "Without anyone tending it."
+      },
+      "classification": "FIX-ART",
+      "reason": "Text exact; reads as Carrie.",
+      "artFix": "Re-tail off-panel to Bjorn or add Bjorn.",
+      "n": 36
+    },
+    {
+      "unit": "VIK_S1E02_P18",
+      "panel": 4,
+      "kind": "speaker",
+      "recipe": {
+        "fid": "VIK_S1E02_P18_L09",
+        "speaker": "Gunnar",
+        "text": "One key for five people."
+      },
+      "lettered": {
+        "speaker": "drifted Kin-model figure",
+        "text": "(exact)"
+      },
+      "classification": "FIX-ART",
+      "reason": "Text and tail correct; figure unidentifiable as Gunnar.",
+      "artFix": "Redraw figure as Gunnar.",
+      "n": 37
+    },
+    {
+      "unit": "VIK_S1E02_P19",
+      "panel": 3,
+      "kind": "speaker",
+      "recipe": {
+        "fid": "VIK_S1E02_P19_L02",
+        "speaker": "First Male Kin",
+        "text": "Why?"
+      },
+      "lettered": {
+        "speaker": "drifted long-auburn, green-tunic model (reads as Second Male Kin / drifted Gunnar)",
+        "text": "(exact)"
+      },
+      "classification": "FIX-ART",
+      "reason": "Text and tail correct; First Male Kin (dark curly hair, brown tunic) is not identifiable.",
+      "artFix": "Redraw figure as First Male Kin.",
+      "n": 38
+    },
+    {
+      "unit": "VIK_S1E02_P19",
+      "panel": 4,
+      "kind": "speaker",
+      "recipe": {
+        "fid": "VIK_S1E02_P19_L04",
+        "speaker": "First Male Kin",
+        "text": "From the ceiling."
+      },
+      "lettered": {
+        "speaker": "drifted long-auburn, green-tunic model (reads as Second Male Kin / drifted Gunnar)",
+        "text": "(exact)"
+      },
+      "classification": "FIX-ART",
+      "reason": "Text and tail correct; First Male Kin (dark curly hair, brown tunic) is not identifiable.",
+      "artFix": "Redraw figure as First Male Kin.",
+      "n": 39
+    },
+    {
+      "unit": "VIK_S1E02_P19",
+      "panel": 5,
+      "kind": "speaker",
+      "recipe": {
+        "fid": "VIK_S1E02_P19_L10",
+        "speaker": "First Male Kin",
+        "text": "The wool has a chair now."
+      },
+      "lettered": {
+        "speaker": "drifted long-auburn, green-tunic model (reads as Second Male Kin / drifted Gunnar)",
+        "text": "(exact)"
+      },
+      "classification": "FIX-ART",
+      "reason": "Text and tail correct; First Male Kin (dark curly hair, brown tunic) is not identifiable.",
+      "artFix": "Redraw figure as First Male Kin.",
+      "n": 40
+    },
+    {
+      "unit": "VIK_S1E02_P20",
+      "panel": 3,
+      "kind": "order",
+      "recipe": {
+        "fid": "VIK_S1E02_P20_L02 / VIK_S1E02_P20_L03",
+        "speaker": "Bjorn then Gunnar",
+        "text": "To the roof. / Higher ground would show more of the city."
+      },
+      "lettered": {
+        "speaker": "Gunnar then Bjorn",
+        "text": "Higher ground would show more of the city. / To the roof."
+      },
+      "classification": "ADOPT",
+      "reason": "Gunnar completes his own observation and Bjorn names the destination last, so Carrie's 'You are not climbing anything outside tonight.' answers 'To the roof.' directly; speakers and words unchanged.",
+      "recipeEdit": {
+        "file": "data/shows/vikings-2026-s1/pages_i02.json",
+        "recordId": "VIK_S1E02_P20",
+        "field": "dialogueInline",
+        "change": "Move entry fid VIK_S1E02_P20_L03 (@vik.Gunnar, 'Higher ground would show more of the city.') before fid VIK_S1E02_P20_L02 (@vik.Bjorn, 'To the roof.'). New order L01, L03, L02, L04, L05; keep fids. panelPlan[panel 3].dialogueIndices stays [1,2] (positional). Optional source mirror: data/shows/vikings-2026-s1/issue_02_reordered_script.md lines 492-493 (not assembler-visible)."
+      },
+      "n": 41
+    },
+    {
+      "unit": "VIK_S1E02_P20",
+      "panel": "2-3",
+      "kind": "speaker",
+      "recipe": {
+        "fid": "VIK_S1E02_P20_L01 / VIK_S1E02_P20_L03",
+        "speaker": "Gunnar",
+        "text": "The iron goes higher than our window. / Higher ground would show more of the city."
+      },
+      "lettered": {
+        "speaker": "drifted Kin-model figure",
+        "text": "(exact)"
+      },
+      "classification": "FIX-ART",
+      "reason": "Text correct; Gunnar, the page's main actor, is the drifted model throughout.",
+      "artFix": "Redraw figure as Gunnar.",
+      "n": 42
+    },
+    {
+      "unit": "VIK_S1E02_P21",
+      "panel": 1,
+      "kind": "speaker",
+      "recipe": {
+        "fid": "VIK_S1E02_P21_L02",
+        "speaker": "Bjorn",
+        "text": "The marks are yours."
+      },
+      "lettered": {
+        "speaker": "Carrie (tail; Bjorn absent from panel)",
+        "text": "The marks are yours."
+      },
+      "classification": "FIX-ART",
+      "reason": "Text exact; reads as Carrie.",
+      "artFix": "Re-tail off-panel to Bjorn or add Bjorn.",
+      "n": 43
+    },
+    {
+      "unit": "VIK_S1E02_P21",
+      "panel": 2,
+      "kind": "speaker",
+      "recipe": {
+        "fid": "VIK_S1E02_P21_L04",
+        "speaker": "Gunnar",
+        "text": "You speak into it."
+      },
+      "lettered": {
+        "speaker": "drifted Kin-model figure",
+        "text": "(exact)"
+      },
+      "classification": "FIX-ART",
+      "reason": "Text and tail correct; figure unidentifiable as Gunnar.",
+      "artFix": "Redraw figure as Gunnar.",
+      "n": 44
+    },
+    {
+      "unit": "VIK_S1E02_P21",
+      "panel": 2,
+      "kind": "speaker",
+      "recipe": {
+        "fid": "VIK_S1E02_P21_L05",
+        "speaker": "Carrie",
+        "text": "That is not enough to summon an ambulance."
+      },
+      "lettered": {
+        "speaker": "Bjorn (tail)",
+        "text": "That is not enough to summon an ambulance."
+      },
+      "classification": "FIX-ART",
+      "reason": "Text exact; tail to Bjorn.",
+      "artFix": "Re-tail to Carrie.",
+      "n": 45
+    },
+    {
+      "unit": "VIK_S1E02_P22",
+      "panel": 4,
+      "kind": "speaker",
+      "recipe": {
+        "fid": "VIK_S1E02_P22_L07",
+        "speaker": "Gunnar",
+        "text": "For the record."
+      },
+      "lettered": {
+        "speaker": "First Male Kin (tail)",
+        "text": "For the record."
+      },
+      "classification": "FIX-ART",
+      "reason": "Text exact; tail to First Male Kin.",
+      "artFix": "Re-tail to Gunnar.",
+      "n": 46
+    },
+    {
+      "unit": "VIK_S1E02_P23",
+      "panel": 1,
+      "kind": "extra",
+      "recipe": {
+        "fid": null,
+        "speaker": "(none)",
+        "text": "(none)"
+      },
+      "lettered": {
+        "speaker": "exterior signage",
+        "text": "5B (painted on brick)"
+      },
+      "classification": "FIX-ART",
+      "reason": "Invented lettering with no recipe counterpart; not plausible building signage (QA L).",
+      "artFix": "Remove the painted '5B'.",
+      "n": 47
+    }
+  ],
+  "askQuestions": [
+    {
+      "id": "Q1",
+      "units": [
+        "VIK_S1E02_P04"
+      ],
+      "question": "P04 panel 3: adopt the art's explicit barricade exchange (Bjorn: \"Let's block the door. We need something wide enough.\" / Gunnar: \"Yes and it is ideal that it opens inward.\" / Carrie: \"Yes. Great. Don't block the door.\") or restore the recipe (First Male Kin: \"Door needs the width.\" / Gunnar: \"More than that. It opens inward.\")?",
+      "context": "The recipe lines can be read as the household clearing the door or as barricading it; the art commits to barricading and gives the line to Bjorn, which fits his P03 tactical stance but removes the First Male Kin's only line on the page and moves to a plainer modern register. QA read the art as reversing the meaning.",
+      "ifAdopt": {
+        "file": "data/shows/vikings-2026-s1/pages_i02.json",
+        "recordId": "VIK_S1E02_P04",
+        "edits": [
+          "dialogueInline fid VIK_S1E02_P04_L02: text -> \"Let's block the door. We need something wide enough.\"; handle @vik.KinMan1 -> @vik.Bjorn",
+          "dialogueInline fid VIK_S1E02_P04_L03: text -> \"Yes and it is ideal that it opens inward.\" (WR suggests the publisher decide whether to add a comma after 'Yes')",
+          "panelPlan panel 3 action: 'Kin1 starts moving a small table away from the wall' -> Bjorn (needs publisher wording)",
+          "panelPlan panel 4 action 'Bjorn checks the clear path back to the entry door' may conflict and should be reviewed",
+          "charactersInline keeps @vik.KinMan1 (panel 1)"
+        ]
+      },
+      "ifRestore": "FIX-ART: re-letter both lines to recipe and restore the First Male Kin moving the table."
+    },
+    {
+      "id": "Q2",
+      "units": [
+        "VIK_S1E02_P04"
+      ],
+      "question": "P04 panel 3: Astrid \"Water!\" (art) or \"Water works.\" (recipe)?",
+      "context": "'Water works.' pairs with the Kin's 'Window opens.' as a terse inventory; 'Water!' is wonder that previews P05.",
+      "ifAdopt": {
+        "file": "data/shows/vikings-2026-s1/pages_i02.json",
+        "recordId": "VIK_S1E02_P04",
+        "edits": [
+          "dialogueInline fid VIK_S1E02_P04_L05: text -> \"Water!\""
+        ]
+      },
+      "ifRestore": "FIX-ART: re-letter to 'Water works.'"
+    },
+    {
+      "id": "Q3",
+      "units": [
+        "VIK_S1E02_P04"
+      ],
+      "question": "P04 panel 4: Carrie \"No, uh... it's for emergencies only.\" (art) or \"Emergency use only.\" (recipe)?",
+      "context": "The art's 'No' answers a proposal nobody makes on the page (Gunnar only observes), and the hesitation softens Carrie's dry voice elsewhere in the issue. WR leans restore, but it is a voice call.",
+      "ifAdopt": {
+        "file": "data/shows/vikings-2026-s1/pages_i02.json",
+        "recordId": "VIK_S1E02_P04",
+        "edits": [
+          "dialogueInline fid VIK_S1E02_P04_L08: text -> \"No, uh... it's for emergencies only.\""
+        ]
+      },
+      "ifRestore": "FIX-ART: re-letter to 'Emergency use only.'"
+    }
+  ]
+}
