@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-11-28T21:15:05Z",
+  "updatedAt": "2026-11-28T21:18:49Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -290,7 +290,7 @@
       "role": "qa",
       "series": null,
       "priority": "P1",
-      "status": "in_progress",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": "Claude Code session"
@@ -303,9 +303,11 @@
       ],
       "approvalBoundary": "Acceptance evidence only; QA does not repair or approve creative work.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "First-pass QA complete for Rex Fleet I2 (#414), Vikings I2 (#415), Division Threshold I1 (#416) and Azure Reach I1 mastering checks; findings routed to OPS-0038, 0041, 0043, 0044 and the decisions below."
+      ],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T21:15:04Z",
+      "updatedAt": "2026-11-28T21:18:49Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -384,6 +386,18 @@
           "by": "qa",
           "status": "in_progress",
           "note": "Division Threshold I1 mastering checks (operations/qa/2026-11-28-division-threshold-i01-mastering.md): 0 of 26 candidates recommended; 1 conditional (PROLOGUE_04, white padding), 19 blockers, 6 local defects. All 26 pass technical gates. COS verified INTRO and P01 are the same file and the white padding bands."
+        },
+        {
+          "at": "2026-11-28T21:18:49Z",
+          "by": "qa",
+          "status": "in_progress",
+          "note": "Azure Reach I1 mastering checks (operations/qa/2026-11-28-azure-reach-i01-mastering.md): 0 of 22 recommended. Pages are enlargements of ~1000 px renders (technique would be enhanced-derivative, not native); P01-P10 carry ~130 px dark bands to reach 3840 (COS verified on P01; COS's own enlargement test is consistent with the finding, not conclusive). Creative: 3 blockers (P11 truncated, P18 near-duplicate of P15, P21 speaker names in balloons), 13 local defects. Current recipes no longer match the released lettering. Lane E complete."
+        },
+        {
+          "at": "2026-11-28T21:18:49Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
@@ -1832,6 +1846,70 @@
       "checkpoints": [
         {
           "at": "2026-11-28T21:15:05Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0046",
+      "title": "Azure Reach I1 master decisions",
+      "role": "publisher",
+      "series": "azure-reach",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "human",
+        "context": "Publisher"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Accept enhanced-derivative masters for this released issue, or require native re-renders",
+        "Choose whether the released lettering or the current recipe governs masters of a released issue",
+        "Grade intent for the P10/P11 style break"
+      ],
+      "approvalBoundary": "Creative and policy decisions; masterPolicy may need a ruling on registering enlarged drafts in place.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-28T21:18:49Z",
+      "updatedAt": "2026-11-28T21:18:49Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T21:18:49Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0047",
+      "title": "Repair Azure Reach I1 for mastering",
+      "role": "img",
+      "series": "azure-reach",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "image-system",
+        "context": "Image production system"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "P18 rebuilt as its scripted aftermath page (now a near-duplicate of P15; released page-018 has the same defect)",
+        "P21 lettering (no speaker names in balloons; Maya's line restored) and duplicate figures on P21 and P14; P10 typo and duplicate Fleur",
+        "P01-P10 bands replaced by real extension or recomposition; P11 recovered (OPS-0025)"
+      ],
+      "approvalBoundary": "Released canon: any change to a released page needs a re-release of the collected issue.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-28T21:18:49Z",
+      "updatedAt": "2026-11-28T21:18:49Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T21:18:49Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
