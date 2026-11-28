@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-11-28T16:40:02Z",
+  "updatedAt": "2026-11-28T16:42:48Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -789,13 +789,19 @@
       ],
       "evidence": [],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-11-28T16:42:48Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned from the 2026-11-28 weekly audit and repository review"
+        },
+        {
+          "at": "2026-11-28T16:42:48Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Will be performed by the scheduled run on 2026-12-05"
         }
       ]
     },
@@ -842,7 +848,7 @@
       "role": "cos",
       "series": null,
       "priority": "P1",
-      "status": "blocked",
+      "status": "review",
       "executor": {
         "platform": "claude-code",
         "context": "Claude Code session"
@@ -854,9 +860,11 @@
       ],
       "approvalBoundary": "Audit only; no creative changes.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "Scheduled task 'Visions weekly production audit': Saturdays 07:24 America/New_York, fresh session per run, first run 2026-12-05; output is a dated report and one PR"
+      ],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-11-28T16:42:48Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -869,14 +877,20 @@
           "by": "cos",
           "status": "blocked",
           "note": "Blocked"
+        },
+        {
+          "at": "2026-11-28T16:42:48Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Publisher chose Saturdays 7:24 Eastern"
+        },
+        {
+          "at": "2026-11-28T16:42:48Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Submitted for review"
         }
-      ],
-      "blockedBy": {
-        "on": "publisher",
-        "kind": "publisher-decision",
-        "detail": "Confirm the day, time and time zone for the weekly run.",
-        "since": "2026-11-28T15:00:00Z"
-      }
+      ]
     }
   ]
 }
