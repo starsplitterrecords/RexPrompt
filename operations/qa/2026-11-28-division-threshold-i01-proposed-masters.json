@@ -1,0 +1,66 @@
+{
+  "kind": "rexprompt-proposed-masters",
+  "issue": "division-threshold::division-threshold-s1-e01",
+  "preparedBy": "qa",
+  "preparedAt": "2026-11-28",
+  "status": "proposal-only; not registered; publisher approval required",
+  "policy": "production/approval-policy.json masterPolicy",
+  "evidence": "operations/qa/2026-11-28-division-threshold-i01-mastering.md",
+  "candidatesChecked": 26,
+  "recommended": {},
+  "conditional": {
+    "division-threshold::division-threshold-s1-e01::DT_E001_PROLOGUE_04": {
+      "condition": "Recommend only if the publisher rules that the flat-white (RGB 255) bands, rows 0-223 and 3616-3839, are an acceptable page margin and not an artificial margin under docs/standards/source/comic-page-master-standard.md. If the publisher does not, a new 5:8 composition is needed (technique 'normalized', new file under production/masters/) and this record does not apply. Native rendering at 2400 px wide is unproven: there is no generation provenance.",
+      "image": "production/drafts/division-threshold/division-threshold-s1-e01/dt_e001_prologue_04.png",
+      "sha256": "d29ee42a3bfc5a618600e5c1493e9d9ea21a9bb7dacbdbba20b91f01435df740",
+      "width": 2400,
+      "height": 3840,
+      "colorProfile": "sRGB built-in (embedded ICC)",
+      "technique": "native",
+      "sourceDraft": {
+        "image": "production/drafts/division-threshold/division-threshold-s1-e01/dt_e001_prologue_04.png",
+        "sha256": "d29ee42a3bfc5a618600e5c1493e9d9ea21a9bb7dacbdbba20b91f01435df740"
+      },
+      "qualityGates": {
+        "technical": "pass: PNG, RGB 8-bit, 2400x3840, 5:8, embedded sRGB ICC, full decode, blob lock matches",
+        "continuity": "pass: recipe beat and mixed Baseline/Augment/Organic/machine cast present; no recurring named character to check against Keeper",
+        "lettering": "pass: all three captions exact and in order, verified at 1:1",
+        "artwork": "conditional: 224 px flat-white padding top and bottom (art 2400x3392); fine detail soft at 1:1, native rendering unproven"
+      },
+      "approvedBy": null,
+      "approvedAt": null,
+      "evidence": "operations/qa/2026-11-28-division-threshold-i01-mastering.md"
+    }
+  },
+  "notRecommended": {
+    "blocker": [
+      "DT_E001_PROLOGUE_01",
+      "DT_E001_PROLOGUE_03",
+      "DT_E001_P01",
+      "DT_E001_P04",
+      "DT_E001_P06",
+      "DT_E001_P08",
+      "DT_E001_P09",
+      "DT_E001_P10",
+      "DT_E001_P11",
+      "DT_E001_P13",
+      "DT_E001_P14",
+      "DT_E001_P15",
+      "DT_E001_P16",
+      "DT_E001_P17",
+      "DT_E001_P18",
+      "DT_E001_P19",
+      "DT_E001_P20",
+      "DT_E001_P21",
+      "DT_E001_P22"
+    ],
+    "localDefect": [
+      "DT_E001_PROLOGUE_02",
+      "DT_E001_P02",
+      "DT_E001_P03",
+      "DT_E001_P05",
+      "DT_E001_P07",
+      "DT_E001_P12"
+    ]
+  }
+}
