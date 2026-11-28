@@ -37,7 +37,7 @@ Run:
 
 The portfolio validator checks all existing entries for missing files, symlinks, stale or unknown series associations, unsafe or incorrect paths, duplicate identities and images, mismatched MIME/signatures/extensions and incorrect categories. It also verifies portfolio UI selection semantics.
 
-The portfolio tests simulate original-image intake, manifest update, search/category filtering, reload, and byte-exact readback through the existing readback bridge for representative references from each category present in each populated series. This tests the reusable contract for current and future registered series. The workflow .github/workflows/validate-asset-recovery.yml enforces the checks for relevant PRs and main pushes.
+The portfolio tests simulate original-image intake, manifest update, search/category filtering, reload, and byte-exact readback through the existing readback bridge for representative references from each category present in each populated series. This tests the reusable contract for current and future registered series. These checks run on demand with `node tools/audit_asset_recovery.cjs`, `node tools/test_keeper_curated_byte_identity.cjs`, `node tools/test_keeper_portfolio.cjs`, `node tools/test_keeper_render.cjs`, `node tools/test_reference_keeper_series.cjs`, `node tools/validate_reference_keeper.cjs`; their automatic workflow was retired in the 2026-11-28 validator review.
 
 ## Distinguish registered integrity from outstanding historical recovery
 
