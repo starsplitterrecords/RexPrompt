@@ -63,13 +63,15 @@ jobs:
         run: node tools/audit_all_series_production.cjs --out production/portfolio-recipe-inventory.json
       - name: Reinspect approved original image files
         run: node tools/build_portfolio_source_quality.cjs --out production/portfolio-source-quality.json
+      - name: Lock newly approved drafts (never alters existing locks)
+        run: node tools/approved_bytes_lock.cjs update
       - name: Save refreshed snapshots on the source branch
         shell: bash
         env:
           TARGET_BRANCH: ${{ github.event_name == 'pull_request' && github.head_ref || github.ref_name }}
         run: |
           set -eu
-          git add production/portfolio-recipe-inventory.json production/portfolio-source-quality.json production/book-manifests.json production/book-export-coverage.json production/PORTFOLIO_BOOK_EXPORT_COVERAGE.md production/issue-structure.json
+          git add tools/fixtures/approved-draft-blob-locks.json production/portfolio-recipe-inventory.json production/portfolio-source-quality.json production/book-manifests.json production/book-export-coverage.json production/PORTFOLIO_BOOK_EXPORT_COVERAGE.md production/issue-structure.json
           if git diff --cached --quiet; then
             echo 'Production snapshot is already current'
             exit 0
