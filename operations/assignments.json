@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-11-28T20:49:51Z",
+  "updatedAt": "2026-11-28T21:03:23Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -305,7 +305,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T19:58:10Z",
+      "updatedAt": "2026-11-28T21:03:23Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -366,6 +366,12 @@
           "by": "qa",
           "status": "in_progress",
           "note": "Mastering quality gates from comic-issue-production-mastering.md define 'mastered'; QA lettering notes are a first pass for the publisher's human verification."
+        },
+        {
+          "at": "2026-11-28T21:03:23Z",
+          "by": "qa",
+          "status": "in_progress",
+          "note": "Rex Fleet I2 first-pass evaluation (operations/qa/2026-11-28-rex-fleet-i02-evaluation.md): 6 blockers, 12 local defects, 3 acceptable variance, 3 pass. COS verified the P05 'go'/'Sol' lettering error and the cast page being Issue 1's. Vikings I2 evaluation pending."
         }
       ]
     },
@@ -375,7 +381,7 @@
       "role": "web",
       "series": null,
       "priority": "P1",
-      "status": "queued",
+      "status": "blocked",
       "executor": {
         "platform": "claude-code",
         "context": "Claude Code session"
@@ -393,7 +399,7 @@
       ],
       "evidence": [],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T17:17:59Z",
+      "updatedAt": "2026-11-28T21:03:23Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -406,8 +412,20 @@
           "by": "cos",
           "status": "queued",
           "note": "Publisher decision 2026-11-28: web quality is acceptable for releasing Rex Fleet I2 and Vikings 2026 I2; print-resolution masters are deferred."
+        },
+        {
+          "at": "2026-11-28T21:03:23Z",
+          "by": "web",
+          "status": "blocked",
+          "note": "Blocked on OPS-0038: Rex Fleet I2 release candidate (Visions #164) staged; QA found 6 blockers needing image-system repair. Vikings I2 (Visions #165) awaits its QA."
         }
-      ]
+      ],
+      "blockedBy": {
+        "on": "OPS-0038",
+        "kind": "quality-gate",
+        "detail": "Rex Fleet I2 release candidate (Visions #164) staged; QA found 6 blockers needing image-system repair. Vikings I2 (Visions #165) awaits its QA.",
+        "since": "2026-11-28T21:03:23Z"
+      }
     },
     {
       "id": "OPS-0009",
@@ -1454,6 +1472,189 @@
       "checkpoints": [
         {
           "at": "2026-11-28T20:49:51Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0035",
+      "title": "Produce the units in the 2026-11-28 work orders",
+      "role": "img",
+      "series": null,
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "image-system",
+        "context": "Image production system"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Units in operations/work-orders/2026-11-28 produced in listed order at master size, approved by the publisher and registered",
+        "Rex Fleet I3 (5), Vikings I3 (19), Azure Reach I2 (14), Sunforge I1 (4), Forces of Darkness V01 (12) and V02 (16)"
+      ],
+      "approvalBoundary": "Follow the work orders' reference sets; no generation without inspecting the listed reference pixels.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-28T21:02:27Z",
+      "updatedAt": "2026-11-28T21:02:27Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T21:02:27Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0036",
+      "title": "Decide whether covers and editorial pages hold back a production frontier",
+      "role": "publisher",
+      "series": null,
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "human",
+        "context": "Publisher"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Rule recorded: either strict reading order (covers and editorial first) or story pages may advance ahead of them"
+      ],
+      "approvalBoundary": "Affects Azure Reach I2, Sunforge I1, Full Performance I1, Stardust I2, Shattering I1 frontiers.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-28T21:02:27Z",
+      "updatedAt": "2026-11-28T21:02:27Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T21:02:27Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0037",
+      "title": "Review first appearances that will set new character looks",
+      "role": "publisher",
+      "series": null,
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "human",
+        "context": "Publisher"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher reviews the first approved images of @vik.Silas (VIK_S1E03_P04), @fod.lady.raindew (FOD_V01_S11) and @fod.fodder (FOD_V02_S11) as identity-setting"
+      ],
+      "approvalBoundary": "A first appearance establishes the character's durable look.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-28T21:02:27Z",
+      "updatedAt": "2026-11-28T21:02:27Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T21:02:27Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0038",
+      "title": "Repair Rex Fleet I2 blockers and local defects from QA",
+      "role": "img",
+      "series": "rex-fleet",
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "image-system",
+        "context": "Image production system"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Art: new Issue 2 cast page (RF_I02_CAST is Issue 1's); P01 Wallace and Jex faces; P12 final panel shows Paul",
+        "Lettering to the assembled recipe: EDITOR_OPEN recap captions, P03 Abby lines, P05 'Sol leads', P14 Deka naming, P18 'agree', wrong-speaker tails on P02/P04/P05/P09/P10/P15, end-matter heading and Issue 3 cover inset",
+        "Each repaired page re-approved by the publisher and re-registered (approved-bytes lock accept)"
+      ],
+      "approvalBoundary": "Smallest repair first (lettering, then region, then panel, then page). Publisher decides on the cover direction and look-drift items.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-28T21:03:23Z",
+      "updatedAt": "2026-11-28T21:03:23Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T21:03:23Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0039",
+      "title": "Fix RF_I02_P17 setting header that contradicts its panel plan",
+      "role": "can",
+      "series": "rex-fleet",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Header and panel plan agree; assembled prompt checked"
+      ],
+      "approvalBoundary": "Recipe data only; publisher approves the correction.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-28T21:03:23Z",
+      "updatedAt": "2026-11-28T21:03:23Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T21:03:23Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0040",
+      "title": "Rex Fleet I2 creative calls from QA",
+      "role": "publisher",
+      "series": "rex-fleet",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "human",
+        "context": "Publisher"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Decide: cover convoy direction; Tess hair, Naomi hair, Luminara mother/boy and Jex look drift — which version is canon"
+      ],
+      "approvalBoundary": "Creative decisions only.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-28T21:03:23Z",
+      "updatedAt": "2026-11-28T21:03:23Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T21:03:23Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
