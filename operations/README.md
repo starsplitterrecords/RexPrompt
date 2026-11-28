@@ -95,6 +95,15 @@ Each command validates the whole ledger before saving and refuses an invalid cha
 4. Submit for `review` with evidence. COS marks `done` only after checking that evidence.
 5. Never mark creative approval, mastering or release in the ledger. Those are recorded where the skills require: the approved-draft manifest, the quality-evidence register and StarSplitterVisions `main`.
 
+## Merge rule
+
+Approved by the publisher on 2026-11-28. COS may merge its own pull requests without asking when every changed file is one of:
+
+- anything under `operations/` (ledger, roles, audit and QA reports, prune records)
+- operating documents: Markdown files under `docs/`
+
+Everything else needs the publisher's approval before merging: code, tools, workflows, production data (`production/`, `data/`), approved images, and anything in StarSplitterVisions.
+
 ## Executors outside Claude Code
 
 The image system, other chats, Codex tasks and the publisher appear in the ledger as executors. Claude Code agents cannot see inside those systems; COS records their state from durable evidence in the repositories, or from what the publisher reports, and says which in the checkpoint note.
