@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-11-28T21:36:24Z",
+  "updatedAt": "2026-11-28T21:51:26Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -1964,7 +1964,7 @@
       "role": "wr",
       "series": null,
       "priority": "P1",
-      "status": "in_progress",
+      "status": "blocked",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -1979,7 +1979,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T21:36:24Z",
-      "updatedAt": "2026-11-28T21:36:24Z",
+      "updatedAt": "2026-11-28T21:51:26Z",
       "checkpoints": [
         {
           "at": "2026-11-28T21:36:24Z",
@@ -1992,8 +1992,20 @@
           "by": "wr",
           "status": "in_progress",
           "note": "Started"
+        },
+        {
+          "at": "2026-11-28T21:51:26Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on publisher: Four write-back proposals merged (#420-#423, operations/writeback/2026-11-28/). Publisher to decide ASK questions: RF I2 2, VIK I2 4, DT I1 11, AZR I1 7; and approve ADOPT sets (RF 0, VIK 2, DT 20, AZR 113) before WR compiles them."
         }
-      ]
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "publisher-decision",
+        "detail": "Four write-back proposals merged (#420-#423, operations/writeback/2026-11-28/). Publisher to decide ASK questions: RF I2 2, VIK I2 4, DT I1 11, AZR I1 7; and approve ADOPT sets (RF 0, VIK 2, DT 20, AZR 113) before WR compiles them.",
+        "since": "2026-11-28T21:51:26Z"
+      }
     }
   ]
 }
