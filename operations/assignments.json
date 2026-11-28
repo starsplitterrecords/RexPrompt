@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-11-28T16:56:28Z",
+  "updatedAt": "2026-11-28T17:07:44Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -9,7 +9,7 @@
       "role": "eng",
       "series": null,
       "priority": "P1",
-      "status": "blocked",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": "Claude Code session"
@@ -23,9 +23,11 @@
       ],
       "approvalBoundary": "Repository hygiene only; deleted tips are recorded so any branch can be restored.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "Publisher ran prune.sh on RexPrompt 2026-11-28; verified 98 remote branches remain (main + 97 unmerged), none of the 390 recorded branches present; auto-delete of head branches confirmed working"
+      ],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T16:40:02Z",
+      "updatedAt": "2026-11-28T17:07:44Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -44,14 +46,20 @@
           "by": "eng",
           "status": "blocked",
           "note": "Blocked on publisher: Publisher runs operations/branch-prune/prune.sh (dry run verified: 390 RexPrompt, 29 Visions). Then turn on 'Automatically delete head branches' in both repos."
+        },
+        {
+          "at": "2026-11-28T17:07:44Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Scope narrowed to RexPrompt; Visions split to its own task"
+        },
+        {
+          "at": "2026-11-28T17:07:44Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
-      ],
-      "blockedBy": {
-        "on": "publisher",
-        "kind": "access",
-        "detail": "Publisher runs operations/branch-prune/prune.sh (dry run verified: 390 RexPrompt, 29 Visions). Then turn on 'Automatically delete head branches' in both repos.",
-        "since": "2026-11-28T16:40:02Z"
-      }
+      ]
     },
     {
       "id": "OPS-0002",
@@ -923,6 +931,36 @@
           "by": "cos",
           "status": "review",
           "note": "Submitted for review"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0024",
+      "title": "Prune 29 merged StarSplitterVisions branches",
+      "role": "publisher",
+      "series": null,
+      "priority": "P3",
+      "status": "queued",
+      "executor": {
+        "platform": "human",
+        "context": "Publisher"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Run prune.sh with 2026-11-28-starsplittervisions.tsv in a Visions codespace"
+      ],
+      "approvalBoundary": "Not a blocker; any time.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-28T17:07:44Z",
+      "updatedAt": "2026-11-28T17:07:44Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T17:07:44Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
         }
       ]
     }
