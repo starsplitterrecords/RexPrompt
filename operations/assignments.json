@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-11-28T17:17:59Z",
+  "updatedAt": "2026-11-28T17:21:10Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -290,7 +290,7 @@
       "role": "qa",
       "series": null,
       "priority": "P1",
-      "status": "in_progress",
+      "status": "blocked",
       "executor": {
         "platform": "claude-code",
         "context": "Claude Code session"
@@ -305,7 +305,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T17:17:59Z",
+      "updatedAt": "2026-11-28T17:21:10Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -336,8 +336,32 @@
           "by": "cos",
           "status": "in_progress",
           "note": "Publisher decision 2026-11-28: the 2400x3840 master standard is not required for web release; record measured resolution as evidence, not as a blocker."
+        },
+        {
+          "at": "2026-11-28T17:21:09Z",
+          "by": "qa",
+          "status": "in_progress",
+          "note": "Technical checks run on the five fully covered books"
+        },
+        {
+          "at": "2026-11-28T17:21:09Z",
+          "by": "qa",
+          "status": "in_progress",
+          "note": "Technical checks complete (operations/qa/2026-11-28-technical.json): 110 of 112 pages decode fully. Two approved drafts are truncated PNGs: AZR_S1E01_P11 (45% present) and VIK_S1I01_P09 (97% present); see OPS-0025. Evaluation (lettering, continuity, reader test) waits on the creative standards documents."
+        },
+        {
+          "at": "2026-11-28T17:21:10Z",
+          "by": "qa",
+          "status": "blocked",
+          "note": "Blocked on publisher: Provide the 'Comic product Rules' and 'Comic Continuity – Canonical' documents so QA can evaluate lettering, continuity and the reader test against your standards."
         }
-      ]
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "information",
+        "detail": "Provide the 'Comic product Rules' and 'Comic Continuity – Canonical' documents so QA can evaluate lettering, continuity and the reader test against your standards.",
+        "since": "2026-11-28T17:21:10Z"
+      }
     },
     {
       "id": "OPS-0008",
@@ -892,7 +916,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T16:56:28Z",
+      "updatedAt": "2026-11-28T17:21:10Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -911,6 +935,12 @@
           "by": "eng",
           "status": "queued",
           "note": "validate-img-readback.yml (job readback-and-persistence) fails on every main run, including before PR #393: tools/test_img_portfolio_inventory.cjs."
+        },
+        {
+          "at": "2026-11-28T17:21:10Z",
+          "by": "eng",
+          "status": "queued",
+          "note": "Correction: validate-img-readback.yml fails on main because two approved drafts are genuinely truncated (OPS-0025). Keep that check; it found a real defect that header-only checks missed."
         }
       ]
     },
@@ -988,6 +1018,37 @@
       "checkpoints": [
         {
           "at": "2026-11-28T17:07:44Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0025",
+      "title": "Recover complete originals of two truncated approved drafts",
+      "role": "img",
+      "series": null,
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "image-system",
+        "context": "Image production system"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Complete original files for AZR_S1E01_P11 and VIK_S1I01_P09 exported from the image system and re-stored",
+        "If no original exists: publisher decides whether released page-011.jpg replaces AZR_S1E01_P11, and how to handle VIK_S1I01_P09"
+      ],
+      "approvalBoundary": "Replace only with the same approved artwork; no regeneration without publisher approval.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-28T17:21:10Z",
+      "updatedAt": "2026-11-28T17:21:10Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-28T17:21:10Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
