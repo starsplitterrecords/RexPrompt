@@ -1,0 +1,232 @@
+#!/usr/bin/env python3
+"""Build an image-system work-order package (one zip per issue, for one IMG chat).
+
+  python3 tools/build_work_order_package.py --issue rex-fleet::rex-fleet-i03 --out DIR
+        [--units RF_I03_P28 RF_I03_P29 ...] [--visions /path/to/StarSplitterVisions] [--chat NAME]
+
+Without --units, the package covers every unit of the issue's complete-book manifest
+that has no approved draft yet, in reading order.
+
+The zip holds, for that issue:
+  ORDER.md                      which IMG chat gets it, order, output spec, per-unit checklist
+  manifest.json                 machine-readable contents with SHA-256 of every file
+  units/NN__UNIT.txt            the exact assembled recipe (RexPrompt's real assembler)
+  references/approved/UNIT.ext  approved drafts used as previous-page or character references
+  references/keeper/...         the series' Keeper reference images
+  released/*.pdf                the series' latest released issue, if one exists
+The IMG chat comes from operations/img-chats.json (or --chat). Read-only toward the repository.
+"""
+import argparse
+import datetime as dt
+import hashlib
+import json
+import re
+import subprocess
+import sys
+import tempfile
+import zipfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+MASTER = "2400 × 3840 px, 5:8 portrait, sRGB PNG (docs/standards/source/comic-page-master-standard.md)"
+
+
+def read_json(p):
+    return json.loads(Path(p).read_text(encoding="utf-8"))
+
+
+def sha256(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def assemble(issue_key, units, series):
+    with tempfile.TemporaryDirectory() as t:
+        req, out = Path(t) / "req.json", Path(t) / "out.json"
+        req.write_text(json.dumps({"issues": {issue_key: units}, "seriesCharacters": [series]}))
+        subprocess.run(["node", str(ROOT / "tools/assemble_recipes.cjs"), str(req), str(out)], check=True, cwd=ROOT)
+        return read_json(out)
+
+
+def issue_number(issue_id):
+    m = re.search(r"(?:e|i|v|c)(\d+)$", issue_id)
+    return int(m.group(1)) if m else None
+
+
+def latest_released_pdf(visions, slug, current_number):
+    base = Path(visions) / "sites/visions/public/issues" / slug
+    if not base.is_dir():
+        return None
+    best = None
+    for d in sorted(base.glob("issue-*")):
+        n = int(re.sub(r"\D", "", d.name) or 0)
+        if current_number is not None and n >= current_number:
+            continue
+        pdfs = sorted(d.glob("*.pdf"))
+        if pdfs and (best is None or n > best[0]):
+            best = (n, pdfs[0])
+    return best[1] if best else None
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--issue", required=True)
+    ap.add_argument("--units", nargs="*")
+    ap.add_argument("--out", required=True)
+    ap.add_argument("--visions", default=str(ROOT.parent / "starsplittervisions"))
+    ap.add_argument("--chat")
+    a = ap.parse_args()
+
+    series, issue = a.issue.split("::")
+    book = read_json(ROOT / "production/book-manifests.json")["issues"].get(a.issue)
+    if book:
+        order = book["units"]
+    else:
+        # Issues without a complete-book manifest (e.g. nested strip volumes): use the assembler's order.
+        order = assemble(a.issue, [], series)["issues"][a.issue].get("order") or []
+        if not order:
+            sys.exit(f"ERROR: no complete-book manifest or assembled order for {a.issue}")
+    drafts = read_json(ROOT / "production/drafts/manifest.json")["drafts"]
+    approved = {d["recipeId"]: d for d in drafts.values() if d["seriesId"] == series and d["issueId"] == issue}
+    units = a.units or [u for u in order if u not in approved]
+    stray = [u for u in units if u not in order]
+    if stray:
+        sys.exit(f"ERROR: units not in the book: {stray}")
+    units = [u for u in order if u in units]
+    if not units:
+        sys.exit("ERROR: nothing to order; every unit has an approved draft")
+
+    chats = read_json(ROOT / "operations/img-chats.json")["chats"]
+    chat = a.chat or chats.get(series, {}).get("chat")
+    if not chat:
+        sys.exit(f"ERROR: no IMG chat mapped for {series} in operations/img-chats.json; pass --chat")
+
+    data = assemble(a.issue, units, series)
+    info = data["issues"][a.issue]
+    series_issues = data["characters"][series]
+
+    # Approved drafts of the series in reading order, for previous-page and character references.
+    series_order = []
+    for key, v in series_issues.items():
+        if v.get("error"):
+            continue
+        for u in v["order"]:
+            series_order.append((key, u, v["units"].get(u, [])))
+    approved_series = {(d["issueId"], d["recipeId"]): d for d in drafts.values() if d["seriesId"] == series}
+
+    def approved_before(unit):
+        """Approved drafts that come before `unit` in series reading order, latest first."""
+        idx = next(i for i, (k, u, _) in enumerate(series_order) if k == a.issue and u == unit)
+        out = []
+        for k, u, chars in reversed(series_order[:idx]):
+            d = approved_series.get((k.split("::")[1], u))
+            if d:
+                out.append((u, d, chars))
+        return out
+
+    def approved_after(unit):
+        """Approved drafts later in the same issue (used when a unit sits inside a gap), nearest first."""
+        idx = next(i for i, (k, u, _) in enumerate(series_order) if k == a.issue and u == unit)
+        out = []
+        for k, u, chars in series_order[idx + 1:]:
+            if k != a.issue:
+                break
+            d = approved_series.get((k.split("::")[1], u))
+            if d:
+                out.append((u, d, chars))
+        return out
+
+    files = {}  # arcname -> source path
+
+    def add_approved(unit, d):
+        arc = f"references/approved/{unit}{Path(d['image']).suffix.lower()}"
+        files[arc] = ROOT / d["image"]
+        return arc
+
+    plan = []
+    for pos, unit in enumerate(units, 1):
+        u = info["units"].get(unit, {})
+        before = approved_before(unit)
+        prev = add_approved(before[0][0], before[0][1]) if before else None
+        prev_unit = before[0][0] if before else None
+        char_refs = {}
+        after = approved_after(unit)
+        for h in u.get("characters", []):
+            hit = next(((bu, bd) for bu, bd, chars in before if h in chars), None)
+            if not hit:  # inside a gap: a later approved page of this issue may already show the character
+                hit = next(((bu, bd) for bu, bd, chars in after if h in chars), None)
+            char_refs[h] = add_approved(hit[0], hit[1]) if hit else None
+        name = f"units/{order.index(unit) + 1:03d}__{unit}.txt"
+        plan.append({"sequence": pos, "readingOrder": order.index(unit) + 1, "unit": unit, "recipe": name,
+                     "recipeError": u.get("error"), "previousApproved": prev, "previousApprovedUnit": prev_unit,
+                     "characterReferences": char_refs})
+
+    keeper = read_json(ROOT / "production/references/reference-keeper-manifest.json")["references"]
+    keeper_files = []
+    for r in keeper.values():
+        if r.get("seriesId") == series and (ROOT / r["image"]).is_file():
+            arc = f"references/keeper/{r.get('type', 'other')}/{Path(r['image']).name}"
+            files[arc] = ROOT / r["image"]
+            keeper_files.append({"file": arc, "type": r.get("type"), "name": r.get("name") or "(unnamed)"})
+
+    slug = read_json(ROOT / "production/visual-sources.json")["series"].get(series, {}).get("visionsSlug", series)
+    pdf = latest_released_pdf(a.visions, slug, issue_number(issue))
+    pdf_arc = f"released/{pdf.name}" if pdf else None
+    if pdf:
+        files[pdf_arc] = pdf
+
+    today = dt.date.today().isoformat()
+    label = f"{info.get('seriesName', series)} — {info.get('issueLabel', issue)}"
+    lines = [
+        f"# Work order: {label}",
+        "",
+        f"**Give this package to the image chat: “{chat}”.** It is for that chat only.",
+        "",
+        f"Prepared {today} from RexPrompt. {len(plan)} unit(s), in the order below.",
+        "",
+        "## Rules for every unit",
+        f"- Output: {MASTER}. Never stretch; no added margins or bands.",
+        "- Before generating, open the unit's recipe, its previous approved page and every listed character reference. "
+        "Released canon in the PDF governs established looks; the previous approved page governs immediate continuity.",
+        "- Letter exactly as the recipe says. If you improve any wording while generating, write down the final lettered "
+        "text for that unit so it can be written back to the recipe when the page is approved.",
+        "- Work in the listed order; a unit's previous page may be the one you just made once it is approved.",
+        "- Return each approved page through RexPrompt's approved-draft upload, with its unit ID.",
+        "",
+        "## Units",
+        "",
+    ]
+    for p in plan:
+        lines.append(f"### {p['sequence']}. {p['unit']} (page {p['readingOrder']} of {len(order)})")
+        lines.append(f"- Recipe: `{p['recipe']}`" + (f" — **could not assemble: {p['recipeError']}**" if p["recipeError"] else ""))
+        lines.append(f"- Previous approved page: `{p['previousApproved']}` ({p['previousApprovedUnit']})" if p["previousApproved"] else "- Previous approved page: none yet")
+        for h, f in p["characterReferences"].items():
+            lines.append(f"- {h}: `{f}`" if f else f"- {h}: **no approved image yet — this page sets the look; flag it for the publisher**")
+        lines.append("")
+    lines += ["## Series references", ""]
+    lines += [f"- {k['type']}: {k['name']} — `{k['file']}`" for k in keeper_files] or ["- No Keeper references for this series."]
+    lines += ["", "## Released canon", "", f"- `{pdf_arc}`" if pdf_arc else "- No released issue of this series yet.", ""]
+
+    out = Path(a.out)
+    out.mkdir(parents=True, exist_ok=True)
+    chat_slug = re.sub(r"[^A-Za-z0-9]+", "-", chat).strip("-")
+    zpath = out / f"{chat_slug}__{issue}__{today}.zip"
+    manifest = {"schemaVersion": 1, "issue": a.issue, "chat": chat, "prepared": today, "units": plan,
+                "keeper": keeper_files, "releasedPdf": pdf_arc, "files": {}}
+    with zipfile.ZipFile(zpath, "w", zipfile.ZIP_DEFLATED) as z:
+        for p in plan:
+            text = info["units"].get(p["unit"], {}).get("text") or f"RECIPE NOT AVAILABLE: {p['recipeError']}\n"
+            z.writestr(p["recipe"], text)
+            manifest["files"][p["recipe"]] = sha256(text.encode())
+        for arc, src in sorted(files.items()):
+            data_bytes = Path(src).read_bytes()
+            z.writestr(arc, data_bytes, compress_type=zipfile.ZIP_STORED)
+            manifest["files"][arc] = sha256(data_bytes)
+        z.writestr("ORDER.md", "\n".join(lines) + "\n")
+        z.writestr("manifest.json", json.dumps(manifest, indent=2) + "\n")
+    print(json.dumps({"package": str(zpath), "chat": chat, "units": len(plan),
+                      "bytes": zpath.stat().st_size, "releasedPdf": pdf_arc,
+                      "firstAppearances": sorted({h for p in plan for h, f in p["characterReferences"].items() if not f})}, indent=2))
+
+
+if __name__ == "__main__":
+    main()
