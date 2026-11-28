@@ -1,4 +1,4 @@
-> **Source document.** Supplied by the publisher on 2026-11-28 and stored verbatim. Its bundled resources (`scripts/series_color.py`, `references/grade-plan.md`, `references/visual-review.md`) were not supplied and are not in this repository. Not yet adapted to the current organization; see `operations/standards-adaptation-2026-11-28.md`.
+> **Source document.** Supplied by the publisher on 2026-11-28 and stored verbatim. Its original bundled resources were not recovered. A new implementation reconstructed from this procedure is `tools/series_color.py`, applied in RexPrompt through `tools/grade_issue_masters.py` (see `docs/issue-mastering-production.md`). Not yet adapted to the current organization; see `operations/standards-adaptation-2026-11-28.md`.
 
 ---
 name: grade-image-series

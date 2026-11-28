@@ -43,7 +43,7 @@ Decided 2026-11-28: item 1 is **Option B**; items 2 and 3 are **yes**; the adapt
 
 9. **Mastering quality gates.** The eight gates in `comic-issue-production-mastering.md` (inventory, continuity, lettering, artwork, technical, assembly, provenance, persistence) become the definition of "mastered" in the evidence register. `tools/qa_technical_checks.py` covers the technical gate and part of inventory. Lettering requires human verification, so QA's lettering notes are a first pass for the publisher.
 
-10. **Bundled scripts not supplied.** The mastering and grading documents bundle `audit_issue.py`, `assemble_issue.py`, `series_color.py` and reference files that are not in this repository. RexPrompt's own `tools/issue_mastering_session.py` and `tools/render_mastering_grade_proof.py` cover audit and grade proofs. No color-grading renderer exists here; supply the bundle if one is wanted.
+10. **Bundled scripts not supplied.** The mastering and grading documents bundle `audit_issue.py`, `assemble_issue.py`, `series_color.py` and reference files that are not in this repository. RexPrompt's own `tools/issue_mastering_session.py` and `tools/render_mastering_grade_proof.py` cover audit and grade proofs. Resolved 2026-11-28: a reconstructed grading engine is integrated as `tools/series_color.py` with the RexPrompt adapter `tools/grade_issue_masters.py`; the reconstructed audit/assembly scripts were not adopted because existing tools cover them.
 
 11. **Print geometry.** The working print profile in `production/mastering/publication-profiles.json` (6.625 × 10.25 in trim with bleed at 300 DPI, 2063 × 3150 px) is not 5:8. Print derivatives would crop or extend from the 2400 × 3840 master. This matters only when print resumes.
 
