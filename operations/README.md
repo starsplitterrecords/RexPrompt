@@ -7,35 +7,45 @@ This folder is the orchestrator's record of the Visions organization: who owns w
 | `roles.json` | The adopted role registry: authority, reporting line, owned work, limits and skills. |
 | `assignments.json` | The assignment ledger. Edit it only through `tools/ops_ledger.cjs`. |
 | `../operations-dashboard.html` | The agent operations dashboard, served with the rest of RexPrompt on GitHub Pages. |
-| `../.claude/agents/` | Claude Code agent definitions, one per role. |
+| `../.claude/agents/` | Claude Code agent definitions, one per Claude Code role. |
+| `branch-prune/` | Records of pruned branches and their tips, so any branch can be restored. |
 
 ## Organization
 
 ```
-Publisher (creative, approval and release authority)
-└── COS: Chief of Staff and orchestrator
-    ├── PROD: production management
-    │   ├── DEV: early development
-    │   ├── WR: writing and RexPrompt compilation
-    │   ├── IMG: image production
-    │   └── REF: Reference Keeper
-    ├── CAN: canon and identity
-    ├── QA: independent quality acceptance
+Publisher: creative development, creative decisions, approvals, release authority
+└── COS: Chief of Staff, orchestrator and automation
+    ├── PROD: production state, frontiers and handoffs
+    │   ├── WR: compiles the publisher's writing into RexPrompt recipes
+    │   ├── IMG: image production (external image system)
+    │   └── REF: Reference Keeper (external image system)
+    ├── CAN: production data cleanup
+    ├── QA: assisted creative evaluation and technical acceptance
     ├── WEB: Visions publishing and website
-    ├── ENG: engineering
+    ├── ENG: production-system cleanup, automation and tooling
     └── MKT: marketing and distribution (charter in draft)
 ```
 
-A series pod is the DEV, WR, IMG and REF work for one series. PROD coordinates the pods; assignments carry a `series` field instead of separate pod roles.
+Division of labour:
 
-No role gains creative, canon-change or publication authority from this structure. The publisher approves; COS coordinates; specialists execute within their charter.
+- **The publisher** does creative development and makes every creative decision.
+- **Claude Code agents** handle organization, automation, cleanup of production-system errors, and assisted creative evaluation. They have agent definitions in `../.claude/agents/`.
+- **Image production and reference curation** run in a separate image system. They appear in the ledger with executor `image-system` and have no Claude Code agents.
+- **Linear** is deprecated and is not used.
+- **Notion** holds foundational creative documents and is walled off. Agents consult a Notion document only when the publisher supplies it.
+
+PROD tracks series as a field on each assignment instead of separate pod roles. No role gains creative, canon-change or publication authority from this structure.
+
+## Automation before validation
+
+Recurring operational work should run on its own: scheduled audits, regenerated inventories and branch cleanup. New validators or CI workflows are added only to prevent a failure that has actually happened. The ledger checks itself when it is changed through `tools/ops_ledger.cjs`; it has no separate CI workflow.
 
 ## Assignment protocol
 
 Every assignment records:
 
 - **role:** the owning role, from `roles.json`.
-- **executor:** where the work actually runs: `claude-code`, `chatgpt` (with the named working context), `codex` or `human`.
+- **executor:** where the work actually runs: `claude-code`, `image-system`, `chatgpt`, `codex` or `human`, with the named working context.
 - **sourceRevision:** the repository versions the work starts from.
 - **acceptance:** the criteria that make it done.
 - **approvalBoundary:** what the executor may not decide alone.
@@ -65,7 +75,7 @@ An open assignment is also treated as blocked while any of its dependencies is u
 ```bash
 node tools/ops_ledger.cjs summary
 node tools/ops_ledger.cjs add --role img --title "Locate DT_E001_TEASER" --priority P1 \
-  --executor chatgpt --context "Division Threshold Image Generation" \
+  --executor image-system --context "Image production system" \
   --accept "Existing teaser found and registered, or confirmed absent" --series division-threshold
 node tools/ops_ledger.cjs start OPS-0005 --by img
 node tools/ops_ledger.cjs block OPS-0005 --by img --on publisher --kind information --detail "Which chat holds the teaser?"
@@ -87,4 +97,4 @@ Each command validates the whole ledger before saving and refuses an invalid cha
 
 ## Executors outside Claude Code
 
-ChatGPT working contexts, Codex tasks and the publisher appear in the ledger as executors. Claude Code agents cannot see those contexts; COS records their state from durable evidence or from what the publisher reports, and marks it as such in the checkpoint note.
+The image system, other chats, Codex tasks and the publisher appear in the ledger as executors. Claude Code agents cannot see inside those systems; COS records their state from durable evidence in the repositories, or from what the publisher reports, and says which in the checkpoint note.

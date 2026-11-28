@@ -65,7 +65,7 @@ function board() {
 }
 
 function roleButton(r) {
-  const b = el('button', null, 'role' + (r.kind === 'human' ? ' human' : ''));
+  const b = el('button', null, 'role ' + r.kind);
   b.type = 'button';
   b.setAttribute('aria-pressed', String(selectedRole === r.id));
   const mine = items.filter(a => a.role === r.id);
@@ -74,6 +74,7 @@ function roleButton(r) {
   const c = el('div', null, 'counts');
   c.append(chip(n('in_progress'), 's-in_progress'), chip(n('blocked'), 's-blocked'), chip(n('queued')), chip(n('review'), 's-review'));
   b.append(c);
+  if (r.kind === 'external') b.append(el('small', 'Runs in the image production system'));
   if (r.charterStatus) b.append(el('small', r.charterStatus));
   b.addEventListener('click', () => { selectedRole = selectedRole === r.id ? '' : r.id; $('fRole').value = selectedRole; render(); });
   return b;

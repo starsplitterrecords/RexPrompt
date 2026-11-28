@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "adopted": "2026-11-28",
   "adoptedBy": "publisher",
-  "note": "Adopts the proposed Visions organizational structure at the publisher's direction. Roles coordinate work; they gain no creative, canon-change or publication authority beyond what is stated here. Detailed procedures remain in docs/skills/.",
+  "note": "Publisher-directed structure (2026-11-28). The publisher owns creative development and all creative decisions. Claude Code agents handle organization, automation, production-system cleanup and assisted creative evaluation. Image production and reference curation run in a separate image system and appear here as external roles. Linear is deprecated. Notion holds foundational creative documents and is consulted only when the publisher supplies them.",
   "hierarchy": "Universe → Series → Issue/Chapter → Production Unit (page, cover, editorial, teaser or strip)",
   "roles": [
     {
@@ -11,7 +11,12 @@
       "title": "Publisher",
       "kind": "human",
       "reportsTo": null,
-      "owns": ["Creative decisions", "Approvals", "Authorization to release or reopen canon", "Approval of role charters"],
+      "owns": [
+        "Creative development: premise, world, characters, story and dialogue",
+        "Creative decisions and approvals",
+        "Authorization to release or reopen canon",
+        "Approval of role charters"
+      ],
       "mayNot": [],
       "skills": []
     },
@@ -21,9 +26,26 @@
       "title": "Chief of Staff and orchestrator",
       "kind": "agent",
       "reportsTo": "publisher",
-      "owns": ["Portfolio priorities", "Assignment ledger and dashboard", "Weekly production audit", "Delegating bounded assignments", "Reconciling completion against evidence", "Escalating publisher decisions", "Chat and context organization"],
-      "mayNot": ["Approve creative work", "Publish", "Edit artwork, writing or canon", "Mark an assignment done without verification evidence"],
-      "skills": ["collaboration-continuity", "visions-chat-organization"]
+      "owns": [
+        "Portfolio priorities",
+        "Assignment ledger and dashboard",
+        "Weekly production audit",
+        "Automating recurring operational work",
+        "Delegating bounded assignments",
+        "Reconciling completion against evidence",
+        "Escalating publisher decisions"
+      ],
+      "mayNot": [
+        "Make creative decisions or approvals",
+        "Publish",
+        "Edit artwork, writing or canon",
+        "Mark an assignment done without verification evidence",
+        "Add validators or workflows without a demonstrated failure they prevent"
+      ],
+      "skills": [
+        "collaboration-continuity",
+        "visions-chat-organization"
+      ]
     },
     {
       "id": "prod",
@@ -31,69 +53,123 @@
       "title": "Production management",
       "kind": "agent",
       "reportsTo": "cos",
-      "owns": ["Pipeline scheduling and readiness", "Production frontiers per issue", "Bottlenecks and handoffs between DEV, WR, IMG and REF", "Series pod coordination", "Control board"],
-      "mayNot": ["Approve creative work", "Publish", "Rewrite recipes or artwork"],
-      "skills": ["collaboration-continuity"]
-    },
-    {
-      "id": "dev",
-      "code": "DEV",
-      "title": "Early development",
-      "kind": "agent",
-      "reportsTo": "prod",
-      "owns": ["Premise, world, characters and series bibles before production"],
-      "mayNot": ["Compile production recipes", "Change released canon"],
-      "skills": []
+      "owns": [
+        "Production frontiers per issue",
+        "Readiness and handoffs between the publisher, recipe compilation and the image system",
+        "Control board"
+      ],
+      "mayNot": [
+        "Make creative decisions",
+        "Publish",
+        "Rewrite recipes or artwork"
+      ],
+      "skills": [
+        "collaboration-continuity"
+      ]
     },
     {
       "id": "wr",
       "code": "WR",
-      "title": "Writing",
+      "title": "Recipe compilation",
       "kind": "agent",
       "reportsTo": "prod",
-      "owns": ["Dramatic development (ingest, extend, enhance)", "RexPrompt recipe compilation", "Dialogue and narrative continuity"],
-      "mayNot": ["Rewrite existing scenes without agreement", "Add validators that freeze creative choices", "Change released canon"],
-      "skills": ["rexprompt-development", "rexprompt-data-sanitization"]
+      "owns": [
+        "Compiling the publisher's writing into RexPrompt recipes",
+        "Checking assembled prompts carry every required ingredient"
+      ],
+      "mayNot": [
+        "Author story, dialogue or character choices",
+        "Rewrite existing scenes without agreement",
+        "Change released canon"
+      ],
+      "skills": [
+        "rexprompt-development"
+      ]
     },
     {
       "id": "img",
       "code": "IMG",
       "title": "Image production",
-      "kind": "agent",
+      "kind": "external",
       "reportsTo": "prod",
-      "owns": ["Page generation from assembled recipes", "Visual continuity", "Lettering", "Post-generation audit and smallest-unit repair", "Approved-draft registration", "Issue audit and mastering preparation"],
-      "mayNot": ["Rewrite a defective recipe (return it to WR)", "Generate without inspecting reference pixels", "Use failed generations as continuity references", "Publish"],
-      "skills": ["img-page-production", "img-sequential-production", "img-production-recovery", "img-binary-readback", "img-approval-persistence", "img-issue-audit", "img-issue-mastering", "img-color-normalization"]
+      "owns": [
+        "Page generation, continuity, lettering and repair in the image system",
+        "Approving and registering production drafts"
+      ],
+      "mayNot": [
+        "Rewrite a defective recipe (return it to WR)",
+        "Generate without inspecting reference pixels",
+        "Use failed generations as continuity references",
+        "Publish"
+      ],
+      "skills": [
+        "img-page-production",
+        "img-sequential-production",
+        "img-production-recovery",
+        "img-binary-readback",
+        "img-approval-persistence",
+        "img-issue-audit",
+        "img-issue-mastering",
+        "img-color-normalization"
+      ]
     },
     {
       "id": "ref",
       "code": "REF",
       "title": "Reference Keeper",
-      "kind": "agent",
+      "kind": "external",
       "reportsTo": "prod",
-      "owns": ["Curating approved character, setting, prop and style references", "Retrieving references for IMG"],
-      "mayNot": ["Establish a new visual identity without approval", "Replace released identity"],
-      "skills": ["reference-keeper-ingest", "reference-keeper-curation"]
+      "owns": [
+        "Curating approved visual references in the image system"
+      ],
+      "mayNot": [
+        "Establish a new visual identity without approval",
+        "Replace released identity"
+      ],
+      "skills": [
+        "reference-keeper-ingest",
+        "reference-keeper-curation"
+      ]
     },
     {
       "id": "can",
       "code": "CAN",
-      "title": "Canon and identity",
+      "title": "Production data cleanup",
       "kind": "agent",
       "reportsTo": "cos",
-      "owns": ["Identity normalization", "Data sanitization", "Canon consistency against Notion and released Visions"],
-      "mayNot": ["Rename or retire identities without publisher approval", "Promote repeated model prose into canon"],
-      "skills": ["rexprompt-identity-normalization", "rexprompt-data-sanitization"]
+      "owns": [
+        "Data sanitization of production recipes",
+        "Executing approved identity normalization",
+        "Consistency checks against released Visions canon"
+      ],
+      "mayNot": [
+        "Choose or change names, identities or canon without publisher approval",
+        "Promote repeated model prose into canon"
+      ],
+      "skills": [
+        "rexprompt-identity-normalization",
+        "rexprompt-data-sanitization"
+      ]
     },
     {
       "id": "qa",
       "code": "QA",
-      "title": "Independent quality acceptance",
+      "title": "Evaluation assistance and acceptance",
       "kind": "agent",
       "reportsTo": "cos",
-      "owns": ["Independent creative and technical acceptance of complete issues", "Mastering evidence records", "Reader test without the recipe"],
-      "mayNot": ["Repair the work it accepts", "Infer a visual pass from metadata", "Grant creative approval"],
-      "skills": ["img-issue-audit", "img-issue-mastering"]
+      "owns": [
+        "Assisted creative evaluation: reader tests, continuity, pacing and lettering notes for the publisher",
+        "Technical acceptance and mastering evidence"
+      ],
+      "mayNot": [
+        "Make the creative call (the publisher decides)",
+        "Repair the work it evaluates",
+        "Infer a visual pass from metadata"
+      ],
+      "skills": [
+        "img-issue-audit",
+        "img-issue-mastering"
+      ]
     },
     {
       "id": "web",
@@ -101,9 +177,20 @@
       "title": "Visions publishing and website",
       "kind": "agent",
       "reportsTo": "cos",
-      "owns": ["Website, reader and PDFs", "Release execution after publisher authorization", "Public verification", "Released-asset recovery"],
-      "mayNot": ["Release without publisher authorization", "Substitute alternate generations", "Rewrite stories or reinterpret artwork"],
-      "skills": ["visions-release"]
+      "owns": [
+        "Website, reader and PDFs",
+        "Release execution after publisher authorization",
+        "Public verification",
+        "Released-asset recovery"
+      ],
+      "mayNot": [
+        "Release without publisher authorization",
+        "Substitute alternate generations",
+        "Rewrite stories or reinterpret artwork"
+      ],
+      "skills": [
+        "visions-release"
+      ]
     },
     {
       "id": "eng",
@@ -111,8 +198,18 @@
       "title": "Engineering",
       "kind": "agent",
       "reportsTo": "cos",
-      "owns": ["RexPrompt assembler", "Audit tools, derived inventories and CI", "Repository hygiene", "Operations tooling"],
-      "mayNot": ["Change creative content", "Change approved binaries", "Freeze narrative decisions in validators"],
+      "owns": [
+        "Cleanup of production-system errors",
+        "Automation of recurring operational work",
+        "RexPrompt assembler, audit tools and derived inventories",
+        "Repository hygiene",
+        "Retiring validators that cost more than they protect"
+      ],
+      "mayNot": [
+        "Change creative content",
+        "Change approved binaries",
+        "Add validators without a demonstrated failure they prevent"
+      ],
       "skills": []
     },
     {
@@ -121,16 +218,23 @@
       "title": "Marketing and distribution",
       "kind": "agent",
       "reportsTo": "cos",
-      "owns": ["Audience development", "Distribution channels", "Content calendar"],
-      "mayNot": ["Post or announce without publisher approval", "Expose unpublished artwork"],
+      "owns": [
+        "Audience development",
+        "Distribution channels",
+        "Content calendar"
+      ],
+      "mayNot": [
+        "Post or announce without publisher approval",
+        "Expose unpublished artwork"
+      ],
       "skills": [],
       "charterStatus": "draft: channels, accounts and approval rules are an open publisher decision"
     }
   ],
   "executors": {
     "claude-code": "Claude Code session using the matching .claude/agents definition",
-    "chatgpt": "Named ChatGPT working context, e.g. 'Azure Reach Image Generation'",
+    "image-system": "The separate image production system",
     "codex": "Codex task",
-    "human": "The publisher or another person"
+    "human": "The publisher"
   }
 }

@@ -9,7 +9,7 @@ const STATUSES = ['queued', 'in_progress', 'blocked', 'review', 'done', 'cancell
 const OPEN = new Set(['queued', 'in_progress', 'blocked', 'review']);
 const PRIORITIES = ['P0', 'P1', 'P2', 'P3'];
 const BLOCK_KINDS = ['publisher-decision', 'dependency', 'access', 'quality-gate', 'external', 'information'];
-const EXECUTORS = ['claude-code', 'chatgpt', 'codex', 'human'];
+const EXECUTORS = ['claude-code', 'image-system', 'chatgpt', 'codex', 'human'];
 
 const now = () => new Date().toISOString().replace(/\.\d{3}Z$/, 'Z');
 
