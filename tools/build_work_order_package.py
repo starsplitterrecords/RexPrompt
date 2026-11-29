@@ -150,6 +150,8 @@ def main():
             files[arc] = ROOT / r["image"]
             keeper_files.append({"file": arc, "type": r.get("type"), "name": r.get("name") or "(unnamed)",
                                  "characters": r.get("characters", [])})
+    extras_file = ROOT / "production/references/generic-extras.json"
+    extras = set(read_json(extras_file)["series"].get(series, {}).get("characters", [])) if extras_file.is_file() else set()
     keeper_for = {}  # character id/handle -> Keeper file that shows it
     for k in keeper_files:
         for c in k["characters"]:
@@ -169,6 +171,8 @@ def main():
                 hit = next(((bu, bd) for bu, bd, chars in after if h in chars), None)
             if hit:
                 char_refs[h] = add_approved(hit[0], hit[1])
+            elif h in extras:
+                char_refs[h] = "generic"
             else:  # no approved page yet: a Keeper sheet that lists the character still fixes the look
                 char_refs[h] = keeper_for.get(h)
         name = f"units/{order.index(unit) + 1:03d}__{unit}.txt"
@@ -207,6 +211,9 @@ def main():
             lines.append(f"- Panels: {p['panels']}")
         lines.append(f"- Previous approved page: `{p['previousApproved']}` ({p['previousApprovedUnit']})" if p["previousApproved"] else "- Previous approved page: none yet")
         for h, f in p["characterReferences"].items():
+            if f == "generic":
+                lines.append(f"- {h}: generic extra, no fixed look")
+                continue
             lines.append(f"- {h}: `{f}`" + (" (Keeper sheet: find this character on it)" if f and f.startswith("references/keeper/") else "") if f else f"- {h}: **no approved image yet — this page sets the look; flag it for the publisher**")
         lines.append("")
     lines += ["## Series references", ""]
