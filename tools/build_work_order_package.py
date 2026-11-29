@@ -142,6 +142,19 @@ def main():
         files[arc] = ROOT / d["image"]
         return arc
 
+    keeper = read_json(ROOT / "production/references/reference-keeper-manifest.json")["references"]
+    keeper_files = []
+    for r in keeper.values():
+        if r.get("seriesId") == series and (ROOT / r["image"]).is_file():
+            arc = f"references/keeper/{r.get('type', 'other')}/{Path(r['image']).name}"
+            files[arc] = ROOT / r["image"]
+            keeper_files.append({"file": arc, "type": r.get("type"), "name": r.get("name") or "(unnamed)",
+                                 "characters": r.get("characters", [])})
+    keeper_for = {}  # character id/handle -> Keeper file that shows it
+    for k in keeper_files:
+        for c in k["characters"]:
+            keeper_for.setdefault(c, k["file"])
+
     plan = []
     for pos, unit in enumerate(units, 1):
         u = info["units"].get(unit, {})
@@ -154,20 +167,15 @@ def main():
             hit = next(((bu, bd) for bu, bd, chars in before if h in chars), None)
             if not hit:  # inside a gap: a later approved page of this issue may already show the character
                 hit = next(((bu, bd) for bu, bd, chars in after if h in chars), None)
-            char_refs[h] = add_approved(hit[0], hit[1]) if hit else None
+            if hit:
+                char_refs[h] = add_approved(hit[0], hit[1])
+            else:  # no approved page yet: a Keeper sheet that lists the character still fixes the look
+                char_refs[h] = keeper_for.get(h)
         name = f"units/{order.index(unit) + 1:03d}__{unit}.txt"
         panel_nums = [int(m) for m in re.findall(r"^Panel (\d+):", u.get("text") or "", re.M)]
         plan.append({"sequence": pos, "readingOrder": order.index(unit) + 1, "unit": unit, "recipe": name,
                      "recipeError": u.get("error"), "panels": max(panel_nums) if panel_nums else None, "previousApproved": prev, "previousApprovedUnit": prev_unit,
                      "characterReferences": char_refs})
-
-    keeper = read_json(ROOT / "production/references/reference-keeper-manifest.json")["references"]
-    keeper_files = []
-    for r in keeper.values():
-        if r.get("seriesId") == series and (ROOT / r["image"]).is_file():
-            arc = f"references/keeper/{r.get('type', 'other')}/{Path(r['image']).name}"
-            files[arc] = ROOT / r["image"]
-            keeper_files.append({"file": arc, "type": r.get("type"), "name": r.get("name") or "(unnamed)"})
 
     slug = read_json(ROOT / "production/visual-sources.json")["series"].get(series, {}).get("visionsSlug", series)
     pdf = latest_released_pdf(a.visions, slug, issue_number(issue))
@@ -199,7 +207,7 @@ def main():
             lines.append(f"- Panels: {p['panels']}")
         lines.append(f"- Previous approved page: `{p['previousApproved']}` ({p['previousApprovedUnit']})" if p["previousApproved"] else "- Previous approved page: none yet")
         for h, f in p["characterReferences"].items():
-            lines.append(f"- {h}: `{f}`" if f else f"- {h}: **no approved image yet — this page sets the look; flag it for the publisher**")
+            lines.append(f"- {h}: `{f}`" + (" (Keeper sheet: find this character on it)" if f and f.startswith("references/keeper/") else "") if f else f"- {h}: **no approved image yet — this page sets the look; flag it for the publisher**")
         lines.append("")
     lines += ["## Series references", ""]
     lines += [f"- {k['type']}: {k['name']} — `{k['file']}`" for k in keeper_files] or ["- No Keeper references for this series."]
