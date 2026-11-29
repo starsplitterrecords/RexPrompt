@@ -1,0 +1,722 @@
+{
+ "issue": "rex-fleet::rex-fleet-i03",
+ "label": "Rex Fleet Issue 3",
+ "status": "PROPOSAL - awaiting publisher approval (Option B); not compiled",
+ "date": "2026-11-29",
+ "units": [
+  {
+   "id": "RF_I03_P28",
+   "file": "data/shows/rex-fleet-s1/pages_i03.json",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Incompatible ships hold amid debris.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Locals and refugees carry wounded together.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Dain and Halev reopen shared shelter.",
+     "dialogueIndices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Abby watches Tess remain at the clinic.",
+     "dialogueIndices": [
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "panel": 5,
+     "action": "Venn hears the guilty finding as testimony spreads behind her.",
+     "dialogueIndices": [
+      6,
+      7,
+      8
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Sera",
+     "text": "The damaged ring is holding pressure. We've got people sealing the smaller breaches.",
+     "panel": 3,
+     "confidence": "JUDGMENT",
+     "reason": "Sera's ring-pressure report visually fits P1 (ships/debris), but Sera is named only in P3 and L0-L2 are one Sera/Halev shelter exchange; kept together in P3."
+    },
+    {
+     "index": 1,
+     "speaker": "Halev",
+     "text": "How many families can stay in the heated sections tonight?",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Sera",
+     "text": "Enough to keep moving people out of the exposed rooms. We'll need more space tomorrow.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Naomi",
+     "text": "The transports got through because Abby's ships took the first hits.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Naomi is named in no panel; her line credits Abby's ships, so it sits with Abby in P4 (could also be P3). Order forbids P1/P2."
+    },
+    {
+     "index": 4,
+     "speaker": "Abby",
+     "text": "Tess, can you leave the clinic now?",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 5,
+     "speaker": "Tess",
+     "text": "Not while we've still got patients coming in.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 6,
+     "speaker": "Richard",
+     "text": "The Tal Corvus records have been copied beyond Auric. They can't quietly erase them now.",
+     "panel": 5,
+     "confidence": "JUDGMENT",
+     "reason": "Richard is named in no panel; 'records copied beyond Auric' is the 'testimony spreads behind her' beat of P5."
+    },
+    {
+     "index": 7,
+     "speaker": "Kerr",
+     "text": "The tribunal's finding is removal from command. The order is effective immediately.",
+     "panel": 5,
+     "confidence": "JUDGMENT",
+     "reason": "Kerr delivers the guilty finding Venn hears in P5, but Kerr is not named in the action."
+    },
+    {
+     "index": 8,
+     "speaker": "Venn",
+     "text": "Then the Admiralty can put my reasons beside its decision.",
+     "panel": 5,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 5,
+    "JUDGMENT": 4
+   },
+   "flags": [
+    "Speakers not named in any panel action: Naomi (L3), Richard (L6), Kerr (L7).",
+    "Kerr (@starsplit.soren.kerr) speaks L7 but is not in charactersInline; with promptVisibleCastOnly the generator gets no Kerr reference. Separate issue from mapping, but it affects this page.",
+    "P1 and P2 receive no dialogue (silent establishing panels)."
+   ]
+  },
+  {
+   "id": "RF_I03_P29",
+   "file": "data/shows/rex-fleet-s1/pages_i03.json",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "A mixed public chamber reconvenes.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Dain enters the shelter guarantee.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Halev strikes permanent Fleet authority.",
+     "dialogueIndices": [
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "The principals assent to mutual civilian defense.",
+     "dialogueIndices": [
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "panel": 5,
+     "action": "Jex receives TALI STATUS UNKNOWN.",
+     "dialogueIndices": [
+      7,
+      8,
+      9
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Sera",
+     "text": "Shelter can't stop at tonight. People need permission to live here, not just wait for another departure.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Halev",
+     "text": "We'll offer residency to the Tal Corvus families who want it. Auric will have to fund the housing and repairs.",
+     "panel": 3,
+     "confidence": "JUDGMENT",
+     "reason": "Halev is named in P3; his residency line also answers Sera's P2 shelter line and could sit in P2."
+    },
+    {
+     "index": 2,
+     "speaker": "Naomi",
+     "text": "Our defense agreement can't give Fleet permanent authority over Auric. We just saw what their orders cost us.",
+     "panel": 3,
+     "confidence": "JUDGMENT",
+     "reason": "Naomi is named in no panel, but her line is the P3 action (no permanent Fleet authority)."
+    },
+    {
+     "index": 3,
+     "speaker": "Abby",
+     "text": "And no Shard captain can claim a family because they once lived under our protection.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Abby's limit on Shard captains is one of the terms the principals assent to in P4 (it also continues Naomi's P3 line)."
+    },
+    {
+     "index": 4,
+     "speaker": "Richard",
+     "text": "Witnesses who came here seeking safety stay under Auric's protection. No forced return.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Richard (not named in any action) states a compact term; placed with the principals' assent."
+    },
+    {
+     "index": 5,
+     "speaker": "Tess",
+     "text": "What do we do when another attack comes?",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Tess's question sets up Naomi's mutual-defense answer in P4."
+    },
+    {
+     "index": 6,
+     "speaker": "Naomi",
+     "text": "Auric calls the escorts and the captains who agreed to defend civilians. We respond together, with Auric in charge of its own station.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 7,
+     "speaker": "Jex",
+     "text": "Tali's safehouse is empty. The channel is still dead.",
+     "panel": 5,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 8,
+     "speaker": "Halev",
+     "text": "Do you know if she got out?",
+     "panel": 5,
+     "confidence": "JUDGMENT",
+     "reason": "Halev is not named in P5; his question is part of the Jex/Tali exchange."
+    },
+    {
+     "index": 9,
+     "speaker": "Jex",
+     "text": "No. And I won't call her dead because a signal went missing.",
+     "panel": 5,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 4,
+    "JUDGMENT": 6
+   },
+   "flags": [
+    "P3 action contradicts dialogue: action says 'Halev strikes permanent Fleet authority', but Naomi says that line (L2); Halev's own line (L1) is about residency and housing funding.",
+    "Speakers not named in any panel action: Naomi (L2, L6), Abby (L3), Richard (L4), Tess (L5) (P4 says only 'the principals').",
+    "P1 receives no dialogue (silent establishing panel)."
+   ]
+  },
+  {
+   "id": "RF_I03_P30",
+   "file": "data/shows/rex-fleet-s1/pages_i03.json",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Venn sits in a spare detention-transit compartment without insignia; Naomi stands near Auric observation glass.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Their permitted call begins with the still-precarious residency vote, not a triumphal report.",
+     "dialogueIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "The subject turns from the agreement to Naomi's anger at Venn's absence and Venn's guilty relief at being sent away; hold faces rather than inserting more screens.",
+     "dialogueIndices": [
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Venn can promise neither command nor immediate return. Their last lines acknowledge the unresolved distance.",
+     "dialogueIndices": [
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "panel": 5,
+     "action": "End on their two separate views of incompatible ships guarding the same shelter lights.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Naomi",
+     "text": "Auric approved residency. Some of those families may still be sleeping in the freight hall next month.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Venn",
+     "text": "Halev told me he couldn't offer them permanent rooms.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Naomi",
+     "text": "He can't. But they voted to stop treating the families as temporary cargo.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Venn",
+     "text": "And Fleet jurisdiction?",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Fleet jurisdiction is still about the agreement; P3 begins only when 'the subject turns from the agreement'."
+    },
+    {
+     "index": 4,
+     "speaker": "Naomi",
+     "text": "None permanently. Abby's captains can help, but Auric decides when.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Same: still the agreement."
+    },
+    {
+     "index": 5,
+     "speaker": "Venn",
+     "text": "The Admiralty will have questions about the compact.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Same: Admiralty questions about the compact are still the agreement."
+    },
+    {
+     "index": 6,
+     "speaker": "Naomi",
+     "text": "I know. I was angry when you left. I was angrier when I started wondering if you were glad to go.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 7,
+     "speaker": "Venn",
+     "text": "Some mornings I was relieved to get one clear order. That didn't make your problems go away.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 8,
+     "speaker": "Naomi",
+     "text": "You could have told me that.",
+     "panel": 3,
+     "confidence": "JUDGMENT",
+     "reason": "Naomi's reply to Venn's admission belongs to the P3 exchange; could open P4."
+    },
+    {
+     "index": 9,
+     "speaker": "Venn",
+     "text": "I should have. I'm being sent away without Thunderbreak, but I'll keep looking for a way back.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 10,
+     "speaker": "Naomi",
+     "text": "Then come back with something Auric can actually use.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 11,
+     "speaker": "Venn",
+     "text": "I'll try. I won't promise more than that.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 8,
+    "JUDGMENT": 4
+   },
+   "flags": [
+    "P2 holds 6 lines; P1 and P5 have none (P1 is setup, P5 the closing image).",
+    "P1 places Naomi 'near Auric observation glass' and Venn in a detention compartment; the call is remote, so each panel may need split-screen or cross-cut staging. Not a mapping problem; noted for the image chat."
+   ]
+  },
+  {
+   "id": "RF_I03_EDITOR_ENDMATTER",
+   "file": "data/shows/rex-fleet-s1/editorial_pages.json",
+   "setPromptPanelMode": null,
+   "setPromptPanelModeNote": "Do not set clean mode (layout directives, not sequential panels). The mapping is provided for reference only.",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "A genuine end-matter editorial page, distinct from the existing full-page next-issue teaser. Keep the approved STAR SPLITTER VISIONS / REX FLEET masthead treatment consistent with the other issue pages; identify this as ISSUE 3.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Build the main editorial around the people named in the letter, with a restrained, story-specific painted vignette: recognizable protagonists in a lived-in frontier location, expressing the issue's central choice through gaze, distance, and action. Avoid a generic head collage or a scene copied from the next issue's cover.",
+     "dialogueIndices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Use a clean editorial grid on cool white and pale blue-gray, dark navy serif body text, clear sans-serif section heads, generous line spacing, and restrained gold, green, or red accents. Preserve clear reading order and leave no empty panel-shaped spaces.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 4,
+     "action": "Add a compact WORLD NOTE box that makes the setting human and concrete. In a lower rail, feature NEXT REX FLEET with the approved Issue 4 cover artwork from RF_I04_COVER as a small inset, reproduced faithfully; label it ISSUE 4 and COMING SOON. Do not invent cover art, extra slogans, or plot beyond the supplied copy.",
+     "dialogueIndices": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "panel": 5,
+     "action": "Keep the page composed for a 5:8 portrait page. Do not duplicate the character-head strip, use a yellow cast, or turn the editorial into a story splash. Only scripted masthead, issue identifiers, headings and copy may be readable.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "CAPTION",
+     "text": "FROM THE EDITOR",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Editorial heading; P2 is the main editorial block."
+    },
+    {
+     "index": 1,
+     "speaker": "CAPTION",
+     "text": "A HOME IS NOT A BERTH",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Editorial headline; P2."
+    },
+    {
+     "index": 2,
+     "speaker": "CAPTION",
+     "text": "Auric’s crisis has no clean villain and no easy room to spare. A returning family wants its apartment back; refugees need warmth tonight. Halev has to govern people whose claims are real, while Naomi insists that a temporary berth cannot become a permanent answer.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Editorial body copy; P2 (P3 governs its typography)."
+    },
+    {
+     "index": 3,
+     "speaker": "CAPTION",
+     "text": "Richard and Paul put names and testimony to the choices that left Tal Corvus families without heat or medicine. Abby risks her standing to protect civilians; Billie and Tess discover how far fear can carry a trusted friend. And as Venn faces judgment, the people she rescued are still living with the consequences. When does a rescue become a promise—and who gets to keep it?",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Editorial body copy; P2."
+    },
+    {
+     "index": 4,
+     "speaker": "CAPTION",
+     "text": "A NOTE FROM THE FRONTIER",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 5,
+     "speaker": "CAPTION",
+     "text": "The fast Green Corridor brings more than ships. It accelerates migration, trade, and pressure on housing, so Auric’s old shortage becomes a frontier-wide argument about who belongs.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 6,
+     "speaker": "CAPTION",
+     "text": "NEXT REX FLEET",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 7,
+     "speaker": "DISPLAY",
+     "text": "ISSUE 4",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 8,
+     "speaker": "CAPTION",
+     "text": "The next evacuation window is open. Families are ready to run, but every escort has a different idea of what protection should cost.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 9,
+     "speaker": "CAPTION",
+     "text": "COMING SOON",
+     "panel": 4,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 6,
+    "JUDGMENT": 4
+   },
+   "flags": [
+    "panelPlan entries are layout/art-direction directives for a single splash, not sequential panels. Clean mode would label them 'Panel 1..N', which tells the image model there are N panels. Recommend NOT setting promptPanelMode 'clean' on this unit; mapping is provided only so it is available if the publisher wants it.",
+    "P1 asks for the STAR SPLITTER VISIONS / REX FLEET masthead and 'ISSUE 3', but no dialogue line carries that text. This is a pre-existing gap, not caused by the mapping."
+   ]
+  },
+  {
+   "id": "RF_I03_EDITOR_CLOSE",
+   "file": "data/shows/rex-fleet-s1/editorial_pages.json",
+   "setPromptPanelMode": null,
+   "setPromptPanelModeNote": "Do not set clean mode (layout directives, not sequential panels). The mapping is provided for reference only.",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Single full-page teaser splash. Families move in a thin line through jagged Tal Corvus terrain toward distant boarding lights under violet pre-dawn haze.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Far above or beyond the route, restrained Fleet and Shard silhouettes make clear that multiple armed parties can see the same corridor. Thunderbreak may appear only as a distant recognizable silhouette approaching, not yet intervening.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Keep the civilians visually dominant. Their exposed movement through a known route is the danger.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 4,
+     "action": "Leave the upper sky open for the teaser typography; the last two hook lines should land over the exposed route.",
+     "dialogueIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "CAPTION",
+     "text": "NEXT ISSUE",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Teaser typography sits in the upper sky that P4 reserves."
+    },
+    {
+     "index": 1,
+     "speaker": "CAPTION",
+     "text": "Before dawn on Tal Corvus, families start moving.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Teaser typography sits in the upper sky that P4 reserves."
+    },
+    {
+     "index": 2,
+     "speaker": "CAPTION",
+     "text": "They have one route out.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Teaser typography sits in the upper sky that P4 reserves."
+    },
+    {
+     "index": 3,
+     "speaker": "CAPTION",
+     "text": "One narrow window.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Teaser typography sits in the upper sky that P4 reserves."
+    },
+    {
+     "index": 4,
+     "speaker": "CAPTION",
+     "text": "And this time, it isn’t a secret.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Teaser typography sits in the upper sky that P4 reserves."
+    },
+    {
+     "index": 5,
+     "speaker": "CAPTION",
+     "text": "The Fleet knows where they’re going.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Teaser typography sits in the upper sky that P4 reserves."
+    },
+    {
+     "index": 6,
+     "speaker": "CAPTION",
+     "text": "The Verge knows.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Teaser typography sits in the upper sky that P4 reserves."
+    },
+    {
+     "index": 7,
+     "speaker": "CAPTION",
+     "text": "The Shards know.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Teaser typography sits in the upper sky that P4 reserves."
+    },
+    {
+     "index": 8,
+     "speaker": "CAPTION",
+     "text": "So does everybody who would rather they stayed trapped.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Teaser typography sits in the upper sky that P4 reserves."
+    },
+    {
+     "index": 9,
+     "speaker": "CAPTION",
+     "text": "Thunderbreak's crew has defied the Admiralty.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Teaser typography sits in the upper sky that P4 reserves."
+    },
+    {
+     "index": 10,
+     "speaker": "CAPTION",
+     "text": "Ella Venn has been removed from command.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Teaser typography sits in the upper sky that P4 reserves."
+    },
+    {
+     "index": 11,
+     "speaker": "CAPTION",
+     "text": "And the civilians have already started boarding.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Teaser typography sits in the upper sky that P4 reserves."
+    },
+    {
+     "index": 12,
+     "speaker": "CAPTION",
+     "text": "NEXT: REX FLEET #4",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Teaser typography sits in the upper sky that P4 reserves."
+    },
+    {
+     "index": 13,
+     "speaker": "CAPTION",
+     "text": "THE ROAD IS OPEN.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 14,
+     "speaker": "CAPTION",
+     "text": "SO IS THE FIRING LINE.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 2,
+    "JUDGMENT": 13
+   },
+   "flags": [
+    "panelPlan entries are layout/art-direction directives for a single splash, not sequential panels. Clean mode would label them 'Panel 1..N', which tells the image model there are N panels. Recommend NOT setting promptPanelMode 'clean' on this unit; mapping is provided only so it is available if the publisher wants it. P1 says 'Single full-page teaser splash'.",
+    "All 15 lines map to P4; P1-P3 carry none."
+   ]
+  }
+ ],
+ "counts": {
+  "CLEAR": 25,
+  "JUDGMENT": 31
+ },
+ "verification": "Verification (2026-11-29): I applied each proposed panelPlan to a scratch copy of origin/main bfd2733 outside the repository, re-encoding the gzip+base64 files for Azure Reach. I set promptPanelMode \"clean\" on every listed unit, including the units recommended NOT to switch, so that every mapping was tested. I then ran tools/assemble_recipes.cjs, the real index.html assembler. Every unit assembled without error. Every dialogue line and every panel action appears verbatim in the assembled text, each line with its 'Panel N —' prefix. Compared with the current original-mode output, the only lines removed are the reformatted panel and dialogue lines and Azure's '(Panel N)' subtext lines, which the prefix replaces."
+}
