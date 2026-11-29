@@ -20,7 +20,7 @@ These rules ship as `RULES.md` in every work-order package. They are the only st
 
 - **Recipe** (`units/NNN__UNIT.txt`): the exact instructions for the page. Follow it; do not rewrite it. If it looks wrong, say so and wait.
 - **Previous approved page** (`references/approved/`): immediate continuity, such as costume, damage, lighting, props and positions.
-- **Character references** (`references/approved/`): how each listed character looks.
+- **Character references** (`references/approved/`): how each listed character looks. The publisher attaches them to the chat; match each character to their own reference.
 - **Released issue** (`released/*.pdf`): established looks. Released canon wins over everything else for appearance.
 - **Keeper references** (`references/keeper/`): ships, settings and style.
 - A character marked "no approved image yet" gets their look set by this page. Say so when presenting the page.
@@ -28,9 +28,8 @@ These rules ship as `RULES.md` in every work-order package. They are the only st
 
 ## Output
 
-- 2400 × 3840 px, 5:8 portrait, sRGB PNG.
-- No stretching, squeezing, cropping to fit, added margins or bands.
-- If the tool cannot produce 2400 × 3840, say so plainly. Never upscale a smaller image and present it as a finished page.
+- Generate at the tool's largest portrait size (currently 1024 × 1536). That is the draft. 2400 × 3840 masters are made later, outside this chat.
+- One page per image. No stretching, squeezing, cropping to fit, added margins or bands.
 
 ## Lettering
 
@@ -47,8 +46,8 @@ For each page, give:
    - this image is that unit only
    - its panel count matches the recipe (listed in `ORDER.md`)
    - every recipe line is present, in order, with the right speaker
-   - the characters match their references
-   - the size is 2400 × 3840
+   - for each character: the reference image you matched them to, or "no reference"
+   - each line sits in the panel the recipe assigns it to
 3. **Lettering changes**, if any.
 
 Then wait for the publisher. Do not start the next unit until the page is approved or the publisher says to move on. Never mark anything approved yourself; the publisher uploads approved pages to RexPrompt with their unit IDs.
