@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-11-29T17:03:29Z",
+  "updatedAt": "2026-11-29T17:15:23Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -1605,7 +1605,7 @@
       "role": "publisher",
       "series": null,
       "priority": "P2",
-      "status": "blocked",
+      "status": "done",
       "executor": {
         "platform": "human",
         "context": "Publisher"
@@ -1617,9 +1617,11 @@
       ],
       "approvalBoundary": "A first appearance establishes the character's durable look.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "All first appearances now have references: FoD sheet tagged, Silas sheet added, 39 released-canon crops (#435); FoD hero and villager are generic extras (publisher)."
+      ],
       "createdAt": "2026-11-28T21:02:27Z",
-      "updatedAt": "2026-11-29T16:53:35Z",
+      "updatedAt": "2026-11-29T17:15:23Z",
       "checkpoints": [
         {
           "at": "2026-11-28T21:02:27Z",
@@ -1632,14 +1634,14 @@
           "by": "cos",
           "status": "blocked",
           "note": "Blocked on publisher: Publisher believes the first-appearance images already exist but are not in the Reference Keeper. Supply approved images of @vik.Silas, @fod.lady.raindew, @fod.fodder, C_fod_hero and C_fod_villager."
+        },
+        {
+          "at": "2026-11-29T17:15:23Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
-      ],
-      "blockedBy": {
-        "on": "publisher",
-        "kind": "information",
-        "detail": "Publisher believes the first-appearance images already exist but are not in the Reference Keeper. Supply approved images of @vik.Silas, @fod.lady.raindew, @fod.fodder, C_fod_hero and C_fod_villager.",
-        "since": "2026-11-29T16:53:35Z"
-      }
+      ]
     },
     {
       "id": "OPS-0038",
@@ -2024,7 +2026,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T21:18:49Z",
-      "updatedAt": "2026-11-29T03:49:01Z",
+      "updatedAt": "2026-11-29T17:15:23Z",
       "checkpoints": [
         {
           "at": "2026-11-28T21:18:49Z",
@@ -2043,6 +2045,12 @@
           "by": "cos",
           "status": "queued",
           "note": "Publisher 2026-11-29 approved the 113 ADOPT lines; compiled in PR #425. The remaining art fixes are P18 (rebuild from recipe), P10 typo, P21 speaker labels and attribution, and P04 connector, plus non-dialogue items in operations/writeback/2026-11-28/azure-reach-i01.md."
+        },
+        {
+          "at": "2026-11-29T17:15:23Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Publisher 2026-11-29: Fleur's canon look is long loose hair and magenta trim (P13/P15). Released P03, P05, P08 and P10 draw her off-model; add to the re-release repair list. Reference and visual anchor updated in #437."
         }
       ]
     },
@@ -2190,7 +2198,7 @@
       "role": "web",
       "series": "forces-of-darkness-llc",
       "priority": "P2",
-      "status": "blocked",
+      "status": "in_progress",
       "executor": {
         "platform": "claude-code",
         "context": "WEB agent"
@@ -2204,7 +2212,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-29T16:53:35Z",
-      "updatedAt": "2026-11-29T17:03:29Z",
+      "updatedAt": "2026-11-29T17:15:23Z",
       "checkpoints": [
         {
           "at": "2026-11-29T16:53:35Z",
@@ -2223,14 +2231,14 @@
           "by": "cos",
           "status": "blocked",
           "note": "Blocked on publisher: See OPS-0052"
+        },
+        {
+          "at": "2026-11-29T17:15:23Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Decisions in OPS-0052; WEB implementing numbering, panel crops, release script and schedule on #160."
         }
-      ],
-      "blockedBy": {
-        "on": "publisher",
-        "kind": "publisher-decision",
-        "detail": "See OPS-0052",
-        "since": "2026-11-29T17:03:29Z"
-      }
+      ]
     },
     {
       "id": "OPS-0052",
@@ -2238,7 +2246,7 @@
       "role": "publisher",
       "series": "forces-of-darkness-llc",
       "priority": "P2",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "human",
         "context": "Publisher"
@@ -2250,17 +2258,67 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "Publisher 2026-11-29: strips added on release day; continuous numbering; WEB builds per-strip mobile panel crops; wordmark postponed (provisional stays); daily from 2026-12-01."
+      ],
       "createdAt": "2026-11-29T17:03:29Z",
-      "updatedAt": "2026-11-29T17:03:29Z",
+      "updatedAt": "2026-11-29T17:15:23Z",
       "checkpoints": [
         {
           "at": "2026-11-29T17:03:29Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-11-29T17:15:23Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
+    },
+    {
+      "id": "OPS-0053",
+      "title": "Automate daily Forces of Darkness strip release after #160 merges",
+      "role": "cos",
+      "series": "forces-of-darkness-llc",
+      "priority": "P2",
+      "status": "blocked",
+      "executor": {
+        "platform": "claude-code",
+        "context": "COS"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Scheduled task runs the release script each morning (Eastern) from 2026-12-01 and pushes that day's strip to Visions main; verified on the first release day"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-29T17:15:23Z",
+      "updatedAt": "2026-11-29T17:15:23Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-29T17:15:23Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-11-29T17:15:23Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on OPS-0051: Needs the release script and the merged reader (#160)"
+        }
+      ],
+      "blockedBy": {
+        "on": "OPS-0051",
+        "kind": "dependency",
+        "detail": "Needs the release script and the merged reader (#160)",
+        "since": "2026-11-29T17:15:23Z"
+      }
     }
   ]
 }
