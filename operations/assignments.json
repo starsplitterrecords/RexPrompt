@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-11-29T11:02:14Z",
+  "updatedAt": "2026-11-29T16:45:45Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -1940,7 +1940,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T21:18:49Z",
-      "updatedAt": "2026-11-28T21:36:24Z",
+      "updatedAt": "2026-11-29T16:45:45Z",
       "checkpoints": [
         {
           "at": "2026-11-28T21:18:49Z",
@@ -1953,6 +1953,12 @@
           "by": "cos",
           "status": "queued",
           "note": "Lettering question: released lettering is canon by default; write-back proposals (OPS-0048) align the recipes to it."
+        },
+        {
+          "at": "2026-11-29T16:45:45Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Added from OPS-0048: Azure Reach I1 write-back questions Q1-Q7 (operations/writeback/2026-11-28/azure-reach-i01.md): P01 caption label, P02 line order, 16 ambiguous speakers, P03 summary/panel-plan redraft, P18 rebuild authority, P03 typography, P05 order."
         }
       ]
     },
@@ -2006,7 +2012,7 @@
       "role": "wr",
       "series": null,
       "priority": "P1",
-      "status": "blocked",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -2019,9 +2025,12 @@
       ],
       "approvalBoundary": "Option B: proposals only.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "operations/writeback/2026-11-28/ (#420-#423); approved ADOPT lines compiled in #425",
+        "Four proposals merged; publisher decisions applied in #425 (VIK I2, AZR I1); RF I2 needs no recipe change"
+      ],
       "createdAt": "2026-11-28T21:36:24Z",
-      "updatedAt": "2026-11-29T03:49:01Z",
+      "updatedAt": "2026-11-29T16:45:45Z",
       "checkpoints": [
         {
           "at": "2026-11-28T21:36:24Z",
@@ -2046,14 +2055,26 @@
           "by": "cos",
           "status": "blocked",
           "note": "Decided 2026-11-29: RF I2 (both asks), VIK I2 (all asks), AZR I1 ADOPT lines (PR #425, awaiting merge). Still open: AZR I1 Q1-Q7; DT I1 postponed (OPS-0043)."
+        },
+        {
+          "at": "2026-11-29T16:45:45Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Proposals delivered; remaining decisions moved to OPS-0046 (Azure Q1-Q7) and OPS-0043 (Division Threshold, postponed)."
+        },
+        {
+          "at": "2026-11-29T16:45:45Z",
+          "by": "wr",
+          "status": "review",
+          "note": "Submitted for review"
+        },
+        {
+          "at": "2026-11-29T16:45:45Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
-      ],
-      "blockedBy": {
-        "on": "publisher",
-        "kind": "publisher-decision",
-        "detail": "Four write-back proposals merged (#420-#423, operations/writeback/2026-11-28/). Publisher to decide ASK questions: RF I2 2, VIK I2 4, DT I1 11, AZR I1 7; and approve ADOPT sets (RF 0, VIK 2, DT 20, AZR 113) before WR compiles them.",
-        "since": "2026-11-28T21:51:26Z"
-      }
+      ]
     }
   ]
 }
