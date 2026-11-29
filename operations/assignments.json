@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-11-29T16:53:35Z",
+  "updatedAt": "2026-11-29T17:03:29Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -2190,7 +2190,7 @@
       "role": "web",
       "series": "forces-of-darkness-llc",
       "priority": "P2",
-      "status": "queued",
+      "status": "blocked",
       "executor": {
         "platform": "claude-code",
         "context": "WEB agent"
@@ -2204,10 +2204,58 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-29T16:53:35Z",
-      "updatedAt": "2026-11-29T16:53:35Z",
+      "updatedAt": "2026-11-29T17:03:29Z",
       "checkpoints": [
         {
           "at": "2026-11-29T16:53:35Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-11-29T17:03:29Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "WEB: #160 branch current with main (fab77db); check, build and CI pass; no strips imported (public repo). 22 approved strips, 1774x887 with masthead. Waiting on OPS-0052."
+        },
+        {
+          "at": "2026-11-29T17:03:29Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on publisher: See OPS-0052"
+        }
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "publisher-decision",
+        "detail": "See OPS-0052",
+        "since": "2026-11-29T17:03:29Z"
+      }
+    },
+    {
+      "id": "OPS-0052",
+      "title": "Forces of Darkness reader: release method, numbering, mobile crops, wordmark",
+      "role": "publisher",
+      "series": "forces-of-darkness-llc",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "human",
+        "context": "Publisher"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher decides: (1) add each strip on its release day (recommended) or preload as scheduled (public at once); (2) one continuous strip number across V01/V02 (recommended) or per-volume; (3) WEB measures panel crops per strip for mobile (recommended) or accept approximate fallback; (4) keep provisional wordmark or supply one; plus release start date (proposed one per day from 2026-12-01)."
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-29T17:03:29Z",
+      "updatedAt": "2026-11-29T17:03:29Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-29T17:03:29Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
