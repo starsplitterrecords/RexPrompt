@@ -95,6 +95,16 @@ Each command validates the whole ledger before saving and refuses an invalid cha
 4. Submit for `review` with evidence. COS marks `done` only after checking that evidence.
 5. Never mark creative approval, mastering or release in the ledger. Those are recorded where the skills require: the approved-draft manifest, the quality-evidence register and StarSplitterVisions `main`.
 
+## Work-order packages for the image system
+
+Each work order goes to the image system as one zip per issue, addressed to one image chat:
+
+```bash
+python3 tools/build_work_order_package.py --issue rex-fleet::rex-fleet-i03 --out /tmp/packages
+```
+
+The package contains `ORDER.md` (which chat gets it, the units in reading order, the output spec and per-unit checklist), each unit's assembled recipe, the previous approved page for each unit, the latest approved image of each character the unit shows, the series' Keeper references, the series' latest released issue as a PDF, and a manifest with SHA-256 for every file. Without `--units` it covers every unit of the issue that has no approved draft. The chat for each series comes from `operations/img-chats.json`; chats are named `IMG <Series name>`. Recipes are assembled with `tools/assemble_recipes.cjs`, which runs the assembler from `index.html`.
+
 ## Merge rule
 
 Approved by the publisher on 2026-11-28. COS may merge its own pull requests without asking when every changed file is one of:
