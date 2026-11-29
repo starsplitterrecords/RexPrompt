@@ -103,7 +103,7 @@ Each work order goes to the image system as one zip per issue, addressed to one 
 python3 tools/build_work_order_package.py --issue rex-fleet::rex-fleet-i03 --out /tmp/packages
 ```
 
-The package contains `ORDER.md` (which chat gets it, the units in reading order, the output spec and per-unit checklist), each unit's assembled recipe, the previous approved page for each unit, the latest approved image of each character the unit shows, the series' Keeper references, the series' latest released issue as a PDF, and a manifest with SHA-256 for every file. Without `--units` it covers every unit of the issue that has no approved draft. The chat for each series comes from `operations/img-chats.json`; names marked `"confirmed": false` are defaults to check. Recipes are assembled with `tools/assemble_recipes.cjs`, which runs the assembler from `index.html`.
+The package contains `ORDER.md` (which chat gets it, the units in reading order, the output spec and per-unit checklist), each unit's assembled recipe, the previous approved page for each unit, the latest approved image of each character the unit shows, the series' Keeper references, the series' latest released issue as a PDF, and a manifest with SHA-256 for every file. Without `--units` it covers every unit of the issue that has no approved draft. The chat for each series comes from `operations/img-chats.json`; chats are named `IMG <Series name>`. Recipes are assembled with `tools/assemble_recipes.cjs`, which runs the assembler from `index.html`.
 
 ## Merge rule
 
