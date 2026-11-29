@@ -8,7 +8,8 @@ Without --units, the package covers every unit of the issue's complete-book mani
 that has no approved draft yet, in reading order.
 
 The zip holds, for that issue:
-  ORDER.md                      which IMG chat gets it, order, output spec, per-unit checklist
+  ORDER.md                      which IMG chat gets it, units in order, per-unit sources and panel count
+  RULES.md                      the standing image rules (operations/img-rules.md)
   manifest.json                 machine-readable contents with SHA-256 of every file
   units/NN__UNIT.txt            the exact assembled recipe (RexPrompt's real assembler)
   references/approved/UNIT.ext  approved drafts used as previous-page or character references
@@ -28,7 +29,6 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-MASTER = "2400 × 3840 px, 5:8 portrait, sRGB PNG (docs/standards/source/comic-page-master-standard.md)"
 
 
 def read_json(p):
@@ -156,8 +156,9 @@ def main():
                 hit = next(((bu, bd) for bu, bd, chars in after if h in chars), None)
             char_refs[h] = add_approved(hit[0], hit[1]) if hit else None
         name = f"units/{order.index(unit) + 1:03d}__{unit}.txt"
+        panel_nums = [int(m) for m in re.findall(r"^Panel (\d+):", u.get("text") or "", re.M)]
         plan.append({"sequence": pos, "readingOrder": order.index(unit) + 1, "unit": unit, "recipe": name,
-                     "recipeError": u.get("error"), "previousApproved": prev, "previousApprovedUnit": prev_unit,
+                     "recipeError": u.get("error"), "panels": max(panel_nums) if panel_nums else None, "previousApproved": prev, "previousApprovedUnit": prev_unit,
                      "characterReferences": char_refs})
 
     keeper = read_json(ROOT / "production/references/reference-keeper-manifest.json")["references"]
@@ -176,21 +177,17 @@ def main():
 
     today = dt.date.today().isoformat()
     label = f"{info.get('seriesName', series)} — {info.get('issueLabel', issue)}"
+    rules = (ROOT / "operations/img-rules.md").read_bytes()
+    rules_version = sha256(rules)[:12]
     lines = [
         f"# Work order: {label}",
         "",
         f"**Give this package to the image chat: “{chat}”.** It is for that chat only.",
         "",
-        f"Prepared {today} from RexPrompt. {len(plan)} unit(s), in the order below.",
+        f"Prepared {today} from RexPrompt. {len(plan)} unit(s); each unit is one page. Make them in the order below.",
         "",
-        "## Rules for every unit",
-        f"- Output: {MASTER}. Never stretch; no added margins or bands.",
-        "- Before generating, open the unit's recipe, its previous approved page and every listed character reference. "
-        "Released canon in the PDF governs established looks; the previous approved page governs immediate continuity.",
-        "- Letter exactly as the recipe says. If you improve any wording while generating, write down the final lettered "
-        "text for that unit so it can be written back to the recipe when the page is approved.",
-        "- Work in the listed order; a unit's previous page may be the one you just made once it is approved.",
-        "- Return each approved page through RexPrompt's approved-draft upload, with its unit ID.",
+        f"Follow `RULES.md` (version {rules_version}) for every unit. It covers receiving the package, one unit per page, "
+        f"sources, output size, lettering and how to present each page.",
         "",
         "## Units",
         "",
@@ -198,6 +195,8 @@ def main():
     for p in plan:
         lines.append(f"### {p['sequence']}. {p['unit']} (page {p['readingOrder']} of {len(order)})")
         lines.append(f"- Recipe: `{p['recipe']}`" + (f" — **could not assemble: {p['recipeError']}**" if p["recipeError"] else ""))
+        if p["panels"]:
+            lines.append(f"- Panels: {p['panels']}")
         lines.append(f"- Previous approved page: `{p['previousApproved']}` ({p['previousApprovedUnit']})" if p["previousApproved"] else "- Previous approved page: none yet")
         for h, f in p["characterReferences"].items():
             lines.append(f"- {h}: `{f}`" if f else f"- {h}: **no approved image yet — this page sets the look; flag it for the publisher**")
@@ -210,7 +209,7 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     chat_slug = re.sub(r"[^A-Za-z0-9]+", "-", chat).strip("-")
     zpath = out / f"{chat_slug}__{issue}__{today}.zip"
-    manifest = {"schemaVersion": 1, "issue": a.issue, "chat": chat, "prepared": today, "units": plan,
+    manifest = {"schemaVersion": 1, "issue": a.issue, "chat": chat, "prepared": today, "rulesVersion": rules_version, "units": plan,
                 "keeper": keeper_files, "releasedPdf": pdf_arc, "files": {}}
     with zipfile.ZipFile(zpath, "w", zipfile.ZIP_DEFLATED) as z:
         for p in plan:
@@ -221,6 +220,8 @@ def main():
             data_bytes = Path(src).read_bytes()
             z.writestr(arc, data_bytes, compress_type=zipfile.ZIP_STORED)
             manifest["files"][arc] = sha256(data_bytes)
+        z.writestr("RULES.md", rules)
+        manifest["files"]["RULES.md"] = sha256(rules)
         z.writestr("ORDER.md", "\n".join(lines) + "\n")
         z.writestr("manifest.json", json.dumps(manifest, indent=2) + "\n")
     print(json.dumps({"package": str(zpath), "chat": chat, "units": len(plan),
