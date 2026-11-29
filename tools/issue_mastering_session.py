@@ -23,15 +23,6 @@ FIELDS=["nativePixels","printGeometry","colorProfile","gradeIntent","letteringEx
 def load(path):
     return json.loads(Path(path).read_text(encoding="utf-8"))
 
-def role(unit):
-    s=unit.upper()
-    if "COVER" in s or s.endswith("_P01") and s.startswith("VIK"):return "cover"
-    if "CAST" in s:return "cast"
-    if "ENDMATTER" in s:return "endmatter"
-    if "EDITOR" in s:return "editorial"
-    if "TEASER" in s:return "teaser"
-    return "story"
-
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--series",required=True)
@@ -62,6 +53,12 @@ def main():
     key=args.series+"::"+args.issue
     books=load(ROOT/"production/book-manifests.json")["issues"]
     book=books.get(key)
+    # Unit roles come from the issue structure (cover, opening-editorial, cast,
+    # teaser, closing-editorial, end-matter, ...), the same source the book
+    # builder and master rules use. Anything not listed there is a story page.
+    structure=load(ROOT/"production/issue-structure.json")["issues"].get(key,{})
+    roles={u["unitId"]:u["role"] for u in structure.get("specialUnits",[])}
+    role=lambda unit:roles.get(unit,"story")
     if not book or not book.get("units") or len(book["units"])!=len(set(book["units"])):
         parser.error("Missing or duplicate complete-book units for "+key)
     cmd=[sys.executable,str(ROOT/"tools/master_issue_proofs.py"),
