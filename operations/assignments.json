@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-11-29T16:47:46Z",
+  "updatedAt": "2026-11-29T16:53:35Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -548,7 +548,7 @@
       "role": "web",
       "series": "forces-of-darkness-llc",
       "priority": "P2",
-      "status": "blocked",
+      "status": "in_progress",
       "executor": {
         "platform": "human",
         "context": "Publisher"
@@ -562,7 +562,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-11-29T16:53:35Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -575,14 +575,14 @@
           "by": "web",
           "status": "blocked",
           "note": "Blocked"
+        },
+        {
+          "at": "2026-11-29T16:53:35Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Publisher 2026-11-29: approved shipping the Forces of Darkness reader; COS to use judgement. WEB makes PR #160 merge-ready (OPS-0051); publisher merges after preview."
         }
-      ],
-      "blockedBy": {
-        "on": "publisher",
-        "kind": "publisher-decision",
-        "detail": "The previous decision keeps “Artificial Intelligence” a private reader test. Decide whether and how the daily reader may ship.",
-        "since": "2026-11-28T15:00:00Z"
-      }
+      ]
     },
     {
       "id": "OPS-0012",
@@ -1097,13 +1097,19 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T17:07:44Z",
-      "updatedAt": "2026-11-28T17:07:44Z",
+      "updatedAt": "2026-11-29T16:53:35Z",
       "checkpoints": [
         {
           "at": "2026-11-28T17:07:44Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-11-29T16:53:35Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Publisher 2026-11-29: postponed."
         }
       ]
     },
@@ -1259,7 +1265,7 @@
       "role": "publisher",
       "series": null,
       "priority": "P3",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "human",
         "context": "Publisher"
@@ -1271,9 +1277,11 @@
       ],
       "approvalBoundary": "Until defined, these units stay approved drafts.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "Publisher 2026-11-29: GlobalComix guidance stands (JPG/PNG, no max size, readers 1280/1920 px; cover ~1080x1670 is guidance). Covers, editorial pages and strips stay approved drafts at the generator's native size; no separate master standard while the generator cannot produce one."
+      ],
       "createdAt": "2026-11-28T20:06:08Z",
-      "updatedAt": "2026-11-28T20:22:16Z",
+      "updatedAt": "2026-11-29T16:53:35Z",
       "checkpoints": [
         {
           "at": "2026-11-28T20:06:08Z",
@@ -1286,6 +1294,12 @@
           "by": "cos",
           "status": "queued",
           "note": "Publisher direction 2026-11-28: cover, editorial and strip standards must be compatible with GlobalComix image standards. FAQ: JPG/PNG (or PDF/ZIP/CBZ), no maximum size, readers scale to 1280 px (single) / 1920 px (double). Cover ~1080x1670 is forum guidance only; publisher to confirm the File Requirements in the upload flow."
+        },
+        {
+          "at": "2026-11-29T16:53:35Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
@@ -1553,7 +1567,7 @@
       "role": "publisher",
       "series": null,
       "priority": "P2",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "human",
         "context": "Publisher"
@@ -1565,15 +1579,23 @@
       ],
       "approvalBoundary": "Affects Azure Reach I2, Sunforge I1, Full Performance I1, Stardust I2, Shattering I1 frontiers.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "Publisher 2026-11-29: covers and editorial pages do not hold back the production frontier; they do hold back release."
+      ],
       "createdAt": "2026-11-28T21:02:27Z",
-      "updatedAt": "2026-11-28T21:02:27Z",
+      "updatedAt": "2026-11-29T16:53:35Z",
       "checkpoints": [
         {
           "at": "2026-11-28T21:02:27Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-11-29T16:53:35Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
@@ -1583,7 +1605,7 @@
       "role": "publisher",
       "series": null,
       "priority": "P2",
-      "status": "queued",
+      "status": "blocked",
       "executor": {
         "platform": "human",
         "context": "Publisher"
@@ -1597,15 +1619,27 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T21:02:27Z",
-      "updatedAt": "2026-11-28T21:02:27Z",
+      "updatedAt": "2026-11-29T16:53:35Z",
       "checkpoints": [
         {
           "at": "2026-11-28T21:02:27Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-11-29T16:53:35Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on publisher: Publisher believes the first-appearance images already exist but are not in the Reference Keeper. Supply approved images of @vik.Silas, @fod.lady.raindew, @fod.fodder, C_fod_hero and C_fod_villager."
         }
-      ]
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "information",
+        "detail": "Publisher believes the first-appearance images already exist but are not in the Reference Keeper. Supply approved images of @vik.Silas, @fod.lady.raindew, @fod.fodder, C_fod_hero and C_fod_villager.",
+        "since": "2026-11-29T16:53:35Z"
+      }
     },
     {
       "id": "OPS-0038",
@@ -1819,7 +1853,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T21:15:04Z",
-      "updatedAt": "2026-11-29T03:49:01Z",
+      "updatedAt": "2026-11-29T16:53:35Z",
       "checkpoints": [
         {
           "at": "2026-11-28T21:15:04Z",
@@ -1838,6 +1872,12 @@
           "by": "cos",
           "status": "queued",
           "note": "Publisher 2026-11-29: postponed until the publisher's Division Threshold work day. The write-back proposal (operations/writeback/2026-11-28/division-threshold-i01.md, Q1-Q11) is waiting for that day."
+        },
+        {
+          "at": "2026-11-29T16:53:35Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Publisher 2026-11-29: still postponed."
         }
       ]
     },
@@ -2082,7 +2122,7 @@
       "role": "publisher",
       "series": null,
       "priority": "P1",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "human",
         "context": "Publisher"
@@ -2094,12 +2134,80 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "Publisher approved 2026-11-29 (points 1-5); applied in PR #433. SUN_S1E01_P21 split out as OPS-0050."
+      ],
       "createdAt": "2026-11-29T16:47:46Z",
-      "updatedAt": "2026-11-29T16:47:46Z",
+      "updatedAt": "2026-11-29T16:53:35Z",
       "checkpoints": [
         {
           "at": "2026-11-29T16:47:46Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-11-29T16:53:35Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0050",
+      "title": "Sunforge I1 P21: do the panel actions or the dialogue govern?",
+      "role": "publisher",
+      "series": "sunforge-outlaw",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "human",
+        "context": "Publisher"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher picks; WR redrafts the other to match for approval; then P21 switches to clean panel mode"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-29T16:53:35Z",
+      "updatedAt": "2026-11-29T16:53:35Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-29T16:53:35Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0051",
+      "title": "Make Visions PR #160 (Forces of Darkness reader) merge-ready",
+      "role": "web",
+      "series": "forces-of-darkness-llc",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "WEB agent"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Branch current with main; npm run check and build pass; approved strips imported and dated; preview link for publisher; PR marked ready"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-29T16:53:35Z",
+      "updatedAt": "2026-11-29T16:53:35Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-29T16:53:35Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
