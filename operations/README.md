@@ -93,7 +93,8 @@ Each command validates the whole ledger before saving and refuses an invalid cha
 2. Record the assignment as started before working, and as blocked as soon as you cannot continue. Name exactly who must act.
 3. Put results in the repository, not only in conversation.
 4. Submit for `review` with evidence. COS marks `done` only after checking that evidence.
-5. Never mark creative approval, mastering or release in the ledger. Those are recorded where the skills require: the approved-draft manifest, the quality-evidence register and StarSplitterVisions `main`.
+5. Every decision asked of the publisher is recorded in the ledger as a `publisher` assignment (or a block on `publisher`) in the same change that asks it, so the dashboard's publisher queue is the complete list. Chat is never the only record of an open question.
+6. Never mark creative approval, mastering or release in the ledger. Those are recorded where the skills require: the approved-draft manifest, the quality-evidence register and StarSplitterVisions `main`.
 
 ## Work-order packages for the image system
 
