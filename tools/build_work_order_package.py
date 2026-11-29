@@ -177,7 +177,8 @@ def main():
                 char_refs[h] = keeper_for.get(h)
         name = f"units/{order.index(unit) + 1:03d}__{unit}.txt"
         panel_nums = [int(m) for m in re.findall(r"^Panel (\d+):", u.get("text") or "", re.M)]
-        plan.append({"sequence": pos, "readingOrder": order.index(unit) + 1, "unit": unit, "recipe": name,
+        canon = {h: keeper_for[h] for h in u.get("characters", []) if h in keeper_for and char_refs.get(h) != keeper_for[h]}
+        plan.append({"sequence": pos, "canonReferences": canon, "readingOrder": order.index(unit) + 1, "unit": unit, "recipe": name,
                      "recipeError": u.get("error"), "panels": max(panel_nums) if panel_nums else None, "previousApproved": prev, "previousApprovedUnit": prev_unit,
                      "characterReferences": char_refs})
 
@@ -213,6 +214,9 @@ def main():
         for h, f in p["characterReferences"].items():
             if f == "generic":
                 lines.append(f"- {h}: generic extra, no fixed look")
+                continue
+            if f and h in p["canonReferences"]:
+                lines.append(f"- {h}: canon look `{p['canonReferences'][h]}`; latest approved page `{f}`")
                 continue
             lines.append(f"- {h}: `{f}`" + (" (Keeper sheet: find this character on it)" if f and f.startswith("references/keeper/") else "") if f else f"- {h}: **no approved image yet — this page sets the look; flag it for the publisher**")
         lines.append("")
