@@ -1,0 +1,1615 @@
+{
+ "assignment": "OPS-0060",
+ "series": "rex-fleet",
+ "issue": "rex-fleet::rex-fleet-i12",
+ "status": "PROPOSAL — publisher approval required (Option B); not compiled",
+ "base": "origin/main a0bc606f",
+ "source": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64",
+ "howToApply": "For each story unit: replace dialogueInline and panelPlan with the values here, set promptPanelMode to 'clean', and apply otherFields (dotted paths; pageLayout.panels[N] is the 1-based panel number; charactersInline and directionInline replace the whole field). Dialogue items carry no subtext; panel ownership is in panelPlan[].dialogueIndices. All other fields are unchanged. nonStoryProposals are separate publisher decisions on data/shows/rex-fleet-s1/editorial_pages.json and are not applied with the story units.",
+ "unitsUnchanged": [
+  "RF_I12_COVER",
+  "RF_I12_EDITOR_OPEN",
+  "RF_I12_CAST",
+  "RF_I12_EDITOR_CLOSE"
+ ],
+ "dialogueChanged": [
+  "RF_I12_P02",
+  "RF_I12_P03",
+  "RF_I12_P04",
+  "RF_I12_P08",
+  "RF_I12_P10",
+  "RF_I12_P14",
+  "RF_I12_P16",
+  "RF_I12_P17",
+  "RF_I12_P18",
+  "RF_I12_P20"
+ ],
+ "dialogueUnchanged": [
+  "RF_I12_P01",
+  "RF_I12_P05",
+  "RF_I12_P06",
+  "RF_I12_P07",
+  "RF_I12_P09",
+  "RF_I12_P11",
+  "RF_I12_P12",
+  "RF_I12_P13",
+  "RF_I12_P15",
+  "RF_I12_P19",
+  "RF_I12_P21"
+ ],
+ "units": [
+  {
+   "unit": "RF_I12_P01",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64 (gzip-base64 list; record id RF_I12_P01)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.cael.dominion",
+     "speaker": "Dominion",
+     "text": "The ceasefire expires at 0600."
+    },
+    {
+     "handle": "@starsplit.halev",
+     "speaker": "Halev",
+     "text": "My people won't stop using the Gate because that clock runs down."
+    },
+    {
+     "handle": "@starsplit.ella.venn",
+     "speaker": "Venn",
+     "text": "And the first ship caught between orders will belong to neither side."
+    },
+    {
+     "handle": "@starsplit.cael.dominion",
+     "speaker": "Dominion",
+     "text": "My officers need to know whether to hold fire at dawn."
+    },
+    {
+     "handle": "@starsplit.halev",
+     "speaker": "Halev",
+     "text": "I'd prefer they knew before another freighter arrived."
+    },
+    {
+     "handle": "@starsplit.ella.venn",
+     "speaker": "Venn",
+     "text": "Then put an extension on the table. We can fight over who controls it afterward."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "The Relic Court. The ceasefire clock on the wall, the live Auric Gate traffic feed beside it. Dominion at the head of the Fleet side, Venn seated beside him as Fleet's negotiator; Halev opposite. Dominion states the deadline.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Halev glances from the clock to the traffic feed.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Venn, hands folded on the draft, doesn't look at the clock.",
+     "dialogueIndices": [
+      2
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Dominion, Halev and Venn around the table; Venn makes him say what the meeting is for.",
+     "dialogueIndices": [
+      3,
+      4,
+      5
+     ]
+    }
+   ],
+   "note": "Unchanged dialogue. Fixes the speaker-keyed panel notes (each speaker had been given a fixed panel); every line now sits in reading order. Venn is placed at the table as Fleet's negotiator."
+  },
+  {
+   "unit": "RF_I12_P02",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64 (gzip-base64 list; record id RF_I12_P02)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "Before anybody decides anything—page fourteen."
+    },
+    {
+     "handle": "@starsplit.cael.dominion",
+     "speaker": "Dominion",
+     "text": "What am I looking at?"
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "Same account tree. Reserve buys, the man who stabbed me, Shatterforge vent relays."
+    },
+    {
+     "handle": "@starsplit.cael.dominion",
+     "speaker": "Dominion",
+     "text": "Whose account?"
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "That's the page I don't have."
+    },
+    {
+     "handle": "@starsplit.halev",
+     "speaker": "Halev",
+     "text": "Copies?"
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "Enough that killing me would waste everyone's morning."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Jex arrives late enough to interrupt the formal opening and slides physical ledger copies down the court table past Halev.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Jex opens Dominion's copy to page fourteen himself, leaning over the Admiral's shoulder.",
+     "dialogueIndices": [
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Small. The transaction tree lies beside Abby's sabotage packet; its root line ends in a blank.",
+     "dialogueIndices": [
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Large. Halev holds up his copy while Jex keeps dealing them out around the table.",
+     "dialogueIndices": [
+      5,
+      6
+     ]
+    }
+   ],
+   "note": "Adds \"Whose account?\" / \"That's the page I don't have.\", which keeps the financier unknown (protected) in Jex's deadpan rather than in a caveat. The rest is unchanged."
+  },
+  {
+   "unit": "RF_I12_P03",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64 (gzip-base64 list; record id RF_I12_P03)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.cael.dominion",
+     "speaker": "Dominion",
+     "text": "You want Shard ships inside Fleet beacon control."
+    },
+    {
+     "handle": "@starsplit.abby.saville",
+     "speaker": "Abby",
+     "text": "My ships were inside your shields at the Gate."
+    },
+    {
+     "handle": "@starsplit.cael.dominion",
+     "speaker": "Dominion",
+     "text": "During a battle. I could see where your guns were pointed."
+    },
+    {
+     "handle": "@starsplit.abby.saville",
+     "speaker": "Abby",
+     "text": "You were watching me. I was watching Pike."
+    },
+    {
+     "handle": "@starsplit.cael.dominion",
+     "speaker": "Dominion",
+     "text": "And when your seven captains disagree with you?"
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "They made their own choice at the Gate. Abby didn't make them cross."
+    },
+    {
+     "handle": "@starsplit.abby.saville",
+     "speaker": "Abby",
+     "text": "They can refuse me too. I'm not asking you to pretend otherwise."
+    },
+    {
+     "handle": "@starsplit.cael.dominion",
+     "speaker": "Dominion",
+     "text": "That's a schedule, not a chain of command."
+    },
+    {
+     "handle": "@starsplit.abby.saville",
+     "speaker": "Abby",
+     "text": "Yes."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Dominion taps the mixed-escort clause on the draft, across the table from Abby; Tess sits beside her.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Abby pulls up the Gate replay: her ships physically inside Fleet shield geometry.",
+     "dialogueIndices": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Dominion leans back; Tess answers before Abby can.",
+     "dialogueIndices": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Dominion looks at the clause again. Abby doesn't fill the silence.",
+     "dialogueIndices": [
+      7,
+      8
+     ]
+    }
+   ],
+   "note": "Cut \"We both knew what could happen.\" (explains). Added FP's close: \"That's a schedule, not a chain of command.\" / \"Yes.\" Abby's one word is the signature beat."
+  },
+  {
+   "unit": "RF_I12_P04",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64 (gzip-base64 list; record id RF_I12_P04)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.halev",
+     "speaker": "Halev",
+     "text": "If Verge crews fly the route, Verge gets a say before somebody closes it."
+    },
+    {
+     "handle": "@starsplit.ella.venn",
+     "speaker": "Venn",
+     "text": "They do. I'm not asking Auric to hand its doors to Fleet."
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "Then who's reading the timing marks?"
+    },
+    {
+     "handle": "@starsplit.halev",
+     "speaker": "Halev",
+     "text": "There's a chair."
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "Page three. 'Fleet timing authority.'"
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "You left that for your officers to interpret."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Halev and Venn negotiate the closure clause across the table. Behind them Billie walks in uninvited and takes a draft from an aide.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Small. Billie, standing, already flipping to page three.",
+     "dialogueIndices": [
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Large. Halev gestures to an empty chair; Billie ignores it and puts her finger on the line on page three. Halev and Venn look at the line, not at her.",
+     "dialogueIndices": [
+      3,
+      4,
+      5
+     ]
+    }
+   ],
+   "note": "\"What are you seeing?\" became Halev's \"There's a chair.\" (warmth, an arrangement), which Billie ignores. That sets up P06, where she never sits. Fixes the authored Panel 2/3/4 notes on a three-panel page."
+  },
+  {
+   "unit": "RF_I12_P05",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64 (gzip-base64 list; record id RF_I12_P05)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "Fleet clock. Fleet beacons. Fleet decides who's late."
+    },
+    {
+     "handle": "@starsplit.abby.saville",
+     "speaker": "Abby",
+     "text": "My captains could follow every mark and still have Fleet call us late."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "Mercy of Dawn happened without it."
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "Never said it didn't."
+    },
+    {
+     "handle": "@starsplit.ella.venn",
+     "speaker": "Venn",
+     "text": "The Gate still needs one clock."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "One clock. Not one owner."
+    },
+    {
+     "handle": "@starsplit.halev",
+     "speaker": "Halev",
+     "text": "Then write shared timing."
+    },
+    {
+     "handle": "@starsplit.cael.dominion",
+     "speaker": "Dominion",
+     "text": "How?"
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Two parties publish the mark. Same for a closure."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Billie taps the three Fleet-controlled terms on the draft one by one.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Abby backs the objection; Tess, beside her, names Mercy of Dawn.",
+     "dialogueIndices": [
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Billie doesn't defend herself.",
+     "dialogueIndices": [
+      3
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Small. Venn points to the one Gate clock; Naomi answers across the table.",
+     "dialogueIndices": [
+      4,
+      5
+     ]
+    },
+    {
+     "panel": 5,
+     "action": "Large. Halev orders shared timing into the draft; Naomi reaches across and rewrites 'Fleet timing authority' as 'shared timing' while Dominion makes her define it.",
+     "dialogueIndices": [
+      6,
+      7,
+      8
+     ]
+    }
+   ],
+   "note": "Unchanged dialogue; it already works (\"One clock. Not one owner.\"; \"Never said it didn't.\"). Mapping only."
+  },
+  {
+   "unit": "RF_I12_P06",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64 (gzip-base64 list; record id RF_I12_P06)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Billie drops a Shard coin on the draft to hold down page three while the clerk makes the change.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Billie stays standing beside the empty chair.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "The coin stays on the page through the next round of edits.",
+     "dialogueIndices": []
+    }
+   ],
+   "otherFields": {
+    "charactersInline": [
+     {
+      "name": "Billie Rusk",
+      "handle": "@starsplit.billie.rusk"
+     }
+    ]
+   },
+   "note": "Unchanged; silent on purpose. Billie is added to the cast (the page draws her but listed nobody)."
+  },
+  {
+   "unit": "RF_I12_P07",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64 (gzip-base64 list; record id RF_I12_P07)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.ella.venn",
+     "speaker": "Venn",
+     "text": "Published windows. Mixed escorts. Weapons cold inside the civilian perimeter."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "'Unless fired on' comes out."
+    },
+    {
+     "handle": "@starsplit.ella.venn",
+     "speaker": "Venn",
+     "text": "Agreed. No first fire."
+    },
+    {
+     "handle": "@starsplit.sera.dain",
+     "speaker": "Sera",
+     "text": "Civilian cargo moves before military repositioning."
+    },
+    {
+     "handle": "@starsplit.cael.dominion",
+     "speaker": "Dominion",
+     "text": "Who closes the Gate?"
+    },
+    {
+     "handle": "@starsplit.halev",
+     "speaker": "Halev",
+     "text": "Two parties."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Unless the Gate itself is failing."
+    },
+    {
+     "handle": "@starsplit.selene.stormwell",
+     "speaker": "Selene",
+     "text": "And everyone gets the same raw logs. Keep your own interpretation."
+    },
+    {
+     "handle": "@starsplit.cael.dominion",
+     "speaker": "Dominion",
+     "text": "Thirty days. Auric Gate."
+    },
+    {
+     "handle": "@starsplit.abby.saville",
+     "speaker": "Abby",
+     "text": "Long enough to find out if this works."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "The Accord is written live on a shared projected draft; Selene, Venn, Naomi, Halev, Sera, Dominion and Abby work around the table, sleeves up, not ceremonial.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Venn reads the weapons clause aloud; Naomi catches the loophole and edits it on the draft.",
+     "dialogueIndices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Sera adds the civilian-cargo priority clause.",
+     "dialogueIndices": [
+      3
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Dominion tests emergency closure; Halev answers with the two-party mechanism and Naomi adds the measured Gate-failure exception, shown separately on the draft.",
+     "dialogueIndices": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "panel": 5,
+     "action": "Selene adds the shared-log clause.",
+     "dialogueIndices": [
+      7
+     ]
+    },
+    {
+     "panel": 6,
+     "action": "Dominion enters the trial limit on the draft by hand. Abby reads it over his shoulder.",
+     "dialogueIndices": [
+      8,
+      9
+     ]
+    }
+   ],
+   "note": "Unchanged dialogue (ten short balloons across six panels). Fixes the defect: the cargo-priority line is now Sera's in both action and dialogue, matching the direction."
+  },
+  {
+   "unit": "RF_I12_P08",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64 (gzip-base64 list; record id RF_I12_P08)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.ella.venn",
+     "speaker": "Venn",
+     "text": "Thirty days."
+    },
+    {
+     "handle": "@starsplit.abby.saville",
+     "speaker": "Abby",
+     "text": "I thought you'd refuse to put my captains on the same schedule as yours."
+    },
+    {
+     "handle": "@starsplit.ella.venn",
+     "speaker": "Venn",
+     "text": "I thought you'd demand a permanent place at the Gate."
+    },
+    {
+     "handle": "@starsplit.ella.venn",
+     "speaker": "Venn",
+     "text": "I still don't know whether I can trust all seven of them."
+    },
+    {
+     "handle": "@starsplit.abby.saville",
+     "speaker": "Abby",
+     "text": "Neither do I. I know which seven held their places when it mattered."
+    },
+    {
+     "handle": "@starsplit.ella.venn",
+     "speaker": "Venn",
+     "text": "If one of them breaks the agreement, I won't have time to call you before I act."
+    },
+    {
+     "handle": "@starsplit.abby.saville",
+     "speaker": "Abby",
+     "text": "Then don't. Just make sure you know which ship you're aiming at."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "After the room breaks into clerks and signatures, Venn and Abby meet at the edge of the table over the final thirty-day line.",
+     "dialogueIndices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Neither offers a hand.",
+     "dialogueIndices": [
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "They step apart toward their own people.",
+     "dialogueIndices": [
+      5,
+      6
+     ]
+    }
+   ],
+   "note": "One cut: \"Neither of us got what we came in asking for.\" (it explains the two lines before it). The rest stays. Fixes the authored Panel 3/4 notes on a three-panel page."
+  },
+  {
+   "unit": "RF_I12_P09",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64 (gzip-base64 list; record id RF_I12_P09)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Dusk at Auric Gate.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Small. New shared-timing markers replace the old Fleet-only labels on the control displays.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Large. Verge, Fleet and Abby-aligned Shard crews stand at the launch board together, awkwardly sharing one countdown.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "Unchanged; silent on purpose."
+  },
+  {
+   "unit": "RF_I12_P10",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64 (gzip-base64 list; record id RF_I12_P10)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.ella.venn",
+     "speaker": "Venn",
+     "text": "Green One, shared mark in ten."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Verge confirms."
+    },
+    {
+     "handle": "@starsplit.abby.saville",
+     "speaker": "Abby",
+     "text": "Shard escort confirms."
+    },
+    {
+     "handle": "@starsplit.ella.venn",
+     "speaker": "Venn",
+     "text": "Mark."
+    },
+    {
+     "handle": "@starsplit.deka",
+     "speaker": "Deka",
+     "text": "The lane's ours to cover."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Thunderbreak command. The first Accord convoy waits on the board. Venn at the coordination station calls the countdown; Deka in the command chair.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Split: Naomi in Sunlash and Abby on Scythe, each checking the same mark on her own instruments.",
+     "dialogueIndices": [
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Small. Three displays that look nothing alike show the same measured window.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 4,
+     "action": "Large. The convoy crosses after all three confirmations show. Deka turns to her helm.",
+     "dialogueIndices": [
+      3,
+      4
+     ]
+    }
+   ],
+   "otherFields": {
+    "charactersInline": [
+     {
+      "name": "Commodore Ella Venn",
+      "handle": "@starsplit.ella.venn"
+     },
+     {
+      "name": "Captain Naomi Sol",
+      "handle": "@starsplit.naomi.sol"
+     },
+     {
+      "name": "Abby Saville",
+      "handle": "@starsplit.abby.saville"
+     },
+     {
+      "name": "Lieutenant Erin Deka",
+      "handle": "@starsplit.deka"
+     }
+    ],
+    "directionInline": [
+     "Make the distinction explicit visually: authority is shared, physics is not negotiated. Fleet, Verge and Shard crews can use different interfaces and procedures while measuring the same transit condition. Venn calls the shared mark from Thunderbreak's coordination station; Deka commands the ship."
+    ]
+   },
+   "note": "Venn-arc change: Venn keeps the shared mark (a cross-faction call) and Deka takes the ship's part with \"The lane's ours to cover.\" (from FP). Panel 3 is now silent, so the agreement of the instruments is shown, not said."
+  },
+  {
+   "unit": "RF_I12_P11",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64 (gzip-base64 list; record id RF_I12_P11)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Blue Two, don't bunch up just because we have company."
+    },
+    {
+     "handle": "PILOT",
+     "speaker": "Pilot",
+     "text": "Trying to be friendly."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Try flying."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Sunlash's cockpit. On Naomi's display one Verge escort drifts too close to its Shard partner.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Naomi on comm; the Blue Two pilot answers, embarrassed.",
+     "dialogueIndices": [
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "The two ships ease apart to a workable distance.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "Unchanged dialogue; it already works (\"Try flying.\"). Fixes the authored Panel 2/3/4 notes on a three-panel page; the last panel is silent."
+  },
+  {
+   "unit": "RF_I12_P12",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64 (gzip-base64 list; record id RF_I12_P12)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "Same mark. Keep your own spacing."
+    },
+    {
+     "handle": "SHARD PILOT",
+     "speaker": "Shard Pilot",
+     "text": "Fleet's early."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "No. You're late."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Gravefire's bridge. Tess watches a Shard escort slip behind the shared mark; its young pilot on her comm.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Tess checks the mark against Gravefire's own clock.",
+     "dialogueIndices": [
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "The escort's clock resets; the formation moves on and Tess turns to the next ship.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "Unchanged dialogue; it already works (\"No. You're late.\"). Fixes the authored Panel 2/3/4 notes on a three-panel page."
+  },
+  {
+   "unit": "RF_I12_P13",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64 (gzip-base64 list; record id RF_I12_P13)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "The First Accord Convoy passes through the measured Gate window under mixed escort.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Civilian cargo goes ahead; military repositioning ships wait their turn.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Small. The escorts stay different: different hulls, markings and habits.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 4,
+     "action": "Large. The route works; the escorts stay separate.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "Unchanged; silent on purpose."
+  },
+  {
+   "unit": "RF_I12_P14",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64 (gzip-base64 list; record id RF_I12_P14)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.silent.triarch.trade",
+     "speaker": "Trade Mask",
+     "text": "One Gate. Every shipment still needs someone to book passage."
+    },
+    {
+     "handle": "@starsplit.silent.triarch.fear",
+     "speaker": "Fear Mask",
+     "text": "Thirty days on copied clocks. Copies can disagree."
+    },
+    {
+     "handle": "@starsplit.emissary",
+     "speaker": "Emissary",
+     "text": "Saville's ships are escorting freighters right now. We could stop them."
+    },
+    {
+     "handle": "@starsplit.silent.triarch.trade",
+     "speaker": "Trade Mask",
+     "text": "And lose the customers we still have? Not yet."
+    },
+    {
+     "handle": "@starsplit.silent.triarch.raid",
+     "speaker": "Raid Mask",
+     "text": "Hold our ships outside the approach. Let them make it valuable."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "The mostly empty Arena Vault. The Trade, Fear and Raid Masks at their places; the emissary standing.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Trade studies the one-Gate cargo bottleneck; Fear watches the thirty-day trial clock.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "The emissary points to Saville's escorts on the feed.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "The Raid Mask holds its ships beyond the approach.",
+     "dialogueIndices": [
+      4
+     ]
+    }
+   ],
+   "note": "Fear's line comes from FP and is now clinical rather than explained. Raid's \"Let them make it valuable\" is patience with a threat inside it. Trade and the emissary are unchanged."
+  },
+  {
+   "unit": "RF_I12_P15",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64 (gzip-base64 list; record id RF_I12_P15)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "OFFICER",
+     "speaker": "Officer",
+     "text": "They changed the timing clause."
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "Fleet doesn't own the clock anymore. Abby got that much."
+    },
+    {
+     "handle": "OFFICER",
+     "speaker": "Officer",
+     "text": "So why aren't we joining the escort?"
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "I took these ships out to fight Fleet. My crews didn't sign up to escort it home."
+    },
+    {
+     "handle": "OFFICER",
+     "speaker": "Officer",
+     "text": "Some of them watched you save that skiff."
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "They can ask me about it when we're alone. Keep us outside the formation."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Ashfang's command deck. Billie watches the shared convoy cross from outside the Accord formation.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Her officer, beside her, notes the change to the document and asks.",
+     "dialogueIndices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Billie doesn't look away from the convoy.",
+     "dialogueIndices": [
+      3
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "The officer tries once more. Billie checks Ashfang's fuel count and keeps the ship outside the formation, guns off the lane.",
+     "dialogueIndices": [
+      4,
+      5
+     ]
+    }
+   ],
+   "note": "Unchanged dialogue; it already works (\"They can ask me about it when we're alone.\"). Mapping only. The fuel-count check (FP) picks up her I4 fuel loss without a word."
+  },
+  {
+   "unit": "RF_I12_P16",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64 (gzip-base64 list; record id RF_I12_P16)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.selene.stormwell",
+     "speaker": "Selene",
+     "text": "Three accounts. One crossing."
+    },
+    {
+     "handle": "@starsplit.selene.stormwell",
+     "speaker": "Selene",
+     "text": "Fleet says restraint. Verge says navigation. Shards say their captains."
+    },
+    {
+     "handle": "DISPLAY",
+     "speaker": "DISPLAY",
+     "text": "GATE EXIT — 04:18:22 / FLEET · VERGE · SHARD"
+    },
+    {
+     "handle": "@starsplit.selene.stormwell",
+     "speaker": "Selene",
+     "text": "Keep the disagreements. Lock the telemetry."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Selene works alone at an ordinary analysis desk, Fleet, Verge and Shard after-action files open side by side.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "The three annotations disagree about who led and why; the raw Gate-exit timestamps and tracks line up.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Selene tags each disagreement instead of rewriting it into one account.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 4,
+     "action": "A display locks the shared telemetry, each source report still attached to its provenance.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 5,
+     "action": "Selene closes the working file with the unresolved questions still visible.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "Adds one procedural list from FP, so the disagreement is shown, not summarized. The display and Selene's closing line are unchanged."
+  },
+  {
+   "unit": "RF_I12_P17",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64 (gzip-base64 list; record id RF_I12_P17)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "I'm putting the hazard corrections on the open band. Bookings still cost money."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "You're still charging."
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "I lost my stores, not my arithmetic."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Nothing from Tali?"
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Then take the lighter crate. I'll carry the other one."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Auric governor chamber. Jex helps unload newly arrived crates because his staff are overwhelmed; Naomi pries open a crate beside him.",
+     "dialogueIndices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Naomi's eyes go to Jex's separate slate propped on a crate: Tali's last route token, no return.",
+     "dialogueIndices": [
+      3
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Small. Jex looks at the slate a beat, then lifts the next crate. He doesn't hide it this time.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 4,
+     "action": "Naomi takes the heavier crate. Jex keeps the lighter one and his route receiver; they go back to unloading.",
+     "dialogueIndices": [
+      4
+     ]
+    }
+   ],
+   "note": "Cut Jex's \"I'd spend the day staring at that slate\" (explains). On Tali he goes silent, as his register requires, and Naomi's \"Then take the lighter crate\" answers the silence."
+  },
+  {
+   "unit": "RF_I12_P18",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64 (gzip-base64 list; record id RF_I12_P18)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.child",
+     "speaker": "Child",
+     "text": "Captain?"
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "What's wrong?"
+    },
+    {
+     "handle": "@starsplit.child",
+     "speaker": "Child",
+     "text": "My mother said five minutes. That was forever ago."
+    },
+    {
+     "handle": "@starsplit.child",
+     "speaker": "Child",
+     "text": "Do they always come back?"
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "She's right there. I can see her."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "Move that toolbox. There's room."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Gravefire's quiet berth. Tess rests on a service bench, left forearm still bandaged, while dock crews work on the scored radiator behind her. A child from the convoy hovers near the gangway.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "The child points across the dock to the intake desk where their mother is filling out arrival papers.",
+     "dialogueIndices": [
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Tess looks at the desk, then at the child.",
+     "dialogueIndices": [
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Tess shifts a small toolbox with her good arm; the child sits beside her and they wait, the working dock in view.",
+     "dialogueIndices": [
+      5
+     ]
+    }
+   ],
+   "otherFields": {
+    "charactersInline": [
+     {
+      "name": "Tessa Banks",
+      "handle": "@starsplit.tessa.banks"
+     },
+     {
+      "name": "Child",
+      "handle": "@starsplit.child"
+     }
+    ]
+   },
+   "note": "FP's \"Do they always come back?\" gives the season's missing people (Abby, Tali) one plain question. Tess answers only what she can see, which is her register. Fixes the defect: the speaker is now Child (handle child) and the duplicate \"Kid\" cast entry is gone."
+  },
+  {
+   "unit": "RF_I12_P19",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64 (gzip-base64 list; record id RF_I12_P19)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Dawn. The second Accord convoy forms with less hesitation than the first.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Small. Crews still check one another's clocks; nobody explains the procedure.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Large. Civilian freighters take the front positions; military ships wait behind.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "Unchanged; silent on purpose."
+  },
+  {
+   "unit": "RF_I12_P20",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64 (gzip-base64 list; record id RF_I12_P20)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "You came back."
+    },
+    {
+     "handle": "@starsplit.ella.venn",
+     "speaker": "Venn",
+     "text": "You kept asking whether I would."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "I stopped asking when you stopped answering."
+    },
+    {
+     "handle": "@starsplit.ella.venn",
+     "speaker": "Venn",
+     "text": "It was easier."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "For you."
+    },
+    {
+     "handle": "@starsplit.ella.venn",
+     "speaker": "Venn",
+     "text": "Yes. I'm sorry."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "My mark's sent. Don't leave me with the whole crossing again."
+    },
+    {
+     "handle": "@starsplit.ella.venn",
+     "speaker": "Venn",
+     "text": "I won't. Open the next window."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Thunderbreak command at the scheduled shared mark. The board already carries Verge and Shard confirmations. Deka runs the ship from the command chair; Venn stands at the coordination station.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Naomi appears on Venn's comm tile.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Venn holds Naomi's eyes on the tile.",
+     "dialogueIndices": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Small. Venn, close.",
+     "dialogueIndices": [
+      5
+     ]
+    },
+    {
+     "panel": 5,
+     "action": "Large. Naomi's Verge mark is already in. Venn turns back to the working bridge and opens the next transit window; Deka gives the helm its order.",
+     "dialogueIndices": [
+      6,
+      7
+     ]
+    }
+   ],
+   "otherFields": {
+    "charactersInline": [
+     {
+      "name": "Commodore Ella Venn",
+      "handle": "@starsplit.ella.venn"
+     },
+     {
+      "name": "Captain Naomi Sol",
+      "handle": "@starsplit.naomi.sol"
+     },
+     {
+      "name": "Lieutenant Erin Deka",
+      "handle": "@starsplit.deka"
+     }
+    ],
+    "directionInline": [
+     "Naomi appears on Venn's working comm tile while both remain at their stations; Deka commands Thunderbreak from the chair and Venn works the coordination station. Their unfinished disagreement returns when Naomi admits she stopped asking after Venn stopped answering. Venn acknowledges that silence protected herself at Naomi's expense and apologizes without claiming their disagreement is over. Naomi has already sent the Verge mark; she asks not to carry the next crossing alone. Venn accepts the obligation, then returns to the practical work of opening the window."
+    ]
+   },
+   "note": "Plan A3 trim: \"It was easier.\" / \"For you.\" / \"Yes. I'm sorry.\" The apology now has its own small panel. Deka is in the chair (plan V2, direction only), so Venn's last line is coordination, not a helm order."
+  },
+  {
+   "unit": "RF_I12_P21",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64 (gzip-base64 list; record id RF_I12_P21)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Wide orbit.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Small. The second convoy threads the lane while unrelated traffic waits, turns and moves on around it.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Large. Sunlash peels away on Verge business, Gravefire carries its own people, Thunderbreak holds the shared perimeter; the route works because people are using it.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "Unchanged; silent on purpose."
+  }
+ ],
+ "nonStoryProposals": [
+  {
+   "unit": "RF_I12_CAST",
+   "file": "data/shows/rex-fleet-s1/editorial_pages.json (record id RF_I12_CAST)",
+   "decision": "(a) Add Lieutenant Erin Deka to the FLEET section, after Commodore Ella Venn (plan B4.1). Deka commands Thunderbreak on every Thunderbreak page of this issue.",
+   "fields": {
+    "summary": "Issue 12 faction-organized portrait directory of the 12 selected visible named characters. A single headshot per character, with exact name labels and no invented text.",
+    "charactersInline": [
+     {
+      "name": "Commodore Ella Venn",
+      "handle": "@starsplit.ella.venn"
+     },
+     {
+      "name": "Lieutenant Erin Deka",
+      "handle": "@starsplit.deka"
+     },
+     {
+      "name": "Jia Morgan",
+      "handle": "@starsplit.jia.morgan"
+     },
+     {
+      "name": "Captain Naomi Sol",
+      "handle": "@starsplit.naomi.sol"
+     },
+     {
+      "name": "Governor Chris Halev",
+      "handle": "@starsplit.halev"
+     },
+     {
+      "name": "Councilor Sera Dain",
+      "handle": "@starsplit.sera.dain"
+     },
+     {
+      "name": "Abby Saville",
+      "handle": "@starsplit.abby.saville"
+     },
+     {
+      "name": "Tessa Banks",
+      "handle": "@starsplit.tessa.banks"
+     },
+     {
+      "name": "Billie Rusk",
+      "handle": "@starsplit.billie.rusk"
+     },
+     {
+      "name": "Oren Pike",
+      "handle": "@starsplit.oren.pike"
+     },
+     {
+      "name": "Jex Marrin",
+      "handle": "@starsplit.jex.marrin"
+     },
+     {
+      "name": "Tali Marrin",
+      "handle": "@starsplit.tali.marrin"
+     }
+    ],
+    "panelPlan": [
+     "Design one finished editorial cast page made entirely of distinct head-and-shoulders portrait tiles, grouped under faction headings. No sequential action panels, speeches, biographies, full-body figures, decorative slogans, ship images, or repeated portraits.",
+     "Present exactly 12 individual recognizable headshots. Use the canonical Rex Fleet character face, age, hair, and established faction wardrobe for every person. Assign one name label directly below each headshot; do not add any unscripted lettering.",
+     "FLEET: place exactly 3 distinct portrait(s) in a clearly bounded faction section, in this order: Commodore Ella Venn; Lieutenant Erin Deka; Jia Morgan. Match the canonical navy/gold/white visual language, without changing established identity.",
+     "VERGE: place exactly 3 distinct portrait(s) in a clearly bounded faction section, in this order: Captain Naomi Sol; Governor Chris Halev; Councilor Sera Dain. Match the canonical tan/green visual language, without changing established identity.",
+     "SHARDS: place exactly 4 distinct portrait(s) in a clearly bounded faction section, in this order: Abby Saville; Tessa Banks; Billie Rusk; Oren Pike. Match the canonical pale gray/red visual language, without changing established identity.",
+     "INDEPENDENTS: place exactly 2 distinct portrait(s) in a clearly bounded faction section, in this order: Jex Marrin; Tali Marrin. Match the canonical practical independent frontier visual language, without changing established identity.",
+     "Use a carefully aligned compact contemporary portrait grid with disciplined gutters, precise labels, and balanced section proportions; adjust tile size for the number of subjects while preserving readable faces and names. A consistent cool-white / muted blue-gray editorial base is preferable to yellow or muddy beige.",
+     "Use approved Rex Fleet interior story art as the style authority, and actual individual character references for all portrayed recurring characters. The three Triarch masks, when included, remain different identifiable political authorities, never supernatural figures. Only the supplied title, issue identifier, faction headings and portrait-name labels may be readable."
+    ],
+    "dialogueInline": [
+     {
+      "speaker": "DISPLAY",
+      "text": "REX FLEET"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "ISSUE 12"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "THE CAST"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "FLEET"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "Commodore Ella Venn"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "Lieutenant Erin Deka"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "Jia Morgan"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "VERGE"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "Captain Naomi Sol"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "Governor Chris Halev"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "Councilor Sera Dain"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "SHARDS"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "Abby Saville"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "Tessa Banks"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "Billie Rusk"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "Oren Pike"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "INDEPENDENTS"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "Jex Marrin"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "Tali Marrin"
+     }
+    ]
+   }
+  },
+  {
+   "unit": "RF_I12_EDITOR_OPEN",
+   "file": "data/shows/rex-fleet-s1/editorial_pages.json (record id RF_I12_EDITOR_OPEN)",
+   "decision": "(b) Correct the recap order to match I11 P17 and P19: the Verge escorts broke lock first, then Thunderbreak (Deka's order). Two captions change; every other caption is untouched.",
+   "fields": {
+    "dialogueInline": [
+     {
+      "speaker": "CAPTION",
+      "text": "REX FLEET #12"
+     },
+     {
+      "speaker": "CAPTION",
+      "text": "PREVIOUSLY IN REX FLEET..."
+     },
+     {
+      "speaker": "CAPTION",
+      "text": "Auric Gate became a battlefield."
+     },
+     {
+      "speaker": "CAPTION",
+      "text": "Then the impossible ships came back."
+     },
+     {
+      "speaker": "CAPTION",
+      "text": "The harder everyone fought, the worse the Rift became."
+     },
+     {
+      "speaker": "CAPTION",
+      "text": "Naomi's escorts dropped their targeting."
+     },
+     {
+      "speaker": "CAPTION",
+      "text": "Thunderbreak followed."
+     },
+     {
+      "speaker": "CAPTION",
+      "text": "Tess followed."
+     },
+     {
+      "speaker": "CAPTION",
+      "text": "Shard captains began lowering their weapons."
+     },
+     {
+      "speaker": "CAPTION",
+      "text": "Even Billie Rusk stopped Pike from firing."
+     },
+     {
+      "speaker": "CAPTION",
+      "text": "One ship at a time—"
+     },
+     {
+      "speaker": "CAPTION",
+      "text": "the battle stopped."
+     },
+     {
+      "speaker": "CAPTION",
+      "text": "And when the firing stopped,"
+     },
+     {
+      "speaker": "CAPTION",
+      "text": "the Mirror Star collapsed."
+     },
+     {
+      "speaker": "CAPTION",
+      "text": "Nobody won."
+     },
+     {
+      "speaker": "CAPTION",
+      "text": "Everybody survived."
+     }
+    ]
+   },
+   "captionChanges": [
+    {
+     "from": "Ella Venn dropped her targeting.",
+     "to": "Naomi's escorts dropped their targeting."
+    },
+    {
+     "from": "Naomi followed.",
+     "to": "Thunderbreak followed."
+    }
+   ]
+  }
+ ]
+}
