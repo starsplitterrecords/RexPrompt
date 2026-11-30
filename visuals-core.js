@@ -154,6 +154,7 @@ function createUi(){
         <div id="draftBody" class="visual-empty">No approved production draft stored for this unit.</div>
         <div class="visual-actions">
           <button id="uploadDraftBtn" type="button" title="Upload an approved production draft for this page, or paste an image with Ctrl+V / Cmd+V">Upload Image</button>
+          <button id="clearDraftBtn" type="button" class="secondary" title="Remove this unit's approved draft so it needs a new draft again" hidden>Clear Approved Draft</button>
           <button id="forgetGithubTokenBtn" type="button" class="secondary" hidden>Forget GitHub Token</button>
           <input id="draftFileInput" type="file" accept="image/jpeg,image/png,image/webp" hidden>
         </div>
@@ -176,9 +177,10 @@ function createUi(){
   else anchor.insertAdjacentElement('afterend',section);
   const ui={
     section,
-    draftBody:section.querySelector('#draftBody'),canonBody:section.querySelector('#canonBody'),uploadBtn:section.querySelector('#uploadDraftBtn'),fileInput:section.querySelector('#draftFileInput'),uploadStatus:section.querySelector('#draftUploadStatus'),rememberToggle:section.querySelector('#rememberGithubToken'),forgetTokenBtn:section.querySelector('#forgetGithubTokenBtn'),tokenPanel:section.querySelector('#githubTokenPanel'),tokenInput:section.querySelector('#githubTokenInput'),saveTokenBtn:section.querySelector('#saveGithubTokenBtn'),cancelTokenBtn:section.querySelector('#cancelGithubTokenBtn'),stateNote:section.querySelector('#visualStateNote')
+    draftBody:section.querySelector('#draftBody'),canonBody:section.querySelector('#canonBody'),uploadBtn:section.querySelector('#uploadDraftBtn'),clearBtn:section.querySelector('#clearDraftBtn'),fileInput:section.querySelector('#draftFileInput'),uploadStatus:section.querySelector('#draftUploadStatus'),rememberToggle:section.querySelector('#rememberGithubToken'),forgetTokenBtn:section.querySelector('#forgetGithubTokenBtn'),tokenPanel:section.querySelector('#githubTokenPanel'),tokenInput:section.querySelector('#githubTokenInput'),saveTokenBtn:section.querySelector('#saveGithubTokenBtn'),cancelTokenBtn:section.querySelector('#cancelGithubTokenBtn'),stateNote:section.querySelector('#visualStateNote')
   };
   ui.uploadBtn.addEventListener('click',()=>{if(!window.RexPromptGithubAuth.getToken()){state.pendingUpload=true;state.pendingFile=null;showTokenPanel();return}ui.fileInput.click()});
+  ui.clearBtn.addEventListener('click',()=>void clearApprovedDraft());
   ui.fileInput.addEventListener('change',()=>{const file=ui.fileInput.files?.[0];ui.fileInput.value='';if(file)void uploadApprovedDraft(file)});
   document.addEventListener('paste',event=>{if(!document.getElementById('referenceKeeperMode')?.hidden)return;const item=Array.from(event.clipboardData?.items||[]).find(x=>x.kind==='file'&&String(x.type||'').startsWith('image/'));if(!item)return;const file=item.getAsFile();if(!file)return;event.preventDefault();if(!window.RexPromptGithubAuth.getToken()){state.pendingUpload=true;state.pendingFile=file;showTokenPanel();return}void uploadApprovedDraft(file)});
   ui.saveTokenBtn.addEventListener('click',()=>saveTokenFromPanel());
@@ -373,7 +375,7 @@ function updateIssueImageCoverage(sel,audit){
 async function refreshVisuals(preserveUploadStatus=false){
   const ui=state.ui,sel=currentSelection();if(!ui||!sel)return;
   const nonce=++state.refreshNonce;if(!preserveUploadStatus)ui.uploadStatus.textContent='Paste an image with Ctrl+V / Cmd+V, or use Upload Image.';
-  const entry=state.draftManifest?.drafts?.[visualKey(sel)]||null;setDraftBody(sel,entry);
+  const entry=state.draftManifest?.drafts?.[visualKey(sel)]||null;setDraftBody(sel,entry);ui.clearBtn.hidden=!entry;
   const explicit=explicitCanon(sel),pageSet=await automaticPageSet(sel),canon=explicit.length?explicit:automaticPageCanon(sel,pageSet);if(nonce!==state.refreshNonce)return;renderCanonItems(sel,canon);
   const audit=issueProductionAudit(sel,pageSet);
   decorateSceneOptions(sel,Boolean(pageSet),audit);
@@ -396,6 +398,75 @@ async function latestDraftManifest(token,commitSha){
   const path='/repos/'+CONFIG.owner+'/'+CONFIG.repo+'/contents/'+CONFIG.draftManifestPath+'?ref='+encodeURIComponent(commitSha||CONFIG.branch),payload=await gh(token,path,{allow404:true});
   if(!payload)return {schemaVersion:1,drafts:{}};
   const parsed=JSON.parse(decodeBase64Utf8(payload.content));if(!parsed.drafts||typeof parsed.drafts!=='object')parsed.drafts={};return parsed;
+}
+// Git blob SHA of every file under production/drafts at one commit tree.
+async function draftBlobShas(token,prefix,treeSha){
+  let sha=treeSha;
+  for(const part of ['production','drafts']){
+    const tree=await gh(token,prefix+'/git/trees/'+sha);
+    const item=(tree.tree||[]).find(x=>x.path===part&&x.type==='tree');
+    if(!item)return {};
+    sha=item.sha;
+  }
+  const tree=await gh(token,prefix+'/git/trees/'+sha+'?recursive=1');
+  if(tree.truncated)throw new Error('GitHub truncated the production/drafts listing; duplicate check could not run');
+  const out={};
+  for(const x of tree.tree||[])if(x.type==='blob')out['production/drafts/'+x.path]=x.sha;
+  return out;
+}
+async function latestLock(token,commitSha){
+  const payload=await gh(token,'/repos/'+CONFIG.owner+'/'+CONFIG.repo+'/contents/'+window.RexPromptApprovedDraftGuard.LOCK_PATH+'?ref='+encodeURIComponent(commitSha));
+  return JSON.parse(decodeBase64Utf8(payload.content));
+}
+async function clearApprovedDraft(){
+  const ui=state.ui,sel=currentSelection();if(!ui||!sel)return;
+  const key=visualKey(sel);
+  if(!state.draftManifest?.drafts?.[key]){ui.uploadStatus.textContent='No approved draft stored for '+sel.recipeId+'.';return}
+  const typed=window.prompt('Clear the approved production draft for '+sel.recipeId+'?\n\nThis removes its manifest entry, its image file and its approved-bytes lock in one Git commit (history keeps the image). The unit will need a new draft and return to work orders.\n\nType '+sel.recipeId+' to confirm.');
+  if(typed===null)return;
+  if(typed.trim()!==sel.recipeId){ui.uploadStatus.textContent='Clear cancelled: confirmation did not match '+sel.recipeId+'.';return}
+  const reason=(window.prompt('Reason for clearing '+sel.recipeId+' (recorded in the lock file and commit):','Wrong image: duplicate of another unit')||'').trim();
+  if(!reason){ui.uploadStatus.textContent='Clear cancelled: a reason is required.';return}
+  const token=window.RexPromptGithubAuth.getToken();
+  if(!token){showTokenPanel();ui.uploadStatus.textContent='Enter a GitHub token, then press Clear Approved Draft again.';return}
+  ui.clearBtn.disabled=true;ui.uploadBtn.disabled=true;
+  ui.uploadStatus.textContent='Clearing approved draft for '+sel.recipeId+'…';
+  try{
+    const prefix='/repos/'+CONFIG.owner+'/'+CONFIG.repo;
+    const guard=window.RexPromptApprovedDraftGuard;
+    const result=await window.RexPromptGithubWrites.run(()=>
+      window.RexPromptGithubWrites.retryConflicts(async()=>{
+        const ref=await gh(token,prefix+'/git/ref/heads/'+encodeURIComponent(CONFIG.branch));
+        const headSha=ref.object.sha;
+        const [commit,manifest,lock]=await Promise.all([gh(token,prefix+'/git/commits/'+headSha),latestDraftManifest(token,headSha),latestLock(token,headSha)]);
+        const blobs=await draftBlobShas(token,prefix,commit.tree.sha);
+        const current=manifest.drafts[key];
+        if(!current)throw new Error(sel.recipeId+' has no approved draft at HEAD');
+        const {image}=guard.clearDraft(manifest,lock,key,{reason,by:'publisher (RexPrompt UI)',gitBlobSha:blobs[current.image]||null});
+        const [manifestBlob,lockBlob]=await Promise.all([
+          gh(token,prefix+'/git/blobs',{method:'POST',body:{content:JSON.stringify(manifest,null,2)+'\n',encoding:'utf-8'}}),
+          gh(token,prefix+'/git/blobs',{method:'POST',body:{content:JSON.stringify(guard.sortedLock(lock),null,2)+'\n',encoding:'utf-8'}})
+        ]);
+        const tree=[
+          {path:CONFIG.draftManifestPath,mode:'100644',type:'blob',sha:manifestBlob.sha},
+          {path:guard.LOCK_PATH,mode:'100644',type:'blob',sha:lockBlob.sha}
+        ];
+        if(image&&blobs[image])tree.push({path:image,mode:'100644',type:'blob',sha:null});
+        const newTree=await gh(token,prefix+'/git/trees',{method:'POST',body:{base_tree:commit.tree.sha,tree}});
+        const newCommit=await gh(token,prefix+'/git/commits',{method:'POST',body:{message:'Clear approved production draft '+sel.recipeId+'\n\nPublisher clear from RexPrompt: '+reason,tree:newTree.sha,parents:[headSha]}});
+        await gh(token,prefix+'/git/refs/heads/'+encodeURIComponent(CONFIG.branch),{method:'PATCH',body:{sha:newCommit.sha,force:false}});
+        return {sha:newCommit.sha,manifest};
+      },attempt=>{ui.uploadStatus.textContent='GitHub HEAD moved; refreshing and retrying clear ('+attempt+'/3)…'})
+    );
+    state.draftManifest=result.manifest;
+    ui.uploadStatus.textContent='Approved draft for '+sel.recipeId+' cleared. Git commit '+result.sha.slice(0,7)+'.';
+    await refreshVisuals(true);
+  }catch(err){
+    ui.uploadStatus.textContent='Clear failed: '+(err instanceof Error?err.message:String(err));
+  }finally{
+    ui.clearBtn.disabled=false;ui.uploadBtn.disabled=false;
+    syncTokenButton();
+  }
 }
 async function uploadApprovedDraft(file){
   const ui=state.ui,sel=currentSelection();if(!ui||!sel)return;
@@ -426,6 +497,9 @@ async function uploadApprovedDraft(file){
           latestDraftManifest(token,headSha)
         ]);
         const old=manifest.drafts[key]||null;
+        // OPS-0056: refuse bytes that are already another unit's approved draft.
+        const dup=window.RexPromptApprovedDraftGuard.findDuplicate(manifest.drafts,await draftBlobShas(token,prefix,commit.tree.sha),key,imageBlob.sha);
+        if(dup)throw new Error(window.RexPromptApprovedDraftGuard.duplicateMessage(sel.recipeId,dup));
         manifest.schemaVersion=1;
         manifest.drafts[key]={
           seriesId:sel.seriesId,issueId:sel.issueId,recipeId:sel.recipeId,
