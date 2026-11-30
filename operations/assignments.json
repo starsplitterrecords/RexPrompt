@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-11-30T12:45:10Z",
+  "updatedAt": "2026-11-30T12:57:46Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -2468,7 +2468,7 @@
       "role": "can",
       "series": "rex-fleet",
       "priority": "P1",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": "CAN"
@@ -2480,15 +2480,23 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "operations/rex-fleet-punchup/continuity-plan.md and scene-map.json (#452)"
+      ],
       "createdAt": "2026-11-30T12:45:10Z",
-      "updatedAt": "2026-11-30T12:45:10Z",
+      "updatedAt": "2026-11-30T12:57:46Z",
       "checkpoints": [
         {
           "at": "2026-11-30T12:45:10Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-11-30T12:57:46Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
@@ -2498,7 +2506,7 @@
       "role": "wr",
       "series": "rex-fleet",
       "priority": "P1",
-      "status": "queued",
+      "status": "in_progress",
       "executor": {
         "platform": "claude-code",
         "context": "WR"
@@ -2512,13 +2520,19 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-30T12:45:10Z",
-      "updatedAt": "2026-11-30T12:45:10Z",
+      "updatedAt": "2026-11-30T12:57:46Z",
       "checkpoints": [
         {
           "at": "2026-11-30T12:45:10Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-11-30T12:57:46Z",
+          "by": "wr",
+          "status": "in_progress",
+          "note": "Started"
         }
       ]
     },
@@ -2546,6 +2560,66 @@
       "checkpoints": [
         {
           "at": "2026-11-30T12:45:10Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0061",
+      "title": "Rex Fleet I7–I12: who commands Thunderbreak?",
+      "role": "publisher",
+      "series": "rex-fleet",
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "human",
+        "context": "Publisher"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher picks: (a) FP — Deka commands, Venn coordinates the task group; (b) write Venn's reinstatement at the I6/I7 seam; (c) leave as is. Blocks the WR pass on I7–I12 (~19 bridge pages)."
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-30T12:57:46Z",
+      "updatedAt": "2026-11-30T12:57:46Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-30T12:57:46Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0062",
+      "title": "Rex Fleet I4 Tal Corvus mother: new character or reuse the Luminara mother?",
+      "role": "publisher",
+      "series": "rex-fleet",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "human",
+        "context": "Publisher"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher decides whether the I4 evacuee mother (daughter, husband, Tal Corvus) is a new character with her own handle, or the released I1 Luminara mother (son, lives in Auric). CAN normalizes after the decision."
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-30T12:57:46Z",
+      "updatedAt": "2026-11-30T12:57:46Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-30T12:57:46Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
