@@ -93,21 +93,35 @@
     "characters": [
       "C_sun_brandon",
       "C_sun_eva",
-      "C_sun_jessie"
+      "C_sun_jessie",
+      "C_sun_ray"
     ],
     "summary": "The trio reaches a crowded relay settlement where routes, messages and travelers overlap. Eva is looking for Samuel; Jessie is looking for supplies; Brandon is looking for a meal.",
     "panelPlan": [
       {
-        "text": "Wide public relay beneath an old tower: patched shade, message boards, communal tables, sleeping travelers, worn equipment housings and people moving through without ceremony."
+        "panel": 1,
+        "action": "Wide public relay beneath an old tower: patched shade, message boards, communal tables, sleeping travelers, worn equipment housings and people moving through without ceremony.",
+        "dialogueIndices": []
       },
       {
-        "text": "Eva scans coats and faces for the preacher Isabella described."
+        "panel": 2,
+        "action": "Eva scans coats and faces for the preacher Isabella described.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "text": "Jessie heads toward a parts counter. Brandon follows the smell of food."
+        "panel": 3,
+        "action": "Jessie heads toward a parts counter. Brandon follows the smell of food.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
       },
       {
-        "text": "A conspicuously refined man at a prepared table notices Brandon before Brandon notices him."
+        "panel": 4,
+        "action": "Ray, a conspicuously refined man at a prepared table, notices Brandon before Brandon notices him.",
+        "dialogueIndices": []
       }
     ],
     "dialogueInline": [
@@ -163,7 +177,8 @@
     "promptSettingMode": "full",
     "promptSuppress": [
       "region"
-    ]
+    ],
+    "promptPanelMode": "clean"
   },
   {
     "id": "SUN_S1E04_P02",
@@ -182,16 +197,31 @@
     "summary": "Ray Silvestro stands from a table laid for two and greets Brandon as the Surveyor. Eva and Jessie recognize the shape of the setup before Brandon answers.",
     "panelPlan": [
       {
-        "text": "Ray rises from a shaded table with two cups, a sealed letter and an old brass token arranged with deliberate precision."
+        "panel": 1,
+        "action": "Ray rises from a shaded table with two cups, a sealed letter and an old brass token arranged with deliberate precision.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "text": "His ornate weathered coat, red neckcloth and refined sidearm distinguish him sharply from Brandon."
+        "panel": 2,
+        "action": "His ornate weathered coat, red neckcloth and refined sidearm distinguish him sharply from Brandon.",
+        "dialogueIndices": []
       },
       {
-        "text": "Eva and Jessie exchange a look that says this is happening again."
+        "panel": 3,
+        "action": "Eva and Jessie exchange a look that says this is happening again.",
+        "dialogueIndices": []
       },
       {
-        "text": "Brandon notices their look first, then turns toward Ray."
+        "panel": 4,
+        "action": "Brandon notices their look first, then turns toward Ray.",
+        "dialogueIndices": [
+          1,
+          2,
+          3,
+          4
+        ]
       }
     ],
     "dialogueInline": [
@@ -255,7 +285,8 @@
     "promptSettingMode": "label",
     "promptSuppress": [
       "region"
-    ]
+    ],
+    "promptPanelMode": "clean"
   },
   {
     "id": "SUN_S1E04_P03",
@@ -273,16 +304,32 @@
     "summary": "Ray treats Brandon's arrival as a scheduled appointment and refuses to let a denial change the terms. Brandon sits only because Ray's grievance is clearly headed toward confrontation in a crowded public room.",
     "panelPlan": [
       {
-        "text": "Ray gestures to the second chair. Brandon initially remains standing while travelers navigate around the tableau."
+        "panel": 1,
+        "action": "Ray gestures to the second chair. Brandon initially remains standing while travelers navigate around the tableau.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
       },
       {
-        "text": "Ray notes that he has waited since morning because he was told the Surveyor would arrive today."
+        "panel": 2,
+        "action": "Ray tells Brandon the preacher said he would arrive today. The second cup on the table has gone cold.",
+        "dialogueIndices": [
+          2
+        ]
       },
       {
-        "text": "Eva stays within earshot rather than pretending this is private."
+        "panel": 3,
+        "action": "Eva stays within earshot rather than pretending this is private.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
       },
       {
-        "text": "Brandon finally sits, keeping his hands away from Ray's letter and sidearm."
+        "panel": 4,
+        "action": "Brandon finally sits, keeping his hands away from Ray's letter and sidearm.",
+        "dialogueIndices": []
       }
     ],
     "dialogueInline": [
@@ -346,7 +393,8 @@
     "promptSettingMode": "label",
     "promptSuppress": [
       "region"
-    ]
+    ],
+    "promptPanelMode": "clean"
   },
   {
     "id": "SUN_S1E04_P04",
@@ -363,16 +411,33 @@
     "summary": "Ray explains why he wants the Surveyor: years ago a route survey was sold to raiders, costing Ray's crew people and cargo. He believes the Surveyor personally profited from the betrayal.",
     "panelPlan": [
       {
-        "text": "Ray rotates the brass token between two fingers while describing a convoy route through a narrow cut years earlier."
+        "panel": 1,
+        "action": "Ray rotates the brass token between two fingers while describing a convoy route through a narrow cut years earlier.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "text": "He does not perform grief broadly; the specificity of names, cargo and distances makes the grievance personal."
+        "panel": 2,
+        "action": "He does not perform grief broadly; the specificity of names, cargo and distances makes the grievance personal.",
+        "dialogueIndices": [
+          1
+        ]
       },
       {
-        "text": "Brandon asks what evidence connects the Surveyor to the betrayal besides the route being compromised."
+        "panel": 3,
+        "action": "Brandon asks which of the three men sold the route.",
+        "dialogueIndices": [
+          2
+        ]
       },
       {
-        "text": "Ray produces the sealed letter Samuel gave him rather than answering from memory."
+        "panel": 4,
+        "action": "Ray answers from memory, one hand resting on the sealed letter Samuel gave him. Brandon separates that man from himself.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
       }
     ],
     "dialogueInline": [
@@ -436,7 +501,8 @@
     "promptSettingMode": "label",
     "promptSuppress": [
       "region"
-    ]
+    ],
+    "promptPanelMode": "clean"
   },
   {
     "id": "SUN_S1E04_P05",
@@ -454,16 +520,32 @@
     "summary": "Ray's letter contains a description of Brandon detailed enough to make coincidence less comfortable: coat, hair, stance and habit of watching exits.",
     "panelPlan": [
       {
-        "text": "Ray opens the letter enough for Brandon and Eva to see the handwriting is not his."
+        "panel": 1,
+        "action": "Ray opens the letter enough for Brandon and Eva to see the handwriting is not his.",
+        "dialogueIndices": []
       },
       {
-        "text": "The description includes dark coat, black shoulder-length hair, lean build and a tendency to choose seats with sight of the door."
+        "panel": 2,
+        "action": "The description includes dark coat, black shoulder-length hair, lean build and a tendency to choose seats with sight of the door.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "text": "Brandon looks at the crowded relay and points out how many travelers share several of those features."
+        "panel": 3,
+        "action": "Brandon looks at the crowded relay and points out how many travelers share several of those features.",
+        "dialogueIndices": [
+          1
+        ]
       },
       {
-        "text": "Eva isolates the behavioral detail as harder to explain by appearance alone."
+        "panel": 4,
+        "action": "Eva isolates the behavioral detail as harder to explain by appearance alone.",
+        "dialogueIndices": [
+          2,
+          3,
+          4
+        ]
       }
     ],
     "dialogueInline": [
@@ -527,7 +609,8 @@
     "promptSettingMode": "label",
     "promptSuppress": [
       "region"
-    ]
+    ],
+    "promptPanelMode": "clean"
   },
   {
     "id": "SUN_S1E04_P06",
@@ -545,16 +628,33 @@
     "summary": "Eva turns the confrontation toward Samuel's role. Ray says Samuel promised no proof, only that the Surveyor would come and that Ray would finally be able to ask the question himself.",
     "panelPlan": [
       {
-        "text": "Eva asks Ray to repeat Samuel's words as closely as he can rather than summarize them."
+        "panel": 1,
+        "action": "Eva asks Ray to repeat Samuel's words as closely as he can rather than summarize them.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "text": "Ray dislikes the interrogation but answers because he wants Brandon to hear the promise."
+        "panel": 2,
+        "action": "Ray dislikes the interrogation but answers because he wants Brandon to hear the promise.",
+        "dialogueIndices": [
+          1
+        ]
       },
       {
-        "text": "Samuel told Ray the man might deny the title and urged him to ask about Kestrel Cut directly."
+        "panel": 3,
+        "action": "Brandon says honestly that none of it means anything to him. Ray is unsurprised; Samuel warned him about the denial.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
       },
       {
-        "text": "Brandon realizes the encounter was designed to provoke knowledge, not merely recognition."
+        "panel": 4,
+        "action": "Eva names what Samuel did before Brandon does. Brandon's face shows he has caught up: the meeting was built to draw out knowledge, not recognition.",
+        "dialogueIndices": [
+          4
+        ]
       }
     ],
     "dialogueInline": [
@@ -618,7 +718,8 @@
     "promptSettingMode": "label",
     "promptSuppress": [
       "region"
-    ]
+    ],
+    "promptPanelMode": "clean"
   },
   {
     "id": "SUN_S1E04_P07",
@@ -636,16 +737,33 @@
     "summary": "Ray presses Brandon with the one detail he believes the Surveyor cannot fake ignorance about. Brandon's blank response frustrates Ray because it gives him neither confession nor useful contradiction.",
     "panelPlan": [
       {
-        "text": "Ray places the brass token over a rough route sketch and marks the fourth survey point."
+        "panel": 1,
+        "action": "Ray places the brass token over a rough route sketch and marks the fourth survey point.",
+        "dialogueIndices": []
       },
       {
-        "text": "He asks Brandon what stood there before the route was revised. Brandon studies the map honestly and cannot answer."
+        "panel": 2,
+        "action": "He asks Brandon what stood there before the route was revised. Brandon studies the map honestly and cannot answer.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
       },
       {
-        "text": "Eva watches for recognition and sees none she can distinguish from concentration."
+        "panel": 3,
+        "action": "Eva watches for recognition and sees none she can distinguish from concentration.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
       },
       {
-        "text": "Ray's composure slips for the first time because the test produces nothing."
+        "panel": 4,
+        "action": "Ray's composure slips for the first time because the test produces nothing.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
       }
     ],
     "dialogueInline": [
@@ -716,7 +834,8 @@
     "promptSettingMode": "label",
     "promptSuppress": [
       "region"
-    ]
+    ],
+    "promptPanelMode": "clean"
   },
   {
     "id": "SUN_S1E04_P08",
@@ -735,16 +854,32 @@
     "summary": "Ray's disappointment sharpens toward violence, but Brandon refuses both a false confession and a theatrical duel. Jessie interrupts the escalation by naming what Samuel actually arranged: an audience, not an answer.",
     "panelPlan": [
       {
-        "text": "Ray's hand settles near his refined sidearm, not drawing but making the possibility explicit."
+        "panel": 1,
+        "action": "Ray's hand settles near his refined sidearm, not drawing but making the possibility explicit.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "text": "Brandon remains seated and does not mirror the gesture."
+        "panel": 2,
+        "action": "Brandon remains seated and does not mirror the gesture.",
+        "dialogueIndices": [
+          1
+        ]
       },
       {
-        "text": "Jessie returns from the parts counter, takes in the room and places herself where Ray has to see a second person affected by any shot."
+        "panel": 3,
+        "action": "Jessie returns from the parts counter, takes in the room and places herself where Ray has to see a second person affected by any shot.",
+        "dialogueIndices": []
       },
       {
-        "text": "She tells Ray Samuel delivered Brandon to his grievance, not the truth about it."
+        "panel": 4,
+        "action": "She tells Ray Samuel delivered Brandon to his grievance, not the truth about it.",
+        "dialogueIndices": [
+          2,
+          3,
+          4
+        ]
       }
     ],
     "dialogueInline": [
@@ -808,7 +943,8 @@
     "promptSettingMode": "label",
     "promptSuppress": [
       "region"
-    ]
+    ],
+    "promptPanelMode": "clean"
   },
   {
     "id": "SUN_S1E04_P09",
@@ -826,16 +962,32 @@
     "summary": "With Ray contained but unresolved, Eva and Jessie search the relay for Samuel while Ray remains near Brandon rather than being allowed to dictate the search.",
     "panelPlan": [
       {
-        "text": "Eva asks relay workers about a weathered preacher in a faded coat. Several remember him because he helped with an argument in a side room."
+        "panel": 1,
+        "action": "Eva asks a relay worker about a weathered preacher in a faded coat. The worker remembers him and points toward a side room by the tower stairs.",
+        "dialogueIndices": [
+          0,
+          1,
+          2
+        ]
       },
       {
-        "text": "Jessie learns he has not left the settlement; he is still tending to a family after a child was hurt."
+        "panel": 2,
+        "action": "Jessie looks where the worker points: through the side-room doorway, a family is gathered around a hurt child.",
+        "dialogueIndices": []
       },
       {
-        "text": "Ray insists on coming. Jessie tells him he can stay where Brandon can see him."
+        "panel": 3,
+        "action": "Ray rises to come along. Jessie tells him to stay with the table; he bristles at being supervised, and she does not back down.",
+        "dialogueIndices": [
+          3,
+          4,
+          5
+        ]
       },
       {
-        "text": "Eva heads toward the side rooms alone while Jessie keeps the public-room situation stable."
+        "panel": 4,
+        "action": "Eva heads toward the side rooms alone while Jessie keeps the public-room situation stable.",
+        "dialogueIndices": []
       }
     ],
     "dialogueInline": [
@@ -906,7 +1058,8 @@
     "promptSettingMode": "label",
     "promptSuppress": [
       "region"
-    ]
+    ],
+    "promptPanelMode": "clean"
   },
   {
     "id": "SUN_S1E04_P10",
@@ -924,16 +1077,31 @@
     "summary": "Eva finds Samuel in a crowded side room bandaging a child's scraped hand and calming adults who are more frightened than the injury warrants.",
     "panelPlan": [
       {
-        "text": "Eva follows the description into a side room and finds Samuel crouched at a bench wrapping a boy's palm."
+        "panel": 1,
+        "action": "Eva follows the description into a side room and finds Samuel crouched at a bench wrapping a boy's palm.",
+        "dialogueIndices": []
       },
       {
-        "text": "Two adults argue about whose negligence caused the fall. Samuel keeps attention on the boy rather than adjudicating blame."
+        "panel": 2,
+        "action": "Two adults argue about whose negligence caused the fall. Samuel keeps attention on the boy rather than adjudicating blame.",
+        "dialogueIndices": []
       },
       {
-        "text": "Eva recognizes the sun-faded coat Isabella described."
+        "panel": 3,
+        "action": "Eva recognizes the sun-faded coat Isabella described.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "text": "Samuel notices Eva watching but finishes tying the bandage before addressing her."
+        "panel": 4,
+        "action": "Without looking up, Samuel asks Eva to wait until the bandage is done. The boy looks from Samuel to Eva, curious.",
+        "dialogueIndices": [
+          1,
+          2,
+          3,
+          4
+        ]
       }
     ],
     "dialogueInline": [
@@ -997,7 +1165,8 @@
     "promptSettingMode": "full",
     "promptSuppress": [
       "region"
-    ]
+    ],
+    "promptPanelMode": "clean"
   },
   {
     "id": "SUN_S1E04_P11",
@@ -1016,16 +1185,30 @@
     "summary": "Samuel's care for the family is genuine, complicating Eva's desire to reduce him to a simple con man. Jessie arrives and waits until the child is settled before pressing him.",
     "panelPlan": [
       {
-        "text": "Samuel has the boy flex his fingers and checks circulation before releasing the hand."
+        "panel": 1,
+        "action": "Samuel has the boy flex his fingers and checks circulation before releasing the hand.",
+        "dialogueIndices": []
       },
       {
-        "text": "He redirects the adults from blaming each other toward fixing the loose stair board that caused the fall."
+        "panel": 2,
+        "action": "He redirects the adults from blaming each other toward fixing the loose stair board that caused the fall.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "text": "Jessie arrives, sees the situation and waits against the wall rather than interrupting."
+        "panel": 3,
+        "action": "Jessie arrives, sees the situation and waits against the wall rather than interrupting.",
+        "dialogueIndices": []
       },
       {
-        "text": "Once the family leaves, Samuel washes blood and dust from his hands and turns to them."
+        "panel": 4,
+        "action": "Once the family leaves, Samuel washes blood and dust from his hands and turns to Jessie and Eva.",
+        "dialogueIndices": [
+          1,
+          2,
+          3
+        ]
       }
     ],
     "dialogueInline": [
@@ -1085,7 +1268,8 @@
     "promptSettingMode": "label",
     "promptSuppress": [
       "region"
-    ]
+    ],
+    "promptPanelMode": "clean"
   },
   {
     "id": "SUN_S1E04_P12",
@@ -1103,16 +1287,34 @@
     "summary": "Eva uses Isabella's message to prove Samuel cannot pretend the Mirage was an innocent conversation. Samuel admits he primed Isabella to expect Merritt, but insists he did not originate the resemblance story.",
     "panelPlan": [
       {
-        "text": "Eva delivers Isabella's exact message: she remembers Samuel's face and does not want him using hers again."
+        "panel": 1,
+        "action": "Eva delivers Isabella's exact message: she remembers Samuel's face and does not want him using hers again.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "text": "Samuel accepts the rebuke without pretending he merely repeated gossip."
+        "panel": 2,
+        "action": "Samuel accepts the rebuke without pretending he merely repeated gossip.",
+        "dialogueIndices": [
+          1
+        ]
       },
       {
-        "text": "He says Merritt was already a story at the Mirage before he arrived; he learned it from a traveler, then deliberately amplified it."
+        "panel": 3,
+        "action": "Jessie asks whether he started the Merritt story. Samuel says he found it already at the Mirage and pushed it.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
       },
       {
-        "text": "Jessie asks why he would do that to a woman carrying an old grievance."
+        "panel": 4,
+        "action": "Eva asks why he would do that to a woman carrying an old grievance. Samuel answers with Raina's reason.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
       }
     ],
     "dialogueInline": [
@@ -1183,7 +1385,8 @@
     "promptSettingMode": "label",
     "promptSuppress": [
       "region"
-    ]
+    ],
+    "promptPanelMode": "clean"
   },
   {
     "id": "SUN_S1E04_P13",
@@ -1201,16 +1404,32 @@
     "summary": "Samuel produces practical route notes showing how he and Raina turned real unresolved identities into controlled pressure points along Brandon's likely route.",
     "panelPlan": [
       {
-        "text": "Outside the side room, Samuel opens a route notebook containing dates, names, settlement notes and marks beside places he visited."
+        "panel": 1,
+        "action": "Outside the side room, Samuel opens a route notebook containing dates, names, settlement notes and marks beside places he visited.",
+        "dialogueIndices": []
       },
       {
-        "text": "Entries include Brannock, General Diaz, Merritt and the Surveyor, but the marks beside them differ."
+        "panel": 2,
+        "action": "Entries include Brannock, General Diaz, Merritt and the Surveyor, but the marks beside them differ.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "text": "Eva sees that the operation is mundane: roads, conversations, dates and human wounds rather than hidden technology."
+        "panel": 3,
+        "action": "Eva sees that the operation is mundane: roads, conversations, dates and human wounds rather than hidden technology.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
       },
       {
-        "text": "Jessie asks who selected the names. Samuel says Raina did."
+        "panel": 4,
+        "action": "Jessie looks up from the notebook and accuses him flatly. Samuel does not look away; he offers a different word and admits it is no kinder.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
       }
     ],
     "dialogueInline": [
@@ -1274,7 +1493,8 @@
     "promptSettingMode": "label",
     "promptSuppress": [
       "region"
-    ]
+    ],
+    "promptPanelMode": "clean"
   },
   {
     "id": "SUN_S1E04_P14",
@@ -1292,16 +1512,34 @@
     "summary": "Samuel distinguishes the first two cases. Brannock happened without him and drew Raina's attention; General Diaz was the first identity they deliberately planted.",
     "panelPlan": [
       {
-        "text": "Eva points to Brannock first. Samuel's note shows a later date than the Last Drop incident."
+        "panel": 1,
+        "action": "Eva points to Brannock first. Samuel's note shows a later date than the Last Drop incident.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "text": "Samuel explains that Raina heard the Brannock story after it had already spread beyond the settlement."
+        "panel": 2,
+        "action": "Samuel explains that Raina heard the Brannock story after it had already spread beyond the settlement.",
+        "dialogueIndices": [
+          1
+        ]
       },
       {
-        "text": "The Diaz note is different: Samuel visited Cinder Basin first, learned the unresolved succession problem and predicted Diaz's return."
+        "panel": 3,
+        "action": "Jessie points to the Diaz note. It is different: Samuel visited Cinder Basin first, learned the unresolved succession problem and predicted Diaz's return.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
       },
       {
-        "text": "Eva realizes Cinder Basin was an experiment built in response to the accidental Last Drop case."
+        "panel": 4,
+        "action": "Eva realizes Cinder Basin was an experiment built in response to the accidental Last Drop case.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
       }
     ],
     "dialogueInline": [
@@ -1372,7 +1610,8 @@
     "promptSettingMode": "label",
     "promptSuppress": [
       "region"
-    ]
+    ],
+    "promptPanelMode": "clean"
   },
   {
     "id": "SUN_S1E04_P15",
@@ -1390,16 +1629,34 @@
     "summary": "The Surveyor was another deliberate test. Merritt was not: a traveler had already reported Brandon's resemblance to Merritt before Samuel reached the Mirage.",
     "panelPlan": [
       {
-        "text": "Samuel points to the Surveyor entry and admits he gave Ray Brandon's description and expected arrival window."
+        "panel": 1,
+        "action": "Samuel points to the Surveyor entry and admits he gave Ray Brandon's description and expected arrival window.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
       },
       {
-        "text": "The Merritt entry includes a source note predating Samuel's visit: a traveler from the Mirage who mentioned a man on the road resembling the missing Merritt."
+        "panel": 2,
+        "action": "Eva points to the Merritt entry. It carries a source note predating Samuel's visit: a traveler from the Mirage who mentioned a man on the road resembling the missing Merritt.",
+        "dialogueIndices": [
+          2
+        ]
       },
       {
-        "text": "Samuel explains that he went to Isabella because the resemblance story already existed and seemed useful to Raina's theory."
+        "panel": 3,
+        "action": "Samuel explains that he went to Isabella because the resemblance story already existed and seemed useful to Raina's theory.",
+        "dialogueIndices": [
+          3
+        ]
       },
       {
-        "text": "Jessie closes the notebook halfway when she understands what that means."
+        "panel": 4,
+        "action": "Jessie closes the notebook halfway when she understands what that means.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
       }
     ],
     "dialogueInline": [
@@ -1470,7 +1727,8 @@
     "promptSettingMode": "label",
     "promptSuppress": [
       "region"
-    ]
+    ],
+    "promptPanelMode": "clean"
   },
   {
     "id": "SUN_S1E04_P16",
@@ -1488,16 +1746,33 @@
     "summary": "Samuel admits that he chose people whose unresolved grief or anger would create pressure strong enough to expose a hidden identity if Brandon had one.",
     "panelPlan": [
       {
-        "text": "Eva asks why the tests needed real grievances rather than harmless recognition."
+        "panel": 1,
+        "action": "Eva asks why the tests needed real grievances rather than harmless recognition.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "text": "Samuel explains that a liar can deny a name; it is harder to fake ignorance when confronted with specific people, places and consequences."
+        "panel": 2,
+        "action": "Samuel explains that a liar can deny a name; it is harder to fake ignorance when confronted with specific people, places and consequences.",
+        "dialogueIndices": [
+          1
+        ]
       },
       {
-        "text": "Jessie points out that the method required hurting people who had not consented to be part of it."
+        "panel": 3,
+        "action": "Jessie points out that the method required hurting people who had not consented to be part of it.",
+        "dialogueIndices": [
+          2
+        ]
       },
       {
-        "text": "Samuel does not defend the ethics, only the reasoning."
+        "panel": 4,
+        "action": "Samuel does not defend the ethics, only the reasoning.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
       }
     ],
     "dialogueInline": [
@@ -1561,7 +1836,8 @@
     "promptSettingMode": "label",
     "promptSuppress": [
       "region"
-    ]
+    ],
+    "promptPanelMode": "clean"
   },
   {
     "id": "SUN_S1E04_P17",
@@ -1582,16 +1858,31 @@
     "summary": "Raina enters the relay as Samuel's role is exposed. Brandon understands immediately that the investigator from Cinder Basin is the architect behind the later tests.",
     "panelPlan": [
       {
-        "text": "Raina enters the public room from the opposite door carrying dust and road fatigue, not dramatic menace."
+        "panel": 1,
+        "action": "Raina enters the public room from the opposite door carrying dust and road fatigue, not dramatic menace.",
+        "dialogueIndices": []
       },
       {
-        "text": "She sees Samuel's notebook open in Eva's hands and knows the conversation has already happened."
+        "panel": 2,
+        "action": "She sees Samuel's notebook open in Eva's hands, knows the conversation has already happened and speaks to Brandon. He asks what she expected to catch.",
+        "dialogueIndices": [
+          0,
+          1,
+          2
+        ]
       },
       {
-        "text": "Ray remains at the table, furious to learn his grievance was selected as leverage."
+        "panel": 3,
+        "action": "Ray remains at the table, furious to learn his grievance was selected as leverage.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
       },
       {
-        "text": "Brandon looks from Samuel to Raina and finally has a human explanation for at least part of the road behind him."
+        "panel": 4,
+        "action": "Brandon looks from Samuel to Raina and finally has a human explanation for at least part of the road behind him.",
+        "dialogueIndices": []
       }
     ],
     "dialogueInline": [
@@ -1655,7 +1946,8 @@
     "promptSettingMode": "label",
     "promptSuppress": [
       "region"
-    ]
+    ],
+    "promptPanelMode": "clean"
   },
   {
     "id": "SUN_S1E04_P18",
@@ -1674,16 +1966,33 @@
     "summary": "Raina explains how Brannock changed her investigation: an ordinary near-name mistake fit Brandon's appearance and behavior well enough that she assumed a concealed human identity must explain it.",
     "panelPlan": [
       {
-        "text": "Raina lays her own earlier notebook beside Samuel's route notes."
+        "panel": 1,
+        "action": "Raina lays her own earlier notebook beside Samuel's route notes.",
+        "dialogueIndices": []
       },
       {
-        "text": "Her first Brandon entry is dated after the Last Drop and records the Brannock story as a rumor she initially believed was evidence of an alias."
+        "panel": 2,
+        "action": "Her first Brandon entry is dated after the Last Drop and records the Brannock story as a rumor she initially believed was evidence of an alias.",
+        "dialogueIndices": [
+          0,
+          1,
+          2
+        ]
       },
       {
-        "text": "She then gathered unresolved names with superficial or reported resemblance and sent Samuel ahead to create controlled confrontations."
+        "panel": 3,
+        "action": "Eva sets Samuel's route notes over Raina's later entries: unresolved names, reported resemblances, Samuel sent ahead to stage each one. Raina defends the reasoning, not the result.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
       },
       {
-        "text": "Brandon asks why failure did not end the experiment sooner."
+        "panel": 4,
+        "action": "Brandon asks why failure did not end the experiment sooner.",
+        "dialogueIndices": [
+          5
+        ]
       }
     ],
     "dialogueInline": [
@@ -1754,7 +2063,8 @@
     "promptSettingMode": "label",
     "promptSuppress": [
       "region"
-    ]
+    ],
+    "promptPanelMode": "clean"
   },
   {
     "id": "SUN_S1E04_P19",
@@ -1773,16 +2083,32 @@
     "summary": "Ray refuses to let Raina turn the failure of her test into another data point. His grievance still belongs to him and the real Surveyor, whoever that man was.",
     "panelPlan": [
       {
-        "text": "Ray takes his sealed letter back from the table and folds the route sketch away."
+        "panel": 1,
+        "action": "Ray takes his sealed letter back from the table and folds the route sketch away.",
+        "dialogueIndices": []
       },
       {
-        "text": "He tells Raina that learning Brandon is probably not the Surveyor does not make the manipulation harmless."
+        "panel": 2,
+        "action": "He tells Raina that learning Brandon is probably not the Surveyor does not make the manipulation harmless.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "text": "Raina apologizes without claiming necessity or success."
+        "panel": 3,
+        "action": "Raina apologizes without claiming necessity or success.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
       },
       {
-        "text": "Ray tells Brandon he no longer has grounds to keep him at the table, but does not offer friendship or absolution."
+        "panel": 4,
+        "action": "Brandon asks Ray whether they are finished. Ray releases him from the table without offering friendship or absolution.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
       }
     ],
     "dialogueInline": [
@@ -1846,7 +2172,8 @@
     "promptSettingMode": "label",
     "promptSuppress": [
       "region"
-    ]
+    ],
+    "promptPanelMode": "clean"
   },
   {
     "id": "SUN_S1E04_P20",
@@ -1866,16 +2193,33 @@
     "summary": "Brandon asks the question that strips away the rationale for the operation: after Brannock, Diaz, Merritt and the Surveyor, did Raina actually learn that any of those men were him.",
     "panelPlan": [
       {
-        "text": "The immediate conflict has cooled. The five stand around the abandoned prepared table while ordinary relay traffic resumes around them."
+        "panel": 1,
+        "action": "The immediate conflict has cooled. The five stand around the abandoned prepared table while ordinary relay traffic resumes around them.",
+        "dialogueIndices": []
       },
       {
-        "text": "Brandon asks Raina whether any test produced knowledge only the assigned man should have."
+        "panel": 2,
+        "action": "Brandon asks Raina whether any test produced knowledge only the assigned man should have.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "text": "Raina reviews the names and cannot identify one."
+        "panel": 3,
+        "action": "Raina reviews the names and cannot identify one.",
+        "dialogueIndices": [
+          1
+        ]
       },
       {
-        "text": "She states the narrow conclusion she can defend: Brandon is the only name that has survived contact with the facts."
+        "panel": 4,
+        "action": "Brandon asks whether she believes him now. Raina gives only the narrow conclusion she can defend. Jessie cuts in dryly; Raina concedes.",
+        "dialogueIndices": [
+          2,
+          3,
+          4,
+          5
+        ]
       }
     ],
     "dialogueInline": [
@@ -1946,7 +2290,8 @@
     "promptSettingMode": "label",
     "promptSuppress": [
       "region"
-    ]
+    ],
+    "promptPanelMode": "clean"
   },
   {
     "id": "SUN_S1E04_P21",
@@ -1966,16 +2311,33 @@
     "summary": "Eva reconstructs the chronology and finds the problem inside the explanation: Brannock predated Raina, and Merritt's resemblance story predated Samuel's intervention.",
     "panelPlan": [
       {
-        "text": "Eva lays the two notebooks side by side and walks through the names in order rather than treating them as one category."
+        "panel": 1,
+        "action": "Eva lays the two notebooks side by side and walks through the names in order rather than treating them as one category.",
+        "dialogueIndices": []
       },
       {
-        "text": "Brannock: accidental Last Drop mishearing before Raina. Diaz: planted. Surveyor: planted. Merritt: preexisting resemblance story amplified by Samuel."
+        "panel": 2,
+        "action": "Brannock: accidental Last Drop mishearing before Raina. Diaz: planted. Surveyor: planted. Merritt: preexisting resemblance story amplified by Samuel.",
+        "dialogueIndices": [
+          0,
+          1,
+          2
+        ]
       },
       {
-        "text": "Samuel confirms the distinctions without minimizing his role."
+        "panel": 3,
+        "action": "Samuel confirms the distinctions without minimizing his role.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
       },
       {
-        "text": "Raina sees that her conspiracy explains appointments but not the two events that motivated it."
+        "panel": 4,
+        "action": "Raina sees that her conspiracy explains appointments but not the two events that motivated it.",
+        "dialogueIndices": [
+          5
+        ]
       }
     ],
     "dialogueInline": [
@@ -2046,7 +2408,8 @@
     "promptSettingMode": "label",
     "promptSuppress": [
       "region"
-    ]
+    ],
+    "promptPanelMode": "clean"
   },
   {
     "id": "SUN_S1E04_P22",
@@ -2066,16 +2429,30 @@
     "summary": "The trio leaves the relay with a real answer that only makes the larger question cleaner. Raina and Samuel remain behind, no longer credible as the sole cause of the pattern.",
     "panelPlan": [
       {
-        "text": "Brandon, Eva and Jessie walk toward the rig while Ray stays inside the relay with his own unfinished business."
+        "panel": 1,
+        "action": "Brandon, Eva and Jessie walk toward the rig while Ray stays inside the relay with his own unfinished business.",
+        "dialogueIndices": []
       },
       {
-        "text": "Raina and Samuel remain beneath the tower, separated from the trio by ordinary distance and consequence."
+        "panel": 2,
+        "action": "Raina and Samuel remain beneath the tower, separated from the trio by ordinary distance and consequence.",
+        "dialogueIndices": []
       },
       {
-        "text": "Eva closes the notebook on the human conspiracy without crossing out Brannock or Merritt."
+        "panel": 3,
+        "action": "Eva closes the notebook on the human conspiracy without crossing out Brannock or Merritt.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
       },
       {
-        "text": "Final wide panel: the rig heads into late Sunfields light. A distant physical Sunforge remnant catches light beside the road; nobody treats it as an answer."
+        "panel": 4,
+        "action": "Final wide panel: the rig heads into late Sunfields light. A distant physical Sunforge remnant catches light beside the road; nobody treats it as an answer.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
       }
     ],
     "dialogueInline": [
@@ -2135,7 +2512,8 @@
     "promptSettingMode": "full",
     "promptSuppress": [
       "region"
-    ]
+    ],
+    "promptPanelMode": "clean"
   },
   {
     "id": "SUN_S1E04_TEASER",
