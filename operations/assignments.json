@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-11-30T17:59:16Z",
+  "updatedAt": "2026-11-30T18:07:04Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -2452,7 +2452,7 @@
       "role": "eng",
       "series": null,
       "priority": "P1",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": "ENG"
@@ -2464,9 +2464,11 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "#468 merged: duplicate refusal and Clear Approved Draft; operations/repairs/duplicate-approved-drafts.md lists the 7 pairs"
+      ],
       "createdAt": "2026-11-30T04:02:33Z",
-      "updatedAt": "2026-11-30T17:55:09Z",
+      "updatedAt": "2026-11-30T18:07:04Z",
       "checkpoints": [
         {
           "at": "2026-11-30T04:02:33Z",
@@ -2479,6 +2481,12 @@
           "by": "cos",
           "status": "queued",
           "note": "Publisher 2026-11-30: build it; also needs a way to clear an upload."
+        },
+        {
+          "at": "2026-11-30T18:07:04Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
@@ -2794,10 +2802,76 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-30T17:59:16Z",
-      "updatedAt": "2026-11-30T17:59:16Z",
+      "updatedAt": "2026-11-30T18:07:04Z",
       "checkpoints": [
         {
           "at": "2026-11-30T17:59:16Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-11-30T18:07:04Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Publisher 2026-11-30: inset — publisher will choose and provide; checkboxes relevant to Issue 2's story; page goes before the P23 teaser; label CR-2 (CR = Case Record, from the DTI-CR-26 'Case Record and Creative Disposition' form)."
+        }
+      ]
+    },
+    {
+      "id": "OPS-0066",
+      "title": "Clear the 7 duplicate approved drafts",
+      "role": "publisher",
+      "series": null,
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "human",
+        "context": "Publisher"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher clears RF_I03_P08, RF_I03_P10, SUN_S1E01_P08, VIK_S1E03_P01, DT_E001_INTRO, LTS_C01_EDITOR_OPEN and RF_I02_CAST with Clear Approved Draft (see operations/repairs/duplicate-approved-drafts.md), or tells COS to do it from the command line"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-30T18:07:04Z",
+      "updatedAt": "2026-11-30T18:07:04Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-30T18:07:04Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0067",
+      "title": "Approve Sunforge I4–I9 alignment; Alec's daughter entry",
+      "role": "publisher",
+      "series": "sunforge-outlaw",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "human",
+        "context": "Publisher"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher approves operations/panel-mapping/2026-11-30/sunforge-alignment/ (98 pages) and the proposed character entry for Alec's daughter (look drafted in the E9 file), or amends"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-30T18:07:04Z",
+      "updatedAt": "2026-11-30T18:07:04Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-30T18:07:04Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
