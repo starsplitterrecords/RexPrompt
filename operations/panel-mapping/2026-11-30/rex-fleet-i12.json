@@ -1,0 +1,1631 @@
+{
+ "issue": "rex-fleet::rex-fleet-i12",
+ "label": "Rex Fleet Issue 12",
+ "status": "PROPOSAL - awaiting publisher approval (Option B); not compiled",
+ "date": "2026-11-30",
+ "units": [
+  {
+   "id": "RF_I12_P01",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "The Relic Court opens with the ceasefire clock visible on the wall and the Auric Gate traffic feed still running beside it.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Dominion is not giving a closing speech; he states the deadline.",
+     "dialogueIndices": [
+      1,
+      4
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Halev checks the clock.",
+     "dialogueIndices": [
+      2,
+      5
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Venn makes him say what the meeting is actually for.",
+     "dialogueIndices": [
+      0,
+      3
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Dominion",
+     "text": "The ceasefire expires at 0600.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Halev",
+     "text": "My people won't stop using the Gate because that clock runs down.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Venn",
+     "text": "And the first ship caught between orders will belong to neither side.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Dominion",
+     "text": "My officers need to know whether to hold fire at dawn.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 4,
+     "speaker": "Halev",
+     "text": "I'd prefer they knew before another freighter arrived.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 5,
+     "speaker": "Venn",
+     "text": "Then put an extension on the table. We can fight over who controls it afterward.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 6,
+    "JUDGMENT": 0
+   },
+   "flags": [
+    "Authored subtext is keyed by speaker (Dominion 4, Halev 2, Venn 3) and out of reading order (4, 2, 3, 4, 2, 3). It contradicts the actions: P2 says Dominion 'states the deadline' but his deadline line (L0) is Panel 4; P3 is Halev checking the clock but Halev's lines are Panel 2; P4 is Venn pressing him but Venn's lines are Panel 3. Clean mode must follow the subtext; the publisher may want it corrected first.",
+    "P1 receives no dialogue.",
+    "Every line carries authored 'Panel N' subtext, so the mapping is fixed by the source. Clean mode replaces the '(Panel N)' subtext with a 'Panel N —' prefix, so no information is lost."
+   ]
+  },
+  {
+   "id": "RF_I12_P02",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Jex arrives late enough to interrupt the formal opening and slides physical ledger copies down the court table.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "He opens Dominion's copy to page fourteen himself.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "The transaction tree is visible beside the sabotage packet from Abby.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Halev asks the practical preservation question while Jex is still distributing copies.",
+     "dialogueIndices": [
+      4
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Jex",
+     "text": "Before anybody decides anything—page fourteen.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Dominion",
+     "text": "What am I looking at?",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Jex",
+     "text": "Same account tree. Reserve buys, the man who stabbed me, Shatterforge vent relays.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Halev",
+     "text": "Copies?",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 4,
+     "speaker": "Jex",
+     "text": "Enough that killing me would waste everyone's morning.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 5,
+    "JUDGMENT": 0
+   },
+   "flags": [
+    "P4 action says Halev asks the practical preservation question, but 'Copies?' (L3) is authored Panel 3.",
+    "Every line carries authored 'Panel N' subtext, so the mapping is fixed by the source. Clean mode replaces the '(Panel N)' subtext with a 'Panel N —' prefix, so no information is lost.",
+    "P1 receives no dialogue."
+   ]
+  },
+  {
+   "id": "RF_I12_P03",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Dominion highlights the mixed-escort clause on the draft.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Abby answers by pulling up the Gate replay showing her ships physically inside Fleet shield geometry.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Dominion distinguishes emergency from policy; Abby refuses to romanticize the emergency.",
+     "dialogueIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Tess contributes only the observable result.",
+     "dialogueIndices": [
+      5
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Dominion",
+     "text": "You want Shard ships inside Fleet beacon control.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Abby",
+     "text": "My ships were inside your shields at the Gate.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Dominion",
+     "text": "During a battle. I could see where your guns were pointed.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Abby",
+     "text": "You were watching me. I was watching Pike. We both knew what could happen.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 4,
+     "speaker": "Dominion",
+     "text": "And when your seven captains disagree with you?",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 5,
+     "speaker": "Tess",
+     "text": "They made their own choice at the Gate. Abby didn't make them cross.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 6,
+     "speaker": "Abby",
+     "text": "They can refuse me too. I'm not asking you to pretend otherwise.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 7,
+    "JUDGMENT": 0
+   },
+   "flags": [
+    "Authored subtext puts six of seven lines in P3 and is out of reading order (L6 returns to Panel 3 after Tess's Panel 4 line). P1 (Dominion highlights the mixed-escort clause) and P2 (Abby's replay) get none of the lines that describe them.",
+    "Every line carries authored 'Panel N' subtext, so the mapping is fixed by the source. Clean mode replaces the '(Panel N)' subtext with a 'Panel N —' prefix, so no information is lost.",
+    "P1, P2 receive no dialogue."
+   ]
+  },
+  {
+   "id": "RF_I12_P04",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64",
+   "setPromptPanelMode": null,
+   "setPromptPanelModeNote": "Do not set clean mode yet. Authored 'Panel N' subtext on this page names a panel the page does not have, so clean mode cannot assemble. Convert with this mapping after the publisher approves removing (or correcting) the page's 'Panel N' subtext markers.",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Halev is negotiating the closure clause with Venn when Billie walks in uninvited, takes a draft from an aide, and immediately finds the timing language.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "She interrupts because the text contradicts the verbal agreement happening in front of her.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Everyone's attention moves from Billie to the actual line on page three.",
+     "dialogueIndices": [
+      4
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Halev",
+     "text": "If Verge crews fly the route, Verge gets a say before somebody closes it.",
+     "panel": 1,
+     "confidence": "CLEAR",
+     "reason": "Differs from authored subtext 'Panel 2'."
+    },
+    {
+     "index": 1,
+     "speaker": "Venn",
+     "text": "They do. I'm not asking Auric to hand its doors to Fleet.",
+     "panel": 1,
+     "confidence": "CLEAR",
+     "reason": "Differs from authored subtext 'Panel 2'."
+    },
+    {
+     "index": 2,
+     "speaker": "Billie",
+     "text": "Then who's reading the timing marks?",
+     "panel": 2,
+     "confidence": "CLEAR",
+     "reason": "Differs from authored subtext 'Panel 3'."
+    },
+    {
+     "index": 3,
+     "speaker": "Halev",
+     "text": "What are you seeing?",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Halev's question answers the P2 interruption; could open P3. Differs from authored subtext 'Panel 3'."
+    },
+    {
+     "index": 4,
+     "speaker": "Billie",
+     "text": "Page three. 'Fleet timing authority.' You left that for your officers to interpret.",
+     "panel": 3,
+     "confidence": "CLEAR",
+     "reason": "Differs from authored subtext 'Panel 4'."
+    }
+   ],
+   "counts": {
+    "CLEAR": 4,
+    "JUDGMENT": 1
+   },
+   "flags": [
+    "Authored subtext names a nonexistent panel (L4 'Panel 4'); the page has only 3 panels. The assembler rejects clean mode while any line's 'Panel N' subtext disagrees with its mapped panel, and original mode currently tells the image model to letter those lines in a panel that does not exist. The proposal maps by the panel actions instead; every line whose proposed panel differs from its authored subtext is marked in its reason. Needs a publisher-approved subtext edit before conversion.",
+    "Authored subtext is offset by one panel (2, 2, 3, 3, 4 against a 3-panel page)."
+   ]
+  },
+  {
+   "id": "RF_I12_P05",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Billie identifies the Fleet-controlled timing, beacon and lateness clauses.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Abby agrees with the clause objection; Tess names Mercy of Dawn so the agreement cannot be mistaken for absolution.",
+     "dialogueIndices": [
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Billie does not defend herself. She accepts that the atrocity remains part of the record.",
+     "dialogueIndices": [
+      3
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Venn points to the need for one Gate clock. Naomi answers that one clock does not require one owner.",
+     "dialogueIndices": [
+      4,
+      5
+     ]
+    },
+    {
+     "panel": 5,
+     "action": "Halev orders shared timing into the draft; Dominion makes Naomi define the two-party publication mechanism.",
+     "dialogueIndices": [
+      6,
+      7,
+      8
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Billie",
+     "text": "Fleet clock. Fleet beacons. Fleet decides who's late.",
+     "panel": 1,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Abby",
+     "text": "My captains could follow every mark and still have Fleet call us late.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Tess",
+     "text": "Mercy of Dawn happened without it.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Billie",
+     "text": "Never said it didn't.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 4,
+     "speaker": "Venn",
+     "text": "The Gate still needs one clock.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 5,
+     "speaker": "Naomi",
+     "text": "One clock. Not one owner.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 6,
+     "speaker": "Halev",
+     "text": "Then write shared timing.",
+     "panel": 5,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 7,
+     "speaker": "Dominion",
+     "text": "How?",
+     "panel": 5,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 8,
+     "speaker": "Naomi",
+     "text": "Two parties publish the mark. Same for a closure.",
+     "panel": 5,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 9,
+    "JUDGMENT": 0
+   },
+   "flags": []
+  },
+  {
+   "id": "RF_I12_P06",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Billie drops a Shard coin on the draft to hold down page three while the clerk makes the change.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "She does not sit.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "The coin remains on the page through the next round of edits, a practical marker of the objection she forced into the room.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [],
+   "counts": {
+    "CLEAR": 0,
+    "JUDGMENT": 0
+   },
+   "flags": [
+    "No dialogue on this page; clean mode only numbers the existing panel actions."
+   ]
+  },
+  {
+   "id": "RF_I12_P07",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "The Accord is written in real time on a shared projected draft; the room is working, not ceremonial.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Venn reads a weapons clause; Naomi catches dangerous ambiguity and edits it.",
+     "dialogueIndices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Halev adds civilian cargo priority.",
+     "dialogueIndices": [
+      3
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Dominion tests emergency closure while the draft shows the measured Gate-failure exception separately from political discretion.",
+     "dialogueIndices": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "panel": 5,
+     "action": "Selene adds a shared-log clause: all parties receive the same raw transit timestamps, incident telemetry and amendments even when their narrative reports disagree.",
+     "dialogueIndices": [
+      7
+     ]
+    },
+    {
+     "panel": 6,
+     "action": "Dominion limits the trial by physically entering '30 DAYS / AURIC GATE ONLY.'",
+     "dialogueIndices": [
+      8,
+      9
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Venn",
+     "text": "Published windows. Mixed escorts. Weapons cold inside the civilian perimeter.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Naomi",
+     "text": "'Unless fired on' comes out.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Venn",
+     "text": "Agreed. No first fire.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Venn's agreement closes the P2 edit."
+    },
+    {
+     "index": 3,
+     "speaker": "Sera",
+     "text": "Civilian cargo moves before military repositioning.",
+     "panel": 3,
+     "confidence": "JUDGMENT",
+     "reason": "P3's beat is civilian cargo priority, but the action gives it to Halev and Sera speaks it (see flags)."
+    },
+    {
+     "index": 4,
+     "speaker": "Dominion",
+     "text": "Who closes the Gate?",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 5,
+     "speaker": "Halev",
+     "text": "Two parties.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Halev is not named in P4; his answer is part of the closure exchange."
+    },
+    {
+     "index": 6,
+     "speaker": "Naomi",
+     "text": "Unless the Gate itself is failing.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 7,
+     "speaker": "Selene",
+     "text": "And everyone gets the same raw logs. Keep your own interpretation.",
+     "panel": 5,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 8,
+     "speaker": "Dominion",
+     "text": "Thirty days. Auric Gate.",
+     "panel": 6,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 9,
+     "speaker": "Abby",
+     "text": "Long enough to find out if this works.",
+     "panel": 6,
+     "confidence": "JUDGMENT",
+     "reason": "Abby is named in no panel; her reply to the thirty-day limit sits with P6."
+    }
+   ],
+   "counts": {
+    "CLEAR": 6,
+    "JUDGMENT": 4
+   },
+   "flags": [
+    "P3 action contradicts dialogue: action says 'Halev adds civilian cargo priority', but Sera speaks that line (L3); Halev's only line (L5) answers the closure question in P4.",
+    "Speakers not named in any panel action: Sera (L3), Abby (L9).",
+    "P1 receives no dialogue (establishing the working room)."
+   ]
+  },
+  {
+   "id": "RF_I12_P08",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64",
+   "setPromptPanelMode": null,
+   "setPromptPanelModeNote": "Do not set clean mode yet. Authored 'Panel N' subtext on this page names a panel the page does not have, so clean mode cannot assemble. Convert with this mapping after the publisher approves removing (or correcting) the page's 'Panel N' subtext markers.",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "After the larger room breaks into clerks and signatures, Venn and Abby meet at the edge of the table over the final thirty-day line.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Neither offers reconciliation.",
+     "dialogueIndices": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "They confirm the time they have bought and separate to their own people.",
+     "dialogueIndices": [
+      6,
+      7
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Venn",
+     "text": "Thirty days.",
+     "panel": 1,
+     "confidence": "CLEAR",
+     "reason": "Differs from authored subtext 'Panel 3'."
+    },
+    {
+     "index": 1,
+     "speaker": "Abby",
+     "text": "I thought you'd refuse to put my captains on the same schedule as yours.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Start of the no-reconciliation exchange (P2). Differs from authored subtext 'Panel 4'."
+    },
+    {
+     "index": 2,
+     "speaker": "Venn",
+     "text": "I thought you'd demand a permanent place at the Gate.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "P2 exchange. Differs from authored subtext 'Panel 3'."
+    },
+    {
+     "index": 3,
+     "speaker": "Abby",
+     "text": "Neither of us got what we came in asking for.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "P2 exchange. Differs from authored subtext 'Panel 4'."
+    },
+    {
+     "index": 4,
+     "speaker": "Venn",
+     "text": "I still don't know whether I can trust all seven of them.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "P2 exchange (trust of the seven). Differs from authored subtext 'Panel 3'."
+    },
+    {
+     "index": 5,
+     "speaker": "Abby",
+     "text": "Neither do I. I know which seven held their places when it mattered.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "P2 exchange. Differs from authored subtext 'Panel 4'."
+    },
+    {
+     "index": 6,
+     "speaker": "Venn",
+     "text": "If one of them breaks the agreement, I won't have time to call you before I act.",
+     "panel": 3,
+     "confidence": "JUDGMENT",
+     "reason": "Working terms as they separate (P3)."
+    },
+    {
+     "index": 7,
+     "speaker": "Abby",
+     "text": "Then don't. Just make sure you know which ship you're aiming at.",
+     "panel": 3,
+     "confidence": "JUDGMENT",
+     "reason": "Last line before they separate (P3). Differs from authored subtext 'Panel 4'."
+    }
+   ],
+   "counts": {
+    "CLEAR": 1,
+    "JUDGMENT": 7
+   },
+   "flags": [
+    "Authored subtext names a nonexistent panel (L1 'Panel 4', L3 'Panel 4', L5 'Panel 4', L7 'Panel 4'); the page has only 3 panels. The assembler rejects clean mode while any line's 'Panel N' subtext disagrees with its mapped panel, and original mode currently tells the image model to letter those lines in a panel that does not exist. The proposal maps by the panel actions instead; every line whose proposed panel differs from its authored subtext is marked in its reason. Needs a publisher-approved subtext edit before conversion.",
+    "Authored subtext alternates by speaker (Venn 'Panel 3', Abby 'Panel 4') on a 3-panel page; it is not a panel sequence.",
+    "8 lines on 3 panels; P2 carries 5. Placement of L1-L7 between P2 and P3 is judgment; the actions give no line-level beats."
+   ]
+  },
+  {
+   "id": "RF_I12_P09",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Dusk at Auric Gate.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "New shared-timing markers replace the old Fleet-only labels on the control displays.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Verge, Fleet and Abby-aligned Shard crews are all physically present at the launch board, awkwardly sharing the same countdown.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [],
+   "counts": {
+    "CLEAR": 0,
+    "JUDGMENT": 0
+   },
+   "flags": [
+    "No dialogue on this page; clean mode only numbers the existing panel actions."
+   ]
+  },
+  {
+   "id": "RF_I12_P10",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "The first Accord convoy waits at Auric Gate while three independent instrument sets watch the same anchor alignment and reciprocal-gap window.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Venn calls the countdown from Thunderbreak; Naomi and Abby each confirm the same physical mark from their own ships before anyone moves.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "The displays need not look identical, but their measured window agrees.",
+     "dialogueIndices": [
+      2
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "The convoy crosses only after all three confirmations are visible, making cooperation operational rather than symbolic.",
+     "dialogueIndices": [
+      3
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Venn",
+     "text": "Green One, shared mark in ten.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Naomi",
+     "text": "Verge confirms.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Abby",
+     "text": "Shard escort confirms.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Venn",
+     "text": "Mark.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 4,
+    "JUDGMENT": 0
+   },
+   "flags": [
+    "Every line carries authored 'Panel N' subtext, so the mapping is fixed by the source. Clean mode replaces the '(Panel N)' subtext with a 'Panel N —' prefix, so no information is lost.",
+    "P1 receives no dialogue."
+   ]
+  },
+  {
+   "id": "RF_I12_P11",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64",
+   "setPromptPanelMode": null,
+   "setPromptPanelModeNote": "Do not set clean mode yet. Authored 'Panel N' subtext on this page names a panel the page does not have, so clean mode cannot assemble. Convert with this mapping after the publisher approves removing (or correcting) the page's 'Panel N' subtext markers.",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "On Sunlash, one Verge escort drifts too close to a Shard partner while everyone is hyper-aware of the new mixed formation.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Naomi corrects the spacing and punctures the pilot's nervous attempt at friendliness.",
+     "dialogueIndices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "The ships settle into a workable distance.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Naomi",
+     "text": "Blue Two, don't bunch up just because we have company.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Pilot",
+     "text": "Trying to be friendly.",
+     "panel": 2,
+     "confidence": "CLEAR",
+     "reason": "Differs from authored subtext 'Panel 3'."
+    },
+    {
+     "index": 2,
+     "speaker": "Naomi",
+     "text": "Try flying.",
+     "panel": 2,
+     "confidence": "CLEAR",
+     "reason": "Differs from authored subtext 'Panel 4'."
+    }
+   ],
+   "counts": {
+    "CLEAR": 3,
+    "JUDGMENT": 0
+   },
+   "flags": [
+    "Authored subtext names a nonexistent panel (L2 'Panel 4'); the page has only 3 panels. The assembler rejects clean mode while any line's 'Panel N' subtext disagrees with its mapped panel, and original mode currently tells the image model to letter those lines in a panel that does not exist. The proposal maps by the panel actions instead; every line whose proposed panel differs from its authored subtext is marked in its reason. Needs a publisher-approved subtext edit before conversion.",
+    "Authored subtext is offset by one panel (2, 3, 4 against a 3-panel page). P2's action names all three lines, so P1 and P3 stay silent.",
+    "P1, P3 receive no dialogue."
+   ]
+  },
+  {
+   "id": "RF_I12_P12",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64",
+   "setPromptPanelMode": null,
+   "setPromptPanelModeNote": "Do not set clean mode yet. Authored 'Panel N' subtext on this page names a panel the page does not have, so clean mode cannot assemble. Convert with this mapping after the publisher approves removing (or correcting) the page's 'Panel N' subtext markers.",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "On Gravefire, Tess watches a Shard escort misread the shared clock and blame the Fleet.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "She checks the mark, corrects the pilot, and keeps the formation moving.",
+     "dialogueIndices": [
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Cooperation looks like mundane correction, not harmony.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Tess",
+     "text": "Same mark. Keep your own spacing.",
+     "panel": 1,
+     "confidence": "JUDGMENT",
+     "reason": "Tess is named in P1; her mark call precedes the pilot's P1 misreading. Differs from authored subtext 'Panel 2'."
+    },
+    {
+     "index": 1,
+     "speaker": "Shard Pilot",
+     "text": "Fleet's early.",
+     "panel": 1,
+     "confidence": "CLEAR",
+     "reason": "Differs from authored subtext 'Panel 3'."
+    },
+    {
+     "index": 2,
+     "speaker": "Tess",
+     "text": "No. You're late.",
+     "panel": 2,
+     "confidence": "CLEAR",
+     "reason": "Differs from authored subtext 'Panel 4'."
+    }
+   ],
+   "counts": {
+    "CLEAR": 2,
+    "JUDGMENT": 1
+   },
+   "flags": [
+    "Authored subtext names a nonexistent panel (L2 'Panel 4'); the page has only 3 panels. The assembler rejects clean mode while any line's 'Panel N' subtext disagrees with its mapped panel, and original mode currently tells the image model to letter those lines in a panel that does not exist. The proposal maps by the panel actions instead; every line whose proposed panel differs from its authored subtext is marked in its reason. Needs a publisher-approved subtext edit before conversion.",
+    "Authored subtext is offset by one panel (2, 3, 4 against a 3-panel page).",
+    "P3 receives no dialogue."
+   ]
+  },
+  {
+   "id": "RF_I12_P13",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "The First Accord Convoy passes through the measured Gate window under genuinely mixed escort.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Civilian cargo is visibly ahead of military repositioning ships waiting their turn.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "The formation is heterogeneous because different ship institutions and regional practices are cooperating rather than being standardized into a Fleet tableau.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 4,
+     "action": "The route works without implying the political differences are solved.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [],
+   "counts": {
+    "CLEAR": 0,
+    "JUDGMENT": 0
+   },
+   "flags": [
+    "No dialogue on this page; clean mode only numbers the existing panel actions."
+   ]
+  },
+  {
+   "id": "RF_I12_P14",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "The mostly empty Arena Vault makes the Triarch's loss of public authority visible without implying they have lost their military or commercial power.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Trade studies how every remaining cargo contract must pass through a single working Gate. Fear watches the thirty-day trial and the uncertainty surrounding future crossings.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "An emissary asks whether they should stop Saville's escorts now. Trade refuses to lose remaining paying customers merely to attack this first convoy.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Raid orders their ships held beyond the approach. The masks have different calculations, and choosing not to strike today is an active political decision.",
+     "dialogueIndices": [
+      4
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Trade Mask",
+     "text": "One Gate. Every shipment still needs someone to book passage.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Fear Mask",
+     "text": "Thirty days. One bad crossing and people will start doubting their captains again.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Emissary",
+     "text": "Saville's ships are escorting freighters right now. We could stop them.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Trade Mask",
+     "text": "And lose the customers we still have? Not yet.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 4,
+     "speaker": "Raid Mask",
+     "text": "Hold our ships outside the approach. Let them try to keep it open.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 5,
+    "JUDGMENT": 0
+   },
+   "flags": [
+    "Every line carries authored 'Panel N' subtext, so the mapping is fixed by the source. Clean mode replaces the '(Panel N)' subtext with a 'Panel N —' prefix, so no information is lost.",
+    "P1 receives no dialogue."
+   ]
+  },
+  {
+   "id": "RF_I12_P15",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Billie watches the shared convoy from Ashfang outside the Accord formation.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "An officer notes that her objection actually changed the document and asks the obvious follow-up.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Billie refuses for the most personal reason possible.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 4,
+     "action": "She stays outside without attacking the lane.",
+     "dialogueIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Officer",
+     "text": "They changed the timing clause.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Billie",
+     "text": "Fleet doesn't own the clock anymore. Abby got that much.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Officer",
+     "text": "So why aren't we joining the escort?",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Billie",
+     "text": "I took these ships out to fight Fleet. My crews didn't sign up to escort it home.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 4,
+     "speaker": "Officer",
+     "text": "Some of them watched you save that skiff.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 5,
+     "speaker": "Billie",
+     "text": "They can ask me about it when we're alone. Keep us outside the formation.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 6,
+    "JUDGMENT": 0
+   },
+   "flags": [
+    "All 6 lines are authored Panel 4, but P2 (officer notes the change and asks the follow-up) and P3 (Billie refuses) describe them; P1-P3 receive no dialogue.",
+    "Every line carries authored 'Panel N' subtext, so the mapping is fixed by the source. Clean mode replaces the '(Panel N)' subtext with a 'Panel N —' prefix, so no information is lost."
+   ]
+  },
+  {
+   "id": "RF_I12_P16",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Selene works alone at an ordinary analysis desk with Fleet, Verge and Shard after-action files open side by side.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Their annotations disagree about who led, who yielded and why the crossing worked, but raw Gate-exit timestamps and ship tracks align.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "She tags the disagreements instead of rewriting them into one account.",
+     "dialogueIndices": [
+      2
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "A display locks the shared telemetry while leaving each source report attached to its provenance.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 5,
+     "action": "Selene closes the working file with unresolved questions still visible.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Selene",
+     "text": "Three accounts. One crossing.",
+     "panel": 1,
+     "confidence": "JUDGMENT",
+     "reason": "Selene with three files side by side (P1); could sit in P2."
+    },
+    {
+     "index": 1,
+     "speaker": "DISPLAY",
+     "text": "GATE EXIT — 04:18:22 / FLEET · VERGE · SHARD",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Selene",
+     "text": "Keep the disagreements. Lock the telemetry.",
+     "panel": 3,
+     "confidence": "JUDGMENT",
+     "reason": "She tags the disagreements (P3); the same line names P4's telemetry lock."
+    }
+   ],
+   "counts": {
+    "CLEAR": 1,
+    "JUDGMENT": 2
+   },
+   "flags": [
+    "L1 is DISPLAY lettering (GATE EXIT timestamp). P4 also describes 'a display' locking telemetry; the timestamp could belong to P4 instead of P2 if the publisher reads it as the lock display.",
+    "P4, P5 receive no dialogue."
+   ]
+  },
+  {
+   "id": "RF_I12_P17",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Jex helps unload newly arrived crates because his staff are overwhelmed; he still talks business with Naomi.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "His plan to publish hazard corrections freely does not mean he has abandoned paid bookings.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Naomi suggests he rest, but his answer returns to Tali's unanswered route token, still open on his separate slate.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 4,
+     "action": "Naomi takes the heavier crate. Jex keeps the lighter one and his route receiver; they resume unloading without discussing what might have happened to Tali.",
+     "dialogueIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Jex",
+     "text": "I'm putting the hazard corrections on the open band. Bookings still cost money.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Naomi",
+     "text": "You're still charging.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Jex",
+     "text": "I lost my stores, not my arithmetic.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Naomi",
+     "text": "You could afford to put those crates down for one day.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 4,
+     "speaker": "Jex",
+     "text": "With Tali's channel still dead? I'd spend the day staring at that slate.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 5,
+     "speaker": "Naomi",
+     "text": "Then take the lighter crate. I'll carry the other one.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 6,
+    "JUDGMENT": 0
+   },
+   "flags": [
+    "All 6 lines are authored Panel 4, but P1 (business talk) and P3 (Naomi suggests rest; Tali) describe them; P1-P3 receive no dialogue.",
+    "Every line carries authored 'Panel N' subtext, so the mapping is fixed by the source. Clean mode replaces the '(Panel N)' subtext with a 'Panel N —' prefix, so no information is lost."
+   ]
+  },
+  {
+   "id": "RF_I12_P18",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Tess rests at Gravefire's quiet berth, the ship's continuing radiator repairs visible without becoming a new emergency.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "A child from the convoy waits near the gangway while their mother completes arrival paperwork at a visible intake desk across the dock.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "The child asks about their parent. Tess checks the actual desk and makes room beside her on the service bench, moving a small toolbox.",
+     "dialogueIndices": [
+      0,
+      2,
+      4
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "They wait together with the working dock in view. Do not turn their exchange into a slogan, a moral, or a triumphant summary of the battle.",
+     "dialogueIndices": [
+      1,
+      3,
+      5
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Kid",
+     "text": "Captain?",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Tess",
+     "text": "What's wrong?",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Kid",
+     "text": "My mother said to wait here. She's been at that desk forever.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Tess",
+     "text": "I can see her. She's still filling out papers.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 4,
+     "speaker": "Kid",
+     "text": "Can I sit with you until she's done?",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 5,
+     "speaker": "Tess",
+     "text": "Move that toolbox. There's room.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 6,
+    "JUDGMENT": 0
+   },
+   "flags": [
+    "Authored subtext is keyed by speaker (Kid Panel 3, Tess Panel 4) and out of reading order (3, 4, 3, 4, 3, 4). The page alternates panels line by line; the publisher may want it corrected first.",
+    "Cast lists both 'Kid' (no handle) and 'Child' (@starsplit.child); the speaker is Kid with @starsplit.child.",
+    "Every line carries authored 'Panel N' subtext, so the mapping is fixed by the source. Clean mode replaces the '(Panel N)' subtext with a 'Panel N —' prefix, so no information is lost.",
+    "P1, P2 receive no dialogue."
+   ]
+  },
+  {
+   "id": "RF_I12_P19",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "At dawn, the second Accord convoy forms with less hesitation than the first.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Crews still check one another's clocks, but nobody needs to explain the shared procedure.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Civilian freighters take the front positions while military ships wait behind.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [],
+   "counts": {
+    "CLEAR": 0,
+    "JUDGMENT": 0
+   },
+   "flags": [
+    "No dialogue on this page; clean mode only numbers the existing panel actions."
+   ]
+  },
+  {
+   "id": "RF_I12_P20",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Thunderbreak command at the scheduled shared mark. The working Gate board already carries Verge and Shard confirmations.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Naomi appears on Venn's communications tile. Their first exchange concerns Venn's absence and unanswered messages, not a celebration of an Accord.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Venn admits that silence was easier for her than uncertainty would have been for Naomi. Let the pauses and reactions carry the unresolved hurt.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 4,
+     "action": "Naomi's Verge timing confirmation is already in. She asks Venn not to leave her carrying another crossing alone; Venn apologizes without pretending the past is repaired.",
+     "dialogueIndices": [
+      0,
+      2,
+      4,
+      6
+     ]
+    },
+    {
+     "panel": 5,
+     "action": "Venn turns back to the actual working bridge and opens the next transit window. End on shared labor, not an abstract reconciliation.",
+     "dialogueIndices": [
+      1,
+      3,
+      5,
+      7
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Naomi",
+     "text": "You came back.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Venn",
+     "text": "You kept asking whether I would.",
+     "panel": 5,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Naomi",
+     "text": "I stopped asking when you stopped answering.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Venn",
+     "text": "The tribunal made silence feel safer than another promise.",
+     "panel": 5,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 4,
+     "speaker": "Naomi",
+     "text": "Safer for you.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 5,
+     "speaker": "Venn",
+     "text": "Yes. I'm sorry.",
+     "panel": 5,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 6,
+     "speaker": "Naomi",
+     "text": "My mark's sent. Don't leave me with the whole crossing again.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 7,
+     "speaker": "Venn",
+     "text": "I won't. Open the next window.",
+     "panel": 5,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 8,
+    "JUDGMENT": 0
+   },
+   "flags": [
+    "Authored subtext is keyed by speaker (Naomi Panel 4, Venn Panel 5) and out of reading order (4, 5, 4, 5, 4, 5, 4, 5). P2 (absence, unanswered messages) and P3 (Venn's admission) receive none of the lines they describe. Clean mode must follow the subtext; the publisher may want it corrected first.",
+    "Every line carries authored 'Panel N' subtext, so the mapping is fixed by the source. Clean mode replaces the '(Panel N)' subtext with a 'Panel N —' prefix, so no information is lost."
+   ]
+  },
+  {
+   "id": "RF_I12_P21",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i12.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Wide orbit.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "The second convoy threads the lane while unrelated traffic waits, turns and resumes around it.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "The system is functioning, provisionally, because people are using it.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [],
+   "counts": {
+    "CLEAR": 0,
+    "JUDGMENT": 0
+   },
+   "flags": [
+    "No dialogue on this page; clean mode only numbers the existing panel actions."
+   ]
+  }
+ ],
+ "counts": {
+  "CLEAR": 79,
+  "JUDGMENT": 15
+ },
+ "verification": "Verification (2026-11-30): I applied every proposed panelPlan to a scratch copy of origin/main fd0effeb outside the repository, re-encoding the gzip+base64 page files. I set promptPanelMode \"clean\" on every unit in the five proposals (116 units), including units recommended NOT to switch, so that every mapping was tested. I then ran tools/assemble_recipes.cjs, the real index.html assembler. With source data otherwise unchanged, 100 units assembled and the 16 subtext-blocked units (RF_I10_P04, P05, P06, P08, P10, P11, P13, P16, P18, P20; RF_I11_P02, P03; RF_I12_P04, P08, P11, P12) failed with \"Dialogue panel mapping conflicts with authored subtext\", as expected. With the 'Panel N' subtext removed from those 16 pages, in the scratch copy only, all 116 units assembled without error. Every dialogue line and every panel action appears verbatim in the assembled text, each line with its 'Panel N —' prefix. Compared with the current original-mode output, the only lines removed are the reformatted panel and dialogue lines and the '(Panel N)' subtext lines, which the prefix replaces. The one exception is RF_I11_COVER, which loses its four DISPLAY placement-subtext lines; it is recommended NOT to switch."
+}
