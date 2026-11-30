@@ -1,0 +1,1335 @@
+{
+ "assignment": "OPS-0060",
+ "series": "rex-fleet",
+ "issue": "rex-fleet::rex-fleet-i05",
+ "status": "PROPOSAL — publisher approval required (Option B); not compiled",
+ "base": "origin/main a0bc606f",
+ "source": "data/shows/rex-fleet-s1/encoded/pages_i05.json.gzb64",
+ "howToApply": "For each unit: replace dialogueInline and panelPlan with the values here, set promptPanelMode to 'clean', and apply otherFields (summary, settingText, charactersInline and directionInline replace the whole field; pageLayout.visualPriority replaces that key). Dialogue items carry no subtext; panel ownership is in panelPlan[].dialogueIndices. All other fields are unchanged. nonStoryCorrections are protected-fact corrections to editorial units in data/shows/rex-fleet-s1/editorial_pages.json, listed separately for the publisher.",
+ "unitsUnchanged": [
+  "RF_I05_COVER",
+  "RF_I05_EDITOR_OPEN",
+  "RF_I05_CAST",
+  "RF_I05_EDITOR_CLOSE"
+ ],
+ "nonStoryCorrections": [
+  {
+   "unit": "RF_I05_EDITOR_ENDMATTER",
+   "file": "data/shows/rex-fleet-s1/editorial_pages.json",
+   "field": "charactersInline",
+   "change": "remove {\"name\": \"Commodore Ella Venn\", \"handle\": \"@starsplit.ella.venn\"}",
+   "value": [
+    {
+     "name": "Captain Naomi Sol",
+     "handle": "@starsplit.naomi.sol"
+    },
+    {
+     "name": "Jex Marrin",
+     "handle": "@starsplit.jex.marrin"
+    },
+    {
+     "name": "Tessa Banks",
+     "handle": "@starsplit.tessa.banks"
+    },
+    {
+     "name": "Billie Rusk",
+     "handle": "@starsplit.billie.rusk"
+    },
+    {
+     "name": "Abby Saville",
+     "handle": "@starsplit.abby.saville"
+    },
+    {
+     "name": "Governor Chris Halev",
+     "handle": "@starsplit.halev"
+    }
+   ],
+   "reason": "Venn is absent from I4–I6 (tribunal removal); she is not in I5 and the letter does not name her."
+  }
+ ],
+ "dialogueChanged": [
+  "RF_I05_P01",
+  "RF_I05_P02",
+  "RF_I05_P03",
+  "RF_I05_P04",
+  "RF_I05_P05",
+  "RF_I05_P06",
+  "RF_I05_P07",
+  "RF_I05_P08",
+  "RF_I05_P09",
+  "RF_I05_P10",
+  "RF_I05_P12",
+  "RF_I05_P13",
+  "RF_I05_P14",
+  "RF_I05_P16",
+  "RF_I05_P17",
+  "RF_I05_P19",
+  "RF_I05_P20"
+ ],
+ "dialogueUnchanged": [
+  "RF_I05_P11",
+  "RF_I05_P15",
+  "RF_I05_P18",
+  "RF_I05_P21"
+ ],
+ "units": [
+  {
+   "unit": "RF_I05_P01",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i05.json.gzb64 (gzip-base64 list; record id RF_I05_P01)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "There's a second door at the east passage!"
+    },
+    {
+     "handle": "WORKER",
+     "speaker": "Worker",
+     "text": "East closed last night!"
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Stop pushing! You're crushing the front row!"
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "You three. Two steps back. Make a lane."
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "My notice said east was open."
+    },
+    {
+     "handle": "WORKER",
+     "speaker": "Worker",
+     "text": "Your notice is four hours old."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Veil Market's lower cavern. A ration shutter jams half open over a crowded counter; the line folds forward. Jex stands at his broker rail beside it. A young market worker with a bandaged thumb heaves at the stuck shutter.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Small. Jex is pinned against his own broker rail, wrist bent back, as hands reach past him for the shutter. At the crowd's edge, Naomi shoves forward.",
+     "dialogueIndices": [
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Large. Naomi and two market workers brace their arms and push the crowd back, opening a lane. The young worker hauls Jex clear; Jex cradles his wrist against his coat.",
+     "dialogueIndices": [
+      3,
+      4,
+      5
+     ]
+    }
+   ],
+   "otherFields": {
+    "charactersInline": [
+     {
+      "name": "Jex Marrin",
+      "handle": "@starsplit.jex.marrin"
+     },
+     {
+      "name": "Captain Naomi Sol",
+      "handle": "@starsplit.naomi.sol"
+     },
+     {
+      "name": "Worker"
+     }
+    ]
+   },
+   "note": "Was silent. FP's crush gives the issue its theme in two lines: \"My notice said east was open.\" / \"Your notice is four hours old.\" Naomi speaks only in orders because the front row is being crushed (no quips in danger). The worker is added to the cast as a generic speaker."
+  },
+  {
+   "unit": "RF_I05_P02",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i05.json.gzb64 (gzip-base64 list; record id RF_I05_P02)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "MERCHANT",
+     "speaker": "Merchant",
+     "text": "My shelves are empty, Governor. Where's the grain?"
+    },
+    {
+     "handle": "@starsplit.halev",
+     "speaker": "Halev",
+     "text": "Outside a closed window. A hundred crates of it."
+    },
+    {
+     "handle": "CREW",
+     "speaker": "Crew",
+     "text": "People are waiting at every berth."
+    },
+    {
+     "handle": "@starsplit.halev",
+     "speaker": "Halev",
+     "text": "What's in the hall?"
+    },
+    {
+     "handle": "CREW",
+     "speaker": "Crew",
+     "text": "Tonight. Not tomorrow."
+    },
+    {
+     "handle": "@starsplit.halev",
+     "speaker": "Halev",
+     "text": "Then feed tonight. Nobody counts that freighter until it docks."
+    },
+    {
+     "handle": "@starsplit.halev",
+     "speaker": "Halev",
+     "text": "Send the complaints to me. I'll be on the berths."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Auric's ops hall. Merchants and crews crowd the counters holding empty ration containers; clerks keep allocating what stock there is. A merchant confronts Halev.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Halev and a dock crew lead at the plain manifest board: one hundred crates expected, none received. A small inset shows the relief freighter holding outside the expired window.",
+     "dialogueIndices": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Halev waves the existing crates toward the waiting berths, already walking with them. The merchant stays at the counter.",
+     "dialogueIndices": [
+      5,
+      6
+     ]
+    }
+   ],
+   "note": "Four balloons became seven. \"Tonight. Not tomorrow.\" says how short the stores are without a number. Halev's last line is his register: he takes the cost on himself and goes to the berths."
+  },
+  {
+   "unit": "RF_I05_P03",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i05.json.gzb64 (gzip-base64 list; record id RF_I05_P03)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "MERCHANT",
+     "speaker": "Merchant",
+     "text": "Can your escorts bring it in?"
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Not through a window that closed an hour ago."
+    },
+    {
+     "handle": "@starsplit.halev",
+     "speaker": "Halev",
+     "text": "Can anyone find another?"
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Jex has today's openings. I have yesterday's."
+    },
+    {
+     "handle": "@starsplit.halev",
+     "speaker": "Halev",
+     "text": "He'll want paying."
+    },
+    {
+     "handle": "@starsplit.halev",
+     "speaker": "Halev",
+     "text": "Tell him the pilots get the times. His invoice comes to me after the food does."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Naomi arrives from the docks in Verge flight gear dusty from the Veil Market crush. Halev keeps working at the distribution counter; a merchant catches Naomi's arm.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Small. Naomi lays the freighter's real position over an expired safe-window plot. Halev looks over her shoulder.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Large. Naomi keys a practical comm terminal to call Jex while the crowd waits behind her for stock that isn't there. Halev stands at her side.",
+     "dialogueIndices": [
+      4,
+      5
+     ]
+    }
+   ],
+   "note": "Naomi's \"He tracks the live openings\" explained the plot; \"Jex has today's openings. I have yesterday's.\" implies it. Halev's invoice line comes from FP and is his warmth: he takes the bill so the pilots don't pay."
+  },
+  {
+   "unit": "RF_I05_P04",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i05.json.gzb64 (gzip-base64 list; record id RF_I05_P04)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "The old chart won't get my freighter home. I need today's window."
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "Three verified openings. They move when the shear does."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Who gets them?"
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "Pilots who pay."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "And the ship whose food is sitting outside?"
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "They could have bought the update."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Nobody told them the old one was wrong."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Jex's broker vault. Jex, wrist bandaged, sits over three time-dependent safe windows and a stack of fresh pilot reports.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Naomi appears on the Auric comm screen (she is not in the vault). Jex angles the three windows toward the screen.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Jex's hand rests on the release control between the already-published passage chart and the restricted live timing. He doesn't press it. Naomi watches him from the screen.",
+     "dialogueIndices": [
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "note": "\"Paying pilots. Until now.\" gave away P05's decision. FP's exchange keeps it open: Jex's price ends on \"Nobody told them the old one was wrong\", and his hand stays on the control. P1 is silent."
+  },
+  {
+   "unit": "RF_I05_P05",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i05.json.gzb64 (gzip-base64 list; record id RF_I05_P05)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "Open this, and Billie reads it too."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Yes."
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "A window without its corrections is worse than none."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Then the corrections go out too."
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "Funny. You ask for more when it's free."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "The vault. The three restricted windows sit beside Jex's broker ledger; through the vault glass a ration line waits. Naomi on the comm screen.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Small. Jex moves the current openings and all future corrections to the public civilian band with one practical keystroke.",
+     "dialogueIndices": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Large split. Left: the relief freighter's pilot receives the usable update in a working cockpit. Right: on Ashfang, a Shard crew member reads the same public timing.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "Naomi's one-word \"Yes.\" replaces the explaining \"So can the captains trying to bring food in.\" Jex keeps the page's one dry line. The dual-use payoff is left to the silent split panel."
+  },
+  {
+   "unit": "RF_I05_P06",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i05.json.gzb64 (gzip-base64 list; record id RF_I05_P06)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "Enough to reach staging. Not enough to fight there and come back."
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "Then we don't fight there."
+    },
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "Relief freighter. A hundred crates. Jex just published its window."
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "That's somebody's food."
+    },
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "Saville ordered a hold on civilian traffic."
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "Take the aft rack. Keep fire off the bridge."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Ashfang's command deck. A fuel gauge sits low and no Triarch tanker is on the plot. The officer, tired, shows Billie the reserve.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Small. On the public band, a lone relief freighter's crossing time. Billie studies it. The officer waits.",
+     "dialogueIndices": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Large. Billie leans over the firing plot and marks the freighter's aft freight rack, well away from its bridge. The officer sets the intercept.",
+     "dialogueIndices": [
+      5
+     ]
+    }
+   ],
+   "note": "The officer's \"The Triarch tankers cut our fuel\" explained I4; FP's \"Enough to reach staging. Not enough to fight there and come back.\" shows it. Billie's \"That's somebody's food.\" before the order is her restrained register: she knows, and orders it anyway."
+  },
+  {
+   "unit": "RF_I05_P07",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i05.json.gzb64 (gzip-base64 list; record id RF_I05_P07)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "FREIGHTER PILOT",
+     "speaker": "Freighter Pilot",
+     "text": "We're losing the rack! Stop firing! This is food!"
+    },
+    {
+     "handle": "FREIGHTER PILOT",
+     "speaker": "Freighter Pilot",
+     "text": "Still under power. Still coming."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "The civilian Verge relief freighter crosses inside its updated window, still short of Gravefire's protection.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Small. Ashfang fires into the freighter's exposed aft cargo rack; one distinct group of freight containers tears away. The bridge is untouched.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Large. In the freighter's cockpit the adult pilot fights the yoke to hold course as crates tumble into space behind the ship.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "note": "The status report (\"Aft rack's breached. Cargo is venting.\") became FP's \"This is food!\", the line that makes the attack cost something. \"Still under power\" is kept."
+  },
+  {
+   "unit": "RF_I05_P08",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i05.json.gzb64 (gzip-base64 list; record id RF_I05_P08)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "We didn't get any of it."
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "I can see that."
+    },
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "The rest is still aboard."
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "Then stay on her. Leave her drive alone."
+    },
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "Gravefire. She's in our next shot."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Ashfang's command deck. Crew watch the cargo cloud drift away on the screen with strained, uneasy faces; nobody cheers. The officer turns to Billie.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Small. Billie keeps the freighter on the plot, Ashfang's low fuel reserve beside it.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Large exterior. Gravefire slides across Ashfang's next firing line, its scored port radiator turned toward Ashfang's guns. Inset: Billie's face on the command deck.",
+     "dialogueIndices": [
+      4
+     ]
+    }
+   ],
+   "note": "FP's \"We didn't get any of it.\" / \"I can see that.\" puts the waste on the page in six words. The rest is tightened; Billie's last look is silent."
+  },
+  {
+   "unit": "RF_I05_P09",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i05.json.gzb64 (gzip-base64 list; record id RF_I05_P09)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "Break off, Billie. You've already hit them."
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "Move. My crew's on half rations."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "So is mine."
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "You'll cook that radiator for a freighter?"
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "Would you fire on me?"
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "I don't want to find out. Turn away."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Exterior. Gravefire moves its scored port side between the damaged freighter and Ashfang. Inset: Tess at Gravefire's comm.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Small. Gravefire's bridge: Tess and her crew watch the cooling reserve fall. Billie's face is on a small live comm display.",
+     "dialogueIndices": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Large. Tess holds position, hand steady on the helm rail, eyes on Billie's comm image. The freighter stays tucked behind Gravefire; Ashfang's guns hold on Gravefire's hot side.",
+     "dialogueIndices": [
+      4,
+      5
+     ]
+    }
+   ],
+   "note": "\"So are the families waiting for it\" didn't answer Billie's line. \"So is mine.\" does, and it tells us Tess's crew is hungry too. \"Would you fire on me?\" and Tess's answer are kept, trimmed."
+  },
+  {
+   "unit": "RF_I05_P10",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i05.json.gzb64 (gzip-base64 list; record id RF_I05_P10)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "Her port side's barely holding."
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "I know. She put it right where I'd have to hit it."
+    },
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "One more pass and she breaks."
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "Break pursuit. We're leaving."
+    },
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "Our holds are still empty."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Exterior: Ashfang's guns hold on Gravefire's scorched port side, the freighter behind it. Inset: on Ashfang's command deck, Billie and the officer at the firing station.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Ashfang's command deck. The officer slaps the empty-stores readout, angry; behind him other crew let out a breath. Billie gives the order without looking away from the screen.",
+     "dialogueIndices": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Exterior. Ashfang turns away. The freighter limps on, its aft rack gone, tucked close against Gravefire.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "Defect fixed: the officer's anger and his line are now in the same panel (P2), and the withdrawal order comes before the turn. FP's \"She put it right where I'd have to hit it\" is the page's line; Billie never says she won't shoot Tess. She doesn't have to."
+  },
+  {
+   "unit": "RF_I05_P11",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i05.json.gzb64 (gzip-base64 list; record id RF_I05_P11)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.guard",
+     "speaker": "Guard",
+     "text": "I was told to clear the chalk."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "That arrow leads to the open ration door."
+    },
+    {
+     "handle": "@starsplit.guard",
+     "speaker": "Guard",
+     "text": "The old sign points west."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "West is locked. Move the sign."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Veil Market's service cavern at night. A guard raises a rag to wipe a worker-drawn chalk arrow beside an outdated official direction marker. Naomi steps in.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Small. Naomi checks the doors herself: the chalk arrow's door is open and serving rations; the official marker's door is shut. The guard watches.",
+     "dialogueIndices": [
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Large. The guard turns the official marker to match the chalk arrow; waiting residents start to follow it.",
+     "dialogueIndices": [
+      3
+     ]
+    }
+   ],
+   "note": "Unchanged dialogue; it already works (\"West is locked. Move the sign.\"). Four balloons by design. Actions say who is in each frame."
+  },
+  {
+   "unit": "RF_I05_P12",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i05.json.gzb64 (gzip-base64 list; record id RF_I05_P12)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "LOADER",
+     "speaker": "Loader",
+     "text": "Twenty-eight."
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "I heard."
+    },
+    {
+     "handle": "LOADER",
+     "speaker": "Loader",
+     "text": "You heard a number. I swept it up."
+    },
+    {
+     "handle": "LOADER",
+     "speaker": "Loader",
+     "text": "Rusk read your window same as the freighter did."
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "So did the escorts."
+    },
+    {
+     "handle": "LOADER",
+     "speaker": "Loader",
+     "text": "You always have another side."
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "Usually three."
+    },
+    {
+     "handle": "LOADER",
+     "speaker": "Loader",
+     "text": "I had a cart, Jex. She had guns."
+    },
+    {
+     "handle": "LOADER",
+     "speaker": "Loader",
+     "text": "Don't close it. My sister's still waiting."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Jex's back room at night. Jex rewraps his injured wrist as an adult loader comes in, dust on his sleeves from the freight floor.",
+     "dialogueIndices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "The argument goes on while, behind them, two workers chalk a corrected arrow for families on the passage wall.",
+     "dialogueIndices": [
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "The loader stops at the door. Jex glances at Tali's unanswered route token, turns the private slate face down, and starts verifying the next update.",
+     "dialogueIndices": [
+      8
+     ]
+    }
+   ],
+   "note": "The old lines argued the case (\"I didn't sell Rusk the right to shoot\"). FP's loader carries it in short lines: \"You heard a number. I swept it up.\" / \"I had a cart, Jex. She had guns.\" Jex's answer is the slate turned face down and the next update. (The loader's sister is his own family, not Abby or Tess.)"
+  },
+  {
+   "unit": "RF_I05_P13",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i05.json.gzb64 (gzip-base64 list; record id RF_I05_P13)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "Admiralty approved a defensive screen for the freight escort. No offensive release."
+    },
+    {
+     "handle": "@starsplit.deka",
+     "speaker": "Deka",
+     "text": "More than I expected."
+    },
+    {
+     "handle": "@starsplit.deka",
+     "speaker": "Deka",
+     "text": "Banks is holding that line on half a cooling circuit."
+    },
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "Gravefire still shows Shard hostile."
+    },
+    {
+     "handle": "@starsplit.deka",
+     "speaker": "Deka",
+     "text": "Keep the designation. Give her civilian overlap and cover her exposed side."
+    },
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "If that reads as an alliance, the report comes back to you."
+    },
+    {
+     "handle": "@starsplit.deka",
+     "speaker": "Deka",
+     "text": "It probably will."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Thunderbreak's repaired bridge. Deka in the command chair; the officer reads the Admiralty order from his station.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Small. A tactical replay separates Ashfang's strike from Gravefire's block; Gravefire's port radiator shows as damaged. Deka and the officer study it.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Large. Deka gives the order. Outside, a Fleet escort widens its defensive shield along the civilian freight lane beside Gravefire, keeping its own Fleet markings.",
+     "dialogueIndices": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "note": "Four balloons became seven. Deka's dry \"More than I expected.\" and \"It probably will.\" (FP) show she knows the cost and covers Gravefire anyway. No Venn."
+  },
+  {
+   "unit": "RF_I05_P14",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i05.json.gzb64 (gzip-base64 list; record id RF_I05_P14)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "Rusk hit the food freighter. Banks stopped the next pass."
+    },
+    {
+     "handle": "@starsplit.abby.saville",
+     "speaker": "Abby",
+     "text": "Cut Ashfang off our shared escort tracks. Tell every captain why."
+    },
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "She'll say you left her blind."
+    },
+    {
+     "handle": "@starsplit.abby.saville",
+     "speaker": "Abby",
+     "text": "She wasn't blind when she fired."
+    },
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "Will you tell her yourself?"
+    },
+    {
+     "handle": "@starsplit.abby.saville",
+     "speaker": "Abby",
+     "text": "I'm calling."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Abby's Shard command vessel, Scythe of Saville. Abby reads Ashfang's combat record; her officer stands at her shoulder.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Small. Abby cuts Ashfang's access to her captains' shared escort tracks at a plain console.",
+     "dialogueIndices": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Abby's captains acknowledge one by one on small separate comm screens, some quickly, some slowly. On Abby's own console a call to Ashfang rings, unanswered.",
+     "dialogueIndices": [
+      4,
+      5
+     ]
+    }
+   ],
+   "note": "\"Then our captains won't be the ones guiding her\" explained the sanction. \"She wasn't blind when she fired.\" (FP) answers the objection in her plain register. The unanswered call to Billie from FP is drawn, not said."
+  },
+  {
+   "unit": "RF_I05_P15",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i05.json.gzb64 (gzip-base64 list; record id RF_I05_P15)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "A freighter pilot passes a checked update to a dock contact, who holds it against an arrival she has just watched land.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "At Veil Market a loader rubs out one outdated chalk arrow and draws the corrected direction.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "At Tal Corvus a civilian courier hands the update to workers, who cross out an old arrow and guide a family toward a working crossing.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "Unchanged; silent on purpose."
+  },
+  {
+   "unit": "RF_I05_P16",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i05.json.gzb64 (gzip-base64 list; record id RF_I05_P16)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.halev",
+     "speaker": "Halev",
+     "text": "Seventy-two on the dock."
+    },
+    {
+     "handle": "@starsplit.sera.dain",
+     "speaker": "Sera",
+     "text": "Write seventy-two. Put the twenty-eight under it."
+    },
+    {
+     "handle": "@starsplit.halev",
+     "speaker": "Halev",
+     "text": "As lost?"
+    },
+    {
+     "handle": "@starsplit.sera.dain",
+     "speaker": "Sera",
+     "text": "As owed."
+    },
+    {
+     "handle": "@starsplit.luminara.boy",
+     "speaker": "Luminara Boy",
+     "text": "My mom walked to the depot twice yesterday. Does our block still get some?"
+    },
+    {
+     "handle": "@starsplit.halev",
+     "speaker": "Halev",
+     "text": "Some. Less than we said."
+    },
+    {
+     "handle": "@starsplit.sera.dain",
+     "speaker": "Sera",
+     "text": "Post the real allotment by block. Nobody walks to an empty depot again."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "The next freighter flies with me."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Auric's ops hall at night. Workers count the 72 delivered crates; Halev checks the manifest for a hundred, a torn aft-rack strap on the floor beside him. Sera stands with a slate.",
+     "dialogueIndices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "The Luminara Boy tugs Halev's sleeve while adults divide what is actually there.",
+     "dialogueIndices": [
+      4,
+      5
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Sera posts each block's real allotment, the twenty-eight listed as owed. Naomi zips her flight jacket on her way out to the next escort.",
+     "dialogueIndices": [
+      6,
+      7
+     ]
+    }
+   ],
+   "note": "\"As lost?\" / \"As owed.\" carries Sera's decision to keep the 28 on the record. Halev's \"Some. Less than we said.\" replaces \"Not what we promised. We'll divide what's here.\" Naomi's line is shorter (she has no FP scene here)."
+  },
+  {
+   "unit": "RF_I05_P17",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i05.json.gzb64 (gzip-base64 list; record id RF_I05_P17)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.luminara.mother",
+     "speaker": "Mother",
+     "text": "How much did you give away?"
+    },
+    {
+     "handle": "@starsplit.luminara.boy",
+     "speaker": "Luminara Boy",
+     "text": "Not all of it. I kept the part you said was for breakfast."
+    },
+    {
+     "handle": "@starsplit.luminara.mother",
+     "speaker": "Mother",
+     "text": "That's not enough for breakfast."
+    },
+    {
+     "handle": "@starsplit.luminara.boy",
+     "speaker": "Luminara Boy",
+     "text": "There's two of us."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "An Auric ration bay. A clerk carries cases from the 72-crate delivery onto the shelves; one district's shelf stays half empty.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "At the counter the Luminara Boy and his mother receive a smaller parcel than expected. Without asking, the boy slides part of it across to a resident holding an empty container. His mother reaches for it, then stops.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "The resident tucks the food inside her coat. The mother puts an arm around the boy. Behind them Halev, carrying a crate, sees it and keeps working.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    }
+   ],
+   "otherFields": {
+    "charactersInline": [
+     {
+      "name": "Governor Chris Halev",
+      "handle": "@starsplit.halev"
+     },
+     {
+      "name": "Luminara Boy",
+      "handle": "@starsplit.luminara.boy"
+     },
+     {
+      "name": "Luminara Mother",
+      "handle": "@starsplit.luminara.mother"
+     },
+     {
+      "name": "Resident"
+     }
+    ]
+   },
+   "note": "Was silent. FP's boy and mother give the page its warmth without a speech, and Halev still says nothing. This is the I1 Luminara mother (she has a son and lives in Auric), so her handle is correct and she joins the page cast. See decision (a)."
+  },
+  {
+   "unit": "RF_I05_P18",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i05.json.gzb64 (gzip-base64 list; record id RF_I05_P18)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "A new relief freighter approaches a measured shear edge. Sunlash leads; Gravefire covers the freighter's aft quarter, its port radiator still scored.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Small. A separate Fleet escort, on Deka's defensive-screen order, widens its shield so Gravefire need not overheat its injured side.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Large. Sunlash shifts position to cover for Gravefire's reduced turning margin; the freighter stays inside the escorts' shared envelope. Each ship keeps its own faction markings.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "Unchanged; silent on purpose."
+  },
+  {
+   "unit": "RF_I05_P19",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i05.json.gzb64 (gzip-base64 list; record id RF_I05_P19)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "Freighter Two, two degrees inward. Your stern's outside the overlap."
+    },
+    {
+     "handle": "FREIGHTER PILOT",
+     "speaker": "Freighter Pilot",
+     "text": "That's not the published course."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "It's the course that exists right now."
+    },
+    {
+     "handle": "FREIGHTER PILOT",
+     "speaker": "Freighter Pilot",
+     "text": "Correcting. Back inside."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "Argue with me after you dock."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Gravefire's bridge. The port-radiator warning glows. On the plot, the freighter's stern drifts toward the edge of the shield overlap. Tess sees it.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Small. Tess keys the freighter channel rather than turning Gravefire hard.",
+     "dialogueIndices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Large. The freighter corrects back inside the shared cover; Tess's crew go back to their stations without ceremony.",
+     "dialogueIndices": [
+      3,
+      4
+     ]
+    }
+   ],
+   "note": "Two balloons became five. FP's \"It's the course that exists right now\" is the issue's theme (live timing over yesterday's chart) in Tess's clipped register. P1 is silent."
+  },
+  {
+   "unit": "RF_I05_P20",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i05.json.gzb64 (gzip-base64 list; record id RF_I05_P20)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "WOMAN",
+     "speaker": "Woman",
+     "text": "The east ration door's open!"
+    },
+    {
+     "handle": "MAN",
+     "speaker": "Man",
+     "text": "They sent us west an hour ago."
+    },
+    {
+     "handle": "WOMAN",
+     "speaker": "Woman",
+     "text": "I just came from it. Don't trust yesterday's arrow."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "A Veil Market service corridor. An adult woman carrying a ration parcel comes back from the east door and calls to the families waiting by the wall.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "An adult man points at the old western arrow while a dock hand chalks the corrected direction over it.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "The woman points down the corridor to the open doorway and walks on with her parcel; the families follow.",
+     "dialogueIndices": [
+      2
+     ]
+    }
+   ],
+   "note": "One line changed. \"Dock crew changed the arrow. I came through east myself.\" explained what the art shows; FP's \"Don't trust yesterday's arrow\" says it in her voice."
+  },
+  {
+   "unit": "RF_I05_P21",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i05.json.gzb64 (gzip-base64 list; record id RF_I05_P21)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.emissary",
+     "speaker": "Emissary",
+     "text": "Patrols wiped two boards. The times turned up at five more crossings."
+    },
+    {
+     "handle": "@starsplit.silent.triarch.fear",
+     "speaker": "Fear Mask",
+     "text": "Who keeps correcting them?"
+    },
+    {
+     "handle": "@starsplit.emissary",
+     "speaker": "Emissary",
+     "text": "Pilots. Dock crews. People who used the route."
+    },
+    {
+     "handle": "@starsplit.silent.triarch.fear",
+     "speaker": "Fear Mask",
+     "text": "Find the couriers. Give Trade the cargo lanes they depend on."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Shardfall's Arena Vault. The emissary lays a plain map before the Fear Mask, marking crossings where wiped route boards have reappeared.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Small. The Fear Mask studies small figures of pilots and dock crews passing the corrections hand to hand.",
+     "dialogueIndices": [
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Large. The Fear Mask gives the order; the emissary begins listing courier names.",
+     "dialogueIndices": [
+      3
+     ]
+    }
+   ],
+   "note": "Unchanged dialogue; it already works and hands Trade the lanes for I6."
+  }
+ ]
+}

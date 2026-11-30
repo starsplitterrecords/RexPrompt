@@ -1,0 +1,59 @@
+{
+ "assignment": "OPS-0060",
+ "series": "rex-fleet",
+ "issue": "rex-fleet::rex-fleet-i04",
+ "status": "PROPOSAL — publisher approval required (Option B); not compiled",
+ "base": "origin/main a0bc606f; operations/rex-fleet-punchup/i04/rex-fleet-i04.json (OPS-0059)",
+ "supersedes": "The RF_I04_P31 unit in operations/rex-fleet-punchup/i04/rex-fleet-i04.json",
+ "howToApply": "Apply as the RF_I04_P31 unit of rex-fleet-i04.json: replace dialogueInline (empty) and panelPlan, set promptPanelMode to 'clean', and replace settingText, charactersInline and directionInline with otherFields. All other fields are unchanged. Only panel 2's action differs from the approved I4 proposal.",
+ "dialogueChanged": false,
+ "units": [
+  {
+   "unit": "RF_I04_P31",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i04.json.gzb64 (gzip-base64 list; record id RF_I04_P31)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Black Drift: Pike's crowd and drones keep recording while the recovered tug rests on its damaged tow fittings.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Fleet review annex: Venn alone in a small review cabin, out of command, watching the Tal Corvus footage of the escort's turn and Deka's shielding maneuver on a plain screen. A pencil rests on a paper repair estimate with one line circled; its figures are unreadable. No verdict anywhere in the room.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Auric: dock workers stand at the grain pallet's empty unloading position, now covered in temporary bedding.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 4,
+     "action": "Gravefire: Shard mechanics lay hands on the scored port radiator, sizing up repairs that can't happen tonight.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 5,
+     "action": "Final close-up: the girl asleep beside a warm heater, her ship sketch nearby, while the mother sets an empty food container aside for tomorrow.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "Venn arc, direction only (continuity plan §V1): the \"unresolved Fleet review\" panel now shows Venn alone in a review cabin watching the same Tal Corvus footage, a pencil on a circled repair estimate (FP V4-A, as an image only). The page stays silent. She is added to the page cast for her Keeper reference; the setting line and direction keep her off Thunderbreak. Panels 1 and 3–5 are unchanged.",
+   "otherFields": {
+    "settingText": "BLACK DRIFT / FLEET REVIEW ANNEX / AURIC / GRAVEFIRE — AFTERMATH",
+    "charactersInline": [
+     {
+      "name": "Commodore Ella Venn",
+      "handle": "@starsplit.ella.venn"
+     }
+    ],
+    "directionInline": [
+     "Final page has no readable dialogue, captions, interface writing, memorial inscriptions or political slogans. The child drawing must match its established evolution; Gravefire's radiator damage persists. Venn appears only in panel 2, alone in a Fleet review cabin; she is not aboard Thunderbreak and has no command. Nobody speaks to her and nothing on the page states a finding."
+    ]
+   }
+  }
+ ]
+}

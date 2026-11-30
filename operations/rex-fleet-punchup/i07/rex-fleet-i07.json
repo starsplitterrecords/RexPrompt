@@ -1,0 +1,1143 @@
+{
+ "assignment": "OPS-0060",
+ "series": "rex-fleet",
+ "issue": "rex-fleet::rex-fleet-i07",
+ "status": "PROPOSAL — publisher approval required (Option B); not compiled",
+ "base": "origin/main a0bc606f",
+ "source": "data/shows/rex-fleet-s1/encoded/pages_i07.json.gzb64",
+ "howToApply": "For each unit: replace dialogueInline and panelPlan with the values here, set promptPanelMode to 'clean', and apply otherFields (summary, settingText, charactersInline and directionInline replace the whole field; pageLayout.visualPriority replaces that key). Dialogue items carry no subtext; panel ownership is in panelPlan[].dialogueIndices. All other fields are unchanged. nonStoryCorrections are protected-fact corrections to editorial units in data/shows/rex-fleet-s1/editorial_pages.json, listed separately for the publisher.",
+ "unitsUnchanged": [
+  "RF_I07_COVER",
+  "RF_I07_EDITOR_OPEN",
+  "RF_I07_EDITOR_ENDMATTER",
+  "RF_I07_EDITOR_CLOSE"
+ ],
+ "nonStoryCorrections": [
+  {
+   "unit": "RF_I07_CAST",
+   "file": "data/shows/rex-fleet-s1/editorial_pages.json",
+   "field": "summary",
+   "value": "Issue 7 faction-organized portrait directory of the 8 selected visible named characters. A single headshot per character, with exact name labels and no invented text.",
+   "reason": "Deka commands Thunderbreak from I7 (publisher, 2026-11-30); add her to the cast."
+  },
+  {
+   "unit": "RF_I07_CAST",
+   "file": "data/shows/rex-fleet-s1/editorial_pages.json",
+   "field": "charactersInline",
+   "value": [
+    {
+     "name": "Commodore Ella Venn",
+     "handle": "@starsplit.ella.venn"
+    },
+    {
+     "name": "Lieutenant Erin Deka",
+     "handle": "@starsplit.deka"
+    },
+    {
+     "name": "Jia Morgan",
+     "handle": "@starsplit.jia.morgan"
+    },
+    {
+     "name": "Captain Naomi Sol",
+     "handle": "@starsplit.naomi.sol"
+    },
+    {
+     "name": "Tessa Banks",
+     "handle": "@starsplit.tessa.banks"
+    },
+    {
+     "name": "Billie Rusk",
+     "handle": "@starsplit.billie.rusk"
+    },
+    {
+     "name": "Silent Triarch — Fear",
+     "handle": "@starsplit.silent.triarch.fear"
+    },
+    {
+     "name": "Jex Marrin",
+     "handle": "@starsplit.jex.marrin"
+    }
+   ],
+   "reason": "Insert Lieutenant Erin Deka after Commodore Ella Venn."
+  },
+  {
+   "unit": "RF_I07_CAST",
+   "file": "data/shows/rex-fleet-s1/editorial_pages.json",
+   "field": "panelPlan[1]",
+   "value": "Present exactly 8 individual recognizable headshots. Use the canonical Rex Fleet character face, age, hair, and established faction wardrobe for every person. Assign one name label directly below each headshot; do not add any unscripted lettering.",
+   "reason": "Portrait count 7 -> 8."
+  },
+  {
+   "unit": "RF_I07_CAST",
+   "file": "data/shows/rex-fleet-s1/editorial_pages.json",
+   "field": "panelPlan[2]",
+   "value": "FLEET: place exactly 3 distinct portrait(s) in a clearly bounded faction section, in this order: Commodore Ella Venn; Lieutenant Erin Deka; Jia Morgan. Match the canonical navy/gold/white visual language, without changing established identity.",
+   "reason": "FLEET section 2 -> 3 with Deka."
+  },
+  {
+   "unit": "RF_I07_CAST",
+   "file": "data/shows/rex-fleet-s1/editorial_pages.json",
+   "field": "dialogueInline",
+   "change": "insert {\"speaker\": \"DISPLAY\", \"text\": \"Lieutenant Erin Deka\"} after the \"Commodore Ella Venn\" label (new index 5)",
+   "insertAt": 5,
+   "value": {
+    "speaker": "DISPLAY",
+    "text": "Lieutenant Erin Deka"
+   },
+   "reason": "Name label for the new portrait."
+  }
+ ],
+ "dialogueChanged": [
+  "RF_I07_P02",
+  "RF_I07_P03",
+  "RF_I07_P04",
+  "RF_I07_P05",
+  "RF_I07_P06",
+  "RF_I07_P09",
+  "RF_I07_P10",
+  "RF_I07_P11",
+  "RF_I07_P13",
+  "RF_I07_P16"
+ ],
+ "dialogueUnchanged": [
+  "RF_I07_P01",
+  "RF_I07_P07",
+  "RF_I07_P08",
+  "RF_I07_P12",
+  "RF_I07_P14",
+  "RF_I07_P15",
+  "RF_I07_P17",
+  "RF_I07_P18",
+  "RF_I07_P19"
+ ],
+ "units": [
+  {
+   "unit": "RF_I07_P01",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i07.json.gzb64 (gzip-base64 list; record id RF_I07_P01)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Wide: the Calm Corridor, restrained and orderly. Survey hulls transit in ordinary formation; anchor beacons and simple vector lines read nominal.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Small. Unhurried real ships hold steady, measurable lanes. Nothing is wrong yet.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Large. A small reflected glint trails a survey vessel's corrected heading an instant too late.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "Unchanged; silent on purpose."
+  },
+  {
+   "unit": "RF_I07_P02",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i07.json.gzb64 (gzip-base64 list; record id RF_I07_P02)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "CAPTAIN",
+     "speaker": "Captain",
+     "text": "Reciprocal gap steady. Maintain the survey run."
+    },
+    {
+     "handle": "TECH",
+     "speaker": "Technician",
+     "text": "Captain. My reflection finished moving after I stopped."
+    },
+    {
+     "handle": "CAPTAIN",
+     "speaker": "Captain",
+     "text": "Don't tell me what it is. Tell me what you measured."
+    },
+    {
+     "handle": "TECH",
+     "speaker": "Technician",
+     "text": "Gap, shear, clock. All normal."
+    },
+    {
+     "handle": "CAPTAIN",
+     "speaker": "Captain",
+     "text": "Survey Two, hold your heading!"
+    },
+    {
+     "handle": "CAPTAIN",
+     "speaker": "Captain",
+     "text": "Keep your hands where they are. Record everything raw."
+    },
+    {
+     "handle": "TECH",
+     "speaker": "Technician",
+     "text": "Do I report the corridor unsafe?"
+    },
+    {
+     "handle": "CAPTAIN",
+     "speaker": "Captain",
+     "text": "Report what we saw. Not what it means."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "An ordinary survey bridge: the captain at her station, a technician at the instruments, the real transit track steady on the display.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "In a polished instrument panel, the technician's reflected hand finishes its reach after his real hand has stopped; both are visible in one frame.",
+     "dialogueIndices": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Small. On the external feed, a second real survey hull starts a needless correction toward the false contact and barely keeps clearance.",
+     "dialogueIndices": [
+      4
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Large. The captain holds steady at the technician's shoulder as he isolates the raw returns.",
+     "dialogueIndices": [
+      5,
+      6,
+      7
+     ]
+    }
+   ],
+   "note": "Three balloons became eight. FP's captain (\"Tell me what you measured\") sets the issue's discipline, and \"Report what we saw. Not what it means.\" says it without a lecture. The near miss gets an order, not a quip."
+  },
+  {
+   "unit": "RF_I07_P03",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i07.json.gzb64 (gzip-base64 list; record id RF_I07_P03)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "Those three windows brought in the last medical freight."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "And the survey recorded a contact nobody can verify."
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "I could sell a warning. Narrow the windows, charge a premium."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Would that make them safer?"
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "No. I said I could sell one."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Put the full recording on every window. Let the captains decide."
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "They'll cancel the clean ones too."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Then they'll cancel knowing why."
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "Full survey on all three. The times stay live."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Veil Market back room. Jex works a route board with three live windows and a list of waiting medical shipments; the uncut survey footage runs on a screen beside it. Naomi stands across the table.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Small. Naomi freezes the footage on a real hull and its late return. Jex barely looks.",
+     "dialogueIndices": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Large. Jex's hand trembles over the send control. He attaches the full survey recording to every window advisory and leaves the bookings live. Naomi doesn't smile.",
+     "dialogueIndices": [
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   ],
+   "note": "\"Would that make them safer?\" / \"No. I said I could sell one.\" (FP) shows Jex's old trade and his honesty about it in two balloons. The explaining \"Don't make their choice for them\" is cut. Neither wins: the times stay live."
+  },
+  {
+   "unit": "RF_I07_P04",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i07.json.gzb64 (gzip-base64 list; record id RF_I07_P04)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.jia.morgan",
+     "speaker": "Jia",
+     "text": "Gap and shear are normal."
+    },
+    {
+     "handle": "@starsplit.jia.morgan",
+     "speaker": "Jia",
+     "text": "Manual burn. The real hull changes vector. The return follows one-point-seven seconds later."
+    },
+    {
+     "handle": "@starsplit.deka",
+     "speaker": "Deka",
+     "text": "Can it move a ship?"
+    },
+    {
+     "handle": "@starsplit.jia.morgan",
+     "speaker": "Jia",
+     "text": "Nothing's moved any mass. The delay is in what we're seeing."
+    },
+    {
+     "handle": "@starsplit.cael.dominion",
+     "speaker": "Dominion",
+     "text": "The Admiralty confirms the Commodore's task-group appointment. Lieutenant Deka remains in command. The tribunal finding stands."
+    },
+    {
+     "handle": "@starsplit.ella.venn",
+     "speaker": "Venn",
+     "text": "I haven't come back for the chair."
+    },
+    {
+     "handle": "@starsplit.deka",
+     "speaker": "Deka",
+     "text": "Then let me tell the crew."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Thunderbreak's command deck. Deka sits in the command chair. Venn works a separate coordination station to one side. Jia compares an Academy operating envelope with the live gap and shear on her field display; Selene sits at a research console with old survey logs.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "On Jia's display: a real survey hull turns after a manual burn, and an apparent return trails the old line. Deka leans in from the chair.",
+     "dialogueIndices": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Admiral Dominion on the command channel screen. Venn stays at her station beside Deka's chair, not behind it; Selene keeps the unmodified measurements on her console. Then the screen goes dark and Venn speaks quietly to Deka.",
+     "dialogueIndices": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "otherFields": {
+    "summary": "Jia isolates a measurable 1.7-second delay between an actual ship maneuver and a second observed return while ruling out a conventional inversion failure; Dominion confirms Venn's temporary task-group appointment with Deka still in command of Thunderbreak.",
+    "charactersInline": [
+     {
+      "name": "Jia Morgan",
+      "handle": "@starsplit.jia.morgan"
+     },
+     {
+      "name": "Lieutenant Erin Deka",
+      "handle": "@starsplit.deka"
+     },
+     {
+      "name": "Commodore Ella Venn",
+      "handle": "@starsplit.ella.venn"
+     },
+     {
+      "name": "Archivist Selene Stormwell",
+      "handle": "@starsplit.selene.stormwell"
+     },
+     {
+      "name": "Admiral Cael Dominion",
+      "handle": "@starsplit.cael.dominion"
+     }
+    ],
+    "directionInline": [
+     "Deka commands Thunderbreak and sits in the command chair; Venn works from a separate coordination station and gives no ship orders. Dominion appears only on the command channel screen. Jia uses standard Academy reciprocal-field models and original timecoded survey samples, without turning a correlation into an explanation. Selene separately preserves sources and competing interpretations at an ordinary research console, not mystical archiving. End without a knowing joke or premature name for the effect."
+    ]
+   },
+   "note": "The turn (plan §V2). Deka asks the ship question (\"Can it move a ship?\") in place of Venn's \"A bad inversion?\"; Dominion confirms the appointment; Venn's \"I haven't come back for the chair.\" and Deka's \"Then let me tell the crew.\" (FP) keep the ship Deka's. Jia keeps her measurement. Seven balloons."
+  },
+  {
+   "unit": "RF_I07_P05",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i07.json.gzb64 (gzip-base64 list; record id RF_I07_P05)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "Keep the transfer ramp clear."
+    },
+    {
+     "handle": "EVACUEE",
+     "speaker": "Evacuee",
+     "text": "The reflection didn't move when I did."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "Step away from that panel."
+    },
+    {
+     "handle": "EVACUEE",
+     "speaker": "Evacuee",
+     "text": "Are you scared of it?"
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "Yes. Get aboard."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Tal Corvus service-lift exit. Adult evacuees from the cleared passage move toward a transfer lift and a refugee boarding ramp; Tess waves them on.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "An adult evacuee pulls her hand back from a metal service panel; its reflected image lingers a moment longer. Beside her another adult helps an older passenger with bags.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Tess steers the last evacuee onto the ramp, then crouches at the intact panel, gloved hand held just off it.",
+     "dialogueIndices": [
+      2,
+      3,
+      4
+     ]
+    }
+   ],
+   "note": "Three balloons became five. FP's \"Are you scared of it?\" / \"Yes.\" lets Tess admit fear in one word and then act on it. The evacuee gets a handle (it was missing)."
+  },
+  {
+   "unit": "RF_I07_P06",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i07.json.gzb64 (gzip-base64 list; record id RF_I07_P06)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "What did the impact scopes record?"
+    },
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "Clean discharge. No confirmed strike, debris, or field change."
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "How many rounds?"
+    },
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "Six."
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "Then we're firing at a picture. Stop the tests. Send me the raw run."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Ashfang's command deck. Billie watches two test feeds side by side: a real weapon discharge on a Shatterforge range, and a false contact that shows no impact.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "The officer shows the field plot, unchanged after the shot.",
+     "dialogueIndices": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Billie cuts the test feed, frustrated, and holds out her hand for the raw data slate.",
+     "dialogueIndices": [
+      4
+     ]
+    }
+   ],
+   "note": "Two balloons added: \"How many rounds?\" / \"Six.\" On a ship that is out of fuel and food, that is Billie's anger about scarcity without a speech. Her \"firing at a picture\" line is kept."
+  },
+  {
+   "unit": "RF_I07_P07",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i07.json.gzb64 (gzip-base64 list; record id RF_I07_P07)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.emissary",
+     "speaker": "Emissary",
+     "text": "Most of the survey run was uneventful."
+    },
+    {
+     "handle": "@starsplit.silent.triarch.fear",
+     "speaker": "Fear Mask",
+     "text": "The near miss was real."
+    },
+    {
+     "handle": "@starsplit.emissary",
+     "speaker": "Emissary",
+     "text": "The recovery was real too."
+    },
+    {
+     "handle": "@starsplit.silent.triarch.fear",
+     "speaker": "Fear Mask",
+     "text": "Broadcast the near miss. Demand clearance before the next Shard departure."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "The full uncut survey recording plays on the Arena Vault screen: long calm stretches and one real close approach. The emissary stands beside it.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "The emissary keeps the calm and recovery segments up while the Fear Mask isolates only the alarming seconds.",
+     "dialogueIndices": [
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "The Fear Mask gives the order. The chosen clip spreads across plain graphic public feeds; a Shard clearance emblem glows on the control console.",
+     "dialogueIndices": [
+      3
+     ]
+    }
+   ],
+   "note": "Unchanged dialogue; it already works (\"The recovery was real too.\")."
+  },
+  {
+   "unit": "RF_I07_P08",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i07.json.gzb64 (gzip-base64 list; record id RF_I07_P08)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Splash. Sunlash leads, Gravefire (its port radiator still scored) guards the rear, and separate refugee skiffs carrying medical cargo fly between them.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Small inset: inside a skiff, ordinary passengers sit among medical cases.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Small inset: escorts and skiffs correct together; delayed apparent returns begin to share their timing.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "Unchanged; silent on purpose."
+  },
+  {
+   "unit": "RF_I07_P09",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i07.json.gzb64 (gzip-base64 list; record id RF_I07_P09)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "PILOT",
+     "speaker": "Pilot",
+     "text": "Skiff Three is correcting toward an unconfirmed return."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Give them our real position."
+    },
+    {
+     "handle": "SKIFF THREE",
+     "speaker": "Skiff Three (radio)",
+     "text": "I have children aboard."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "I know. Give me your last turn back. Slowly."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Sunlash's bridge. Mirrored lights drift past the canopy. Naomi looks up at them, caught for a moment by how beautiful they are.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Her pilot points at the plot: a real refugee skiff is shifting toward an unverified contact.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Naomi marks Sunlash's confirmed vector for the skiff; Skiff Three's pilot is heard over the radio only.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    }
+   ],
+   "note": "Two balloons became four. The silent first panel carries Naomi's wonder. FP's \"I have children aboard.\" / \"I know.\" puts the stakes in the skiff; Naomi gives orders, not jokes, because the skiff is in danger."
+  },
+  {
+   "unit": "RF_I07_P10",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i07.json.gzb64 (gzip-base64 list; record id RF_I07_P10)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "CREW",
+     "speaker": "Crew",
+     "text": "There's a second Gravefire off starboard."
+    },
+    {
+     "handle": "CREW",
+     "speaker": "Crew",
+     "text": "It kept our old heading."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "Then it's not our position."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "Where are the skiffs?"
+    },
+    {
+     "handle": "CREW",
+     "speaker": "Crew",
+     "text": "Inside our spacing. All of them."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "Stay on them."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Gravefire's command deck; the port-radiator warning still glows. A crew member points at the starboard optical feed.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Small. On the plot a second, apparent Gravefire holds the cutter's old heading after the real ship has corrected.",
+     "dialogueIndices": [
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Large. Tess turns her back on the duplicate and checks the skiff plot.",
+     "dialogueIndices": [
+      3,
+      4,
+      5
+     ]
+    }
+   ],
+   "note": "Tess's care is a question (\"Where are the skiffs?\"), and she turns her back on the duplicate. The crew member gets a handle (it was missing)."
+  },
+  {
+   "unit": "RF_I07_P11",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i07.json.gzb64 (gzip-base64 list; record id RF_I07_P11)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.jia.morgan",
+     "speaker": "Jia",
+     "text": "When the convoy burns together, the late returns tighten. Guidance is treating them as hulls."
+    },
+    {
+     "handle": "@starsplit.deka",
+     "speaker": "Deka",
+     "text": "You know that, or believe it?"
+    },
+    {
+     "handle": "@starsplit.jia.morgan",
+     "speaker": "Jia",
+     "text": "Believe."
+    },
+    {
+     "handle": "@starsplit.deka",
+     "speaker": "Deka",
+     "text": "Actual separation?"
+    },
+    {
+     "handle": "@starsplit.jia.morgan",
+     "speaker": "Jia",
+     "text": "Two real skiffs converging. The plot still calls it clear."
+    },
+    {
+     "handle": "@starsplit.ella.venn",
+     "speaker": "Venn",
+     "text": "Naomi, can you split their timing?"
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "I can. Each ship keeps its own navigation. Nobody burns on the count."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Thunderbreak's command deck. Jia shows verified hull positions beside duplicated apparent contacts as the convoy burns in unison. Deka in the command chair; Venn at her coordination station.",
+     "dialogueIndices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Small exterior inset: two real skiffs closing on each other, while the formation plot behind Deka still shows clear.",
+     "dialogueIndices": [
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Large. Venn opens a channel to Naomi, who appears on Sunlash's comm display (she is not aboard Thunderbreak).",
+     "dialogueIndices": [
+      5,
+      6
+     ]
+    }
+   ],
+   "otherFields": {
+    "charactersInline": [
+     {
+      "name": "Jia Morgan",
+      "handle": "@starsplit.jia.morgan"
+     },
+     {
+      "name": "Lieutenant Erin Deka",
+      "handle": "@starsplit.deka"
+     },
+     {
+      "name": "Commodore Ella Venn",
+      "handle": "@starsplit.ella.venn"
+     },
+     {
+      "name": "Captain Naomi Sol",
+      "handle": "@starsplit.naomi.sol"
+     }
+    ],
+    "directionInline": [
+     "Thunderbreak physically contains only Jia, Deka and Venn; Deka commands from the chair and Venn works a separate coordination station. Naomi is on Sunlash, appearing solely on a ship-to-ship video or audio communications display. Establish the hazard from two confirmed real hulls drifting toward collision while their automated formation display is contaminated by apparently valid returns. Jia has a testable correlation, not a solved physical model. Venn accepts Naomi's practical judgment; nobody shuts down anchors or all navigation displays."
+    ]
+   },
+   "note": "Venn arc (plan §V2): \"Actual separation?\" moves to Deka; Venn keeps the cross-faction request to Naomi. FP's \"Believe, or know?\" / \"Believe.\" is Jia's refusal to guess. Seven balloons."
+  },
+  {
+   "unit": "RF_I07_P12",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i07.json.gzb64 (gzip-base64 list; record id RF_I07_P12)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Wide, the geometry of P08: civilian hulls nearly converging under the false formation solution.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Small staggered inserts: different engines and different pilots fire at different moments; their vectors pull apart.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Large exterior: the real hulls separate while delayed apparent returns carry on along the obsolete headings, still faintly visible.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "Unchanged; silent on purpose."
+  },
+  {
+   "unit": "RF_I07_P13",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i07.json.gzb64 (gzip-base64 list; record id RF_I07_P13)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Blue Two, hold the burn. Skiff Three, coast."
+    },
+    {
+     "handle": "SKIFF THREE",
+     "speaker": "Skiff Three (radio)",
+     "text": "We're losing the escort formation!"
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "On purpose. You're allowed to hate it."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "Gravefire's off your count. The real skiffs are separating."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Keep them on separate clocks until we're clear."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Sunlash's bridge. Naomi works her flight controls and the convoy channel.",
+     "dialogueIndices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Small inset: Tess on Gravefire's bridge confirms her burn timing over comms.",
+     "dialogueIndices": [
+      3
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Large. A real-skiff separation readout clears, the reported positions now matching the ships outside.",
+     "dialogueIndices": [
+      4
+     ]
+    }
+   ],
+   "note": "Two balloons added from FP. \"On purpose. You're allowed to hate it.\" is Naomi's register in the one form allowed in danger: reassurance, not a joke."
+  },
+  {
+   "unit": "RF_I07_P14",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i07.json.gzb64 (gzip-base64 list; record id RF_I07_P14)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "Cabin crews, get everyone seated. Use the passenger channel; pilots keep the flight frequency."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Inside a refugee skiff, adults crowd a viewport as false reflections throw off their sense of distance.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "An adult cabin lead seats people and straps down fragile medical cases; a passenger reluctantly sits. Tess's voice comes over a small working speaker.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Back on Gravefire: the flight frequency is quiet, and Tess's pilots make their staggered corrections.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "Unchanged dialogue; it already works."
+  },
+  {
+   "unit": "RF_I07_P15",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i07.json.gzb64 (gzip-base64 list; record id RF_I07_P15)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Wide: Sunlash, Gravefire and the refugee hulls move apart on independent vectors toward the receiving berths.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Small insert: the last real skiff beside one late apparent return following the old common line.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Large. The last real skiff clears; its pilots sag with relief.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "Unchanged; silent on purpose."
+  },
+  {
+   "unit": "RF_I07_P16",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i07.json.gzb64 (gzip-base64 list; record id RF_I07_P16)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "Close all three Calm Corridor listings."
+    },
+    {
+     "handle": "@starsplit.scribe",
+     "speaker": "Scribe",
+     "text": "That's every paid booking."
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "Refund them. Attach the crews' raw recordings."
+    },
+    {
+     "handle": "@starsplit.scribe",
+     "speaker": "Scribe",
+     "text": "The medical shipments behind them have no other route."
+    },
+    {
+     "handle": "@starsplit.scribe",
+     "speaker": "Scribe",
+     "text": "Would you fly one?"
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "Not with passengers."
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "Send the clinics the same footage. I'll call when I have a route."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Veil Market council hall. Jex watches the convoy's confirmed arrival pictures; beside them, the raw run still shows unverified returns. His scribe waits with a slate.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Jex cancels the three windows on his slate and authorizes the credits; the cargo reservations gray out one by one.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "The scribe holds up the list of waiting orders and medical freight. Jex doesn't joke.",
+     "dialogueIndices": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "note": "Cut the explaining \"I watched that run hoping I'd find one opening I could trust.\" \"Would you fly one?\" / \"Not with passengers.\" carries the decision. The scribe's lines now carry the handle already in the page cast."
+  },
+  {
+   "unit": "RF_I07_P17",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i07.json.gzb64 (gzip-base64 list; record id RF_I07_P17)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.emissary",
+     "speaker": "Emissary",
+     "text": "The convoy made it. Their captains are circulating the telemetry."
+    },
+    {
+     "handle": "@starsplit.silent.triarch.fear",
+     "speaker": "Fear Mask",
+     "text": "One crossing is not a safe operating standard."
+    },
+    {
+     "handle": "@starsplit.emissary",
+     "speaker": "Emissary",
+     "text": "Saville's seven captains won't surrender their departure clearances."
+    },
+    {
+     "handle": "@starsplit.silent.triarch.fear",
+     "speaker": "Fear Mask",
+     "text": "Then challenge who has the right to issue them."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Arena Vault. On screen, the uncut crossing evidence: a successful arrival beside the earlier near-miss telemetry. The emissary reports to the Fear Mask.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "The emissary shows a plain graphic map of Shard captain clearances; seven remain aligned with Abby.",
+     "dialogueIndices": [
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "The Fear Mask gives its answer; the emissary's face shows what it will cost.",
+     "dialogueIndices": [
+      3
+     ]
+    }
+   ],
+   "note": "Unchanged dialogue; it already works."
+  },
+  {
+   "unit": "RF_I07_P18",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i07.json.gzb64 (gzip-base64 list; record id RF_I07_P18)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Wide berth arrival: Sunlash, Gravefire and each real skiff come in with visibly imperfect spacing.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Small. Adults help one another off the skiffs and pass medical cases into waiting workers' hands.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Large. A survivor glances back toward ordinary open space, still uneasy on safe flooring.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "Unchanged; silent on purpose."
+  },
+  {
+   "unit": "RF_I07_P19",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i07.json.gzb64 (gzip-base64 list; record id RF_I07_P19)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "EVACUEE",
+     "speaker": "Evacuee",
+     "text": "There are three more skiffs waiting at Tal Corvus."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "How many people?"
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "From Gravefire, Tess checks the last docking indicator, then walks down to the receiving gangway.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "The evacuee from P05, carrying the same modest luggage, stops Tess among people unloading medical cases.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Close two-shot: Tess and the evacuee. No triumph.",
+     "dialogueIndices": [
+      1
+     ]
+    }
+   ],
+   "note": "Unchanged dialogue; it is the issue's best ending (\"How many people?\")."
+  }
+ ]
+}
