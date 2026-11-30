@@ -31,3 +31,5 @@ What the publisher endorsed: a silent beat carries the subtext; one running joke
 - 2026-11-30: the I4 Tal Corvus mother is a new, non-recurring character (not the I1 Luminara mother).
 - 2026-11-30: I4 pilot calls: keep P26's kettle beat; keep P05's "Your predecessor treated limits as invitations."; WR realigns misplaced directions (P12, P15–P18, P26) when compiling.
 - 2026-11-30, voice: the publisher's own taste shows more in Sunforge I1, Vikings I1–I2 and Division Threshold I1 than in Rex Fleet. Witty contrast is one register among many, not the house style. Lines that explain instead of imply are the worst problem; cut them first.
+- 2026-11-30: I5–I12 proposals approved with all listed calls, Shard officers become generic Shard officers, Deka joins the I7–I12 cast pages, I12 recap corrected. More passes will follow ("we're not done yet").
+- 2026-11-30: Rex Fleet I3 is regenerated (P01–P26 to the current script).
