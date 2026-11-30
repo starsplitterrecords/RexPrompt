@@ -74,6 +74,8 @@ def main():
     ap.add_argument("--out", required=True)
     ap.add_argument("--visions", default=str(ROOT.parent / "starsplittervisions"))
     ap.add_argument("--chat")
+    ap.add_argument("--regenerate", action="store_true",
+                    help="The listed --units replace existing approved drafts: never use those drafts as references")
     a = ap.parse_args()
 
     series, issue = a.issue.split("::")
@@ -86,6 +88,11 @@ def main():
         if not order:
             sys.exit(f"ERROR: no complete-book manifest or assembled order for {a.issue}")
     drafts = read_json(ROOT / "production/drafts/manifest.json")["drafts"]
+    if a.regenerate and not a.units:
+        sys.exit("ERROR: --regenerate needs --units")
+    replaced = set(a.units or []) if a.regenerate else set()
+    drafts = {k: d for k, d in drafts.items()
+              if not (d["seriesId"] == series and d["issueId"] == issue and d["recipeId"] in replaced)}
     approved = {d["recipeId"]: d for d in drafts.values() if d["seriesId"] == series and d["issueId"] == issue}
     units = a.units or [u for u in order if u not in approved]
     stray = [u for u in units if u not in order]
@@ -198,6 +205,9 @@ def main():
         f"**Give this package to the image chat: “{chat}”.** It is for that chat only.",
         "",
         f"Prepared {today} from RexPrompt. {len(plan)} unit(s); each unit is one page. Make them in the order below.",
+        "",
+        *(["**Regeneration:** these units replace existing approved pages. Do not look at or reuse the pages being replaced; "
+           "the references below are the only approved art to match."] if replaced else []),
         "",
         f"Follow `RULES.md` (version {rules_version}) for every unit. It covers receiving the package, one unit per page, "
         f"sources, output size, lettering and how to present each page.",
