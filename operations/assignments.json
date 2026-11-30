@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-11-30T04:01:16Z",
+  "updatedAt": "2026-11-30T04:02:33Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -2168,7 +2168,7 @@
       "role": "publisher",
       "series": "sunforge-outlaw",
       "priority": "P2",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "human",
         "context": "Publisher"
@@ -2180,15 +2180,23 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "QA 2026-11-30: approved P21 follows the panel actions (earlier draft); resolved within the Sunforge I1 write-back decision."
+      ],
       "createdAt": "2026-11-29T16:53:35Z",
-      "updatedAt": "2026-11-29T16:53:35Z",
+      "updatedAt": "2026-11-30T04:02:33Z",
       "checkpoints": [
         {
           "at": "2026-11-29T16:53:35Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-11-30T04:02:33Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
@@ -2358,6 +2366,66 @@
       "checkpoints": [
         {
           "at": "2026-11-30T04:01:16Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0055",
+      "title": "Sunforge I1: write the art's dialogue back, or re-letter?",
+      "role": "publisher",
+      "series": "sunforge-outlaw",
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "human",
+        "context": "Publisher"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher decides per QA (operations/qa/2026-11-30-sunforge-outlaw-i01.md): adopt the approved art's lettering into the recipes (13 units), or re-letter. Plus O'Leary vs O'Learly spelling; cover authority. Repairs regardless: P08 duplicate, P16-P20 shifted, 3 missing scenes, P01 'KAEL MACK', Jessie off-model on P10."
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-30T04:02:33Z",
+      "updatedAt": "2026-11-30T04:02:33Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-30T04:02:33Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0056",
+      "title": "Refuse approved-draft uploads whose bytes duplicate another unit",
+      "role": "eng",
+      "series": null,
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "ENG"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Upload or registration rejects (or flags for the publisher) an image identical to another unit's approved draft; the 7 existing duplicate pairs are listed for repair"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-30T04:02:33Z",
+      "updatedAt": "2026-11-30T04:02:33Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-30T04:02:33Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
