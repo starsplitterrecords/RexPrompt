@@ -251,9 +251,9 @@ Panel 3: Insert: thin smoke rises cleanly into the open air; water and lid remai
 
 Panel 4: Wide: Silas appears and watches from a distance, phone still in his pocket this time.
 
-Panel 5: Two-shot Silas/Gunnar: the fire is obviously deliberate and controlled, but still unmistakably a rooftop fire.
+Panel 5: Two-shot Silas/Bjorn: the fire is obviously deliberate and controlled, but still unmistakably a rooftop fire.
 @vik.Silas: "You found your own pot."
-@vik.Gunnar: "The merchant had no use for it."
+@vik.Bjorn: "The merchant had no use for it."
 @vik.Silas: "I hope he asked what you wanted it for."
 
 ## VIK_S1E03_P14 — Still No North
