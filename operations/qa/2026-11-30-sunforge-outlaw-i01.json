@@ -1,0 +1,513 @@
+{
+  "kind": "qa-release-candidate-evaluation",
+  "book": "sunforge-outlaw::sunforge-outlaw-s1-e01",
+  "preparedBy": "qa",
+  "preparedAt": "2026-11-30",
+  "sourceRevision": "fd0effeb",
+  "evidence": "operations/qa/2026-11-30-sunforge-outlaw-i01.md",
+  "verdict": "blocked",
+  "blockers": [
+    "P08 duplicates P09; P16-P20 hold the art of P17, P18, P20, P21(alt), P22(alt); scenes P08, P16, P19 have no art; P21 and P22 content appear twice",
+    "P01 caption names the hero KAEL MACK instead of BRANDON MACK",
+    "P10 Jessie drawn as a different character"
+  ],
+  "counts": {
+    "blocker": 8,
+    "local-defect": 10,
+    "acceptable-variance": 4,
+    "pass": 3
+  },
+  "missingScenes": [
+    "SUN_S1E01_P08",
+    "SUN_S1E01_P16",
+    "SUN_S1E01_P19"
+  ],
+  "ops0050": {
+    "unit": "SUN_S1E01_P21",
+    "approvedArtFollows": "panel actions (earlier draft), not dialogue",
+    "artLines": [
+      [
+        "Jessie",
+        "That's the part I don't like."
+      ],
+      [
+        "Jessie",
+        "How fast they decided."
+      ],
+      [
+        "Eva",
+        "You had his bag ready before it started."
+      ],
+      [
+        "Jessie",
+        "Three men were already outside waiting to remember him."
+      ],
+      [
+        "Eva",
+        "That's not what I asked."
+      ],
+      [
+        "Jessie",
+        "I know."
+      ],
+      [
+        "Eva",
+        "You trust him."
+      ],
+      [
+        "Jessie",
+        "I trust what I've seen him do."
+      ],
+      [
+        "Eva",
+        "That's a careful answer."
+      ],
+      [
+        "Jessie",
+        "I don't know him well enough to be careless."
+      ],
+      [
+        "Brandon",
+        "I can still hear you."
+      ],
+      [
+        "Eva",
+        "Good. Where are we going?"
+      ]
+    ],
+    "caution": "Art version repeats the P10 exchange; panel 4 balloons read answer-before-question."
+  },
+  "candidateReferences": {
+    "Brandon Mack": "P04",
+    "Jessie Petrescu": "P02",
+    "Eva": "P03",
+    "Scarred patron": "P04 panel 2",
+    "Bartender": "P03 panel 1",
+    "Marcus Kovacs": "P15 panel 1 / P14 panel 1",
+    "Tomas": "P14 panel 2",
+    "Jessie rig": "P01 panel 1",
+    "Last Drop exterior": "P02 panel 1"
+  },
+  "keeperNote": "Existing Keeper sheets print pre-rename names (KAEL MACK, JESSA PETRESCU, EVA O'LEARY) in pixels; likely source of the P01 KAEL caption.",
+  "technical": {
+    "book": "sunforge-outlaw::sunforge-outlaw-s1-e01",
+    "units": 25,
+    "checked": 25,
+    "missing": [],
+    "decodeFailures": [],
+    "sizes": {
+      "1800x2700": 1,
+      "1024x1536": 4,
+      "2400x3840": 20
+    },
+    "masterSize": 20,
+    "withProfile": 0,
+    "nearBlank": []
+  },
+  "pages": [
+    {
+      "position": 1,
+      "unit": "SUN_S1E01_COVER",
+      "image": "production/drafts/sunforge-outlaw/sunforge-outlaw-s1-e01/sun_s1e01_cover.png",
+      "sha256": "25618d3c2a7154e955de9da1db998ec482b92671134517f038c32fb30a65f3ef",
+      "width": 1800,
+      "height": 2700,
+      "icc": null,
+      "artContains": "COVER",
+      "grade": "local-defect",
+      "note": "Approved draft is a different cover from the Visions cover the recipe names as mandatory trade-dress authority; publisher decision / recipe write-back."
+    },
+    {
+      "position": 2,
+      "unit": "SUN_S1E01_EDITOR",
+      "image": "production/drafts/sunforge-outlaw/sunforge-outlaw-s1-e01/sun_s1e01_editor.png",
+      "sha256": "77fd1f7c2f2fc20e674fbfefd863360ac6bef87ce46792f1e3ef64cc5de1a62b",
+      "width": 1024,
+      "height": 1536,
+      "icc": null,
+      "artContains": "EDITOR",
+      "grade": "pass",
+      "note": "All 18 captions exact.",
+      "technique": "native generator size"
+    },
+    {
+      "position": 3,
+      "unit": "SUN_S1E01_P01",
+      "image": "production/drafts/sunforge-outlaw/sunforge-outlaw-s1-e01/sun_s1e01_p01.png",
+      "sha256": "8cb66e87b8bc799d003ae84535b329b49a2fed2b8333ecf4ed2b016580e902a0",
+      "width": 2400,
+      "height": 3840,
+      "icc": null,
+      "artContains": "P01",
+      "grade": "blocker",
+      "note": "Caption 1 reads \"KAEL MACK IS A DRIFTER.\" (recipe: BRANDON MACK). Added \"That's what I meant.\" (write-back).",
+      "blurBandsTopBottomPx": [
+        208,
+        148
+      ],
+      "technique": "enlarged ~2.34x from ~1024x1536 (enhanced-derivative)"
+    },
+    {
+      "position": 4,
+      "unit": "SUN_S1E01_P02",
+      "image": "production/drafts/sunforge-outlaw/sunforge-outlaw-s1-e01/sun_s1e01_p02.png",
+      "sha256": "01ecf438d03db5d9c870084752f43f4bce7bcc24201017f119532bd0f22a8e38",
+      "width": 2400,
+      "height": 3840,
+      "icc": null,
+      "artContains": "P02",
+      "grade": "local-defect",
+      "note": "\"You're assuming a lot.\" rendered \"That's a little presumptuous.\"; added \"Brandon.\" / \"What?\" (write-back).",
+      "blurBandsTopBottomPx": [
+        131,
+        161
+      ],
+      "technique": "enlarged ~2.34x from ~1024x1536 (enhanced-derivative)"
+    },
+    {
+      "position": 5,
+      "unit": "SUN_S1E01_P03",
+      "image": "production/drafts/sunforge-outlaw/sunforge-outlaw-s1-e01/sun_s1e01_p03.png",
+      "sha256": "fee8b6e84d360a3cd23ce897e83e748ccc2e6d14f363e5634e72c939dc88b0b3",
+      "width": 2400,
+      "height": 3840,
+      "icc": null,
+      "artContains": "P03",
+      "grade": "local-defect",
+      "note": "Caption spells O'LEARY; recipe and characters.json spell O'Learly (publisher spelling decision).",
+      "blurBandsTopBottomPx": [
+        120,
+        179
+      ],
+      "technique": "enlarged ~2.34x from ~1024x1536 (enhanced-derivative)"
+    },
+    {
+      "position": 6,
+      "unit": "SUN_S1E01_P04",
+      "image": "production/drafts/sunforge-outlaw/sunforge-outlaw-s1-e01/sun_s1e01_p04.png",
+      "sha256": "f7b61125824039a25ab6fc88e1c61da1b78d2333f396295e73a6d4a2c2c52329",
+      "width": 2400,
+      "height": 3840,
+      "icc": null,
+      "artContains": "P04",
+      "grade": "local-defect",
+      "note": "\"You're Brannock.\" rendered \"Brannock.\" and duplicated in panel 2; bottom-row order puts \"Don't smile at me.\" before the apology.",
+      "blurBandsTopBottomPx": [
+        120,
+        171
+      ],
+      "technique": "enlarged ~2.34x from ~1024x1536 (enhanced-derivative)"
+    },
+    {
+      "position": 7,
+      "unit": "SUN_S1E01_P05",
+      "image": "production/drafts/sunforge-outlaw/sunforge-outlaw-s1-e01/sun_s1e01_p05.png",
+      "sha256": "54653d8011efa598cbdd4fa1a88dcd87932dc13fe306d413f75f4ae8ee6eb1e7",
+      "width": 2400,
+      "height": 3840,
+      "icc": null,
+      "artContains": "P05",
+      "grade": "local-defect",
+      "note": "\"I don't think you know me.\" rendered \"I think you don't know me.\"",
+      "blurBandsTopBottomPx": [
+        224,
+        260
+      ],
+      "technique": "enlarged ~2.34x from ~1024x1536 (enhanced-derivative)"
+    },
+    {
+      "position": 8,
+      "unit": "SUN_S1E01_P06",
+      "image": "production/drafts/sunforge-outlaw/sunforge-outlaw-s1-e01/sun_s1e01_p06.png",
+      "sha256": "2faca830a357d7d4f2e5876031ad94c06e592edf71f566ed29ee0c261ee209c4",
+      "width": 2400,
+      "height": 3840,
+      "icc": null,
+      "artContains": "P06",
+      "grade": "acceptable-variance",
+      "note": "\"Good, because\" prefix; added \"That worked out.\" (plan-quoted; write-back).",
+      "blurBandsTopBottomPx": [
+        120,
+        171
+      ],
+      "technique": "enlarged ~2.34x from ~1024x1536 (enhanced-derivative)"
+    },
+    {
+      "position": 9,
+      "unit": "SUN_S1E01_P07",
+      "image": "production/drafts/sunforge-outlaw/sunforge-outlaw-s1-e01/sun_s1e01_p07.png",
+      "sha256": "d0747d84e27bd293c2a81089cba1ca1c7d160a9a42e9819f263ca42c579bce0f",
+      "width": 2400,
+      "height": 3840,
+      "icc": null,
+      "artContains": "P07",
+      "grade": "local-defect",
+      "note": "Long Brandon line rewritten; \"I meant I wanted lunch.\"; four plan-quoted lines added (write-back).",
+      "blurBandsTopBottomPx": [
+        120,
+        170
+      ],
+      "technique": "enlarged ~2.34x from ~1024x1536 (enhanced-derivative)"
+    },
+    {
+      "position": 10,
+      "unit": "SUN_S1E01_P08",
+      "image": "production/drafts/sunforge-outlaw/sunforge-outlaw-s1-e01/sun_s1e01_p08.png",
+      "sha256": "eff80bd31fba2dffcae464a19fa85e2d1b701db55d04588a1f1fc56dabe071c2",
+      "width": 2400,
+      "height": 3840,
+      "icc": null,
+      "artContains": "P09 (byte-identical)",
+      "grade": "blocker",
+      "note": "Byte-identical copy of P09; P08 scene absent.",
+      "blurBandsTopBottomPx": [
+        120,
+        178
+      ],
+      "technique": "enlarged ~2.34x from ~1024x1536 (enhanced-derivative)"
+    },
+    {
+      "position": 11,
+      "unit": "SUN_S1E01_P09",
+      "image": "production/drafts/sunforge-outlaw/sunforge-outlaw-s1-e01/sun_s1e01_p09.png",
+      "sha256": "eff80bd31fba2dffcae464a19fa85e2d1b701db55d04588a1f1fc56dabe071c2",
+      "width": 2400,
+      "height": 3840,
+      "icc": null,
+      "artContains": "P09",
+      "grade": "local-defect",
+      "note": "Jessie costume drift (no goggles, dark jacket); lettering follows panel plan (write-back).",
+      "blurBandsTopBottomPx": [
+        120,
+        178
+      ],
+      "technique": "enlarged ~2.34x from ~1024x1536 (enhanced-derivative)"
+    },
+    {
+      "position": 12,
+      "unit": "SUN_S1E01_P10",
+      "image": "production/drafts/sunforge-outlaw/sunforge-outlaw-s1-e01/sun_s1e01_p10.png",
+      "sha256": "bcf96c7ad5adcffd16c2419351826c93308a97f9ec6ce22dde195af95e017dfc",
+      "width": 2400,
+      "height": 3840,
+      "icc": null,
+      "artContains": "P10",
+      "grade": "blocker",
+      "note": "Jessie drawn as a different woman (red braids, hat, red neckerchief) in all six panels; lettering follows plan (write-back).",
+      "blurBandsTopBottomPx": [
+        120,
+        168
+      ],
+      "technique": "enlarged ~2.34x from ~1024x1536 (enhanced-derivative)"
+    },
+    {
+      "position": 13,
+      "unit": "SUN_S1E01_P11",
+      "image": "production/drafts/sunforge-outlaw/sunforge-outlaw-s1-e01/sun_s1e01_p11.png",
+      "sha256": "46ff4e90dd1003af85e70f6d2ffd47749cc1110c89e55968e0c80cf4cb9cbaf4",
+      "width": 2400,
+      "height": 3840,
+      "icc": null,
+      "artContains": "P11",
+      "grade": "local-defect",
+      "note": "Brandon loses hat (persists to end); lettering is a third version; split-balloon order.",
+      "blurBandsTopBottomPx": [
+        120,
+        153
+      ],
+      "technique": "enlarged ~2.34x from ~1024x1536 (enhanced-derivative)"
+    },
+    {
+      "position": 14,
+      "unit": "SUN_S1E01_P12",
+      "image": "production/drafts/sunforge-outlaw/sunforge-outlaw-s1-e01/sun_s1e01_p12.png",
+      "sha256": "bfc4404397f8db59d925f82016089018cc1119ef324ceaf32b098c416318d03f",
+      "width": 2400,
+      "height": 3840,
+      "icc": null,
+      "artContains": "P12",
+      "grade": "pass",
+      "note": "All 6 items exact.",
+      "blurBandsTopBottomPx": [
+        224,
+        250
+      ],
+      "technique": "enlarged ~2.34x from ~1024x1536 (enhanced-derivative)"
+    },
+    {
+      "position": 15,
+      "unit": "SUN_S1E01_P13",
+      "image": "production/drafts/sunforge-outlaw/sunforge-outlaw-s1-e01/sun_s1e01_p13.png",
+      "sha256": "ae8d60baf643f5d8983f83240ac9f8b1a61a3161ee23974881c0deba284aa901",
+      "width": 2400,
+      "height": 3840,
+      "icc": null,
+      "artContains": "P13",
+      "grade": "acceptable-variance",
+      "note": "Added \"No.\"; \"Then stay out of the way.\" (write-back).",
+      "blurBandsTopBottomPx": [
+        120,
+        120
+      ],
+      "technique": "enlarged ~2.34x from ~1024x1536 (enhanced-derivative)"
+    },
+    {
+      "position": 16,
+      "unit": "SUN_S1E01_P14",
+      "image": "production/drafts/sunforge-outlaw/sunforge-outlaw-s1-e01/sun_s1e01_p14.png",
+      "sha256": "f49f2e7273f4f6d34a403ee9db24ac06adbd4c3204fcb72b8017dc92688a146f",
+      "width": 2400,
+      "height": 3840,
+      "icc": null,
+      "artContains": "P14",
+      "grade": "local-defect",
+      "note": "\"burned\" rendered \"drove\"; \"I'm helping Tomas.\"; \"No, sir.\" for \"I'm staying with Tomas.\" (write-back recommended; P15 depends on it).",
+      "blurBandsTopBottomPx": [
+        120,
+        154
+      ],
+      "technique": "enlarged ~2.34x from ~1024x1536 (enhanced-derivative)"
+    },
+    {
+      "position": 17,
+      "unit": "SUN_S1E01_P15",
+      "image": "production/drafts/sunforge-outlaw/sunforge-outlaw-s1-e01/sun_s1e01_p15.png",
+      "sha256": "420a2c1d8610146f8d429dd8a5ae9da87f3a68bcf6f86d578316f7612bcd8428",
+      "width": 2400,
+      "height": 3840,
+      "icc": null,
+      "artContains": "P15",
+      "grade": "acceptable-variance",
+      "note": "\"No. I just don't know you.\" (plan-quoted; write-back).",
+      "blurBandsTopBottomPx": [
+        224,
+        224
+      ],
+      "technique": "enlarged ~2.34x from ~1024x1536 (enhanced-derivative)"
+    },
+    {
+      "position": 18,
+      "unit": "SUN_S1E01_P16",
+      "image": "production/drafts/sunforge-outlaw/sunforge-outlaw-s1-e01/sun_s1e01_p16.png",
+      "sha256": "e7a7989a0399164dae0cf15d124e0e69bde6257d795534fb59259b7c27cb6b2b",
+      "width": 2400,
+      "height": 3840,
+      "icc": null,
+      "artContains": "P17",
+      "grade": "blocker",
+      "note": "Contains the P17 scene; P16 scene absent; Marcus in armour.",
+      "blurBandsTopBottomPx": [
+        120,
+        120
+      ],
+      "technique": "enlarged ~2.34x from ~1024x1536 (enhanced-derivative)"
+    },
+    {
+      "position": 19,
+      "unit": "SUN_S1E01_P17",
+      "image": "production/drafts/sunforge-outlaw/sunforge-outlaw-s1-e01/sun_s1e01_p17.png",
+      "sha256": "c35e542122f451e46097fe736fd3ffbadb452c074cc60c8b4f311d0fde197776",
+      "width": 2400,
+      "height": 3840,
+      "icc": null,
+      "artContains": "P18",
+      "grade": "blocker",
+      "note": "Contains the P18 scene (lettering exact to P18 + 2 plan lines); side pillars.",
+      "sidePillarsPx": [
+        103,
+        103
+      ],
+      "technique": "enlarged ~2.34x from ~1024x1536 (enhanced-derivative)"
+    },
+    {
+      "position": 20,
+      "unit": "SUN_S1E01_P18",
+      "image": "production/drafts/sunforge-outlaw/sunforge-outlaw-s1-e01/sun_s1e01_p18.png",
+      "sha256": "3480b4d40579252e46c7125b58915aac1ebfab4fd40f6b802c40cec7d74de1b3",
+      "width": 2400,
+      "height": 3840,
+      "icc": null,
+      "artContains": "P20",
+      "grade": "blocker",
+      "note": "Contains the P20 scene, lettered to the P20 plan.",
+      "blurBandsTopBottomPx": [
+        224,
+        280
+      ],
+      "technique": "enlarged ~2.34x from ~1024x1536 (enhanced-derivative)"
+    },
+    {
+      "position": 21,
+      "unit": "SUN_S1E01_P19",
+      "image": "production/drafts/sunforge-outlaw/sunforge-outlaw-s1-e01/sun_s1e01_p19.png",
+      "sha256": "17069b8f38bf09ccdc5a5629289d532efe70e5903f05cb5ccdf0dd768766ed91",
+      "width": 2400,
+      "height": 3840,
+      "icc": null,
+      "artContains": "P21 (alternate earlier render)",
+      "grade": "blocker",
+      "note": "Contains an earlier render of the P21 conversation; P19 scene absent.",
+      "blurBandsTopBottomPx": [
+        120,
+        120
+      ],
+      "technique": "enlarged ~2.34x from ~1024x1536 (enhanced-derivative)"
+    },
+    {
+      "position": 22,
+      "unit": "SUN_S1E01_P20",
+      "image": "production/drafts/sunforge-outlaw/sunforge-outlaw-s1-e01/sun_s1e01_p20.png",
+      "sha256": "71ab701732af7083ae2a0f3d124481def0fd279caaa7cc5f2f06c91bb9d87739",
+      "width": 2400,
+      "height": 3840,
+      "icc": null,
+      "artContains": "P22 (alternate earlier render)",
+      "grade": "blocker",
+      "note": "Contains an earlier render of P22 (sunset final panel).",
+      "blurBandsTopBottomPx": [
+        120,
+        120
+      ],
+      "technique": "enlarged ~2.34x from ~1024x1536 (enhanced-derivative)"
+    },
+    {
+      "position": 23,
+      "unit": "SUN_S1E01_P21",
+      "image": "production/drafts/sunforge-outlaw/sunforge-outlaw-s1-e01/sun_s1e01_p21.png",
+      "sha256": "df1c16068ac4bfd064a6d1f84bda24dcad02b95e790b7814177aea098169f16a",
+      "width": 1024,
+      "height": 1536,
+      "icc": null,
+      "artContains": "P21",
+      "grade": "local-defect",
+      "note": "Follows panel actions (earlier draft), not dialogue (OPS-0050); panel 4 order reversed; repeats P10 exchange.",
+      "technique": "native generator size"
+    },
+    {
+      "position": 24,
+      "unit": "SUN_S1E01_P22",
+      "image": "production/drafts/sunforge-outlaw/sunforge-outlaw-s1-e01/sun_s1e01_p22.png",
+      "sha256": "1ad2fa15aaad71c276c7d0da921647295430b2f983f6eb552997465ec58ef489",
+      "width": 1024,
+      "height": 1536,
+      "icc": null,
+      "artContains": "P22",
+      "grade": "acceptable-variance",
+      "note": "Added \"Good enough for me.\" / \"I was afraid you'd say that.\" (plan-quoted; write-back).",
+      "technique": "native generator size"
+    },
+    {
+      "position": 25,
+      "unit": "SUN_S1E01_TEASER",
+      "image": "production/drafts/sunforge-outlaw/sunforge-outlaw-s1-e01/sun_s1e01_teaser.png",
+      "sha256": "2270f1a0be79cc0cc9e60b27c2e3a12f3bacf69b44932ba6b037714d5942be49",
+      "width": 1024,
+      "height": 1536,
+      "icc": null,
+      "artContains": "TEASER",
+      "grade": "pass",
+      "note": "All 7 captions exact.",
+      "technique": "native generator size"
+    }
+  ]
+}
