@@ -94,7 +94,8 @@ Each command validates the whole ledger before saving and refuses an invalid cha
 3. Put results in the repository, not only in conversation.
 4. Submit for `review` with evidence. COS marks `done` only after checking that evidence.
 5. Every decision asked of the publisher is recorded in the ledger as a `publisher` assignment (or a block on `publisher`) in the same change that asks it, so the dashboard's publisher queue is the complete list. Chat is never the only record of an open question.
-6. Never mark creative approval, mastering or release in the ledger. Those are recorded where the skills require: the approved-draft manifest, the quality-evidence register and StarSplitterVisions `main`.
+6. Never mark creative approval, mastering or release in the ledger.
+7. American English everywhere, in every series and issue: spelling, idiom and punctuation (publisher, 2026-11-30). Released art keeps its lettering; recipe changes for approved pages go on that issue's repair list. Those are recorded where the skills require: the approved-draft manifest, the quality-evidence register and StarSplitterVisions `main`.
 
 ## Work-order packages for the image system
 

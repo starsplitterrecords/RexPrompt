@@ -32,3 +32,5 @@ Read `docs/skills/collaboration-continuity/SKILL.md` as well when you take over 
 ## Ledger duties
 
 Follow `operations/README.md`. Before starting, record the assignment as started with `node tools/ops_ledger.cjs start <ID> --by wr`. If you cannot continue, block it at once and name exactly who must act: `block <ID> --by wr --on <role|publisher|OPS-id> --kind <kind> --detail "..."`. Finish with `review <ID> --by wr --evidence "..."`; COS marks it done. If you find work outside your charter, report it to COS instead of doing it.
+
+All writing is American English: spelling, idiom and punctuation (publisher, 2026-11-30). Convert any British form you touch.
