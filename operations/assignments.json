@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-11-30T18:07:04Z",
+  "updatedAt": "2026-11-30T18:09:45Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -2872,6 +2872,36 @@
       "checkpoints": [
         {
           "at": "2026-11-30T18:07:04Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0068",
+      "title": "Division Threshold I2: reconcile with the written-back I1",
+      "role": "publisher",
+      "series": "division-threshold",
+      "priority": "P3",
+      "status": "queued",
+      "executor": {
+        "platform": "human",
+        "context": "Publisher"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "When the publisher returns to Division Threshold: decide how I2 P01–P03 change now that I1 P20 and P22 contain their beats (see the I2 consequences in PR #474 / operations/repairs/division-threshold-i01.md), and whether Nathan's tremor and the I1 clerk are re-seeded."
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-30T18:09:45Z",
+      "updatedAt": "2026-11-30T18:09:45Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-30T18:09:45Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
