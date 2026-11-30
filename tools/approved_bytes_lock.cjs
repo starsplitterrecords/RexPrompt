@@ -7,6 +7,7 @@
 //   node tools/approved_bytes_lock.cjs check
 //   node tools/approved_bytes_lock.cjs update
 //   node tools/approved_bytes_lock.cjs accept <manifestKey> --reason "..."
+//   node tools/approved_bytes_lock.cjs clear <manifestKey> --reason "..."
 //
 // check   Fails if a locked image is missing, moved or has different bytes,
 //         or a locked approval was removed from the manifest. Unlocked new
@@ -15,11 +16,16 @@
 //         existing lock.
 // accept  Re-locks one key whose bytes were intentionally replaced (for
 //         example, recovering a complete original). Records the reason.
+// clear   Publisher-initiated removal of one approved draft (OPS-0056): drops
+//         the manifest entry, the image file and its lock record, and records
+//         the clear under `cleared` in the lock file. The RexPrompt uploader's
+//         "Clear Approved Draft" button makes the same change in one commit.
 //
 // The lock uses Git's blob SHA-1, so it matches `git hash-object`.
 const fs = require('node:fs');
 const path = require('node:path');
 const crypto = require('node:crypto');
+const guard = require('../approved-draft-guard.js');
 
 const root = path.resolve(__dirname, '..');
 const LOCK = path.join(root, 'tools/fixtures/approved-draft-blob-locks.json');
@@ -49,8 +55,7 @@ function check(lock, drafts) {
 }
 
 function save(lock) {
-  const sorted = Object.fromEntries(Object.entries(lock.records).sort(([a], [b]) => a.localeCompare(b)));
-  fs.writeFileSync(LOCK, JSON.stringify({ ...lock, records: sorted }, null, 2) + '\n');
+  fs.writeFileSync(LOCK, JSON.stringify(guard.sortedLock(lock), null, 2) + '\n');
 }
 
 function main() {
@@ -98,6 +103,20 @@ function main() {
     };
     save(lock);
     console.log(`Re-locked ${key}: ${reason}`);
+    return;
+  }
+
+  if (cmd === 'clear') {
+    const i = process.argv.indexOf('--reason');
+    const reason = i > 0 ? process.argv[i + 1] : '';
+    if (!key || !reason) { console.error('clear needs <manifestKey> and --reason'); process.exitCode = 1; return; }
+    const manifest = readJson(MANIFEST);
+    if (!manifest.drafts[key]) { console.error(`${key} is not in the manifest`); process.exitCode = 1; return; }
+    const { image } = guard.clearDraft(manifest, lock, key, { reason, at: today(), gitBlobSha: hashOf(manifest.drafts[key].image) });
+    fs.writeFileSync(MANIFEST, JSON.stringify(manifest, null, 2) + '\n');
+    save(lock);
+    if (image && fs.existsSync(path.join(root, image))) fs.unlinkSync(path.join(root, image));
+    console.log(`Cleared ${key}: ${reason}`);
     return;
   }
 
