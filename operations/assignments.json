@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-11-29T17:28:03Z",
+  "updatedAt": "2026-11-30T04:01:16Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -2331,6 +2331,36 @@
           "by": "cos",
           "status": "in_progress",
           "note": "Scheduled task 'Forces of Darkness daily strip release' created: 06:13 Eastern daily, fresh session, push notification. First release 2026-12-01; verify that run."
+        }
+      ]
+    },
+    {
+      "id": "OPS-0054",
+      "title": "Rex Fleet I3: approved P01–P26 use the old script — regenerate or write back?",
+      "role": "publisher",
+      "series": "rex-fleet",
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "human",
+        "context": "Publisher"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher chooses per QA (operations/qa/2026-11-30-rex-fleet-i03.md): regenerate P01–P26 to the current recipe (recommended: the rewrites were deliberate), or write the old script back page by page. Also: P07/P08 and P10/P11 duplicates, missing scenes, P27 unlettered, P28 Richard at the tribunal, P29 cast."
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-30T04:01:16Z",
+      "updatedAt": "2026-11-30T04:01:16Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-30T04:01:16Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
         }
       ]
     }
