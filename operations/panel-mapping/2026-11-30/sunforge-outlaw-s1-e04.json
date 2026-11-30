@@ -1,0 +1,2219 @@
+{
+ "issue": "sunforge-outlaw::sunforge-outlaw-s1-e04",
+ "label": "Sunforge Outlaw S1 Episode 4",
+ "status": "PROPOSAL - awaiting publisher approval (Option B); not compiled",
+ "date": "2026-11-30",
+ "units": [
+  {
+   "id": "SUN_S1E04_EDITOR",
+   "file": "data/shows/sunforge-outlaw-s1/pages_e04.json",
+   "setPromptPanelMode": null,
+   "setPromptPanelModeNote": "Do not set clean mode (layout directives, not sequential panels). The mapping is provided for reference only.",
+   "panelPlanSourceShape": "object{text}",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "SINGLE FULL-PAGE ART-DIRECTED SPLASH. Use one cinematic illustration rather than sequential panels. Reserve a large, deliberately quiet field for the supplied editorial body copy. The illustration supports the text without depicting the next issue's reveal literally.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "LETTERING LAYOUT. Treat the supplied CAPTION lines as designed editorial typography, not speech balloons: strong heading, readable body copy, generous leading and margins, and a prominent final hook line. Do not invent any additional text, logos, signage, credits or slogans.",
+     "dialogueIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "CAPTION",
+     "text": "FROM THE EDITOR",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Editorial CAPTION typography; P2 is the lettering-layout directive."
+    },
+    {
+     "index": 1,
+     "speaker": "CAPTION",
+     "text": "By now, coincidence has developed timing.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Editorial CAPTION typography; P2 is the lettering-layout directive."
+    },
+    {
+     "index": 2,
+     "speaker": "CAPTION",
+     "text": "A town heard one thing. A camp expected another. Somewhere between them, a preacher began arriving before Brandon did.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Editorial CAPTION typography; P2 is the lettering-layout directive."
+    },
+    {
+     "index": 3,
+     "speaker": "CAPTION",
+     "text": "That changes the problem.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Editorial CAPTION typography; P2 is the lettering-layout directive."
+    },
+    {
+     "index": 4,
+     "speaker": "CAPTION",
+     "text": "Rumors wander.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Editorial CAPTION typography; P2 is the lettering-layout directive."
+    },
+    {
+     "index": 5,
+     "speaker": "CAPTION",
+     "text": "Appointments don’t.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Editorial CAPTION typography; P2 is the lettering-layout directive."
+    },
+    {
+     "index": 6,
+     "speaker": "CAPTION",
+     "text": "There is a relay settlement near the edge of the Sunfields where roads cross and grudges wait in the shade.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Editorial CAPTION typography; P2 is the lettering-layout directive."
+    },
+    {
+     "index": 7,
+     "speaker": "CAPTION",
+     "text": "Someone there has chosen a chair.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Editorial CAPTION typography; P2 is the lettering-layout directive."
+    },
+    {
+     "index": 8,
+     "speaker": "CAPTION",
+     "text": "Someone has chosen a day.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Editorial CAPTION typography; P2 is the lettering-layout directive."
+    },
+    {
+     "index": 9,
+     "speaker": "CAPTION",
+     "text": "And someone is very sure Brandon Mack is late.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Editorial CAPTION typography; P2 is the lettering-layout directive."
+    },
+    {
+     "index": 10,
+     "speaker": "CAPTION",
+     "text": "— Jeff Hines",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Editorial CAPTION typography; P2 is the lettering-layout directive."
+    },
+    {
+     "index": 11,
+     "speaker": "CAPTION",
+     "text": "Star Splitter Visions",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Editorial CAPTION typography; P2 is the lettering-layout directive."
+    }
+   ],
+   "counts": {
+    "CLEAR": 0,
+    "JUDGMENT": 12
+   },
+   "flags": [
+    "panelPlan entries are layout/art-direction directives for a single splash, not sequential panels. Clean mode would label them 'Panel 1..N', which tells the image model there are N panels. Recommend NOT setting promptPanelMode 'clean' on this unit; mapping is provided only so it is available if the publisher wants it. P1 says 'Use one cinematic illustration rather than sequential panels'.",
+    "panelPlan entries are {text} objects; clean mode needs {panel, action, dialogueIndices}, so 'text' becomes 'action' with the wording unchanged."
+   ]
+  },
+  {
+   "id": "SUN_S1E04_P01",
+   "file": "data/shows/sunforge-outlaw-s1/pages_e04.json",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "object{text}",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Wide public relay beneath an old tower: patched shade, message boards, communal tables, sleeping travelers, worn equipment housings and people moving through without ceremony.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Eva scans coats and faces for the preacher Isabella described.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Jessie heads toward a parts counter. Brandon follows the smell of food.",
+     "dialogueIndices": [
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "A conspicuously refined man at a prepared table notices Brandon before Brandon notices him.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Eva",
+     "text": "If Samuel came through here, somebody will remember him.",
+     "panel": 2,
+     "confidence": "CLEAR",
+     "reason": "P2 is Eva searching for the preacher."
+    },
+    {
+     "index": 1,
+     "speaker": "Jessie",
+     "text": "Find him after we find fuel and a belt that isn't held together by wire.",
+     "panel": 3,
+     "confidence": "CLEAR",
+     "reason": "P3 has Jessie heading for the parts counter (fuel, belt)."
+    },
+    {
+     "index": 2,
+     "speaker": "Brandon",
+     "text": "I'm adding lunch to the list.",
+     "panel": 3,
+     "confidence": "CLEAR",
+     "reason": "P3 has Brandon following the smell of food (lunch)."
+    }
+   ],
+   "counts": {
+    "CLEAR": 3,
+    "JUDGMENT": 0
+   },
+   "flags": [
+    "Ray (the 'refined man' of P4) is not in the page's characters list, so the generator gets no Ray reference for P4. Not a mapping issue; noted for the image chat.",
+    "P1, P4 receive no dialogue.",
+    "panelPlan entries are {text} objects; clean mode needs {panel, action, dialogueIndices}, so 'text' becomes 'action' with the wording unchanged."
+   ]
+  },
+  {
+   "id": "SUN_S1E04_P02",
+   "file": "data/shows/sunforge-outlaw-s1/pages_e04.json",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "object{text}",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Ray rises from a shaded table with two cups, a sealed letter and an old brass token arranged with deliberate precision.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "His ornate weathered coat, red neckcloth and refined sidearm distinguish him sharply from Brandon.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Eva and Jessie exchange a look that says this is happening again.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 4,
+     "action": "Brandon notices their look first, then turns toward Ray.",
+     "dialogueIndices": [
+      1,
+      2,
+      3,
+      4
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Ray",
+     "text": "You finally came.",
+     "panel": 1,
+     "confidence": "JUDGMENT",
+     "reason": "Ray's greeting as he rises in P1; P1 is the only Ray beat before Brandon turns to him."
+    },
+    {
+     "index": 1,
+     "speaker": "Brandon",
+     "text": "I'm not your Surveyor.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Brandon's denial lands as he turns toward Ray in P4; nothing in P2-P3 is his."
+    },
+    {
+     "index": 2,
+     "speaker": "Ray",
+     "text": "You brought a child.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Ray's reply continues the P4 exchange."
+    },
+    {
+     "index": 3,
+     "speaker": "Eva",
+     "text": "Nobody brought me.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Eva is named only in P3 (the look); her retort follows Ray's P4 line, so order keeps it in P4."
+    },
+    {
+     "index": 4,
+     "speaker": "Brandon",
+     "text": "We can establish that part later.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Brandon's close continues the P4 exchange."
+    }
+   ],
+   "counts": {
+    "CLEAR": 0,
+    "JUDGMENT": 5
+   },
+   "flags": [
+    "P2, P3 receive no dialogue.",
+    "panelPlan entries are {text} objects; clean mode needs {panel, action, dialogueIndices}, so 'text' becomes 'action' with the wording unchanged."
+   ]
+  },
+  {
+   "id": "SUN_S1E04_P03",
+   "file": "data/shows/sunforge-outlaw-s1/pages_e04.json",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "object{text}",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Ray gestures to the second chair. Brandon initially remains standing while travelers navigate around the tableau.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Ray notes that he has waited since morning because he was told the Surveyor would arrive today.",
+     "dialogueIndices": [
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Eva stays within earshot rather than pretending this is private.",
+     "dialogueIndices": [
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Brandon finally sits, keeping his hands away from Ray's letter and sidearm.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Ray",
+     "text": "You came all this way to stand?",
+     "panel": 1,
+     "confidence": "CLEAR",
+     "reason": "P1 has Ray gesturing to the chair while Brandon stays standing."
+    },
+    {
+     "index": 1,
+     "speaker": "Brandon",
+     "text": "I came because the road comes through here.",
+     "panel": 1,
+     "confidence": "JUDGMENT",
+     "reason": "Brandon's reply to the P1 invitation; he does not sit until P4."
+    },
+    {
+     "index": 2,
+     "speaker": "Ray",
+     "text": "The preacher said you would arrive today.",
+     "panel": 2,
+     "confidence": "CLEAR",
+     "reason": "P2 is Ray saying he was told the Surveyor would arrive today."
+    },
+    {
+     "index": 3,
+     "speaker": "Eva",
+     "text": "Did he give you a name?",
+     "panel": 3,
+     "confidence": "CLEAR",
+     "reason": "P3 is Eva within earshot; her question."
+    },
+    {
+     "index": 4,
+     "speaker": "Ray",
+     "text": "Samuel Hayes.",
+     "panel": 3,
+     "confidence": "JUDGMENT",
+     "reason": "Ray answers Eva's P3 question; P4 is Brandon sitting (silent beat)."
+    }
+   ],
+   "counts": {
+    "CLEAR": 3,
+    "JUDGMENT": 2
+   },
+   "flags": [
+    "P4 receives no dialogue.",
+    "panelPlan entries are {text} objects; clean mode needs {panel, action, dialogueIndices}, so 'text' becomes 'action' with the wording unchanged."
+   ]
+  },
+  {
+   "id": "SUN_S1E04_P04",
+   "file": "data/shows/sunforge-outlaw-s1/pages_e04.json",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "object{text}",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Ray rotates the brass token between two fingers while describing a convoy route through a narrow cut years earlier.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "He does not perform grief broadly; the specificity of names, cargo and distances makes the grievance personal.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Brandon asks what evidence connects the Surveyor to the betrayal besides the route being compromised.",
+     "dialogueIndices": [
+      2
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Ray produces the sealed letter Samuel gave him rather than answering from memory.",
+     "dialogueIndices": [
+      3,
+      4
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Ray",
+     "text": "Six wagons went through Kestrel Cut. Two came out.",
+     "panel": 1,
+     "confidence": "CLEAR",
+     "reason": "P1 is Ray describing the convoy route through a narrow cut."
+    },
+    {
+     "index": 1,
+     "speaker": "Ray",
+     "text": "Only three people had the revised route. One of them was the Surveyor.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "P2 is the specificity of names and cargo; the three-people detail fits it."
+    },
+    {
+     "index": 2,
+     "speaker": "Brandon",
+     "text": "And you know which of the three sold it?",
+     "panel": 3,
+     "confidence": "CLEAR",
+     "reason": "P3 is Brandon asking about evidence."
+    },
+    {
+     "index": 3,
+     "speaker": "Ray",
+     "text": "I know which one vanished with money afterward.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Ray's answer; P4 is Ray's next beat (but see flag)."
+    },
+    {
+     "index": 4,
+     "speaker": "Brandon",
+     "text": "Then you have a grievance with that man. Not with me.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Brandon's close follows Ray's P4 answer."
+    }
+   ],
+   "counts": {
+    "CLEAR": 2,
+    "JUDGMENT": 3
+   },
+   "flags": [
+    "P4 says Ray 'produces the sealed letter Samuel gave him rather than answering from memory', but L3 is Ray answering aloud ('I know which one vanished with money afterward.'). Mild action/dialogue tension; the letter is read on P5.",
+    "panelPlan entries are {text} objects; clean mode needs {panel, action, dialogueIndices}, so 'text' becomes 'action' with the wording unchanged."
+   ]
+  },
+  {
+   "id": "SUN_S1E04_P05",
+   "file": "data/shows/sunforge-outlaw-s1/pages_e04.json",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "object{text}",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Ray opens the letter enough for Brandon and Eva to see the handwriting is not his.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "The description includes dark coat, black shoulder-length hair, lean build and a tendency to choose seats with sight of the door.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Brandon looks at the crowded relay and points out how many travelers share several of those features.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Eva isolates the behavioral detail as harder to explain by appearance alone.",
+     "dialogueIndices": [
+      2,
+      3,
+      4
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Ray",
+     "text": "He described you before I ever saw you.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "P2 is the letter's description of Brandon; P1 only shows the letter opened."
+    },
+    {
+     "index": 1,
+     "speaker": "Brandon",
+     "text": "He described a dark-haired man in a coat.",
+     "panel": 3,
+     "confidence": "CLEAR",
+     "reason": "P3 is Brandon pointing out how common the features are."
+    },
+    {
+     "index": 2,
+     "speaker": "Eva",
+     "text": "He also said you'd sit where you could see the door.",
+     "panel": 4,
+     "confidence": "CLEAR",
+     "reason": "P4 is Eva isolating the behavioral detail (the door)."
+    },
+    {
+     "index": 3,
+     "speaker": "Brandon",
+     "text": "So would anybody who has eaten in enough crowded rooms.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Brandon's rebuttal to Eva's P4 point."
+    },
+    {
+     "index": 4,
+     "speaker": "Ray",
+     "text": "You have an answer ready for everything except my dead.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Ray's close continues the P4 exchange."
+    }
+   ],
+   "counts": {
+    "CLEAR": 2,
+    "JUDGMENT": 3
+   },
+   "flags": [
+    "P1 receives no dialogue.",
+    "panelPlan entries are {text} objects; clean mode needs {panel, action, dialogueIndices}, so 'text' becomes 'action' with the wording unchanged."
+   ]
+  },
+  {
+   "id": "SUN_S1E04_P06",
+   "file": "data/shows/sunforge-outlaw-s1/pages_e04.json",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "object{text}",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Eva asks Ray to repeat Samuel's words as closely as he can rather than summarize them.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Ray dislikes the interrogation but answers because he wants Brandon to hear the promise.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Samuel told Ray the man might deny the title and urged him to ask about Kestrel Cut directly.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Brandon realizes the encounter was designed to provoke knowledge, not merely recognition.",
+     "dialogueIndices": [
+      4
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Eva",
+     "text": "What did Samuel tell you to ask?",
+     "panel": 1,
+     "confidence": "CLEAR",
+     "reason": "P1 is Eva asking Ray to repeat Samuel's words."
+    },
+    {
+     "index": 1,
+     "speaker": "Ray",
+     "text": "Kestrel Cut. The revised route. The fourth marker.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "P2 is Ray answering despite disliking it; the content (Kestrel Cut) also echoes P3."
+    },
+    {
+     "index": 2,
+     "speaker": "Brandon",
+     "text": "I don't know any of those.",
+     "panel": 3,
+     "confidence": "JUDGMENT",
+     "reason": "Brandon's denial is the denial Samuel predicted in P3."
+    },
+    {
+     "index": 3,
+     "speaker": "Ray",
+     "text": "He said you might say that.",
+     "panel": 3,
+     "confidence": "CLEAR",
+     "reason": "P3 is Samuel's prediction that the man might deny it."
+    },
+    {
+     "index": 4,
+     "speaker": "Eva",
+     "text": "He built the denial into the test again.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "P4 is the realization the encounter was designed; Eva voices it, though the action gives it to Brandon."
+    }
+   ],
+   "counts": {
+    "CLEAR": 2,
+    "JUDGMENT": 3
+   },
+   "flags": [
+    "P4 gives the realization ('designed to provoke knowledge') to Brandon; the line that states it (L4) is Eva's.",
+    "panelPlan entries are {text} objects; clean mode needs {panel, action, dialogueIndices}, so 'text' becomes 'action' with the wording unchanged."
+   ]
+  },
+  {
+   "id": "SUN_S1E04_P07",
+   "file": "data/shows/sunforge-outlaw-s1/pages_e04.json",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "object{text}",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Ray places the brass token over a rough route sketch and marks the fourth survey point.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "He asks Brandon what stood there before the route was revised. Brandon studies the map honestly and cannot answer.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Eva watches for recognition and sees none she can distinguish from concentration.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Ray's composure slips for the first time because the test produces nothing.",
+     "dialogueIndices": [
+      4,
+      5
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Ray",
+     "text": "What stood at the fourth marker?",
+     "panel": 2,
+     "confidence": "CLEAR",
+     "reason": "P2 is Ray asking what stood at the marker."
+    },
+    {
+     "index": 1,
+     "speaker": "Brandon",
+     "text": "I don't know.",
+     "panel": 2,
+     "confidence": "CLEAR",
+     "reason": "P2 is Brandon unable to answer."
+    },
+    {
+     "index": 2,
+     "speaker": "Ray",
+     "text": "You surveyed it for six weeks.",
+     "panel": 3,
+     "confidence": "JUDGMENT",
+     "reason": "Ray presses during Eva's P3 watch; P2 is the single question and answer."
+    },
+    {
+     "index": 3,
+     "speaker": "Brandon",
+     "text": "The Surveyor did.",
+     "panel": 3,
+     "confidence": "JUDGMENT",
+     "reason": "Brandon's distinction continues the P3 exchange."
+    },
+    {
+     "index": 4,
+     "speaker": "Ray",
+     "text": "Stop separating yourself from the man in front of me.",
+     "panel": 4,
+     "confidence": "CLEAR",
+     "reason": "P4 is Ray's composure slipping."
+    },
+    {
+     "index": 5,
+     "speaker": "Brandon",
+     "text": "That's the only useful distinction I have.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Brandon's reply to Ray's P4 outburst."
+    }
+   ],
+   "counts": {
+    "CLEAR": 3,
+    "JUDGMENT": 3
+   },
+   "flags": [
+    "P1 receives no dialogue.",
+    "panelPlan entries are {text} objects; clean mode needs {panel, action, dialogueIndices}, so 'text' becomes 'action' with the wording unchanged."
+   ]
+  },
+  {
+   "id": "SUN_S1E04_P08",
+   "file": "data/shows/sunforge-outlaw-s1/pages_e04.json",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "object{text}",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Ray's hand settles near his refined sidearm, not drawing but making the possibility explicit.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Brandon remains seated and does not mirror the gesture.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Jessie returns from the parts counter, takes in the room and places herself where Ray has to see a second person affected by any shot.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 4,
+     "action": "She tells Ray Samuel delivered Brandon to his grievance, not the truth about it.",
+     "dialogueIndices": [
+      2,
+      3,
+      4
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Ray",
+     "text": "I was promised a confession.",
+     "panel": 1,
+     "confidence": "CLEAR",
+     "reason": "P1 is Ray's hand near the sidearm; the demand for a confession goes with it."
+    },
+    {
+     "index": 1,
+     "speaker": "Brandon",
+     "text": "Then somebody promised you something that wasn't theirs to give.",
+     "panel": 2,
+     "confidence": "CLEAR",
+     "reason": "P2 is Brandon staying seated and not mirroring; his reply."
+    },
+    {
+     "index": 2,
+     "speaker": "Jessie",
+     "text": "Samuel arranged a meeting. He didn't prove who was sitting in the chair.",
+     "panel": 4,
+     "confidence": "CLEAR",
+     "reason": "P4 is Jessie telling Ray Samuel delivered Brandon to his grievance."
+    },
+    {
+     "index": 3,
+     "speaker": "Ray",
+     "text": "You expect me to let him walk away?",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Ray's challenge answers Jessie's P4 line."
+    },
+    {
+     "index": 4,
+     "speaker": "Jessie",
+     "text": "I expect you to decide whether killing the wrong man would improve your day.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Jessie's close continues the P4 exchange."
+    }
+   ],
+   "counts": {
+    "CLEAR": 3,
+    "JUDGMENT": 2
+   },
+   "flags": [
+    "P3 receives no dialogue.",
+    "panelPlan entries are {text} objects; clean mode needs {panel, action, dialogueIndices}, so 'text' becomes 'action' with the wording unchanged."
+   ]
+  },
+  {
+   "id": "SUN_S1E04_P09",
+   "file": "data/shows/sunforge-outlaw-s1/pages_e04.json",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "object{text}",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Eva asks relay workers about a weathered preacher in a faded coat. Several remember him because he helped with an argument in a side room.",
+     "dialogueIndices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Jessie learns he has not left the settlement; he is still tending to a family after a child was hurt.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Ray insists on coming. Jessie tells him he can stay where Brandon can see him.",
+     "dialogueIndices": [
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Eva heads toward the side rooms alone while Jessie keeps the public-room situation stable.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Worker",
+     "text": "Preacher's still here. Side room by the tower stairs.",
+     "panel": 1,
+     "confidence": "JUDGMENT",
+     "reason": "P1 is Eva asking relay workers; the worker's answer belongs to that exchange (its content is P2's, see flag)."
+    },
+    {
+     "index": 1,
+     "speaker": "Eva",
+     "text": "How long has he been here?",
+     "panel": 1,
+     "confidence": "CLEAR",
+     "reason": "P1 is Eva questioning workers."
+    },
+    {
+     "index": 2,
+     "speaker": "Worker",
+     "text": "Two days.",
+     "panel": 1,
+     "confidence": "JUDGMENT",
+     "reason": "The worker's reply continues the P1 exchange."
+    },
+    {
+     "index": 3,
+     "speaker": "Jessie",
+     "text": "Ray, stay with the table.",
+     "panel": 3,
+     "confidence": "CLEAR",
+     "reason": "P3 is Jessie telling Ray where to stay."
+    },
+    {
+     "index": 4,
+     "speaker": "Ray",
+     "text": "You think I need supervision.",
+     "panel": 3,
+     "confidence": "CLEAR",
+     "reason": "P3 is Ray insisting/resisting."
+    },
+    {
+     "index": 5,
+     "speaker": "Jessie",
+     "text": "I think everyone in this room does right now.",
+     "panel": 3,
+     "confidence": "CLEAR",
+     "reason": "P3 is Jessie's answer to Ray."
+    }
+   ],
+   "counts": {
+    "CLEAR": 4,
+    "JUDGMENT": 2
+   },
+   "flags": [
+    "P2 says Jessie learns the preacher 'is still tending to a family after a child was hurt'. No such line exists: the 'still here' information is the worker's L0, said in Eva's P1 exchange, and nothing mentions the hurt child. P2 receives no dialogue.",
+    "P3 says 'Jessie tells him he can stay where Brandon can see him'; L3 is 'Ray, stay with the table.' Same intent, different wording.",
+    "Unnamed speakers with no characters-list entry (no reference image; generic extras): Worker (L0, L2).",
+    "panelPlan entries are {text} objects; clean mode needs {panel, action, dialogueIndices}, so 'text' becomes 'action' with the wording unchanged."
+   ]
+  },
+  {
+   "id": "SUN_S1E04_P10",
+   "file": "data/shows/sunforge-outlaw-s1/pages_e04.json",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "object{text}",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Eva follows the description into a side room and finds Samuel crouched at a bench wrapping a boy's palm.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Two adults argue about whose negligence caused the fall. Samuel keeps attention on the boy rather than adjudicating blame.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Eva recognizes the sun-faded coat Isabella described.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Samuel notices Eva watching but finishes tying the bandage before addressing her.",
+     "dialogueIndices": [
+      1,
+      2,
+      3,
+      4
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Eva",
+     "text": "Isabella Torres remembers you.",
+     "panel": 3,
+     "confidence": "JUDGMENT",
+     "reason": "Eva speaks on recognizing the coat Isabella described (P3)."
+    },
+    {
+     "index": 1,
+     "speaker": "Samuel",
+     "text": "Give me until the bandage is done.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "P4 is Samuel finishing the bandage before addressing her; his line asks for that time (see flag)."
+    },
+    {
+     "index": 2,
+     "speaker": "Boy",
+     "text": "Who is Isabella?",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "The boy's question follows Samuel's P4 line."
+    },
+    {
+     "index": 3,
+     "speaker": "Samuel",
+     "text": "Someone I owe a better conversation.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Samuel's reply continues the P4 exchange."
+    },
+    {
+     "index": 4,
+     "speaker": "Eva",
+     "text": "You owe several.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Eva's close continues the P4 exchange."
+    }
+   ],
+   "counts": {
+    "CLEAR": 0,
+    "JUDGMENT": 5
+   },
+   "flags": [
+    "P4 says Samuel 'finishes tying the bandage before addressing her', but L1 ('Give me until the bandage is done.') addresses Eva mid-bandage. Mild contradiction.",
+    "P1, P2 receive no dialogue.",
+    "panelPlan entries are {text} objects; clean mode needs {panel, action, dialogueIndices}, so 'text' becomes 'action' with the wording unchanged."
+   ]
+  },
+  {
+   "id": "SUN_S1E04_P11",
+   "file": "data/shows/sunforge-outlaw-s1/pages_e04.json",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "object{text}",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Samuel has the boy flex his fingers and checks circulation before releasing the hand.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "He redirects the adults from blaming each other toward fixing the loose stair board that caused the fall.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Jessie arrives, sees the situation and waits against the wall rather than interrupting.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 4,
+     "action": "Once the family leaves, Samuel washes blood and dust from his hands and turns to them.",
+     "dialogueIndices": [
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Samuel",
+     "text": "The board is still loose. Fix that before deciding whose fault it was.",
+     "panel": 2,
+     "confidence": "CLEAR",
+     "reason": "P2 is Samuel redirecting the adults to the loose board."
+    },
+    {
+     "index": 1,
+     "speaker": "Jessie",
+     "text": "You make it difficult to decide what kind of man you are.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Jessie waits 'rather than interrupting' in P3, so her line goes to P4 after the family leaves."
+    },
+    {
+     "index": 2,
+     "speaker": "Samuel",
+     "text": "Most people do, up close.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Samuel's reply, as he turns to them in P4."
+    },
+    {
+     "index": 3,
+     "speaker": "Eva",
+     "text": "Tell us why you sent Ray after Brandon.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Eva's question once the family has gone (P4)."
+    }
+   ],
+   "counts": {
+    "CLEAR": 1,
+    "JUDGMENT": 3
+   },
+   "flags": [
+    "Speakers not named in any panel action: Eva (L3).",
+    "P1, P3 receive no dialogue.",
+    "panelPlan entries are {text} objects; clean mode needs {panel, action, dialogueIndices}, so 'text' becomes 'action' with the wording unchanged."
+   ]
+  },
+  {
+   "id": "SUN_S1E04_P12",
+   "file": "data/shows/sunforge-outlaw-s1/pages_e04.json",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "object{text}",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Eva delivers Isabella's exact message: she remembers Samuel's face and does not want him using hers again.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Samuel accepts the rebuke without pretending he merely repeated gossip.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "He says Merritt was already a story at the Mirage before he arrived; he learned it from a traveler, then deliberately amplified it.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Jessie asks why he would do that to a woman carrying an old grievance.",
+     "dialogueIndices": [
+      4,
+      5
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Eva",
+     "text": "Isabella said not to use her again.",
+     "panel": 1,
+     "confidence": "CLEAR",
+     "reason": "P1 is Eva delivering Isabella's message."
+    },
+    {
+     "index": 1,
+     "speaker": "Samuel",
+     "text": "She's right.",
+     "panel": 2,
+     "confidence": "CLEAR",
+     "reason": "P2 is Samuel accepting the rebuke."
+    },
+    {
+     "index": 2,
+     "speaker": "Jessie",
+     "text": "Did you start the Merritt story?",
+     "panel": 3,
+     "confidence": "JUDGMENT",
+     "reason": "Jessie's question about the Merritt story opens the P3 explanation."
+    },
+    {
+     "index": 3,
+     "speaker": "Samuel",
+     "text": "No. I found it and pushed it.",
+     "panel": 3,
+     "confidence": "CLEAR",
+     "reason": "P3 is Samuel saying he found the story and pushed it."
+    },
+    {
+     "index": 4,
+     "speaker": "Eva",
+     "text": "Why?",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "P4 is the 'why' question; the action gives it to Jessie, the line is Eva's (see flag)."
+    },
+    {
+     "index": 5,
+     "speaker": "Samuel",
+     "text": "Because Raina needed to know whether any name would make Brandon reveal something he shouldn't know.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Samuel's answer to the P4 question."
+    }
+   ],
+   "counts": {
+    "CLEAR": 3,
+    "JUDGMENT": 3
+   },
+   "flags": [
+    "P4 says Jessie asks why Samuel would do it; the 'Why?' is Eva's (L4). P3 says he 'learned it from a traveler'; no line says so.",
+    "panelPlan entries are {text} objects; clean mode needs {panel, action, dialogueIndices}, so 'text' becomes 'action' with the wording unchanged."
+   ]
+  },
+  {
+   "id": "SUN_S1E04_P13",
+   "file": "data/shows/sunforge-outlaw-s1/pages_e04.json",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "object{text}",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Outside the side room, Samuel opens a route notebook containing dates, names, settlement notes and marks beside places he visited.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Entries include Brannock, General Diaz, Merritt and the Surveyor, but the marks beside them differ.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Eva sees that the operation is mundane: roads, conversations, dates and human wounds rather than hidden technology.",
+     "dialogueIndices": [
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Jessie asks who selected the names. Samuel says Raina did.",
+     "dialogueIndices": [
+      3,
+      4
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Samuel",
+     "text": "Raina collected identities with unfinished business and routes Brandon might cross.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "P2 shows the names in the notebook; Samuel's line on Raina collecting them comes first in the dialogue (see flag)."
+    },
+    {
+     "index": 1,
+     "speaker": "Eva",
+     "text": "Then you arrived first and made people expect him.",
+     "panel": 3,
+     "confidence": "CLEAR",
+     "reason": "P3 is Eva seeing the mundane operation (arriving first, making people expect him)."
+    },
+    {
+     "index": 2,
+     "speaker": "Samuel",
+     "text": "When I could.",
+     "panel": 3,
+     "confidence": "JUDGMENT",
+     "reason": "Samuel's reply continues the P3 exchange."
+    },
+    {
+     "index": 3,
+     "speaker": "Jessie",
+     "text": "You turned communities into traps.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "P4 is Jessie's turn to speak; her line is a charge, not the action's question (see flag)."
+    },
+    {
+     "index": 4,
+     "speaker": "Samuel",
+     "text": "Tests. That word does not make it kinder.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Samuel's reply continues the P4 exchange."
+    }
+   ],
+   "counts": {
+    "CLEAR": 1,
+    "JUDGMENT": 4
+   },
+   "flags": [
+    "P4 describes Jessie asking who selected the names and Samuel answering 'Raina did'. Neither line exists as described: Samuel volunteers Raina's role first (L0), and Jessie's line (L3) is a charge ('You turned communities into traps.'), not a question. This looks like the earlier-draft pattern.",
+    "P1 receives no dialogue.",
+    "panelPlan entries are {text} objects; clean mode needs {panel, action, dialogueIndices}, so 'text' becomes 'action' with the wording unchanged."
+   ]
+  },
+  {
+   "id": "SUN_S1E04_P14",
+   "file": "data/shows/sunforge-outlaw-s1/pages_e04.json",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "object{text}",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Eva points to Brannock first. Samuel's note shows a later date than the Last Drop incident.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Samuel explains that Raina heard the Brannock story after it had already spread beyond the settlement.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "The Diaz note is different: Samuel visited Cinder Basin first, learned the unresolved succession problem and predicted Diaz's return.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Eva realizes Cinder Basin was an experiment built in response to the accidental Last Drop case.",
+     "dialogueIndices": [
+      4,
+      5
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Eva",
+     "text": "Brannock?",
+     "panel": 1,
+     "confidence": "CLEAR",
+     "reason": "P1 is Eva pointing to Brannock."
+    },
+    {
+     "index": 1,
+     "speaker": "Samuel",
+     "text": "Not ours. Raina found Brandon because of that story.",
+     "panel": 2,
+     "confidence": "CLEAR",
+     "reason": "P2 is Samuel explaining Raina heard the Brannock story."
+    },
+    {
+     "index": 2,
+     "speaker": "Jessie",
+     "text": "Diaz?",
+     "panel": 3,
+     "confidence": "JUDGMENT",
+     "reason": "Jessie (not named in P3) opens the Diaz entry."
+    },
+    {
+     "index": 3,
+     "speaker": "Samuel",
+     "text": "That one was deliberate.",
+     "panel": 3,
+     "confidence": "CLEAR",
+     "reason": "P3 is the deliberate Diaz note."
+    },
+    {
+     "index": 4,
+     "speaker": "Eva",
+     "text": "You built Cinder Basin after the accident gave you the idea.",
+     "panel": 4,
+     "confidence": "CLEAR",
+     "reason": "P4 is Eva realizing Cinder Basin was built after the accident."
+    },
+    {
+     "index": 5,
+     "speaker": "Samuel",
+     "text": "Raina had the idea. I knew how to place it.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Samuel's reply to Eva's P4 realization."
+    }
+   ],
+   "counts": {
+    "CLEAR": 4,
+    "JUDGMENT": 2
+   },
+   "flags": [
+    "Speakers not named in any panel action: Jessie (L2).",
+    "panelPlan entries are {text} objects; clean mode needs {panel, action, dialogueIndices}, so 'text' becomes 'action' with the wording unchanged."
+   ]
+  },
+  {
+   "id": "SUN_S1E04_P15",
+   "file": "data/shows/sunforge-outlaw-s1/pages_e04.json",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "object{text}",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Samuel points to the Surveyor entry and admits he gave Ray Brandon's description and expected arrival window.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "The Merritt entry includes a source note predating Samuel's visit: a traveler from the Mirage who mentioned a man on the road resembling the missing Merritt.",
+     "dialogueIndices": [
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Samuel explains that he went to Isabella because the resemblance story already existed and seemed useful to Raina's theory.",
+     "dialogueIndices": [
+      3
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Jessie closes the notebook halfway when she understands what that means.",
+     "dialogueIndices": [
+      4,
+      5
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Jessie",
+     "text": "The Surveyor was yours.",
+     "panel": 1,
+     "confidence": "JUDGMENT",
+     "reason": "P1 is Samuel admitting the Surveyor entry; Jessie (not named in P1) states it."
+    },
+    {
+     "index": 1,
+     "speaker": "Samuel",
+     "text": "Mine and Raina's.",
+     "panel": 1,
+     "confidence": "CLEAR",
+     "reason": "P1 is Samuel's admission."
+    },
+    {
+     "index": 2,
+     "speaker": "Eva",
+     "text": "Merritt?",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "P2 is the Merritt entry; Eva's one-word question introduces it."
+    },
+    {
+     "index": 3,
+     "speaker": "Samuel",
+     "text": "Already a story before I got there.",
+     "panel": 3,
+     "confidence": "JUDGMENT",
+     "reason": "P3 is Samuel explaining the resemblance story already existed."
+    },
+    {
+     "index": 4,
+     "speaker": "Jessie",
+     "text": "Then your operation didn't create the pattern.",
+     "panel": 4,
+     "confidence": "CLEAR",
+     "reason": "P4 is Jessie understanding what that means."
+    },
+    {
+     "index": 5,
+     "speaker": "Samuel",
+     "text": "It created some of the encounters. That is not the same thing.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Samuel's reply continues P4."
+    }
+   ],
+   "counts": {
+    "CLEAR": 2,
+    "JUDGMENT": 4
+   },
+   "flags": [
+    "Speakers not named in any panel action: Eva (L2).",
+    "panelPlan entries are {text} objects; clean mode needs {panel, action, dialogueIndices}, so 'text' becomes 'action' with the wording unchanged."
+   ]
+  },
+  {
+   "id": "SUN_S1E04_P16",
+   "file": "data/shows/sunforge-outlaw-s1/pages_e04.json",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "object{text}",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Eva asks why the tests needed real grievances rather than harmless recognition.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Samuel explains that a liar can deny a name; it is harder to fake ignorance when confronted with specific people, places and consequences.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Jessie points out that the method required hurting people who had not consented to be part of it.",
+     "dialogueIndices": [
+      2
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Samuel does not defend the ethics, only the reasoning.",
+     "dialogueIndices": [
+      3,
+      4
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Eva",
+     "text": "You could have tested him with a harmless name.",
+     "panel": 1,
+     "confidence": "CLEAR",
+     "reason": "P1 is Eva asking why real grievances."
+    },
+    {
+     "index": 1,
+     "speaker": "Samuel",
+     "text": "A harmless name only tests whether he recognizes a word.",
+     "panel": 2,
+     "confidence": "CLEAR",
+     "reason": "P2 is Samuel's reasoning about harmless names."
+    },
+    {
+     "index": 2,
+     "speaker": "Jessie",
+     "text": "So you chose wounds on purpose.",
+     "panel": 3,
+     "confidence": "CLEAR",
+     "reason": "P3 is Jessie pointing out the method hurt people."
+    },
+    {
+     "index": 3,
+     "speaker": "Samuel",
+     "text": "I did.",
+     "panel": 4,
+     "confidence": "CLEAR",
+     "reason": "P4 is Samuel not defending the ethics."
+    },
+    {
+     "index": 4,
+     "speaker": "Jessie",
+     "text": "Then you knew exactly what you were spending.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Jessie's close follows Samuel's P4 admission."
+    }
+   ],
+   "counts": {
+    "CLEAR": 4,
+    "JUDGMENT": 1
+   },
+   "flags": [
+    "panelPlan entries are {text} objects; clean mode needs {panel, action, dialogueIndices}, so 'text' becomes 'action' with the wording unchanged."
+   ]
+  },
+  {
+   "id": "SUN_S1E04_P17",
+   "file": "data/shows/sunforge-outlaw-s1/pages_e04.json",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "object{text}",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Raina enters the public room from the opposite door carrying dust and road fatigue, not dramatic menace.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "She sees Samuel's notebook open in Eva's hands and knows the conversation has already happened.",
+     "dialogueIndices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Ray remains at the table, furious to learn his grievance was selected as leverage.",
+     "dialogueIndices": [
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Brandon looks from Samuel to Raina and finally has a human explanation for at least part of the road behind him.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Raina",
+     "text": "I thought one of the names would catch.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "P2 is Raina seeing the conversation has happened; her opening confession sits there."
+    },
+    {
+     "index": 1,
+     "speaker": "Brandon",
+     "text": "Catch what?",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Brandon is named only in P4, but his question must precede Ray's P3 line."
+    },
+    {
+     "index": 2,
+     "speaker": "Raina",
+     "text": "Something you knew. A place, a person, a lie you'd practiced.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Raina's answer continues the P2 exchange."
+    },
+    {
+     "index": 3,
+     "speaker": "Ray",
+     "text": "You used me to test him.",
+     "panel": 3,
+     "confidence": "CLEAR",
+     "reason": "P3 is Ray furious at being used."
+    },
+    {
+     "index": 4,
+     "speaker": "Raina",
+     "text": "I did.",
+     "panel": 3,
+     "confidence": "JUDGMENT",
+     "reason": "Raina's admission answers Ray in P3."
+    }
+   ],
+   "counts": {
+    "CLEAR": 1,
+    "JUDGMENT": 4
+   },
+   "flags": [
+    "Brandon is named only in P4, but his line (L1) must come before Ray's P3 line, so it sits in P2 and P4 carries no dialogue.",
+    "P1, P4 receive no dialogue.",
+    "panelPlan entries are {text} objects; clean mode needs {panel, action, dialogueIndices}, so 'text' becomes 'action' with the wording unchanged."
+   ]
+  },
+  {
+   "id": "SUN_S1E04_P18",
+   "file": "data/shows/sunforge-outlaw-s1/pages_e04.json",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "object{text}",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Raina lays her own earlier notebook beside Samuel's route notes.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Her first Brandon entry is dated after the Last Drop and records the Brannock story as a rumor she initially believed was evidence of an alias.",
+     "dialogueIndices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "She then gathered unresolved names with superficial or reported resemblance and sent Samuel ahead to create controlled confrontations.",
+     "dialogueIndices": [
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Brandon asks why failure did not end the experiment sooner.",
+     "dialogueIndices": [
+      5
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Raina",
+     "text": "Brannock looked like the first crack in a false name.",
+     "panel": 2,
+     "confidence": "CLEAR",
+     "reason": "P2 is the Brannock entry read as an alias."
+    },
+    {
+     "index": 1,
+     "speaker": "Brandon",
+     "text": "It was somebody mishearing Jessie.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Brandon's correction answers the P2 Brannock entry."
+    },
+    {
+     "index": 2,
+     "speaker": "Raina",
+     "text": "I learned that later.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Raina's reply continues P2."
+    },
+    {
+     "index": 3,
+     "speaker": "Eva",
+     "text": "And instead of stopping, you built better tests.",
+     "panel": 3,
+     "confidence": "CLEAR",
+     "reason": "P3 is Raina building further tests."
+    },
+    {
+     "index": 4,
+     "speaker": "Raina",
+     "text": "I thought the mistake had pointed at a real lie by accident.",
+     "panel": 3,
+     "confidence": "JUDGMENT",
+     "reason": "Raina's reply to Eva's P3 line."
+    },
+    {
+     "index": 5,
+     "speaker": "Brandon",
+     "text": "How many failures did you need before Brandon became possible?",
+     "panel": 4,
+     "confidence": "CLEAR",
+     "reason": "P4 is Brandon asking why failure did not end it."
+    }
+   ],
+   "counts": {
+    "CLEAR": 3,
+    "JUDGMENT": 3
+   },
+   "flags": [
+    "Speakers not named in any panel action: Eva (L3).",
+    "P1 receives no dialogue.",
+    "panelPlan entries are {text} objects; clean mode needs {panel, action, dialogueIndices}, so 'text' becomes 'action' with the wording unchanged."
+   ]
+  },
+  {
+   "id": "SUN_S1E04_P19",
+   "file": "data/shows/sunforge-outlaw-s1/pages_e04.json",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "object{text}",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Ray takes his sealed letter back from the table and folds the route sketch away.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "He tells Raina that learning Brandon is probably not the Surveyor does not make the manipulation harmless.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Raina apologizes without claiming necessity or success.",
+     "dialogueIndices": [
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Ray tells Brandon he no longer has grounds to keep him at the table, but does not offer friendship or absolution.",
+     "dialogueIndices": [
+      3,
+      4
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Ray",
+     "text": "My dead were not evidence for your theory.",
+     "panel": 2,
+     "confidence": "CLEAR",
+     "reason": "P2 is Ray telling Raina the manipulation is not harmless."
+    },
+    {
+     "index": 1,
+     "speaker": "Raina",
+     "text": "I don't have a good excuse.",
+     "panel": 3,
+     "confidence": "CLEAR",
+     "reason": "P3 is Raina apologizing without excuse."
+    },
+    {
+     "index": 2,
+     "speaker": "Ray",
+     "text": "Then don't give me one.",
+     "panel": 3,
+     "confidence": "JUDGMENT",
+     "reason": "Ray's reply to Raina's P3 apology."
+    },
+    {
+     "index": 3,
+     "speaker": "Brandon",
+     "text": "Are we finished?",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Brandon's question sets up Ray's P4 dismissal."
+    },
+    {
+     "index": 4,
+     "speaker": "Ray",
+     "text": "You and I are. The Surveyor and I are not.",
+     "panel": 4,
+     "confidence": "CLEAR",
+     "reason": "P4 is Ray ending things with Brandon without absolution."
+    }
+   ],
+   "counts": {
+    "CLEAR": 3,
+    "JUDGMENT": 2
+   },
+   "flags": [
+    "P1 receives no dialogue.",
+    "panelPlan entries are {text} objects; clean mode needs {panel, action, dialogueIndices}, so 'text' becomes 'action' with the wording unchanged."
+   ]
+  },
+  {
+   "id": "SUN_S1E04_P20",
+   "file": "data/shows/sunforge-outlaw-s1/pages_e04.json",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "object{text}",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "The immediate conflict has cooled. The five stand around the abandoned prepared table while ordinary relay traffic resumes around them.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Brandon asks Raina whether any test produced knowledge only the assigned man should have.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Raina reviews the names and cannot identify one.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "She states the narrow conclusion she can defend: Brandon is the only name that has survived contact with the facts.",
+     "dialogueIndices": [
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Brandon",
+     "text": "Did you learn anything?",
+     "panel": 2,
+     "confidence": "CLEAR",
+     "reason": "P2 is Brandon asking whether any test produced knowledge."
+    },
+    {
+     "index": 1,
+     "speaker": "Raina",
+     "text": "None of the other names held up.",
+     "panel": 3,
+     "confidence": "CLEAR",
+     "reason": "P3 is Raina reviewing the names and finding none."
+    },
+    {
+     "index": 2,
+     "speaker": "Brandon",
+     "text": "Do you believe me now?",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Brandon's question sets up Raina's P4 conclusion."
+    },
+    {
+     "index": 3,
+     "speaker": "Raina",
+     "text": "I believe Brandon is the only name that held up.",
+     "panel": 4,
+     "confidence": "CLEAR",
+     "reason": "P4 is Raina's narrow conclusion."
+    },
+    {
+     "index": 4,
+     "speaker": "Jessie",
+     "text": "You could have started there.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Jessie (named in no panel) answers Raina's P4 conclusion."
+    },
+    {
+     "index": 5,
+     "speaker": "Raina",
+     "text": "I know that now.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Raina's reply continues P4."
+    }
+   ],
+   "counts": {
+    "CLEAR": 3,
+    "JUDGMENT": 3
+   },
+   "flags": [
+    "Speakers not named in any panel action: Jessie (L4).",
+    "P1 receives no dialogue.",
+    "panelPlan entries are {text} objects; clean mode needs {panel, action, dialogueIndices}, so 'text' becomes 'action' with the wording unchanged."
+   ]
+  },
+  {
+   "id": "SUN_S1E04_P21",
+   "file": "data/shows/sunforge-outlaw-s1/pages_e04.json",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "object{text}",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Eva lays the two notebooks side by side and walks through the names in order rather than treating them as one category.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Brannock: accidental Last Drop mishearing before Raina. Diaz: planted. Surveyor: planted. Merritt: preexisting resemblance story amplified by Samuel.",
+     "dialogueIndices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Samuel confirms the distinctions without minimizing his role.",
+     "dialogueIndices": [
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Raina sees that her conspiracy explains appointments but not the two events that motivated it.",
+     "dialogueIndices": [
+      5
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Eva",
+     "text": "Brannock happened before you knew him.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "P2 lists Brannock as accidental; P1 is the same walk-through."
+    },
+    {
+     "index": 1,
+     "speaker": "Raina",
+     "text": "Correct.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Raina confirms the P2 Brannock entry."
+    },
+    {
+     "index": 2,
+     "speaker": "Eva",
+     "text": "Diaz and the Surveyor were yours.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "P2 lists Diaz and the Surveyor as planted."
+    },
+    {
+     "index": 3,
+     "speaker": "Samuel",
+     "text": "They were.",
+     "panel": 3,
+     "confidence": "CLEAR",
+     "reason": "P3 is Samuel confirming without minimizing."
+    },
+    {
+     "index": 4,
+     "speaker": "Eva",
+     "text": "Merritt was already there before Samuel arrived.",
+     "panel": 3,
+     "confidence": "JUDGMENT",
+     "reason": "The Merritt line is P2 content but follows Samuel's P3 line in the dialogue."
+    },
+    {
+     "index": 5,
+     "speaker": "Raina",
+     "text": "Which means our explanation starts after the pattern does.",
+     "panel": 4,
+     "confidence": "CLEAR",
+     "reason": "P4 is Raina seeing the explanation starts after the pattern."
+    }
+   ],
+   "counts": {
+    "CLEAR": 2,
+    "JUDGMENT": 4
+   },
+   "flags": [
+    "P1 receives no dialogue.",
+    "panelPlan entries are {text} objects; clean mode needs {panel, action, dialogueIndices}, so 'text' becomes 'action' with the wording unchanged."
+   ]
+  },
+  {
+   "id": "SUN_S1E04_P22",
+   "file": "data/shows/sunforge-outlaw-s1/pages_e04.json",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "object{text}",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Brandon, Eva and Jessie walk toward the rig while Ray stays inside the relay with his own unfinished business.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Raina and Samuel remain beneath the tower, separated from the trio by ordinary distance and consequence.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Eva closes the notebook on the human conspiracy without crossing out Brannock or Merritt.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Final wide panel: the rig heads into late Sunfields light. A distant physical Sunforge remnant catches light beside the road; nobody treats it as an answer.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Eva",
+     "text": "We found the people arranging some of it.",
+     "panel": 3,
+     "confidence": "JUDGMENT",
+     "reason": "P3 is Eva closing the notebook on the human conspiracy ('some of it')."
+    },
+    {
+     "index": 1,
+     "speaker": "Jessie",
+     "text": "Some is doing a lot of work.",
+     "panel": 3,
+     "confidence": "JUDGMENT",
+     "reason": "Jessie's reply continues the P3 exchange."
+    },
+    {
+     "index": 2,
+     "speaker": "Brandon",
+     "text": "Then we still don't know who started it.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "The open question goes with the P4 closing wide."
+    },
+    {
+     "index": 3,
+     "speaker": "Eva",
+     "text": "Or whether anyone did.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Eva's close goes with the P4 closing wide."
+    }
+   ],
+   "counts": {
+    "CLEAR": 0,
+    "JUDGMENT": 4
+   },
+   "flags": [
+    "P1, P2 receive no dialogue.",
+    "panelPlan entries are {text} objects; clean mode needs {panel, action, dialogueIndices}, so 'text' becomes 'action' with the wording unchanged."
+   ]
+  },
+  {
+   "id": "SUN_S1E04_TEASER",
+   "file": "data/shows/sunforge-outlaw-s1/pages_e04.json",
+   "setPromptPanelMode": null,
+   "setPromptPanelModeNote": "Do not set clean mode (layout directives, not sequential panels). The mapping is provided for reference only.",
+   "panelPlanSourceShape": "object{text}",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "SINGLE FULL-PAGE ART-DIRECTED SPLASH. Use one cinematic illustration rather than sequential panels. Reserve a large, deliberately quiet field for the supplied editorial body copy. The illustration supports the text without depicting the next issue's reveal literally.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "LETTERING LAYOUT. Treat the supplied CAPTION lines as designed editorial typography, not speech balloons: strong heading, readable body copy, generous leading and margins, and a prominent final hook line. Do not invent any additional text, logos, signage, credits or slogans.",
+     "dialogueIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "CAPTION",
+     "text": "Raina rigged some of the encounters.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Editorial CAPTION typography; P2 is the lettering-layout directive."
+    },
+    {
+     "index": 1,
+     "speaker": "CAPTION",
+     "text": "Samuel planted the expectation.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Editorial CAPTION typography; P2 is the lettering-layout directive."
+    },
+    {
+     "index": 2,
+     "speaker": "CAPTION",
+     "text": "Mystery solved.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Editorial CAPTION typography; P2 is the lettering-layout directive."
+    },
+    {
+     "index": 3,
+     "speaker": "CAPTION",
+     "text": "Except Brannock happened without them.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Editorial CAPTION typography; P2 is the lettering-layout directive."
+    },
+    {
+     "index": 4,
+     "speaker": "CAPTION",
+     "text": "So did Merritt.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Editorial CAPTION typography; P2 is the lettering-layout directive."
+    },
+    {
+     "index": 5,
+     "speaker": "CAPTION",
+     "text": "They found the hand on the scale.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Editorial CAPTION typography; P2 is the lettering-layout directive."
+    },
+    {
+     "index": 6,
+     "speaker": "CAPTION",
+     "text": "They still don’t know what put the scale there.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Editorial CAPTION typography; P2 is the lettering-layout directive."
+    },
+    {
+     "index": 7,
+     "speaker": "CAPTION",
+     "text": "And one last planted name is already waiting at a wake.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Editorial CAPTION typography; P2 is the lettering-layout directive."
+    },
+    {
+     "index": 8,
+     "speaker": "CAPTION",
+     "text": "NEXT: THE USEFUL LIE",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Editorial CAPTION typography; P2 is the lettering-layout directive."
+    }
+   ],
+   "counts": {
+    "CLEAR": 0,
+    "JUDGMENT": 9
+   },
+   "flags": [
+    "panelPlan entries are layout/art-direction directives for a single splash, not sequential panels. Clean mode would label them 'Panel 1..N', which tells the image model there are N panels. Recommend NOT setting promptPanelMode 'clean' on this unit; mapping is provided only so it is available if the publisher wants it. P1 says 'Use one cinematic illustration rather than sequential panels'.",
+    "panelPlan entries are {text} objects; clean mode needs {panel, action, dialogueIndices}, so 'text' becomes 'action' with the wording unchanged."
+   ]
+  }
+ ],
+ "counts": {
+  "CLEAR": 49,
+  "JUDGMENT": 86
+ },
+ "verification": "Verification (2026-11-30): I applied each proposed panelPlan to a scratch copy of origin/main fd0effeb outside the repository and set promptPanelMode \"clean\" on all 72 units of E4-E6, including the editorial and teaser units recommended NOT to switch, so that every mapping was tested. I then ran tools/assemble_recipes.cjs, the real index.html assembler. Every unit assembled without error. Every dialogue line appears verbatim in the [DIALOGUE] block with its 'Panel N —' prefix and the proposed panel number, and every panel action appears verbatim as 'Panel N: <action>'. Compared with the current original-mode output, the only lines removed are the unnumbered panel-action lines and unprefixed dialogue lines, each of which reappears with its prefix; nothing else changed."
+}
