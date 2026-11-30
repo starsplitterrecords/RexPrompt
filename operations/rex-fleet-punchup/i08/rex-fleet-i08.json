@@ -1,0 +1,1095 @@
+{
+ "assignment": "OPS-0060",
+ "series": "rex-fleet",
+ "issue": "rex-fleet::rex-fleet-i08",
+ "status": "PROPOSAL — publisher approval required (Option B); not compiled",
+ "base": "origin/main a0bc606f",
+ "source": "data/shows/rex-fleet-s1/encoded/pages_i08.json.gzb64",
+ "howToApply": "For each unit: replace dialogueInline and panelPlan with the values here, set promptPanelMode to 'clean', and apply otherFields (summary, directionInline and charactersInline replace the whole field; pageLayout.visualPriority replaces that key). Dialogue items carry no subtext; panel ownership is in panelPlan[].dialogueIndices. All other fields are unchanged. editorialCorrections are protected-fact patches to editorial_pages.json: each listed field replaces the record's field.",
+ "unitsUnchanged": [
+  "RF_I08_COVER",
+  "RF_I08_EDITOR_OPEN",
+  "RF_I08_EDITOR_ENDMATTER",
+  "RF_I08_EDITOR_CLOSE"
+ ],
+ "editorialCorrections": [
+  {
+   "unit": "RF_I08_CAST",
+   "file": "data/shows/rex-fleet-s1/editorial_pages.json (record id RF_I08_CAST)",
+   "reason": "Protected fact (CAN §B1, §B4.1): Deka commands Thunderbreak from I7 and appears on this issue's Thunderbreak pages; the cast lists only Venn under FLEET.",
+   "set": {
+    "summary": "Issue 8 faction-organized portrait directory of the 7 selected visible named characters. A single headshot per character, with exact name labels and no invented text.",
+    "charactersInline": [
+     {
+      "name": "Commodore Ella Venn",
+      "handle": "@starsplit.ella.venn"
+     },
+     {
+      "name": "Lieutenant Erin Deka",
+      "handle": "@starsplit.deka"
+     },
+     {
+      "name": "Captain Naomi Sol",
+      "handle": "@starsplit.naomi.sol"
+     },
+     {
+      "name": "Abby Saville",
+      "handle": "@starsplit.abby.saville"
+     },
+     {
+      "name": "Tessa Banks",
+      "handle": "@starsplit.tessa.banks"
+     },
+     {
+      "name": "Oren Pike",
+      "handle": "@starsplit.oren.pike"
+     },
+     {
+      "name": "Jex Marrin",
+      "handle": "@starsplit.jex.marrin"
+     }
+    ],
+    "panelPlan": [
+     "Design one finished editorial cast page made entirely of distinct head-and-shoulders portrait tiles, grouped under faction headings. No sequential action panels, speeches, biographies, full-body figures, decorative slogans, ship images, or repeated portraits.",
+     "Present exactly 7 individual recognizable headshots. Use the canonical Rex Fleet character face, age, hair, and established faction wardrobe for every person. Assign one name label directly below each headshot; do not add any unscripted lettering.",
+     "FLEET: place exactly 2 distinct portrait(s) in a clearly bounded faction section, in this order: Commodore Ella Venn; Lieutenant Erin Deka. Match the canonical navy/gold/white visual language, without changing established identity.",
+     "VERGE: place exactly 1 distinct portrait(s) in a clearly bounded faction section, in this order: Captain Naomi Sol. Match the canonical tan/green visual language, without changing established identity.",
+     "SHARDS: place exactly 3 distinct portrait(s) in a clearly bounded faction section, in this order: Abby Saville; Tessa Banks; Oren Pike. Match the canonical pale gray/red visual language, without changing established identity.",
+     "INDEPENDENTS: place exactly 1 distinct portrait(s) in a clearly bounded faction section, in this order: Jex Marrin. Match the canonical practical independent frontier visual language, without changing established identity.",
+     "Use a carefully aligned compact contemporary portrait grid with disciplined gutters, precise labels, and balanced section proportions; adjust tile size for the number of subjects while preserving readable faces and names. A consistent cool-white / muted blue-gray editorial base is preferable to yellow or muddy beige.",
+     "Use approved Rex Fleet interior story art as the style authority, and actual individual character references for all portrayed recurring characters. The three Triarch masks, when included, remain different identifiable political authorities, never supernatural figures. Only the supplied title, issue identifier, faction headings and portrait-name labels may be readable."
+    ],
+    "dialogueInline": [
+     {
+      "speaker": "DISPLAY",
+      "text": "REX FLEET"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "ISSUE 8"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "THE CAST"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "FLEET"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "Commodore Ella Venn"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "Lieutenant Erin Deka"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "VERGE"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "Captain Naomi Sol"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "SHARDS"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "Abby Saville"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "Tessa Banks"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "Oren Pike"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "INDEPENDENTS"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "Jex Marrin"
+     }
+    ]
+   }
+  }
+ ],
+ "dialogueChanged": [
+  "RF_I08_P01",
+  "RF_I08_P02",
+  "RF_I08_P03",
+  "RF_I08_P04",
+  "RF_I08_P05",
+  "RF_I08_P07",
+  "RF_I08_P08",
+  "RF_I08_P10",
+  "RF_I08_P11",
+  "RF_I08_P12"
+ ],
+ "dialogueUnchanged": [
+  "RF_I08_P06",
+  "RF_I08_P09"
+ ],
+ "units": [
+  {
+   "unit": "RF_I08_P01",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i08.json.gzb64 (gzip-base64 list; record id RF_I08_P01)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.oren.pike",
+     "speaker": "Pike",
+     "text": "My crew slept two nights in pressure suits."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "I heard."
+    },
+    {
+     "handle": "@starsplit.oren.pike",
+     "speaker": "Pike",
+     "text": "You heard. You didn't come."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "I sent a mechanic."
+    },
+    {
+     "handle": "@starsplit.oren.pike",
+     "speaker": "Pike",
+     "text": "With one borrowed welder."
+    },
+    {
+     "handle": "@starsplit.oren.pike",
+     "speaker": "Pike",
+     "text": "Captain's challenge. Banks and me. Before witnesses."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "I'll fight."
+    },
+    {
+     "handle": "@starsplit.silent.triarch.raid",
+     "speaker": "Raid Mask",
+     "text": "Whoever yields loses the floor at Shardfall."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Shardfall captains' chamber. Pike sets a warped, twice-patched pressure plate on the table in front of the Raid Mask's seat. Tess stands across from him; Abby a step to one side; the assembled captains on the benches; two tired Broken Oath veterans behind Pike.",
+     "dialogueIndices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Small. Close on Tess's eyes going to the double patch on the plate's edge.",
+     "dialogueIndices": [
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Large. Pike turns to the witnesses' benches and points at Tess. Abby starts forward; without looking at her, Tess raises one hand and Abby stops.",
+     "dialogueIndices": [
+      5,
+      6
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "The Raid Mask, unmoving in its seat, recognizes the contest. Captains on both benches look unconvinced; Abby's seven stand apart, together, near her.",
+     "dialogueIndices": [
+      7
+     ]
+    }
+   ],
+   "note": "Fixes the order defect: Raid now recognizes the contest after Tess accepts. Pike's grievance is shown with FP's plate and \"You heard. You didn't come.\" Abby's explaining line is gone; she is stopped by Tess's raised hand instead, which shows both the friendship and Tess's own choice."
+  },
+  {
+   "unit": "RF_I08_P02",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i08.json.gzb64 (gzip-base64 list; record id RF_I08_P02)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "Put a fight on a screen and a hungry room forgets it hasn't eaten."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Ask the woman at the front if she's forgotten."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "There should be eighteen pallets."
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "Twelve came off the ship."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Lost on the way?"
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "Bought off the manifest before it docked. Paid in full, up front."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "So?"
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "Nobody pays up front."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Veil Market ration hall. Long queue beside understocked shelves; a small duel feed draws a few eyes while workers keep counting crates. Naomi and Jex arrive at the distribution counter.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Naomi counts pallets against her slate. A tired market worker shows Jex a pictorial cargo trace.",
+     "dialogueIndices": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Close on Jex following the trace to a buyer mark he can't identify.",
+     "dialogueIndices": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Jex pockets the record. Naomi has already turned back to the queue and is taking a crate from a worker's arms.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "FP's opening (fight versus hunger) split between Jex and Naomi, with Naomi's needle pointed at the right target. \"I don't know by whom\" became \"Nobody pays up front\": Jex's transactional instinct finds the clue without stating it."
+  },
+  {
+   "unit": "RF_I08_P03",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i08.json.gzb64 (gzip-base64 list; record id RF_I08_P03)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "Pickets want the civilian lane closed until the Shard captains settle this."
+    },
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "Or we slip a cruiser behind Broken Oath while her captain's on the floor."
+    },
+    {
+     "handle": "@starsplit.deka",
+     "speaker": "Deka",
+     "text": "And call it a coincidence?"
+    },
+    {
+     "handle": "@starsplit.ella.venn",
+     "speaker": "Venn",
+     "text": "Freighters are already in it."
+    },
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "First freighter's almost on our line."
+    },
+    {
+     "handle": "@starsplit.ella.venn",
+     "speaker": "Venn",
+     "text": "Hold the pickets. Keep the crossing open."
+    },
+    {
+     "handle": "@starsplit.deka",
+     "speaker": "Deka",
+     "text": "Helm, hold station."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Thunderbreak's bridge. Deka in the command chair; Venn at the task-group coordination station. A small live duel image sits beside the large civilian-lane display. An officer at tactical.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "The officer marks a position behind Broken Oath's empty berth on the display.",
+     "dialogueIndices": [
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Venn's eyes stay on the freighters already committed to the crossing, not on the duel feed.",
+     "dialogueIndices": [
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "The two Fleet pickets hold position and the freighters keep coming. Deka turns to the helm.",
+     "dialogueIndices": [
+      5,
+      6
+     ]
+    }
+   ],
+   "otherFields": {
+    "charactersInline": [
+     {
+      "name": "Commodore Ella Venn",
+      "handle": "@starsplit.ella.venn"
+     },
+     {
+      "name": "Officer",
+      "handle": "@starsplit.officer"
+     },
+     {
+      "name": "Lieutenant Erin Deka",
+      "handle": "@starsplit.deka"
+     }
+    ]
+   },
+   "note": "Venn's lines are unchanged (CAN §V2, direction only). Deka is in the chair and gets FP's officer proposal to answer: \"And call it a coincidence?\" is her deadpan, and \"Helm, hold station.\" turns Venn's objective into the ship's order."
+  },
+  {
+   "unit": "RF_I08_P04",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i08.json.gzb64 (gzip-base64 list; record id RF_I08_P04)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.oren.pike",
+     "speaker": "Pike",
+     "text": "Broken Oath pulled that tug clear. My crew went back to a ship leaking coolant."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "I signed your plates over to Auric. Their shelter wall was failing."
+    },
+    {
+     "handle": "@starsplit.oren.pike",
+     "speaker": "Pike",
+     "text": "You decided to pay. My crew didn't."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "Yes."
+    },
+    {
+     "handle": "@starsplit.oren.pike",
+     "speaker": "Pike",
+     "text": "And if I'd refused you?"
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "I might have taken them anyway."
+    },
+    {
+     "handle": "@starsplit.oren.pike",
+     "speaker": "Pike",
+     "text": "There. That's what I came for."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Shardfall duel floor, witnesses at the rail; two exhausted Broken Oath veterans among them. Tess hands her much-repaired jacket to an attendant as Pike steps into the circle.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Tess faces him and doesn't look away.",
+     "dialogueIndices": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Small. Pike, close, quiet enough that the rail can't hear.",
+     "dialogueIndices": [
+      4,
+      5
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Large. Both draw their practical short blades. Pike almost nods.",
+     "dialogueIndices": [
+      6
+     ]
+    }
+   ],
+   "note": "Eight balloons of argument cut to seven with a turn. FP's \"I might have taken them anyway\" is the admission Pike wanted, and his \"That's what I came for\" starts the fight with no put-down. Tess concedes and still doesn't apologize, as the direction asks."
+  },
+  {
+   "unit": "RF_I08_P05",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i08.json.gzb64 (gzip-base64 list; record id RF_I08_P05)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.halev",
+     "speaker": "Halev",
+     "text": "Four's blocked. Six won't move."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Five?"
+    },
+    {
+     "handle": "@starsplit.halev",
+     "speaker": "Halev",
+     "text": "Opens. Nobody to hold it."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Half of you, off the ramp. With me."
+    },
+    {
+     "handle": "@starsplit.halev",
+     "speaker": "Halev",
+     "text": "Then who's unloading?"
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "The other half. Slower."
+    },
+    {
+     "handle": "WOMAN",
+     "speaker": "Woman",
+     "text": "And if there's nothing left when we get there?"
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "There may not be. Take ten through. Slowly."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Veil Market service doors. The crowd presses on a stalled distribution door; a worker hauls an older man up off the floor; a parent shields a bag of supplies with her body.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Halev points Naomi along the row of doors: Four blocked, Six jammed, Five shut but working.",
+     "dialogueIndices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Small. Naomi waves half her escort crew off the unloading ramp toward Door Five. Behind them pallets sit idle on the ramp.",
+     "dialogueIndices": [
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Large. Door Five open; the crush eases into a single slow lane. A woman at its head, holding the older man's arm, looks at Naomi; the food line beyond is still long.",
+     "dialogueIndices": [
+      6,
+      7
+     ]
+    }
+   ],
+   "otherFields": {
+    "charactersInline": [
+     {
+      "name": "Captain Naomi Sol",
+      "handle": "@starsplit.naomi.sol"
+     },
+     {
+      "name": "Governor Chris Halev",
+      "handle": "@starsplit.halev"
+     },
+     {
+      "name": "Woman"
+     }
+    ]
+   },
+   "note": "The cost (idle pallets) is now drawn and spoken in four words. FP's woman gets the question Naomi can't answer, and Naomi doesn't promise food she hasn't got. No quip while the crush is live."
+  },
+  {
+   "unit": "RF_I08_P06",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i08.json.gzb64 (gzip-base64 list; record id RF_I08_P06)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.oren.pike",
+     "speaker": "Pike",
+     "text": "That arm won't last."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Duel floor. Pike works the ring like a showman, one hand up to the crowd, hiding a practiced short-blade feint in the other.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Pike's blade catches Tess's left forearm in a shallow, restrained slash. Among the witnesses Abby takes half a step forward and stops herself.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Small. Tess shifts her grip and stance to guard the cut arm.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Pike holds the center. Tess circles, measuring the distance, looking for a way inside his reach.",
+     "dialogueIndices": []
+    }
+   ],
+   "otherFields": {
+    "charactersInline": [
+     {
+      "name": "Oren Pike",
+      "handle": "@starsplit.oren.pike"
+     },
+     {
+      "name": "Tessa Banks",
+      "handle": "@starsplit.tessa.banks"
+     },
+     {
+      "name": "Abby Saville",
+      "handle": "@starsplit.abby.saville"
+     }
+    ]
+   },
+   "note": "Dialogue unchanged (speaker label normalized to \"Pike\"). Added one silent beat: Abby's half-step, from FP. She watches as a friend and doesn't interfere as a captain."
+  },
+  {
+   "unit": "RF_I08_P07",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i08.json.gzb64 (gzip-base64 list; record id RF_I08_P07)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "Shard tug crossing our exclusion arc. No clearance."
+    },
+    {
+     "handle": "@starsplit.deka",
+     "speaker": "Deka",
+     "text": "Weapons?"
+    },
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "None active. The picket can turn it around."
+    },
+    {
+     "handle": "@starsplit.ella.venn",
+     "speaker": "Venn",
+     "text": "Don't send it back into that blockade."
+    },
+    {
+     "handle": "@starsplit.deka",
+     "speaker": "Deka",
+     "text": "Inspect it. Picket escorts it in."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Thunderbreak's bridge. Deka in the command chair, Venn at the coordination station. A junior officer follows the duel on a small display; on the main display a Fleet picket angles toward a Shard repair tug near the civilian corridor.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Deka leans toward the tug's image; it shows no active weapons.",
+     "dialogueIndices": [
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Venn looks past the tug to the blockade line behind it.",
+     "dialogueIndices": [
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "The picket stands clear as the tug enters an inspection approach. At the edge of the frame, on the small display, the duel continues.",
+     "dialogueIndices": []
+    }
+   ],
+   "otherFields": {
+    "charactersInline": [
+     {
+      "name": "Commodore Ella Venn",
+      "handle": "@starsplit.ella.venn"
+     },
+     {
+      "name": "Officer",
+      "handle": "@starsplit.officer"
+     },
+     {
+      "name": "Lieutenant Erin Deka",
+      "handle": "@starsplit.deka"
+     }
+    ],
+    "summary": "As the duel continues on a secondary screen, Venn keeps an unarmed Shard repair tug from being driven back toward the blockade and Deka orders it inspected instead; Fleet coercion becomes a concrete command choice, not a verbal analogy.",
+    "pageLayout.visualPriority": "Show the human and spatial pressure quietly: As the duel continues on a secondary screen, Venn keeps an unarmed Shard repair tug from being driven back toward the blockade and Deka orders it inspected instead; Fleet coercion becomes a concrete command choice, not a verbal analogy.",
+    "directionInline": [
+     "Avoid a verbal 'we use battleships' morality lesson. The equivalent coercive power is established by visible ship movement: Venn sets the objective and Deka gives Thunderbreak's order. Do not invent ship markings or status labels; no named vessel redesign."
+    ]
+   },
+   "note": "Venn arc (CAN §V2): \"Weapons?\" and \"Inspect it.\" move to Deka; Venn keeps \"Don't send it back into that blockade.\" Summary, visual priority and direction updated to match."
+  },
+  {
+   "unit": "RF_I08_P08",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i08.json.gzb64 (gzip-base64 list; record id RF_I08_P08)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.oren.pike",
+     "speaker": "Pike",
+     "text": "Finish it."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "Yield."
+    },
+    {
+     "handle": "@starsplit.oren.pike",
+     "speaker": "Pike",
+     "text": "I yield."
+    },
+    {
+     "handle": "@starsplit.oren.pike",
+     "speaker": "Pike",
+     "text": "My crew still has a leaking berth."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "I know."
+    },
+    {
+     "handle": "@starsplit.oren.pike",
+     "speaker": "Pike",
+     "text": "Winning doesn't fix it."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "I know that too."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Pike overcommits toward what looks like a winning angle. Tess slips inside, takes his blade with her good hand and drops him, keeping her cut left forearm tucked.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Close: Tess's blade at Pike's throat; her injured arm trembles.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Small. Tess holds a painful, controlled pin and does not strike.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Large. Pike searches the faces around the ring, finds no rescue, and says it aloud.",
+     "dialogueIndices": [
+      2
+     ]
+    },
+    {
+     "panel": 5,
+     "action": "Tess steps back and offers a hand; Pike gets up without taking it and picks up his warped pressure plate. Some undecided captains drift toward Abby's side of the chamber; others stay with Raid.",
+     "dialogueIndices": [
+      3,
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "note": "Hinge kept exactly (\"Finish it.\" / \"Yield.\" / \"I yield.\"). FP's aftermath added in the last panel: two flat \"I know\"s that refuse a victory. Pike keeps his grievance and gets no applause."
+  },
+  {
+   "unit": "RF_I08_P09",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i08.json.gzb64 (gzip-base64 list; record id RF_I08_P09)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Veil Market ration hall. The duel feed shows Tess standing and Pike yielded. A few people pause; most keep moving food and helping those hurt in the crush.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Halev's workers keep the second distribution lane open; a tired civilian takes a ration bag.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Beyond the active line the shelves are nearly bare. A worker chalks a pictorial Gravefire route mark beside a useful arrow; no words.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "Silent by design; unchanged apart from clean-mode actions."
+  },
+  {
+   "unit": "RF_I08_P10",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i08.json.gzb64 (gzip-base64 list; record id RF_I08_P10)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.emissary",
+     "speaker": "Emissary",
+     "text": "Two more captains refused muster. Neither was among Saville's seven."
+    },
+    {
+     "handle": "@starsplit.silent.triarch.raid",
+     "speaker": "Raid Mask",
+     "text": "Freeze their berths and fuel."
+    },
+    {
+     "handle": "CAPTAIN",
+     "speaker": "Captain",
+     "text": "Those berths are paid for."
+    },
+    {
+     "handle": "@starsplit.silent.triarch.raid",
+     "speaker": "Raid Mask",
+     "text": "Pending review."
+    },
+    {
+     "handle": "CAPTAIN",
+     "speaker": "Captain",
+     "text": "Don't tell them we're yours now."
+    },
+    {
+     "handle": "@starsplit.abby.saville",
+     "speaker": "Abby",
+     "text": "I wasn't going to."
+    },
+    {
+     "handle": "@starsplit.abby.saville",
+     "speaker": "Abby",
+     "text": "Show me your stores. I'll ask who has room."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Captains' chamber after the duel. Tess comes back in with her left forearm bandaged and her jacket over one shoulder. Abby faces the Raid Mask instead of celebrating; the seven stand apart as their own bloc.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Two captains stand at the benches; their crews and families crowd the chamber edge.",
+     "dialogueIndices": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Small. Raid's attendants lock the berth-control panel. The first captain turns to Abby.",
+     "dialogueIndices": [
+      4,
+      5
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Large. Abby walks to the displaced crews and holds out her hand for their slate. Tess watches the new responsibility land on her.",
+     "dialogueIndices": [
+      6
+     ]
+    }
+   ],
+   "otherFields": {
+    "charactersInline": [
+     {
+      "name": "Silent Triarch — Raid",
+      "handle": "@starsplit.silent.triarch.raid"
+     },
+     {
+      "name": "Abby Saville",
+      "handle": "@starsplit.abby.saville"
+     },
+     {
+      "name": "Tessa Banks",
+      "handle": "@starsplit.tessa.banks"
+     },
+     {
+      "name": "Emissary",
+      "handle": "@starsplit.emissary"
+     },
+     {
+      "name": "Captain"
+     }
+    ]
+   },
+   "note": "FP's \"Don't tell them we belong to you\" keeps the two captains independent, and Abby asks other captains rather than commanding them. Raid's \"Pending review.\" is calm, institutional menace."
+  },
+  {
+   "unit": "RF_I08_P11",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i08.json.gzb64 (gzip-base64 list; record id RF_I08_P11)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.selene.stormwell",
+     "speaker": "Selene",
+     "text": "Two new refusals. The seven from the Gate are unchanged."
+    },
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "We could bring them under Fleet escort."
+    },
+    {
+     "handle": "@starsplit.ella.venn",
+     "speaker": "Venn",
+     "text": "They haven't asked us. Clear the departure lane."
+    },
+    {
+     "handle": "@starsplit.deka",
+     "speaker": "Deka",
+     "text": "Pickets off the lane. Log safe passage for any ship that asks."
+    },
+    {
+     "handle": "@starsplit.selene.stormwell",
+     "speaker": "Selene",
+     "text": "Filed apart from the seven. Timestamped."
+    },
+    {
+     "handle": "@starsplit.ella.venn",
+     "speaker": "Venn",
+     "text": "You didn't need me for that."
+    },
+    {
+     "handle": "@starsplit.deka",
+     "speaker": "Deka",
+     "text": "No."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Thunderbreak's bridge. Deka in the command chair, Venn at the coordination station; Selene checks two new captain declarations against the seven Gate refusals on physical records and telemetry.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "An officer marks a Fleet-controlled anchorage on the display.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Venn shakes her head. Deka turns to the officer.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "The display: the two Shard ships independent, Thunderbreak's pickets holding position clear of the lane. Selene files; Venn looks at Deka.",
+     "dialogueIndices": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "otherFields": {
+    "charactersInline": [
+     {
+      "name": "Commodore Ella Venn",
+      "handle": "@starsplit.ella.venn"
+     },
+     {
+      "name": "Archivist Selene Stormwell",
+      "handle": "@starsplit.selene.stormwell"
+     },
+     {
+      "name": "Officer",
+      "handle": "@starsplit.officer"
+     },
+     {
+      "name": "Lieutenant Erin Deka",
+      "handle": "@starsplit.deka"
+     }
+    ],
+    "directionInline": [
+     "This is Thunderbreak, not the Relic Court. Selene handles evidentiary provenance; Venn sets the task-group objective; Deka commands Thunderbreak and gives the ship's orders. Non-intervention has a tangible tactical consequence and is not a speech praising the Shards. Preserve each faction's autonomy and visual identity."
+    ]
+   },
+   "note": "Venn's two lines kept (her rise: she won't fold the defectors under Fleet). Deka turns them into orders. Selene's line now matches the protected fact (declarations kept separate). FP's \"You didn't need me for that.\" / \"No.\" closes on the new command relationship."
+  },
+  {
+   "unit": "RF_I08_P12",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i08.json.gzb64 (gzip-base64 list; record id RF_I08_P12)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.child",
+     "speaker": "Child",
+     "text": "My mother's at the lower clinic. People keep going upstairs."
+    },
+    {
+     "handle": "@starsplit.child",
+     "speaker": "Child",
+     "text": "Did the other captain do that?"
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "Yes."
+    },
+    {
+     "handle": "@starsplit.child",
+     "speaker": "Child",
+     "text": "Did you win?"
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "He yielded."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "Show me where it needs to go."
+    },
+    {
+     "handle": "@starsplit.child",
+     "speaker": "Child",
+     "text": "Here. Hold my chalk."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Tal Corvus berth, the following day. Gravefire settles in, its buckled port radiator still unrepaired.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Inhabited warrens near a changed clinic access. A child chalks a crude Gravefire mark and route arrows on the wall.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Tess, left forearm bandaged, crouches and sees the old arrow points at a closed door. The child is looking at the bandage.",
+     "dialogueIndices": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Tess holds the chalk and a small supply bundle while the child corrects the arrow. A nearby adult thanks the child with a glance; Tess looks worn out.",
+     "dialogueIndices": [
+      5,
+      6
+     ]
+    }
+   ],
+   "note": "The child's question replaces the explaining arrow lines. \"He yielded.\" answers \"Did you win?\" without saying it settled nothing. Gravefire's radiator damage is back in the arrival panel (CAN §D). FP's \"sister\" lines are not used."
+  }
+ ]
+}
