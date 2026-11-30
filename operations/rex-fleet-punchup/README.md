@@ -27,3 +27,7 @@ What the publisher endorsed: a silent beat carries the subtext; one running joke
 
 ## Publisher decisions
 - 2026-11-30: Abby and Tess are best friends, not sisters (their locked images do not resemble each other). Every sister/family reference between them is corrected in this pass.
+- 2026-11-30: Thunderbreak from I7 follows Full Performance: Deka commands; Venn coordinates the task group. Venn remains a main character. The shift is a fall-then-rise arc that lifts her to influence the larger politics, not just ship tactics.
+- 2026-11-30: the I4 Tal Corvus mother is a new, non-recurring character (not the I1 Luminara mother).
+- 2026-11-30: I4 pilot calls: keep P26's kettle beat; keep P05's "Your predecessor treated limits as invitations."; WR realigns misplaced directions (P12, P15–P18, P26) when compiling.
+- 2026-11-30, voice: the publisher's own taste shows more in Sunforge I1, Vikings I1–I2 and Division Threshold I1 than in Rex Fleet. Witty contrast is one register among many, not the house style. Lines that explain instead of imply are the worst problem; cut them first.
