@@ -1,0 +1,1756 @@
+{
+ "assignment": "OPS-0060",
+ "series": "rex-fleet",
+ "issue": "rex-fleet::rex-fleet-i10",
+ "status": "PROPOSAL — publisher approval required (Option B); not compiled",
+ "base": "origin/main a0bc606f",
+ "source": "data/shows/rex-fleet-s1/encoded/pages_i10.json.gzb64",
+ "howToApply": "For each unit: replace dialogueInline and panelPlan with the values here, set promptPanelMode to 'clean', and apply otherFields (summary, directionInline and charactersInline replace the whole field; pageLayout.visualPriority replaces that key). Dialogue items carry no subtext; panel ownership is in panelPlan[].dialogueIndices. All other fields are unchanged. editorialCorrections are protected-fact patches to editorial_pages.json: each listed field replaces the record's field.",
+ "unitsUnchanged": [
+  "RF_I10_COVER",
+  "RF_I10_EDITOR_OPEN",
+  "RF_I10_EDITOR_ENDMATTER",
+  "RF_I10_EDITOR_CLOSE"
+ ],
+ "editorialCorrections": [
+  {
+   "unit": "RF_I10_CAST",
+   "file": "data/shows/rex-fleet-s1/editorial_pages.json (record id RF_I10_CAST)",
+   "reason": "Protected fact (CAN §B1, §B4.1): Deka commands Thunderbreak from I7 and appears on this issue's Thunderbreak pages; the cast lists only Venn under FLEET.",
+   "set": {
+    "summary": "Issue 10 faction-organized portrait directory of the 9 selected visible named characters. A single headshot per character, with exact name labels and no invented text.",
+    "charactersInline": [
+     {
+      "name": "Commodore Ella Venn",
+      "handle": "@starsplit.ella.venn"
+     },
+     {
+      "name": "Lieutenant Erin Deka",
+      "handle": "@starsplit.deka"
+     },
+     {
+      "name": "Captain Naomi Sol",
+      "handle": "@starsplit.naomi.sol"
+     },
+     {
+      "name": "Councilor Sera Dain",
+      "handle": "@starsplit.sera.dain"
+     },
+     {
+      "name": "Abby Saville",
+      "handle": "@starsplit.abby.saville"
+     },
+     {
+      "name": "Tessa Banks",
+      "handle": "@starsplit.tessa.banks"
+     },
+     {
+      "name": "Billie Rusk",
+      "handle": "@starsplit.billie.rusk"
+     },
+     {
+      "name": "Oren Pike",
+      "handle": "@starsplit.oren.pike"
+     },
+     {
+      "name": "Jex Marrin",
+      "handle": "@starsplit.jex.marrin"
+     }
+    ],
+    "panelPlan": [
+     "Design one finished editorial cast page made entirely of distinct head-and-shoulders portrait tiles, grouped under faction headings. No sequential action panels, speeches, biographies, full-body figures, decorative slogans, ship images, or repeated portraits.",
+     "Present exactly 9 individual recognizable headshots. Use the canonical Rex Fleet character face, age, hair, and established faction wardrobe for every person. Assign one name label directly below each headshot; do not add any unscripted lettering.",
+     "FLEET: place exactly 2 distinct portrait(s) in a clearly bounded faction section, in this order: Commodore Ella Venn; Lieutenant Erin Deka. Match the canonical navy/gold/white visual language, without changing established identity.",
+     "VERGE: place exactly 2 distinct portrait(s) in a clearly bounded faction section, in this order: Captain Naomi Sol; Councilor Sera Dain. Match the canonical tan/green visual language, without changing established identity.",
+     "SHARDS: place exactly 4 distinct portrait(s) in a clearly bounded faction section, in this order: Abby Saville; Tessa Banks; Billie Rusk; Oren Pike. Match the canonical pale gray/red visual language, without changing established identity.",
+     "INDEPENDENTS: place exactly 1 distinct portrait(s) in a clearly bounded faction section, in this order: Jex Marrin. Match the canonical practical independent frontier visual language, without changing established identity.",
+     "Use a carefully aligned compact contemporary portrait grid with disciplined gutters, precise labels, and balanced section proportions; adjust tile size for the number of subjects while preserving readable faces and names. A consistent cool-white / muted blue-gray editorial base is preferable to yellow or muddy beige.",
+     "Use approved Rex Fleet interior story art as the style authority, and actual individual character references for all portrayed recurring characters. The three Triarch masks, when included, remain different identifiable political authorities, never supernatural figures. Only the supplied title, issue identifier, faction headings and portrait-name labels may be readable."
+    ],
+    "dialogueInline": [
+     {
+      "speaker": "DISPLAY",
+      "text": "REX FLEET"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "ISSUE 10"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "THE CAST"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "FLEET"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "Commodore Ella Venn"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "Lieutenant Erin Deka"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "VERGE"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "Captain Naomi Sol"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "Councilor Sera Dain"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "SHARDS"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "Abby Saville"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "Tessa Banks"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "Billie Rusk"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "Oren Pike"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "INDEPENDENTS"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "Jex Marrin"
+     }
+    ]
+   }
+  }
+ ],
+ "dialogueChanged": [
+  "RF_I10_P02",
+  "RF_I10_P04",
+  "RF_I10_P05",
+  "RF_I10_P06",
+  "RF_I10_P08",
+  "RF_I10_P10",
+  "RF_I10_P11",
+  "RF_I10_P13",
+  "RF_I10_P16",
+  "RF_I10_P17",
+  "RF_I10_P18",
+  "RF_I10_P20",
+  "RF_I10_P23",
+  "RF_I10_P27"
+ ],
+ "dialogueUnchanged": [
+  "RF_I10_P01",
+  "RF_I10_P03",
+  "RF_I10_P07",
+  "RF_I10_P09",
+  "RF_I10_P12",
+  "RF_I10_P14",
+  "RF_I10_P15",
+  "RF_I10_P19",
+  "RF_I10_P21",
+  "RF_I10_P22",
+  "RF_I10_P24",
+  "RF_I10_P25",
+  "RF_I10_P26",
+  "RF_I10_P28",
+  "RF_I10_P29",
+  "RF_I10_P30"
+ ],
+ "units": [
+  {
+   "unit": "RF_I10_P01",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i10.json.gzb64 (gzip-base64 list; record id RF_I10_P01)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Dawn over Shatterforge: maintained industrial towers and working bridges; workers and families on the terraces under the cycling service vents.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Small. The lower-run vents feeding the manually releasable crown outlet.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Large. Beyond the outlet, a wide empty canyon; below it, on the opposite side, crowded inhabited evacuation terraces.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "Silent by design; unchanged apart from clean-mode actions."
+  },
+  {
+   "unit": "RF_I10_P02",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i10.json.gzb64 (gzip-base64 list; record id RF_I10_P02)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "ATTENDANT",
+     "speaker": "Attendant",
+     "text": "Triarch lift. This way."
+    },
+    {
+     "handle": "ADULT",
+     "speaker": "Adult",
+     "text": "Not without him."
+    },
+    {
+     "handle": "TECHNICIAN",
+     "speaker": "Technician",
+     "text": "Running hot. Still cycling."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Tribute halls, late afternoon. Independent skiffs load in orderly but thickening lines; Triarch attendants steer families toward regime lifts.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Small. An attendant tries to split a family toward a Triarch lift; one adult keeps a firm grip on an elderly relative's arm.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Large. A technician acknowledges an amber heat warning on a vent panel; the service vents are still open and cycling.",
+     "dialogueIndices": [
+      2
+     ]
+    }
+   ],
+   "otherFields": {
+    "charactersInline": [
+     {
+      "name": "Attendant"
+     },
+     {
+      "name": "Adult"
+     },
+     {
+      "name": "Technician"
+     }
+    ]
+   },
+   "note": "Was silent. Three short balloons give the human stakes and set up the sabotage: the vents work until the next page."
+  },
+  {
+   "unit": "RF_I10_P03",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i10.json.gzb64 (gzip-base64 list; record id RF_I10_P03)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.emissary",
+     "speaker": "Emissary",
+     "text": "Seal the service vents."
+    },
+    {
+     "handle": "TECHNICIAN",
+     "speaker": "Technician",
+     "text": "The furnaces are still running."
+    },
+    {
+     "handle": "@starsplit.emissary",
+     "speaker": "Emissary",
+     "text": "The families will use our lifts."
+    },
+    {
+     "handle": "@starsplit.abby.saville",
+     "speaker": "Abby",
+     "text": "They have independent skiffs."
+    },
+    {
+     "handle": "@starsplit.emissary",
+     "speaker": "Emissary",
+     "text": "Then they'll change their plans."
+    },
+    {
+     "handle": "@starsplit.abby.saville",
+     "speaker": "Abby",
+     "text": "Open those vents."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Wind-lashed dock gantry. Abby, overseeing civilian exits, looks down at occupied terraces below the Triarch vent station.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "The Fear-mask emissary gives the order at the vent station; the technician hesitates, then keys the authenticated code.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Small. Hot shutters slam shut across inhabited levels; indicators go red.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Large. Abby strides to the emissary as people below find themselves trapped.",
+     "dialogueIndices": [
+      4,
+      5
+     ]
+    }
+   ],
+   "note": "Dialogue unchanged; it is already menace, with no threat spoken (\"Then they'll change their plans.\"). Clean-mode actions only."
+  },
+  {
+   "unit": "RF_I10_P04",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i10.json.gzb64 (gzip-base64 list; record id RF_I10_P04)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "TACTICAL",
+     "speaker": "Tactical",
+     "text": "Pike's across the mouth. Ashfang's near the bays. Scythe's over the forges."
+    },
+    {
+     "handle": "@starsplit.ella.venn",
+     "speaker": "Venn",
+     "text": "Are the civilian skiffs loading?"
+    },
+    {
+     "handle": "TACTICAL",
+     "speaker": "Tactical",
+     "text": "First wave is in the bays."
+    },
+    {
+     "handle": "@starsplit.deka",
+     "speaker": "Deka",
+     "text": "Helm, ease us toward the mouth. Keep our shields on their exit."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Thunderbreak's bridge, late afternoon. Deka in the command chair, Venn at the coordination station, Tactical at the board, which is crowded with military contacts.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Small. Venn's eyes go to the occupied exits, not to the broadcast vessel.",
+     "dialogueIndices": [
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Large. Deka gives the order; Thunderbreak's shield arc swings over the evacuation mouth.",
+     "dialogueIndices": [
+      3
+     ]
+    }
+   ],
+   "otherFields": {
+    "charactersInline": [
+     {
+      "name": "Tactical",
+      "handle": "@starsplit.tactical"
+     },
+     {
+      "name": "Commodore Ella Venn",
+      "handle": "@starsplit.ella.venn"
+     },
+     {
+      "name": "Lieutenant Erin Deka",
+      "handle": "@starsplit.deka"
+     }
+    ],
+    "directionInline": [
+     "LATE AFTERNOON on Thunderbreak, continuous with the lockdown. Tactical sees Pike crossing evacuation traffic, Ashfang close to the bays and Scythe over the industrial Spire. Venn checks the loaded skiffs; Deka orders a shield arc onto the civilian mouth. Maintain existing Thunderbreak command geography."
+    ]
+   },
+   "note": "Fixes the broken panel mapping (a line pointed at a fourth panel). Venn arc: the shield order moves to Deka; Venn keeps her question. Direction updated."
+  },
+  {
+   "unit": "RF_I10_P05",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i10.json.gzb64 (gzip-base64 list; record id RF_I10_P05)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.halev",
+     "speaker": "Halev",
+     "text": "If Tal Corvus empties all at once, Auric won't have the berths."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "If we tell them to wait, they'll wait under a furnace."
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "The account that bought my stabbing also bought Shatterforge vent relays."
+    },
+    {
+     "handle": "@starsplit.halev",
+     "speaker": "Halev",
+     "text": "When?"
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "Three days ago."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Auric governor chamber. Halev and Naomi over a display of crowded receiving berths.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Jex, slowed by his dressed stab wound, stops on one account in a vent-relay purchase.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Jex turns the ledger toward them.",
+     "dialogueIndices": [
+      4
+     ]
+    }
+   ],
+   "note": "Fixes the broken mapping. Cut \"Whoever paid for them knew these families might have to run\": the date says it, and the fact stays a lead, not proof. Naomi's \"they'll wait under a furnace\" is from FP."
+  },
+  {
+   "unit": "RF_I10_P06",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i10.json.gzb64 (gzip-base64 list; record id RF_I10_P06)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Bring the first skiffs forward."
+    },
+    {
+     "handle": "@starsplit.halev",
+     "speaker": "Halev",
+     "text": "Into what? Tal Corvus families are still in the freight hall."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Then ask them to help make room."
+    },
+    {
+     "handle": "@starsplit.halev",
+     "speaker": "Halev",
+     "text": "You make every simple refusal sound impossible."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "The simple ones are usually wrong."
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "Venn gets the purchase trail. We still need the lock record."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Naomi moves the outbound skiff slots forward on the board; Halev beside her.",
+     "dialogueIndices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Small. Halev, tired, gives way; staff start carrying cots and supplies into the east concourse.",
+     "dialogueIndices": [
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Large. Jex sends the matching payment record to Thunderbreak.",
+     "dialogueIndices": [
+      5
+     ]
+    }
+   ],
+   "note": "Fixes the broken mapping. FP's Halev/Naomi exchange is the issue's one piece of witty contrast, and it belongs to Naomi. Jex's line kept; it marks the lead as not yet proof."
+  },
+  {
+   "unit": "RF_I10_P07",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i10.json.gzb64 (gzip-base64 list; record id RF_I10_P07)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Broken Oath crosses the evacuation mouth with the Spire behind it.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Small. Two crowded civilian skiffs hold position behind its hull.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Large. Bay workers wave at the ship and its camera drones to clear their exit.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "Silent by design; unchanged apart from clean-mode actions."
+  },
+  {
+   "unit": "RF_I10_P08",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i10.json.gzb64 (gzip-base64 list; record id RF_I10_P08)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.oren.pike",
+     "speaker": "Pike",
+     "text": "Keep the Spire behind us."
+    },
+    {
+     "handle": "OFFICER",
+     "speaker": "Officer",
+     "text": "Two skiffs are waiting on our hull. The plume's shifting."
+    },
+    {
+     "handle": "@starsplit.oren.pike",
+     "speaker": "Pike",
+     "text": "Move the drones. I want the whole civilian line behind us."
+    },
+    {
+     "handle": "OFFICER",
+     "speaker": "Officer",
+     "text": "That's not a course correction."
+    },
+    {
+     "handle": "@starsplit.oren.pike",
+     "speaker": "Pike",
+     "text": "I know what a course correction is."
+    },
+    {
+     "handle": "OFFICER",
+     "speaker": "Officer",
+     "text": "Then I'm asking for one."
+    },
+    {
+     "handle": "@starsplit.oren.pike",
+     "speaker": "Pike",
+     "text": "After the first pass."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Broken Oath command. Pike frames the broadcast shot on a monitor.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Small. An officer shows the two blocked skiffs and the heat plume turning.",
+     "dialogueIndices": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Large. The drones move aside; Broken Oath stays across the approach.",
+     "dialogueIndices": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "note": "Fixes the broken mapping. FP's officer exchange (\"Then I'm asking for one.\") shows Pike's choice without making him a buffoon and seeds the heat strike."
+  },
+  {
+   "unit": "RF_I10_P09",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i10.json.gzb64 (gzip-base64 list; record id RF_I10_P09)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Ashfang sweeps close past occupied bay doors.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Small. Engine wash knocks a worker off his feet; a loaded skiff slews toward a steel support.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Large. A frightened civilian pilot catches the skiff a hand's width from impact.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "Silent by design; unchanged apart from clean-mode actions."
+  },
+  {
+   "unit": "RF_I10_P10",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i10.json.gzb64 (gzip-base64 list; record id RF_I10_P10)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "Bay Three has forty-two people aboard."
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "Back us off the door."
+    },
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "We have room for another pass."
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "They don't."
+    },
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "I thought you wanted them running."
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "I do. Not cooked."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Ashfang command. Billie watches the skiff struggle in her ship's wake; an officer reads the occupancy.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Small. Billie, cold, gives the order.",
+     "dialogueIndices": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Large. Ashfang pulls back enough for loading to resume.",
+     "dialogueIndices": [
+      4,
+      5
+     ]
+    }
+   ],
+   "note": "Fixes the broken mapping. Kept \"I do. Not cooked.\" FP's \"They don't.\" adds one cold beat before it."
+  },
+  {
+   "unit": "RF_I10_P11",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i10.json.gzb64 (gzip-base64 list; record id RF_I10_P11)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "Skiffs first. Bags later."
+    },
+    {
+     "handle": "CIVILIAN",
+     "speaker": "Civilian",
+     "text": "My husband Arun's in the lower run. He said five minutes."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "Search crew, south stair. Bring him to Bay Two."
+    },
+    {
+     "handle": "CIVILIAN",
+     "speaker": "Civilian",
+     "text": "You can't hold a ship for him."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "I'm not. Go to the staging berth."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "Thunderbreak, I need your shield at the mouth."
+    },
+    {
+     "handle": "@starsplit.deka",
+     "speaker": "Deka",
+     "text": "You've got it."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Lower runs. Tess, left forearm still bandaged, and workers force a jammed blast door while crews load skiffs behind them.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Small. A woman with burned hands grabs Tess's sleeve; behind her a search crew turns back down the south stair.",
+     "dialogueIndices": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Large. Tess opens the passage for the skiffs and calls Thunderbreak on her wrist comm. Small inset: Deka in Thunderbreak's command chair, answering.",
+     "dialogueIndices": [
+      5,
+      6
+     ]
+    }
+   ],
+   "otherFields": {
+    "charactersInline": [
+     {
+      "name": "Tessa Banks",
+      "handle": "@starsplit.tessa.banks"
+     },
+     {
+      "name": "Lieutenant Erin Deka",
+      "handle": "@starsplit.deka"
+     },
+     {
+      "name": "Civilian"
+     }
+    ],
+    "pageLayout.visualPriority": "Focus visual weight on panel 3: Tess opens passage for the skiffs and calls Thunderbreak. Smaller beats remain fully readable."
+   },
+   "note": "Fixes the broken mapping and the cast gap (Civilian). Venn arc: Deka answers the shield request; Venn leaves the cast. FP's \"He said five minutes\" and \"I'm not.\" keep Tess plain and tender."
+  },
+  {
+   "unit": "RF_I10_P12",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i10.json.gzb64 (gzip-base64 list; record id RF_I10_P12)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Forge canyon. Scythe, its prior scars visible, reaches the crown exhaust outlet.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Small. The manual relief: it can open, but its line points at the occupied bays.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Large. Scythe's broad shield lattice swings into line to throw the exhaust into the empty canyon.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "Silent by design; unchanged apart from clean-mode actions."
+  },
+  {
+   "unit": "RF_I10_P13",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i10.json.gzb64 (gzip-base64 list; record id RF_I10_P13)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "HELM",
+     "speaker": "Helm",
+     "text": "Triarch code has the shutters. Manual relief still works."
+    },
+    {
+     "handle": "@starsplit.abby.saville",
+     "speaker": "Abby",
+     "text": "If Tess opens it?"
+    },
+    {
+     "handle": "HELM",
+     "speaker": "Helm",
+     "text": "It burns the loading bays. Unless our shield takes the exhaust."
+    },
+    {
+     "handle": "@starsplit.abby.saville",
+     "speaker": "Abby",
+     "text": "How long?"
+    },
+    {
+     "handle": "HELM",
+     "speaker": "Helm",
+     "text": "Maybe a minute. We could lose the drives."
+    },
+    {
+     "handle": "@starsplit.abby.saville",
+     "speaker": "Abby",
+     "text": "Put us across it. Tess, the crown's yours."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "I'm not thanking you yet."
+    },
+    {
+     "handle": "@starsplit.abby.saville",
+     "speaker": "Abby",
+     "text": "Then open it fast."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Scythe's command spire. Abby and Helm over a display of the locked powered shutters and the manual relief route.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Small. Helm traces the plume line onto the loading bays.",
+     "dialogueIndices": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Large. Scythe crews lock an industrial tether to the hardpoints. Abby gives the order; inset, Tess on comm at the lower runs, bandaged forearm.",
+     "dialogueIndices": [
+      5,
+      6,
+      7
+     ]
+    }
+   ],
+   "otherFields": {
+    "charactersInline": [
+     {
+      "name": "Helm"
+     },
+     {
+      "name": "Abby Saville",
+      "handle": "@starsplit.abby.saville"
+     },
+     {
+      "name": "Tessa Banks",
+      "handle": "@starsplit.tessa.banks"
+     }
+    ]
+   },
+   "note": "Fixes the broken mapping. FP's Abby–Tess call gives the page its signature (\"I'm not thanking you yet.\"); FP's sister framing is dropped."
+  },
+  {
+   "unit": "RF_I10_P14",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i10.json.gzb64 (gzip-base64 list; record id RF_I10_P14)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Splash. Scythe descends beside the vent lip of the crown outlet.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Inset. Industrial tethers lock to the service hardpoints.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Inset. Shield arcs cover the occupied terraces; Tess's crew climbs toward the manual release.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "Silent by design; unchanged apart from clean-mode actions."
+  },
+  {
+   "unit": "RF_I10_P15",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i10.json.gzb64 (gzip-base64 list; record id RF_I10_P15)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.oren.pike",
+     "speaker": "Pike",
+     "text": "What's Scythe doing?"
+    },
+    {
+     "handle": "OFFICER",
+     "speaker": "Officer",
+     "text": "Shielding the manual relief. We're still across the skiffs."
+    },
+    {
+     "handle": "@starsplit.oren.pike",
+     "speaker": "Pike",
+     "text": "Get us clear."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Broken Oath command. The camera drones swing their lenses toward Scythe's rescue.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Small. Pike sees civilian craft still waiting behind his ship.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Large. Broken Oath begins a late turn as the plume closes in.",
+     "dialogueIndices": [
+      1,
+      2
+     ]
+    }
+   ],
+   "note": "Dialogue unchanged; \"Get us clear.\" is enough. Clean-mode actions only."
+  },
+  {
+   "unit": "RF_I10_P16",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i10.json.gzb64 (gzip-base64 list; record id RF_I10_P16)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "Fear-mask code. Abby's record is authentic."
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "And we're ordered to hold the bays?"
+    },
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "Independent departures, yes."
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "Clear the lane. Push those drones out."
+    },
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "That breaks the order. The tanker contracts are theirs."
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "Then count what's in the tanks."
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "Send them our heading."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Ashfang command. Billie reads the authenticated Fear-mask code on Abby's record.",
+     "dialogueIndices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Small. Billie gives the order; the officer's hand stays on the unanswered Triarch channel.",
+     "dialogueIndices": [
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Large. Ashfang moves in and clears the drones and debris from the skiffs' escape lane.",
+     "dialogueIndices": [
+      6
+     ]
+    }
+   ],
+   "note": "Fixes the broken mapping (lines pointed at panels 4 and 5). FP's fuel cost lands in one line, \"Then count what's in the tanks.\": Ashfang is still without fuel since I4, and Billie makes no speech about conscience."
+  },
+  {
+   "unit": "RF_I10_P17",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i10.json.gzb64 (gzip-base64 list; record id RF_I10_P17)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "CIVILIAN",
+     "speaker": "Civilian",
+     "text": "Arun!"
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "Aboard, both of you. Keep moving."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Bay Two. The search crew comes up from the south stair; Arun among them, helping an injured worker. His wife sees him.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Tess and technicians wrench the manual crown-release linkage open, Tess bracing with her good arm.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Small. Scythe's shield throws the escaping plume away from the terraces; the lattice glows hot.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 4,
+     "action": "Large. Pressure falls; bowed doors open and smoke reverses. Tess moves Arun and his wife aboard together without stopping the line.",
+     "dialogueIndices": [
+      1
+     ]
+    }
+   ],
+   "otherFields": {
+    "charactersInline": [
+     {
+      "name": "Tessa Banks",
+      "handle": "@starsplit.tessa.banks"
+     },
+     {
+      "name": "Civilian"
+     }
+    ]
+   },
+   "note": "Was silent. FP's two lines give the Arun payoff. Tess is added to the cast because she is in three panels."
+  },
+  {
+   "unit": "RF_I10_P18",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i10.json.gzb64 (gzip-base64 list; record id RF_I10_P18)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "ENGINEER",
+     "speaker": "Engineer",
+     "text": "About a minute before the dorsal lattice fails."
+    },
+    {
+     "handle": "@starsplit.abby.saville",
+     "speaker": "Abby",
+     "text": "Skiffs?"
+    },
+    {
+     "handle": "ENGINEER",
+     "speaker": "Engineer",
+     "text": "Three still in."
+    },
+    {
+     "handle": "@starsplit.abby.saville",
+     "speaker": "Abby",
+     "text": "Then we stay for three."
+    },
+    {
+     "handle": "ENGINEER",
+     "speaker": "Engineer",
+     "text": "I have family aboard."
+    },
+    {
+     "handle": "@starsplit.abby.saville",
+     "speaker": "Abby",
+     "text": "So do I."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Scythe command. Fractures spread across the dorsal shield lattice display; an engineer calls it.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Small. Abby checks the three skiffs still inside the mouth.",
+     "dialogueIndices": [
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Large. Scythe holds over the outlet; crew fight the overheating systems. The engineer looks at Abby.",
+     "dialogueIndices": [
+      3,
+      4,
+      5
+     ]
+    }
+   ],
+   "note": "Fixes the broken mapping. Kept \"Then we stay for three.\" FP's engineer gets one line and Abby's plain answer names the crew as her family."
+  },
+  {
+   "unit": "RF_I10_P19",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i10.json.gzb64 (gzip-base64 list; record id RF_I10_P19)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Dock mouth. Gravefire, its buckled port radiator still visible, tows two late skiffs out through the smoke.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Small. The damaged third skiff is still caught on a bent bay guide.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Large. Thunderbreak's shield coverage takes in the leading skiffs; Scythe still burns over the vent.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "Silent by design; unchanged apart from clean-mode actions and Gravefire's radiator (CAN §D)."
+  },
+  {
+   "unit": "RF_I10_P20",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i10.json.gzb64 (gzip-base64 list; record id RF_I10_P20)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "TACTICAL",
+     "speaker": "Tactical",
+     "text": "We can reach Scythe or that skiff. Not both."
+    },
+    {
+     "handle": "@starsplit.deka",
+     "speaker": "Deka",
+     "text": "Those are the limits, Commodore."
+    },
+    {
+     "handle": "@starsplit.ella.venn",
+     "speaker": "Venn",
+     "text": "Cover the skiff."
+    },
+    {
+     "handle": "@starsplit.deka",
+     "speaker": "Deka",
+     "text": "Helm, bring us around. Shields to the skiff."
+    },
+    {
+     "handle": "TACTICAL",
+     "speaker": "Tactical",
+     "text": "Scythe's losing her lattice."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Thunderbreak's bridge. Deka in the command chair, Venn at the coordination station, Tactical. On the display the damaged skiff comes out under risk; Scythe burns outside the shield overlap.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Small. Venn looks at Scythe's mark for one beat.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Large. Thunderbreak's shield arc swings over the skiff and leaves Scythe outside, glowing. Inset: Abby on Scythe's command watches the arc go past and says nothing.",
+     "dialogueIndices": [
+      4
+     ]
+    }
+   ],
+   "otherFields": {
+    "charactersInline": [
+     {
+      "name": "Tactical",
+      "handle": "@starsplit.tactical"
+     },
+     {
+      "name": "Commodore Ella Venn",
+      "handle": "@starsplit.ella.venn"
+     },
+     {
+      "name": "Lieutenant Erin Deka",
+      "handle": "@starsplit.deka"
+     },
+     {
+      "name": "Abby Saville",
+      "handle": "@starsplit.abby.saville"
+     }
+    ],
+    "directionInline": [
+     "Tactical presents mutually exclusive shield arcs: a narrow extension toward Scythe, or a full cover arc over the final damaged civilian skiff. Venn knows Abby's purpose and names the passengers as the objective; Deka gives the helm and shield order, leaving Scythe exposed. Show one physical shield movement, not a long debate."
+    ]
+   },
+   "note": "Fixes the broken mapping and the missing-Venn defect. Venn arc per §V2: Venn sets the objective, Deka gives the helm and shield order. \"Abby knows what we're covering.\" (it explained) is replaced by Abby's silent inset."
+  },
+  {
+   "unit": "RF_I10_P21",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i10.json.gzb64 (gzip-base64 list; record id RF_I10_P21)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Forge canyon. Broken Oath turns too slowly across the shifting plume.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Small. The heat tears the broadcast rig and external cameras away.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Large. The scorched ship begins to retreat while civilian skiffs continue past.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "Silent by design; unchanged apart from clean-mode actions."
+  },
+  {
+   "unit": "RF_I10_P22",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i10.json.gzb64 (gzip-base64 list; record id RF_I10_P22)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "OFFICER",
+     "speaker": "Officer",
+     "text": "Cameras are gone. Drives still answer."
+    },
+    {
+     "handle": "@starsplit.oren.pike",
+     "speaker": "Pike",
+     "text": "Out of the mouth. Now."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Broken Oath command. Dead broadcast monitors; scorched equipment sparks.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Pike watches the last skiff pass the position his ship blocked.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Broken Oath withdraws.",
+     "dialogueIndices": [
+      1
+     ]
+    }
+   ],
+   "note": "Dialogue unchanged; no comedy after Shatterforge. Clean-mode actions only."
+  },
+  {
+   "unit": "RF_I10_P23",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i10.json.gzb64 (gzip-base64 list; record id RF_I10_P23)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.abby.saville",
+     "speaker": "Abby",
+     "text": "Venn. You have the Fear-mask lock record."
+    },
+    {
+     "handle": "@starsplit.ella.venn",
+     "speaker": "Venn",
+     "text": "Intact. I'll keep the original with Thunderbreak."
+    },
+    {
+     "handle": "@starsplit.abby.saville",
+     "speaker": "Abby",
+     "text": "Tess. Last skiff?"
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "Across. We've got them. Your drives?"
+    },
+    {
+     "handle": "@starsplit.abby.saville",
+     "speaker": "Abby",
+     "text": "Enough."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "I can come back through the mouth."
+    },
+    {
+     "handle": "@starsplit.abby.saville",
+     "speaker": "Abby",
+     "text": "You've got passengers. Dock them."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Scythe command, final seconds. Abby sends the Fear-mask authorization; Venn answers on a feed from Thunderbreak's coordination station.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "The last skiff crosses under Thunderbreak's coverage beside Gravefire. Abby's voice over the comm.",
+     "dialogueIndices": [
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Small. Tess on Gravefire's bridge, bandaged forearm on the console.",
+     "dialogueIndices": [
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Large. Abby at her console as the lattice fails around her; the transmission breaks up.",
+     "dialogueIndices": [
+      6
+     ]
+    }
+   ],
+   "note": "Fixes the reading-order defect (lines were keyed to panels out of order). Venn keeps the lock record (§V2, evidence custody). Tess's question is trimmed to \"Your drives?\" and Abby still answers \"Enough.\""
+  },
+  {
+   "unit": "RF_I10_P24",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i10.json.gzb64 (gzip-base64 list; record id RF_I10_P24)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Forge canyon. The tether tears free as Scythe's shield collapses.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Small. Scythe pivots toward the narrow outer-Rift vector; one auxiliary drive flickers.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Large. White furnace bloom swallows the ship; its transponder goes dark. No explosion, no escape shown.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "Silent by design; unchanged apart from clean-mode actions."
+  },
+  {
+   "unit": "RF_I10_P25",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i10.json.gzb64 (gzip-base64 list; record id RF_I10_P25)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Tal Corvus orbit at dusk. Civilian skiffs reach shelter under Fleet shields.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Small. Two Shard escorts break from the Triarch formation toward the smoky outer-Rift vector.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Large. Broken Oath limps off, scorched; Ashfang holds position outside the evacuation mouth.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "Silent by design; unchanged apart from clean-mode actions."
+  },
+  {
+   "unit": "RF_I10_P26",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i10.json.gzb64 (gzip-base64 list; record id RF_I10_P26)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "HELM",
+     "speaker": "Helm",
+     "text": "We could still sweep the outer vector."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "After the civilians are docked."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Gravefire's bridge. Helm watches the blank Scythe sector; Tess, bandaged forearm, behind him.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Tess looks at the sector. Through the viewport the damaged skiff rides alongside, faces at its windows.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Gravefire turns toward the receiving dock.",
+     "dialogueIndices": [
+      1
+     ]
+    }
+   ],
+   "note": "Dialogue unchanged; Tess's choice is carried by the silent middle panel. Clean-mode actions only."
+  },
+  {
+   "unit": "RF_I10_P27",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i10.json.gzb64 (gzip-base64 list; record id RF_I10_P27)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "TACTICAL",
+     "speaker": "Tactical",
+     "text": "Last skiff safe. Nothing from Scythe."
+    },
+    {
+     "handle": "@starsplit.deka",
+     "speaker": "Deka",
+     "text": "Hold the arc until it's docked."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "You had a choice."
+    },
+    {
+     "handle": "@starsplit.ella.venn",
+     "speaker": "Venn",
+     "text": "Yes."
+    },
+    {
+     "handle": "@starsplit.ella.venn",
+     "speaker": "Venn",
+     "text": "Unaccounted for. Abby's record goes with the incident."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "Keep the vector open."
+    },
+    {
+     "handle": "@starsplit.ella.venn",
+     "speaker": "Venn",
+     "text": "It stays open."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Thunderbreak's bridge. Deka in the command chair, Venn at the coordination station, Tactical. The last skiff passes beneath the shield arc.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Scythe's return position on the display is empty. Tess on the comm from Gravefire's bridge, left forearm bandaged.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Venn marks Scythe unaccounted for and attaches Abby's record to the incident file. Tess's image stays on the comm.",
+     "dialogueIndices": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "otherFields": {
+    "charactersInline": [
+     {
+      "name": "Tactical",
+      "handle": "@starsplit.tactical"
+     },
+     {
+      "name": "Commodore Ella Venn",
+      "handle": "@starsplit.ella.venn"
+     },
+     {
+      "name": "Lieutenant Erin Deka",
+      "handle": "@starsplit.deka"
+     },
+     {
+      "name": "Tessa Banks",
+      "handle": "@starsplit.tessa.banks"
+     }
+    ]
+   },
+   "note": "FP's Tess–Venn confrontation (Scene 10) compressed to \"You had a choice.\" / \"Yes.\" with no apology and no defense, in Venn's restraint register. Venn keeps the record and the open sector (§V2). Deka holds the ship."
+  },
+  {
+   "unit": "RF_I10_P28",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i10.json.gzb64 (gzip-base64 list; record id RF_I10_P28)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.sera.dain",
+     "speaker": "Sera",
+     "text": "East concourse is open. Families stay together."
+    },
+    {
+     "handle": "@starsplit.halev",
+     "speaker": "Halev",
+     "text": "Is the authorization certain?"
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "Abby's copy carries the Fear-mask code. My books trace the relays."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Keep the docks moving while you send it."
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "Every independent route office gets both records. Mine included."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Auric governor chamber, night. Sera opens the east concourse and keeps arriving Shatterforge families together.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Halev and Naomi help survivors in from the docks.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Jex, still wounded, joins Abby's signed control log to his own account tree on his slate. Naomi watches the arrivals.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "The combined evidence goes to independent route offices while shelter intake continues.",
+     "dialogueIndices": [
+      4
+     ]
+    }
+   ],
+   "note": "Dialogue unchanged; it already works (\"Mine included.\"). Clean-mode actions only."
+  },
+  {
+   "unit": "RF_I10_P29",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i10.json.gzb64 (gzip-base64 list; record id RF_I10_P29)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.emissary",
+     "speaker": "Emissary",
+     "text": "Abby's records are out. Two captains broke formation."
+    },
+    {
+     "handle": "@starsplit.silent.triarch.raid",
+     "speaker": "Raid Mask",
+     "text": "They can only leave while the Gate is open."
+    },
+    {
+     "handle": "@starsplit.emissary",
+     "speaker": "Emissary",
+     "text": "Civilian ships are already in the approach."
+    },
+    {
+     "handle": "@starsplit.silent.triarch.raid",
+     "speaker": "Raid Mask",
+     "text": "Close it before more follow."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Arena Vault, night. The Raid Mask sees the public evidence and the two lost captains on a report.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "The emissary warns that convoys and civilians are already committed to Auric Gate.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Small. Raid gives the order.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Large. Separate remote inset on Ashfang: Billie receives the order and doesn't acknowledge it.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "Dialogue unchanged; clean-mode actions only."
+  },
+  {
+   "unit": "RF_I10_P30",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i10.json.gzb64 (gzip-base64 list; record id RF_I10_P30)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Night at Shatterforge. Families settle into shelters while crews mend burned galleries.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Small. A scarred industrial city still working.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Large. Deep in the outer-Rift haze, one unidentified engine flicker appears, then disappears.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "Silent by design; unchanged apart from clean-mode actions."
+  }
+ ]
+}

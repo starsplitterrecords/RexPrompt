@@ -1,0 +1,1365 @@
+{
+ "assignment": "OPS-0060",
+ "series": "rex-fleet",
+ "issue": "rex-fleet::rex-fleet-i09",
+ "status": "PROPOSAL — publisher approval required (Option B); not compiled",
+ "base": "origin/main a0bc606f",
+ "source": "data/shows/rex-fleet-s1/encoded/pages_i09.json.gzb64",
+ "howToApply": "For each unit: replace dialogueInline and panelPlan with the values here, set promptPanelMode to 'clean', and apply otherFields (summary, directionInline and charactersInline replace the whole field; pageLayout.visualPriority replaces that key). Dialogue items carry no subtext; panel ownership is in panelPlan[].dialogueIndices. All other fields are unchanged. editorialCorrections are protected-fact patches to editorial_pages.json: each listed field replaces the record's field.",
+ "unitsUnchanged": [
+  "RF_I09_COVER",
+  "RF_I09_EDITOR_OPEN",
+  "RF_I09_EDITOR_ENDMATTER",
+  "RF_I09_EDITOR_CLOSE"
+ ],
+ "editorialCorrections": [
+  {
+   "unit": "RF_I09_CAST",
+   "file": "data/shows/rex-fleet-s1/editorial_pages.json (record id RF_I09_CAST)",
+   "reason": "Protected fact (CAN §B1, §B4.1): Deka commands Thunderbreak from I7 and appears on this issue's Thunderbreak pages; the cast lists only Venn under FLEET.",
+   "set": {
+    "summary": "Issue 9 faction-organized portrait directory of the 7 selected visible named characters. A single headshot per character, with exact name labels and no invented text.",
+    "charactersInline": [
+     {
+      "name": "Commodore Ella Venn",
+      "handle": "@starsplit.ella.venn"
+     },
+     {
+      "name": "Lieutenant Erin Deka",
+      "handle": "@starsplit.deka"
+     },
+     {
+      "name": "Captain Naomi Sol",
+      "handle": "@starsplit.naomi.sol"
+     },
+     {
+      "name": "Governor Chris Halev",
+      "handle": "@starsplit.halev"
+     },
+     {
+      "name": "Councilor Sera Dain",
+      "handle": "@starsplit.sera.dain"
+     },
+     {
+      "name": "Jex Marrin",
+      "handle": "@starsplit.jex.marrin"
+     },
+     {
+      "name": "Tali Marrin",
+      "handle": "@starsplit.tali.marrin"
+     }
+    ],
+    "panelPlan": [
+     "Design one finished editorial cast page made entirely of distinct head-and-shoulders portrait tiles, grouped under faction headings. No sequential action panels, speeches, biographies, full-body figures, decorative slogans, ship images, or repeated portraits.",
+     "Present exactly 7 individual recognizable headshots. Use the canonical Rex Fleet character face, age, hair, and established faction wardrobe for every person. Assign one name label directly below each headshot; do not add any unscripted lettering.",
+     "FLEET: place exactly 2 distinct portrait(s) in a clearly bounded faction section, in this order: Commodore Ella Venn; Lieutenant Erin Deka. Match the canonical navy/gold/white visual language, without changing established identity.",
+     "VERGE: place exactly 3 distinct portrait(s) in a clearly bounded faction section, in this order: Captain Naomi Sol; Governor Chris Halev; Councilor Sera Dain. Match the canonical tan/green visual language, without changing established identity.",
+     "INDEPENDENTS: place exactly 2 distinct portrait(s) in a clearly bounded faction section, in this order: Jex Marrin; Tali Marrin. Match the canonical practical independent frontier visual language, without changing established identity.",
+     "Use a carefully aligned compact contemporary portrait grid with disciplined gutters, precise labels, and balanced section proportions; adjust tile size for the number of subjects while preserving readable faces and names. A consistent cool-white / muted blue-gray editorial base is preferable to yellow or muddy beige.",
+     "Use approved Rex Fleet interior story art as the style authority, and actual individual character references for all portrayed recurring characters. The three Triarch masks, when included, remain different identifiable political authorities, never supernatural figures. Only the supplied title, issue identifier, faction headings and portrait-name labels may be readable."
+    ],
+    "dialogueInline": [
+     {
+      "speaker": "DISPLAY",
+      "text": "REX FLEET"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "ISSUE 9"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "THE CAST"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "FLEET"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "Commodore Ella Venn"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "Lieutenant Erin Deka"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "VERGE"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "Captain Naomi Sol"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "Governor Chris Halev"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "Councilor Sera Dain"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "INDEPENDENTS"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "Jex Marrin"
+     },
+     {
+      "speaker": "DISPLAY",
+      "text": "Tali Marrin"
+     }
+    ]
+   }
+  }
+ ],
+ "dialogueChanged": [
+  "RF_I09_P01",
+  "RF_I09_P03",
+  "RF_I09_P04",
+  "RF_I09_P05",
+  "RF_I09_P06",
+  "RF_I09_P07",
+  "RF_I09_P08",
+  "RF_I09_P10",
+  "RF_I09_P12",
+  "RF_I09_P13",
+  "RF_I09_P14",
+  "RF_I09_P15",
+  "RF_I09_P16",
+  "RF_I09_P17"
+ ],
+ "dialogueUnchanged": [
+  "RF_I09_P02",
+  "RF_I09_P09",
+  "RF_I09_P11"
+ ],
+ "units": [
+  {
+   "unit": "RF_I09_P01",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i09.json.gzb64 (gzip-base64 list; record id RF_I09_P01)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.shard.caregiver",
+     "speaker": "Caregiver",
+     "text": "I'm not asking you to feed the station. Four days. For my patients."
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "It belongs to people who paid me to keep it."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "The people downstairs can see it, Jex."
+    },
+    {
+     "handle": "@starsplit.shard.caregiver",
+     "speaker": "Caregiver",
+     "text": "When the medicine stopped coming, I split every dose until it wasn't medicine anymore."
+    },
+    {
+     "handle": "@starsplit.shard.caregiver",
+     "speaker": "Caregiver",
+     "text": "I don't want to do that with food."
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "Let me see what I owe."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Wide: a working Veil Market at night. Shard traders repair scales and move crates under worklights; a long ration queue ends at closed bonded-reserve shutters.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Upper balcony. The caregiver has climbed up with an empty ration container; Jex holds a stack of contracts; Naomi beside him looks down at the queue.",
+     "dialogueIndices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Small. Jex looks at the empty container in the caregiver's hands, then down at a prepaid buyer waiting at the bonded doors.",
+     "dialogueIndices": [
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Large. Jex turns toward the broker vault with two market guards. Behind him, a figure in ordinary market clothes joins the balcony traffic.",
+     "dialogueIndices": [
+      5
+     ]
+    }
+   ],
+   "note": "FP's caregiver gives the page its signature (\"split every dose until it wasn't medicine anymore\"). Jex answers by pricing it, which is his evasion, while the assassin closes in behind him. The caregiver now climbs to the balcony so the exchange is face to face."
+  },
+  {
+   "unit": "RF_I09_P02",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i09.json.gzb64 (gzip-base64 list; record id RF_I09_P02)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Knife!"
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "By the rail. His payment chit."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "I see it. Keep pressure here."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "The assassin closes behind Jex in the balcony crowd and draws a short concealed knife. Naomi, a step away, sees it.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Naomi pins the attacking arm against the rail, but the blade still cuts Jex's side; manifests scatter as he slides down the wall.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Small. Market guards chase the attacker into the crowd below and lose him. Naomi presses a folded cloth to Jex's wound.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 4,
+     "action": "Large. Jex, pale, points under the rail at a dropped payment chit; Naomi keeps one hand on the wound.",
+     "dialogueIndices": [
+      1,
+      2
+     ]
+    }
+   ],
+   "note": "Dialogue unchanged; it is an ugly, brief assault and needs no more. FP's quips while he bleeds are dropped (no quips in mortal danger)."
+  },
+  {
+   "unit": "RF_I09_P03",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i09.json.gzb64 (gzip-base64 list; record id RF_I09_P03)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.halev",
+     "speaker": "Halev",
+     "text": "The queue thinks your guards went for them."
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "My guards went for him."
+    },
+    {
+     "handle": "AGITATOR",
+     "speaker": "Agitator",
+     "text": "They're feeding the buyers first!"
+    },
+    {
+     "handle": "@starsplit.shard.caregiver",
+     "speaker": "Caregiver",
+     "text": "Fire in the south row! Clear the aisle!"
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Up. We're moving him."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Broker vault. Halev and Naomi get Jex through the door, where a local medic treats his side. Through the doorway, guards chasing the attacker push into the ration queue.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Ration hall. A separate adult agitator shoves into the crowd and hurls a hot flare toward the stalls; it lands in oil-soaked packing and flame climbs a canopy.",
+     "dialogueIndices": [
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Small. The caregiver pulls a stallholder out of the fire's path. A payment voucher falls from the agitator's satchel; she pockets it.",
+     "dialogueIndices": [
+      3
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Large. Back in the vault, Halev sees the first smoke pushing under the door. Naomi has the chit in one hand and blood on the other; she gets Jex's arm over her shoulder.",
+     "dialogueIndices": [
+      4
+     ]
+    }
+   ],
+   "otherFields": {
+    "charactersInline": [
+     {
+      "name": "Jex Marrin",
+      "handle": "@starsplit.jex.marrin"
+     },
+     {
+      "name": "Captain Naomi Sol",
+      "handle": "@starsplit.naomi.sol"
+     },
+     {
+      "name": "Governor Chris Halev",
+      "handle": "@starsplit.halev"
+     },
+     {
+      "name": "Shard Caregiver",
+      "handle": "@starsplit.shard.caregiver"
+     },
+     {
+      "name": "Agitator"
+     }
+    ]
+   },
+   "note": "Jex's reply is cut to four words of deadpan. The agitator gets one paid line that rides on real anger. Naomi's \"We're not safe in here\" (it explained the smoke) becomes an order."
+  },
+  {
+   "unit": "RF_I09_P04",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i09.json.gzb64 (gzip-base64 list; record id RF_I09_P04)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "People are coming out burned. Market crews can't carry them all."
+    },
+    {
+     "handle": "@starsplit.sera.dain",
+     "speaker": "Sera",
+     "text": "Auric will take the wounded. Bring medics to the exits."
+    },
+    {
+     "handle": "@starsplit.ella.venn",
+     "speaker": "Venn",
+     "text": "Armed escort?"
+    },
+    {
+     "handle": "@starsplit.sera.dain",
+     "speaker": "Sera",
+     "text": "Medical aid is the request. No Fleet weapons in the market."
+    },
+    {
+     "handle": "@starsplit.ella.venn",
+     "speaker": "Venn",
+     "text": "Launch the medical crews. Keep the frigates outside."
+    },
+    {
+     "handle": "@starsplit.deka",
+     "speaker": "Deka",
+     "text": "Shuttles launching. Medics only."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Thunderbreak's bridge. Deka in the command chair, Venn at the coordination station. On the live feed the market burns and local crews carry wounded through smoke.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Split: Sera on the Auric civic link, among residents preparing the only receiving space.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Small. An officer draws an armed escort route across the market approaches. Venn turns to Sera's image before it is sent.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Large. Venn wipes the armed route off the display. Deka gives the launch order; medical shuttles drop from Thunderbreak's bay while the frigates hold position outside.",
+     "dialogueIndices": [
+      4,
+      5
+     ]
+    }
+   ],
+   "otherFields": {
+    "charactersInline": [
+     {
+      "name": "Commodore Ella Venn",
+      "handle": "@starsplit.ella.venn"
+     },
+     {
+      "name": "Councilor Sera Dain",
+      "handle": "@starsplit.sera.dain"
+     },
+     {
+      "name": "Officer",
+      "handle": "@starsplit.officer"
+     },
+     {
+      "name": "Lieutenant Erin Deka",
+      "handle": "@starsplit.deka"
+     }
+    ]
+   },
+   "note": "Venn's lines unchanged (§V2, direction only); accepting Sera's boundary is political, not ship handling. Deka gets one line launching her own ship's shuttles."
+  },
+  {
+   "unit": "RF_I09_P05",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i09.json.gzb64 (gzip-base64 list; record id RF_I09_P05)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.halev",
+     "speaker": "Halev",
+     "text": "If those doors burn, the food burns with them."
+    },
+    {
+     "handle": "CLERK",
+     "speaker": "Clerk",
+     "text": "Those are bonded stores. The buyers can claim everything you own."
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "Open them. No levy."
+    },
+    {
+     "handle": "CLERK",
+     "speaker": "Clerk",
+     "text": "You'll still owe them for every crate."
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "They know where to find me."
+    },
+    {
+     "handle": "@starsplit.shard.caregiver",
+     "speaker": "Caregiver",
+     "text": "Hand to hand! Wounded first!"
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Lower reserve hall. Naomi half-carries Jex in, pale under a fresh dressing. Smoke drifts in; Halev and the caregiver struggle to keep people back from the closed food shutters.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "A local clerk blocks the shutter control. Beside him the caregiver holds up the empty ration container from the balcony, saying nothing.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Small. Jex presses his own bonded seal into the shutter control.",
+     "dialogueIndices": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Large. The shutters rise on real food; the pressure at the doors eases. The caregiver turns the crowd into a chain passing crates toward the wounded.",
+     "dialogueIndices": [
+      5
+     ]
+    }
+   ],
+   "note": "The caregiver's explaining line is replaced by the container she holds up. Jex's \"They know where to find me.\" (from FP) is his cost in four words. The last line goes to the caregiver, whose leadership the direction asks for."
+  },
+  {
+   "unit": "RF_I09_P06",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i09.json.gzb64 (gzip-base64 list; record id RF_I09_P06)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.silent.triarch.trade",
+     "speaker": "Trade Mask",
+     "text": "Close the reserve doors."
+    },
+    {
+     "handle": "@starsplit.emissary",
+     "speaker": "Emissary",
+     "text": "We can't. They're bonded to Marrin. His seal opened them."
+    },
+    {
+     "handle": "@starsplit.silent.triarch.trade",
+     "speaker": "Trade Mask",
+     "text": "Then the doors are his. The streets are ours."
+    },
+    {
+     "handle": "@starsplit.emissary",
+     "speaker": "Emissary",
+     "text": "Our own crews are in that line."
+    },
+    {
+     "handle": "@starsplit.silent.triarch.trade",
+     "speaker": "Trade Mask",
+     "text": "Close the east crossing. If anyone asks, it was my order."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Arena Vault, Trade position. The Trade Mask watches reports of the private bonded reserves opening; the other masks' seats are distinct and empty.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Small. The Trade Mask turns from the report to a map of the market's streets.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Large. Triarch security moves rigid barriers across the east freight crossing, cutting deliveries and access toward the medical perimeter.",
+     "dialogueIndices": [
+      4
+     ]
+    }
+   ],
+   "note": "Trade now acts through what it controls (\"The doors are his. The streets are ours.\"), and FP's emissary gets a human objection. Trade owning the order is menace without a threat."
+  },
+  {
+   "unit": "RF_I09_P07",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i09.json.gzb64 (gzip-base64 list; record id RF_I09_P07)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.medic",
+     "speaker": "Medic",
+     "text": "They've shut the east crossing. Our stretchers won't fit past the barrier."
+    },
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "We can put a frigate over the crossing."
+    },
+    {
+     "handle": "@starsplit.ella.venn",
+     "speaker": "Venn",
+     "text": "Not over those people. Find me a market entrance the locals can open."
+    },
+    {
+     "handle": "@starsplit.medic",
+     "speaker": "Medic",
+     "text": "People are hurt in there."
+    },
+    {
+     "handle": "@starsplit.ella.venn",
+     "speaker": "Venn",
+     "text": "I know."
+    },
+    {
+     "handle": "@starsplit.medic",
+     "speaker": "Medic",
+     "text": "Moving west on foot."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "A Fleet medical shuttle sets down outside the market boundary; medics unload stretchers and kits. Armed Fleet ships stay well back.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "East freight crossing: Triarch personnel behind new hard barriers. Wounded locals are visible beyond them; a medic tries a stretcher at the gap and can't fit it through.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Small. Thunderbreak's bridge: Deka in the chair; Venn at the coordination station studies the blocked route against the market's older service structure.",
+     "dialogueIndices": [
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Large. The shuttle crew relocates toward the west side on foot, carrying what they can. Over the link, the medic looks back at the barrier.",
+     "dialogueIndices": [
+      3,
+      4,
+      5
+     ]
+    }
+   ],
+   "otherFields": {
+    "charactersInline": [
+     {
+      "name": "Commodore Ella Venn",
+      "handle": "@starsplit.ella.venn"
+     },
+     {
+      "name": "Officer",
+      "handle": "@starsplit.officer"
+     },
+     {
+      "name": "Medic",
+      "handle": "@starsplit.medic"
+     },
+     {
+      "name": "Lieutenant Erin Deka",
+      "handle": "@starsplit.deka"
+     }
+    ]
+   },
+   "note": "Venn's lines unchanged (§V2). FP's \"People are hurt in there.\" / \"I know.\" adds her restraint without a speech. Deka is present in the bridge panel."
+  },
+  {
+   "unit": "RF_I09_P08",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i09.json.gzb64 (gzip-base64 list; record id RF_I09_P08)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Two loads were paid to turn back. The rest really were late."
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "The knife came out of the same account."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "That's a payment. Not a name."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Has she answered?"
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "No."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "You've checked twice since we left the vault."
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "I know."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "I wasn't telling you to stop."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Narrow back service corridor. Naomi supports the bandaged Jex while comparing the attacker's payment chit with reserve purchases on his trade slate.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Jex taps an entry on the trade slate; Naomi shakes her head.",
+     "dialogueIndices": [
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "On Jex's separate personal slate the only readable text is TALI ROUTE TOKEN — NO RETURN. Naomi sees it and does not touch it.",
+     "dialogueIndices": [
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Jex closes the personal slate, not the trade slate, and makes himself keep walking.",
+     "dialogueIndices": [
+      5,
+      6,
+      7
+     ]
+    }
+   ],
+   "note": "FP's Tali exchange (\"I wasn't telling you to stop.\") gives Naomi tenderness without a joke, and Tali stays unresolved. The evidence lines are trimmed to \"That's a payment. Not a name.\""
+  },
+  {
+   "unit": "RF_I09_P09",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i09.json.gzb64 (gzip-base64 list; record id RF_I09_P09)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.shard.caregiver",
+     "speaker": "Caregiver",
+     "text": "We can't get the hose through the food line."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "That west door is yours."
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "It won't be locked tonight. Take the seal."
+    },
+    {
+     "handle": "@starsplit.shard.caregiver",
+     "speaker": "Caregiver",
+     "text": "The wounded first. Hoses behind me."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Central hall. Jex and Naomi come back in: food moves steadily out of the reserves, but the lane is jammed with people and crates while fire spreads along the next vendor row.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "The caregiver and a stallholder drag a hose toward the sealed west freight door; Jex's bonded lock stops them.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Small. Jex takes his key-seal from inside his jacket and presses it into the caregiver's hand. The passage opens onto an older, clear service route.",
+     "dialogueIndices": [
+      2
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Large. Workers split the movement: wounded toward the west passage, food away from the fire, hose crews into the burning row. The caregiver keeps the seal.",
+     "dialogueIndices": [
+      3
+     ]
+    }
+   ],
+   "note": "Dialogue unchanged; it already works (\"It won't be locked tonight.\"). Clean-mode actions only."
+  },
+  {
+   "unit": "RF_I09_P10",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i09.json.gzb64 (gzip-base64 list; record id RF_I09_P10)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.halev",
+     "speaker": "Halev",
+     "text": "We've got burn victims coming. The east concourse is already full."
+    },
+    {
+     "handle": "@starsplit.resident",
+     "speaker": "Resident",
+     "text": "He can't make it up another flight of stairs."
+    },
+    {
+     "handle": "@starsplit.sera.dain",
+     "speaker": "Sera",
+     "text": "He stays. What does he need?"
+    },
+    {
+     "handle": "@starsplit.resident",
+     "speaker": "Resident",
+     "text": "A chair with arms. And the same nurse. New hands frighten him."
+    },
+    {
+     "handle": "@starsplit.sera.dain",
+     "speaker": "Sera",
+     "text": "Beds down the aisle. Find him a chair."
+    },
+    {
+     "handle": "@starsplit.halev",
+     "speaker": "Halev",
+     "text": "We'll be eating into tomorrow's stores."
+    },
+    {
+     "handle": "@starsplit.sera.dain",
+     "speaker": "Sera",
+     "text": "I'll explain breakfast to them. Bring the wounded."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Split page. Halev on a portable civic link in the smoky market; on the other side, Sera in Auric's crowded east concourse, a resident asleep beside her belongings on the floor.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Sera walks among the residents as stretchers come in. A tired adult resident steps in front of her elderly husband's bed.",
+     "dialogueIndices": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Small. Sera points the treatment cots along the open central aisle instead of moving anyone; Halev watches on the link.",
+     "dialogueIndices": [
+      4,
+      5
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Large. The first wounded person is set down beside, not in place of, the people already sheltering there.",
+     "dialogueIndices": [
+      6
+     ]
+    }
+   ],
+   "note": "Kept the model line \"I'll explain breakfast to them.\" FP's resident adds a concrete need (\"A chair with arms. And the same nurse.\"). Sera's care is an arrangement, and nobody lectures about policy."
+  },
+  {
+   "unit": "RF_I09_P11",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i09.json.gzb64 (gzip-base64 list; record id RF_I09_P11)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "The hose can't reach the fire from this side."
+    },
+    {
+     "handle": "@starsplit.shard.caregiver",
+     "speaker": "Caregiver",
+     "text": "The storeroom would give us a straight run."
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "Cut through it."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "That's what's left of your bonded stock."
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "There are people on the other side."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "A vendor-row canopy collapses toward the west freight passage. Naomi drags an adult vendor out from under the falling frame while the caregiver keeps civilians moving through Jex's open door.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "The hose crew stops at a bonded storeroom packed with Jex's remaining goods; the fire is on the far side.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Small. Jex, braced against a support and unable to carry a hose, looks at the stock that would repay his buyers, then breaks the store seal.",
+     "dialogueIndices": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Large. Workers drag hoses through the opened room; fire and water destroy the packed stock. The west rescue lane stays open.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "Dialogue unchanged; \"There are people on the other side.\" is plain and right. FP's \"appropriate day for debts\" is a quip during a fire and is not used."
+  },
+  {
+   "unit": "RF_I09_P12",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i09.json.gzb64 (gzip-base64 list; record id RF_I09_P12)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "The frigate can clear that crossing in one pass."
+    },
+    {
+     "handle": "@starsplit.ella.venn",
+     "speaker": "Venn",
+     "text": "There's a crowd beneath it. Land the medics west."
+    },
+    {
+     "handle": "@starsplit.deka",
+     "speaker": "Deka",
+     "text": "Shuttle, divert west."
+    },
+    {
+     "handle": "@starsplit.medic",
+     "speaker": "Medic",
+     "text": "We can carry the kits through Marrin's passage."
+    },
+    {
+     "handle": "@starsplit.ella.venn",
+     "speaker": "Venn",
+     "text": "Take the time you need. Leave the frigate out of it."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Thunderbreak's tactical display: the east crossing still sealed; a ground camera shows civilians and hose crews using Jex's reopened west passage. Deka in the chair, Venn at the coordination station.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "An officer holds an armed frigate ready over the narrow, crowded east lane.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Deka sends the shuttle around to a small west landing. Medics unload what they can carry and meet local workers coming through the opened route.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Venn watches the first injured civilian reach a stretcher. On the display the frigate has not moved.",
+     "dialogueIndices": [
+      4
+     ]
+    }
+   ],
+   "otherFields": {
+    "charactersInline": [
+     {
+      "name": "Commodore Ella Venn",
+      "handle": "@starsplit.ella.venn"
+     },
+     {
+      "name": "Officer",
+      "handle": "@starsplit.officer"
+     },
+     {
+      "name": "Medic",
+      "handle": "@starsplit.medic"
+     },
+     {
+      "name": "Lieutenant Erin Deka",
+      "handle": "@starsplit.deka"
+     }
+    ]
+   },
+   "note": "Venn's lines unchanged (§V2). Deka gives the shuttle's helm order. Panel 1 is now silent so the reopened passage reads first."
+  },
+  {
+   "unit": "RF_I09_P13",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i09.json.gzb64 (gzip-base64 list; record id RF_I09_P13)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.shard.caregiver",
+     "speaker": "Caregiver",
+     "text": "The man who threw the flare dropped this."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Three cargoes were late. Two were paid to turn back."
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "Knife, flare, cargo. Same account tree."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "We can prove the payments. Not who gave the orders."
+    },
+    {
+     "handle": "@starsplit.shard.caregiver",
+     "speaker": "Caregiver",
+     "text": "Somebody paid to make that crowd angry."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "They didn't have to pay much."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Pre-dawn, a scorched but standing broker counter. Naomi sets down the assassin's chit; the caregiver puts the agitator's voucher beside it.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Naomi compares route logs; Jex checks the two seals.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Jex lays the purchase entries over the two chits; the lines converge on one account tree with no name at the top.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "All three look through the ruined hall at people still queuing for what's left of the food.",
+     "dialogueIndices": [
+      4,
+      5
+     ]
+    }
+   ],
+   "note": "Jex's line compressed to procedural rhythm. FP's insight (\"They found a crowd with good reasons already\") goes to Naomi as \"They didn't have to pay much.\" That keeps the protected fact (paid provocation plus real anger) and implies it."
+  },
+  {
+   "unit": "RF_I09_P14",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i09.json.gzb64 (gzip-base64 list; record id RF_I09_P14)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "These expose your contracts too."
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "Leave them in."
+    },
+    {
+     "handle": "@starsplit.shard.caregiver",
+     "speaker": "Caregiver",
+     "text": "People will see who got food first."
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "They should. I kept those shutters closed."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "And Tali's routes?"
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "Separate slate."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Same copy to Auric and every market receiver."
+    },
+    {
+     "handle": "@starsplit.shard.caregiver",
+     "speaker": "Caregiver",
+     "text": "I'll walk one through the west passage."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Broker counter. Naomi prepares copies of the proof packet; the chits and Jex's authenticated trade entries lie beside her.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Jex leaves his own reserve contracts in the packet. The caregiver looks at them.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Small. Naomi glances at the personal slate. Jex slides it inside his coat, away from the evidence.",
+     "dialogueIndices": [
+      4,
+      5
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Large. The caregiver carries a witness copy toward the west passage while Naomi sends identical packets to Auric and the independent market receivers.",
+     "dialogueIndices": [
+      6,
+      7
+     ]
+    }
+   ],
+   "note": "Fixes the reading-order defect. CAN's A3 example applied: \"Separate slate.\" and the slate goes into his coat; the explanation about addresses and business is cut."
+  },
+  {
+   "unit": "RF_I09_P15",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i09.json.gzb64 (gzip-base64 list; record id RF_I09_P15)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "BUYER",
+     "speaker": "Buyer",
+     "text": "You opened stores I'd already paid for."
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "I'll return the deposit."
+    },
+    {
+     "handle": "BUYER",
+     "speaker": "Buyer",
+     "text": "A deposit isn't food."
+    },
+    {
+     "handle": "BUYER",
+     "speaker": "Buyer",
+     "text": "My crews are waiting at my dock. You tell them."
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "I'll come to your dock."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Dawn-gray light in the damaged reserve hall. Workers pass the last crates to families; burned pallets and opened shelves show the price.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "An adult prepaid buyer pushes an empty cargo trolley up to Jex.",
+     "dialogueIndices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Jex tries to stand straight; the side wound catches him. Naomi says nothing for him. The caregiver carries the last crate past them.",
+     "dialogueIndices": [
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "The buyer turns back toward the unfinished ration queue. Jex stays where he is, among people he can no longer keep separate from his accounts.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "Six speeches in one panel became five short balloons over two panels, with a silent close. \"I knew what it would cost them\" is cut: the final panel shows it."
+  },
+  {
+   "unit": "RF_I09_P16",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i09.json.gzb64 (gzip-base64 list; record id RF_I09_P16)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.emissary",
+     "speaker": "Emissary",
+     "text": "The copies reached Auric and the market receivers."
+    },
+    {
+     "handle": "@starsplit.silent.triarch.fear",
+     "speaker": "Fear Mask",
+     "text": "Take the original seal plates."
+    },
+    {
+     "handle": "@starsplit.emissary",
+     "speaker": "Emissary",
+     "text": "The copies will still exist."
+    },
+    {
+     "handle": "@starsplit.silent.triarch.fear",
+     "speaker": "Fear Mask",
+     "text": "Copies can be argued with."
+    },
+    {
+     "handle": "@starsplit.emissary",
+     "speaker": "Emissary",
+     "text": "If we take the seals, they'll say we have something to hide."
+    },
+    {
+     "handle": "@starsplit.silent.triarch.fear",
+     "speaker": "Fear Mask",
+     "text": "They already say it. An argument buys time."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Arena Vault, Fear position. The emissary reports; copies of the broker ledger are already circulating.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Small. The Fear Mask studies the exposed financial chain.",
+     "dialogueIndices": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Large. An enforcement party moves toward the damaged market's broker vault. The emissary hesitates at the door.",
+     "dialogueIndices": [
+      4,
+      5
+     ]
+    }
+   ],
+   "note": "\"Then they can argue over which records are authentic\" became \"Copies can be argued with.\" FP's emissary objection and \"An argument buys time\" give Fear a motive without a speech."
+  },
+  {
+   "unit": "RF_I09_P17",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i09.json.gzb64 (gzip-base64 list; record id RF_I09_P17)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.shard.caregiver",
+     "speaker": "Caregiver",
+     "text": "The clinic's through here. Put your weight on me."
+    },
+    {
+     "handle": "@starsplit.medic",
+     "speaker": "Medic",
+     "text": "Family?"
+    },
+    {
+     "handle": "@starsplit.shard.caregiver",
+     "speaker": "Caregiver",
+     "text": "No. I found him in the smoke. His wife's across the market."
+    },
+    {
+     "handle": "@starsplit.medic",
+     "speaker": "Medic",
+     "text": "We'll send word."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "West freight passage at dawn, smoke-stained and wet. A burned adult stallholder hesitates at the open bonded door; the caregiver holds Jex's worn key-seal.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "The caregiver supports the stallholder through the passage, following an ordinary chalk arrow toward the west landing.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Small. At the exit, Fleet medics take the wounded man from Shard civilians. Food carriers pass the other way with the last few crates.",
+     "dialogueIndices": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Large. Jex, bandaged and held up by Naomi, watches the caregiver pass his seal to another worker so the route stays open after he leaves. His other hand rests on the slate inside his coat. Smoke still rises beyond them.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "FP's \"Are you family?\" / \"No. I found him in the smoke.\" makes the last rescue personal. The closing image keeps Tali present (his hand on the slate) without a word."
+  }
+ ]
+}

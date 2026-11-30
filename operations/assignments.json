@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-11-29T17:28:03Z",
+  "updatedAt": "2026-11-30T13:44:10Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -2168,7 +2168,7 @@
       "role": "publisher",
       "series": "sunforge-outlaw",
       "priority": "P2",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "human",
         "context": "Publisher"
@@ -2180,15 +2180,23 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "QA 2026-11-30: approved P21 follows the panel actions (earlier draft); resolved within the Sunforge I1 write-back decision."
+      ],
       "createdAt": "2026-11-29T16:53:35Z",
-      "updatedAt": "2026-11-29T16:53:35Z",
+      "updatedAt": "2026-11-30T04:02:33Z",
       "checkpoints": [
         {
           "at": "2026-11-29T16:53:35Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-11-30T04:02:33Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
@@ -2331,6 +2339,366 @@
           "by": "cos",
           "status": "in_progress",
           "note": "Scheduled task 'Forces of Darkness daily strip release' created: 06:13 Eastern daily, fresh session, push notification. First release 2026-12-01; verify that run."
+        }
+      ]
+    },
+    {
+      "id": "OPS-0054",
+      "title": "Rex Fleet I3: approved P01–P26 use the old script — regenerate or write back?",
+      "role": "publisher",
+      "series": "rex-fleet",
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "human",
+        "context": "Publisher"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher chooses per QA (operations/qa/2026-11-30-rex-fleet-i03.md): regenerate P01–P26 to the current recipe (recommended: the rewrites were deliberate), or write the old script back page by page. Also: P07/P08 and P10/P11 duplicates, missing scenes, P27 unlettered, P28 Richard at the tribunal, P29 cast."
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-30T04:01:16Z",
+      "updatedAt": "2026-11-30T04:01:16Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-30T04:01:16Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0055",
+      "title": "Sunforge I1: write the art's dialogue back, or re-letter?",
+      "role": "publisher",
+      "series": "sunforge-outlaw",
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "human",
+        "context": "Publisher"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher decides per QA (operations/qa/2026-11-30-sunforge-outlaw-i01.md): adopt the approved art's lettering into the recipes (13 units), or re-letter. Plus O'Leary vs O'Learly spelling; cover authority. Repairs regardless: P08 duplicate, P16-P20 shifted, 3 missing scenes, P01 'KAEL MACK', Jessie off-model on P10."
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-30T04:02:33Z",
+      "updatedAt": "2026-11-30T04:02:33Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-30T04:02:33Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0056",
+      "title": "Refuse approved-draft uploads whose bytes duplicate another unit",
+      "role": "eng",
+      "series": null,
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "ENG"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Upload or registration rejects (or flags for the publisher) an image identical to another unit's approved draft; the 7 existing duplicate pairs are listed for repair"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-30T04:02:33Z",
+      "updatedAt": "2026-11-30T04:02:33Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-30T04:02:33Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0057",
+      "title": "Approve panel-mapping batch 2026-11-30 (RF I5–I12, Sunforge I4–I9)",
+      "role": "publisher",
+      "series": null,
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "human",
+        "context": "Publisher"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher answers, using the proposals in operations/panel-mapping/2026-11-30/ (#441, #442, #447, #448): (1) bulk-approve all CLEAR placements; (2) apply the JUDGMENT placements as proposed or review them; (3) let WR fix the 16 Rex Fleet pages whose 'Panel N' notes point at panels that don't exist; (4) let WR align Sunforge I4–I9 panel actions with the dialogue and fill cast gaps, for approval; (5) RF I6 P03, I7 P04 and I8 P01 order calls."
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-30T04:03:33Z",
+      "updatedAt": "2026-11-30T04:03:33Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-30T04:03:33Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0058",
+      "title": "Rex Fleet punch-up: continuity plan for I4–I12",
+      "role": "can",
+      "series": "rex-fleet",
+      "priority": "P1",
+      "status": "done",
+      "executor": {
+        "platform": "claude-code",
+        "context": "CAN"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "operations/rex-fleet-punchup/continuity-plan.md and scene-map.json delivered: page-to-FP-scene map, provisional registers, protected facts, open threads, visual notes"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [
+        "operations/rex-fleet-punchup/continuity-plan.md and scene-map.json (#452)"
+      ],
+      "createdAt": "2026-11-30T12:45:10Z",
+      "updatedAt": "2026-11-30T12:57:46Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-30T12:45:10Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-11-30T12:57:46Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0059",
+      "title": "Rex Fleet punch-up: pilot on I4",
+      "role": "wr",
+      "series": "rex-fleet",
+      "priority": "P1",
+      "status": "in_progress",
+      "executor": {
+        "platform": "claude-code",
+        "context": "WR"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Proposed I4 dialogue and panel plans (clean mode) from Full Performance, following the continuity plan; publisher calibrates"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-30T12:45:10Z",
+      "updatedAt": "2026-11-30T12:57:46Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-30T12:45:10Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-11-30T12:57:46Z",
+          "by": "wr",
+          "status": "in_progress",
+          "note": "Started"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0060",
+      "title": "Rex Fleet punch-up: I5–I12",
+      "role": "wr",
+      "series": "rex-fleet",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "WR"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Proposals per issue after I4 calibration; publisher approves per issue"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-30T12:45:10Z",
+      "updatedAt": "2026-11-30T12:45:10Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-30T12:45:10Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0061",
+      "title": "Rex Fleet I7–I12: who commands Thunderbreak?",
+      "role": "publisher",
+      "series": "rex-fleet",
+      "priority": "P1",
+      "status": "done",
+      "executor": {
+        "platform": "human",
+        "context": "Publisher"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher picks: (a) FP — Deka commands, Venn coordinates the task group; (b) write Venn's reinstatement at the I6/I7 seam; (c) leave as is. Blocks the WR pass on I7–I12 (~19 bridge pages)."
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [
+        "Publisher decision 2026-11-30, recorded in operations/rex-fleet-punchup/README.md"
+      ],
+      "createdAt": "2026-11-30T12:57:46Z",
+      "updatedAt": "2026-11-30T13:18:51Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-30T12:57:46Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-11-30T13:18:51Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0062",
+      "title": "Rex Fleet I4 Tal Corvus mother: new character or reuse the Luminara mother?",
+      "role": "publisher",
+      "series": "rex-fleet",
+      "priority": "P2",
+      "status": "done",
+      "executor": {
+        "platform": "human",
+        "context": "Publisher"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher decides whether the I4 evacuee mother (daughter, husband, Tal Corvus) is a new character with her own handle, or the released I1 Luminara mother (son, lives in Auric). CAN normalizes after the decision."
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [
+        "Publisher decision 2026-11-30, recorded in operations/rex-fleet-punchup/README.md"
+      ],
+      "createdAt": "2026-11-30T12:57:46Z",
+      "updatedAt": "2026-11-30T13:18:52Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-30T12:57:46Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-11-30T13:18:52Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0063",
+      "title": "Approve Rex Fleet I5–I12 punch-up proposals",
+      "role": "publisher",
+      "series": "rex-fleet",
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "human",
+        "context": "Publisher"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher reviews operations/rex-fleet-punchup/i05–i12 and decides: (1) approve each issue; (2) I5 P17 added Boy/Mother lines; (3) I10 P27 Tess–Venn confrontation; (4) I11 P14 Abby–Tess reunion over comm; (5) I11 P10 inset; (6) I12 P18 child line; (7) Deka added to I7–I12 cast pages; (8) I12 recap corrections incl. 'impossible ships came back' and 'Mirror Star'; (9) I5 end matter without Venn; (10) Shard officers drawn with the Fleet officer reference (I5 P06, P08, P10, P14; I7 P06; I11 P04) — make generic Shard officers?"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-30T13:44:10Z",
+      "updatedAt": "2026-11-30T13:44:10Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-30T13:44:10Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0064",
+      "title": "Deka needs a Keeper reference",
+      "role": "ref",
+      "series": "rex-fleet",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "image-system",
+        "context": "IMG Rex Fleet"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Approved character reference for Lieutenant Erin Deka in the Keeper; she appears on ~20 pages from I4"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-11-30T13:44:10Z",
+      "updatedAt": "2026-11-30T13:44:10Z",
+      "checkpoints": [
+        {
+          "at": "2026-11-30T13:44:10Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
         }
       ]
     }

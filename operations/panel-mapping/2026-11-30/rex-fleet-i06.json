@@ -1,0 +1,1873 @@
+{
+ "issue": "rex-fleet::rex-fleet-i06",
+ "label": "Rex Fleet Issue 6",
+ "status": "PROPOSAL - awaiting publisher approval (Option B); not compiled",
+ "date": "2026-11-30",
+ "units": [
+  {
+   "id": "RF_I06_COVER",
+   "file": "data/shows/rex-fleet-s1/covers.json",
+   "setPromptPanelMode": null,
+   "setPromptPanelModeNote": "Do not set clean mode (layout directives, not sequential panels). The mapping is provided for reference only.",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "ONE DOMINANT COVER IDEA: Abby has a clean order to stop civilian traffic, a clean firing solution, and enough time to decide whether she will obey.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "CAMERA / FRAMING: close-medium 50mm-equivalent bridge portrait. Abby fills the lower-right third from chest up in sharp three-quarter profile. Her near hand rests on or just above a weapons / command control surface in the lower foreground. The crossing remains visible over her shoulder.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "EYE LINE: Abby looks past the controls toward the convoy, not at the reader and not down at her hand. Her face should communicate calculation and ownership of the decision, not confusion.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 4,
+     "action": "BACKGROUND STORY: outside the bridge, small civilian craft enter the verified green Auric Gate lane. Their scale must make them visibly vulnerable. Red Shard weapon readiness or targeting geometry can frame the lane but must not become a literal red beacon state.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 5,
+     "action": "CONTROL SURFACE: readable as weapons/command hardware through shape and light only. No legible order text, no giant 'FIRE' button, no melodramatic finger hovering over a trigger.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 6,
+     "action": "LIGHTING: practical Shard bridge darkness with bright-red instrumentation accents; green lane reflections lightly touch the canopy or console, not a symbolic split-light across Abby's face.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 7,
+     "action": "TRADE-DRESS COMPOSITION: keep Abby's head and the civilian lane below the tagline. The top quarter stays structurally quiet and dark enough for the Issue 1 masthead system.",
+     "dialogueIndices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 8,
+     "action": "THUMBNAIL TEST: Abby profile + one hand at the control + one green civilian line under red threat. If the bridge background reads as generic cockpit clutter, remove it.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 9,
+     "action": "SPOILER CEILING: do not show Abby's refusal, captains siding with her, the crossing succeeding, or the Triarch losing control.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "DISPLAY",
+     "text": "STAR SPLITTER VISIONS",
+     "panel": 7,
+     "confidence": "JUDGMENT",
+     "reason": "Trade-dress text; P7 governs the masthead/trade-dress field."
+    },
+    {
+     "index": 1,
+     "speaker": "DISPLAY",
+     "text": "REX FLEET",
+     "panel": 7,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "DISPLAY",
+     "text": "THREE POWERS. ONE FRONTIER.",
+     "panel": 7,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "DISPLAY",
+     "text": "ISSUE #6",
+     "panel": 7,
+     "confidence": "JUDGMENT",
+     "reason": "Issue marker treated as part of the trade dress P7 governs."
+    }
+   ],
+   "counts": {
+    "CLEAR": 2,
+    "JUDGMENT": 2
+   },
+   "flags": [
+    "panelPlan entries are layout/art-direction directives for a single splash, not sequential panels. Clean mode would label them 'Panel 1..N', which tells the image model there are N panels. Recommend NOT setting promptPanelMode 'clean' on this unit; mapping is provided only so it is available if the publisher wants it. The unit is the issue cover; P1 says 'ONE DOMINANT COVER IDEA'.",
+    "Clean mode also drops every line's authored subtext (index.html prints subtext only when clean mode is off). On this cover that removes the four DISPLAY trade-dress placement notes (masthead, tagline, issue marker), as the scratch assembly showed. This is a second reason not to convert."
+   ]
+  },
+  {
+   "id": "RF_I06_EDITOR_OPEN",
+   "file": "data/shows/rex-fleet-s1/editorial_pages.json",
+   "setPromptPanelMode": null,
+   "setPromptPanelModeNote": "Do not set clean mode (layout directives, not sequential panels). The mapping is provided for reference only.",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Single full-page opening splash combining an inhabited Auric route board in the foreground with civilian ships departing along a verified green corridor beyond the glass.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Hand-copied route information should look widespread and practical—chalk, slates, copied marks—not like a polished central-control map. Jex may be a small recognizable figure watching information he once sold become public.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Keep Tess or convoy-defense ships distant. The visual point is that movement no longer depends on one broker or one authority.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 4,
+     "action": "Reserve clean dark space around the corridor for recap text.",
+     "dialogueIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "CAPTION",
+     "text": "REX FLEET #6",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Recap copy placed in the dark space P4 reserves for recap text."
+    },
+    {
+     "index": 1,
+     "speaker": "CAPTION",
+     "text": "PREVIOUSLY IN REX FLEET...",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Recap copy placed in the dark space P4 reserves for recap text."
+    },
+    {
+     "index": 2,
+     "speaker": "CAPTION",
+     "text": "Jex Marrin made his living knowing which roads were safe.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Recap copy placed in the dark space P4 reserves for recap text."
+    },
+    {
+     "index": 3,
+     "speaker": "CAPTION",
+     "text": "Then hungry people came looking for him.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Recap copy placed in the dark space P4 reserves for recap text."
+    },
+    {
+     "index": 4,
+     "speaker": "CAPTION",
+     "text": "Auric was rationing.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Recap copy placed in the dark space P4 reserves for recap text."
+    },
+    {
+     "index": 5,
+     "speaker": "CAPTION",
+     "text": "Convoys were getting hit.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Recap copy placed in the dark space P4 reserves for recap text."
+    },
+    {
+     "index": 6,
+     "speaker": "CAPTION",
+     "text": "So Jex did something deeply unnatural.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Recap copy placed in the dark space P4 reserves for recap text."
+    },
+    {
+     "index": 7,
+     "speaker": "CAPTION",
+     "text": "He gave the routes away.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Recap copy placed in the dark space P4 reserves for recap text."
+    },
+    {
+     "index": 8,
+     "speaker": "CAPTION",
+     "text": "The information spread faster than anyone could control it — ship to ship, wall to wall, chalk mark to chalk mark.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Recap copy placed in the dark space P4 reserves for recap text."
+    },
+    {
+     "index": 9,
+     "speaker": "CAPTION",
+     "text": "Tess Banks defended the convoys.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Recap copy placed in the dark space P4 reserves for recap text."
+    },
+    {
+     "index": 10,
+     "speaker": "CAPTION",
+     "text": "Erin Deka started trusting people by what they did instead of which flag they flew.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Recap copy placed in the dark space P4 reserves for recap text."
+    },
+    {
+     "index": 11,
+     "speaker": "CAPTION",
+     "text": "And civilians learned they didn’t need anybody’s permission to help each other.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Recap copy placed in the dark space P4 reserves for recap text."
+    },
+    {
+     "index": 12,
+     "speaker": "CAPTION",
+     "text": "The Triarch noticed that last part.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Recap copy placed in the dark space P4 reserves for recap text."
+    }
+   ],
+   "counts": {
+    "CLEAR": 0,
+    "JUDGMENT": 13
+   },
+   "flags": [
+    "panelPlan entries are layout/art-direction directives for a single splash, not sequential panels. Clean mode would label them 'Panel 1..N', which tells the image model there are N panels. Recommend NOT setting promptPanelMode 'clean' on this unit; mapping is provided only so it is available if the publisher wants it. P1 says 'Single full-page opening splash'."
+   ]
+  },
+  {
+   "id": "RF_I06_CAST",
+   "file": "data/shows/rex-fleet-s1/editorial_pages.json",
+   "setPromptPanelMode": null,
+   "setPromptPanelModeNote": "Do not set clean mode (layout directives, not sequential panels). The mapping is provided for reference only.",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Design one finished editorial cast page made entirely of distinct head-and-shoulders portrait tiles, grouped under faction headings. No sequential action panels, speeches, biographies, full-body figures, decorative slogans, ship images, or repeated portraits.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Present exactly 7 individual recognizable headshots. Use the canonical Rex Fleet character face, age, hair, and established faction wardrobe for every person. Assign one name label directly below each headshot; do not add any unscripted lettering.",
+     "dialogueIndices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "FLEET: place exactly 1 distinct portrait(s) in a clearly bounded faction section, in this order: Lieutenant Erin Deka. Match the canonical navy/gold/white visual language, without changing established identity.",
+     "dialogueIndices": [
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "VERGE: place exactly 2 distinct portrait(s) in a clearly bounded faction section, in this order: Captain Naomi Sol; Governor Chris Halev. Match the canonical tan/green visual language, without changing established identity.",
+     "dialogueIndices": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "panel": 5,
+     "action": "SHARDS: place exactly 3 distinct portrait(s) in a clearly bounded faction section, in this order: Abby Saville; Tessa Banks; Billie Rusk. Match the canonical pale gray/red visual language, without changing established identity.",
+     "dialogueIndices": [
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    {
+     "panel": 6,
+     "action": "INDEPENDENTS: place exactly 1 distinct portrait(s) in a clearly bounded faction section, in this order: Jex Marrin. Match the canonical practical independent frontier visual language, without changing established identity.",
+     "dialogueIndices": [
+      12,
+      13
+     ]
+    },
+    {
+     "panel": 7,
+     "action": "Use a carefully aligned compact contemporary portrait grid with disciplined gutters, precise labels, and balanced section proportions; adjust tile size for the number of subjects while preserving readable faces and names. A consistent cool-white / muted blue-gray editorial base is preferable to yellow or muddy beige.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 8,
+     "action": "Use approved Rex Fleet interior story art as the style authority, and actual individual character references for all portrayed recurring characters. The three Triarch masks, when included, remain different identifiable political authorities, never supernatural figures. Only the supplied title, issue identifier, faction headings and portrait-name labels may be readable.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "DISPLAY",
+     "text": "REX FLEET",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Title/issue identifier; P2 governs lettering ('do not add any unscripted lettering')."
+    },
+    {
+     "index": 1,
+     "speaker": "DISPLAY",
+     "text": "ISSUE 6",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Title/issue identifier; P2 governs lettering ('do not add any unscripted lettering')."
+    },
+    {
+     "index": 2,
+     "speaker": "DISPLAY",
+     "text": "THE CAST",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Title/issue identifier; P2 governs lettering ('do not add any unscripted lettering')."
+    },
+    {
+     "index": 3,
+     "speaker": "DISPLAY",
+     "text": "FLEET",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 4,
+     "speaker": "DISPLAY",
+     "text": "Lieutenant Erin Deka",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 5,
+     "speaker": "DISPLAY",
+     "text": "VERGE",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 6,
+     "speaker": "DISPLAY",
+     "text": "Captain Naomi Sol",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 7,
+     "speaker": "DISPLAY",
+     "text": "Governor Chris Halev",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 8,
+     "speaker": "DISPLAY",
+     "text": "SHARDS",
+     "panel": 5,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 9,
+     "speaker": "DISPLAY",
+     "text": "Abby Saville",
+     "panel": 5,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 10,
+     "speaker": "DISPLAY",
+     "text": "Tessa Banks",
+     "panel": 5,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 11,
+     "speaker": "DISPLAY",
+     "text": "Billie Rusk",
+     "panel": 5,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 12,
+     "speaker": "DISPLAY",
+     "text": "INDEPENDENTS",
+     "panel": 6,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 13,
+     "speaker": "DISPLAY",
+     "text": "Jex Marrin",
+     "panel": 6,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 11,
+    "JUDGMENT": 3
+   },
+   "flags": [
+    "panelPlan entries are layout/art-direction directives for a single splash, not sequential panels. Clean mode would label them 'Panel 1..N', which tells the image model there are N panels. Recommend NOT setting promptPanelMode 'clean' on this unit; mapping is provided only so it is available if the publisher wants it. P1 says 'one finished editorial cast page' with 'No sequential action panels'.",
+    "Title lines L0-L2 have no panel of their own; placed in P2 (lettering rule)."
+   ]
+  },
+  {
+   "id": "RF_I06_P01",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i06.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Wide Arena Vault with working Shard captain and live Auric crowd feed.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Trade Mask identifies the manifest and inspection demand beside blocked cargo positions.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Captain looks at actual people pressing at the locked ration door; Trade refuses passage until Halev signs.",
+     "dialogueIndices": [
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Captain",
+     "text": "Auric's ration line broke through another door. The freighters are loaded.",
+     "panel": 1,
+     "confidence": "JUDGMENT",
+     "reason": "Captain is named in P1 with the live Auric crowd feed; the ration-line report fits the establishing panel."
+    },
+    {
+     "index": 1,
+     "speaker": "Trade Mask",
+     "text": "Halev releases the Gate manifests and accepts our inspections. Then the holds move.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Captain",
+     "text": "People are waiting for grain, not inspection rights. My crew has relatives at those doors.",
+     "panel": 3,
+     "confidence": "JUDGMENT",
+     "reason": "Captain's line about the people waiting matches P3 ('looks at actual people'); could also answer Trade in P2."
+    },
+    {
+     "index": 3,
+     "speaker": "Trade Mask",
+     "text": "Those relatives need a route that raiders can't use to move weapons tomorrow.",
+     "panel": 3,
+     "confidence": "JUDGMENT",
+     "reason": "Trade's reply continues the P3 exchange; dialogue order forbids P2 after L2."
+    },
+    {
+     "index": 4,
+     "speaker": "Captain",
+     "text": "And if Halev refuses?",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 5,
+     "speaker": "Trade Mask",
+     "text": "Then the holds stay sealed. You can tell your crew whose signature we're waiting for.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 3,
+    "JUDGMENT": 3
+   },
+   "flags": []
+  },
+  {
+   "id": "RF_I06_P02",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i06.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Halev's worn ration tally still shows the twenty-eight-crate shortage with residents nearby.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Jex displays two viable field alignments thirty minutes apart, each obstructed by Shard pickets.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Naomi watches the food ships, medical cargo and waiting civilians, understanding what each delay costs.",
+     "dialogueIndices": [
+      2,
+      3,
+      4
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Halev",
+     "text": "We're still twenty-eight crates short. Clinics are next.",
+     "panel": 1,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Jex",
+     "text": "Two reciprocal-field windows tonight. Thirty minutes apart. Pickets cover both.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Naomi",
+     "text": "First carries food. What's in the second?",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Halev",
+     "text": "Medicine for Auric and Shard clinics. Civilian skiffs with it.",
+     "panel": 3,
+     "confidence": "JUDGMENT",
+     "reason": "Halev is not named in P3, but his medicine line matches the medical cargo Naomi watches."
+    },
+    {
+     "index": 4,
+     "speaker": "Jex",
+     "text": "The shear can close either gap before the freighters clear.",
+     "panel": 3,
+     "confidence": "JUDGMENT",
+     "reason": "Jex is not named in P3; the line follows L3 and order forbids returning to P2."
+    }
+   ],
+   "counts": {
+    "CLEAR": 3,
+    "JUDGMENT": 2
+   },
+   "flags": []
+  },
+  {
+   "id": "RF_I06_P03",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i06.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Halev holds the deficit tally as his civil teams work at the supply counter.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Jex sends both route timings to civilian captains and independent escorts.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Naomi departs for Sunlash while medical cargo remains waiting behind her.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Halev",
+     "text": "The food ships go first. Those missing crates don't count until they arrive.",
+     "panel": 1,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Jex",
+     "text": "The medicine waits thirty minutes. That second route will be harder to keep.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Naomi",
+     "text": "Post both windows. I'll lead the food freighters.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Halev",
+     "text": "The clinics take the second. Send the times to every captain.",
+     "panel": 3,
+     "confidence": "JUDGMENT",
+     "reason": "Halev is not named in P3; his order follows Naomi's line and order forbids returning to P2."
+    }
+   ],
+   "counts": {
+    "CLEAR": 3,
+    "JUDGMENT": 1
+   },
+   "flags": [
+    "Action/dialogue order mismatch: P2 shows Jex already sending both route timings to the captains, but Halev's order 'Send the times to every captain' is the last line (L3), after Naomi's P3 departure line. With order preserved, L3 lands in P3."
+   ]
+  },
+  {
+   "id": "RF_I06_P04",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i06.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Shard hulls keep their real positions while electronic identification beacons vanish from the Fleet tactical picture.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "On Thunderbreak's established repaired command deck, Deka holds Fleet identification and authorized civilian-defense assignments rather than hiding the cruiser.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "An exterior view shows independent Fleet and Gravefire coverage intersecting around the skiffs without physically joining ships or transferring authority.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Tactical",
+     "text": "Shard transponders are going dark. The hulls haven't moved.",
+     "panel": 1,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Deka",
+     "text": "Keep ours identified. Civilian pilots need to know where we are.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Tactical",
+     "text": "Gravefire wants yesterday's overlap.",
+     "panel": 3,
+     "confidence": "JUDGMENT",
+     "reason": "Tactical's Gravefire-overlap line introduces the P3 Fleet/Gravefire coverage; could also sit in P2 on the command deck."
+    },
+    {
+     "index": 3,
+     "speaker": "Deka",
+     "text": "Hold it open for the skiffs. Their captain keeps the lead.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 3,
+    "JUDGMENT": 1
+   },
+   "flags": [
+    "Tactical (L0, L2) is named in no panel action (in charactersInline)."
+   ]
+  },
+  {
+   "id": "RF_I06_P05",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i06.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Abby brings a clinic manifest into the Arena Vault with Tess at her side.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Show identical medicine shipments on the clinic and embargo records.",
+     "dialogueIndices": [
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Trade Mask argues for inspection control while Tess watches the medical freighters remain blocked.",
+     "dialogueIndices": [
+      3,
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Abby",
+     "text": "Our clinics are on these manifests. Shard patients need that medicine too.",
+     "panel": 1,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Trade Mask",
+     "text": "If captains can move uninspected medicine today, they can move weapons the same way tomorrow.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Trade's inspection argument is P3's action, but L2 (the records beat) follows it, so L1 sits with P2's manifest comparison."
+    },
+    {
+     "index": 2,
+     "speaker": "Abby",
+     "text": "You knew our clinics were on the second convoy when you drew up the blockade.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Trade Mask",
+     "text": "I approved the manifest. I won't give up inspection control to save a single shipment.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 4,
+     "speaker": "Tess",
+     "text": "You know which patients are waiting for it. You can send a team aboard Gravefire and watch every crate.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 5,
+     "speaker": "Trade Mask",
+     "text": "And every captain will demand the same exception.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 6,
+     "speaker": "Tess",
+     "text": "Then tell them why you wouldn't trust your own inspection team.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 6,
+    "JUDGMENT": 1
+   },
+   "flags": []
+  },
+  {
+   "id": "RF_I06_P06",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i06.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Raid Mask directly orders Tess to stop the second convoy.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Tess refuses in front of her sister and the Triarch; Raid declares her command forfeit.",
+     "dialogueIndices": [
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Courier delivers real fleet positions; Abby identifies seven inner-line captains.",
+     "dialogueIndices": [
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Abby issues the no-replacement order and the Triarch recognize the break.",
+     "dialogueIndices": [
+      5
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Raid Mask",
+     "text": "Gravefire will interdict the second window.",
+     "panel": 1,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Tess",
+     "text": "Gravefire won't fire on a medical convoy.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Raid Mask",
+     "text": "Then your command is forfeit.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Abby",
+     "text": "How many of my captains still hold the Gate line?",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 4,
+     "speaker": "Courier",
+     "text": "Seven. Most of the inner line.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 5,
+     "speaker": "Abby",
+     "text": "Keep their positions. No replacements before the crossing.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 6,
+    "JUDGMENT": 0
+   },
+   "flags": []
+  },
+  {
+   "id": "RF_I06_P07",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i06.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Both sisters at the Arena Vault threshold as guards move to isolate them.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Tess identifies the Gravefire ship-net relay as Abby acknowledges the risk to seven captains.",
+     "dialogueIndices": [
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Abby moves into the nearby communications bay; Tess heads toward Gravefire dock.",
+     "dialogueIndices": [
+      3
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Abby",
+     "text": "They'll cut the official channel as soon as I transmit.",
+     "panel": 1,
+     "confidence": "JUDGMENT",
+     "reason": "Abby's warning about the channel being cut opens the threshold scene in P1; no action names it."
+    },
+    {
+     "index": 1,
+     "speaker": "Tess",
+     "text": "Gravefire can relay to the captains' ship net.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Abby",
+     "text": "They risk their commands if they listen.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Tess",
+     "text": "Then make sure they hear that too.",
+     "panel": 3,
+     "confidence": "JUDGMENT",
+     "reason": "Tess's parting line closes the P2 exchange; placed in P3 as the sisters separate (could stay in P2)."
+    }
+   ],
+   "counts": {
+    "CLEAR": 2,
+    "JUDGMENT": 2
+   },
+   "flags": []
+  },
+  {
+   "id": "RF_I06_P08",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i06.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Sunlash and two loaded food freighters await departure at Veil Market.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "The field marker and drifting shear explain why the heavy freighters cannot make the tight line.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Naomi launches via the wider, politically dangerous outer path.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Jex",
+     "text": "First gap's forming. Starboard shear is drifting across the marker.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Naomi",
+     "text": "Those freighters can't make that turn.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Jex",
+     "text": "Lead wide, and the pickets see you sooner.",
+     "panel": 3,
+     "confidence": "JUDGMENT",
+     "reason": "Jex's 'Lead wide' sets up the wider outer path Naomi takes in P3."
+    },
+    {
+     "index": 3,
+     "speaker": "Naomi",
+     "text": "Tell them to stay in my wake. I'll take the exposed edge.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 3,
+    "JUDGMENT": 1
+   },
+   "flags": [
+    "Jex (L0, L2) is named in no panel action (in charactersInline).",
+    "P1 receives no dialogue (silent establishing panel)."
+   ]
+  },
+  {
+   "id": "RF_I06_P09",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i06.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Gravefire lifts from Shard docking access with medical freight and independent civilian skiffs in its wake; the port radiator remains damaged.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Tess calls Thunderbreak from Gravefire's own working bridge. Deka acknowledges from the Fleet cruiser's command deck without lending Tess its controls or authority.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "A coherent exterior view shows limited defensive shield overlap around separate civilian hulls before they enter reciprocal-field transit.",
+     "dialogueIndices": [
+      2
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Tess",
+     "text": "Thunderbreak, Gravefire. Medical holds and skiffs in my wake. Request the overlap.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Deka",
+     "text": "Extending sixty klicks on your side. The Gate lane is yours.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Tess",
+     "text": "I'll keep the skiffs inside it.",
+     "panel": 3,
+     "confidence": "JUDGMENT",
+     "reason": "Tess's line about keeping the skiffs inside the overlap matches the P3 exterior shield-overlap view."
+    }
+   ],
+   "counts": {
+    "CLEAR": 2,
+    "JUDGMENT": 1
+   },
+   "flags": [
+    "P1 receives no dialogue; L0 ('Medical holds and skiffs in my wake') also describes P1, but P2 is the call."
+   ]
+  },
+  {
+   "id": "RF_I06_P10",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i06.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Large external establishes stable star geometry and physical Gate markers.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Sunlash leads two freighters on an exposed wide turn as pickets rotate to track them.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Rear freighter clips a fixed guide marker; the navigation mast visibly folds.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 4,
+     "action": "Naomi supplies a visual alignment for the damaged freighter before shear closes the window.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 5,
+     "action": "Both freighters reach the Auric side carrying the damage.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [],
+   "counts": {
+    "CLEAR": 0,
+    "JUDGMENT": 0
+   },
+   "flags": [
+    "No dialogue on this page; every panel gets empty dialogueIndices. Clean mode only renumbers the actions."
+   ]
+  },
+  {
+   "id": "RF_I06_P11",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i06.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "The first food convoy appears through real Auric tracking while the medical convoy approaches.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Trade orders relief of the seven captains.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "The emissary demonstrates the physical time-to-position problem.",
+     "dialogueIndices": [
+      2
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Trade sends available outer loyalists to close the second approach.",
+     "dialogueIndices": [
+      3
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Emissary",
+     "text": "Two food freighters through. The second convoy is approaching.",
+     "panel": 1,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Trade Mask",
+     "text": "Relieve Saville's captains. Put loyalists across the inner line.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Emissary",
+     "text": "All seven hold the useful positions. Replacements can't reach them before this window.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Trade Mask",
+     "text": "Then use the ships we still command. Close the approach.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 4,
+    "JUDGMENT": 0
+   },
+   "flags": [
+    "The Emissary (L0, L2) is named only in P3; L0 is the P1 convoy report."
+   ]
+  },
+  {
+   "id": "RF_I06_P12",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i06.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Abby operates a plain practical Shard communications station with guards approaching outside.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "A remote Shard captain warns that the Triarch's interdiction order remains in force.",
+     "dialogueIndices": [
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Abby commits her name and the broadcast remains active while the seven captains must choose.",
+     "dialogueIndices": [
+      3,
+      4
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Abby",
+     "text": "Gate captains. Civilian hulls pass. Weapons cold.",
+     "panel": 1,
+     "confidence": "JUDGMENT",
+     "reason": "Abby's broadcast opens at the station in P1; no action names the transmission itself."
+    },
+    {
+     "index": 1,
+     "speaker": "Shard Captain",
+     "text": "Triarch order says interdict.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Abby",
+     "text": "Mine says passage. Decide which order you'll carry.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Abby's reply answers the P2 warning; could open P3."
+    },
+    {
+     "index": 3,
+     "speaker": "Shard Captain",
+     "text": "They'll strip our commands.",
+     "panel": 3,
+     "confidence": "JUDGMENT",
+     "reason": "The captain's fear for their commands is the 'captains must choose' beat of P3."
+    },
+    {
+     "index": 4,
+     "speaker": "Abby",
+     "text": "They may. I'll put my name first.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 2,
+    "JUDGMENT": 3
+   },
+   "flags": [
+    "Shard Captain (L1, L3, handle CAPTAIN) is not in charactersInline (generic unnamed speaker; P2 names 'A remote Shard captain')."
+   ]
+  },
+  {
+   "id": "RF_I06_P13",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i06.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Establish seven distinct inner-line Shard ships and the medical freighter approaching beyond them.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "A first Shard captain turns weapons away as the next captain hesitates.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Successive Shard ships move one at a time; linger on the last captain deciding.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 4,
+     "action": "Wide view: all seven open the inner line while the outer loyalist hulls begin closing in.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [],
+   "counts": {
+    "CLEAR": 0,
+    "JUDGMENT": 0
+   },
+   "flags": [
+    "No dialogue on this page; every panel gets empty dialogueIndices. Clean mode only renumbers the actions."
+   ]
+  },
+  {
+   "id": "RF_I06_P14",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i06.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Inside Ashfang, an officer identifies a loyalist firing line through the civilian screen.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Billie orders interception with weapons cold.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Wide exterior: Ashfang crosses the loyalist's bow without firing and Gravefire holds the skiffs' protection.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 4,
+     "action": "The loyalist checks its advance as medical and civilian ships pass through the second real window.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Officer",
+     "text": "Loyalist has a firing line through Gravefire's skiffs.",
+     "panel": 1,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Billie",
+     "text": "Cross its bow. Keep our guns cold.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 2,
+    "JUDGMENT": 0
+   },
+   "flags": [
+    "P3 and P4 receive no dialogue (silent exterior panels)."
+   ]
+  },
+  {
+   "id": "RF_I06_P15",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i06.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "The two convoys approach Auric separately, keeping the food freighter's bent navigation mast and the independent medical-freight geometry visible.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "On Thunderbreak's working bridge Tactical reviews seven Shard hull tracks beside an exaggerated Fleet report. Deka recognizes the difference between protection and the Shards' independent act.",
+     "dialogueIndices": [
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Deka corrects the operational record without claiming command over Shard captains or changing their faction status.",
+     "dialogueIndices": [
+      3
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Auric dock workers begin unloading medicine and food amid the continuing shortages, not a victory parade.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Tactical",
+     "text": "Both crossings clear. The food freighter needs a hull team. No weapons fire.",
+     "panel": 1,
+     "confidence": "JUDGMENT",
+     "reason": "Tactical is named only in P2; the crossings-clear and hull-team report fits the P1 convoy approach with the bent mast."
+    },
+    {
+     "index": 1,
+     "speaker": "Deka",
+     "text": "Identify the seven Shard ships that moved.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Tactical",
+     "text": "The public Fleet report says our escort broke the line.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Deka",
+     "text": "Our shields held. Their captains opened it.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 3,
+    "JUDGMENT": 1
+   },
+   "flags": [
+    "P4 receives no dialogue (silent closing panel)."
+   ]
+  },
+  {
+   "id": "RF_I06_P16",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i06.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Market courier and identifiable civilians detour from a physically closed lower route.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Tess keeps space for a slower resident while directing people along a working rail.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "The courier notices violet seep advancing along a steel seam; Tess admits uncertainty.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "People exit safely while the unexplained physical effect persists.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 5,
+     "action": "Separate final cutaway to the Fear Mask viewing raw footage and ordering it retained.",
+     "dialogueIndices": [
+      4
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Market courier",
+     "text": "They sealed the lower route. The chalk sent us through here.",
+     "panel": 1,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Tess",
+     "text": "Keep right. Leave room for the ones behind you.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Market courier",
+     "text": "What's happening to that seam?",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Tess",
+     "text": "I don't know. Keep your hands off it.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 4,
+     "speaker": "Fear Mask",
+     "text": "Keep the whole recording.",
+     "panel": 5,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 5,
+    "JUDGMENT": 0
+   },
+   "flags": [
+    "P4 receives no dialogue (silent panel)."
+   ]
+  },
+  {
+   "id": "RF_I06_EDITOR_ENDMATTER",
+   "file": "data/shows/rex-fleet-s1/editorial_pages.json",
+   "setPromptPanelMode": null,
+   "setPromptPanelModeNote": "Do not set clean mode (layout directives, not sequential panels). The mapping is provided for reference only.",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "A genuine end-matter editorial page, distinct from the existing full-page next-issue teaser. Keep the approved STAR SPLITTER VISIONS / REX FLEET masthead treatment consistent with the other issue pages; identify this as ISSUE 6.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Build the main editorial around the people named in the letter, with a restrained, story-specific painted vignette: recognizable protagonists in a lived-in frontier location, expressing the issue's central choice through gaze, distance, and action. Avoid a generic head collage or a scene copied from the next issue's cover.",
+     "dialogueIndices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Use a clean editorial grid on cool white and pale blue-gray, dark navy serif body text, clear sans-serif section heads, generous line spacing, and restrained gold, green, or red accents. Preserve clear reading order and leave no empty panel-shaped spaces.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 4,
+     "action": "Add a compact WORLD NOTE box that makes the setting human and concrete. In a lower rail, feature NEXT REX FLEET with the approved Issue 7 cover artwork from RF_I07_COVER as a small inset, reproduced faithfully; label it ISSUE 7 and COMING SOON. Do not invent cover art, extra slogans, or plot beyond the supplied copy.",
+     "dialogueIndices": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "panel": 5,
+     "action": "Keep the page composed for a 5:8 portrait page. Do not duplicate the character-head strip, use a yellow cast, or turn the editorial into a story splash. Only scripted masthead, issue identifiers, headings and copy may be readable.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "CAPTION",
+     "text": "FROM THE EDITOR",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Editorial heading; P2 is the main editorial block."
+    },
+    {
+     "index": 1,
+     "speaker": "CAPTION",
+     "text": "SEVEN CAPTAINS CHOOSE",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Editorial headline; P2."
+    },
+    {
+     "index": 2,
+     "speaker": "CAPTION",
+     "text": "Auric’s missing food is still missing. The first convoy reaches the other side with a damaged mast, and the medical ships are not yet home. But at the Gate, seven Shard captains turn their weapons away one by one. No speech can make that choice for them; each accepts the risk to their own command.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Editorial body copy; P2 (P3 governs its typography)."
+    },
+    {
+     "index": 3,
+     "speaker": "CAPTION",
+     "text": "Abby and Tess split the work instead of making a show of loyalty. Naomi flies the exposed route. Deka refuses to take credit for the Shard captains’ decision. Billie makes her own choice to shield Gravefire without joining the rebellion. The blockade opens without a battle, but Tal Corvus holds a new mystery in its walls. What changes when cooperation becomes an act of courage—and what waits in the corridor?",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Editorial body copy; P2."
+    },
+    {
+     "index": 4,
+     "speaker": "CAPTION",
+     "text": "A NOTE FROM THE FRONTIER",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 5,
+     "speaker": "CAPTION",
+     "text": "The Gate is a crossing, a chokepoint, and a place where communities negotiate who gets through. A safe window needs more than a clear reading: it needs people willing to hold their fire.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 6,
+     "speaker": "CAPTION",
+     "text": "NEXT REX FLEET",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 7,
+     "speaker": "DISPLAY",
+     "text": "ISSUE 7",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 8,
+     "speaker": "CAPTION",
+     "text": "The corridor looks safe on every instrument. Then the survey crew sees a second ship where no ship can be.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 9,
+     "speaker": "CAPTION",
+     "text": "COMING SOON",
+     "panel": 4,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 6,
+    "JUDGMENT": 4
+   },
+   "flags": [
+    "panelPlan entries are layout/art-direction directives for a single splash, not sequential panels. Clean mode would label them 'Panel 1..N', which tells the image model there are N panels. Recommend NOT setting promptPanelMode 'clean' on this unit; mapping is provided only so it is available if the publisher wants it.",
+    "P1 asks for the STAR SPLITTER VISIONS / REX FLEET masthead and 'ISSUE 6', but no dialogue line carries that text. This is a pre-existing gap, not caused by the mapping."
+   ]
+  },
+  {
+   "id": "RF_I06_EDITOR_CLOSE",
+   "file": "data/shows/rex-fleet-s1/editorial_pages.json",
+   "setPromptPanelMode": null,
+   "setPromptPanelModeNote": "Do not set clean mode (layout directives, not sequential panels). The mapping is provided for reference only.",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Single full-page teaser splash. A survey ship enters an uncannily clean, low-tension corridor with disciplined green beacon geometry and a calm starfield.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Beside it, a second almost-identical silhouette is only beginning to resolve—clear enough to be impossible, incomplete enough to preserve uncertainty. Farther ahead, subtle stellar duplication may begin but should not dominate.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Do not depict a whole fleet of copies or any explanation. The visual promise is that the crew's basic trust in what they see is about to fail.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 4,
+     "action": "Use the emptiest part of the corridor for the question and final hook.",
+     "dialogueIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "CAPTION",
+     "text": "NEXT ISSUE",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Teaser copy sits in the empty corridor space P4 reserves."
+    },
+    {
+     "index": 1,
+     "speaker": "CAPTION",
+     "text": "The new corridor looks perfect.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Teaser copy sits in the empty corridor space P4 reserves."
+    },
+    {
+     "index": 2,
+     "speaker": "CAPTION",
+     "text": "Then a survey ship sees itself.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Teaser copy sits in the empty corridor space P4 reserves."
+    },
+    {
+     "index": 3,
+     "speaker": "CAPTION",
+     "text": "Same hull, crew, and course.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Teaser copy sits in the empty corridor space P4 reserves."
+    },
+    {
+     "index": 4,
+     "speaker": "CAPTION",
+     "text": "A reflection?",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Teaser copy sits in the empty corridor space P4 reserves."
+    },
+    {
+     "index": 5,
+     "speaker": "CAPTION",
+     "text": "An echo?",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Teaser copy sits in the empty corridor space P4 reserves."
+    },
+    {
+     "index": 6,
+     "speaker": "CAPTION",
+     "text": "A time loop?",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Teaser copy sits in the empty corridor space P4 reserves."
+    },
+    {
+     "index": 7,
+     "speaker": "CAPTION",
+     "text": "Something from somewhere else?",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Teaser copy sits in the empty corridor space P4 reserves."
+    },
+    {
+     "index": 8,
+     "speaker": "CAPTION",
+     "text": "Nobody knows.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Teaser copy sits in the empty corridor space P4 reserves."
+    },
+    {
+     "index": 9,
+     "speaker": "CAPTION",
+     "text": "And they don’t get to stop and figure it out.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Teaser copy sits in the empty corridor space P4 reserves."
+    },
+    {
+     "index": 10,
+     "speaker": "CAPTION",
+     "text": "The convoy is coming through.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Teaser copy sits in the empty corridor space P4 reserves."
+    },
+    {
+     "index": 11,
+     "speaker": "CAPTION",
+     "text": "How do you maneuver—",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 12,
+     "speaker": "CAPTION",
+     "text": "when you can’t trust what you’re seeing?",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 13,
+     "speaker": "CAPTION",
+     "text": "NEXT: REX FLEET #7",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Issue line sits with the hook in P4."
+    },
+    {
+     "index": 14,
+     "speaker": "CAPTION",
+     "text": "THINGS ARE ABOUT TO GET STRANGE.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 3,
+    "JUDGMENT": 12
+   },
+   "flags": [
+    "panelPlan entries are layout/art-direction directives for a single splash, not sequential panels. Clean mode would label them 'Panel 1..N', which tells the image model there are N panels. Recommend NOT setting promptPanelMode 'clean' on this unit; mapping is provided only so it is available if the publisher wants it. P1 says 'Single full-page teaser splash'.",
+    "All 15 lines map to P4; P1-P3 carry none. L11-L12 (the question) and L14 (the final hook) are the lines P4 names."
+   ]
+  }
+ ],
+ "counts": {
+  "CLEAR": 69,
+  "JUDGMENT": 50
+ },
+ "verification": "Verification (2026-11-30): I applied each proposed panelPlan to a scratch copy of origin/main fd0effe outside the repository (index.html, tools/assemble_recipes.cjs and data/), re-encoding the gzip+base64 page files for Issues 6-8. I set promptPanelMode \"clean\" on every listed unit, including the units recommended NOT to switch, so that every mapping was tested. I then ran tools/assemble_recipes.cjs, the real index.html assembler, on that copy and on an unmodified copy. Every unit assembled without error. Every dialogue line and every panel action appears verbatim in the assembled text, each line with its 'Panel N —' prefix and its proposed panel number. Compared with the current original-mode output, the only lines removed are the reformatted panel and dialogue lines, plus the cover DISPLAY subtext lines, which clean mode does not print (see the cover flags). No story page carries non-panel subtext, so no story-page text is lost."
+}

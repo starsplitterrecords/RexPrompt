@@ -1,0 +1,1327 @@
+{
+ "issue": "rex-fleet::rex-fleet-i09",
+ "label": "Rex Fleet Issue 9",
+ "status": "PROPOSAL - awaiting publisher approval (Option B); not compiled",
+ "date": "2026-11-30",
+ "units": [
+  {
+   "id": "RF_I09_P01",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i09.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "A broad, working Veil Market: Shard traders repair scales and move crates beneath practical worklights; a long ration queue stops at closed bonded reserve shutters. Every civilian has a task or destination.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "The Shard caregiver helps a weary adult stallholder move out of the crush; she looks up at Jex on the balcony, holding a stack of contracts, while Naomi studies the queue below.",
+     "dialogueIndices": [
+      0,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Jex sees a prepaid buyer waiting at the bonded doors and the caregiver bringing an empty ration container. Neither is an abstraction to him.",
+     "dialogueIndices": [
+      1,
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "As Jex turns toward the broker vault with two market guards, a figure in ordinary market clothing joins the balcony traffic behind him.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Caregiver",
+     "text": "The last public bins are empty. I've sent people home with nothing.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Jex",
+     "text": "The bonded stores are prepaid. If I take those crates, I owe someone else the same food.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Caregiver",
+     "text": "The people in my line paid too. They've been standing out there since before dawn.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Naomi",
+     "text": "You know who's waiting on both sides of that shutter, Jex.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 4,
+     "speaker": "Jex",
+     "text": "Knowing them doesn't put another crate in the market.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 5,
+    "JUDGMENT": 0
+   },
+   "flags": [
+    "Authored subtext is out of reading order: L2 (Caregiver, Panel 2) follows L1 (Jex, Panel 3). Clean mode keeps dialogue order, so the prompt reads Panel 2, 3, 2, 3, 3.",
+    "Every line carries authored 'Panel N' subtext, so the mapping is fixed by the source. Clean mode replaces the '(Panel N)' subtext with a 'Panel N —' prefix, so no information is lost.",
+    "P1, P4 receive no dialogue."
+   ]
+  },
+  {
+   "id": "RF_I09_P02",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i09.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "The assassin closes behind Jex in the crowd and produces a short concealed knife, close enough that there is little warning.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Naomi catches the attacking arm against the balcony rail. The blade still cuts Jex's side; his manifests scatter as he collapses against the wall.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Market guards chase the attacker into the moving crowd below while Naomi presses a folded cloth against Jex's wound. The attacker is lost among civilians rather than conveniently captured.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 4,
+     "action": "Jex spots a dropped payment chit under the railing and makes Naomi look at it while she struggles to keep him upright.",
+     "dialogueIndices": [
+      1,
+      2
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Naomi",
+     "text": "Knife!",
+     "panel": 1,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Jex",
+     "text": "By the rail. His payment chit.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Naomi",
+     "text": "I see it. Keep pressure here.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 3,
+    "JUDGMENT": 0
+   },
+   "flags": [
+    "P2 and P3 receive no dialogue; 'Knife!' (L0) is authored Panel 1, before Naomi catches the arm in P2.",
+    "Every line carries authored 'Panel N' subtext, so the mapping is fixed by the source. Clean mode replaces the '(Panel N)' subtext with a 'Panel N —' prefix, so no information is lost."
+   ]
+  },
+  {
+   "id": "RF_I09_P03",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i09.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Halev and Naomi get Jex through the broker-vault door where a local medic treats his side. Outside, the pursuit has pushed guards into the ration queue, and residents think the guards are moving against them.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "In the ration hall, a separate adult agitator shoves into the crowd and hurls a hot flare toward the stalls. It lands in oil-soaked packing material; flame climbs a fabric canopy.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "The caregiver pulls the weary stallholder out of the path of the fire. A small payment voucher falls from the agitator's open satchel; she pockets it before escaping the spreading smoke.",
+     "dialogueIndices": [
+      2
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Back in the vault, Halev hears the alarm and sees the first smoke pushing under the door. Naomi has the assassin's chit in one hand and blood on the other.",
+     "dialogueIndices": [
+      3
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Halev",
+     "text": "The queue thinks your guards attacked them.",
+     "panel": 1,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Jex",
+     "text": "They were chasing the man who stabbed me.",
+     "panel": 1,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Caregiver",
+     "text": "Fire in the south row! Clear the aisle!",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Naomi",
+     "text": "We're not safe in here.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 4,
+    "JUDGMENT": 0
+   },
+   "flags": [
+    "Every line carries authored 'Panel N' subtext, so the mapping is fixed by the source. Clean mode replaces the '(Panel N)' subtext with a 'Panel N —' prefix, so no information is lost.",
+    "P2 receives no dialogue."
+   ]
+  },
+  {
+   "id": "RF_I09_P04",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i09.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "The market fire appears on Thunderbreak's live feed as Sera's Auric civic connection opens. Venn can see wounded people being carried through smoke by local crews.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Sera stands among Auric residents preparing the only available receiving space. She asks for medical transport and treatment crews at the market exits.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "An officer marks an armed escort route across the congested market approaches. Venn stops it while Sera states the authorization limit.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Venn removes the armed route and dispatches medical shuttles toward the permitted perimeter; the warships hold their position.",
+     "dialogueIndices": [
+      4
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Officer",
+     "text": "People are coming out burned. Market crews can't carry them all.",
+     "panel": 1,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Sera",
+     "text": "Auric will take the wounded. Bring medics to the exits.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Venn",
+     "text": "Armed escort?",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Sera",
+     "text": "Medical aid is the request. No Fleet weapons in the market.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 4,
+     "speaker": "Venn",
+     "text": "Launch the medical crews. Keep the frigates outside.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 5,
+    "JUDGMENT": 0
+   },
+   "flags": [
+    "Every line carries authored 'Panel N' subtext, so the mapping is fixed by the source. Clean mode replaces the '(Panel N)' subtext with a 'Panel N —' prefix, so no information is lost."
+   ]
+  },
+  {
+   "id": "RF_I09_P05",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i09.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Jex arrives supported by Naomi, pale beneath a fresh field dressing. Smoke is spreading into the lower hall, where Halev and the caregiver struggle to keep people away from the closed food shutters.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "A local clerk explains that paid claims cover the reserve stores, while the caregiver holds up the empty ration container from the opening page.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Jex puts his own bonded seal into the shutter control. The clerk realizes Jex, not the crowd, will be liable to the buyers.",
+     "dialogueIndices": [
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "The shutters rise. Actual food appears and the pressure at the doors eases; the caregiver organizes people to pass crates toward the wounded rather than scramble for them.",
+     "dialogueIndices": [
+      6
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Halev",
+     "text": "If those doors burn, the food burns with them.",
+     "panel": 1,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Caregiver",
+     "text": "They won't move away from the shutters while they think the food is being kept from them.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Clerk",
+     "text": "Those are bonded stores. The buyers can claim everything you own.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Jex",
+     "text": "I know their names. Open the reserves.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 4,
+     "speaker": "Clerk",
+     "text": "You'll still owe them for every crate.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 5,
+     "speaker": "Jex",
+     "text": "I'll deal with them myself. Tell the guards to let the food through.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 6,
+     "speaker": "Naomi",
+     "text": "Clear a path. I need people carrying those crates, not fighting over them.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 7,
+    "JUDGMENT": 0
+   },
+   "flags": [
+    "Clerk (L2, L4) is not in charactersInline; generic role named in P2's action.",
+    "Every line carries authored 'Panel N' subtext, so the mapping is fixed by the source. Clean mode replaces the '(Panel N)' subtext with a 'Panel N —' prefix, so no information is lost."
+   ]
+  },
+  {
+   "id": "RF_I09_P06",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i09.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "From its distinct Trade position, the Trade Mask watches reports of the private bonded reserves opening, with clearly separated Triarch masks and seating.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "The Trade Mask orders the shutters closed. The emissary explains their seals are Jex's, not the council's, and cannot be remotely reversed.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "The Trade Mask turns to what it does control: a local security force moves rigid barriers across the east freight crossing, blocking market deliveries and access toward the medical perimeter.",
+     "dialogueIndices": [
+      2
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Trade Mask",
+     "text": "Close the reserve doors.",
+     "panel": 1,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Emissary",
+     "text": "They're bonded to Marrin. His seal opened them.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Trade Mask",
+     "text": "Close the east freight crossing. Keep the shipments inside.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 3,
+    "JUDGMENT": 0
+   },
+   "flags": [
+    "Every line carries authored 'Panel N' subtext, so the mapping is fixed by the source. Clean mode replaces the '(Panel N)' subtext with a 'Panel N —' prefix, so no information is lost."
+   ]
+  },
+  {
+   "id": "RF_I09_P07",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i09.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "A Fleet medical shuttle touches down outside the market boundary; medics emerge with stretchers and supplies while armed Fleet ships remain well back.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "At the east freight crossing, Triarch personnel stand behind newly installed hard barriers. Local wounded can be seen beyond them, but the medics cannot move the stretchers through.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Thunderbreak receives the obstruction. Venn studies the blocked route against the market's older service structure, then turns to her officer.",
+     "dialogueIndices": [
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "The shuttle crew starts relocating by the unguarded west side on Venn's order, taking equipment they can carry rather than driving through civilians.",
+     "dialogueIndices": [
+      3
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Medic",
+     "text": "They've shut the east crossing. Our stretchers won't fit past the barrier.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Officer",
+     "text": "We can put a frigate over the crossing.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Venn",
+     "text": "Not over those people. Find me a market entrance the locals can open.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Medic",
+     "text": "We'll move west on foot.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 4,
+    "JUDGMENT": 0
+   },
+   "flags": [
+    "Every line carries authored 'Panel N' subtext, so the mapping is fixed by the source. Clean mode replaces the '(Panel N)' subtext with a 'Panel N —' prefix, so no information is lost.",
+    "P1 receives no dialogue."
+   ]
+  },
+  {
+   "id": "RF_I09_P08",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i09.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Naomi supports the bandaged Jex through a narrow back service corridor as she compares the attacker's recovered payment chit with a few targeted reserve purchases on Jex's slate.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Naomi shows him that two supposedly incoming food cargos were paid to turn aside before the riot, while other delays remain genuine and unexplained.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Beside the finance entries on Jex's separate personal slate, the only readable interface text is TALI ROUTE TOKEN — NO RETURN. Naomi sees the unanswered search but does not touch it.",
+     "dialogueIndices": [
+      2
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Jex closes the personal slate, not the trade records, and forces himself to keep walking despite the wound.",
+     "dialogueIndices": [
+      3
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Naomi",
+     "text": "Two loads were paid to turn back. The rest really were late.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Jex",
+     "text": "The knife was paid from this account too.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Naomi",
+     "text": "That links a payment. It doesn't tell us whose account it is.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Jex",
+     "text": "Then we find who spends from it.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 4,
+    "JUDGMENT": 0
+   },
+   "flags": [
+    "Every line carries authored 'Panel N' subtext, so the mapping is fixed by the source. Clean mode replaces the '(Panel N)' subtext with a 'Panel N —' prefix, so no information is lost.",
+    "P1 receives no dialogue."
+   ]
+  },
+  {
+   "id": "RF_I09_P09",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i09.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Jex and Naomi return to the central hall: the food moves steadily out of the reserves, but the same lane is clogged with people and crates while the fire spreads along an adjacent vendor row.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "The caregiver and an adult stallholder pull a hose toward a sealed west freight passage, stopped by the broker's bonded door.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Jex takes his key-seal from inside his jacket and presses it into the caregiver's hand. The locked freight passage opens onto an older clear service route.",
+     "dialogueIndices": [
+      2
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Workers split the movement: wounded toward the west passage, food away from the fire, hose crews into the burning row. Jex cannot reclaim the key without shutting the passage.",
+     "dialogueIndices": [
+      3
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Caregiver",
+     "text": "We can't get the hose through the food line.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Naomi",
+     "text": "That west door is yours.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Jex",
+     "text": "It won't be locked tonight. Take the seal.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Caregiver",
+     "text": "The wounded first. Hoses behind me.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 4,
+    "JUDGMENT": 0
+   },
+   "flags": [
+    "Every line carries authored 'Panel N' subtext, so the mapping is fixed by the source. Clean mode replaces the '(Panel N)' subtext with a 'Panel N —' prefix, so no information is lost.",
+    "P1 receives no dialogue."
+   ]
+  },
+  {
+   "id": "RF_I09_P10",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i09.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Halev uses a portable civic link in the smoky market to reach Sera in Auric. He can see a resident sleeping beside her belongings on the floor of the already crowded east concourse.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Sera walks among existing residents as treatment stretchers are carried in. A tired adult resident moves to protect an elderly companion's bed.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Halev sees that they cannot simply clear the hall. Sera adjusts the placement herself and orders treatment cots along the open central aisle rather than removing anyone.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "The first wounded person arrives beside, not in place of, the people already sheltering there.",
+     "dialogueIndices": [
+      4
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Halev",
+     "text": "We've got burn victims coming. The east concourse is already full.",
+     "panel": 1,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Resident",
+     "text": "He can't make it up another flight of stairs.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Sera",
+     "text": "He stays. Put the treatment beds alongside us.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Halev",
+     "text": "We'll be eating into tomorrow's stores.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 4,
+     "speaker": "Sera",
+     "text": "I'll explain breakfast to them. Bring the wounded.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 5,
+    "JUDGMENT": 0
+   },
+   "flags": [
+    "Every line carries authored 'Panel N' subtext, so the mapping is fixed by the source. Clean mode replaces the '(Panel N)' subtext with a 'Panel N —' prefix, so no information is lost."
+   ]
+  },
+  {
+   "id": "RF_I09_P11",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i09.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "A vendor-row canopy collapses toward the west freight passage. Naomi pulls an adult vendor out from under falling framework as the caregiver keeps civilians moving through Jex's unsealed door.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "The fire hose cannot reach the burning framework without cutting through a bonded storeroom full of Jex's remaining goods.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Jex, braced against a support and visibly unable to carry a hose, sees the stock that would repay the prepaid buyers. He breaks the store seal and gives the workers access.",
+     "dialogueIndices": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Workers drag hoses through the opened room as fire and suppression water destroy the packed stock. The west rescue lane stays open, but the commercial loss is unmistakable.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Naomi",
+     "text": "The hose can't reach the fire from this side.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Caregiver",
+     "text": "The storeroom would give us a straight run.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Jex",
+     "text": "Cut through it.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Naomi",
+     "text": "That's what's left of your bonded stock.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 4,
+     "speaker": "Jex",
+     "text": "There are people on the other side.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 5,
+    "JUDGMENT": 0
+   },
+   "flags": [
+    "Every line carries authored 'Panel N' subtext, so the mapping is fixed by the source. Clean mode replaces the '(Panel N)' subtext with a 'Panel N —' prefix, so no information is lost.",
+    "P1, P4 receive no dialogue."
+   ]
+  },
+  {
+   "id": "RF_I09_P12",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i09.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "On Thunderbreak's tactical display, the east crossing remains sealed while a ground-level camera now shows civilians and hose crews using Jex's reopened west freight passage.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "An officer keeps an armed frigate ready above the east lane. The crossing is narrow and crowded; any aggressive pass would bring weapons and ship wash over active evacuations.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Venn sends the medical shuttle around to a smaller west landing. Medics unload what they can carry and meet local workers coming through the opened freight route.",
+     "dialogueIndices": [
+      2
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Venn watches the first injured civilian reach a stretcher. The frigate has not moved.",
+     "dialogueIndices": [
+      3
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Officer",
+     "text": "The frigate can clear that crossing in one pass.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Venn",
+     "text": "There's a crowd beneath it. Land the medics west.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Medic",
+     "text": "We can carry the kits through Marrin's passage.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Venn",
+     "text": "Take the time you need. Leave the frigate out of it.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 4,
+    "JUDGMENT": 0
+   },
+   "flags": [
+    "Every line carries authored 'Panel N' subtext, so the mapping is fixed by the source. Clean mode replaces the '(Panel N)' subtext with a 'Panel N —' prefix, so no information is lost.",
+    "P1 receives no dialogue."
+   ]
+  },
+  {
+   "id": "RF_I09_P13",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i09.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "At a scorched but standing counter, Naomi sets down the assassin's recovered payment chit. The caregiver places beside it the small voucher dropped by the flare-thrower.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Jex checks the two physical seals while Naomi compares them against actual route logs: some late shipments were never diverted, but two paid consignments were turned away.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Jex overlays the corresponding purchase entries and the two chits. The financial relationships converge on one shell account tree, without naming the ultimate controller.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "They look through the ruined hall at people queuing for the remainder of the released food. Evidence of manipulation does not make the missing food reappear.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Caregiver",
+     "text": "The man who threw the flare dropped this.",
+     "panel": 1,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Naomi",
+     "text": "Three cargos were delayed. Two were paid to turn back.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Jex",
+     "text": "The knife, the flare and those purchases went through the same account tree.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Naomi",
+     "text": "We can prove the payments. Not who gave the orders.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 4,
+    "JUDGMENT": 0
+   },
+   "flags": [
+    "Every line carries authored 'Panel N' subtext, so the mapping is fixed by the source. Clean mode replaces the '(Panel N)' subtext with a 'Panel N —' prefix, so no information is lost.",
+    "P4 receives no dialogue."
+   ]
+  },
+  {
+   "id": "RF_I09_P14",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i09.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Naomi prepares copies of the proof packet for independent market receivers and Auric, with physical chits and Jex's authenticated trade entries beside her.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Jex leaves his own reserve contracts in the packet despite the caregiver knowing what people will conclude.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Naomi asks about Tali's private refuge routes. Jex physically separates her protected slate from the evidence and does not reveal addresses or passage coordinates.",
+     "dialogueIndices": [
+      1,
+      2,
+      3,
+      5,
+      7
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "The caregiver carries a witness duplicate toward the west freight passage as Naomi sends identical packets to Auric and independent market recipients.",
+     "dialogueIndices": [
+      0,
+      4,
+      6
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Naomi",
+     "text": "These records expose your contracts too.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Jex",
+     "text": "Leave them in.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Caregiver",
+     "text": "People will see who got food first.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Jex",
+     "text": "They should. I kept those shutters closed.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 4,
+     "speaker": "Naomi",
+     "text": "And Tali's refuge routes?",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 5,
+     "speaker": "Jex",
+     "text": "Separate slate. She trusted me to keep people hidden, not use their addresses to save my business.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 6,
+     "speaker": "Naomi",
+     "text": "I'll send identical copies to Auric and the market.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 7,
+     "speaker": "Caregiver",
+     "text": "I'll carry one through the west passage.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 8,
+    "JUDGMENT": 0
+   },
+   "flags": [
+    "Authored subtext is out of reading order (Panel 4, 3, 3, 3, 4, 3, 4, 3) and conflicts with the actions: P3 says 'Naomi asks about Tali's private refuge routes', but that question (L4) is authored Panel 4 while Jex's answer (L5) is Panel 3; P2 ('Jex leaves his own reserve contracts in the packet') gets none of the contract lines (L1-L3, authored Panel 3); the caregiver carrying the duplicate is P4 but her line (L7) is Panel 3. The subtext looks scrambled. Clean mode must follow it; the publisher may want the subtext corrected first.",
+    "Every line carries authored 'Panel N' subtext, so the mapping is fixed by the source. Clean mode replaces the '(Panel N)' subtext with a 'Panel N —' prefix, so no information is lost.",
+    "P1, P2 receive no dialogue."
+   ]
+  },
+  {
+   "id": "RF_I09_P15",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i09.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Dawn-gray light reaches the damaged reserve hall. Market workers pass the last food crates to families; burned pallets and opened stock shelves show the price of surviving the fire.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "An adult prepaid buyer confronts Jex with an empty cargo trolley. The buyer's livelihood and customers depended on the very stock Jex gave away.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Jex tries to stand straight but the side wound catches him. Naomi does not answer for him. He faces the buyer while the caregiver takes the last crate past them.",
+     "dialogueIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "The buyer turns back toward an unfinished ration queue. Jex stays among people he can no longer keep separate from his accounts.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Buyer",
+     "text": "You opened stores I'd already paid for. My crews still need to eat.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Jex",
+     "text": "I'll return the deposit.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Buyer",
+     "text": "A deposit isn't food. Do you expect me to explain that to them?",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Jex",
+     "text": "No. I'll tell them myself.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 4,
+     "speaker": "Buyer",
+     "text": "They're waiting at my dock with an empty trolley. Tell them what you knew when you opened those doors.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 5,
+     "speaker": "Jex",
+     "text": "I'll come to your dock. I knew what it would cost them.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 6,
+    "JUDGMENT": 0
+   },
+   "flags": [
+    "All 6 lines are authored Panel 3; P2's confrontation ('An adult prepaid buyer confronts Jex') receives none.",
+    "Every line carries authored 'Panel N' subtext, so the mapping is fixed by the source. Clean mode replaces the '(Panel N)' subtext with a 'Panel N —' prefix, so no information is lost."
+   ]
+  },
+  {
+   "id": "RF_I09_P16",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i09.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "At the distinct Fear position, the emissary reports copies of the broker ledger already circulating through independent market receivers and Auric.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "The Fear Mask studies the exposed financial chain without reaching for the route chalk visible on a distant wall.",
+     "dialogueIndices": [
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Fear gives an order to seize the original seal plates and paper voucher sources; an enforcement party moves toward the damaged market's broker vault rather than attempting to erase every copy.",
+     "dialogueIndices": [
+      3
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Emissary",
+     "text": "The copies reached Auric and the market receivers.",
+     "panel": 1,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Fear Mask",
+     "text": "Take the original seal plates.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Emissary",
+     "text": "The copies will still exist.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Fear Mask",
+     "text": "Then they can argue over which records are authentic.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 4,
+    "JUDGMENT": 0
+   },
+   "flags": [
+    "Every line carries authored 'Panel N' subtext, so the mapping is fixed by the source. Clean mode replaces the '(Panel N)' subtext with a 'Panel N —' prefix, so no information is lost."
+   ]
+  },
+  {
+   "id": "RF_I09_P17",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i09.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "setPromptPanelModeNote": "Set scene-level promptPanelMode: \"clean\".",
+   "panelPlanSourceShape": "string",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "The west freight passage remains smoke-stained and wet. An adult burned stallholder hesitates at an unfamiliar open bonded door, while the caregiver holds Jex's worn key-seal in her hand.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "The caregiver supports the stallholder through the unsealed passage, following an ordinary hand-drawn chalk arrow toward the west landing. No mystical symbols or celebratory inscriptions appear.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "At the exit, Fleet medics accept the wounded person from Shard civilians. Food carriers pass in the other direction, but only a few crates remain.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Jex, bandaged and supported by Naomi, watches the caregiver pass his seal to another responsible adult worker so the route can remain open after he leaves. Smoke still rises beyond them.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Caregiver",
+     "text": "The clinic's through here. Put your weight on me.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Medic",
+     "text": "I've got you from here.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 2,
+    "JUDGMENT": 0
+   },
+   "flags": [
+    "Every line carries authored 'Panel N' subtext, so the mapping is fixed by the source. Clean mode replaces the '(Panel N)' subtext with a 'Panel N —' prefix, so no information is lost.",
+    "P1, P4 receive no dialogue."
+   ]
+  }
+ ],
+ "counts": {
+  "CLEAR": 77,
+  "JUDGMENT": 0
+ },
+ "verification": "Verification (2026-11-30): I applied every proposed panelPlan to a scratch copy of origin/main fd0effeb outside the repository, re-encoding the gzip+base64 page files. I set promptPanelMode \"clean\" on every unit in the five proposals (116 units), including units recommended NOT to switch, so that every mapping was tested. I then ran tools/assemble_recipes.cjs, the real index.html assembler. With source data otherwise unchanged, 100 units assembled and the 16 subtext-blocked units (RF_I10_P04, P05, P06, P08, P10, P11, P13, P16, P18, P20; RF_I11_P02, P03; RF_I12_P04, P08, P11, P12) failed with \"Dialogue panel mapping conflicts with authored subtext\", as expected. With the 'Panel N' subtext removed from those 16 pages, in the scratch copy only, all 116 units assembled without error. Every dialogue line and every panel action appears verbatim in the assembled text, each line with its 'Panel N —' prefix. Compared with the current original-mode output, the only lines removed are the reformatted panel and dialogue lines and the '(Panel N)' subtext lines, which the prefix replaces. The one exception is RF_I11_COVER, which loses its four DISPLAY placement-subtext lines; it is recommended NOT to switch."
+}
