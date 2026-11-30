@@ -1,0 +1,2409 @@
+{
+ "assignment": "OPS-0059",
+ "series": "rex-fleet",
+ "issue": "rex-fleet::rex-fleet-i04",
+ "status": "PROPOSAL — publisher approval required (Option B); not compiled",
+ "base": "origin/main c2fe51ee",
+ "source": "data/shows/rex-fleet-s1/encoded/pages_i04.json.gzb64",
+ "howToApply": "For each unit: replace dialogueInline and panelPlan with the values here, set promptPanelMode to 'clean', and apply otherFields (dotted paths; pageLayout.panels[N] is the 1-based panel number). Dialogue items carry no subtext; panel ownership is in panelPlan[].dialogueIndices. All other fields are unchanged.",
+ "unitsUnchanged": [
+  "RF_I04_COVER",
+  "RF_I04_EDITOR_OPEN",
+  "RF_I04_CAST",
+  "RF_I04_EDITOR_ENDMATTER",
+  "RF_I04_EDITOR_CLOSE"
+ ],
+ "dialogueChanged": [
+  "RF_I04_P01",
+  "RF_I04_P04",
+  "RF_I04_P05",
+  "RF_I04_P06",
+  "RF_I04_P07",
+  "RF_I04_P08",
+  "RF_I04_P09",
+  "RF_I04_P11",
+  "RF_I04_P12",
+  "RF_I04_P13",
+  "RF_I04_P14",
+  "RF_I04_P15",
+  "RF_I04_P16",
+  "RF_I04_P19",
+  "RF_I04_P20",
+  "RF_I04_P23",
+  "RF_I04_P24",
+  "RF_I04_P25"
+ ],
+ "dialogueUnchanged": [
+  "RF_I04_P02",
+  "RF_I04_P03",
+  "RF_I04_P10",
+  "RF_I04_P17",
+  "RF_I04_P18",
+  "RF_I04_P21",
+  "RF_I04_P22",
+  "RF_I04_P26",
+  "RF_I04_P27",
+  "RF_I04_P28",
+  "RF_I04_P29",
+  "RF_I04_P30",
+  "RF_I04_P31"
+ ],
+ "units": [
+  {
+   "unit": "RF_I04_P01",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i04.json.gzb64 (gzip-base64 list; record id RF_I04_P01)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "MECHANIC",
+     "speaker": "Mechanic",
+     "text": "You still have my kettle."
+    },
+    {
+     "handle": "NEIGHBOR",
+     "speaker": "Neighbor",
+     "text": "I gave that back in spring."
+    },
+    {
+     "handle": "MECHANIC",
+     "speaker": "Mechanic",
+     "text": "You gave back a saucepan. A kettle has a spout."
+    },
+    {
+     "handle": "NEIGHBOR",
+     "speaker": "Neighbor",
+     "text": "You never said the spout was part of the loan."
+    },
+    {
+     "handle": "@starsplit.luminara.mother",
+     "speaker": "Mother",
+     "text": "They've been having this fight since before she was born."
+    },
+    {
+     "handle": "CHILD",
+     "speaker": "Child",
+     "text": "Do they know we're coming?"
+    },
+    {
+     "handle": "@starsplit.luminara.mother",
+     "speaker": "Mother",
+     "text": "They know. Stay by me."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Pre-dawn in the inhabited Tal Corvus warrens. The mother fastens a stubborn heater strap on her daughter, who stands on a battered crate. Beside them the Mechanic jabs a finger at the Neighbor; behind, a queue of families holding only what they can carry.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "The Mechanic and the Neighbor nose to nose; the Neighbor holds up a dented saucepan as evidence. The mother laughs despite herself, eyes still on the departure doors.",
+     "dialogueIndices": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Large. The child chalks Gravefire's silhouette on the crate, then looks past the adults toward the dock where Gravefire waits at the berth. The mother crouches beside her.",
+     "dialogueIndices": [
+      5,
+      6
+     ]
+    }
+   ],
+   "note": "One line changed. The mother's saucepan line explained the joke; FP's \"since before she was born\" tells us this is a neighbourhood with history and sets up the kettle's return on P26. \"Keep your place by me\" tightened to \"Stay by me.\""
+  },
+  {
+   "unit": "RF_I04_P02",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i04.json.gzb64 (gzip-base64 list; record id RF_I04_P02)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "NEIGHBOR",
+     "speaker": "Neighbor",
+     "text": "That's supposed to be a Fleet cruiser? You've made it prettier than the real thing."
+    },
+    {
+     "handle": "CHILD",
+     "speaker": "Child",
+     "text": "It's supposed to have room for everybody."
+    },
+    {
+     "handle": "MECHANIC",
+     "speaker": "Mechanic",
+     "text": "There was a bakery up on Furnace Walk. Always warm. Couldn't bake bread to save their lives."
+    },
+    {
+     "handle": "NEIGHBOR",
+     "speaker": "Neighbor",
+     "text": "Their rolls were excellent."
+    },
+    {
+     "handle": "MECHANIC",
+     "speaker": "Mechanic",
+     "text": "They used the rolls to prop the doors open."
+    },
+    {
+     "handle": "@starsplit.luminara.mother",
+     "speaker": "Mother",
+     "text": "I liked the jam."
+    },
+    {
+     "handle": "MECHANIC",
+     "speaker": "Mechanic",
+     "text": "Nobody's arguing with the jam."
+    },
+    {
+     "handle": "CHILD",
+     "speaker": "Child",
+     "text": "Can we come back for my drawing?"
+    },
+    {
+     "handle": "@starsplit.luminara.mother",
+     "speaker": "Mother",
+     "text": "I hope so."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "In the cramped waiting shelter the child chalks ship silhouettes on the unlettered crate. The Neighbor kneels to inspect the drawing while the mother repacks a bag.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "The Mechanic, a retired dock hand, spreads his hands as if describing a building; the Neighbor objects with a vigorous shake of the head.",
+     "dialogueIndices": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "The queue creeps forward. The mother lifts the heavy bag, then sets it down so her daughter can finish the last line of her drawing. The Mechanic and Neighbor stand together, the argument over. The crate stays behind as they move.",
+     "dialogueIndices": [
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   ],
+   "note": "Unchanged dialogue; it already works (the cruiser \"prettier than the real thing\" and the jam). The panel actions now say who is in each frame."
+  },
+  {
+   "unit": "RF_I04_P03",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i04.json.gzb64 (gzip-base64 list; record id RF_I04_P03)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "NEIGHBOR",
+     "speaker": "Neighbor",
+     "text": "Well. They didn't send a small one."
+    },
+    {
+     "handle": "MECHANIC",
+     "speaker": "Mechanic",
+     "text": "That's what worries me."
+    },
+    {
+     "handle": "CHILD",
+     "speaker": "Child",
+     "text": "Is it ours?"
+    },
+    {
+     "handle": "@starsplit.luminara.mother",
+     "speaker": "Mother",
+     "text": "Not exactly."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Splash. The established, repaired heavy cruiser Thunderbreak comes out of reciprocal transit over Tal Corvus, its escorts peeling off to their stations. No portal effects.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Inset: at a shelter window the mother, the child, the Mechanic and the Neighbor watch the ships darken a slice of the sky. The Mechanic and the Neighbor have stopped arguing.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Inset: the child grips her mother's sleeve. Through the window Gravefire waits at the dock under the Fleet formation; the third-window beacons are still dark.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    }
+   ],
+   "note": "Unchanged dialogue; four balloons by design. \"Not exactly\" carries the issue's question with no help. Actions made drawable, so \"humor stops\" became the two men no longer arguing."
+  },
+  {
+   "unit": "RF_I04_P04",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i04.json.gzb64 (gzip-base64 list; record id RF_I04_P04)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.deka",
+     "speaker": "Deka",
+     "text": "That vibration again?"
+    },
+    {
+     "handle": "HELM",
+     "speaker": "Helm",
+     "text": "Only when she's cold, ma'am."
+    },
+    {
+     "handle": "@starsplit.deka",
+     "speaker": "Deka",
+     "text": "Someone told me we repaired it."
+    },
+    {
+     "handle": "HELM",
+     "speaker": "Helm",
+     "text": "We repaired the rattle. She found a new one."
+    },
+    {
+     "handle": "@starsplit.tactical",
+     "speaker": "Tactical",
+     "text": "Third-window screen orders, ma'am. Weapons release stays with Admiralty."
+    },
+    {
+     "handle": "@starsplit.deka",
+     "speaker": "Deka",
+     "text": "And the Commodore?"
+    },
+    {
+     "handle": "@starsplit.tactical",
+     "speaker": "Tactical",
+     "text": "The finding stands. The ship stays yours."
+    },
+    {
+     "handle": "@starsplit.deka",
+     "speaker": "Deka",
+     "text": "Helm, give the civilians our armored side. Easy turn. No surprises."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Thunderbreak's repaired command bridge. Acting Commander Deka, one hand on the worn arm of the command chair, frowns at a hum under the deck plates. Helm works the station.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Deka and Helm, dry and easy, both still working their stations.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Small. Tactical turns from the console to Deka. On a plain plotting surface beside her sit the separate Verge and Shard ships at the departure mouth and the far exit.",
+     "dialogueIndices": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Large. Deka settles into the chair and gives the order; outside, Thunderbreak's armored flank swings toward the civilian crossing, its gun batteries dark.",
+     "dialogueIndices": [
+      7
+     ]
+    }
+   ],
+   "note": "Tactical's three-fact briefing became a question and answer. Deka asking \"And the Commodore?\" shows her loyalty without a speech, and \"The ship stays yours\" hands her the command. Cut \"Send her the ship's status\", which implied a channel to Venn and could read as Venn advising (CAN B4.4)."
+  },
+  {
+   "unit": "RF_I04_P05",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i04.json.gzb64 (gzip-base64 list; record id RF_I04_P05)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.cael.dominion",
+     "speaker": "Dominion",
+     "text": "I need that screen intact when the civilians start moving."
+    },
+    {
+     "handle": "@starsplit.deka",
+     "speaker": "Deka",
+     "text": "So do I, Admiral."
+    },
+    {
+     "handle": "@starsplit.cael.dominion",
+     "speaker": "Dominion",
+     "text": "Then we understand each other."
+    },
+    {
+     "handle": "@starsplit.deka",
+     "speaker": "Deka",
+     "text": "On the route, yes. Disabled ships don't read orders, sir. They drift across them."
+    },
+    {
+     "handle": "@starsplit.cael.dominion",
+     "speaker": "Dominion",
+     "text": "One rescue could expose every ship still behind it."
+    },
+    {
+     "handle": "@starsplit.deka",
+     "speaker": "Deka",
+     "text": "And leaving it would be a decision too."
+    },
+    {
+     "handle": "@starsplit.cael.dominion",
+     "speaker": "Dominion",
+     "text": "Your predecessor treated limits as invitations, Lieutenant. Make sure you can defend whatever you decide."
+    },
+    {
+     "handle": "@starsplit.deka",
+     "speaker": "Deka",
+     "text": "Yes, sir."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "In the working Relic Court, Dominion watches the live crossing route. Deka appears on a secured Fleet feed from Thunderbreak's bridge.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Dominion, formal and unhurried; Deka, upright on the feed.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Deka puts an unlettered trajectory plot on the feed: a powerless civilian tug drifting beyond the defensive line. Dominion studies it; neither has an easy answer.",
+     "dialogueIndices": [
+      4,
+      5
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Dominion leaves the restriction where it is. The feed closes. Deka takes one measured breath and turns to the bridge crew waiting on her.",
+     "dialogueIndices": [
+      6,
+      7
+     ]
+    }
+   ],
+   "note": "Deka's \"less certain about a ship that can't stay on it\" became FP's concrete \"Disabled ships don't read orders. They drift across them.\" Dominion's closing now carries the Venn shadow (\"Your predecessor treated limits as invitations\"), and Deka's \"Yes, sir\" takes it without answering back. That is the page's subtext."
+  },
+  {
+   "unit": "RF_I04_P06",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i04.json.gzb64 (gzip-base64 list; record id RF_I04_P06)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.oren.pike",
+     "speaker": "Pike",
+     "text": "That's my helmet."
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "You lent it to me."
+    },
+    {
+     "handle": "@starsplit.oren.pike",
+     "speaker": "Pike",
+     "text": "Seven years ago."
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "Good equipment lasts."
+    },
+    {
+     "handle": "@starsplit.abby.saville",
+     "speaker": "Abby",
+     "text": "Civilian ships go through here. Nobody fires across their path."
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "Tell your own crew."
+    },
+    {
+     "handle": "@starsplit.abby.saville",
+     "speaker": "Abby",
+     "text": "I'm telling you what happens to families if you don't."
+    },
+    {
+     "handle": "@starsplit.oren.pike",
+     "speaker": "Pike",
+     "text": "My cameras will have the whole crossing."
+    },
+    {
+     "handle": "@starsplit.abby.saville",
+     "speaker": "Abby",
+     "text": "Try looking at it without them."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "On a wind-shorn Tal Corvus gantry above working civilian skiffs, Abby sets down a simple route sketch. Billie arrives with a battered flight helmet under her arm; Pike points at it.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Pike holds out his hand. Billie tucks the helmet tighter. Abby keeps her eyes on the sketch and does not referee.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Small. Abby turns the sketch toward Gravefire's position at the departure mouth. Billie's grin goes flat.",
+     "dialogueIndices": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Large. Pike angles his camera drones toward Broken Oath. Abby holds his eye until he glances down at the skiffs below. The captains walk off in different directions, nothing agreed.",
+     "dialogueIndices": [
+      7,
+      8
+     ]
+    }
+   ],
+   "note": "Ten balloons cut to nine. Cut Abby's \"Is that an apology?\", which broke her refusal to referee; her silence does that work now. Billie's \"You can tell your own crew what to do\" became the laconic \"Tell your own crew.\" (her released register)."
+  },
+  {
+   "unit": "RF_I04_P07",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i04.json.gzb64 (gzip-base64 list; record id RF_I04_P07)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "You've made it worse."
+    },
+    {
+     "handle": "@starsplit.abby.saville",
+     "speaker": "Abby",
+     "text": "It's holding. You taught me this stitch."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "Half of it. You got impatient."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "Hang on. That's Billie's approach. Opposite mine."
+    },
+    {
+     "handle": "@starsplit.abby.saville",
+     "speaker": "Abby",
+     "text": "I couldn't move her. I need you there."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "You could've started with that."
+    },
+    {
+     "handle": "@starsplit.abby.saville",
+     "speaker": "Abby",
+     "text": "I trust you."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "That's worse. Now I have to be careful."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "I'll bring those people out. Billie can be angry at me afterward."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "At the dockside maintenance rail, Tess inspects a stubborn seam in her repaired Shard flight coat while Abby, needle in hand, finishes an awkward stitch. The last ordinary minutes before departure.",
+     "dialogueIndices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Tess plucks the route slate from Abby's hand. Her finger rests on Gravefire's mark at the departure mouth, directly opposite Billie's projected approach.",
+     "dialogueIndices": [
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Small. Tess looks at Abby, not at the slate.",
+     "dialogueIndices": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Large. Tess pockets the slate and fixes the seam herself, then squeezes Abby's shoulder as she passes and walks toward Gravefire, calling her crew. Abby watches her go.",
+     "dialogueIndices": [
+      8
+     ]
+    }
+   ],
+   "otherFields": {
+    "summary": "Abby and her best friend Tess tease each other with years of practice, before Tess realizes she has been placed opposite Billie and refuses to make the evacuation a private feud.",
+    "pageLayout.visualPriority": "Story-first visual priority: Abby and her best friend Tess tease each other with years of practice, before Tess realizes she has been placed opposite Billie and refuses to make the evacuation a private feud.",
+    "directionInline": [
+     "The simple route board locates Gravefire at the mouth and Naomi at the receiving end; the dangerous overlap is Ashfang's predicted approach. Abby has no secret control over Billie. Tess accepts the assignment because she can protect civilians, not because a renewed confrontation with Billie is a mission in itself. Keep the strain between these two best friends since Issue 3 in Tess's body language."
+    ]
+   },
+   "note": "Protected fact: they are best friends, so the summary, visual priority, panel action (\"The sisters argue\") and direction (\"family damage\") are corrected. Eleven balloons cut to nine. FP's \"I trust you. / That's worse. Now I have to be careful.\" replaces the explanatory \"Would it have changed your answer?\" exchange. The hurt and the shoulder squeeze sit in one silent gesture."
+  },
+  {
+   "unit": "RF_I04_P08",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i04.json.gzb64 (gzip-base64 list; record id RF_I04_P08)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "DOCKHAND",
+     "speaker": "Dockhand",
+     "text": "These units take longer every season."
+    },
+    {
+     "handle": "@starsplit.halev",
+     "speaker": "Halev",
+     "text": "So do I. They still expect me to start before dawn."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Chris, I've got people boarding in coats they'll sleep in. Tell me the heaters work."
+    },
+    {
+     "handle": "@starsplit.halev",
+     "speaker": "Halev",
+     "text": "They do. The freight hall is the problem."
+    },
+    {
+     "handle": "@starsplit.halev",
+     "speaker": "Halev",
+     "text": "The next grain ship needs that floor. If we fill it with beds, we can't unload."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Then when it arrives we can have this argument with warm people."
+    },
+    {
+     "handle": "@starsplit.halev",
+     "speaker": "Halev",
+     "text": "Open the hall. Tell the freight crew I'm coming down to help move the pallets."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Halev walks through Auric's freight hall past stacked grain pallets. A dockhand thumps a heater bank that won't start.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Naomi on a comm screen from a freezing Tal Corvus boarding area, a real family in coats behind her.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Halev looks at the pallets filling the floor; his staff wait on his word.",
+     "dialogueIndices": [
+      4,
+      5
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Halev waves the heaters through. Workers roll beds onto the freight floor while others stand beside the displaced grain pallets.",
+     "dialogueIndices": [
+      6
+     ]
+    }
+   ],
+   "note": "Cut one line. Naomi's \"A floor is a floor until somebody has to sleep on it\" was a second wit in a scene that already lands \"argument with warm people\" (one wit per scene). Otherwise unchanged; Halev taking the cost on himself already works."
+  },
+  {
+   "unit": "RF_I04_P09",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i04.json.gzb64 (gzip-base64 list; record id RF_I04_P09)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "BROKER",
+     "speaker": "Broker",
+     "text": "That's my chair."
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "It's a loan. You'll get it back when you stop charging people to sit down."
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "Three ships, three intercepts. Somebody wants your escorts in three places tonight."
+    },
+    {
+     "handle": "@starsplit.halev",
+     "speaker": "Halev",
+     "text": "How sure are you?"
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "Sure enough to send it before I've written the invoice."
+    },
+    {
+     "handle": "@starsplit.jex.marrin",
+     "speaker": "Jex",
+     "text": "Get it to Naomi. And if Tali's name turns up on any arrival list — any list — I hear first."
+    },
+    {
+     "handle": "@starsplit.halev",
+     "speaker": "Halev",
+     "text": "I'll call you myself."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Bandaged, Jex hooks a busy broker's chair with his foot and drags it to his cramped route desk. A personal channel on his desk sits unanswered.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Split comm: Halev at his Auric desk. Jex flicks the trace across, three lines converging.",
+     "dialogueIndices": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Small. Halev looks from the trace to Jex. Jex doesn't meet his eyes.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 4,
+     "action": "Large. Jex's glance goes to the unanswered channel.",
+     "dialogueIndices": [
+      5,
+      6
+     ]
+    }
+   ],
+   "otherFields": {
+    "pageLayout.panels[3].scale": "small",
+    "pageLayout.panels[4].scale": "large"
+   },
+   "note": "Replaced with the approved calibration sample, verbatim. The page layout's panel 3 and 4 scales now match the sample (small, large); that is the only layout change in the issue. The Broker speaks off-panel."
+  },
+  {
+   "unit": "RF_I04_P10",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i04.json.gzb64 (gzip-base64 list; record id RF_I04_P10)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "CO-PILOT",
+     "speaker": "Co-pilot",
+     "text": "It's coffee. It comes from a bean."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "So does castor oil. Wouldn't put it in my breakfast."
+    },
+    {
+     "handle": "CO-PILOT",
+     "speaker": "Co-pilot",
+     "text": "Jex's trace. Three ships, all converging."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Tess is covering the launch. They're counting on us being late at the other end."
+    },
+    {
+     "handle": "CO-PILOT",
+     "speaker": "Co-pilot",
+     "text": "We're not late."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Not yet. Bring us around. And throw that drink out before it eats the cup."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Sunlash's cramped, worn cockpit. The co-pilot drinks something terrible from a reusable cup; Naomi, prepping to undock, eyes it.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Small. Jex's three-track trace lands on the cockpit display. Naomi runs a gloved finger to the far, receiving end of the civilian route.",
+     "dialogueIndices": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Large. Sunlash pulls out ahead of the first civilian skiff toward the receiving end. The co-pilot flies without another word; the cup sits on the console.",
+     "dialogueIndices": [
+      5
+     ]
+    }
+   ],
+   "note": "Unchanged dialogue; it already works. \"So does castor oil\" is Naomi in the publisher's register, and the coffee runs to P15. The panel 2 action had a negative instruction (\"no mystical knowledge\"), now replaced with a drawable gesture."
+  },
+  {
+   "unit": "RF_I04_P11",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i04.json.gzb64 (gzip-base64 list; record id RF_I04_P11)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "Customs office on a one-berth rock. Five guards, and a chief who once arrested his own wife for using the wrong door."
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "Woman walks in carrying a chair. Sits down. Asks why his inspection's six hours late."
+    },
+    {
+     "handle": "CREWMATE",
+     "speaker": "Crewmate",
+     "text": "Whose inspection?"
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "That's what he asked. She looked offended."
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "By noon his clerks were redoing a year of books and apologizing for their handwriting."
+    },
+    {
+     "handle": "CREWMATE",
+     "speaker": "Crewmate",
+     "text": "What did she steal?"
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "Nothing. They unloaded her boots while she criticized their filing."
+    },
+    {
+     "handle": "CREWMATE",
+     "speaker": "Crewmate",
+     "text": "And who was she?"
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "Someone who didn't fancy paying docking fees. I bought her dinner."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Ashfang Marauder's practical galley next to command. The crew share a rare decent meal; Billie straddles a bench, back to the bulkhead, and starts the story.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Flashback inset inside the anecdote: a small frontier customs room. A severe woman in a spotless coat carries her own chair in and sets it opposite the chief. No readable signs.",
+     "dialogueIndices": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Flashback: the clerks dig through ledgers, apologetic, while the woman points at their filing. Through the window, dockers unload crates of boots from her ship.",
+     "dialogueIndices": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Back in the galley the crew laugh; one unconvinced crewmate leans in. A duty light flashes. Billie finishes before she stands.",
+     "dialogueIndices": [
+      7,
+      8
+     ]
+    }
+   ],
+   "note": "Twelve balloons and 152 words cut to nine and about 90, per CAN. The best beats stay (the chair, \"She looked offended\", the handwriting, the dinner). The anecdote is now told in Billie's clipped register rather than as a raconteur's set piece."
+  },
+  {
+   "unit": "RF_I04_P12",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i04.json.gzb64 (gzip-base64 list; record id RF_I04_P12)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.oren.pike",
+     "speaker": "Pike",
+     "text": "There is a principle involved."
+    },
+    {
+     "handle": "COOK",
+     "speaker": "Cook",
+     "text": "You ate the first slice."
+    },
+    {
+     "handle": "@starsplit.oren.pike",
+     "speaker": "Pike",
+     "text": "I tested the cake. That's command responsibility."
+    },
+    {
+     "handle": "CREWMATE",
+     "speaker": "Crewmate",
+     "text": "Then the last one's ours."
+    },
+    {
+     "handle": "@starsplit.oren.pike",
+     "speaker": "Pike",
+     "text": "The last slice is ceremonial."
+    },
+    {
+     "handle": "COOK",
+     "speaker": "Cook",
+     "text": "What ceremony?"
+    },
+    {
+     "handle": "@starsplit.oren.pike",
+     "speaker": "Pike",
+     "text": "I'm still developing that part."
+    },
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "Captain, the civilians are boarding."
+    },
+    {
+     "handle": "@starsplit.oren.pike",
+     "speaker": "Pike",
+     "text": "Cameras to the docking side."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Broken Oath's working mess beside a modest camera-control station. Pike confronts the cook, who holds an empty serving tray; nearby crew watch, enjoying an argument they've heard before.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Pike lays a hand on his chest. A crewmate eyes the last slice under a cover on the counter.",
+     "dialogueIndices": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Small. Pike, finger raised mid-defence; the cook folds his arms.",
+     "dialogueIndices": [
+      5,
+      6
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Large. An officer leans in at the open hatch. Pike straightens his coat for a camera drone; behind his back the cook eats the last slice.",
+     "dialogueIndices": [
+      7,
+      8
+     ]
+    }
+   ],
+   "note": "Twelve balloons cut to nine. The crewmate's lecture became \"Then the last one's ours.\" The cook's closing explainer is gone, so the cook silently eating the slice behind Pike's back is the punchline. Pike's register lines (\"command responsibility\", \"still developing that part\") are kept."
+  },
+  {
+   "unit": "RF_I04_P13",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i04.json.gzb64 (gzip-base64 list; record id RF_I04_P13)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "CHILD",
+     "speaker": "Child",
+     "text": "Does the ship have a kitchen?"
+    },
+    {
+     "handle": "NEIGHBOR",
+     "speaker": "Neighbor",
+     "text": "Not one you'd want to see."
+    },
+    {
+     "handle": "MECHANIC",
+     "speaker": "Mechanic",
+     "text": "You'd know. You've got my kettle."
+    },
+    {
+     "handle": "NEIGHBOR",
+     "speaker": "Neighbor",
+     "text": "You're taking that grudge all the way to Auric?"
+    },
+    {
+     "handle": "PILOT",
+     "speaker": "Pilot",
+     "text": "Everybody seated, please. We're leaving."
+    },
+    {
+     "handle": "@starsplit.luminara.mother",
+     "speaker": "Mother",
+     "text": "There you go. We're moving."
+    },
+    {
+     "handle": "CHILD",
+     "speaker": "Child",
+     "text": "I can see the green lights."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Inside the civilian skiff, the mother fights the stubborn latch on an overhead locker. Her daughter sits beside the Mechanic holding a folded scrap with her ship drawing copied on it; the Neighbor across from them.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "The civilian pilot runs ordinary checks up front as the engines start to shake the cabin. The Mechanic and Neighbor bicker; the mother finally laughs.",
+     "dialogueIndices": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Small. Through the skiff window the green third-window markers light up across Tal Corvus for the first time; Gravefire draws the skiffs away from the berth. The child presses to the glass, the mother beside her.",
+     "dialogueIndices": [
+      5,
+      6
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Large, wide: the whole crossing in one image. Skiffs move from Tal Corvus toward Auric, Gravefire beside them, Sunlash ahead at the far exit, Thunderbreak outside the line. Hostile craft wait beyond the safe course.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "One line fixed. \"You're really going to carry that into space?\" had no clear referent; it is now \"You're taking that grudge all the way to Auric?\". The geography panel is silent so the art carries it."
+  },
+  {
+   "unit": "RF_I04_P14",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i04.json.gzb64 (gzip-base64 list; record id RF_I04_P14)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "Thunderbreak, Billie's crowding the families. I can bring the tugs out. I can't turn them twice."
+    },
+    {
+     "handle": "@starsplit.deka",
+     "speaker": "Deka",
+     "text": "Then we'll put Thunderbreak between them. It won't be a fast turn."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "I'd worry if that ship turned fast."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "And keep your guns off their noses. A frightened pilot doesn't check where they're pointing."
+    },
+    {
+     "handle": "@starsplit.deka",
+     "speaker": "Deka",
+     "text": "Batteries stay dark."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "Thank you, Lieutenant."
+    },
+    {
+     "handle": "@starsplit.deka",
+     "speaker": "Deka",
+     "text": "Get them home, Captain."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Gravefire's compact repaired bridge. Tess at the helm watches Ashfang's associated skiffs edge too close to the civilian departures.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Thunderbreak's bridge. Deka on an ordinary ship-to-ship channel while an officer marks where the cruiser can put its armor without blocking the route.",
+     "dialogueIndices": [
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Exterior: Thunderbreak's repaired armored flank slowly turns to shield the civilian craft; Gravefire keeps guiding them.",
+     "dialogueIndices": [
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Close on Tess, Thunderbreak's dark gun batteries filling her viewport. Inset: Deka, still watching the plot.",
+     "dialogueIndices": [
+      5,
+      6
+     ]
+    }
+   ],
+   "note": "Tess's warning about the guns, from FP, sets up the exact way Billie's shot goes wrong on P16 and P17, and the officer echoes it on P16. \"Our guns remain inactive\" became \"Batteries stay dark.\" Tess's thanks no longer explains itself (\"I can use that\")."
+  },
+  {
+   "unit": "RF_I04_P15",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i04.json.gzb64 (gzip-base64 list; record id RF_I04_P15)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "CO-PILOT",
+     "speaker": "Co-Pilot",
+     "text": "There's the ship Jex marked."
+    },
+    {
+     "handle": "WINGMAN",
+     "speaker": "Wingman",
+     "text": "They've got a lock on us. Permission to answer it?"
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Denied. You chase him, those skiffs meet the next one alone."
+    },
+    {
+     "handle": "WINGMAN",
+     "speaker": "Wingman",
+     "text": "So we just sit here and let them aim?"
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Yes. Where the families can see you."
+    },
+    {
+     "handle": "CO-PILOT",
+     "speaker": "Co-Pilot",
+     "text": "Coffee's gone cold."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "It was dead when you poured it."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Sunlash holds the receiving end of the moving civilian line. The co-pilot points at an armed craft coming in from the direction Jex marked.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Split: a Verge wingman in his cockpit, a lock warning flashing; Naomi in Sunlash's cockpit.",
+     "dialogueIndices": [
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Small. The wingman, jaw tight, swings back in beside the civilian skiffs.",
+     "dialogueIndices": [
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Large. The attacker hangs beyond the convoy, which keeps coming toward Sunlash with no shot fired. In the cockpit the co-pilot looks into the cold cup.",
+     "dialogueIndices": [
+      5,
+      6
+     ]
+    }
+   ],
+   "note": "Naomi now answers in orders: \"Denied.\" and \"Yes. Where the families can see you.\" That is blunt and proud, the publisher's register. The coffee joke stays as the release once the danger holds off."
+  },
+  {
+   "unit": "RF_I04_P16",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i04.json.gzb64 (gzip-base64 list; record id RF_I04_P16)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "The civilian tugs are tight enough together already."
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "Abby drew a line and forgot we're on the map."
+    },
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "Their pilots can't tell which way our guns are pointed."
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "One burst ahead of them. Clear space, no hulls."
+    },
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "Captain—"
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "I said no hulls. Fire."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Ashfang's functional bridge. Billie watches the civilian skiffs slide past her boundary on the plot; her weapons officer turns from his console.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Billie stares at the common-channel display: Gravefire leading the skiffs, Ashfang shown outside the line.",
+     "dialogueIndices": [
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Small. Billie leans over the weapons console. The officer's hand hovers.",
+     "dialogueIndices": [
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Large exterior: the burst crosses clear space ahead of the tugs and strikes no ship. A heavily loaded civilian pilot flinches at the flash.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "Billie's \"They think Abby drew a line and the rest of us disappeared\" explained her grievance; \"Abby drew a line and forgot we're on the map\" says it in her clipped voice. The officer's line now echoes Tess on P14 almost word for word. The panel 2 action (\"hears Tess's challenge\") was not drawable and is now the channel display."
+  },
+  {
+   "unit": "RF_I04_P17",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i04.json.gzb64 (gzip-base64 list; record id RF_I04_P17)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "PILOT",
+     "speaker": "Pilot",
+     "text": "That was across our bow!"
+    },
+    {
+     "handle": "PASSENGER",
+     "speaker": "Passenger",
+     "text": "We're turning—"
+    },
+    {
+     "handle": "PILOT",
+     "speaker": "Pilot",
+     "text": "I've lost thrust. I can't stop it."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "Both tugs are out. Gravefire can't leave the others."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "Someone get to them."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Inside the first tug: the pilot sees the flash in the forward glass and jerks the controls; a worn thruster dies, freight shifts and alarm lights strobe. A passenger grabs a handhold.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Small. The pilot hauls at dead controls.",
+     "dialogueIndices": [
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Large exterior: one tug drifts toward sharp industrial debris; a second tug veers the other way, out past the Fleet defensive line. Neither was hit by the burst.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 4,
+     "action": "Gravefire's bridge. Tess at the helm, the remaining skiffs still on course in her viewport, the two separated tugs drifting away on her plot.",
+     "dialogueIndices": [
+      3,
+      4
+     ]
+    }
+   ],
+   "note": "Unchanged dialogue; five balloons by design, plain under mortal danger. The second tug's veer moved into the large panel so the geography reads in one image."
+  },
+  {
+   "unit": "RF_I04_P18",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i04.json.gzb64 (gzip-base64 list; record id RF_I04_P18)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "Captain. The tug behind us lost its engines."
+    },
+    {
+     "handle": "@starsplit.oren.pike",
+     "speaker": "Pike",
+     "text": "How far?"
+    },
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "Too far for them. Close enough for us if we turn now."
+    },
+    {
+     "handle": "@starsplit.oren.pike",
+     "speaker": "Pike",
+     "text": "Then turn. Drop the camera feed."
+    },
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "We'll look terrible from that angle."
+    },
+    {
+     "handle": "@starsplit.oren.pike",
+     "speaker": "Pike",
+     "text": "For once, I'm not asking how we look."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Broken Oath's command deck. Camera drones outside frame the ship's flattering broadside; through a side port, a drift-disabled tug hangs near debris, half hidden behind the big Shard ship. The officer turns to Pike.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Pike's face is lit by a monitor showing himself; the tug is small in the port behind him. The officer waits.",
+     "dialogueIndices": [
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Small. Pike's hand comes down on the feed switch. The crew brace, already moving.",
+     "dialogueIndices": [
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Large exterior: Broken Oath swings stern-first into the exposed approach, ugly rather than heroic, the abandoned drones struggling to keep up.",
+     "dialogueIndices": [
+      5
+     ]
+    }
+   ],
+   "note": "Unchanged dialogue; it already works. \"We'll look terrible from that angle\" / \"For once, I'm not asking how we look\" is the turn. Panel 2 is staged as Pike watching himself while the tug sits behind him."
+  },
+  {
+   "unit": "RF_I04_P19",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i04.json.gzb64 (gzip-base64 list; record id RF_I04_P19)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Junior Officer",
+     "text": "The second tug's drifting past the screen. They won't recover without a tow."
+    },
+    {
+     "handle": "@starsplit.tactical",
+     "speaker": "Tactical",
+     "text": "Escort, you're assigned to the screen. Standing orders say hold."
+    },
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Junior Officer",
+     "text": "I've read them."
+    },
+    {
+     "handle": "@starsplit.tactical",
+     "speaker": "Tactical",
+     "text": "Ma'am, they're turning."
+    },
+    {
+     "handle": "@starsplit.deka",
+     "speaker": "Deka",
+     "text": "I see it. Helm, cover the gap. No offensive fire."
+    },
+    {
+     "handle": "@starsplit.tactical",
+     "speaker": "Tactical",
+     "text": "And the officer's departure?"
+    },
+    {
+     "handle": "@starsplit.deka",
+     "speaker": "Deka",
+     "text": "Record it accurately. Then help me bring them back."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Thunderbreak's bridge. Tactical watches the second tug drift past the screen on the plot; the junior escort officer is on the comm screen; Deka listens.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Inside the small Fleet escort: the junior officer looks through the canopy at the helpless tug crew's faces in their window.",
+     "dialogueIndices": [
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Small exterior: the escort banks out of formation. A gap opens between the remaining Fleet craft.",
+     "dialogueIndices": [
+      3
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Large. Deka on her feet, waving off the weapons option on Tactical's console; outside, Thunderbreak's shields and broad repaired hull swing across the opening.",
+     "dialogueIndices": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "note": "The junior officer's \"I'm going after them\" became FP's \"I've read them.\", said to standing orders. It is one line of open defiance with no speech. The dialogue mapping is fixed too: Tactical's line was assigned to the escort's cockpit. Deka's lines are kept; they are register evidence."
+  },
+  {
+   "unit": "RF_I04_P20",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i04.json.gzb64 (gzip-base64 list; record id RF_I04_P20)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "We're across the picket. They can hit us here."
+    },
+    {
+     "handle": "@starsplit.oren.pike",
+     "speaker": "Pike",
+     "text": "Can we get a line aboard?"
+    },
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "If they hold steady another ten seconds."
+    },
+    {
+     "handle": "COOK",
+     "speaker": "Cook",
+     "text": "We're too heavy with the grain."
+    },
+    {
+     "handle": "@starsplit.oren.pike",
+     "speaker": "Pike",
+     "text": "I know who it's for."
+    },
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "We can't keep both."
+    },
+    {
+     "handle": "@starsplit.oren.pike",
+     "speaker": "Pike",
+     "text": "Cut it loose."
+    },
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Officer",
+     "text": "Line's holding. We've got them."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Broken Oath crosses the hostile picket under fire; on deck the grappling crew work a tow connection toward the powerless tug.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Pike and his officer at a plain working window, watching the tow latch reach for the tug and the frightened faces inside it.",
+     "dialogueIndices": [
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Small. The ship strains under the load. The cook from the cake argument, now hauling on a tow line with the crew, looks back at the relief grain pallet.",
+     "dialogueIndices": [
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Large. Pike gives the order. The relief grain pallet tumbles away into the dark as Broken Oath starts hauling the tug.",
+     "dialogueIndices": [
+      6
+     ]
+    },
+    {
+     "panel": 5,
+     "action": "Inside the rescued tug: the crew brace as the tow line goes taut. Broken Oath's officer on their comm.",
+     "dialogueIndices": [
+      7
+     ]
+    }
+   ],
+   "note": "Under fire, so plainer and shorter. The cook's \"They loaded it for days\" was unclear and is gone, and \"Cut the pallet. Save the crew.\" (a slogan) became \"Cut it loose.\". \"I know who it's for\" now carries the cost."
+  },
+  {
+   "unit": "RF_I04_P21",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i04.json.gzb64 (gzip-base64 list; record id RF_I04_P21)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.officer",
+     "speaker": "Junior Officer",
+     "text": "Tow is secure. Are your people all aboard?"
+    },
+    {
+     "handle": "PILOT",
+     "speaker": "Pilot",
+     "text": "All aboard. Please move us."
+    },
+    {
+     "handle": "CREWMATE",
+     "speaker": "Crewmate",
+     "text": "Port radiator is buckling. The next heat pass could take cooling off-line."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "Use the reserve. We're not leaving the last skiff in this."
+    },
+    {
+     "handle": "@starsplit.tactical",
+     "speaker": "Tactical",
+     "text": "Escort's coming back through the gap. We can still cover them."
+    },
+    {
+     "handle": "@starsplit.deka",
+     "speaker": "Deka",
+     "text": "Hold it until they're clear."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Inside the junior Fleet escort: the officer locks a tow line onto the second disabled tug; the tug's pilot on the comm.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Exterior: Gravefire guides the remaining skiffs through a heat-washed stretch of the crossing; its port radiator panels buckle. A Gravefire crewmate at the engineering board.",
+     "dialogueIndices": [
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Small. Tess at Gravefire's helm, eyes on the slowest skiff; her crew already moving to the reserve controls.",
+     "dialogueIndices": [
+      3
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Thunderbreak's bridge: Deka and Tactical hold the shield across the gap as the escort tows its tug back through.",
+     "dialogueIndices": [
+      4,
+      5
+     ]
+    },
+    {
+     "panel": 5,
+     "action": "Wide exterior: the two rescues proceed separately; damaged Gravefire stays beside the remaining convoy, and Sunlash waits ahead.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "Unchanged dialogue; already plain and right under fire. The panel 4 action (\"neither rescue is transformed into a preapproved maneuver\") was not drawable and now just shows the hold."
+  },
+  {
+   "unit": "RF_I04_P22",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i04.json.gzb64 (gzip-base64 list; record id RF_I04_P22)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "CO-PILOT",
+     "speaker": "Co-pilot",
+     "text": "Last skiff is through."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "And the two tugs?"
+    },
+    {
+     "handle": "@starsplit.tactical",
+     "speaker": "Tactical",
+     "text": "Fleet escort has one. Pike has the other."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Tess, come on. Don't make us tow you as well."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "I heard that. My radiators heard it too."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Good. Then everybody gets to complain about something tomorrow."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Sunlash takes in the last civilian skiff. In the cockpit Naomi waits for the head count, not celebrating; the co-pilot reports.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Exterior: the junior Fleet escort arrives with the second tug under Thunderbreak's stretched cover; separately, Broken Oath hauls the first tug toward Black Drift, no pallet on its rack. Tactical's voice comes over the channel.",
+     "dialogueIndices": [
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Gravefire clears the heat wash, port radiator scored. Tess on her bridge watches the last skiff pass the exit beacons; Naomi's voice on the channel.",
+     "dialogueIndices": [
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Large. The green window closes with every civilian clear; the crossing empties and the ships return to their separate stations.",
+     "dialogueIndices": [
+      5
+     ]
+    }
+   ],
+   "note": "Unchanged dialogue. The danger is over, so the wit has earned its place: \"Don't make us tow you as well\" / \"My radiators heard it too.\""
+  },
+  {
+   "unit": "RF_I04_P23",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i04.json.gzb64 (gzip-base64 list; record id RF_I04_P23)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.cael.dominion",
+     "speaker": "Dominion",
+     "text": "That escort left a guarded position without authorization."
+    },
+    {
+     "handle": "@starsplit.selene.stormwell",
+     "speaker": "Selene",
+     "text": "Yes. The gap was real."
+    },
+    {
+     "handle": "@starsplit.cael.dominion",
+     "speaker": "Dominion",
+     "text": "If the next officer follows that example, who guards the rest?"
+    },
+    {
+     "handle": "@starsplit.selene.stormwell",
+     "speaker": "Selene",
+     "text": "Deka covered it. The tug's crew came aboard."
+    },
+    {
+     "handle": "@starsplit.cael.dominion",
+     "speaker": "Dominion",
+     "text": "The first fact doesn't vanish because you prefer the second."
+    },
+    {
+     "handle": "@starsplit.selene.stormwell",
+     "speaker": "Selene",
+     "text": "I don't prefer facts, Admiral. I enter them. Both."
+    },
+    {
+     "handle": "@starsplit.cael.dominion",
+     "speaker": "Dominion",
+     "text": "Keep the entire record. I want the officers heard before any finding."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "The Relic Court review room. Dominion watches a precise recording of the junior escort's unauthorized turn; Selene stands at a separate station with the complete sequence.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Dominion freezes the footage on the gap. Selene does not look away from it.",
+     "dialogueIndices": [
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Selene runs the recording on past the breach: the tow, and Thunderbreak covering the gap.",
+     "dialogueIndices": [
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Dominion gives the order and leaves. Selene stays at the recording and turns it back to a rescued civilian's relieved face.",
+     "dialogueIndices": [
+      6
+     ]
+    }
+   ],
+   "note": "Selene now sounds like Selene: \"I don't prefer facts, Admiral. I enter them.\" (FP, evidence first). Dominion's \"The first fact doesn't vanish because you prefer the second\" gives him real weight. \"That's all I asked\" is cut; Selene's silent last frame says it."
+  },
+  {
+   "unit": "RF_I04_P24",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i04.json.gzb64 (gzip-base64 list; record id RF_I04_P24)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "PASSENGER",
+     "speaker": "Passenger",
+     "text": "Is your ship supposed to look like that?"
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "Not ideally. Is your buckle closed?"
+    },
+    {
+     "handle": "PASSENGER",
+     "speaker": "Passenger",
+     "text": "It's stuck."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "Pull the short strap first. It's a terrible buckle."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "Your shot scattered two loaded tugs."
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "I didn't hit anything."
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "You didn't have to."
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "They're home, aren't they?"
+    },
+    {
+     "handle": "@starsplit.tessa.banks",
+     "speaker": "Tess",
+     "text": "Yes. Other people made sure of that."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Inside a safely arriving skiff, an adult passenger fumbles a seat buckle while staring at a comm display: battered Gravefire, and Tess working her bridge station.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "The passenger yanks at the stuck buckle; on the display Tess mimes the short strap without looking up from her controls. The pilot settles into an ordinary landing approach.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Gravefire's bridge. Tess looks at the scored radiator readout and opens a private channel to Billie.",
+     "dialogueIndices": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Split: Billie on Ashfang's command deck, Tess on Gravefire. Tess cuts the channel and turns back to her damaged ship.",
+     "dialogueIndices": [
+      7,
+      8
+     ]
+    }
+   ],
+   "otherFields": {
+    "summary": "Tess comforts a frightened adult survivor and confronts Billie directly; the strain between old friends and Billie's consequences emerge without a fresh tactical briefing.",
+    "pageLayout.visualPriority": "Story-first visual priority: Tess comforts a frightened adult survivor and confronts Billie directly; the strain between old friends and Billie's consequences emerge without a fresh tactical briefing.",
+    "directionInline": [
+     "Use an adult civilian aboard one of the continuing skiffs, frightened by the burst and distant hostile craft but not in a staged child's-harm tableau. Tess appears on an ordinary comm unit while commanding Gravefire through damage; she cannot physically be in the passenger skiff. The conversation remains ordinary rather than counseling theater. Then she contacts Billie on another channel, naming the concrete result of her shot rather than reopening the Issue 3 rupture between old friends."
+    ]
+   },
+   "note": "Protected fact: summary, visual priority and direction no longer say sisters or family. Tess's care is now an action, talking a stranger through a stuck buckle over comm (FP), rather than \"the best kind I have left.\" FP's \"You didn't have to.\" replaces the \"few meters away\" line."
+  },
+  {
+   "unit": "RF_I04_P25",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i04.json.gzb64 (gzip-base64 list; record id RF_I04_P25)",
+   "dialogueChanged": true,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.emissary",
+     "speaker": "Emissary",
+     "text": "The farms survived. The people who own them will keep eating without our ships."
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "That's usually what farms are for."
+    },
+    {
+     "handle": "@starsplit.emissary",
+     "speaker": "Emissary",
+     "text": "Burn the domes. They'll have to buy from the routes we control."
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "They're Shards."
+    },
+    {
+     "handle": "@starsplit.emissary",
+     "speaker": "Emissary",
+     "text": "So were the districts that refused inspection."
+    },
+    {
+     "handle": "@starsplit.emissary",
+     "speaker": "Emissary",
+     "text": "Your fuel ends if you refuse."
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "Then it ends."
+    },
+    {
+     "handle": "CREWMATE",
+     "speaker": "Crewmate",
+     "text": "Captain, our next burn depends on that shipment."
+    },
+    {
+     "handle": "@starsplit.billie.rusk",
+     "speaker": "Billie",
+     "text": "I know. Clear the targets."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Ashfang's command deck. A Triarch emissary transmits a tactical packet of independent Shard crop domes near Tal Corvus; Billie's weapons crew recognize the farms.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "The emissary, detached and certain; Billie, arms folded.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Small. The emissary doesn't blink. Billie's crewmate looks down at his console.",
+     "dialogueIndices": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Large. Billie herself clears the farm targets from her command display; beside them a plain fuel-allocation graphic goes dark. Her crew watch her make their lives harder.",
+     "dialogueIndices": [
+      7,
+      8
+     ]
+    }
+   ],
+   "note": "\"My people work those fields\" became \"They're Shards.\", answered by FP's \"So were the districts that refused inspection\", a threat in the Triarch's decree register. The crewmate's silent look down carries it. Billie's last line ends on the order; the dark fuel graphic shows the cost."
+  },
+  {
+   "unit": "RF_I04_P26",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i04.json.gzb64 (gzip-base64 list; record id RF_I04_P26)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "CHILD",
+     "speaker": "Child",
+     "text": "Is this where we live?"
+    },
+    {
+     "handle": "@starsplit.luminara.mother",
+     "speaker": "Mother",
+     "text": "It's where we sleep tonight."
+    },
+    {
+     "handle": "NEIGHBOR",
+     "speaker": "Neighbor",
+     "text": "Someone's going to complain about all these bags."
+    },
+    {
+     "handle": "DOCKHAND",
+     "speaker": "Dockhand",
+     "text": "Someone already has. He left five minutes ago to find a bigger cart."
+    },
+    {
+     "handle": "MECHANIC",
+     "speaker": "Mechanic",
+     "text": "Now that's management I can support."
+    },
+    {
+     "handle": "@starsplit.luminara.mother",
+     "speaker": "Mother",
+     "text": "Where should we put our things?"
+    },
+    {
+     "handle": "DOCKHAND",
+     "speaker": "Dockhand",
+     "text": "Pick somewhere warm. We'll sort the rest in the morning."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Auric's receiving dock. Families step out of varied civilian skiffs onto a working floor of movable heater banks. The child holds her mother's hand.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Just inside the heated freight hall, the Neighbor eyes the heap of bags; a local dockhand with a bedroll under each arm answers.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "The Mechanic and the dockhand fall into the same rhythm moving beds; the mother, holding her bag, finally relaxes.",
+     "dialogueIndices": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Large, wide hall: new families settle on the freight floor around conspicuously empty grain berths. In the foreground, without a word, the Neighbor sets a dented kettle on the Mechanic's bedroll.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "Unchanged dialogue. The actions now match who speaks in each panel; the child's line had been mapped to a panel where she wasn't speaking. Proposed addition, for the publisher's approval: the Neighbor silently returns the kettle in the last panel, paying off P01 and P13 with no line."
+  },
+  {
+   "unit": "RF_I04_P27",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i04.json.gzb64 (gzip-base64 list; record id RF_I04_P27)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.halev",
+     "speaker": "Halev",
+     "text": "Sit down before you fall down."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "I'm fine. The floor's just wrong."
+    },
+    {
+     "handle": "@starsplit.halev",
+     "speaker": "Halev",
+     "text": "It hasn't moved in twenty years."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "That's what I don't trust."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "They're all in. Both tugs recovered. Pike had to lose the grain pallet."
+    },
+    {
+     "handle": "@starsplit.halev",
+     "speaker": "Halev",
+     "text": "And the supply convoy still hasn't called."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Tell me what you need first."
+    },
+    {
+     "handle": "@starsplit.halev",
+     "speaker": "Halev",
+     "text": "Tomorrow morning, an honest count of what we've got."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "I'll bring someone who can count. You take the chair."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Auric's working flight desk. Naomi comes in on aching legs; Halev pushes the only chair, an old fixed seat by the status counter, toward her.",
+     "dialogueIndices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Naomi reports, still standing; Halev reads the skiff manifest.",
+     "dialogueIndices": [
+      4,
+      5
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Halev and Naomi step into the crowded warm hall. The space kept for incoming relief cargo is now bedding; an unloading berth stands empty.",
+     "dialogueIndices": [
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Large. A parent portions a small meal between two children. Naomi and Halev stand side by side and say nothing.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "Unchanged dialogue; it already works (\"The floor's just wrong\" / \"That's what I don't trust\"). Mapping only: the last panel is now silent, so the portioned meal lands without a line."
+  },
+  {
+   "unit": "RF_I04_P28",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i04.json.gzb64 (gzip-base64 list; record id RF_I04_P28)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Black Drift's civilian dock. Broken Oath brings in the rescued tug on a damaged tow, camera drones still trailing. A crowd, friends of the rescued crew among them, starts cheering.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Pike steps out and lifts an arm toward the waiting drone; the old smile starts to form.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Abby stands beside a dockhand wrestling a twisted tow connector. A rescued tug crewman struggles on the steep gangway. Pike's eyes are on him.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 4,
+     "action": "Large. Pike lowers his arm and puts both hands on the tow connector beside the dockhand. The drone hangs awkwardly behind him.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "Unchanged; silent on purpose. Panel 3 now shows Pike's eyeline instead of \"the people, not a speech, hold his gaze.\""
+  },
+  {
+   "unit": "RF_I04_P29",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i04.json.gzb64 (gzip-base64 list; record id RF_I04_P29)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.emissary",
+     "speaker": "Emissary",
+     "text": "They made the crossing. The missing crews came back."
+    },
+    {
+     "handle": "@starsplit.silent.triarch.fear",
+     "speaker": "Fear Mask",
+     "text": "The shot is real. So is the break in the Fleet line."
+    },
+    {
+     "handle": "@starsplit.emissary",
+     "speaker": "Emissary",
+     "text": "And so are the rescues."
+    },
+    {
+     "handle": "@starsplit.silent.triarch.fear",
+     "speaker": "Fear Mask",
+     "text": "End the public sequence before them."
+    },
+    {
+     "handle": "@starsplit.emissary",
+     "speaker": "Emissary",
+     "text": "People will think the convoy was abandoned."
+    },
+    {
+     "handle": "@starsplit.silent.triarch.fear",
+     "speaker": "Fear Mask",
+     "text": "They'll see what happened. They won't see how it ended."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "A secure Shadow Warrens recording room. The Triarch emissary reports; the Fear Mask watches the unedited feed.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "The full recording on the screens: Billie's warning shot, two panicked tugs, the Fleet escort breaking formation, the tugs recovered.",
+     "dialogueIndices": [
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "The Fear Mask points at the frame of the Fleet gap, before the rescues; technicians mark the edit on ordinary apparatus.",
+     "dialogueIndices": [
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "The cut footage is queued for release; the full original sits intact on its rack.",
+     "dialogueIndices": [
+      5
+     ]
+    }
+   ],
+   "note": "Unchanged; already the register target (\"They'll see what happened. They won't see how it ended.\")."
+  },
+  {
+   "unit": "RF_I04_P30",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i04.json.gzb64 (gzip-base64 list; record id RF_I04_P30)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "You carried that tin all the way from Tal Corvus?"
+    },
+    {
+     "handle": "@starsplit.luminara.mother",
+     "speaker": "Mother",
+     "text": "My husband's terrible biscuits. I kept telling him I'd throw them away. Never did."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Are they still terrible?"
+    },
+    {
+     "handle": "@starsplit.luminara.mother",
+     "speaker": "Mother",
+     "text": "I wouldn't waste a good memory by tasting one."
+    },
+    {
+     "handle": "CHILD",
+     "speaker": "Child",
+     "text": "Can I put my ships on the wall?"
+    },
+    {
+     "handle": "@starsplit.luminara.mother",
+     "speaker": "Mother",
+     "text": "Ask me in the morning, love."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "Come on. I'll take the bag."
+    },
+    {
+     "handle": "CHILD",
+     "speaker": "Child",
+     "text": "It's not very heavy."
+    },
+    {
+     "handle": "@starsplit.naomi.sol",
+     "speaker": "Naomi",
+     "text": "That's what strong people always say."
+    }
+   ],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Auric's heated freight hall. The mother guards a dented old tin and a too-heavy bag; her daughter copies the crossing's ships onto a blank scrap, Broken Oath among them. Naomi, still in her Verge flight jacket, crouches by them.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "The mother turns the tin in her hands, half smiling; Naomi listens.",
+     "dialogueIndices": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Small. The child holds up her drawing. The mother doesn't look at the bare wall.",
+     "dialogueIndices": [
+      4,
+      5
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Naomi shoulders the heavy bag toward the family's makeshift sleeping space. The mother follows with the tin; the child keeps close with her drawing.",
+     "dialogueIndices": [
+      6,
+      7,
+      8
+     ]
+    }
+   ],
+   "note": "Unchanged; already works. \"Ask me in the morning, love\" carries the whole issue's uncertainty. The husband detail stays as written pending the publisher's mother/child identity decision."
+  },
+  {
+   "unit": "RF_I04_P31",
+   "file": "data/shows/rex-fleet-s1/encoded/pages_i04.json.gzb64 (gzip-base64 list; record id RF_I04_P31)",
+   "dialogueChanged": false,
+   "promptPanelMode": "clean",
+   "dialogueInline": [],
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Black Drift: Pike's crowd and drones keep recording while the recovered tug rests on its damaged tow fittings.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Thunderbreak: Fleet officers at a review table replay the escort's turn and Deka's shielding maneuver; no verdict on the table.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Auric: dock workers stand at the grain pallet's empty unloading position, now covered in temporary bedding.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 4,
+     "action": "Gravefire: Shard mechanics lay hands on the scored port radiator, sizing up repairs that can't happen tonight.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 5,
+     "action": "Final close-up: the girl asleep beside a warm heater, her ship sketch nearby, while the mother sets an empty food container aside for tomorrow.",
+     "dialogueIndices": []
+    }
+   ],
+   "note": "Unchanged; silent on purpose."
+  }
+ ]
+}
