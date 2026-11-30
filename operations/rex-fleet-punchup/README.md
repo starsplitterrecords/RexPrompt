@@ -24,3 +24,6 @@ Option B applies: WR proposes, the publisher approves; nothing is compiled witho
   - HALEV: I'll call you myself.
 
 What the publisher endorsed: a silent beat carries the subtext; one running joke that points at what is wrong; distinct voices; every direction drawable; 6–9 balloons. The publisher's own voice is witty (e.g. I1 P03 "Oh? They're not asking this time? … they can kiss our flank"); elsewhere the writing has been smoothed flat — restore that voice where it fits.
+
+## Publisher decisions
+- 2026-11-30: Abby and Tess are best friends, not sisters (their locked images do not resemble each other). Every sister/family reference between them is corrected in this pass.
