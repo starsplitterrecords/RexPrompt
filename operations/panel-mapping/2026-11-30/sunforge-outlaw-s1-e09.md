@@ -74,7 +74,7 @@ Flags:
 | Panel | Action | Lines |
 |---|---|---|
 | 1 | Kayla holds a small meal board and charcoal beside the communal kitchen. | L0 Kayla Simmons: "Names if you're eating." [CLEAR] |
-| 2 | Each traveler gives a name. Nobody flinches at Brandon Mack or offers a replacement. | L1 Brandon: "Brandon Mack." [CLEAR]<br>L2 Eva: "Eva O'Learly." [CLEAR]<br>L3 Jessie: "Jessie Petrescu." [CLEAR]<br>L4 Raina: "Raina James." [CLEAR]<br>L5 Samuel: "Samuel Hayes." [CLEAR] |
+| 2 | Each traveler gives a name. Nobody flinches at Brandon Mack or offers a replacement. | L1 Brandon: "Brandon Mack." [CLEAR]<br>L2 Eva: "Eva O'Leary." [CLEAR]<br>L3 Jessie: "Jessie Petrescu." [CLEAR]<br>L4 Raina: "Raina James." [CLEAR]<br>L5 Samuel: "Samuel Hayes." [CLEAR] |
 | 3 | Eva waits after Brandon's introduction as though expecting a second beat that never comes. | (none) |
 | 4 | Kayla points them toward chores and food rather than asking about their pasts. | L6 Kayla Simmons: "Wash your hands. Supper is in twenty minutes." [CLEAR] |
 
