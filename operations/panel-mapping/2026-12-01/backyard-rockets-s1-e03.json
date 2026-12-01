@@ -1,0 +1,1807 @@
+{
+ "issue": "backyard-rockets::backyard-rockets-s1-e03",
+ "label": "Backyard Rockets — Issue 3 — Public Sky",
+ "status": "PROPOSAL - awaiting publisher approval (Option B); not compiled. Dialogue unchanged and governs.",
+ "date": "2026-12-01",
+ "base": "355fb52a",
+ "units": 19,
+ "counts": {
+  "CLEAR": 50,
+  "JUDGMENT": 19
+ },
+ "notInScope": [
+  "BR_S1E03_COVER: cover, left as is.",
+  "BR_S1E03_EDITOR_OPEN: editorial opener, left as is.",
+  "BR_S1E03_EDITOR_CLOSE: editorial closer, left as is.",
+  "No Issue 3 unit has an approved draft."
+ ],
+ "continuity": {
+  "releasedSource": "starsplittervisions:sites/visions/public/issues/backyard-rockets/issue-02 (pages 24-47)",
+  "contradictions": [],
+  "notes": [
+   "- Handoff: released Issue 2 ends with the orbital bridge online (Esperanza → ridge → bridge → Red Mesa; Coyote Wells read-only), the ridge node taken and traffic moving south without the crew, then \"Same town, different priorities.\" / \"So tomorrow we need rules.\" / \"Before another rocket.\" The Issue 3 opener and its request, limit and consent problem follow on directly.",
+   "- Cyrus: in the release he already holds fire until the civilian radius is mapped (\"Do not authorize a strike until we have the civilian radius.\") and reads Arvin as \"the architect\". Issue 3's Cyrus, who moves the intercept off Glass Basin and profiles Arvin (\"He'll take certainty over distance.\"), is consistent with that.",
+   "- Launch roles: in the release Arvin pulls the launch lever, and Milo is pulled forward (\"The person nearest the failure. Today that is Milo.\"). Issue 3 A03_SC02 deliberately puts Milo at the center checklist position \"visibly different from earlier launches\", which agrees.",
+   "- Rebuilt-only facts: Issue 3 references none of the facts found only in the R2 recipes (the abandoned alignment jig, the interceptor sleeve, the ninety-three-kilometer gap). In the release the crew leaves the drills, not the jig. Nothing in Issue 3 depends on the difference.",
+   "- Watch item (not a contradiction): Issue 3 never says what became of Issue 2's orbital bridge. \"Satellite's gone\" (A03_SC05) and \"The satellite is gone.\" (EDITOR_CLOSE) mean Issue 3's own Public Sky payload, but a reader who has just seen the bridge working may take them to mean the bridge. This is for the publisher to decide; the mapping does not depend on it."
+  ]
+ },
+ "verification": "Verification (2026-12-01): applied every proposed panelPlan, promptPanelMode \"clean\" and cast addition to a scratch data copy of origin/main 355fb52a (repository files symlinked, only the two show directories copied) and ran tools/assemble_recipes.cjs, the real index.html assembler, on every unit of the issue. All 19 converted story pages assembled without error; every dialogue line appears verbatim with its 'Panel N —' prefix matching the proposed panel, and every action appears as 'Panel N: <action>'. Outside the panel plan, the dialogue prefixes and the added cast entries, the assembled text is identical to the current output; units not in scope assemble unchanged.",
+ "records": [
+  {
+   "id": "BR_S1E03_PS_A01_SC01",
+   "title": null,
+   "file": "data/shows/backyard-rockets-s1/encoded/scenes_e03_public_sky.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "panelPlanSourceShape": "string",
+   "changed": true,
+   "reason": "P2 had Arvin adding to the ledger 'silently', but his line ('And then you need more tank...') is spoken there. P4 had Milo ask an unrelated personal question and Arvin answer; the page has no such lines.",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Wide pre-dawn work deck: improvised scale, payload crate, upper-stage hardware and handwritten mass ledger spread around Arvin and Milo.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Milo adds a fuel-canister symbol to the ledger; Arvin adds the structure and tankage that the extra mass would also require.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "They remove an overbuilt steel payload cradle and compare it with a lighter trussed replacement assembled from known stock.",
+     "dialogueIndices": [
+      2
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Quiet beat while Arvin and Milo file and fit the new cradle together, working without talk.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 5,
+     "action": "Final panel: Milo carries the removed bracket toward the scrap pile while the rocket section settles into its narrow payload margin behind him.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Milo",
+     "text": "I keep coming back to more fuel.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Arvin",
+     "text": "And then you need more tank to hold it. More structure to hold the tank. It eats itself.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Milo",
+     "text": "We take weight out somewhere that isn't helping us.",
+     "panel": 3,
+     "confidence": "JUDGMENT",
+     "reason": "Milo's turn toward taking weight out; P3 is the cradle swap that answers it."
+    }
+   ],
+   "counts": {
+    "CLEAR": 2,
+    "JUDGMENT": 1
+   },
+   "characters": {
+    "current": [
+     "@brk.Arvin",
+     "@brk.Milo"
+    ],
+    "add": [],
+    "proposed": [
+     "@brk.Arvin",
+     "@brk.Milo"
+    ]
+   },
+   "actionChanges": [
+    {
+     "panel": 2,
+     "old": "Milo adds a fuel-canister symbol to the ledger; Arvin silently adds the structure and tankage that the extra mass would also require.",
+     "new": "Milo adds a fuel-canister symbol to the ledger; Arvin adds the structure and tankage that the extra mass would also require."
+    },
+    {
+     "panel": 4,
+     "old": "Quiet beat while they file and fit the new cradle; Milo asks an unrelated personal question and Arvin answers without stopping work.",
+     "new": "Quiet beat while Arvin and Milo file and fit the new cradle together, working without talk."
+    }
+   ],
+   "flags": [
+    "P1, P4, P5 receive no dialogue (silent beats)."
+   ]
+  },
+  {
+   "id": "BR_S1E03_PS_A01_SC02",
+   "title": null,
+   "file": "data/shows/backyard-rockets-s1/encoded/scenes_e03_public_sky.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "panelPlanSourceShape": "string",
+   "changed": false,
+   "reason": null,
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Establish the Launch-Shop exterior work deck in hard morning sun: maintained tanker/flatbed structure, organized field hardware, a compact antenna frame under assembly, and three transparent route overlays spread across a basin map.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Lucia stacks the transparencies so the aggressive routes visibly reach more locked communities; her hand traces the added reach while Milo fastens the antenna frame beside the map.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Arvin flips one overlay back to expose shared wells and draw limits beneath the routes; shared wells and draw limits remain visible beneath the launch routes.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Three-shot around the map as Lucia pushes the moral cost of delay and Milo names the need to count both harms; Lucia, Arvin and Milo keep handling the route sheets and antenna hardware throughout the exchange.",
+     "dialogueIndices": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 5,
+     "action": "Final panel: Lucia moves one route card down the queue herself, then circles the communities that will wait longer because of it.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Lucia",
+     "text": "Every minute we sit on this is another minute somebody's waiting on gear that's ready to go.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Lucia's case for moving fast; P2 is her tracing the added reach (P4 is the later moral-cost push)."
+    },
+    {
+     "index": 1,
+     "speaker": "Arvin",
+     "text": "And if we get the draw wrong, we drain a well that's already doing its job.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Lucia",
+     "text": "Waiting does damage too.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Milo",
+     "text": "Then put both on the sheet.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 4,
+     "speaker": "Arvin",
+     "text": "Waiting time next to draw risk.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Arvin's answer; he is in the P4 three-shot."
+    }
+   ],
+   "counts": {
+    "CLEAR": 3,
+    "JUDGMENT": 2
+   },
+   "characters": {
+    "current": [
+     "@brk.Arvin",
+     "@brk.Milo",
+     "@brk.Lucia"
+    ],
+    "add": [],
+    "proposed": [
+     "@brk.Arvin",
+     "@brk.Milo",
+     "@brk.Lucia"
+    ]
+   },
+   "actionChanges": [],
+   "flags": [
+    "P1, P5 receive no dialogue (silent beats)."
+   ]
+  },
+  {
+   "id": "BR_S1E03_PS_A01_SC03",
+   "title": null,
+   "file": "data/shows/backyard-rockets-s1/encoded/scenes_e03_public_sky.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "panelPlanSourceShape": "string",
+   "changed": true,
+   "reason": "P3 had a technician 'propose' a drone sweep, but the technician has no line; the proposal is now shown, not spoken.",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Cyrus kneels beside a recovered stage ring and scorched telemetry harness laid on a clean field tarp.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "He rotates a damaged bearing and compares its dimensions to a supply map of aircraft yards, irrigation depots and old aerospace facilities.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "A technician holds up another broad drone-sweep plan; Cyrus dismisses it and circles three supply locations.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Cyrus notices Launch-Shop preserved an expensive connector while abandoning heavier metal, revealing the crew's next scarcity.",
+     "dialogueIndices": [
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 5,
+     "action": "Final panel: one of the circled salvage locations is already being watched as the sun rises.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Cyrus",
+     "text": "Stop looking for them. What can't they make?",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Cyrus",
+     "text": "That frame? They can replace it. The bearing, no. That connector, no.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Cyrus",
+     "text": "He'll take certainty over distance. Give him three decent sources and watch all three.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Cyrus's order to watch three sources; P3 already has him circling three locations, but the line comes last, so it stays with him in P4."
+    }
+   ],
+   "counts": {
+    "CLEAR": 2,
+    "JUDGMENT": 1
+   },
+   "characters": {
+    "current": [
+     "@brk.Cyrus"
+    ],
+    "add": [],
+    "proposed": [
+     "@brk.Cyrus"
+    ]
+   },
+   "actionChanges": [
+    {
+     "panel": 3,
+     "old": "A technician proposes another broad drone sweep; Cyrus dismisses it and circles three supply locations.",
+     "new": "A technician holds up another broad drone-sweep plan; Cyrus dismisses it and circles three supply locations."
+    }
+   ],
+   "flags": [
+    "Action order and dialogue order differ: P3 has Cyrus circling three supply locations, but his 'three decent sources' line (L2) is the last line, after the P4 connector beat. L2 is mapped to P4; P5 (the watched yard) receives no dialogue.",
+    "P1, P2, P5 receive no dialogue (silent beats)."
+   ]
+  },
+  {
+   "id": "BR_S1E03_DOC_TG03",
+   "title": null,
+   "file": "data/shows/backyard-rockets-s1/encoded/scenes_e03_public_sky.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "panelPlanSourceShape": "string",
+   "changed": false,
+   "reason": null,
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Polished opening frame from a Tethergrid partnership film: geometric rows of drought-resistant crops under golden-hour light, immaculate drip lines and an agronomist in clean workwear smiling beside a Tetherwell controller.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Closer on the controller and soil sensors as restrained corporate graphics show liters-per-kilogram improving; the visual should be genuinely persuasive, not sinister caricature.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Aerial panel of the efficient farm grid stretching across the basin while the narrator's claim about protecting regional supply plays over the image.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Final corporate-statistics card integrated into the landscape: yield rises, allocated liters fall. Leave the frame clean and confident so the later Dryline page can challenge the allocation, not the efficiency itself.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Tetherwell Narrator",
+     "text": "Our high-efficiency agricultural partners grow more food with less water—helping protect regional supply through another record drought.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 1,
+    "JUDGMENT": 0
+   },
+   "characters": {
+    "current": [
+     "@brk.TetherwellNarrator"
+    ],
+    "add": [],
+    "proposed": [
+     "@brk.TetherwellNarrator"
+    ]
+   },
+   "actionChanges": [],
+   "flags": [
+    "P1, P2, P4 receive no dialogue (silent beats)."
+   ]
+  },
+  {
+   "id": "BR_S1E03_PS_A01_SC04",
+   "title": null,
+   "file": "data/shows/backyard-rockets-s1/encoded/scenes_e03_public_sky.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "panelPlanSourceShape": "string",
+   "changed": true,
+   "reason": "P4 had Lucia ask where Arvin learned to hate contamination; her line is the statement 'You've had to make that call before.'",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Arvin catches Milo reaching toward the clean-water container, then points to the crew's drinking allotment beside it.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 2,
+     "action": "Macro view of grit in a connector and on a machined sealing face; the defect is tiny but mission-critical.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Lucia holds inspection light and clean cloths while Milo uses dry air and brushes; Arvin rejects the first attempt.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 4,
+     "action": "During the slow cleaning, Lucia tells Arvin he has had to make this call before; his answer touches his old professional life without stopping the task.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 5,
+     "action": "They cap the cleaned hardware immediately and mark the water container untouched.",
+     "dialogueIndices": [
+      4,
+      5
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Milo",
+     "text": "In a real shop, we'd wash this until there wasn't a grain of desert left on it.",
+     "panel": 1,
+     "confidence": "JUDGMENT",
+     "reason": "Milo's wash argument goes with P1, where he reaches for the clean water."
+    },
+    {
+     "index": 1,
+     "speaker": "Arvin",
+     "text": "In a real shop, washing a fitting doesn't come out of tomorrow's drinking water.",
+     "panel": 1,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Lucia",
+     "text": "You've had to make that call before.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Arvin",
+     "text": "Not this one. I've worked places with water running all day while people got treated like cheaper parts.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 4,
+     "speaker": "Milo",
+     "text": "Dry clean, inspect, cap it.",
+     "panel": 5,
+     "confidence": "JUDGMENT",
+     "reason": "Milo's 'Dry clean, inspect, cap it' comes last in the dialogue; mapped to P5, where they cap the hardware."
+    },
+    {
+     "index": 5,
+     "speaker": "Arvin",
+     "text": "Do it.",
+     "panel": 5,
+     "confidence": "JUDGMENT",
+     "reason": "Arvin's go-ahead; P5."
+    }
+   ],
+   "counts": {
+    "CLEAR": 3,
+    "JUDGMENT": 3
+   },
+   "characters": {
+    "current": [
+     "@brk.Arvin",
+     "@brk.Milo",
+     "@brk.Lucia"
+    ],
+    "add": [],
+    "proposed": [
+     "@brk.Arvin",
+     "@brk.Milo",
+     "@brk.Lucia"
+    ]
+   },
+   "actionChanges": [
+    {
+     "panel": 4,
+     "old": "During the slow cleaning, Lucia asks Arvin where he learned to hate contamination this much; his answer touches his old professional life without stopping the task.",
+     "new": "During the slow cleaning, Lucia tells Arvin he has had to make this call before; his answer touches his old professional life without stopping the task."
+    }
+   ],
+   "flags": [
+    "Action order and dialogue order differ: the cleaning is already under way in P3, but Milo's 'Dry clean, inspect, cap it.' / Arvin's 'Do it.' (L4-L5) close the dialogue. They are mapped to P5 (capping), where they read as the call to finish.",
+    "P2, P3 receive no dialogue (silent beats)."
+   ]
+  },
+  {
+   "id": "BR_S1E03_PS_A01_SC05",
+   "title": null,
+   "file": "data/shows/backyard-rockets-s1/encoded/scenes_e03_public_sky.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "panelPlanSourceShape": "string",
+   "changed": false,
+   "reason": null,
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Open inside the immaculate Tethergrid mobile interception platform: graphite hardware, brushed alloy and restrained cyan/amber displays framing Cyrus against the Mojave terrain outside.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Cyrus scrolls through the public request traffic until a genuine Glass Basin suspension appears: municipal purifier, reserve under a day, service status suspended. Make the emergency visibly real and sourced from Tetherwell's own records.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "He overlays the settlement with an unusually clean interception corridor; the geometry makes clear why this particular genuine need is useful to him.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 4,
+     "action": "A subordinate waits for instructions. Cyrus rejects fabrication and instead routes the real emergency into the public network where Launch-Shop will see it.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 5,
+     "action": "Final close on Cyrus beside the Glass Basin map: the crisis remains red, the corridor is now highlighted, and his test is explicit—he will see whether they keep their own limits during a real emergency.",
+     "dialogueIndices": [
+      1,
+      2
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Cyrus",
+     "text": "Don't invent anything. The board gave us a real one.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Cyrus",
+     "text": "If they mean what they wrote, they'll hold their own limit.",
+     "panel": 5,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Cyrus",
+     "text": "If they don't, Glass Basin tells me.",
+     "panel": 5,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 3,
+    "JUDGMENT": 0
+   },
+   "characters": {
+    "current": [
+     "@brk.Cyrus"
+    ],
+    "add": [],
+    "proposed": [
+     "@brk.Cyrus"
+    ]
+   },
+   "actionChanges": [],
+   "flags": [
+    "P1, P2, P3 receive no dialogue (silent beats)."
+   ]
+  },
+  {
+   "id": "BR_S1E03_PS_A02_SC01",
+   "title": null,
+   "file": "data/shows/backyard-rockets-s1/encoded/scenes_e03_public_sky.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "panelPlanSourceShape": "string",
+   "changed": false,
+   "reason": null,
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "A small frost pattern appears where it should not during the check; Arvin sees it before anyone else.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Arvin calls the abort and everyone backs away in practiced order; no heroics around the live system.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "After the system is safe, Milo flexes the removed seal and finds it hardened and cracked.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Arvin marks the failed part and its unknown provenance on the bench rather than throwing it away.",
+     "dialogueIndices": [
+      2
+     ]
+    },
+    {
+     "panel": 5,
+     "action": "Lucia unfolds the route map: the nearest plausible replacement source is already close to a Cyrus search corridor.",
+     "dialogueIndices": [
+      3,
+      4
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Arvin",
+     "text": "Abort. That's enough.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Milo",
+     "text": "It was fine yesterday.",
+     "panel": 3,
+     "confidence": "JUDGMENT",
+     "reason": "Milo's protest while he flexes the removed seal (P3)."
+    },
+    {
+     "index": 2,
+     "speaker": "Arvin",
+     "text": "It looked fine. We don't know what it's been through.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Lucia",
+     "text": "Replacement is forty miles toward Cyrus.",
+     "panel": 5,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 4,
+     "speaker": "Arvin",
+     "text": "Then I guess we're driving toward Cyrus.",
+     "panel": 5,
+     "confidence": "JUDGMENT",
+     "reason": "Arvin's reply over Lucia's route map; P5."
+    }
+   ],
+   "counts": {
+    "CLEAR": 3,
+    "JUDGMENT": 2
+   },
+   "characters": {
+    "current": [
+     "@brk.Arvin",
+     "@brk.Milo",
+     "@brk.Lucia"
+    ],
+    "add": [],
+    "proposed": [
+     "@brk.Arvin",
+     "@brk.Milo",
+     "@brk.Lucia"
+    ]
+   },
+   "actionChanges": [],
+   "flags": [
+    "P1 receives no dialogue (silent beats)."
+   ]
+  },
+  {
+   "id": "BR_S1E03_PS_A02_SC02",
+   "title": null,
+   "file": "data/shows/backyard-rockets-s1/encoded/scenes_e03_public_sky.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "panelPlanSourceShape": "string",
+   "changed": false,
+   "reason": null,
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Open on Milo tracing the Glass Basin packet across three unlike sources in the control cabin: an old municipal relay, public maintenance archive and clean Tetherwell service record, each represented on the mismatched Launch-Shop displays.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Arvin works the rugged radio stack while Lucia keeps the route transparency aligned to the launch clock; the investigation is happening under real time pressure.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Milo confirms the purifier failure and suspension as genuine by matching equipment identifiers across the public and Tetherwell records.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 4,
+     "action": "He then isolates the packet's wrapper path and points to a Tethergrid backbone node where the emergency entered the public network; Lucia names the distinction between real need and chosen arrival route.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 5,
+     "action": "Final panel: the screen shows two truths at once—GLASS BASIN EMERGENCY: VERIFIED and ORIGIN ROUTE: TETHERGRID BACKBONE. The crew now knows they are entering a trap without dismissing the people inside it.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Milo",
+     "text": "The emergency came from Glass Basin. The invitation didn't.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Lucia",
+     "text": "So somebody needs us there, and somebody else picked the road.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 2,
+    "JUDGMENT": 0
+   },
+   "characters": {
+    "current": [
+     "@brk.Arvin",
+     "@brk.Milo",
+     "@brk.Lucia"
+    ],
+    "add": [],
+    "proposed": [
+     "@brk.Arvin",
+     "@brk.Milo",
+     "@brk.Lucia"
+    ]
+   },
+   "actionChanges": [],
+   "flags": [
+    "P1, P2, P3, P5 receive no dialogue (silent beats)."
+   ]
+  },
+  {
+   "id": "BR_S1E03_DOC_DL03",
+   "title": null,
+   "file": "data/shows/backyard-rockets-s1/encoded/scenes_e03_public_sky.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "panelPlanSourceShape": "string",
+   "changed": false,
+   "reason": null,
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Split-screen opening: retain the polished Tethergrid farm footage on the left while leaked pumping logs appear on the right in the Dryline Report's restrained evidence-first graphics.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "The farm remains green and efficient; beside it, a simple allocation graph shows its premium draw continuing uninterrupted during the emergency.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Three neighboring residential zones change from RESTRICTED to SUSPENDED one by one while the farm allocation bar remains steady; keep the comparison legible enough to understand without narration.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 4,
+     "action": "Final evidence card: the farm's parent company is connected to a Tethergrid board seat. The Dryline line lands over documents and measured allocations, not conspiratorial imagery.",
+     "dialogueIndices": [
+      0
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Dryline Reporter",
+     "text": "That farm used more water during the emergency than all three locked communities combined. Its parent company has a seat on Tethergrid's board.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 1,
+    "JUDGMENT": 0
+   },
+   "characters": {
+    "current": [
+     "@brk.DrylineReporter"
+    ],
+    "add": [],
+    "proposed": [
+     "@brk.DrylineReporter"
+    ]
+   },
+   "actionChanges": [],
+   "flags": [
+    "P1, P2, P3 receive no dialogue (silent beats)."
+   ]
+  },
+  {
+   "id": "BR_S1E03_PS_A02_SC03",
+   "title": null,
+   "file": "data/shows/backyard-rockets-s1/encoded/scenes_e03_public_sky.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "panelPlanSourceShape": "string",
+   "changed": true,
+   "reason": "P4 had Cyrus forbid any action until the rocket clears the civilian footprint; his line is only 'Move it.' (The no-action-until-clear order stays in the summary and is carried by BR_S1E03_PS_A03_SC03.)",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Establish Cyrus over a physical/volumetric terrain model inside the Tethergrid command platform; Glass Basin's municipal boundary and the projected ascent corridor are both visible.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "A technician moves the proposed intercept marker close to the settlement to maximize capture margin; Cyrus studies the civilian footprint rather than the satellite track.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Cyrus orders the intercept south. The marker slides away from houses and water infrastructure, visibly increasing Launch-Shop's available flight time.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "The technician points out the added time; Cyrus repeats the order and leaves the safer geometry in place.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 5,
+     "action": "Final panel: the technician walks away from the terrain model to update the field team while Cyrus remains looking at the empty desert south of Glass Basin.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Cyrus",
+     "text": "Move it south.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Cyrus",
+     "text": "The board wants the satellite. Glass Basin isn't part of the target.",
+     "panel": 3,
+     "confidence": "JUDGMENT",
+     "reason": "Cyrus's reason for the move; P3."
+    },
+    {
+     "index": 2,
+     "speaker": "TECHNICIAN",
+     "text": "That gives them more time.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Cyrus",
+     "text": "Move it.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 3,
+    "JUDGMENT": 1
+   },
+   "characters": {
+    "current": [
+     "@brk.Cyrus"
+    ],
+    "add": [],
+    "proposed": [
+     "@brk.Cyrus"
+    ]
+   },
+   "actionChanges": [
+    {
+     "panel": 4,
+     "old": "The technician points out the added time; Cyrus leaves the safer geometry in place and forbids action until the rocket clears the civilian footprint.",
+     "new": "The technician points out the added time; Cyrus repeats the order and leaves the safer geometry in place."
+    }
+   ],
+   "flags": [
+    "P1, P2, P5 receive no dialogue (silent beats)."
+   ]
+  },
+  {
+   "id": "BR_S1E03_PS_A02_SC04",
+   "title": null,
+   "file": "data/shows/backyard-rockets-s1/encoded/scenes_e03_public_sky.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "panelPlanSourceShape": "string",
+   "changed": true,
+   "reason": "P4 had Arvin identify the remaining condition; in the dialogue Arvin asks and Milo answers ('Seat, yes. Mount, no.').",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Half the workshop is already packed while a small instrument panel records a cautious component check.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "The needle rises; Milo listens to the fitting and calls a subtle chatter.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Lucia loads cases into the tanker while watching the ridgeline clock and their departure window.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Arvin ends the test before the ideal data set is complete and asks what they must know before flight; Milo names the one remaining condition that still requires verification.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 5,
+     "action": "They label the component with what is known and unknown and load it last for easy access.",
+     "dialogueIndices": [
+      4
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Milo",
+     "text": "One more run and I can tell you if that chatter is the seat or the mount.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Lucia",
+     "text": "One more run and Cyrus gets one more chance to hear us.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Arvin",
+     "text": "Do we need to know which one before we fly?",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Milo",
+     "text": "Seat, yes. Mount, no.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 4,
+     "speaker": "Arvin",
+     "text": "Then mark both and pack it.",
+     "panel": 5,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 5,
+    "JUDGMENT": 0
+   },
+   "characters": {
+    "current": [
+     "@brk.Arvin",
+     "@brk.Milo",
+     "@brk.Lucia"
+    ],
+    "add": [],
+    "proposed": [
+     "@brk.Arvin",
+     "@brk.Milo",
+     "@brk.Lucia"
+    ]
+   },
+   "actionChanges": [
+    {
+     "panel": 4,
+     "old": "Arvin ends the test before the ideal data set is complete, then identifies the one remaining condition that still requires verification later.",
+     "new": "Arvin ends the test before the ideal data set is complete and asks what they must know before flight; Milo names the one remaining condition that still requires verification."
+    }
+   ],
+   "flags": [
+    "P1 receives no dialogue (silent beats)."
+   ]
+  },
+  {
+   "id": "BR_S1E03_PS_A02_SC05",
+   "title": null,
+   "file": "data/shows/backyard-rockets-s1/encoded/scenes_e03_public_sky.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "panelPlanSourceShape": "string",
+   "changed": true,
+   "reason": "P3 had Lucia admit she hates the trade, and P4 had Arvin ask only 'And?'; neither line exists. Arvin's line is 'Keep the safer route.'",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Wide establishing panel on the pale Mojave limestone ridge: Lucia kneels over route transparencies with the launch corridor visible far below; Arvin and Milo stand in hard sun beside her.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Lucia draws the safer route away from Glass Basin and marks the Tethergrid intercept geometry; the route protects civilians but visibly bends away from two other reachable community windows.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Milo circles the two lost opportunities rather than letting them disappear from the plan.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Arvin tells her to keep the safer route while Lucia looks from the route to the settlement below and states the consent principle back in operational terms.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 5,
+     "action": "Final panel: Lucia folds the crossed-out route beneath the chosen one and hands the map back to Milo; the two lost windows remain visible through the paper.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Lucia",
+     "text": "This keeps us clear of Glass Basin. Costs us two windows.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Milo",
+     "text": "I'll mark the two lost windows.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Arvin",
+     "text": "Keep the safer route.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Lucia",
+     "text": "We're not putting debris over somebody's house to save our schedule. Safer route.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 4,
+    "JUDGMENT": 0
+   },
+   "characters": {
+    "current": [
+     "@brk.Arvin",
+     "@brk.Milo",
+     "@brk.Lucia"
+    ],
+    "add": [],
+    "proposed": [
+     "@brk.Arvin",
+     "@brk.Milo",
+     "@brk.Lucia"
+    ]
+   },
+   "actionChanges": [
+    {
+     "panel": 3,
+     "old": "Milo circles the two lost opportunities rather than letting them disappear from the plan. Lucia admits she hates the trade instead of selling it as clean.",
+     "new": "Milo circles the two lost opportunities rather than letting them disappear from the plan."
+    },
+    {
+     "panel": 4,
+     "old": "Arvin asks only 'And?' while Lucia looks from the route to the settlement below and states the consent principle back in operational terms.",
+     "new": "Arvin tells her to keep the safer route while Lucia looks from the route to the settlement below and states the consent principle back in operational terms."
+    }
+   ],
+   "flags": [
+    "P1, P5 receive no dialogue (silent beats)."
+   ]
+  },
+  {
+   "id": "BR_S1E03_PS_A02_SC06",
+   "title": null,
+   "file": "data/shows/backyard-rockets-s1/encoded/scenes_e03_public_sky.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "panelPlanSourceShape": "string",
+   "changed": false,
+   "reason": null,
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Open in the control cabin minutes before launch: a plain-language Glass Basin disclosure fills one display while the launch countdown runs on another. The packet visibly lists the suspected trap, draw cap, retaliation risk and ACCEPT / DEFER / REQUEST ANOTHER ROUTE choices.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Arvin transmits; the reply channel breaks into deliberate interference. Milo watches the authorization field stay empty while the countdown crosses a major hold point.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 3,
+     "action": "Close on Milo at the ignition station as he argues that they know the need and can predict the answer; his hand is near—but not on—the launch control.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Arvin rejects the inferred answer and keeps his hand away from the controls. Lucia reaches over and moves the route card to HOLD rather than touching the ignition.",
+     "dialogueIndices": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "panel": 5,
+     "action": "Final silent-width panel: the launch clock passes the last viable moment and nobody moves. The ready rocket remains outside under hard light while the crew deliberately loses the window.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Milo",
+     "text": "They need it. Come on, we know what they’ll decide.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Arvin",
+     "text": "We know what we think they’ll decide. That’s not the same thing.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Lucia",
+     "text": "Let it go.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Milo",
+     "text": "That's twelve hours.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Milo's 'That's twelve hours.' kept in P4 because P5 is authored as a 'silent-width panel'."
+    },
+    {
+     "index": 4,
+     "speaker": "Lucia",
+     "text": "It sucks. It's still their call.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Lucia's answer; P4, keeping P5 silent."
+    }
+   ],
+   "counts": {
+    "CLEAR": 3,
+    "JUDGMENT": 2
+   },
+   "characters": {
+    "current": [
+     "@brk.Arvin",
+     "@brk.Milo",
+     "@brk.Lucia"
+    ],
+    "add": [],
+    "proposed": [
+     "@brk.Arvin",
+     "@brk.Milo",
+     "@brk.Lucia"
+    ]
+   },
+   "actionChanges": [],
+   "flags": [
+    "P1, P2, P5 receive no dialogue (silent beats)."
+   ]
+  },
+  {
+   "id": "BR_S1E03_PS_A03_SC01",
+   "title": null,
+   "file": "data/shows/backyard-rockets-s1/encoded/scenes_e03_public_sky.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "panelPlanSourceShape": "string",
+   "changed": true,
+   "reason": "P4 had Milo needle Arvin about having had twelve hours to edit the line; Milo has no such line.",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "After dark in the control cabin, open on a rough independent Dryline relay finally resolving into a signed Glass Basin packet; three separate local maintenance keys appear one at a time.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Milo verifies each key physically/digitally while reading the community's terms: six hours, purifier only, no agricultural draw. Arvin and Lucia lean in over the same screen rather than receiving a summary later.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Lucia notices the community chose less access than Launch-Shop could technically provide; the restraint is visible in the disabled wider pump options.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Arvin reframes the difference between access and rescue.",
+     "dialogueIndices": [
+      2
+     ]
+    },
+    {
+     "panel": 5,
+     "action": "Final panel: Milo tears the old wider-access note off the board and clips the community's smaller six-hour authorization in its place.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Milo",
+     "text": "Three signatures. Six hours. Purifier only. No farm draw.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Lucia",
+     "text": "They asked for less than we offered.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Arvin",
+     "text": "Then less is what they get.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 3,
+    "JUDGMENT": 0
+   },
+   "characters": {
+    "current": [
+     "@brk.Arvin",
+     "@brk.Milo",
+     "@brk.Lucia"
+    ],
+    "add": [],
+    "proposed": [
+     "@brk.Arvin",
+     "@brk.Milo",
+     "@brk.Lucia"
+    ]
+   },
+   "actionChanges": [
+    {
+     "panel": 4,
+     "old": "Arvin reframes the difference between access and rescue; Milo needles him for having had twelve hours to edit the line, releasing the day's tension without dissolving it.",
+     "new": "Arvin reframes the difference between access and rescue."
+    }
+   ],
+   "flags": [
+    "P1, P5 receive no dialogue (silent beats)."
+   ]
+  },
+  {
+   "id": "BR_S1E03_PS_A03_SC02",
+   "title": null,
+   "file": "data/shows/backyard-rockets-s1/encoded/scenes_e03_public_sky.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "panelPlanSourceShape": "string",
+   "changed": true,
+   "reason": "P3 had Arvin joke about the authority and Milo remind him the abort was his gift; neither line exists. Milo's 'Arv, you're green.' closes his P2 checklist line, so P3 becomes Arvin's silent reaction, which Lucia's 'Regret it later.' then answers.",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Establish the Mojave field launch site under pre-dawn/early light: maintained hand-built rocket, compact support gear and broad open sky. Milo now stands in the center checklist position between Arvin at feed pressure and Lucia at route control.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Milo calls community keys, draw cap and pressure status in sequence while Arvin answers to him on propulsion; show the changed hierarchy through blocking, not exposition.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Arvin acts on Milo's green with a wry look at the new authority.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 4,
+     "action": "Lucia cuts through the exchange with the route clock, waiting for Milo's clearance before committing instead of taking the lead herself.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 5,
+     "action": "Final panel: Milo gives the launch clearance and both older specialists act on it. The rocket remains held for one beat, Milo remains centered in the foreground before ignition.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Milo",
+     "text": "Pressure's steady. Keys are good. Cap is loaded. Arv, you're green.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Lucia",
+     "text": "Regret it later. Route opens in forty.",
+     "panel": 4,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 2,
+    "JUDGMENT": 0
+   },
+   "characters": {
+    "current": [
+     "@brk.Arvin",
+     "@brk.Milo",
+     "@brk.Lucia"
+    ],
+    "add": [],
+    "proposed": [
+     "@brk.Arvin",
+     "@brk.Milo",
+     "@brk.Lucia"
+    ]
+   },
+   "actionChanges": [
+    {
+     "panel": 3,
+     "old": "Milo gives Arvin green and Arvin jokes about the authority; Milo reminds him that the abort was his gift.",
+     "new": "Arvin acts on Milo's green with a wry look at the new authority."
+    }
+   ],
+   "flags": [
+    "P1, P3, P5 receive no dialogue (silent beats)."
+   ]
+  },
+  {
+   "id": "BR_S1E03_PS_A03_SC03",
+   "title": null,
+   "file": "data/shows/backyard-rockets-s1/encoded/scenes_e03_public_sky.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "panelPlanSourceShape": "string",
+   "changed": false,
+   "reason": null,
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Inside the Tethergrid command platform, signed community keys appear in the incoming launch telemetry at the same moment a clean board directive authorizes seizure of the satellite.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Cyrus enlarges the quorum, published cap and local rollback fields. The design is visibly more distributed than the centralized Tetherwell control logic around it.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "A technician highlights the board's seizure order; Cyrus does not dispute it but changes the intercept geometry again to move debris away from Glass Basin.",
+     "dialogueIndices": [
+      1,
+      2
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "The technician locks INTERCEPT AFTER CIVILIAN CLEAR into the field order while Cyrus studies the community-key structure.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 5,
+     "action": "Final panel: the field order transmits; Cyrus closes the board directive and turns to the live intercept feed.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Cyrus",
+     "text": "Community keys.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "TECHNICIAN",
+     "text": "Board order still says seize the satellite.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Cyrus",
+     "text": "Then seize it after they're clear.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    }
+   ],
+   "counts": {
+    "CLEAR": 3,
+    "JUDGMENT": 0
+   },
+   "characters": {
+    "current": [
+     "@brk.Cyrus"
+    ],
+    "add": [],
+    "proposed": [
+     "@brk.Cyrus"
+    ]
+   },
+   "actionChanges": [],
+   "flags": [
+    "P1, P4, P5 receive no dialogue (silent beats)."
+   ]
+  },
+  {
+   "id": "BR_S1E03_PS_A03_SC04",
+   "title": null,
+   "file": "data/shows/backyard-rockets-s1/encoded/scenes_e03_public_sky.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "panelPlanSourceShape": "string",
+   "changed": true,
+   "reason": "P3 had Lucia 'call the shrinking launch window'; her line asks whether they can fly without knowing which.",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "The frame vibrates under test while one telemetry trace breaks into noise and the others remain coherent.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Milo physically checks the suspect sensor mount; Arvin compares independent readings instead of trusting a single screen.",
+     "dialogueIndices": [
+      0,
+      1
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Lucia presses them to decide while continuing to secure the mobile shop for departure.",
+     "dialogueIndices": [
+      2
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "They isolate the bad channel from the go/no-go decision but mark it as a known blind spot.",
+     "dialogueIndices": [
+      3
+     ]
+    },
+    {
+     "panel": 5,
+     "action": "Quiet final panel: Arvin and Milo exchange a look over a machine that is good enough to fly but not perfectly knowable.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Milo",
+     "text": "That channel's lying to us.",
+     "panel": 2,
+     "confidence": "JUDGMENT",
+     "reason": "Milo's call on the bad channel goes with P2, where he checks the sensor mount (P1 is the trace itself)."
+    },
+    {
+     "index": 1,
+     "speaker": "Arvin",
+     "text": "Maybe. Or the mount's shaking it. Everything else says the vehicle is fine.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Lucia",
+     "text": "Can we fly without knowing which?",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Arvin",
+     "text": "We can. I hate it.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Arvin's answer as they isolate the bad channel; P4."
+    }
+   ],
+   "counts": {
+    "CLEAR": 2,
+    "JUDGMENT": 2
+   },
+   "characters": {
+    "current": [
+     "@brk.Arvin",
+     "@brk.Milo",
+     "@brk.Lucia"
+    ],
+    "add": [],
+    "proposed": [
+     "@brk.Arvin",
+     "@brk.Milo",
+     "@brk.Lucia"
+    ]
+   },
+   "actionChanges": [
+    {
+     "panel": 3,
+     "old": "Lucia calls the shrinking launch window while continuing to secure the mobile shop for departure.",
+     "new": "Lucia presses them to decide while continuing to secure the mobile shop for departure."
+    }
+   ],
+   "flags": [
+    "P1, P5 receive no dialogue (silent beats)."
+   ]
+  },
+  {
+   "id": "BR_S1E03_PS_A03_SC05",
+   "title": null,
+   "file": "data/shows/backyard-rockets-s1/encoded/scenes_e03_public_sky.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "panelPlanSourceShape": "string",
+   "changed": false,
+   "reason": null,
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Wide desert panel: Tethergrid disables the small satellite over empty ground, a brief distant event with no settlement beneath it; avoid heroic explosion spectacle.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Cut immediately to the Launch-Shop cabin where the orbital icon disappears from Milo's display. His first reaction is loss, not celebration.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Lucia asks for Glass Basin status. Milo pulls up the local controller: purifier green, six-hour token cached locally, draw cap holding despite the missing spacecraft.",
+     "dialogueIndices": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Arvin crosses to the physical request board and quietly marks the satellite lost instead of the mission failed; the dead orbital icon and live local purifier share the page.",
+     "dialogueIndices": [
+      4,
+      5
+     ]
+    },
+    {
+     "panel": 5,
+     "action": "Final panel: Milo looks once at the dead orbital icon, then closes that window and returns to the still-running local purifier feed.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Milo",
+     "text": "Satellite's gone.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Lucia",
+     "text": "Glass Basin?",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Milo",
+     "text": "Purifier's still up. Local token. Cap's holding.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 3,
+     "speaker": "Arvin",
+     "text": "Don't touch it.",
+     "panel": 3,
+     "confidence": "JUDGMENT",
+     "reason": "Arvin's direct reply to Milo's status; P3 (Arvin is not named until P4)."
+    },
+    {
+     "index": 4,
+     "speaker": "Milo",
+     "text": "So we lost the satellite and they kept the water.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Milo's summary; P4 is where 'the dead orbital icon and live local purifier share the page'."
+    },
+    {
+     "index": 5,
+     "speaker": "Lucia",
+     "text": "The water stayed local. That's the win.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Lucia's answer; P4."
+    }
+   ],
+   "counts": {
+    "CLEAR": 3,
+    "JUDGMENT": 3
+   },
+   "characters": {
+    "current": [
+     "@brk.Arvin",
+     "@brk.Milo",
+     "@brk.Lucia"
+    ],
+    "add": [],
+    "proposed": [
+     "@brk.Arvin",
+     "@brk.Milo",
+     "@brk.Lucia"
+    ]
+   },
+   "actionChanges": [],
+   "flags": [
+    "Speaker not named in the panel action: Arvin (L3) in P3; Milo and Lucia (L4-L5) in P4.",
+    "P1, P5 receive no dialogue (silent beats)."
+   ]
+  },
+  {
+   "id": "BR_S1E03_PS_A03_SC06",
+   "title": null,
+   "file": "data/shows/backyard-rockets-s1/encoded/scenes_e03_public_sky.json.gzb64",
+   "setPromptPanelMode": "clean",
+   "panelPlanSourceShape": "string",
+   "changed": true,
+   "reason": "P2 said everyone moves 'without debate', but Milo argues for the steel and Lucia answers him.",
+   "panelPlan": [
+    {
+     "panel": 1,
+     "action": "Distant pursuit lights appear while the crew is still reading post-test data.",
+     "dialogueIndices": []
+    },
+    {
+     "panel": 2,
+     "action": "Arvin names the few components worth the minutes needed to remove them; everyone moves.",
+     "dialogueIndices": [
+      0
+     ]
+    },
+    {
+     "panel": 3,
+     "action": "Milo looks back at useful steel and tooling they have to abandon.",
+     "dialogueIndices": [
+      1
+     ]
+    },
+    {
+     "panel": 4,
+     "action": "Lucia physically pulls the last case into the tanker as Cyrus's search aircraft cross the far ridge.",
+     "dialogueIndices": [
+      2,
+      3
+     ]
+    },
+    {
+     "panel": 5,
+     "action": "The convoy leaves; abandoned heavy hardware remains behind at the abandoned site, but the irreplaceable parts are gone.",
+     "dialogueIndices": []
+    }
+   ],
+   "lines": [
+    {
+     "index": 0,
+     "speaker": "Arvin",
+     "text": "Sensors, computer, bearings, clean fittings. Leave the steel.",
+     "panel": 2,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 1,
+     "speaker": "Milo",
+     "text": "I can use that steel.",
+     "panel": 3,
+     "confidence": "CLEAR"
+    },
+    {
+     "index": 2,
+     "speaker": "Lucia",
+     "text": "Not if you're in a cell.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Lucia's rebuttal as she pulls the last case in; P4."
+    },
+    {
+     "index": 3,
+     "speaker": "Arvin",
+     "text": "Move.",
+     "panel": 4,
+     "confidence": "JUDGMENT",
+     "reason": "Arvin's last word; P4."
+    }
+   ],
+   "counts": {
+    "CLEAR": 2,
+    "JUDGMENT": 2
+   },
+   "characters": {
+    "current": [
+     "@brk.Arvin",
+     "@brk.Milo",
+     "@brk.Lucia"
+    ],
+    "add": [],
+    "proposed": [
+     "@brk.Arvin",
+     "@brk.Milo",
+     "@brk.Lucia"
+    ]
+   },
+   "actionChanges": [
+    {
+     "panel": 2,
+     "old": "Arvin names the few components worth the minutes needed to remove them; everyone moves without debate.",
+     "new": "Arvin names the few components worth the minutes needed to remove them; everyone moves."
+    }
+   ],
+   "flags": [
+    "P1, P5 receive no dialogue (silent beats)."
+   ]
+  }
+ ]
+}
