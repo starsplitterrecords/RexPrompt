@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-01T16:15:29Z",
+  "updatedAt": "2026-12-01T16:18:57Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -229,7 +229,7 @@
       "role": "img",
       "series": "division-threshold",
       "priority": "P1",
-      "status": "queued",
+      "status": "blocked",
       "executor": {
         "platform": "image-system",
         "context": "Image production system"
@@ -244,15 +244,27 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-12-01T16:18:43Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned from the 2026-11-28 weekly audit and repository review"
+        },
+        {
+          "at": "2026-12-01T16:18:43Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on publisher: 2026-12-01 status sweep: DT teaser image is missing (operations/repairs/division-threshold-i01.md); publisher to say whether one exists or it must be made; Division Threshold postponed"
         }
-      ]
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "information",
+        "detail": "2026-12-01 status sweep: DT teaser image is missing (operations/repairs/division-threshold-i01.md); publisher to say whether one exists or it must be made; Division Threshold postponed",
+        "since": "2026-12-01T16:18:43Z"
+      }
     },
     {
       "id": "OPS-0006",
@@ -260,7 +272,7 @@
       "role": "img",
       "series": "shattering",
       "priority": "P1",
-      "status": "queued",
+      "status": "blocked",
       "executor": {
         "platform": "image-system",
         "context": "Image production system"
@@ -274,15 +286,27 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-12-01T16:18:43Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned from the 2026-11-28 weekly audit and repository review"
+        },
+        {
+          "at": "2026-12-01T16:18:43Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on publisher: 2026-12-01 status sweep: does an approved Shattering I1 cover exist anywhere?"
         }
-      ]
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "information",
+        "detail": "2026-12-01 status sweep: does an approved Shattering I1 cover exist anywhere?",
+        "since": "2026-12-01T16:18:43Z"
+      }
     },
     {
       "id": "OPS-0007",
@@ -425,7 +449,7 @@
       ],
       "evidence": [],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T21:05:02Z",
+      "updatedAt": "2026-12-01T16:18:43Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -450,6 +474,12 @@
           "by": "web",
           "status": "blocked",
           "note": "Vikings I2 release candidate (Visions #165) is also blocked: OPS-0041 repairs needed."
+        },
+        {
+          "at": "2026-12-01T16:18:43Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "2026-12-01 status sweep: still blocked: RF I2 (OPS-0038) and Vikings I2 (OPS-0041) repairs not done"
         }
       ],
       "blockedBy": {
@@ -548,7 +578,7 @@
       "role": "web",
       "series": "forces-of-darkness-llc",
       "priority": "P2",
-      "status": "in_progress",
+      "status": "done",
       "executor": {
         "platform": "human",
         "context": "Publisher"
@@ -560,9 +590,11 @@
       ],
       "approvalBoundary": "Unpublished Forces of Darkness artwork must not be exposed publicly.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "2026-12-01 status sweep: Visions #160 merged (ebec931); reader live, strip 1 released 12-01"
+      ],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-29T16:53:35Z",
+      "updatedAt": "2026-12-01T16:18:42Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -581,6 +613,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "Publisher 2026-11-29: approved shipping the Forces of Darkness reader; COS to use judgement. WEB makes PR #160 merge-ready (OPS-0051); publisher merges after preview."
+        },
+        {
+          "at": "2026-12-01T16:18:42Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
@@ -622,7 +660,7 @@
       "role": "ref",
       "series": "low-tide-signal",
       "priority": "P2",
-      "status": "queued",
+      "status": "blocked",
       "executor": {
         "platform": "image-system",
         "context": "Image production system"
@@ -636,15 +674,27 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-12-01T16:18:43Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned from the 2026-11-28 weekly audit and repository review"
+        },
+        {
+          "at": "2026-12-01T16:18:43Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on publisher: 2026-12-01 status sweep: publisher will supply proper Low Tide character sheets (12-01)"
         }
-      ]
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "information",
+        "detail": "2026-12-01 status sweep: publisher will supply proper Low Tide character sheets (12-01)",
+        "since": "2026-12-01T16:18:43Z"
+      }
     },
     {
       "id": "OPS-0014",
@@ -769,7 +819,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T17:08:47Z",
+      "updatedAt": "2026-12-01T16:18:43Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -788,6 +838,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "Publisher decision 2026-11-28: a single Star Splitter Visions brand account for now, not per-series accounts. Charter drafting can proceed; channels and posting approval rules come back to the publisher."
+        },
+        {
+          "at": "2026-12-01T16:18:43Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "2026-12-01 status sweep: no work since 11-28; charter still to draft"
         }
       ]
     },
@@ -811,7 +867,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T17:12:57Z",
+      "updatedAt": "2026-12-01T16:18:43Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -842,6 +898,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "Next: ENG proposal comparing (a) separate image-store repositories, same GitHub API and raw URLs, each kept small; (b) object storage with signed uploads; (c) Git LFS with a rebuilt upload path. Weekly audit reports repository size."
+        },
+        {
+          "at": "2026-12-01T16:18:43Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "2026-12-01 status sweep: publisher: keep current storage for now; plan only — no work since 11-28"
         }
       ]
     },
@@ -881,7 +943,7 @@
       "role": "eng",
       "series": null,
       "priority": "P1",
-      "status": "in_progress",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": "Claude Code session"
@@ -894,9 +956,11 @@
       ],
       "approvalBoundary": "Operations tooling only.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "2026-12-01 status sweep: ledger, agents and operations dashboard built and in daily use (#394 onward)"
+      ],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-12-01T16:18:42Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -909,6 +973,12 @@
           "by": "eng",
           "status": "in_progress",
           "note": "Started"
+        },
+        {
+          "at": "2026-12-01T16:18:42Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
@@ -1049,7 +1119,7 @@
         "Scheduled task 'Visions weekly production audit': Saturdays 07:24 America/New_York, fresh session per run, first run 2026-12-05; output is a dated report and one PR"
       ],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T16:42:48Z",
+      "updatedAt": "2026-12-01T16:18:43Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -1074,6 +1144,12 @@
           "by": "cos",
           "status": "review",
           "note": "Submitted for review"
+        },
+        {
+          "at": "2026-12-01T16:18:43Z",
+          "by": "cos",
+          "status": "review",
+          "note": "2026-12-01 status sweep: scheduled task exists (Saturdays 07:24 ET, fresh session). Risk: fresh sessions could not push to Visions on 12-01 — verify the 12-05 run can open its PR"
         }
       ]
     },
@@ -1125,7 +1201,7 @@
       "role": "img",
       "series": null,
       "priority": "P1",
-      "status": "queued",
+      "status": "blocked",
       "executor": {
         "platform": "image-system",
         "context": "Image production system"
@@ -1140,15 +1216,27 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T17:21:10Z",
-      "updatedAt": "2026-11-28T17:21:10Z",
+      "updatedAt": "2026-12-01T16:18:43Z",
       "checkpoints": [
         {
           "at": "2026-11-28T17:21:10Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-01T16:18:43Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on publisher: 2026-12-01 status sweep: complete originals of AZR_S1E01_P11 and VIK_S1I01_P09 needed; both block GlobalComix export"
         }
-      ]
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "information",
+        "detail": "2026-12-01 status sweep: complete originals of AZR_S1E01_P11 and VIK_S1I01_P09 needed; both block GlobalComix export",
+        "since": "2026-12-01T16:18:43Z"
+      }
     },
     {
       "id": "OPS-0026",
@@ -1202,7 +1290,7 @@
       "role": "cos",
       "series": null,
       "priority": "P2",
-      "status": "review",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": "Claude Code session"
@@ -1216,10 +1304,11 @@
       "approvalBoundary": "No change to the publisher's source documents; adaptations only after decisions.",
       "dependsOn": [],
       "evidence": [
-        "Adapted skills merged (#405); masterPolicy, production/masters/manifest.json, production-master-core.js, tools/master_status.cjs and dashboard counts on branch production/draft-vs-master-20261128"
+        "Adapted skills merged (#405); masterPolicy, production/masters/manifest.json, production-master-core.js, tools/master_status.cjs and dashboard counts on branch production/draft-vs-master-20261128",
+        "2026-12-01 status sweep: source standards adapted into skills (#405, #412)"
       ],
       "createdAt": "2026-11-28T19:56:03Z",
-      "updatedAt": "2026-11-28T20:06:08Z",
+      "updatedAt": "2026-12-01T16:18:42Z",
       "checkpoints": [
         {
           "at": "2026-11-28T19:56:03Z",
@@ -1262,6 +1351,12 @@
           "by": "cos",
           "status": "review",
           "note": "Submitted for review"
+        },
+        {
+          "at": "2026-12-01T16:18:42Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
@@ -1442,7 +1537,7 @@
       "role": "eng",
       "series": null,
       "priority": "P2",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -1455,15 +1550,23 @@
       ],
       "approvalBoundary": "No creative or production-data change.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "2026-12-01 status sweep: streamline pass 2 merged (#411)"
+      ],
       "createdAt": "2026-11-28T20:49:51Z",
-      "updatedAt": "2026-11-28T20:49:51Z",
+      "updatedAt": "2026-12-01T16:18:43Z",
       "checkpoints": [
         {
           "at": "2026-11-28T20:49:51Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-01T16:18:43Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
@@ -1488,13 +1591,19 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T20:49:51Z",
-      "updatedAt": "2026-11-28T20:49:51Z",
+      "updatedAt": "2026-12-01T16:18:43Z",
       "checkpoints": [
         {
           "at": "2026-11-28T20:49:51Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-01T16:18:43Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "2026-12-01 status sweep: pass 3a merged (#412); 3b (slim mastering record, proof tool on grading engine) not started"
         }
       ]
     },
@@ -1504,7 +1613,7 @@
       "role": "eng",
       "series": null,
       "priority": "P3",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -1518,9 +1627,11 @@
       "dependsOn": [
         "OPS-0028"
       ],
-      "evidence": [],
+      "evidence": [
+        "2026-12-01 status sweep: GlobalComix exporter merged (#427); OPS-0028 settled the standard"
+      ],
       "createdAt": "2026-11-28T20:49:51Z",
-      "updatedAt": "2026-11-29T11:02:14Z",
+      "updatedAt": "2026-12-01T16:18:43Z",
       "checkpoints": [
         {
           "at": "2026-11-28T20:49:51Z",
@@ -1533,6 +1644,12 @@
           "by": "cos",
           "status": "queued",
           "note": "Exporter merged in #427 (tools/export_globalcomix.py, profile globalcomix-web-v1). Still waiting for the publisher to confirm GlobalComix File Requirements (OPS-0028)."
+        },
+        {
+          "at": "2026-12-01T16:18:43Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
@@ -1542,7 +1659,7 @@
       "role": "img",
       "series": null,
       "priority": "P1",
-      "status": "queued",
+      "status": "in_progress",
       "executor": {
         "platform": "image-system",
         "context": "Image production system"
@@ -1557,13 +1674,19 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T21:02:27Z",
-      "updatedAt": "2026-11-28T21:02:27Z",
+      "updatedAt": "2026-12-01T16:18:43Z",
       "checkpoints": [
         {
           "at": "2026-11-28T21:02:27Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-01T16:18:43Z",
+          "by": "img",
+          "status": "in_progress",
+          "note": "2026-12-01 status sweep: produced so far: RF I3 complete (now regenerating), AZR I2 complete, SUN I1 complete, VIK I3 18/21, RF I4 13/36, SUN I2 12/23, FoD V01 24/25, V02 10/25"
         }
       ]
     },
@@ -1729,7 +1852,7 @@
       "role": "publisher",
       "series": "rex-fleet",
       "priority": "P2",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "human",
         "context": "Publisher"
@@ -1741,9 +1864,11 @@
       ],
       "approvalBoundary": "Creative decisions only.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "2026-12-01 status sweep: publisher: leave for now; none of the drifted looks are canon"
+      ],
       "createdAt": "2026-11-28T21:03:23Z",
-      "updatedAt": "2026-11-30T17:55:09Z",
+      "updatedAt": "2026-12-01T16:18:43Z",
       "checkpoints": [
         {
           "at": "2026-11-28T21:03:23Z",
@@ -1762,6 +1887,12 @@
           "by": "cos",
           "status": "queued",
           "note": "Publisher 2026-11-30: leave for now; none of the drifted looks are canon."
+        },
+        {
+          "at": "2026-12-01T16:18:43Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
@@ -1860,7 +1991,7 @@
       "role": "publisher",
       "series": "division-threshold",
       "priority": "P1",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "human",
         "context": "Publisher"
@@ -1873,9 +2004,11 @@
       ],
       "approvalBoundary": "Creative and canon decision.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "2026-12-01 status sweep: decided (write back all art lettering) and compiled (#474)"
+      ],
       "createdAt": "2026-11-28T21:15:04Z",
-      "updatedAt": "2026-11-30T17:55:09Z",
+      "updatedAt": "2026-12-01T16:18:43Z",
       "checkpoints": [
         {
           "at": "2026-11-28T21:15:04Z",
@@ -1906,6 +2039,12 @@
           "by": "cos",
           "status": "queued",
           "note": "Publisher 2026-11-30: write back ALL of the approved art's lettering — the images are more current than the recipes. White padding bands are not acceptable (repair)."
+        },
+        {
+          "at": "2026-12-01T16:18:43Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
@@ -1933,7 +2072,7 @@
       ],
       "evidence": [],
       "createdAt": "2026-11-28T21:15:05Z",
-      "updatedAt": "2026-11-28T21:36:24Z",
+      "updatedAt": "2026-12-01T16:18:43Z",
       "checkpoints": [
         {
           "at": "2026-11-28T21:15:05Z",
@@ -1946,6 +2085,12 @@
           "by": "cos",
           "status": "queued",
           "note": "Publisher insight 2026-11-28: writing was likely improved at generation time and not written back. Lettering differences may be adopted into recipes instead of repaired in art; this repair list shrinks to real defects once the write-back proposals (OPS-0048) are approved."
+        },
+        {
+          "at": "2026-12-01T16:18:43Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "2026-12-01 status sweep: repair list in operations/repairs/division-threshold-i01.md; Division Threshold postponed"
         }
       ]
     },
@@ -2346,7 +2491,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-29T17:15:23Z",
-      "updatedAt": "2026-12-01T11:34:23Z",
+      "updatedAt": "2026-12-01T16:18:43Z",
       "checkpoints": [
         {
           "at": "2026-11-29T17:15:23Z",
@@ -2377,6 +2522,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "2026-12-01: the fresh-session scheduled task could not push (no write access to StarSplitterVisions). COS released strip 1 manually (Visions 6ecaf00, Vercel deploy succeeded). Replaced the schedule with a task that fires into the COS session (trig_01GyyWcELNSvdAUSPEAgzQ1B); old task disabled. Permanent fix: give scheduled tasks push access to StarSplitterVisions."
+        },
+        {
+          "at": "2026-12-01T16:18:43Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "2026-12-01 status sweep: strip 1 released manually; new task fires into the COS session; first automated release 2026-12-02 to verify"
         }
       ]
     },
@@ -2386,7 +2537,7 @@
       "role": "publisher",
       "series": "rex-fleet",
       "priority": "P1",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "human",
         "context": "Publisher"
@@ -2398,9 +2549,11 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "2026-12-01 status sweep: decided (regenerate); I3 punched up and compiled (#479); regeneration package issued (#481)"
+      ],
       "createdAt": "2026-11-30T04:01:16Z",
-      "updatedAt": "2026-11-30T18:19:13Z",
+      "updatedAt": "2026-12-01T16:18:43Z",
       "checkpoints": [
         {
           "at": "2026-11-30T04:01:16Z",
@@ -2419,6 +2572,12 @@
           "by": "cos",
           "status": "queued",
           "note": "I3 punch-up proposal merged (operations/rex-fleet-punchup/i03/). Publisher to approve; calls: P17 Resident as Richard's defender; keep or cut P01 Resident's elderly mother, P06 'twenty-three' heated rooms, P11 'since we were kids'. Then COS compiles and builds the regeneration package (P01–P27, P28 single-panel repair, P29)."
+        },
+        {
+          "at": "2026-12-01T16:18:43Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
@@ -2428,7 +2587,7 @@
       "role": "publisher",
       "series": "sunforge-outlaw",
       "priority": "P1",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "human",
         "context": "Publisher"
@@ -2440,9 +2599,11 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "2026-12-01 status sweep: art dialogue written back, O'Leary, cover authority (#472); repairs listed in operations/repairs/sunforge-outlaw-i01.md"
+      ],
       "createdAt": "2026-11-30T04:02:33Z",
-      "updatedAt": "2026-11-30T17:55:09Z",
+      "updatedAt": "2026-12-01T16:18:43Z",
       "checkpoints": [
         {
           "at": "2026-11-30T04:02:33Z",
@@ -2455,6 +2616,12 @@
           "by": "cos",
           "status": "queued",
           "note": "Publisher 2026-11-30: write the art's dialogue back (13 units + P21); O'Leary spelling; cover: write back (art governs). Clean Keeper sheets without printed names will be supplied by the publisher. Repairs stand: P08 dup, P16–P20 shifted, 3 missing scenes, P01 'KAEL MACK', Jessie P10."
+        },
+        {
+          "at": "2026-12-01T16:18:43Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
@@ -2584,7 +2751,7 @@
       "role": "wr",
       "series": "rex-fleet",
       "priority": "P1",
-      "status": "in_progress",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": "WR"
@@ -2596,9 +2763,11 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "2026-12-01 status sweep: I4 punch-up compiled (#458)"
+      ],
       "createdAt": "2026-11-30T12:45:10Z",
-      "updatedAt": "2026-11-30T12:57:46Z",
+      "updatedAt": "2026-12-01T16:18:43Z",
       "checkpoints": [
         {
           "at": "2026-11-30T12:45:10Z",
@@ -2611,6 +2780,12 @@
           "by": "wr",
           "status": "in_progress",
           "note": "Started"
+        },
+        {
+          "at": "2026-12-01T16:18:43Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
@@ -2620,7 +2795,7 @@
       "role": "wr",
       "series": "rex-fleet",
       "priority": "P2",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": "WR"
@@ -2632,15 +2807,23 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "2026-12-01 status sweep: I5–I12 punch-up compiled (#467)"
+      ],
       "createdAt": "2026-11-30T12:45:10Z",
-      "updatedAt": "2026-11-30T12:45:10Z",
+      "updatedAt": "2026-12-01T16:18:43Z",
       "checkpoints": [
         {
           "at": "2026-11-30T12:45:10Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-01T16:18:43Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
@@ -2726,7 +2909,7 @@
       "role": "publisher",
       "series": "rex-fleet",
       "priority": "P1",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "human",
         "context": "Publisher"
@@ -2738,9 +2921,11 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "2026-12-01 status sweep: approved and compiled (#467)"
+      ],
       "createdAt": "2026-11-30T13:44:10Z",
-      "updatedAt": "2026-11-30T17:55:08Z",
+      "updatedAt": "2026-12-01T16:18:43Z",
       "checkpoints": [
         {
           "at": "2026-11-30T13:44:10Z",
@@ -2753,6 +2938,12 @@
           "by": "cos",
           "status": "queued",
           "note": "Publisher 2026-11-30: I5–I12 approved with decisions 2–9 and 10 (generic Shard officers). 'Not done yet' — further passes expected. COS compiles."
+        },
+        {
+          "at": "2026-12-01T16:18:43Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
@@ -2800,7 +2991,7 @@
       "role": "publisher",
       "series": "vikings-2026",
       "priority": "P3",
-      "status": "queued",
+      "status": "blocked",
       "executor": {
         "platform": "human",
         "context": "Publisher"
@@ -2814,7 +3005,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-30T17:59:16Z",
-      "updatedAt": "2026-11-30T18:07:04Z",
+      "updatedAt": "2026-12-01T16:18:43Z",
       "checkpoints": [
         {
           "at": "2026-11-30T17:59:16Z",
@@ -2827,8 +3018,20 @@
           "by": "cos",
           "status": "queued",
           "note": "Publisher 2026-11-30: inset — publisher will choose and provide; checkboxes relevant to Issue 2's story; page goes before the P23 teaser; label CR-2 (CR = Case Record, from the DTI-CR-26 'Case Record and Creative Disposition' form)."
+        },
+        {
+          "at": "2026-12-01T16:18:43Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on publisher: 2026-12-01 status sweep: publisher to choose and provide the inset"
         }
-      ]
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "information",
+        "detail": "2026-12-01 status sweep: publisher to choose and provide the inset",
+        "since": "2026-12-01T16:18:43Z"
+      }
     },
     {
       "id": "OPS-0066",
@@ -2836,7 +3039,7 @@
       "role": "publisher",
       "series": null,
       "priority": "P1",
-      "status": "queued",
+      "status": "blocked",
       "executor": {
         "platform": "human",
         "context": "Publisher"
@@ -2850,15 +3053,27 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-30T18:07:04Z",
-      "updatedAt": "2026-11-30T18:07:04Z",
+      "updatedAt": "2026-12-01T16:18:43Z",
       "checkpoints": [
         {
           "at": "2026-11-30T18:07:04Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-01T16:18:43Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on publisher: 2026-12-01 status sweep: VIK I3 P01 fixed; RF I3 P08/P10 fixed by regeneration; still to clear: SUN_S1E01_P08, DT_E001_INTRO, LTS_C01_EDITOR_OPEN, RF_I02_CAST"
         }
-      ]
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "publisher-decision",
+        "detail": "2026-12-01 status sweep: VIK I3 P01 fixed; RF I3 P08/P10 fixed by regeneration; still to clear: SUN_S1E01_P08, DT_E001_INTRO, LTS_C01_EDITOR_OPEN, RF_I02_CAST",
+        "since": "2026-12-01T16:18:43Z"
+      }
     },
     {
       "id": "OPS-0067",
@@ -2866,7 +3081,7 @@
       "role": "publisher",
       "series": "sunforge-outlaw",
       "priority": "P2",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "human",
         "context": "Publisher"
@@ -2878,15 +3093,23 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "2026-12-01 status sweep: approved and compiled (#480); Alec's daughter left unset"
+      ],
       "createdAt": "2026-11-30T18:07:04Z",
-      "updatedAt": "2026-11-30T18:07:04Z",
+      "updatedAt": "2026-12-01T16:18:43Z",
       "checkpoints": [
         {
           "at": "2026-11-30T18:07:04Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-01T16:18:43Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
@@ -2940,7 +3163,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-30T19:49:51Z",
-      "updatedAt": "2026-11-30T20:40:53Z",
+      "updatedAt": "2026-12-01T16:18:43Z",
       "checkpoints": [
         {
           "at": "2026-11-30T19:49:51Z",
@@ -2953,6 +3176,12 @@
           "by": "cos",
           "status": "queued",
           "note": "Publisher 2026-11-30: S04 may be published (strip 4, Dec 4); RF_I04_P01 teapot intended; VIK_S1E03_P13, AZR_S1E02_P15 (ponytail and trainer accepted), FOD_V01_S07 and S11: write back (WR in progress). SUN_S1E02_COVER: regenerate. RF_I04_CAST: regenerate — its template matches nothing. Open: RF_I04_P01 Mother's old-script lines."
+        },
+        {
+          "at": "2026-12-01T16:18:43Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "2026-12-01 status sweep: write-backs compiled (#485); open: RF_I04_P01 Mother's two old-script lines (keep as drawn or regenerate)"
         }
       ]
     },
@@ -2962,7 +3191,7 @@
       "role": "publisher",
       "series": "rex-fleet",
       "priority": "P2",
-      "status": "queued",
+      "status": "blocked",
       "executor": {
         "platform": "human",
         "context": "Publisher"
@@ -2976,15 +3205,27 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-30T20:40:54Z",
-      "updatedAt": "2026-11-30T20:40:54Z",
+      "updatedAt": "2026-12-01T16:18:43Z",
       "checkpoints": [
         {
           "at": "2026-11-30T20:40:54Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-01T16:18:43Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on publisher: 2026-12-01 status sweep: proposal: released I1 cast layout with each issue's roster"
         }
-      ]
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "publisher-decision",
+        "detail": "2026-12-01 status sweep: proposal: released I1 cast layout with each issue's roster",
+        "since": "2026-12-01T16:18:43Z"
+      }
     },
     {
       "id": "OPS-0071",
@@ -3019,6 +3260,134 @@
           "by": "cos",
           "status": "cancelled",
           "note": "Publisher 2026-12-01: not approved — publisher will do better (both the Low Tide references and the LTS C01 / BR I3 mapping). Proposals stay in operations/panel-mapping/2026-12-01/ for reference only."
+        }
+      ]
+    },
+    {
+      "id": "OPS-0072",
+      "title": "Authorize lock acceptance: RF_I04_P03, RF_I04_P04, VIK_S1E03_P01",
+      "role": "publisher",
+      "series": null,
+      "priority": "P1",
+      "status": "done",
+      "executor": {
+        "platform": "human",
+        "context": "Publisher"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher confirms the 2026-12-01 replacements so COS runs approved_bytes_lock accept; the Approved images check fails until then"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [
+        "Publisher authorized 2026-12-01; accepted in the lock"
+      ],
+      "createdAt": "2026-12-01T16:18:43Z",
+      "updatedAt": "2026-12-01T16:18:57Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-01T16:18:43Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-01T16:18:57Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0073",
+      "title": "Extend FoD schedule with V01 S19–S24 (strips 19–24)",
+      "role": "web",
+      "series": "forces-of-darkness-llc",
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "WEB"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Visions PR merged before 2026-12-19"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-01T16:18:43Z",
+      "updatedAt": "2026-12-01T16:18:43Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-01T16:18:43Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0074",
+      "title": "QA 2026-12-01 approvals and Azure Reach I2 release candidate",
+      "role": "qa",
+      "series": null,
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "QA"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "operations/qa/2026-12-01-*.md merged; verdict for Azure I2"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-01T16:18:43Z",
+      "updatedAt": "2026-12-01T16:18:43Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-01T16:18:43Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0075",
+      "title": "Repair Sunforge I1 per operations/repairs/sunforge-outlaw-i01.md",
+      "role": "img",
+      "series": "sunforge-outlaw",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "image-system",
+        "context": "IMG Sunforge Outlaw"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "P08 duplicate, P16–P20 shifted, missing scenes, P01 name, Jessie P10 repaired and approved"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-01T16:18:43Z",
+      "updatedAt": "2026-12-01T16:18:43Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-01T16:18:43Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
         }
       ]
     }
