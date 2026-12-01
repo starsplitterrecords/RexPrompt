@@ -1,21 +1,5 @@
 name: Refresh production dashboard inventories
 on:
-  pull_request:
-    paths:
-      - 'data/shows.json'
-      - 'data/shows/**'
-      - 'production/drafts/**'
-      - 'production/references/**'
-      - 'production/book-manifests.json'
-      - 'production/issue-structure.json'
-      - 'tools/audit_portfolio_books.cjs'
-      - 'issue-publishing.js'
-      - 'production/released-links.json'
-      - 'production/portfolio-recipe-inventory.json'
-      - 'production/portfolio-source-quality.json'
-      - 'tools/audit_all_series_production.cjs'
-      - 'tools/build_portfolio_source_quality.cjs'
-      - '.github/workflows/refresh-production-dashboard.yml'
   push:
     branches: [main]
     paths:
@@ -35,18 +19,18 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: dashboard-refresh-${{ github.event.pull_request.number || github.ref }}
+  group: dashboard-refresh-${{ github.ref }}
   cancel-in-progress: false
 jobs:
   refresh:
-    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
-    # Regenerates derived snapshots only. Checks live elsewhere and must never
+    # Runs on main only (after merge): committing snapshots onto PR branches collided with
+    # concurrent pushes. Regenerates derived snapshots only. Checks live elsewhere and must never
     # block this refresh (a failing check froze inventories from 2026-11-09 to 11-28).
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: ${{ github.event_name == 'pull_request' && github.head_ref || github.ref_name }}
+          ref: ${{ github.ref_name }}
           persist-credentials: true
       - uses: actions/setup-node@v4
         with:
@@ -62,7 +46,7 @@ jobs:
       - name: Save refreshed snapshots on the source branch
         shell: bash
         env:
-          TARGET_BRANCH: ${{ github.event_name == 'pull_request' && github.head_ref || github.ref_name }}
+          TARGET_BRANCH: ${{ github.ref_name }}
         run: |
           set -eu
           git add tools/fixtures/approved-draft-blob-locks.json production/portfolio-recipe-inventory.json production/portfolio-source-quality.json production/book-manifests.json production/issue-structure.json
