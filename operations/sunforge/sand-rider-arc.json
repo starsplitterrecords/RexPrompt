@@ -1,0 +1,850 @@
+{
+  "proposal": "Sunforge Outlaw: the Sand Rider as a distant follower",
+  "date": "2026-12-02",
+  "status": "proposal (Option B): not compiled; nothing applied to data/",
+  "sourceRevision": "318a67aa",
+  "fieldConvention": "For pages_eNN.json and covers.json records, field is relative to the record with that id. For characters.json, field is relative to characters[recordId], except op 'delete', whose field is the top-level key. For series.json, field is relative to the file root. 'old' is the exact current value at sourceRevision; 'new' is the full replacement value.",
+  "verified": "Dry-run apply of every edit to a scratch copy at sourceRevision: every 'old' matched; afterward no record references C_sun_sandrider, and 'Sand Rider' remains only in the character entry, series trajectory, direction notes and the I2 P20 sighting.",
+  "characterOption": "M2: keep record id C_sun_rider, rename it Sand Rider with handle @sun.sandrider, delete C_sun_sandrider",
+  "groups": {
+    "A-character": "merge the two figures (required)",
+    "B0-I2-approved-text-only": "approved P01-P10 directionInline wording (optional, text only, no art change)",
+    "B-I2-direction": "unapproved P11-P20 directionInline",
+    "C-I2-staging": "move the camp staging and the pistol beat from the Sand Rider to the old vaquero from P07",
+    "D-sighting": "first appearance: I2 P20 closing panel",
+    "E-cover": "I2 cover recipe (approved art; regeneration already ordered)",
+    "F-recommended": "recommended later sightings",
+    "G-optional": "optional extra sighting",
+    "H-consistency": "cast id on an existing rider panel"
+  },
+  "edits": [
+    {
+      "group": "A-character",
+      "recordId": "C_sun_rider",
+      "file": "data/shows/sunforge-outlaw-s1/characters.json",
+      "field": "name",
+      "op": "replace",
+      "old": "The Rider",
+      "new": "Sand Rider",
+      "approvedUnit": false,
+      "artChange": "none"
+    },
+    {
+      "group": "A-character",
+      "recordId": "C_sun_rider",
+      "file": "data/shows/sunforge-outlaw-s1/characters.json",
+      "field": "handle",
+      "op": "replace",
+      "old": "@sun.rider",
+      "new": "@sun.sandrider",
+      "approvedUnit": false,
+      "artChange": "none",
+      "note": "Handle moves from the retired C_sun_sandrider entry; apply together with the delete below."
+    },
+    {
+      "group": "A-character",
+      "recordId": "C_sun_rider",
+      "file": "data/shows/sunforge-outlaw-s1/characters.json",
+      "field": "role",
+      "op": "replace",
+      "old": "later-stage distant figure whose repeated spatial behavior becomes the first element the group cannot comfortably reduce to social manipulation, coincidence or ordinary pursuit",
+      "new": "lone horseman who follows behind the travelers across the Sunfields, seen only at a distance until they eventually meet him; the harder anyone approaches, the farther away he seems. Not a member of Los Lagartos or any community the travelers visit.",
+      "approvedUnit": false,
+      "artChange": "none"
+    },
+    {
+      "group": "A-character",
+      "recordId": "C_sun_rider",
+      "file": "data/shows/sunforge-outlaw-s1/characters.json",
+      "field": "voice",
+      "op": "replace",
+      "old": "No confirmed dialogue in early appearances.",
+      "new": "Does not speak before the meeting.",
+      "approvedUnit": false,
+      "artChange": "none"
+    },
+    {
+      "group": "A-character",
+      "recordId": "C_sun_rider",
+      "file": "data/shows/sunforge-outlaw-s1/characters.json",
+      "field": "visual",
+      "op": "replace",
+      "old": "single distant mounted or rider-like silhouette against the Sunfields horizon; details remain unreadable at first, with no visible glow or spectral anatomy",
+      "new": "lone horseman on a pale dust-colored horse, always seen at a distance; face fully covered by a dust-colored wrap under a low hat brim, long layered canvas duster; heat haze and blowing dust soften his edges so he reads almost spectral, yet he stays a physical rider with no glow, transparency or supernatural anatomy, and his face is never visible",
+      "approvedUnit": false,
+      "artChange": "none"
+    },
+    {
+      "group": "A-character",
+      "recordId": "C_sun_sandrider",
+      "file": "data/shows/sunforge-outlaw-s1/characters.json",
+      "field": "C_sun_sandrider",
+      "op": "delete",
+      "old": {
+        "name": "Sand Rider",
+        "handle": "@sun.sandrider",
+        "role": "ordinary Cinder Basin scout and member of the Los Lagartos community; not the later distant Rider mystery",
+        "voice": "brief, concrete observations; dry familiarity with Lagartos custom",
+        "visual": "lean weathered ordinary human scout in layered canvas, wrapped face protection, sun goggles and wind-worn travel gear; visually distinct from the later distant Rider"
+      },
+      "new": null,
+      "approvedUnit": false,
+      "artChange": "none",
+      "note": "Retire the ordinary-Lagartos-scout entry; after the I2 edits below nothing references it."
+    },
+    {
+      "group": "A-character",
+      "recordId": "series",
+      "file": "data/shows/sunforge-outlaw-s1/series.json",
+      "field": "characterTrajectories.Rider",
+      "op": "replace",
+      "old": "A later-stage distant figure, separate from the ordinary Sand Rider. The Rider should not be introduced as mystical lore; the impossibility emerges from repeated spatial behavior that no one can reconcile with normal pursuit.",
+      "new": "The Sand Rider: a lone horseman who follows behind the travelers. From Issue 2 he is glimpsed only in the far distance as they leave a place, and nobody in the rig remarks on him. Issue 8 is his story: approaching him makes him seem farther away, abandoning pursuit brings him nearer, and Raina's Red Wash sighting shows he predates the identity operation. The impossibility emerges from repeated spatial behavior, not mystical lore. He does not speak before the eventual meeting.",
+      "approvedUnit": false,
+      "artChange": "none"
+    },
+    {
+      "group": "B0-I2-approved-text-only",
+      "recordId": "SUN_S1E02_P01",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "directionInline[0].text",
+      "op": "replace",
+      "old": "Maintain immediate panel-to-panel visual and weapon continuity. One-issue Los Lagartos anchors: Pilar older with one gray braid and patched red apron; Rosa with dark curls and faded green headwrap; Mateo stocky middle-aged with dark canvas vest; Nico slim young adult with ocher scarf and a single plain holstered sidearm. Sand Rider is an ordinary human scout in canvas and goggles, not the later Rider. No unscripted readable text. Narrator states mundane facts and dry irony, never a theory of the mystery.",
+      "new": "Maintain immediate panel-to-panel visual and weapon continuity. One-issue Los Lagartos anchors: Pilar older with one gray braid and patched red apron; Rosa with dark curls and faded green headwrap; Mateo stocky middle-aged with dark canvas vest; Nico slim young adult with ocher scarf and a single plain holstered sidearm. The Sand Rider does not appear on this page. No unscripted readable text. Narrator states mundane facts and dry irony, never a theory of the mystery.",
+      "approvedUnit": true,
+      "artChange": "none",
+      "note": "Optional, text only; the approved art already has no Sand Rider."
+    },
+    {
+      "group": "B0-I2-approved-text-only",
+      "recordId": "SUN_S1E02_P02",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "directionInline[0].text",
+      "op": "replace",
+      "old": "Maintain immediate panel-to-panel visual and weapon continuity. One-issue Los Lagartos anchors: Pilar older with one gray braid and patched red apron; Rosa with dark curls and faded green headwrap; Mateo stocky middle-aged with dark canvas vest; Nico slim young adult with ocher scarf and a single plain holstered sidearm. Sand Rider is an ordinary human scout in canvas and goggles, not the later Rider. No unscripted readable text. Narrator states mundane facts and dry irony, never a theory of the mystery.",
+      "new": "Maintain immediate panel-to-panel visual and weapon continuity. One-issue Los Lagartos anchors: Pilar older with one gray braid and patched red apron; Rosa with dark curls and faded green headwrap; Mateo stocky middle-aged with dark canvas vest; Nico slim young adult with ocher scarf and a single plain holstered sidearm. The Sand Rider does not appear on this page. No unscripted readable text. Narrator states mundane facts and dry irony, never a theory of the mystery.",
+      "approvedUnit": true,
+      "artChange": "none",
+      "note": "Optional, text only; the approved art already has no Sand Rider."
+    },
+    {
+      "group": "B0-I2-approved-text-only",
+      "recordId": "SUN_S1E02_P03",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "directionInline[0].text",
+      "op": "replace",
+      "old": "Maintain immediate panel-to-panel visual and weapon continuity. One-issue Los Lagartos anchors: Pilar older with one gray braid and patched red apron; Rosa with dark curls and faded green headwrap; Mateo stocky middle-aged with dark canvas vest; Nico slim young adult with ocher scarf and a single plain holstered sidearm. Sand Rider is an ordinary human scout in canvas and goggles, not the later Rider. No unscripted readable text. Narrator states mundane facts and dry irony, never a theory of the mystery.",
+      "new": "Maintain immediate panel-to-panel visual and weapon continuity. One-issue Los Lagartos anchors: Pilar older with one gray braid and patched red apron; Rosa with dark curls and faded green headwrap; Mateo stocky middle-aged with dark canvas vest; Nico slim young adult with ocher scarf and a single plain holstered sidearm. The Sand Rider does not appear on this page. No unscripted readable text. Narrator states mundane facts and dry irony, never a theory of the mystery.",
+      "approvedUnit": true,
+      "artChange": "none",
+      "note": "Optional, text only; the approved art already has no Sand Rider."
+    },
+    {
+      "group": "B0-I2-approved-text-only",
+      "recordId": "SUN_S1E02_P04",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "directionInline[0].text",
+      "op": "replace",
+      "old": "Maintain immediate panel-to-panel visual and weapon continuity. One-issue Los Lagartos anchors: Pilar older with one gray braid and patched red apron; Rosa with dark curls and faded green headwrap; Mateo stocky middle-aged with dark canvas vest; Nico slim young adult with ocher scarf and a single plain holstered sidearm. Sand Rider is an ordinary human scout in canvas and goggles, not the later Rider. No unscripted readable text. Narrator states mundane facts and dry irony, never a theory of the mystery.",
+      "new": "Maintain immediate panel-to-panel visual and weapon continuity. One-issue Los Lagartos anchors: Pilar older with one gray braid and patched red apron; Rosa with dark curls and faded green headwrap; Mateo stocky middle-aged with dark canvas vest; Nico slim young adult with ocher scarf and a single plain holstered sidearm. The Sand Rider does not appear on this page. No unscripted readable text. Narrator states mundane facts and dry irony, never a theory of the mystery.",
+      "approvedUnit": true,
+      "artChange": "none",
+      "note": "Optional, text only; the approved art already has no Sand Rider."
+    },
+    {
+      "group": "B0-I2-approved-text-only",
+      "recordId": "SUN_S1E02_P05",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "directionInline[0].text",
+      "op": "replace",
+      "old": "Maintain immediate panel-to-panel visual and weapon continuity. One-issue Los Lagartos anchors: Pilar older with one gray braid and patched red apron; Rosa with dark curls and faded green headwrap; Mateo stocky middle-aged with dark canvas vest; Nico slim young adult with ocher scarf and a single plain holstered sidearm. Sand Rider is an ordinary human scout in canvas and goggles, not the later Rider. No unscripted readable text. Narrator states mundane facts and dry irony, never a theory of the mystery.",
+      "new": "Maintain immediate panel-to-panel visual and weapon continuity. One-issue Los Lagartos anchors: Pilar older with one gray braid and patched red apron; Rosa with dark curls and faded green headwrap; Mateo stocky middle-aged with dark canvas vest; Nico slim young adult with ocher scarf and a single plain holstered sidearm. The Sand Rider does not appear on this page. No unscripted readable text. Narrator states mundane facts and dry irony, never a theory of the mystery.",
+      "approvedUnit": true,
+      "artChange": "none",
+      "note": "Optional, text only; the approved art already has no Sand Rider."
+    },
+    {
+      "group": "B0-I2-approved-text-only",
+      "recordId": "SUN_S1E02_P06",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "directionInline[0].text",
+      "op": "replace",
+      "old": "Maintain immediate panel-to-panel visual and weapon continuity. One-issue Los Lagartos anchors: Pilar older with one gray braid and patched red apron; Rosa with dark curls and faded green headwrap; Mateo stocky middle-aged with dark canvas vest; Nico slim young adult with ocher scarf and a single plain holstered sidearm. Sand Rider is an ordinary human scout in canvas and goggles, not the later Rider. No unscripted readable text. Narrator states mundane facts and dry irony, never a theory of the mystery.",
+      "new": "Maintain immediate panel-to-panel visual and weapon continuity. One-issue Los Lagartos anchors: Pilar older with one gray braid and patched red apron; Rosa with dark curls and faded green headwrap; Mateo stocky middle-aged with dark canvas vest; Nico slim young adult with ocher scarf and a single plain holstered sidearm. The Sand Rider does not appear on this page. No unscripted readable text. Narrator states mundane facts and dry irony, never a theory of the mystery.",
+      "approvedUnit": true,
+      "artChange": "none",
+      "note": "Optional, text only; the approved art already has no Sand Rider."
+    },
+    {
+      "group": "B0-I2-approved-text-only",
+      "recordId": "SUN_S1E02_P08",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "directionInline[0].text",
+      "op": "replace",
+      "old": "Maintain immediate panel-to-panel visual and weapon continuity. One-issue Los Lagartos anchors: Pilar older with one gray braid and patched red apron; Rosa with dark curls and faded green headwrap; Mateo stocky middle-aged with dark canvas vest; Nico slim young adult with ocher scarf and a single plain holstered sidearm. Sand Rider is an ordinary human scout in canvas and goggles, not the later Rider. No unscripted readable text. Narrator states mundane facts and dry irony, never a theory of the mystery.",
+      "new": "Maintain immediate panel-to-panel visual and weapon continuity. One-issue Los Lagartos anchors: Pilar older with one gray braid and patched red apron; Rosa with dark curls and faded green headwrap; Mateo stocky middle-aged with dark canvas vest; Nico slim young adult with ocher scarf and a single plain holstered sidearm. The Sand Rider does not appear on this page. No unscripted readable text. Narrator states mundane facts and dry irony, never a theory of the mystery.",
+      "approvedUnit": true,
+      "artChange": "none",
+      "note": "Optional, text only; the approved art already has no Sand Rider."
+    },
+    {
+      "group": "B0-I2-approved-text-only",
+      "recordId": "SUN_S1E02_P09",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "directionInline[0].text",
+      "op": "replace",
+      "old": "Maintain immediate panel-to-panel visual and weapon continuity. One-issue Los Lagartos anchors: Pilar older with one gray braid and patched red apron; Rosa with dark curls and faded green headwrap; Mateo stocky middle-aged with dark canvas vest; Nico slim young adult with ocher scarf and a single plain holstered sidearm. Sand Rider is an ordinary human scout in canvas and goggles, not the later Rider. No unscripted readable text. Narrator states mundane facts and dry irony, never a theory of the mystery.",
+      "new": "Maintain immediate panel-to-panel visual and weapon continuity. One-issue Los Lagartos anchors: Pilar older with one gray braid and patched red apron; Rosa with dark curls and faded green headwrap; Mateo stocky middle-aged with dark canvas vest; Nico slim young adult with ocher scarf and a single plain holstered sidearm. The Sand Rider does not appear on this page. No unscripted readable text. Narrator states mundane facts and dry irony, never a theory of the mystery.",
+      "approvedUnit": true,
+      "artChange": "none",
+      "note": "Optional, text only; the approved art already has no Sand Rider."
+    },
+    {
+      "group": "B0-I2-approved-text-only",
+      "recordId": "SUN_S1E02_P10",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "directionInline[0].text",
+      "op": "replace",
+      "old": "Maintain immediate panel-to-panel visual and weapon continuity. One-issue Los Lagartos anchors: Pilar older with one gray braid and patched red apron; Rosa with dark curls and faded green headwrap; Mateo stocky middle-aged with dark canvas vest; Nico slim young adult with ocher scarf and a single plain holstered sidearm. Sand Rider is an ordinary human scout in canvas and goggles, not the later Rider. No unscripted readable text. Narrator states mundane facts and dry irony, never a theory of the mystery.",
+      "new": "Maintain immediate panel-to-panel visual and weapon continuity. One-issue Los Lagartos anchors: Pilar older with one gray braid and patched red apron; Rosa with dark curls and faded green headwrap; Mateo stocky middle-aged with dark canvas vest; Nico slim young adult with ocher scarf and a single plain holstered sidearm. The Sand Rider does not appear on this page. No unscripted readable text. Narrator states mundane facts and dry irony, never a theory of the mystery.",
+      "approvedUnit": true,
+      "artChange": "none",
+      "note": "Optional, text only; the approved art already has no Sand Rider."
+    },
+    {
+      "group": "B-I2-direction",
+      "recordId": "SUN_S1E02_P11",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "directionInline[0].text",
+      "op": "replace",
+      "old": "Maintain immediate panel-to-panel visual and weapon continuity. One-issue Los Lagartos anchors: Pilar older with one gray braid and patched red apron; Rosa with dark curls and faded green headwrap; Mateo stocky middle-aged with dark canvas vest; Nico slim young adult with ocher scarf and a single plain holstered sidearm. Sand Rider is an ordinary human scout in canvas and goggles, not the later Rider. No unscripted readable text. Narrator states mundane facts and dry irony, never a theory of the mystery.",
+      "new": "Maintain immediate panel-to-panel visual and weapon continuity. One-issue Los Lagartos anchors: Pilar older with one gray braid and patched red apron; Rosa with dark curls and faded green headwrap; Mateo stocky middle-aged with dark canvas vest; Nico slim young adult with ocher scarf and a single plain holstered sidearm. The old vaquero from P07 (gray hair and mustache, wide gold-trimmed sombrero, embroidered charro jacket, red neckerchief, no goggles or face wrap) is a one-off camp elder, not the Sand Rider. The Sand Rider does not appear in the camp. No unscripted readable text. Narrator states mundane facts and dry irony, never a theory of the mystery.",
+      "approvedUnit": false,
+      "artChange": "none"
+    },
+    {
+      "group": "B-I2-direction",
+      "recordId": "SUN_S1E02_P12",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "directionInline[0].text",
+      "op": "replace",
+      "old": "Maintain immediate panel-to-panel visual and weapon continuity. One-issue Los Lagartos anchors: Pilar older with one gray braid and patched red apron; Rosa with dark curls and faded green headwrap; Mateo stocky middle-aged with dark canvas vest; Nico slim young adult with ocher scarf and a single plain holstered sidearm. Sand Rider is an ordinary human scout in canvas and goggles, not the later Rider. No unscripted readable text. Narrator states mundane facts and dry irony, never a theory of the mystery.",
+      "new": "Maintain immediate panel-to-panel visual and weapon continuity. One-issue Los Lagartos anchors: Pilar older with one gray braid and patched red apron; Rosa with dark curls and faded green headwrap; Mateo stocky middle-aged with dark canvas vest; Nico slim young adult with ocher scarf and a single plain holstered sidearm. The old vaquero from P07 (gray hair and mustache, wide gold-trimmed sombrero, embroidered charro jacket, red neckerchief, no goggles or face wrap) is a one-off camp elder, not the Sand Rider. The Sand Rider does not appear in the camp. No unscripted readable text. Narrator states mundane facts and dry irony, never a theory of the mystery.",
+      "approvedUnit": false,
+      "artChange": "none"
+    },
+    {
+      "group": "B-I2-direction",
+      "recordId": "SUN_S1E02_P13",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "directionInline[0].text",
+      "op": "replace",
+      "old": "Maintain immediate panel-to-panel visual and weapon continuity. One-issue Los Lagartos anchors: Pilar older with one gray braid and patched red apron; Rosa with dark curls and faded green headwrap; Mateo stocky middle-aged with dark canvas vest; Nico slim young adult with ocher scarf and a single plain holstered sidearm. Sand Rider is an ordinary human scout in canvas and goggles, not the later Rider. No unscripted readable text. Narrator states mundane facts and dry irony, never a theory of the mystery.",
+      "new": "Maintain immediate panel-to-panel visual and weapon continuity. One-issue Los Lagartos anchors: Pilar older with one gray braid and patched red apron; Rosa with dark curls and faded green headwrap; Mateo stocky middle-aged with dark canvas vest; Nico slim young adult with ocher scarf and a single plain holstered sidearm. The old vaquero from P07 (gray hair and mustache, wide gold-trimmed sombrero, embroidered charro jacket, red neckerchief, no goggles or face wrap) is a one-off camp elder, not the Sand Rider. The Sand Rider does not appear in the camp. No unscripted readable text. Narrator states mundane facts and dry irony, never a theory of the mystery.",
+      "approvedUnit": false,
+      "artChange": "none"
+    },
+    {
+      "group": "B-I2-direction",
+      "recordId": "SUN_S1E02_P14",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "directionInline[0].text",
+      "op": "replace",
+      "old": "Maintain immediate panel-to-panel visual and weapon continuity. One-issue Los Lagartos anchors: Pilar older with one gray braid and patched red apron; Rosa with dark curls and faded green headwrap; Mateo stocky middle-aged with dark canvas vest; Nico slim young adult with ocher scarf and a single plain holstered sidearm. Sand Rider is an ordinary human scout in canvas and goggles, not the later Rider. No unscripted readable text. Narrator states mundane facts and dry irony, never a theory of the mystery.",
+      "new": "Maintain immediate panel-to-panel visual and weapon continuity. One-issue Los Lagartos anchors: Pilar older with one gray braid and patched red apron; Rosa with dark curls and faded green headwrap; Mateo stocky middle-aged with dark canvas vest; Nico slim young adult with ocher scarf and a single plain holstered sidearm. The old vaquero from P07 (gray hair and mustache, wide gold-trimmed sombrero, embroidered charro jacket, red neckerchief, no goggles or face wrap) is a one-off camp elder, not the Sand Rider. The Sand Rider does not appear in the camp. No unscripted readable text. Narrator states mundane facts and dry irony, never a theory of the mystery.",
+      "approvedUnit": false,
+      "artChange": "none"
+    },
+    {
+      "group": "B-I2-direction",
+      "recordId": "SUN_S1E02_P15",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "directionInline[0].text",
+      "op": "replace",
+      "old": "Maintain immediate panel-to-panel visual and weapon continuity. One-issue Los Lagartos anchors: Pilar older with one gray braid and patched red apron; Rosa with dark curls and faded green headwrap; Mateo stocky middle-aged with dark canvas vest; Nico slim young adult with ocher scarf and a single plain holstered sidearm. Sand Rider is an ordinary human scout in canvas and goggles, not the later Rider. No unscripted readable text. Narrator states mundane facts and dry irony, never a theory of the mystery.",
+      "new": "Maintain immediate panel-to-panel visual and weapon continuity. One-issue Los Lagartos anchors: Pilar older with one gray braid and patched red apron; Rosa with dark curls and faded green headwrap; Mateo stocky middle-aged with dark canvas vest; Nico slim young adult with ocher scarf and a single plain holstered sidearm. The old vaquero from P07 (gray hair and mustache, wide gold-trimmed sombrero, embroidered charro jacket, red neckerchief, no goggles or face wrap) is a one-off camp elder, not the Sand Rider. The Sand Rider does not appear in the camp. No unscripted readable text. Narrator states mundane facts and dry irony, never a theory of the mystery.",
+      "approvedUnit": false,
+      "artChange": "none"
+    },
+    {
+      "group": "B-I2-direction",
+      "recordId": "SUN_S1E02_P16",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "directionInline[0].text",
+      "op": "replace",
+      "old": "Maintain immediate panel-to-panel visual and weapon continuity. One-issue Los Lagartos anchors: Pilar older with one gray braid and patched red apron; Rosa with dark curls and faded green headwrap; Mateo stocky middle-aged with dark canvas vest; Nico slim young adult with ocher scarf and a single plain holstered sidearm. Sand Rider is an ordinary human scout in canvas and goggles, not the later Rider. No unscripted readable text. Narrator states mundane facts and dry irony, never a theory of the mystery.",
+      "new": "Maintain immediate panel-to-panel visual and weapon continuity. One-issue Los Lagartos anchors: Pilar older with one gray braid and patched red apron; Rosa with dark curls and faded green headwrap; Mateo stocky middle-aged with dark canvas vest; Nico slim young adult with ocher scarf and a single plain holstered sidearm. The old vaquero from P07 (gray hair and mustache, wide gold-trimmed sombrero, embroidered charro jacket, red neckerchief, no goggles or face wrap) is a one-off camp elder, not the Sand Rider. The Sand Rider does not appear in the camp. No unscripted readable text. Narrator states mundane facts and dry irony, never a theory of the mystery.",
+      "approvedUnit": false,
+      "artChange": "none"
+    },
+    {
+      "group": "B-I2-direction",
+      "recordId": "SUN_S1E02_P17",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "directionInline[0].text",
+      "op": "replace",
+      "old": "Maintain immediate panel-to-panel visual and weapon continuity. One-issue Los Lagartos anchors: Pilar older with one gray braid and patched red apron; Rosa with dark curls and faded green headwrap; Mateo stocky middle-aged with dark canvas vest; Nico slim young adult with ocher scarf and a single plain holstered sidearm. Sand Rider is an ordinary human scout in canvas and goggles, not the later Rider. No unscripted readable text. Narrator states mundane facts and dry irony, never a theory of the mystery.",
+      "new": "Maintain immediate panel-to-panel visual and weapon continuity. One-issue Los Lagartos anchors: Pilar older with one gray braid and patched red apron; Rosa with dark curls and faded green headwrap; Mateo stocky middle-aged with dark canvas vest; Nico slim young adult with ocher scarf and a single plain holstered sidearm. The old vaquero from P07 (gray hair and mustache, wide gold-trimmed sombrero, embroidered charro jacket, red neckerchief, no goggles or face wrap) is a one-off camp elder, not the Sand Rider. The Sand Rider does not appear in the camp. No unscripted readable text. Narrator states mundane facts and dry irony, never a theory of the mystery.",
+      "approvedUnit": false,
+      "artChange": "none"
+    },
+    {
+      "group": "B-I2-direction",
+      "recordId": "SUN_S1E02_P18",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "directionInline[0].text",
+      "op": "replace",
+      "old": "Maintain immediate panel-to-panel visual and weapon continuity. One-issue Los Lagartos anchors: Pilar older with one gray braid and patched red apron; Rosa with dark curls and faded green headwrap; Mateo stocky middle-aged with dark canvas vest; Nico slim young adult with ocher scarf and a single plain holstered sidearm. Sand Rider is an ordinary human scout in canvas and goggles, not the later Rider. No unscripted readable text. Narrator states mundane facts and dry irony, never a theory of the mystery.",
+      "new": "Maintain immediate panel-to-panel visual and weapon continuity. One-issue Los Lagartos anchors: Pilar older with one gray braid and patched red apron; Rosa with dark curls and faded green headwrap; Mateo stocky middle-aged with dark canvas vest; Nico slim young adult with ocher scarf and a single plain holstered sidearm. The old vaquero from P07 (gray hair and mustache, wide gold-trimmed sombrero, embroidered charro jacket, red neckerchief, no goggles or face wrap) is a one-off camp elder, not the Sand Rider. The Sand Rider does not appear in the camp. No unscripted readable text. Narrator states mundane facts and dry irony, never a theory of the mystery.",
+      "approvedUnit": false,
+      "artChange": "none"
+    },
+    {
+      "group": "B-I2-direction",
+      "recordId": "SUN_S1E02_P19",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "directionInline[0].text",
+      "op": "replace",
+      "old": "Maintain immediate panel-to-panel visual and weapon continuity. One-issue Los Lagartos anchors: Pilar older with one gray braid and patched red apron; Rosa with dark curls and faded green headwrap; Mateo stocky middle-aged with dark canvas vest; Nico slim young adult with ocher scarf and a single plain holstered sidearm. Sand Rider is an ordinary human scout in canvas and goggles, not the later Rider. No unscripted readable text. Narrator states mundane facts and dry irony, never a theory of the mystery.",
+      "new": "Maintain immediate panel-to-panel visual and weapon continuity. One-issue Los Lagartos anchors: Pilar older with one gray braid and patched red apron; Rosa with dark curls and faded green headwrap; Mateo stocky middle-aged with dark canvas vest; Nico slim young adult with ocher scarf and a single plain holstered sidearm. The Sand Rider does not appear on this page. No unscripted readable text. Narrator states mundane facts and dry irony, never a theory of the mystery.",
+      "approvedUnit": false,
+      "artChange": "none"
+    },
+    {
+      "group": "B-I2-direction",
+      "recordId": "SUN_S1E02_P20",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "directionInline[0].text",
+      "op": "replace",
+      "old": "Maintain immediate panel-to-panel visual and weapon continuity. One-issue Los Lagartos anchors: Pilar older with one gray braid and patched red apron; Rosa with dark curls and faded green headwrap; Mateo stocky middle-aged with dark canvas vest; Nico slim young adult with ocher scarf and a single plain holstered sidearm. Sand Rider is an ordinary human scout in canvas and goggles, not the later Rider. No unscripted readable text. Narrator states mundane facts and dry irony, never a theory of the mystery.",
+      "new": "Maintain immediate panel-to-panel visual and weapon continuity. One-issue Los Lagartos anchors: Pilar older with one gray braid and patched red apron; Rosa with dark curls and faded green headwrap; Mateo stocky middle-aged with dark canvas vest; Nico slim young adult with ocher scarf and a single plain holstered sidearm. The Sand Rider appears only in panel 4, as a tiny distant horseman outside the camp; nobody in the rig or the camp looks at him. No unscripted readable text. Narrator states mundane facts and dry irony, never a theory of the mystery.",
+      "approvedUnit": false,
+      "artChange": "none"
+    },
+    {
+      "group": "C-I2-staging",
+      "recordId": "SUN_S1E02_P11",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "panelPlan[3].text",
+      "op": "replace",
+      "old": "Panel 4 — MEDIUM Jessie studying Nico at meal table. His weapon remains holstered. Sand Rider secures his mount just outside firelight. EXACT SCRIPTED LETTERING: Jessie: “That's what worries me.”",
+      "new": "Panel 4 — MEDIUM Jessie studying Nico at meal table. His weapon remains holstered. The old vaquero unsaddles his weary horse just outside firelight, watching Nico too. EXACT SCRIPTED LETTERING: Jessie: “That's what worries me.”",
+      "approvedUnit": false,
+      "artChange": "none"
+    },
+    {
+      "group": "C-I2-staging",
+      "recordId": "SUN_S1E02_P12",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "characters",
+      "op": "replace",
+      "old": [
+        "C_sun_brandon",
+        "C_sun_eva",
+        "C_sun_lagartos",
+        "C_sun_sandrider"
+      ],
+      "new": [
+        "C_sun_brandon",
+        "C_sun_eva",
+        "C_sun_lagartos"
+      ],
+      "approvedUnit": false,
+      "artChange": "none",
+      "note": "Remove C_sun_sandrider; the vaquero is covered by C_sun_lagartos."
+    },
+    {
+      "group": "C-I2-staging",
+      "recordId": "SUN_S1E02_P13",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "characters",
+      "op": "replace",
+      "old": [
+        "C_sun_brandon",
+        "C_sun_eva",
+        "C_sun_lagartos",
+        "C_sun_sandrider"
+      ],
+      "new": [
+        "C_sun_brandon",
+        "C_sun_eva",
+        "C_sun_lagartos"
+      ],
+      "approvedUnit": false,
+      "artChange": "none",
+      "note": "Remove C_sun_sandrider; the vaquero is covered by C_sun_lagartos."
+    },
+    {
+      "group": "C-I2-staging",
+      "recordId": "SUN_S1E02_P14",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "characters",
+      "op": "replace",
+      "old": [
+        "C_sun_brandon",
+        "C_sun_lagartos",
+        "C_sun_sandrider",
+        "C_sun_eva"
+      ],
+      "new": [
+        "C_sun_brandon",
+        "C_sun_lagartos",
+        "C_sun_eva"
+      ],
+      "approvedUnit": false,
+      "artChange": "none",
+      "note": "Remove C_sun_sandrider; the vaquero is covered by C_sun_lagartos."
+    },
+    {
+      "group": "C-I2-staging",
+      "recordId": "SUN_S1E02_P15",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "characters",
+      "op": "replace",
+      "old": [
+        "C_sun_brandon",
+        "C_sun_lagartos",
+        "C_sun_sandrider",
+        "C_sun_eva"
+      ],
+      "new": [
+        "C_sun_brandon",
+        "C_sun_lagartos",
+        "C_sun_eva"
+      ],
+      "approvedUnit": false,
+      "artChange": "none",
+      "note": "Remove C_sun_sandrider; the vaquero is covered by C_sun_lagartos."
+    },
+    {
+      "group": "C-I2-staging",
+      "recordId": "SUN_S1E02_P16",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "characters",
+      "op": "replace",
+      "old": [
+        "C_sun_brandon",
+        "C_sun_lagartos",
+        "C_sun_sandrider",
+        "C_sun_eva"
+      ],
+      "new": [
+        "C_sun_brandon",
+        "C_sun_lagartos",
+        "C_sun_eva"
+      ],
+      "approvedUnit": false,
+      "artChange": "none",
+      "note": "Remove C_sun_sandrider; the vaquero is covered by C_sun_lagartos."
+    },
+    {
+      "group": "C-I2-staging",
+      "recordId": "SUN_S1E02_P17",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "characters",
+      "op": "replace",
+      "old": [
+        "C_sun_brandon",
+        "C_sun_eva",
+        "C_sun_jessie",
+        "C_sun_lagartos",
+        "C_sun_sandrider"
+      ],
+      "new": [
+        "C_sun_brandon",
+        "C_sun_eva",
+        "C_sun_jessie",
+        "C_sun_lagartos"
+      ],
+      "approvedUnit": false,
+      "artChange": "none",
+      "note": "Remove C_sun_sandrider; the vaquero is covered by C_sun_lagartos."
+    },
+    {
+      "group": "C-I2-staging",
+      "recordId": "SUN_S1E02_P18",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "characters",
+      "op": "replace",
+      "old": [
+        "C_sun_brandon",
+        "C_sun_eva",
+        "C_sun_jessie",
+        "C_sun_lagartos",
+        "C_sun_sandrider"
+      ],
+      "new": [
+        "C_sun_brandon",
+        "C_sun_eva",
+        "C_sun_jessie",
+        "C_sun_lagartos"
+      ],
+      "approvedUnit": false,
+      "artChange": "none",
+      "note": "Remove C_sun_sandrider; the vaquero is covered by C_sun_lagartos."
+    },
+    {
+      "group": "C-I2-staging",
+      "recordId": "SUN_S1E02_P12",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "panelPlan[4].text",
+      "op": "replace",
+      "old": "Panel 5 — SMALL silent beat: Sand Rider and Brandon both notice the hand near the holster, from established positions. Brandon still holds his same dented tin cup. NO LETTERING.",
+      "new": "Panel 5 — SMALL silent beat: The old vaquero and Brandon both notice the hand near the holster, from established positions. Brandon still holds his same dented tin cup. NO LETTERING.",
+      "approvedUnit": false,
+      "artChange": "none"
+    },
+    {
+      "group": "C-I2-staging",
+      "recordId": "SUN_S1E02_P13",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "panelPlan[0].text",
+      "op": "replace",
+      "old": "Panel 1 — TALL establishing angle: Rosa at right by fire, Mateo at left, Nico one pace behind him with pistol holstered, Brandon two paces from Nico holding the same cup; Sand Rider just behind Nico with a coiled bridle. EXACT SCRIPTED LETTERING: Rosa: “They voted. That was before you arrived, and it's still true.”  Mateo: “Diaz has a say in it.”",
+      "new": "Panel 1 — TALL establishing angle: Rosa at right by fire, Mateo at left, Nico one pace behind him with pistol holstered, Brandon two paces from Nico holding the same cup; the old vaquero just behind Nico with a coiled bridle. EXACT SCRIPTED LETTERING: Rosa: “They voted. That was before you arrived, and it's still true.”  Mateo: “Diaz has a say in it.”",
+      "approvedUnit": false,
+      "artChange": "none"
+    },
+    {
+      "group": "C-I2-staging",
+      "recordId": "SUN_S1E02_P14",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "summary",
+      "op": "replace",
+      "old": "Nico reaches for his gun in full view. Brandon's proximity and Sand Rider's position make the ensuing intervention physically credible.",
+      "new": "Nico reaches for his gun in full view. Brandon's proximity and the old vaquero's position make the ensuing intervention physically credible.",
+      "approvedUnit": false,
+      "artChange": "none"
+    },
+    {
+      "group": "C-I2-staging",
+      "recordId": "SUN_S1E02_P14",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "panelPlan[1].text",
+      "op": "replace",
+      "old": "Panel 2 — CLOSE Nico pushes into gap between Rosa and Mateo. Brandon is two paces away with cup; Sand Rider behind Nico still holds the coiled bridle. EXACT SCRIPTED LETTERING: Nico: “You don't get to split us up.”  Rosa: “Move aside, Nico.”",
+      "new": "Panel 2 — CLOSE Nico pushes into gap between Rosa and Mateo. Brandon is two paces away with cup; the old vaquero behind Nico still holds the coiled bridle. EXACT SCRIPTED LETTERING: Nico: “You don't get to split us up.”  Rosa: “Move aside, Nico.”",
+      "approvedUnit": false,
+      "artChange": "none"
+    },
+    {
+      "group": "C-I2-staging",
+      "recordId": "SUN_S1E02_P14",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "panelPlan[2].text",
+      "op": "replace",
+      "old": "Panel 3 — DIAGONAL tight on Nico's hand gripping still-holstered pistol. Mateo reaches for Nico's elbow; Sand Rider shifts forward. EXACT SCRIPTED LETTERING: Mateo: “Nico. Don't.”",
+      "new": "Panel 3 — DIAGONAL tight on Nico's hand gripping still-holstered pistol. Mateo reaches for Nico's elbow; the old vaquero shifts forward. EXACT SCRIPTED LETTERING: Mateo: “Nico. Don't.”",
+      "approvedUnit": false,
+      "artChange": "none"
+    },
+    {
+      "group": "C-I2-staging",
+      "recordId": "SUN_S1E02_P15",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "summary",
+      "op": "replace",
+      "old": "Brandon diverts the muzzle before Nico can aim, and Sand Rider secures the pistol. No gunfire and no impossible action.",
+      "new": "Brandon diverts the muzzle before Nico can aim, and the old vaquero secures the pistol. No gunfire and no impossible action.",
+      "approvedUnit": false,
+      "artChange": "none"
+    },
+    {
+      "group": "C-I2-staging",
+      "recordId": "SUN_S1E02_P15",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "panelPlan[1].text",
+      "op": "replace",
+      "old": "Panel 2 — NARROW second action at same viewpoint: Sand Rider seizes forearm from behind and pins it against his chest. Nico still holds pistol; muzzle points down. EXACT SCRIPTED LETTERING: Sand Rider: “Let go.”",
+      "new": "Panel 2 — NARROW second action at same viewpoint: The old vaquero seizes Nico's forearm from behind and pins it against his chest. Nico still holds pistol; muzzle points down. EXACT SCRIPTED LETTERING: Old Vaquero: “Let go.”",
+      "approvedUnit": false,
+      "artChange": "none"
+    },
+    {
+      "group": "C-I2-staging",
+      "recordId": "SUN_S1E02_P15",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "panelPlan[2].text",
+      "op": "replace",
+      "old": "Panel 3 — TIGHT low insert: Nico releases pistol into Sand Rider's waiting hand. Brandon's cup rim is bent. The scout keeps weapon controlled and pointing downward. EXACT SCRIPTED LETTERING: Nico: “All right.”",
+      "new": "Panel 3 — TIGHT low insert: Nico releases pistol into the old vaquero's waiting hand. Brandon's cup rim is bent. The old man keeps the weapon controlled and pointing downward. EXACT SCRIPTED LETTERING: Nico: “All right.”",
+      "approvedUnit": false,
+      "artChange": "none"
+    },
+    {
+      "group": "C-I2-staging",
+      "recordId": "SUN_S1E02_P15",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "dialogueInline[1].speaker",
+      "op": "replace",
+      "old": "Sand Rider",
+      "new": "Old Vaquero",
+      "approvedUnit": false,
+      "artChange": "none",
+      "note": "Line \"Let go.\" unchanged; speaker only."
+    },
+    {
+      "group": "C-I2-staging",
+      "recordId": "SUN_S1E02_P16",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "panelPlan[1].text",
+      "op": "replace",
+      "old": "Panel 2 — CLOSE on Sand Rider holding Nico's pistol safely pointed at ground, Brandon's dented cup in foreground. EXACT SCRIPTED LETTERING: Brandon: “Put that away.”  Sand Rider: “Gladly.”",
+      "new": "Panel 2 — CLOSE on the old vaquero holding Nico's pistol safely pointed at ground, Brandon's dented cup in foreground. EXACT SCRIPTED LETTERING: Brandon: “Put that away.”  Old Vaquero: “Gladly.”",
+      "approvedUnit": false,
+      "artChange": "none"
+    },
+    {
+      "group": "C-I2-staging",
+      "recordId": "SUN_S1E02_P16",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "dialogueInline[3].speaker",
+      "op": "replace",
+      "old": "Sand Rider",
+      "new": "Old Vaquero",
+      "approvedUnit": false,
+      "artChange": "none",
+      "note": "Line \"Gladly.\" unchanged; speaker only."
+    },
+    {
+      "group": "C-I2-staging",
+      "recordId": "SUN_S1E02_P18",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "panelPlan[2].text",
+      "op": "replace",
+      "old": "Panel 3 — LOW short panel: Nico picks up bowls. Sand Rider keeps pistol beyond Nico's reach among scout's own gear. Pilar moves Diaz's empty head chair under a physical Sunforge shade rib used for seating. EXACT SCRIPTED LETTERING: Pilar: “Help me with these, Nico.”  Nico: “Yes, Pilar.”",
+      "new": "Panel 3 — LOW short panel: Nico picks up bowls. The old vaquero keeps the pistol beyond Nico's reach among his own saddle gear. Pilar moves Diaz's empty head chair under a physical Sunforge shade rib used for seating. EXACT SCRIPTED LETTERING: Pilar: “Help me with these, Nico.”  Nico: “Yes, Pilar.”",
+      "approvedUnit": false,
+      "artChange": "none"
+    },
+    {
+      "group": "D-sighting",
+      "recordId": "SUN_S1E02_P20",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "characters",
+      "op": "replace",
+      "old": [
+        "C_sun_brandon",
+        "C_sun_eva",
+        "C_sun_jessie",
+        "C_sun_raina"
+      ],
+      "new": [
+        "C_sun_brandon",
+        "C_sun_eva",
+        "C_sun_jessie",
+        "C_sun_raina",
+        "C_sun_rider"
+      ],
+      "approvedUnit": false,
+      "artChange": "none",
+      "note": "First appearance. Delivers the Sand Rider visual to the prompt."
+    },
+    {
+      "group": "D-sighting",
+      "recordId": "SUN_S1E02_P20",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "panelPlan[3].text",
+      "op": "replace",
+      "old": "Panel 4 — VERY WIDE rearward panel through natural dust. Raina watches from beside an inert half-buried black Sunforge rib at the narrowing camp road. She stays human and grounded; Brandon does not look back. EXACT SCRIPTED LETTERING: CAPTION: “A wrong name had followed Brandon out of the Last Drop. This time, somebody had reached the next one first.”",
+      "new": "Panel 4 — VERY WIDE rearward panel through natural dust. Raina watches from beside an inert half-buried black Sunforge rib at the narrowing camp road. She stays human and grounded; Brandon does not look back. Far beyond Raina and well outside the camp, on the open basin rim, the Sand Rider sits his horse: tiny, still, face covered, half lost in heat haze. Nobody in the rig or the camp looks at him. EXACT SCRIPTED LETTERING: CAPTION: “A wrong name had followed Brandon out of the Last Drop. This time, somebody had reached the next one first.”",
+      "approvedUnit": false,
+      "artChange": "none"
+    },
+    {
+      "group": "D-sighting",
+      "recordId": "SUN_S1E02_P20",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e02.json",
+      "field": "pageLayout.panels[3].placement",
+      "op": "replace",
+      "old": "Generous final image occupying the lower page; earn the turn without covering its subject.",
+      "new": "Generous final image occupying the lower page; earn the turn without covering its subject. The distant horseman on the basin rim stays tiny and must not compete with Raina.",
+      "approvedUnit": false,
+      "artChange": "none"
+    },
+    {
+      "group": "E-cover",
+      "recordId": "SUN_S1E02_COVER",
+      "file": "data/shows/sunforge-outlaw-s1/covers.json",
+      "field": "characters",
+      "op": "replace",
+      "old": [
+        "C_sun_brandon",
+        "C_sun_lagartos",
+        "C_sun_sandrider"
+      ],
+      "new": [
+        "C_sun_brandon",
+        "C_sun_lagartos"
+      ],
+      "approvedUnit": true,
+      "artChange": "regeneration already ordered (publisher 2026-11-30, trade dress)"
+    },
+    {
+      "group": "E-cover",
+      "recordId": "SUN_S1E02_COVER",
+      "file": "data/shows/sunforge-outlaw-s1/covers.json",
+      "field": "panelPlan[2]",
+      "op": "replace",
+      "old": "CAMERA / COMPOSITION: Low-to-medium wide portrait composition from just inside the communal gathering, roughly a 35mm-feeling lens. Brandon is near center but not oversized. Two organically different clusters of Los Lagartos frame him from left and right, creating social pressure. Sand Rider occupies a strong secondary silhouette in travel gear. A practical empty place associated with Diaz may exist near the table edge, but it is not the star.",
+      "new": "CAMERA / COMPOSITION: Low-to-medium wide portrait composition from just inside the communal gathering, roughly a 35mm-feeling lens. Brandon is near center but not oversized. Two organically different clusters of Los Lagartos frame him from left and right, creating social pressure. A practical empty place associated with Diaz may exist near the table edge, but it is not the star.",
+      "approvedUnit": true,
+      "artChange": "same regeneration"
+    },
+    {
+      "group": "E-cover",
+      "recordId": "SUN_S1E02_COVER",
+      "file": "data/shows/sunforge-outlaw-s1/covers.json",
+      "field": "panelPlan[3]",
+      "op": "replace",
+      "old": "HUMAN FOCAL HIERARCHY: First read: the faces and body language of Los Lagartos—hope, suspicion, deference, impatience—converging on Brandon. Second read: Brandon's restrained refusal to perform authority. Third read: Sand Rider and the competing community factions. Make individual Lagartos visibly distinct within a coherent shared culture.",
+      "new": "HUMAN FOCAL HIERARCHY: First read: the faces and body language of Los Lagartos—hope, suspicion, deference, impatience—converging on Brandon. Second read: Brandon's restrained refusal to perform authority. Third read: the competing community factions. Make individual Lagartos visibly distinct within a coherent shared culture.",
+      "approvedUnit": true,
+      "artChange": "same regeneration"
+    },
+    {
+      "group": "E-cover",
+      "recordId": "SUN_S1E02_COVER",
+      "file": "data/shows/sunforge-outlaw-s1/covers.json",
+      "field": "panelPlan[10]",
+      "op": "replace",
+      "old": "MUST INCLUDE: Los Lagartos as visually compelling community; Sand Rider as a distinctive secondary figure; Brandon under collective expectation; black Sunforge ribs and mobile camp texture.",
+      "new": "MUST INCLUDE: Los Lagartos as visually compelling community; Brandon under collective expectation; black Sunforge ribs and mobile camp texture.",
+      "approvedUnit": true,
+      "artChange": "same regeneration"
+    },
+    {
+      "group": "F-recommended",
+      "recordId": "SUN_S1E04_P22",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e04.json",
+      "field": "characters",
+      "op": "replace",
+      "old": [
+        "C_sun_brandon",
+        "C_sun_eva",
+        "C_sun_jessie",
+        "C_sun_raina",
+        "C_sun_preacher"
+      ],
+      "new": [
+        "C_sun_brandon",
+        "C_sun_eva",
+        "C_sun_jessie",
+        "C_sun_raina",
+        "C_sun_preacher",
+        "C_sun_rider"
+      ],
+      "approvedUnit": false,
+      "artChange": "none"
+    },
+    {
+      "group": "F-recommended",
+      "recordId": "SUN_S1E04_P22",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e04.json",
+      "field": "panelPlan[3].action",
+      "op": "replace",
+      "old": "Final wide panel: the rig heads into late Sunfields light. A distant physical Sunforge remnant catches light beside the road; nobody treats it as an answer.",
+      "new": "Final wide panel: the rig heads into late Sunfields light. A distant physical Sunforge remnant catches light beside the road; nobody treats it as an answer. Far behind the rig, on the road they have just left, a tiny horseman with a covered face stands still in the dust haze; nobody in the rig sees him.",
+      "approvedUnit": false,
+      "artChange": "none"
+    },
+    {
+      "group": "F-recommended",
+      "recordId": "SUN_S1E06_P22",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e06.json",
+      "field": "characters",
+      "op": "replace",
+      "old": [
+        "C_sun_brandon",
+        "C_sun_eva",
+        "C_sun_jessie",
+        "C_sun_raina",
+        "C_sun_preacher"
+      ],
+      "new": [
+        "C_sun_brandon",
+        "C_sun_eva",
+        "C_sun_jessie",
+        "C_sun_raina",
+        "C_sun_preacher",
+        "C_sun_rider"
+      ],
+      "approvedUnit": false,
+      "artChange": "none"
+    },
+    {
+      "group": "F-recommended",
+      "recordId": "SUN_S1E06_P22",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e06.json",
+      "field": "panelPlan[3].action",
+      "op": "replace",
+      "old": "Final wide panel: the road ahead opens toward greener patches around Rowan Hold.",
+      "new": "Final wide panel: the road ahead opens toward greener patches around Rowan Hold. Far back along the road, small against the Last Drop flats, a lone horseman follows at a great distance; nobody looks back.",
+      "approvedUnit": false,
+      "artChange": "none"
+    },
+    {
+      "group": "G-optional",
+      "recordId": "SUN_S1E05_P22",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e05.json",
+      "field": "characters",
+      "op": "replace",
+      "old": [
+        "C_sun_brandon",
+        "C_sun_eva",
+        "C_sun_jessie",
+        "C_sun_raina",
+        "C_sun_preacher",
+        "C_sun_mary_bell"
+      ],
+      "new": [
+        "C_sun_brandon",
+        "C_sun_eva",
+        "C_sun_jessie",
+        "C_sun_raina",
+        "C_sun_preacher",
+        "C_sun_mary_bell",
+        "C_sun_rider"
+      ],
+      "approvedUnit": false,
+      "artChange": "none"
+    },
+    {
+      "group": "G-optional",
+      "recordId": "SUN_S1E05_P22",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e05.json",
+      "field": "panelPlan[3].action",
+      "op": "replace",
+      "old": "Brandon and Jessie face forward as Bellweather recedes in clear post-rain light.",
+      "new": "Brandon and Jessie face forward as Bellweather recedes in clear post-rain light. Far beyond Bellweather, on a wet rise, a tiny horseman stands too far away for anyone to register.",
+      "approvedUnit": false,
+      "artChange": "none",
+      "note": "Eva is looking back in panel 3; keep the horseman in panel 4 and far enough that her not noticing is credible."
+    },
+    {
+      "group": "H-consistency",
+      "recordId": "SUN_S1E12_P22",
+      "file": "data/shows/sunforge-outlaw-s1/pages_e12.json",
+      "field": "characters",
+      "op": "replace",
+      "old": [
+        "C_sun_brandon",
+        "C_sun_eva",
+        "C_sun_jessie",
+        "C_sun_raina",
+        "C_sun_preacher"
+      ],
+      "new": [
+        "C_sun_brandon",
+        "C_sun_eva",
+        "C_sun_jessie",
+        "C_sun_raina",
+        "C_sun_preacher",
+        "C_sun_rider"
+      ],
+      "approvedUnit": false,
+      "artChange": "none",
+      "note": "The final-panel rider already exists in the text; adding the id delivers the agreed look. I7 teaser and I8 need no edits under option M2."
+    }
+  ]
+}
