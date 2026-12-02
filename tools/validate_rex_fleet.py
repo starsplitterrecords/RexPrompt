@@ -314,8 +314,8 @@ for issue, page_id in ((5, "RF_I05_P18"), (6, "RF_I06_P09")):
 # Non-diegetic material must agree with the actual command scenes.
 for issue in (4, 5, 6):
     cast_page = json.loads(page_blob(issue, f"RF_I0{issue}_CAST"))
-    labels = [d.get("text") for d in cast_page.get("dialogueInline", [])]
-    if "Lieutenant Erin Deka" not in labels or "Commodore Ella Venn" in labels:
+    roster = [c.get("name") for c in cast_page.get("charactersInline", [])]
+    if "Lieutenant Erin Deka" not in roster or "Commodore Ella Venn" in roster:
         raise SystemExit(f"Issue {issue} cast directory contradicts current Fleet command")
 
 
