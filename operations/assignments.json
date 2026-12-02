@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-01T18:46:08Z",
+  "updatedAt": "2026-12-02T20:33:05Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -229,7 +229,7 @@
       "role": "img",
       "series": "division-threshold",
       "priority": "P1",
-      "status": "blocked",
+      "status": "cancelled",
       "executor": {
         "platform": "image-system",
         "context": "Image production system"
@@ -244,7 +244,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-12-01T16:18:43Z",
+      "updatedAt": "2026-12-02T20:33:05Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -257,14 +257,14 @@
           "by": "cos",
           "status": "blocked",
           "note": "Blocked on publisher: 2026-12-01 status sweep: DT teaser image is missing (operations/repairs/division-threshold-i01.md); publisher to say whether one exists or it must be made; Division Threshold postponed"
+        },
+        {
+          "at": "2026-12-02T20:33:05Z",
+          "by": "cos",
+          "status": "cancelled",
+          "note": "Publisher 2026-12-02: the old teaser can't be found; it is redone as part of the Division Threshold I1 regeneration (after the critique fixes are approved)."
         }
-      ],
-      "blockedBy": {
-        "on": "publisher",
-        "kind": "information",
-        "detail": "2026-12-01 status sweep: DT teaser image is missing (operations/repairs/division-threshold-i01.md); publisher to say whether one exists or it must be made; Division Threshold postponed",
-        "since": "2026-12-01T16:18:43Z"
-      }
+      ]
     },
     {
       "id": "OPS-0006",
@@ -1201,7 +1201,7 @@
       "role": "img",
       "series": null,
       "priority": "P1",
-      "status": "blocked",
+      "status": "in_progress",
       "executor": {
         "platform": "image-system",
         "context": "Image production system"
@@ -1216,7 +1216,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T17:21:10Z",
-      "updatedAt": "2026-12-01T16:18:43Z",
+      "updatedAt": "2026-12-02T20:33:05Z",
       "checkpoints": [
         {
           "at": "2026-11-28T17:21:10Z",
@@ -1229,14 +1229,20 @@
           "by": "cos",
           "status": "blocked",
           "note": "Blocked on publisher: 2026-12-01 status sweep: complete originals of AZR_S1E01_P11 and VIK_S1I01_P09 needed; both block GlobalComix export"
+        },
+        {
+          "at": "2026-12-02T20:33:05Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Publisher 2026-12-02: originals can't be recovered; both pages are regenerated. Packages issued: VIK_S1I01_P09 (12-01), AZR_S1E01_P11 (12-02)."
+        },
+        {
+          "at": "2026-12-02T20:33:05Z",
+          "by": "img",
+          "status": "in_progress",
+          "note": "Regenerating from work orders"
         }
-      ],
-      "blockedBy": {
-        "on": "publisher",
-        "kind": "information",
-        "detail": "2026-12-01 status sweep: complete originals of AZR_S1E01_P11 and VIK_S1I01_P09 needed; both block GlobalComix export",
-        "since": "2026-12-01T16:18:43Z"
-      }
+      ]
     },
     {
       "id": "OPS-0026",
@@ -3397,7 +3403,7 @@
       "role": "publisher",
       "series": null,
       "priority": "P1",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "human",
         "context": "Publisher"
@@ -3409,9 +3415,11 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "Decided 12-01: Azure I2 option A (P01–P11 package issued); RF I4 regeneration package issued; SUN I2 P09 publisher fixes; SUN I2 P07 written back (#497); VIK I2/I3 covers in the Issue 1 trade dress"
+      ],
       "createdAt": "2026-12-01T16:30:25Z",
-      "updatedAt": "2026-12-01T18:06:49Z",
+      "updatedAt": "2026-12-02T20:33:05Z",
       "checkpoints": [
         {
           "at": "2026-12-01T16:30:25Z",
@@ -3424,6 +3432,12 @@
           "by": "cos",
           "status": "queued",
           "note": "Publisher 2026-12-01: will delete old Rex Fleet I4 packages; Azure I2 option A (regenerate P01–P11; package issued); SUN_S1E02_P09 publisher fixes the tail; SUN_S1E02_P07 write back — speaker is not the Sand Rider (WR in progress); VIK I3 cover regenerated from a cover package (sun in the east, Issue 1 trade dress)."
+        },
+        {
+          "at": "2026-12-02T20:33:05Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
@@ -3483,13 +3497,19 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-01T18:12:39Z",
-      "updatedAt": "2026-12-01T18:12:39Z",
+      "updatedAt": "2026-12-02T20:33:05Z",
       "checkpoints": [
         {
           "at": "2026-12-01T18:12:39Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-02T20:33:05Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Publisher 2026-12-02: the Sand Rider is a distant, spectral follower on horseback, never with Los Lagartos, not in Issue 1; first seen far off in Issue 2. WR planning his season arc (operations/sunforge/sand-rider-arc.md)."
         }
       ]
     },
