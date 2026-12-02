@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-02T20:33:05Z",
+  "updatedAt": "2026-12-02T20:47:49Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -286,7 +286,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-12-01T16:18:43Z",
+      "updatedAt": "2026-12-02T20:46:48Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -299,6 +299,12 @@
           "by": "cos",
           "status": "blocked",
           "note": "Blocked on publisher: 2026-12-01 status sweep: does an approved Shattering I1 cover exist anywhere?"
+        },
+        {
+          "at": "2026-12-02T20:46:48Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Publisher 2026-12-02: tabled; publisher has a Shattering I1 cover and will find it."
         }
       ],
       "blockedBy": {
@@ -660,7 +666,7 @@
       "role": "ref",
       "series": "low-tide-signal",
       "priority": "P2",
-      "status": "blocked",
+      "status": "in_progress",
       "executor": {
         "platform": "image-system",
         "context": "Image production system"
@@ -674,7 +680,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-12-01T16:18:43Z",
+      "updatedAt": "2026-12-02T20:47:49Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -687,14 +693,20 @@
           "by": "cos",
           "status": "blocked",
           "note": "Blocked on publisher: 2026-12-01 status sweep: publisher will supply proper Low Tide character sheets (12-01)"
+        },
+        {
+          "at": "2026-12-02T20:46:48Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Publisher 2026-12-02: build a character-sheet package from the descriptions. Package lts-character-sheets.zip sent to IMG Low Tide Signal; faces from approved LTS_C01_P02/P03."
+        },
+        {
+          "at": "2026-12-02T20:47:49Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Question for publisher: sheet faces were mapped from approved LTS_C01_P02/P03 by each panel's job (Chris = programmer, Ryan = repair shop, Kevin = hazard forecast, Justin = gym, Nicole = newspaper, Matt = P02). Kevin there looks about 50 against 'late 20s/early 30s'; the sheets follow the art. Confirm the mapping and Kevin's age."
         }
-      ],
-      "blockedBy": {
-        "on": "publisher",
-        "kind": "information",
-        "detail": "2026-12-01 status sweep: publisher will supply proper Low Tide character sheets (12-01)",
-        "since": "2026-12-01T16:18:43Z"
-      }
+      ]
     },
     {
       "id": "OPS-0014",
@@ -927,13 +939,19 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-12-02T20:46:48Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned from the 2026-11-28 weekly audit and repository review"
+        },
+        {
+          "at": "2026-12-02T20:46:48Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Publisher 2026-12-02: deferred; not needed now."
         }
       ]
     },
@@ -2143,7 +2161,7 @@
       "role": "publisher",
       "series": "azure-reach",
       "priority": "P2",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "human",
         "context": "Publisher"
@@ -2157,9 +2175,11 @@
       ],
       "approvalBoundary": "Creative and policy decisions; masterPolicy may need a ruling on registering enlarged drafts in place.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "publisher decision 2026-12-02"
+      ],
       "createdAt": "2026-11-28T21:18:49Z",
-      "updatedAt": "2026-11-30T17:55:09Z",
+      "updatedAt": "2026-12-02T20:46:48Z",
       "checkpoints": [
         {
           "at": "2026-11-28T21:18:49Z",
@@ -2184,6 +2204,12 @@
           "by": "cos",
           "status": "queued",
           "note": "Publisher 2026-11-30: deferred."
+        },
+        {
+          "at": "2026-12-02T20:46:48Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Publisher 2026-12-02: leave the Azure I1 masters as they are."
         }
       ]
     },
@@ -2997,7 +3023,7 @@
       "role": "publisher",
       "series": "vikings-2026",
       "priority": "P3",
-      "status": "blocked",
+      "status": "in_progress",
       "executor": {
         "platform": "human",
         "context": "Publisher"
@@ -3011,7 +3037,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-30T17:59:16Z",
-      "updatedAt": "2026-12-01T16:18:43Z",
+      "updatedAt": "2026-12-02T20:46:48Z",
       "checkpoints": [
         {
           "at": "2026-11-30T17:59:16Z",
@@ -3030,14 +3056,14 @@
           "by": "cos",
           "status": "blocked",
           "note": "Blocked on publisher: 2026-12-01 status sweep: publisher to choose and provide the inset"
+        },
+        {
+          "at": "2026-12-02T20:46:48Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Publisher 2026-12-02: yes, credits page like Issue 1, and continue it in the other series. WR proposal in progress (wr/credits-pages)."
         }
-      ],
-      "blockedBy": {
-        "on": "publisher",
-        "kind": "information",
-        "detail": "2026-12-01 status sweep: publisher to choose and provide the inset",
-        "since": "2026-12-01T16:18:43Z"
-      }
+      ]
     },
     {
       "id": "OPS-0066",
@@ -3045,7 +3071,7 @@
       "role": "publisher",
       "series": null,
       "priority": "P1",
-      "status": "blocked",
+      "status": "review",
       "executor": {
         "platform": "human",
         "context": "Publisher"
@@ -3057,9 +3083,11 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "RexPrompt PR #509"
+      ],
       "createdAt": "2026-11-30T18:07:04Z",
-      "updatedAt": "2026-12-01T16:18:43Z",
+      "updatedAt": "2026-12-02T20:46:48Z",
       "checkpoints": [
         {
           "at": "2026-11-30T18:07:04Z",
@@ -3072,14 +3100,14 @@
           "by": "cos",
           "status": "blocked",
           "note": "Blocked on publisher: 2026-12-01 status sweep: VIK I3 P01 fixed; RF I3 P08/P10 fixed by regeneration; still to clear: SUN_S1E01_P08, DT_E001_INTRO, LTS_C01_EDITOR_OPEN, RF_I02_CAST"
+        },
+        {
+          "at": "2026-12-02T20:46:48Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Publisher 2026-12-02: clear where the keeper is clear. Four cleared in #509 (SUN P08, DT INTRO, LTS EDITOR_OPEN, RF I2 CAST); the other three were fixed earlier."
         }
-      ],
-      "blockedBy": {
-        "on": "publisher",
-        "kind": "publisher-decision",
-        "detail": "2026-12-01 status sweep: VIK I3 P01 fixed; RF I3 P08/P10 fixed by regeneration; still to clear: SUN_S1E01_P08, DT_E001_INTRO, LTS_C01_EDITOR_OPEN, RF_I02_CAST",
-        "since": "2026-12-01T16:18:43Z"
-      }
+      ]
     },
     {
       "id": "OPS-0067",
@@ -3155,7 +3183,7 @@
       "role": "publisher",
       "series": null,
       "priority": "P1",
-      "status": "queued",
+      "status": "review",
       "executor": {
         "platform": "human",
         "context": "Publisher"
@@ -3167,9 +3195,11 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "branch wr/rf-p01-cast-template (in progress)"
+      ],
       "createdAt": "2026-11-30T19:49:51Z",
-      "updatedAt": "2026-12-01T16:18:43Z",
+      "updatedAt": "2026-12-02T20:46:48Z",
       "checkpoints": [
         {
           "at": "2026-11-30T19:49:51Z",
@@ -3188,6 +3218,12 @@
           "by": "cos",
           "status": "queued",
           "note": "2026-12-01 status sweep: write-backs compiled (#485); open: RF_I04_P01 Mother's two old-script lines (keep as drawn or regenerate)"
+        },
+        {
+          "at": "2026-12-02T20:46:48Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Publisher 2026-12-02: RF I4 P01 keeps the art's Mother lines; write-back being compiled."
         }
       ]
     },
@@ -3197,7 +3233,7 @@
       "role": "publisher",
       "series": "rex-fleet",
       "priority": "P2",
-      "status": "blocked",
+      "status": "in_progress",
       "executor": {
         "platform": "human",
         "context": "Publisher"
@@ -3211,7 +3247,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-30T20:40:54Z",
-      "updatedAt": "2026-12-01T16:18:43Z",
+      "updatedAt": "2026-12-02T20:47:49Z",
       "checkpoints": [
         {
           "at": "2026-11-30T20:40:54Z",
@@ -3224,14 +3260,20 @@
           "by": "cos",
           "status": "blocked",
           "note": "Blocked on publisher: 2026-12-01 status sweep: proposal: released I1 cast layout with each issue's roster"
+        },
+        {
+          "at": "2026-12-02T20:46:48Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Publisher 2026-12-02: approved: I1 cast layout for every issue, each with its own roster. WR compiling."
+        },
+        {
+          "at": "2026-12-02T20:47:49Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Question for publisher (PR #513): cast labels become name-only like I1 (drops ranks and titles such as Dr., Councilor); validator check adjusted to match. Approve with merge."
         }
-      ],
-      "blockedBy": {
-        "on": "publisher",
-        "kind": "publisher-decision",
-        "detail": "2026-12-01 status sweep: proposal: released I1 cast layout with each issue's roster",
-        "since": "2026-12-01T16:18:43Z"
-      }
+      ]
     },
     {
       "id": "OPS-0071",
@@ -3483,7 +3525,7 @@
       "role": "publisher",
       "series": "sunforge-outlaw",
       "priority": "P2",
-      "status": "queued",
+      "status": "review",
       "executor": {
         "platform": "human",
         "context": "Publisher"
@@ -3495,9 +3537,11 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "RexPrompt PR #510"
+      ],
       "createdAt": "2026-12-01T18:12:39Z",
-      "updatedAt": "2026-12-02T20:33:05Z",
+      "updatedAt": "2026-12-02T20:46:48Z",
       "checkpoints": [
         {
           "at": "2026-12-01T18:12:39Z",
@@ -3510,6 +3554,12 @@
           "by": "cos",
           "status": "queued",
           "note": "Publisher 2026-12-02: the Sand Rider is a distant, spectral follower on horseback, never with Los Lagartos, not in Issue 1; first seen far off in Issue 2. WR planning his season arc (operations/sunforge/sand-rider-arc.md)."
+        },
+        {
+          "at": "2026-12-02T20:46:48Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Publisher 2026-12-02: one merged rider, speaker-only change, first sighting I2 P20, distant sightings later, I2 cover redo. Compiled in #510."
         }
       ]
     },
