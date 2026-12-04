@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-04T20:29:14Z",
+  "updatedAt": "2026-12-04T20:49:07Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -3713,10 +3713,46 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-04T20:29:14Z",
-      "updatedAt": "2026-12-04T20:29:14Z",
+      "updatedAt": "2026-12-04T20:49:06Z",
       "checkpoints": [
         {
           "at": "2026-12-04T20:29:14Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-04T20:49:06Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Found: the approved EFW_S1E01_EDITOR_OPEN image is a finished render of Issue 2 S02 (its exact dialogue, Starbreaker, Mero, map, bridge). Suggest: move it to EFW_S1E02_S02 and regenerate the I1 editor's opener."
+        }
+      ]
+    },
+    {
+      "id": "OPS-0083",
+      "title": "Echoes I3: panel text and dialogue list disagree",
+      "role": "wr",
+      "series": "echoes-forgotten-war",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "One lettering version per line: S06, S10, 'No.' (S02/S03), S01/S08/S11 list-only lines, S12 'Yes.'"
+      ],
+      "approvalBoundary": "Question for publisher: which version wins where they differ — the lines written into the panels or the dialogue list? WR then reconciles.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-04T20:49:07Z",
+      "updatedAt": "2026-12-04T20:49:07Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-04T20:49:07Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
