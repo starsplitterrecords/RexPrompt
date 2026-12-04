@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-04T20:33:20Z",
+  "updatedAt": "2026-12-04T21:44:21Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -3669,7 +3669,7 @@
       "role": "wr",
       "series": null,
       "priority": "P1",
-      "status": "queued",
+      "status": "review",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -3681,12 +3681,92 @@
       ],
       "approvalBoundary": "Proposal per issue; publisher approves before compile. Question for publisher: run the pass on these four, and hold their image chats until each lands?",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "Story and editorial pages without approved art directed in every active series: PRs #521–#566 and #568 (stacked per series). Backfill found Azure I1–I2, Backyard Rockets I1–I2, Vikings I1–I4 and Stardust E01 story pages already approved or released. Not done: covers; DT I2 (OPS-0068); RF spinoffs have empty page files; Full Performance is a non-art dev edition."
+      ],
       "createdAt": "2026-12-04T20:11:23Z",
-      "updatedAt": "2026-12-04T20:11:23Z",
+      "updatedAt": "2026-12-04T21:44:21Z",
       "checkpoints": [
         {
           "at": "2026-12-04T20:11:23Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-04T21:10:26Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Publisher 2026-12-04: approved and widened to every page. Rounds 1–3 done (PRs #521–#549); round 4 next."
+        },
+        {
+          "at": "2026-12-04T21:44:21Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Submitted for review"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0082",
+      "title": "Division Threshold: assign lines to panels (I1, I3, I4); I1 P20 panel 3 speakers",
+      "role": "wr",
+      "series": "division-threshold",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Every line on a panel: I1 PROLOGUE_04, P01, P02, P04–P07, P10, P11, P16, P20; I3 P01–P21, P23–P26; I4 P01–P26. I1 P20 panel 3 action and dialogue agree."
+      ],
+      "approvalBoundary": "Question for publisher: (1) let WR propose panel placements for these pages before regeneration? (2) I1 P20 panel 3 says Nathan asks/John answers; the dialogue has John ask/Nathan answer — which is right?",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-04T20:51:03Z",
+      "updatedAt": "2026-12-04T21:10:26Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-04T20:51:03Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-04T21:10:26Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Also I5 and I6: no story page assigns lines to panels."
+        }
+      ]
+    },
+    {
+      "id": "OPS-0083",
+      "title": "Echoes: approved I1 EDITOR_OPEN image is Issue 2 S02",
+      "role": "qa",
+      "series": "echoes-forgotten-war",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Image moved to EFW_S1E02_S02 or cleared; I1 editor's opener regenerated"
+      ],
+      "approvalBoundary": "Question for publisher: move the image to I2 S02 (it renders S02's exact dialogue, Starbreaker, Mero, map and bridge) and regenerate the I1 opener?",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-04T20:51:03Z",
+      "updatedAt": "2026-12-04T20:51:03Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-04T20:51:03Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
@@ -3694,8 +3774,44 @@
       ]
     },
     {
-      "id": "OPS-0082",
-      "title": "Rex Fleet: wrong setting ids on I4 P12, P22, P30 and I5 P06, P14",
+      "id": "OPS-0084",
+      "title": "Echoes I3: panel text and dialogue list disagree",
+      "role": "wr",
+      "series": "echoes-forgotten-war",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "One lettering version per line: S06, S10, 'No.' (S02/S03), S01/S08/S11 list-only lines, S12 'Yes.'"
+      ],
+      "approvalBoundary": "Question for publisher: where they differ, do the lines written into the panels win, or the dialogue list?",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-04T20:51:03Z",
+      "updatedAt": "2026-12-04T21:10:26Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-04T20:51:03Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-04T21:10:26Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Same question for E04 (S03, S08 list-only lines) and E05 (S01, S03, S05/S06, S11, S12, S13, S15/S16 mismatches); E05 S02/S05 directions say 'do not reveal' but panel 4 reveals; Starbreaker's I1 line 'if I do' vs E05 'if I wait'. Details in PR #549."
+        }
+      ]
+    },
+    {
+      "id": "OPS-0085",
+      "title": "Rex Fleet: wrong setting ids on I4 P12, P22, P30 and I5 P06, P14; missing on I6 P12 and some I7 pages",
       "role": "can",
       "series": "rex-fleet",
       "priority": "P3",
@@ -3707,16 +3823,406 @@
       "assignedBy": "cos",
       "sourceRevision": null,
       "acceptance": [
-        "Each page points at the setting it depicts (Broken Oath mess, corridor exit, freight hall, Ashfang, Scythe); add settings where missing"
+        "Each page points at the setting it depicts"
       ],
-      "approvalBoundary": "Data fix; no prompt effect today ([SETTING CONTINUITY] not printed).",
+      "approvalBoundary": "Data fix; no prompt effect today.",
       "dependsOn": [],
       "evidence": [],
-      "createdAt": "2026-12-04T20:33:20Z",
-      "updatedAt": "2026-12-04T20:33:20Z",
+      "createdAt": "2026-12-04T20:51:03Z",
+      "updatedAt": "2026-12-04T20:51:03Z",
       "checkpoints": [
         {
-          "at": "2026-12-04T20:33:20Z",
+          "at": "2026-12-04T20:51:03Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0086",
+      "title": "Stardust I4 P21 panel 6: 'Nobody speaks' but Mira has a line",
+      "role": "wr",
+      "series": "stardust-station",
+      "priority": "P3",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Panel action and dialogue agree"
+      ],
+      "approvalBoundary": "Question for publisher: keep Mira's line (action now reads 'For a moment nobody speaks; then Mira's dry line') or cut it?",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-04T20:51:03Z",
+      "updatedAt": "2026-12-04T20:51:03Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-04T20:51:03Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0087",
+      "title": "Rex Fleet I9 opening recap contradicts I8",
+      "role": "wr",
+      "series": "rex-fleet",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Recap captions match I8"
+      ],
+      "approvalBoundary": "Question for publisher: the I9 recap says 'Get up.' and 'Seven captains moved to Abby and Tess's side'; I8 has Tess say 'Yield.' and two new captains join the seven. Which is right?",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-04T21:10:26Z",
+      "updatedAt": "2026-12-04T21:10:26Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-04T21:10:26Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0088",
+      "title": "Vikings I9: panel actions quote lines missing from the dialogue",
+      "role": "wr",
+      "series": "vikings-2026",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Each quoted line is in the dialogue or removed from the action: P05, P09, P10 (2), P20 (2), P23, P24"
+      ],
+      "approvalBoundary": "Question for publisher: restore those lines to the dialogue, or strip them from the panel text?",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-04T21:10:26Z",
+      "updatedAt": "2026-12-04T21:10:26Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-04T21:10:26Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0089",
+      "title": "Art-direction details to confirm (Sunforge, Low Tide, Shattering, Stardust)",
+      "role": "wr",
+      "series": null,
+      "priority": "P3",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Each kept or cut"
+      ],
+      "approvalBoundary": "Questions for publisher: (1) Sunforge I6–I7 invented details: Mira's chair and shawl, Nessa's ochre bag, mural hand worn to wood, red sun on the mural, memory color on I6 P05/P07; and the pre-existing tiny rider in the I7 teaser — keep? (2) Low Tide: Chris's faded Mariners jacket as faded navy with a washed-out orange stripe? (3) Shattering: Alan is 'he' (I3 P16 changed 'herself' to 'himself')? I3 P20 direction says 'No new dialogue' but has 3 lines; I4 P11 cites Pages 6–7 for P07–P08. (4) Stardust E07: P22 'bring exact change' not in dialogue; 'next week' vs 'eleven hours'.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-04T21:10:26Z",
+      "updatedAt": "2026-12-04T21:10:26Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-04T21:10:26Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0090",
+      "title": "Echoes I6–I7: panel text and dialogue list disagree (I7 S07, S16 are different conversations)",
+      "role": "wr",
+      "series": "echoes-forgotten-war-s1",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "Found in art pass PR #553. I6: S01, S02, S04–S07, S10, S12, S14. I7: S02–S04, S06, S07, S08/S10, S14–S16. Full list in the PR #553 agent report."
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher picks which version is canon per scene; WR aligns the other"
+      ],
+      "approvalBoundary": "Do not rewrite publisher-authored lines",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-04T21:26:25Z",
+      "updatedAt": "2026-12-04T21:26:25Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-04T21:26:25Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0091",
+      "title": "Stardust E08–E09: panel actions name a different speaker than the dialogue",
+      "role": "wr",
+      "series": "stardust-station",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "Found in PR #554. E08 P03 p3, E08 P15 p6; E09 P01 (weekly vs monthly target), P06 p3–4, P09 p3, P14 p2."
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher rules per item; WR aligns action or dialogue"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-04T21:26:25Z",
+      "updatedAt": "2026-12-04T21:26:25Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-04T21:26:25Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0092",
+      "title": "Vikings I10–I11: panel actions describe lines the dialogue doesn't have",
+      "role": "wr",
+      "series": "vikings-2026-s1",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "Found in PR #558. I10 P08 p3 (Bjorn's rejection missing), P15 p4, P19 p3; actions one panel off in I10 P12, I11 P06, P19; I11 P09 book closed then open (staged as reopened)."
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher confirms whether lines were dropped; WR restores or adjusts actions"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-04T21:26:26Z",
+      "updatedAt": "2026-12-04T21:26:26Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-04T21:26:26Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0093",
+      "title": "Shattering I5–I6: confirm Lochran staging; continuity and cast slips",
+      "role": "wr",
+      "series": "shattering",
+      "priority": "P3",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "PR #552. I6 P9–P10: Lochran on the call from a shuttle in P9, steps off in person in P10 — confirm. I5 P22 continuityFrom P21 but cuts to Orban; P23 continuityFrom P22 but is an Outer Ring montage. I5 P22 lists Ruben and Iskara who don't appear."
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher confirms P9–P10; WR fixes continuityFrom and cast lists"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-04T21:26:26Z",
+      "updatedAt": "2026-12-04T21:26:26Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-04T21:26:26Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0094",
+      "title": "Rex Fleet I10–I11 art calls: I11 cover duplicate hull vs P12; invented end-matter scenes",
+      "role": "publisher",
+      "series": "rex-fleet",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "human",
+        "context": "PR #555. RF_I11_COVER asks for an opaque, physically lit duplicate hull; I11 P12 says echoes are instrument returns, not solid duplicates. I10/I11 end-matter images are new scenes written by the art pass (Tess at the empty Scythe berth; Skiff Four pilot at an Auric berth)."
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher keeps or changes the cover idea and approves or replaces the end-matter scenes"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-04T21:26:41Z",
+      "updatedAt": "2026-12-04T21:26:41Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-04T21:26:41Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0095",
+      "title": "Vikings I12: panel actions describe lines the dialogue doesn't have",
+      "role": "wr",
+      "series": "vikings-2026-s1",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "PR #561. P08 p1, p4; P10 p3; P12 p1, p6 (answer to 'Would you miss New York?' missing); P14 p3; P20 p5 (action 'No.' vs line 'Not for me.'); P25 p5 ('Good'). Also P03 p3 Carrie speaks P02's caption; P03 p4–5 'chooses not to' speak yet speaks."
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher confirms dropped lines; WR restores or adjusts actions"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-04T21:39:50Z",
+      "updatedAt": "2026-12-04T21:39:50Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-04T21:39:50Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0096",
+      "title": "Stardust E10: panel actions name a different speaker than the dialogue",
+      "role": "wr",
+      "series": "stardust-station",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "PR #563. P01 p2, P03 p4, P04 p4, P06 p3–4, P07 p3, P09 p2–5 (Kreeb/Glorp swapped), P10 p4–5, P11 p2–6 (one step ahead), P13 p3, P15 p3, p5, P18 p2, p4."
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher rules; WR aligns action or dialogue"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-04T21:39:50Z",
+      "updatedAt": "2026-12-04T21:39:50Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-04T21:39:50Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0097",
+      "title": "Echoes E08: panel text and dialogue list disagree",
+      "role": "wr",
+      "series": "echoes-forgotten-war-s1",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "PR #566. S01, S02, S03 (Kyn lines in no panel), S05, S06, S07/S08 ('They were stolen from them.'), S08 (no overlap), S09, S11, S13, S17 (Adrian and Rae lines missing)."
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher picks canon per scene; WR aligns the other"
+      ],
+      "approvalBoundary": "Do not rewrite publisher-authored lines",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-04T21:39:50Z",
+      "updatedAt": "2026-12-04T21:39:50Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-04T21:39:50Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0098",
+      "title": "Finale art calls: invented details and canon lines (RF I12, Sunforge I10–I12, LTS C07)",
+      "role": "publisher",
+      "series": null,
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "human",
+        "context": "RF I12 (#562): Skiff Four flying with a mismatched jet and radiator half-patched (P21), Scythe named as escort (P13), small props. Sunforge (#564): characters.json still calls the Sand Rider 'almost spectral' and it prints in I12 P22's cast block; invented props listed in the PR report (Tova's yoke, Brandon's awl, the blue cup returning). LTS C07 P02 says Chris secures his recorder but P02 p3 and P06 say he has none (staged as zipped away)."
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher approves or strikes the details; CAN updates the Sand Rider entry if wanted; WR settles C07 P02"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-04T21:39:50Z",
+      "updatedAt": "2026-12-04T21:39:50Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-04T21:39:50Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
