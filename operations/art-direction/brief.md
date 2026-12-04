@@ -49,3 +49,7 @@ Concrete and visual, the way a director briefs an artist. Short. No camera jargo
 ## Model
 
 Azure Reach I3 is the closest existing example of the tone: "LARGE HALF-PAGE REVEAL: … the VIP is small in the foreground, visibly stunned by the scale hidden inside an ordinary sample."
+
+## Covers
+
+Every cover follows its series' Issue 1 trade dress (publisher, 2026-12-04): the same logo placement, title and issue-number block, border or frame treatment, type and color scheme as the series' approved Issue 1 cover. Only the image changes from issue to issue. The cover image is one idea for the issue, not a montage, and it must not contradict the issue's story pages.
