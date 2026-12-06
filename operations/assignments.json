@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-06T14:54:55Z",
+  "updatedAt": "2026-12-06T15:03:15Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -4247,7 +4247,7 @@
       "role": "qa",
       "series": "vikings-2026",
       "priority": "P1",
-      "status": "in_progress",
+      "status": "review",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -4259,9 +4259,11 @@
       ],
       "approvalBoundary": "Read-only; no edits to approved bytes",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "operations/qa/2026-12-06-new-approvals.md: 4 lettering fixes, Bjorn costume decision, no regeneration on story grounds"
+      ],
       "createdAt": "2026-12-06T14:54:49Z",
-      "updatedAt": "2026-12-06T14:54:55Z",
+      "updatedAt": "2026-12-06T15:03:15Z",
       "checkpoints": [
         {
           "at": "2026-12-06T14:54:49Z",
@@ -4274,6 +4276,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "QA worker started 2026-12-06"
+        },
+        {
+          "at": "2026-12-06T15:03:15Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Submitted for review"
         }
       ]
     },
@@ -4283,7 +4291,7 @@
       "role": "qa",
       "series": "rex-fleet",
       "priority": "P1",
-      "status": "in_progress",
+      "status": "review",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -4295,9 +4303,11 @@
       ],
       "approvalBoundary": "Read-only; no edits to approved bytes",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "operations/qa/2026-12-06-new-approvals.md: P01, P04–P09 old script; 6 identity/faction regenerations; P18 tail"
+      ],
       "createdAt": "2026-12-06T14:54:49Z",
-      "updatedAt": "2026-12-06T14:54:55Z",
+      "updatedAt": "2026-12-06T15:03:15Z",
       "checkpoints": [
         {
           "at": "2026-12-06T14:54:49Z",
@@ -4310,6 +4320,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "QA worker started 2026-12-06"
+        },
+        {
+          "at": "2026-12-06T15:03:15Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Submitted for review"
         }
       ]
     },
@@ -4319,7 +4335,7 @@
       "role": "qa",
       "series": "forces-of-darkness-llc",
       "priority": "P2",
-      "status": "in_progress",
+      "status": "review",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -4331,9 +4347,11 @@
       ],
       "approvalBoundary": "Read-only",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "operations/qa/2026-12-06-new-approvals.md: S15 lettering; S12 red cross decision; no regeneration"
+      ],
       "createdAt": "2026-12-06T14:54:49Z",
-      "updatedAt": "2026-12-06T14:54:55Z",
+      "updatedAt": "2026-12-06T15:03:15Z",
       "checkpoints": [
         {
           "at": "2026-12-06T14:54:49Z",
@@ -4346,6 +4364,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "QA worker started 2026-12-06"
+        },
+        {
+          "at": "2026-12-06T15:03:15Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Submitted for review"
         }
       ]
     },
@@ -4355,7 +4379,7 @@
       "role": "qa",
       "series": "stardust-station",
       "priority": "P2",
-      "status": "in_progress",
+      "status": "review",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -4367,9 +4391,11 @@
       ],
       "approvalBoundary": "Read-only",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "operations/qa/2026-12-06-new-approvals.md: 5 lettering fixes; P05, P16, P06–P07 regeneration calls"
+      ],
       "createdAt": "2026-12-06T14:54:49Z",
-      "updatedAt": "2026-12-06T14:54:55Z",
+      "updatedAt": "2026-12-06T15:03:15Z",
       "checkpoints": [
         {
           "at": "2026-12-06T14:54:49Z",
@@ -4382,6 +4408,72 @@
           "by": "cos",
           "status": "in_progress",
           "note": "QA worker started 2026-12-06"
+        },
+        {
+          "at": "2026-12-06T15:03:15Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Submitted for review"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0103",
+      "title": "QA 2026-12-06 decisions: Bjorn's I4 look, RF I4 old-script pages, SDS I2 regenerations, FoD S12 red cross",
+      "role": "publisher",
+      "series": null,
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "human",
+        "context": "operations/qa/2026-12-06-new-approvals.md. (1) Vikings I4 P01–P09 medallion vs P10+ cloak and brooch: which is canon? (2) Rex Fleet I4 P01, P04–P09 lettered with the pre-punch-up script: re-letter to the recipe, or write the drawn lines back? (3) Stardust I2 P05 panel order, P16 panel 4 touch, P06–P07 microwave: regenerate or accept? (4) FoD V02 S12 red cross on crates: keep or remove?"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher answers each; COS turns them into image-system or WR work"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-06T15:03:15Z",
+      "updatedAt": "2026-12-06T15:03:15Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-06T15:03:15Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0104",
+      "title": "Fix list from QA 2026-12-06 (lettering and regenerations)",
+      "role": "prod",
+      "series": null,
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "image-system",
+        "context": "Lettering: VIK I4 P04, P10, P13, P24; RF I4 P18; FoD V02 S15; SDS I2 P02, P04, P09, P16, P19. Regenerate (identity/faction): RF I4 P11, P13, P15, P26, P30, P31 (one consistent look for the Tal Corvus mother, no Verge patch, matching P01–P03). Pending publisher decisions: VIK I4 P01–P09, RF I4 P01/P04–P09, SDS I2 P05/P16/P06–P07, FoD S12."
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Each fix approved and stored; QA notes cleared"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-06T15:03:15Z",
+      "updatedAt": "2026-12-06T15:03:15Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-06T15:03:15Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
         }
       ]
     }
