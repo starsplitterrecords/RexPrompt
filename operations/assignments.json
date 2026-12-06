@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-06T03:46:33Z",
+  "updatedAt": "2026-12-06T04:04:16Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -666,7 +666,7 @@
       "role": "ref",
       "series": "low-tide-signal",
       "priority": "P2",
-      "status": "blocked",
+      "status": "in_progress",
       "executor": {
         "platform": "image-system",
         "context": "Image production system"
@@ -680,7 +680,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-12-06T03:46:33Z",
+      "updatedAt": "2026-12-06T04:04:16Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -717,14 +717,14 @@
           "by": "cos",
           "status": "blocked",
           "note": "Blocked on publisher: Publisher's LowTide_Named_Character_Cards (2026-12-06) name the faces differently from approved C01 P05/P06: curly hair + yellow jacket is Chris in the approved art (programmer) but Justin on the cards; wavy hair + olive jacket is Ryan (repair shop) vs Chris; gray-haired man is Kevin (hazard forecast) vs Ryan; buzz cut is Justin (climbing gym) vs Kevin. Decide: (A) cards win, regenerate C01 P05/P06; or (B) approved art wins, rename the cards. Either way the gray-haired face (about 55) and buzz-cut face (about 45) don't fit canon ages (late 20s/early 30s; Ryan early 30s), and card text contradicts canon roles for Ryan, Justin and Chris."
+        },
+        {
+          "at": "2026-12-06T04:04:16Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Publisher 2026-12-06: the named character cards are set aside. The approved C01 art's face mapping stands; the reissued sheet package (Kevin with no face reference, late 20s/early 30s) is the path."
         }
-      ],
-      "blockedBy": {
-        "on": "publisher",
-        "kind": "publisher-decision",
-        "detail": "Publisher's LowTide_Named_Character_Cards (2026-12-06) name the faces differently from approved C01 P05/P06: curly hair + yellow jacket is Chris in the approved art (programmer) but Justin on the cards; wavy hair + olive jacket is Ryan (repair shop) vs Chris; gray-haired man is Kevin (hazard forecast) vs Ryan; buzz cut is Justin (climbing gym) vs Kevin. Decide: (A) cards win, regenerate C01 P05/P06; or (B) approved art wins, rename the cards. Either way the gray-haired face (about 55) and buzz-cut face (about 45) don't fit canon ages (late 20s/early 30s; Ryan early 30s), and card text contradicts canon roles for Ryan, Justin and Chris.",
-        "since": "2026-12-06T03:46:33Z"
-      }
+      ]
     },
     {
       "id": "OPS-0014",
