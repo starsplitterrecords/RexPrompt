@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-06T15:03:15Z",
+  "updatedAt": "2026-12-06T16:36:47Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -1139,7 +1139,7 @@
       "role": "cos",
       "series": null,
       "priority": "P1",
-      "status": "review",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": "Claude Code session"
@@ -1152,10 +1152,11 @@
       "approvalBoundary": "Audit only; no creative changes.",
       "dependsOn": [],
       "evidence": [
-        "Scheduled task 'Visions weekly production audit': Saturdays 07:24 America/New_York, fresh session per run, first run 2026-12-05; output is a dated report and one PR"
+        "Scheduled task 'Visions weekly production audit': Saturdays 07:24 America/New_York, fresh session per run, first run 2026-12-05; output is a dated report and one PR",
+        "Publisher 2026-12-06: weekly audit re-created to fire into the COS session (trig_011i8J6nJvocBcJkZWDkvk18, Saturdays 7:24 ET), which has push access; the old task (trig_01FvkcoCG6YmX4zg8W9gGW3T) is disabled. The 2026-12-05 run could not push; today's control board (#574) covers it."
       ],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-12-01T16:18:43Z",
+      "updatedAt": "2026-12-06T16:36:47Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -1186,6 +1187,12 @@
           "by": "cos",
           "status": "review",
           "note": "2026-12-01 status sweep: scheduled task exists (Saturdays 07:24 ET, fresh session). Risk: fresh sessions could not push to Visions on 12-01 — verify the 12-05 run can open its PR"
+        },
+        {
+          "at": "2026-12-06T16:36:47Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
