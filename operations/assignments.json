@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-07T03:19:35Z",
+  "updatedAt": "2026-12-07T03:48:44Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -4582,6 +4582,36 @@
       "checkpoints": [
         {
           "at": "2026-12-07T03:19:35Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0108",
+      "title": "Low Tide: regenerate covers with the LOW TIDE masthead and the definitive cast",
+      "role": "img",
+      "series": "low-tide",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "Series renamed from Low Tide Signal (#583, Visions #169). The approved LT_C01_COVER and both website cover images (sites/visions/public/images/covers/low-tide-issue-01*.png) still show LOW TIDE SIGNAL and the old cast. Use the four cast sheets in production/references/low-tide/keeper/character/ and the Issue 1 trade-dress rule."
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "New C01 cover approved by the publisher and stored; website cover images replaced."
+      ],
+      "approvalBoundary": "Image work only; publisher approves the art.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-07T03:48:44Z",
+      "updatedAt": "2026-12-07T03:48:44Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-07T03:48:44Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
