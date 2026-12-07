@@ -119,4 +119,6 @@ Check-in 2026-12-07 (operations/checkins/2026-12-07.md, Q40–Q48), all as recom
 8. Full read-through videos go up as regular YouTube videos the publisher uploads in YouTube Studio; MKT drafts title and description.
 9. YouTube Shorts: weekly (one or two a week from promos and carousels).
 
-Open: whether the label tracks are registered with a content-ID service (Q49).
+Label tracks are not registered with a content-ID service (publisher, 2026-12-07).
+
+On hold (publisher, 2026-12-07): no TikTok posting or drafting until the publisher resumes it, probably the weekend of December 12-13.
