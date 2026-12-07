@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-07T18:19:23Z",
+  "updatedAt": "2026-12-07T18:32:55Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -5213,7 +5213,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-07T05:43:17Z",
-      "updatedAt": "2026-12-07T18:19:23Z",
+      "updatedAt": "2026-12-07T18:32:55Z",
       "checkpoints": [
         {
           "at": "2026-12-07T05:43:17Z",
@@ -5232,6 +5232,12 @@
           "by": "cos",
           "status": "queued",
           "note": "2026-12-07: 51 replacements stored (89fdd121): Vikings I4 P01-P27 from the post-#580 package, RF I4 x14, SDS I2 x8, FoD S12/S15 (all four pass). Remaining: VIK I4 re-letter P06 (tail + coffee), P15 (SFX), P19 (line); regenerate P11 (Gunnar cape), P16 (eye paint); RF I4 re-letter P01, P06, P08 to current recipe."
+        },
+        {
+          "at": "2026-12-07T18:32:55Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Fix packages issued 2026-12-07: Vikings I4 P06/P11/P15/P16/P19 (FIXES.md) and RF I4 re-letter P01/P06/P08 (FIXES.md)"
         }
       ]
     },
@@ -5241,7 +5247,7 @@
       "role": "publisher",
       "series": null,
       "priority": "P3",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "human",
         "context": null
@@ -5254,15 +5260,23 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "Publisher 2026-12-07: Mara Veld becomes Velma Maris (CAN PR in progress); label tracks are not registered with a content-ID service"
+      ],
       "createdAt": "2026-12-07T05:43:17Z",
-      "updatedAt": "2026-12-07T05:43:17Z",
+      "updatedAt": "2026-12-07T18:32:55Z",
       "checkpoints": [
         {
           "at": "2026-12-07T05:43:17Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-07T18:32:55Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
@@ -5450,7 +5464,7 @@
       "role": "wr",
       "series": null,
       "priority": "P2",
-      "status": "review",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -5463,10 +5477,11 @@
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
       "evidence": [
-        "RexPrompt #614 (draft): only I3 needs edits (two directions); I4-I8 unchanged. Publisher questions: (1) I2 orbital bridge in I3, rec no change; (2) Cyrus lockout reversal, rec no change; (3) WR proposes fixes to unreleased BR I1-I2 editorials, rec yes"
+        "RexPrompt #614 (draft): only I3 needs edits (two directions); I4-I8 unchanged. Publisher questions: (1) I2 orbital bridge in I3, rec no change; (2) Cyrus lockout reversal, rec no change; (3) WR proposes fixes to unreleased BR I1-I2 editorials, rec yes",
+        "RexPrompt #614 merged by publisher 2026-12-07 with its recommendations (Q1 no change, Q2 no change, Q3 editorial proposal)"
       ],
       "createdAt": "2026-12-07T13:00:23Z",
-      "updatedAt": "2026-12-07T13:09:50Z",
+      "updatedAt": "2026-12-07T18:32:55Z",
       "checkpoints": [
         {
           "at": "2026-12-07T13:00:23Z",
@@ -5485,6 +5500,12 @@
           "by": "cos",
           "status": "review",
           "note": "Submitted for review"
+        },
+        {
+          "at": "2026-12-07T18:32:55Z",
+          "by": "wr",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
@@ -5494,7 +5515,7 @@
       "role": "publisher",
       "series": null,
       "priority": "P2",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "human",
         "context": null
@@ -5506,12 +5527,110 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "Publisher 2026-12-07 recs: accept the fur sliver on VIK I4 P21/P24/P26; re-letter RF I4 P01/P06/P08 (package issued)"
+      ],
       "createdAt": "2026-12-07T18:19:23Z",
-      "updatedAt": "2026-12-07T18:19:23Z",
+      "updatedAt": "2026-12-07T18:32:55Z",
       "checkpoints": [
         {
           "at": "2026-12-07T18:19:23Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-07T18:32:55Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0120",
+      "title": "Rename Mara Veld to Velma Maris (RF Stormwell Archive)",
+      "role": "can",
+      "series": null,
+      "priority": "P3",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "CAN PR renames her everywhere; publisher merges"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-07T18:32:55Z",
+      "updatedAt": "2026-12-07T18:32:55Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-07T18:32:55Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0121",
+      "title": "Backyard Rockets I1-I2 editorials: proposal to remove rebuild-only facts",
+      "role": "wr",
+      "series": null,
+      "priority": "P3",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Proposal file PR; publisher approves line by line"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-07T18:32:55Z",
+      "updatedAt": "2026-12-07T18:32:55Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-07T18:32:55Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0122",
+      "title": "TikTok on hold (publisher 2026-12-07, probably until the weekend of Dec 12-13)",
+      "role": "mkt",
+      "series": null,
+      "priority": "P3",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Daily release trigger no longer drafts Buffer posts; resume when the publisher says; review the strip 7 draft saved 12-07 then"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-07T18:32:55Z",
+      "updatedAt": "2026-12-07T18:32:55Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-07T18:32:55Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
