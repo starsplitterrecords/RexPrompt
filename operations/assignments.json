@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-06T19:23:21Z",
+  "updatedAt": "2026-12-07T03:19:35Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -4525,6 +4525,66 @@
           "by": "publisher",
           "status": "done",
           "note": "Verified complete"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0106",
+      "title": "QA 2026-12-07 decisions: Echoes I1 Rae shaved side, S18 sigil; Low Tide C01 P01 gate, P04 tails, stale P02/P03",
+      "role": "publisher",
+      "series": "echoes-forgotten-war",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "human",
+        "context": "operations/qa/2026-12-07-echoes-i01-low-tide-c01.md. (1) Echoes: lock Rae's shaved side (about 8 pages to fix) or accept? (2) Echoes S18 + EDITOR_CLOSE: accept the sigil drawing or regenerate with the S03 curve-and-joint geometry? (3) Low Tide P01: regenerate so the gate visibly holds back the sea? (4) Low Tide P04: make Booth?/Ten. tailless? (5) Low Tide stored P02/P03 are old-pagination pages: retire them and generate current P02, P03, P05, P06?"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher answers each; COS turns them into image-system work."
+      ],
+      "approvalBoundary": "Approved images stay locked until the publisher chooses.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-07T03:19:35Z",
+      "updatedAt": "2026-12-07T03:19:35Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-07T03:19:35Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0107",
+      "title": "Echoes I1 S12: point Vark's panel 4 balloon tail at Vark",
+      "role": "img",
+      "series": "echoes-forgotten-war",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "operations/qa/2026-12-07-echoes-i01-low-tide-c01.md"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "S12 regenerated or re-lettered with the tail on Vark; wording unchanged."
+      ],
+      "approvalBoundary": "Lettering fix only.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-07T03:19:35Z",
+      "updatedAt": "2026-12-07T03:19:35Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-07T03:19:35Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
         }
       ]
     }
