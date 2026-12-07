@@ -57,6 +57,13 @@ All of the following must come from the **live public site** (visions.starsplitt
 - **Wide panels** (wider than 2:1): keep whole when there is no lettering (establishing shots); split into two slides, left then right, when there are balloons. The split falls in a gap between balloons, never through one.
 - Each carousel is previewed for the publisher before it is queued.
 
+## 4b. Channels and timing (publisher decisions, 2026-12-07)
+
+- **Channel:** TikTok only for now (Buffer channel "starsplittevisions"; the publisher has fixed the handle on TikTok). Instagram is not set up yet.
+- **Time:** posts go out at 8:00 pm Eastern.
+- **Daily strip:** the daily FoD release step saves that evening's TikTok draft (three-panel carousel) once the strip is live. Drafts never publish on their own.
+- **Image host:** https://star-splitter-visions.vercel.app. Buffer can't fetch images from visions.starsplitter.com.
+
 ## 5. What is never posted
 
 - Anything that is not yet released on the site, even if it is complete and approved for production. This includes Azure Reach Issue 02, Rex Fleet Issues 03–04, Vikings 2026! Issues 02 and 04, FoD strips before their release date, and FoD Volume 02.
