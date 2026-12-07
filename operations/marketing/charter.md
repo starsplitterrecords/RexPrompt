@@ -6,7 +6,7 @@ Drafted 2026-12-07 from StarSplitterVisions `sites/visions/src/content/`, `sites
 
 ## 1. Goal and audience
 
-**Goal:** bring readers to the free comics on visions.starsplitter.com and keep them coming back for new releases. Success means site visits and returning readers, not follower counts for their own sake.
+**Goal:** bring readers to the free comics on star-splitter-visions.vercel.app and keep them coming back for new releases. Success means site visits and returning readers, not follower counts for their own sake.
 
 **Audience:** adult readers of independent comics and webcomics. Each series has its own audience:
 
@@ -42,7 +42,7 @@ Source aspects:
 
 ## 4. What may be posted
 
-All of the following must come from the **live public site** (visions.starsplitter.com), not from RexPrompt production folders:
+All of the following must come from the **live public site** (star-splitter-visions.vercel.app), not from RexPrompt production folders:
 
 1. **Released pages and issues** already on the site: Rex Fleet Issue 01, Vikings 2026! Issue 01, Azure Reach Issue 01, Stardust Station Issue 01 and Backyard Rockets Issues 01–02 (Combined Edition).
 2. **The daily Forces of Darkness, LLC. strip, on or after its release day.** Before queueing a strip, check that it is live on the site. Strip images reach the site only on their release date (`fod-release-schedule.json`; Eastern dates), so a strip is posted only after it is public.
@@ -62,7 +62,7 @@ All of the following must come from the **live public site** (visions.starsplitt
 - **Channel:** TikTok only for now (Buffer channel "starsplittevisions"; the publisher has fixed the handle on TikTok). Instagram is not set up yet.
 - **Time:** posts go out at 8:00 pm Eastern.
 - **Daily strip:** the daily FoD release step saves that evening's TikTok draft (three-panel carousel) once the strip is live. Drafts never publish on their own.
-- **Image host:** https://star-splitter-visions.vercel.app. Buffer can't fetch images from visions.starsplitter.com.
+- **Image host:** https://star-splitter-visions.vercel.app. visions.starsplitter.com is not set up; captions show the vercel.app address.
 
 ## 5. What is never posted
 
