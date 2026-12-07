@@ -50,6 +50,13 @@ All of the following must come from the **live public site** (visions.starsplitt
 4. **Other publisher-approved images**, each approved by name for marketing use.
 5. **Behind-the-scenes material** only when the publisher approves the specific item.
 
+## 4a. Post formats (publisher decisions, 2026-12-07)
+
+- **Issue promos:** single-image promotional posts for issues (covers and key art), released issues only.
+- **Panel carousels:** released pages are cut into panels at the gutters, one panel per slide, unaltered art centered on a dark 1080×1350 (4:5) slide.
+- **Wide panels** (wider than 2:1): keep whole when there is no lettering (establishing shots); split into two slides, left then right, when there are balloons. The split falls in a gap between balloons, never through one.
+- Each carousel is previewed for the publisher before it is queued.
+
 ## 5. What is never posted
 
 - Anything that is not yet released on the site, even if it is complete and approved for production. This includes Azure Reach Issue 02, Rex Fleet Issues 03–04, Vikings 2026! Issues 02 and 04, FoD strips before their release date, and FoD Volume 02.
