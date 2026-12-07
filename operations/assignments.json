@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-07T18:56:35Z",
+  "updatedAt": "2026-12-07T19:03:05Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -272,7 +272,7 @@
       "role": "img",
       "series": "shattering",
       "priority": "P1",
-      "status": "blocked",
+      "status": "done",
       "executor": {
         "platform": "image-system",
         "context": "Image production system"
@@ -284,9 +284,11 @@
       ],
       "approvalBoundary": "Register only artwork that is already approved.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "SHAT_I01_COVER stored and locked in RexPrompt main bd37249f (1024x1536 WebP, publisher-supplied); it sets Shattering trade dress"
+      ],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-12-02T20:46:48Z",
+      "updatedAt": "2026-12-07T19:03:05Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -305,14 +307,20 @@
           "by": "cos",
           "status": "blocked",
           "note": "Publisher 2026-12-02: tabled; publisher has a Shattering I1 cover and will find it."
+        },
+        {
+          "at": "2026-12-07T19:03:04Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Publisher supplied the cover 2026-12-07"
+        },
+        {
+          "at": "2026-12-07T19:03:05Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
-      ],
-      "blockedBy": {
-        "on": "publisher",
-        "kind": "information",
-        "detail": "2026-12-01 status sweep: does an approved Shattering I1 cover exist anywhere?",
-        "since": "2026-12-01T16:18:43Z"
-      }
+      ]
     },
     {
       "id": "OPS-0007",
