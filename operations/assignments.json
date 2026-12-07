@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-07T18:32:55Z",
+  "updatedAt": "2026-12-07T18:34:40Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -5553,7 +5553,7 @@
       "role": "can",
       "series": null,
       "priority": "P3",
-      "status": "queued",
+      "status": "review",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -5565,15 +5565,29 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "RexPrompt #618 (43 occurrences in Stormwell Archive characters.json and pages_i01.json; id C_velma_maris; tests pass). Note: same series has Keo Maren"
+      ],
       "createdAt": "2026-12-07T18:32:55Z",
-      "updatedAt": "2026-12-07T18:32:55Z",
+      "updatedAt": "2026-12-07T18:34:40Z",
       "checkpoints": [
         {
           "at": "2026-12-07T18:32:55Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-07T18:34:40Z",
+          "by": "can",
+          "status": "in_progress",
+          "note": "Started"
+        },
+        {
+          "at": "2026-12-07T18:34:40Z",
+          "by": "can",
+          "status": "review",
+          "note": "Submitted for review"
         }
       ]
     },
@@ -5631,6 +5645,36 @@
       "checkpoints": [
         {
           "at": "2026-12-07T18:32:55Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0123",
+      "title": "Stardust Station I1 redo: assess released issue vs current recipes and house style",
+      "role": "qa",
+      "series": null,
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "QA note lists per-page defects and a recommended redo scope (full regeneration vs targeted); publisher picks scope; package for IMG"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-07T18:34:40Z",
+      "updatedAt": "2026-12-07T18:34:40Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-07T18:34:40Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
