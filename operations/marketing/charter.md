@@ -28,9 +28,9 @@ One brand account, **Star Splitter Visions**, on every platform. There are no pe
 
 | Platform | Purpose | Image format |
 |---|---|---|
-| Instagram (feed) | Main visual channel: daily strip, covers, page excerpts. | Feed images can be 4:5 portrait up to 1.91:1 landscape (Buffer preview is the check). A 2:3 comic page or a 5:8 cover is taller than 4:5, so posting it uncropped needs a padded 4:5 canvas. A 2:1 FoD strip is wider than 1.91:1, so post it as a carousel of its three panels, optionally followed by the full strip on a padded canvas. |
-| TikTok (photo mode) | Reach beyond existing readers; same daily strip as a swipeable photo post. | Vertical. Panels and pages go on a 9:16 padded canvas. Never crop into the art to fill the frame. |
-| Other linked Buffer channels | To be confirmed once the publisher lists them (see questions). | Set per platform after confirmation. |
+| TikTok (photo mode and video) | Current channel: daily FoD strip carousel, issue promos, panel carousels, full-issue read-through videos. | Panel carousels use dark 4:5 slides (section 4a). Videos are vertical 1080×1920. Never crop into the art to fill the frame. |
+| YouTube (planned) | Second channel once the publisher connects it in Buffer. Shorts: vertical promos and carousel-style clips (a carousel becomes a slideshow video of the same unaltered panels). Long-form: the full-issue read-through videos. | Vertical 1080×1920. Read-throughs run 7+ minutes, too long for Shorts, so they go up as regular videos. Buffer's YouTube support is built for Shorts, so the publisher uploads long-form directly in YouTube Studio; MKT drafts title, description and credits. |
+| Instagram | Not set up. Not used. | — |
 
 Source aspects:
 
@@ -59,7 +59,9 @@ All of the following must come from the **live public site** (star-splitter-visi
 
 ## 4b. Channels and timing (publisher decisions, 2026-12-07)
 
-- **Channel:** TikTok only for now (Buffer channel "starsplittevisions"; the publisher has fixed the handle on TikTok). Instagram is not set up yet.
+- **Channel:** TikTok for now (Buffer channel "starsplittevisions"; the publisher has fixed the handle on TikTok). Instagram is not set up. YouTube is planned as the second channel (section 3); no YouTube post is drafted until the publisher connects it in Buffer.
+- **Music videos:** full-issue read-throughs set to label tracks. Vikings 2026!: "South-North-South-West". Rex Fleet: Phase Redux, "Sail West". Azure Reach: Jeff Hines, "Sail West". Each video is previewed by the publisher before any draft is made.
+- **Vikings 2026! Issue 01** was re-released as 18 pages (formerly 26). Only pages 1–18 are used; anything made from the 26-page edition is void.
 - **Time:** posts go out at 8:00 pm Eastern.
 - **Daily strip:** the daily FoD release step saves that evening's TikTok draft (three-panel carousel) once the strip is live. Drafts never publish on their own.
 - **Image host:** https://star-splitter-visions.vercel.app. visions.starsplitter.com is not set up; captions show the vercel.app address.
@@ -103,15 +105,16 @@ Charter changes, each approval batch and each open question are tracked under OP
 
 ## Publisher questions
 
-1. **Approve this charter?** Approve it, or tell me what to change.
-2. **Which channels?** Buffer links Instagram, TikTok and "others." Which other channels should be used: Threads, Bluesky, Facebook, X, Pinterest, YouTube? Are any linked channels off limits?
-3. **Padding.** Can unaltered pages, covers and panels go on a plain padded canvas to fit platform frames (4:5 for Instagram, 9:16 for TikTok)? If yes, what color: black, white, or the series accent color?
-4. **FoD format.** For the daily strip, should the post be the three panels as a carousel, the full strip on a padded canvas, or both?
-5. **Approval batches.** Is one weekly batch in chat acceptable, or do you want to approve each post separately?
-6. **Post time.** What time of day (Eastern) should posts go out? When does the FoD strip go live each day? That sets the earliest safe time for the strip post.
-7. **Low Tide.** The Low Tide cover is shown on the site's coming-soon entry. May it be used in marketing, and if so, when?
-8. **Captions.** May captions quote the series taglines and hooks from the site exactly (for example "Spreading darkness. Missing targets.")? Or should captions use only titles and links?
-9. **Hashtags.** Should posts use a small fixed set (two or three per post), or no hashtags?
-10. **Comments and DMs.** Should MKT draft replies for your approval, or leave all replies to you?
-11. **Analytics.** Does the Visions site have analytics (visits, referrers) that MKT may read for the weekly review?
-12. **Release announcements.** When an issue is released (for example the complete Azure Reach Issue 02), do you want a release-day post drafted in advance, to be queued only after the issue is live?
+Decided 2026-12-07: TikTok now, YouTube next, no Instagram; 8:00 pm Eastern; dark 4:5 panel slides; FoD as a three-panel carousel; captions show the vercel.app address; issue promos, panel carousels and label-track read-through videos. Each question below can be answered in one word.
+
+1. **Charter.** "approve" or "change". *Recommend: approve.*
+2. **Approval cadence.** "weekly" (one batch in chat each Monday covering the next seven days, approved by row) or "each" (every post separately). *Recommend: weekly.* FoD drafts still wait until the strip is live.
+3. **Taglines.** May captions quote the site's series taglines exactly? "yes" or "no" (titles and link only). *Recommend: yes.*
+4. **Hashtags.** "fixed" (three per post, set per series, as in the calendar) or "none". *Recommend: fixed.*
+5. **Replies.** "you" (you handle all comments and DMs) or "drafts" (MKT drafts replies for your approval). *Recommend: you,* until volume makes drafts worth it.
+6. **Analytics.** The Visions site has no visitor analytics installed. "add" (WEB enables Vercel Web Analytics; you merge) or "buffer" (Buffer post numbers only). *Recommend: add,* since the goal is site visits.
+7. **YouTube channel name.** "same" (Star Splitter Visions, matching the one brand account) or give the name. *Recommend: same.*
+8. **Read-through videos on YouTube.** "direct" (full video as a regular YouTube video you upload in YouTube Studio; MKT drafts title and description) or "shorts" (only cut-downs under the Shorts limit via Buffer). *Recommend: direct.*
+9. **YouTube Shorts cadence.** "weekly" (one or two Shorts a week from issue promos and panel carousels) or "daily" (mirror every TikTok post, including the FoD strip as a slideshow video). *Recommend: weekly.*
+
+Defaults that stand unless you say otherwise: Low Tide art is not used until you approve it by name; release-day posts for finished issues may be drafted ahead but are never queued before the issue is live and you approve the post.
