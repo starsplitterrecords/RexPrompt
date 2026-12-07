@@ -1,12 +1,12 @@
-# Low Tide Signal image-production baseline
+# Low Tide image-production baseline
 
-This directory records the durable visual-authority rules for Low Tide Signal image production.
+This directory records the durable visual-authority rules for Low Tide image production.
 
 ## Released preview state
 
 StarSplitterVisions currently publishes a **Preview**, not a released interior issue. The current public preview asset is:
 
-- `/images/covers/low-tide-signal-issue-01-cover.png`
+- `/images/covers/low-tide-issue-01-cover.png`
 
 That asset is a published preview/cover artifact. It is **not an interior production reference** and must not be used to establish recurring character faces, body models, wardrobe, interior page layout, panel language, or story geography.
 
@@ -17,21 +17,21 @@ There are currently no released Low Tide interior pages in StarSplitterVisions, 
 
 ## Active recipe contract
 
-Current story production uses page-level `LTS_CNN_PNN` recipes, wrapped by explicit editorial framing recipes.
+Current story production uses page-level `LT_CNN_PNN` recipes, wrapped by explicit editorial framing recipes.
 
-- Chapter 1: `LTS_C01_EDITOR_OPEN` + 24 story pages + `LTS_C01_EDITOR_NEXT`
-- Chapter 2: `LTS_C02_EDITOR_OPEN` + 26 story pages + `LTS_C02_EDITOR_NEXT`
-- Chapter 3: `LTS_C03_EDITOR_OPEN` + 28 story pages + `LTS_C03_EDITOR_NEXT`
-- Chapter 4: `LTS_C04_EDITOR_OPEN` + 26 story pages + `LTS_C04_EDITOR_NEXT`
-- Chapter 5: `LTS_C05_EDITOR_OPEN` + 24 story pages + `LTS_C05_EDITOR_NEXT`
-- Chapter 6: `LTS_C06_EDITOR_OPEN` + 24 story pages + `LTS_C06_EDITOR_NEXT`
-- Chapter 7: `LTS_C07_EDITOR_OPEN` + 26 story pages + `LTS_C07_EDITOR_CLOSE`
+- Chapter 1: `LT_C01_EDITOR_OPEN` + 24 story pages + `LT_C01_EDITOR_NEXT`
+- Chapter 2: `LT_C02_EDITOR_OPEN` + 26 story pages + `LT_C02_EDITOR_NEXT`
+- Chapter 3: `LT_C03_EDITOR_OPEN` + 28 story pages + `LT_C03_EDITOR_NEXT`
+- Chapter 4: `LT_C04_EDITOR_OPEN` + 26 story pages + `LT_C04_EDITOR_NEXT`
+- Chapter 5: `LT_C05_EDITOR_OPEN` + 24 story pages + `LT_C05_EDITOR_NEXT`
+- Chapter 6: `LT_C06_EDITOR_OPEN` + 24 story pages + `LT_C06_EDITOR_NEXT`
+- Chapter 7: `LT_C07_EDITOR_OPEN` + 26 story pages + `LT_C07_EDITOR_CLOSE`
 
 The 178 story-page recipes remain unchanged. Editorial framing lives in separate opener/closer overlays so story payloads and story IDs are not renumbered. The retired scene-level Chapter 1 recovery structure is not an active production contract and must not be mixed with current page IDs. No approved Low Tide production image is currently persisted in the draft manifest.
 
 ## Character visual state
 
-The six core characters have assembler-visible textual design baselines in `data/shows/low-tide-signal/characters.json`, but no approved character image reference is currently stored in RexPrompt.
+The six core characters have assembler-visible textual design baselines in `data/shows/low-tide/characters.json`, but no approved character image reference is currently stored in RexPrompt.
 
 The new editorial framing pages deliberately use environments and objects rather than identifiable core-character faces. They may be produced before recurring-character identity references are approved, but they do not satisfy or bypass the identity gate for the first character-bearing story page.
 
@@ -95,29 +95,29 @@ Do not store a cursor. The production frontier is always derived from released c
 
 ## Cover production
 
-Low Tide Signal now has dedicated chef-facing cover recipes in `data/shows/low-tide-signal/covers.json`:
+Low Tide now has dedicated chef-facing cover recipes in `data/shows/low-tide/covers.json`:
 
-- `LTS_C01_COVER` — The Flats
-- `LTS_C02_COVER` — The Dead Mall
-- `LTS_C03_COVER` — No Signal
-- `LTS_C04_COVER` — Between Runs
-- `LTS_C05_COVER` — Return Tide
-- `LTS_C06_COVER` — After the Water
-- `LTS_C07_COVER` — The Last Low Tide
+- `LT_C01_COVER` — The Flats
+- `LT_C02_COVER` — The Dead Mall
+- `LT_C03_COVER` — No Signal
+- `LT_C04_COVER` — Between Runs
+- `LT_C05_COVER` — Return Tide
+- `LT_C06_COVER` — After the Water
+- `LT_C07_COVER` — The Last Low Tide
 
 Each is registered as a separate cover production unit in `data/shows.json`. The existing assembler is unchanged; the cover recipes use assembler-visible summary, setting/region, character, panel-plan, dialogue and direction fields.
 
 ### Cover trade-dress pixel authority
 
-For every Low Tide Signal cover, retrieve and inspect the actual pixels of the published Issue 1 preview cover:
+For every Low Tide cover, retrieve and inspect the actual pixels of the published Issue 1 preview cover:
 
 - repository: `starsplitterrecords/StarSplitterVisions`
 - branch: `main`
-- path: `sites/visions/public/images/covers/low-tide-signal-issue-01-cover.png`
+- path: `sites/visions/public/images/covers/low-tide-issue-01-cover.png`
 
 This asset is now authoritative **only** for cover masthead/logotype, title hierarchy, issue/chapter label behavior, recurring brand marks and cover-line trade dress.
 
-It remains explicitly **non-authoritative** for recurring-character identity, interior page layout, interior lettering, story geography, or issue-specific cover composition. The active `LTS_CNN_COVER` recipe controls the selling image for that chapter. Preview-cover figures must never be substituted for approved character identity references.
+It remains explicitly **non-authoritative** for recurring-character identity, interior page layout, interior lettering, story geography, or issue-specific cover composition. The active `LT_CNN_COVER` recipe controls the selling image for that chapter. Preview-cover figures must never be substituted for approved character identity references.
 
-The full cover authority and generation gate is recorded in `production/references/low-tide-signal/cover-production-normalization.json`.
+The full cover authority and generation gate is recorded in `production/references/low-tide/cover-production-normalization.json`.
 

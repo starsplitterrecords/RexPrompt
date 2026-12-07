@@ -53,7 +53,7 @@ Suggested routing (not entered in the ledger; that is for COS): the board questi
 | Rex Fleet — Full Performance I1 | 22/54 | `RFFP_I01_COVER` (unit 1); story frontier `RFFP_I01_P016` | P016–P044, cast page and closing editorial still missing. |
 | Stardust Station I2 | 4/25 | `SDS_S1E02_COVER` (unit 1); story frontier `SDS_S1E02_P01` | P02–P04 and P06 are approved; P01 and P05 are gaps. |
 | Sunforge Outlaw I2 | 1/23 | `SUN_S1E02_COVER` (unit 1); story frontier `SUN_S1E02_P01` | Only P02 is approved. |
-| Low Tide Signal C1 | 4/27 | `LTS_C01_P01` (unit 3) | No Keeper references exist, so the core-cast reference gate still applies. |
+| Low Tide C1 | 4/27 | `LT_C01_P01` (unit 3) | No Keeper references exist, so the core-cast reference gate still applies. |
 | Echoes of a Forgotten War I1 | 2/24 | `EFW_S1E01_S01` | No story page is approved in any issue. The I4 cover is not approved. |
 | Backyard Rockets | 0 drafts | `BR_S1E03_PS_A01_SC01` | Issues 1–2 are released on Visions and released canon counts toward the frontier, so it sits at Issue 3. The book manifests still report 0/23 for I1, because released pages are not registered as drafts. |
 | Rex Fleet Academy and spinoff titles (13) | 0 | each `*_I01_COVER` | No approved drafts. |

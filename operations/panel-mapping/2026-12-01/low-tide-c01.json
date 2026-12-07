@@ -1,6 +1,6 @@
 {
- "issue": "low-tide-signal::low-tide-signal-c01",
- "label": "Low Tide Signal — Chapter 1 — The Flats",
+ "issue": "low-tide::low-tide-c01",
+ "label": "Low Tide — Chapter 1 — The Flats",
  "status": "PROPOSAL - awaiting publisher approval (Option B); not compiled. Dialogue unchanged and governs.",
  "date": "2026-12-01",
  "base": "355fb52a",
@@ -10,27 +10,27 @@
   "JUDGMENT": 24
  },
  "notInScope": [
-  "LTS_C01_COVER: cover; approved draft.",
-  "LTS_C01_EDITOR_OPEN: editorial; approved draft, single-entry plan. Its approved draft is a duplicate of P02's image; the publisher will clear it.",
-  "LTS_C01_P02, LTS_C01_P03: approved drafts.",
-  "LTS_C01_P01, LTS_C01_P11, LTS_C01_P24: single-entry splash panelPlan; clean mode is not needed.",
-  "LTS_C01_EDITOR_NEXT: editorial teaser, single-entry plan."
+  "LT_C01_COVER: cover; approved draft.",
+  "LT_C01_EDITOR_OPEN: editorial; approved draft, single-entry plan. Its approved draft is a duplicate of P02's image; the publisher will clear it.",
+  "LT_C01_P02, LT_C01_P03: approved drafts.",
+  "LT_C01_P01, LT_C01_P11, LT_C01_P24: single-entry splash panelPlan; clean mode is not needed.",
+  "LT_C01_EDITOR_NEXT: editorial teaser, single-entry plan."
  ],
  "handles": {
   "needed": false,
   "detail": [
-   "- `tools/assemble_recipes.cjs` reports each page's cast from its `characters` array, so the ids (`C_lts_*`) are the match keys, and `tools/build_work_order_package.py` matches approved pages by those same ids. A scratch work order for P04, P05 and P14 attached `LTS_C01_P03.png` for Matt and `LTS_C01_COVER.png` for Ryan, Chris, Kevin and Justin.",
+   "- `tools/assemble_recipes.cjs` reports each page's cast from its `characters` array, so the ids (`C_lt_*`) are the match keys, and `tools/build_work_order_package.py` matches approved pages by those same ids. A scratch work order for P04, P05 and P14 attached `LT_C01_P03.png` for Matt and `LT_C01_COVER.png` for Ryan, Chris, Kevin and Justin.",
    "- The assembled prompts carry each friend as `Name — Visual: <shelf visual>` (`promptVisibleCastOnly`), so the text identity reaches the image model without a handle.",
-   "- Keeper: the manifest has no Low Tide Signal entries. Any character sheet added later must list the `C_lts_*` ids (not names or invented handles) in its `characters`, or it will not attach."
+   "- Keeper: the manifest has no Low Tide entries. Any character sheet added later must list the `C_lt_*` ids (not names or invented handles) in its `characters`, or it will not attach."
   ],
-  "identityFlag": "Flag (identity): apart from Matt (P02/P03), the only approved image any friend appears in is the cover, which by its recipe shows six small figures from low and behind at the floodwall. In practice P05 (Chris, Ryan, Kevin) and P06 (Justin, Nicole) will set those five faces. `production/references/low-tide-signal/README.md` asks for approved identity references before character-bearing pages; the publisher may want character sheets first."
+  "identityFlag": "Flag (identity): apart from Matt (P02/P03), the only approved image any friend appears in is the cover, which by its recipe shows six small figures from low and behind at the floodwall. In practice P05 (Chris, Ryan, Kevin) and P06 (Justin, Nicole) will set those five faces. `production/references/low-tide/README.md` asks for approved identity references before character-bearing pages; the publisher may want character sheets first."
  },
  "verification": "Verification (2026-12-01): applied every proposed panelPlan, promptPanelMode \"clean\" and cast addition to a scratch data copy of origin/main 355fb52a (repository files symlinked, only the two show directories copied) and ran tools/assemble_recipes.cjs, the real index.html assembler, on every unit of the issue. All 19 converted story pages assembled without error; every dialogue line appears verbatim with its 'Panel N —' prefix matching the proposed panel, and every action appears as 'Panel N: <action>'. Outside the panel plan, the dialogue prefixes and the added cast entries, the assembled text is identical to the current output; units not in scope assemble unchanged.",
  "records": [
   {
-   "id": "LTS_C01_P04",
+   "id": "LT_C01_P04",
    "title": "The Flats",
-   "file": "data/shows/low-tide-signal/pages_ch01_ch03_compiled.json",
+   "file": "data/shows/low-tide/pages_ch01_ch03_compiled.json",
    "setPromptPanelMode": "clean",
    "panelPlanSourceShape": "string",
    "changed": false,
@@ -87,11 +87,11 @@
    },
    "characters": {
     "current": [
-     "C_lts_matt_donnelly"
+     "C_lt_matt_donnelly"
     ],
     "add": [],
     "proposed": [
-     "C_lts_matt_donnelly"
+     "C_lt_matt_donnelly"
     ]
    },
    "actionChanges": [],
@@ -100,9 +100,9 @@
    ]
   },
   {
-   "id": "LTS_C01_P05",
+   "id": "LT_C01_P05",
    "title": "The Flats",
-   "file": "data/shows/low-tide-signal/pages_ch01_ch03_compiled.json",
+   "file": "data/shows/low-tide/pages_ch01_ch03_compiled.json",
    "setPromptPanelMode": "clean",
    "panelPlanSourceShape": "string",
    "changed": false,
@@ -184,24 +184,24 @@
    },
    "characters": {
     "current": [
-     "C_lts_chris_barlow",
-     "C_lts_ryan_kelleher",
-     "C_lts_kevin_marsh"
+     "C_lt_chris_barlow",
+     "C_lt_ryan_kelleher",
+     "C_lt_kevin_marsh"
     ],
     "add": [],
     "proposed": [
-     "C_lts_chris_barlow",
-     "C_lts_ryan_kelleher",
-     "C_lts_kevin_marsh"
+     "C_lt_chris_barlow",
+     "C_lt_ryan_kelleher",
+     "C_lt_kevin_marsh"
     ]
    },
    "actionChanges": [],
    "flags": []
   },
   {
-   "id": "LTS_C01_P06",
+   "id": "LT_C01_P06",
    "title": "The Flats",
-   "file": "data/shows/low-tide-signal/pages_ch01_ch03_compiled.json",
+   "file": "data/shows/low-tide/pages_ch01_ch03_compiled.json",
    "setPromptPanelMode": "clean",
    "panelPlanSourceShape": "string",
    "changed": false,
@@ -263,13 +263,13 @@
    },
    "characters": {
     "current": [
-     "C_lts_justin_rourke",
-     "C_lts_nicole_hanley"
+     "C_lt_justin_rourke",
+     "C_lt_nicole_hanley"
     ],
     "add": [],
     "proposed": [
-     "C_lts_justin_rourke",
-     "C_lts_nicole_hanley"
+     "C_lt_justin_rourke",
+     "C_lt_nicole_hanley"
     ]
    },
    "actionChanges": [],
@@ -278,9 +278,9 @@
    ]
   },
   {
-   "id": "LTS_C01_P07",
+   "id": "LT_C01_P07",
    "title": "The Flats",
-   "file": "data/shows/low-tide-signal/pages_ch01_ch03_compiled.json",
+   "file": "data/shows/low-tide/pages_ch01_ch03_compiled.json",
    "setPromptPanelMode": "clean",
    "panelPlanSourceShape": "string",
    "changed": false,
@@ -382,19 +382,19 @@
    },
    "characters": {
     "current": [
-     "C_lts_matt_donnelly",
-     "C_lts_chris_barlow",
-     "C_lts_justin_rourke",
-     "C_lts_nicole_hanley",
-     "C_lts_kevin_marsh"
+     "C_lt_matt_donnelly",
+     "C_lt_chris_barlow",
+     "C_lt_justin_rourke",
+     "C_lt_nicole_hanley",
+     "C_lt_kevin_marsh"
     ],
     "add": [],
     "proposed": [
-     "C_lts_matt_donnelly",
-     "C_lts_chris_barlow",
-     "C_lts_justin_rourke",
-     "C_lts_nicole_hanley",
-     "C_lts_kevin_marsh"
+     "C_lt_matt_donnelly",
+     "C_lt_chris_barlow",
+     "C_lt_justin_rourke",
+     "C_lt_nicole_hanley",
+     "C_lt_kevin_marsh"
     ]
    },
    "actionChanges": [],
@@ -403,9 +403,9 @@
    ]
   },
   {
-   "id": "LTS_C01_P08",
+   "id": "LT_C01_P08",
    "title": "The Flats",
-   "file": "data/shows/low-tide-signal/pages_ch01_ch03_compiled.json",
+   "file": "data/shows/low-tide/pages_ch01_ch03_compiled.json",
    "setPromptPanelMode": "clean",
    "panelPlanSourceShape": "string",
    "changed": false,
@@ -502,24 +502,24 @@
    },
    "characters": {
     "current": [
-     "C_lts_matt_donnelly",
-     "C_lts_chris_barlow",
-     "C_lts_justin_rourke"
+     "C_lt_matt_donnelly",
+     "C_lt_chris_barlow",
+     "C_lt_justin_rourke"
     ],
     "add": [],
     "proposed": [
-     "C_lts_matt_donnelly",
-     "C_lts_chris_barlow",
-     "C_lts_justin_rourke"
+     "C_lt_matt_donnelly",
+     "C_lt_chris_barlow",
+     "C_lt_justin_rourke"
     ]
    },
    "actionChanges": [],
    "flags": []
   },
   {
-   "id": "LTS_C01_P09",
+   "id": "LT_C01_P09",
    "title": "The Flats",
-   "file": "data/shows/low-tide-signal/pages_ch01_ch03_compiled.json",
+   "file": "data/shows/low-tide/pages_ch01_ch03_compiled.json",
    "setPromptPanelMode": "clean",
    "panelPlanSourceShape": "string",
    "changed": false,
@@ -635,21 +635,21 @@
    },
    "characters": {
     "current": [
-     "C_lts_matt_donnelly",
-     "C_lts_ryan_kelleher",
-     "C_lts_chris_barlow",
-     "C_lts_justin_rourke",
-     "C_lts_nicole_hanley",
-     "C_lts_kevin_marsh"
+     "C_lt_matt_donnelly",
+     "C_lt_ryan_kelleher",
+     "C_lt_chris_barlow",
+     "C_lt_justin_rourke",
+     "C_lt_nicole_hanley",
+     "C_lt_kevin_marsh"
     ],
     "add": [],
     "proposed": [
-     "C_lts_matt_donnelly",
-     "C_lts_ryan_kelleher",
-     "C_lts_chris_barlow",
-     "C_lts_justin_rourke",
-     "C_lts_nicole_hanley",
-     "C_lts_kevin_marsh"
+     "C_lt_matt_donnelly",
+     "C_lt_ryan_kelleher",
+     "C_lt_chris_barlow",
+     "C_lt_justin_rourke",
+     "C_lt_nicole_hanley",
+     "C_lt_kevin_marsh"
     ]
    },
    "actionChanges": [],
@@ -658,9 +658,9 @@
    ]
   },
   {
-   "id": "LTS_C01_P10",
+   "id": "LT_C01_P10",
    "title": "The Flats",
-   "file": "data/shows/low-tide-signal/pages_ch01_ch03_compiled.json",
+   "file": "data/shows/low-tide/pages_ch01_ch03_compiled.json",
    "setPromptPanelMode": "clean",
    "panelPlanSourceShape": "string",
    "changed": false,
@@ -714,21 +714,21 @@
    },
    "characters": {
     "current": [
-     "C_lts_matt_donnelly",
-     "C_lts_ryan_kelleher",
-     "C_lts_chris_barlow",
-     "C_lts_justin_rourke",
-     "C_lts_nicole_hanley",
-     "C_lts_kevin_marsh"
+     "C_lt_matt_donnelly",
+     "C_lt_ryan_kelleher",
+     "C_lt_chris_barlow",
+     "C_lt_justin_rourke",
+     "C_lt_nicole_hanley",
+     "C_lt_kevin_marsh"
     ],
     "add": [],
     "proposed": [
-     "C_lts_matt_donnelly",
-     "C_lts_ryan_kelleher",
-     "C_lts_chris_barlow",
-     "C_lts_justin_rourke",
-     "C_lts_nicole_hanley",
-     "C_lts_kevin_marsh"
+     "C_lt_matt_donnelly",
+     "C_lt_ryan_kelleher",
+     "C_lt_chris_barlow",
+     "C_lt_justin_rourke",
+     "C_lt_nicole_hanley",
+     "C_lt_kevin_marsh"
     ]
    },
    "actionChanges": [],
@@ -737,9 +737,9 @@
    ]
   },
   {
-   "id": "LTS_C01_P12",
+   "id": "LT_C01_P12",
    "title": "The Flats",
-   "file": "data/shows/low-tide-signal/pages_ch01_ch03_compiled.json",
+   "file": "data/shows/low-tide/pages_ch01_ch03_compiled.json",
    "setPromptPanelMode": "clean",
    "panelPlanSourceShape": "string",
    "changed": false,
@@ -817,15 +817,15 @@
    },
    "characters": {
     "current": [
-     "C_lts_matt_donnelly",
-     "C_lts_chris_barlow",
-     "C_lts_ryan_kelleher"
+     "C_lt_matt_donnelly",
+     "C_lt_chris_barlow",
+     "C_lt_ryan_kelleher"
     ],
     "add": [],
     "proposed": [
-     "C_lts_matt_donnelly",
-     "C_lts_chris_barlow",
-     "C_lts_ryan_kelleher"
+     "C_lt_matt_donnelly",
+     "C_lt_chris_barlow",
+     "C_lt_ryan_kelleher"
     ]
    },
    "actionChanges": [],
@@ -834,9 +834,9 @@
    ]
   },
   {
-   "id": "LTS_C01_P13",
+   "id": "LT_C01_P13",
    "title": "The Flats",
-   "file": "data/shows/low-tide-signal/pages_ch01_ch03_compiled.json",
+   "file": "data/shows/low-tide/pages_ch01_ch03_compiled.json",
    "setPromptPanelMode": "clean",
    "panelPlanSourceShape": "string",
    "changed": false,
@@ -925,28 +925,28 @@
    },
    "characters": {
     "current": [
-     "C_lts_ryan_kelleher",
-     "C_lts_justin_rourke",
-     "C_lts_matt_donnelly",
-     "C_lts_nicole_hanley",
-     "C_lts_chris_barlow"
+     "C_lt_ryan_kelleher",
+     "C_lt_justin_rourke",
+     "C_lt_matt_donnelly",
+     "C_lt_nicole_hanley",
+     "C_lt_chris_barlow"
     ],
     "add": [],
     "proposed": [
-     "C_lts_ryan_kelleher",
-     "C_lts_justin_rourke",
-     "C_lts_matt_donnelly",
-     "C_lts_nicole_hanley",
-     "C_lts_chris_barlow"
+     "C_lt_ryan_kelleher",
+     "C_lt_justin_rourke",
+     "C_lt_matt_donnelly",
+     "C_lt_nicole_hanley",
+     "C_lt_chris_barlow"
     ]
    },
    "actionChanges": [],
    "flags": []
   },
   {
-   "id": "LTS_C01_P14",
+   "id": "LT_C01_P14",
    "title": "The Flats",
-   "file": "data/shows/low-tide-signal/pages_ch01_ch03_compiled.json",
+   "file": "data/shows/low-tide/pages_ch01_ch03_compiled.json",
    "setPromptPanelMode": "clean",
    "panelPlanSourceShape": "string",
    "changed": true,
@@ -1060,18 +1060,18 @@
    },
    "characters": {
     "current": [
-     "C_lts_ryan_kelleher",
-     "C_lts_chris_barlow",
-     "C_lts_matt_donnelly"
+     "C_lt_ryan_kelleher",
+     "C_lt_chris_barlow",
+     "C_lt_matt_donnelly"
     ],
     "add": [
-     "C_lts_justin_rourke"
+     "C_lt_justin_rourke"
     ],
     "proposed": [
-     "C_lts_ryan_kelleher",
-     "C_lts_chris_barlow",
-     "C_lts_matt_donnelly",
-     "C_lts_justin_rourke"
+     "C_lt_ryan_kelleher",
+     "C_lt_chris_barlow",
+     "C_lt_matt_donnelly",
+     "C_lt_justin_rourke"
     ]
    },
    "actionChanges": [],
@@ -1081,9 +1081,9 @@
    ]
   },
   {
-   "id": "LTS_C01_P15",
+   "id": "LT_C01_P15",
    "title": "The Flats",
-   "file": "data/shows/low-tide-signal/pages_ch01_ch03_compiled.json",
+   "file": "data/shows/low-tide/pages_ch01_ch03_compiled.json",
    "setPromptPanelMode": "clean",
    "panelPlanSourceShape": "string",
    "changed": false,
@@ -1164,22 +1164,22 @@
    },
    "characters": {
     "current": [
-     "C_lts_ryan_kelleher",
-     "C_lts_kevin_marsh"
+     "C_lt_ryan_kelleher",
+     "C_lt_kevin_marsh"
     ],
     "add": [],
     "proposed": [
-     "C_lts_ryan_kelleher",
-     "C_lts_kevin_marsh"
+     "C_lt_ryan_kelleher",
+     "C_lt_kevin_marsh"
     ]
    },
    "actionChanges": [],
    "flags": []
   },
   {
-   "id": "LTS_C01_P16",
+   "id": "LT_C01_P16",
    "title": "The Flats",
-   "file": "data/shows/low-tide-signal/pages_ch01_ch03_compiled.json",
+   "file": "data/shows/low-tide/pages_ch01_ch03_compiled.json",
    "setPromptPanelMode": "clean",
    "panelPlanSourceShape": "string",
    "changed": false,
@@ -1224,21 +1224,21 @@
    },
    "characters": {
     "current": [
-     "C_lts_matt_donnelly",
-     "C_lts_ryan_kelleher",
-     "C_lts_chris_barlow",
-     "C_lts_justin_rourke",
-     "C_lts_nicole_hanley",
-     "C_lts_kevin_marsh"
+     "C_lt_matt_donnelly",
+     "C_lt_ryan_kelleher",
+     "C_lt_chris_barlow",
+     "C_lt_justin_rourke",
+     "C_lt_nicole_hanley",
+     "C_lt_kevin_marsh"
     ],
     "add": [],
     "proposed": [
-     "C_lts_matt_donnelly",
-     "C_lts_ryan_kelleher",
-     "C_lts_chris_barlow",
-     "C_lts_justin_rourke",
-     "C_lts_nicole_hanley",
-     "C_lts_kevin_marsh"
+     "C_lt_matt_donnelly",
+     "C_lt_ryan_kelleher",
+     "C_lt_chris_barlow",
+     "C_lt_justin_rourke",
+     "C_lt_nicole_hanley",
+     "C_lt_kevin_marsh"
     ]
    },
    "actionChanges": [],
@@ -1247,9 +1247,9 @@
    ]
   },
   {
-   "id": "LTS_C01_P17",
+   "id": "LT_C01_P17",
    "title": "The Flats",
-   "file": "data/shows/low-tide-signal/pages_ch01_ch03_compiled.json",
+   "file": "data/shows/low-tide/pages_ch01_ch03_compiled.json",
    "setPromptPanelMode": "clean",
    "panelPlanSourceShape": "string",
    "changed": false,
@@ -1325,21 +1325,21 @@
    },
    "characters": {
     "current": [
-     "C_lts_matt_donnelly",
-     "C_lts_ryan_kelleher",
-     "C_lts_chris_barlow",
-     "C_lts_justin_rourke",
-     "C_lts_nicole_hanley",
-     "C_lts_kevin_marsh"
+     "C_lt_matt_donnelly",
+     "C_lt_ryan_kelleher",
+     "C_lt_chris_barlow",
+     "C_lt_justin_rourke",
+     "C_lt_nicole_hanley",
+     "C_lt_kevin_marsh"
     ],
     "add": [],
     "proposed": [
-     "C_lts_matt_donnelly",
-     "C_lts_ryan_kelleher",
-     "C_lts_chris_barlow",
-     "C_lts_justin_rourke",
-     "C_lts_nicole_hanley",
-     "C_lts_kevin_marsh"
+     "C_lt_matt_donnelly",
+     "C_lt_ryan_kelleher",
+     "C_lt_chris_barlow",
+     "C_lt_justin_rourke",
+     "C_lt_nicole_hanley",
+     "C_lt_kevin_marsh"
     ]
    },
    "actionChanges": [],
@@ -1348,9 +1348,9 @@
    ]
   },
   {
-   "id": "LTS_C01_P18",
+   "id": "LT_C01_P18",
    "title": "The Flats",
-   "file": "data/shows/low-tide-signal/pages_ch01_ch03_compiled.json",
+   "file": "data/shows/low-tide/pages_ch01_ch03_compiled.json",
    "setPromptPanelMode": "clean",
    "panelPlanSourceShape": "string",
    "changed": true,
@@ -1442,22 +1442,22 @@
    },
    "characters": {
     "current": [
-     "C_lts_matt_donnelly",
-     "C_lts_ryan_kelleher",
-     "C_lts_chris_barlow",
-     "C_lts_justin_rourke",
-     "C_lts_kevin_marsh"
+     "C_lt_matt_donnelly",
+     "C_lt_ryan_kelleher",
+     "C_lt_chris_barlow",
+     "C_lt_justin_rourke",
+     "C_lt_kevin_marsh"
     ],
     "add": [
-     "C_lts_nicole_hanley"
+     "C_lt_nicole_hanley"
     ],
     "proposed": [
-     "C_lts_matt_donnelly",
-     "C_lts_ryan_kelleher",
-     "C_lts_chris_barlow",
-     "C_lts_justin_rourke",
-     "C_lts_kevin_marsh",
-     "C_lts_nicole_hanley"
+     "C_lt_matt_donnelly",
+     "C_lt_ryan_kelleher",
+     "C_lt_chris_barlow",
+     "C_lt_justin_rourke",
+     "C_lt_kevin_marsh",
+     "C_lt_nicole_hanley"
     ]
    },
    "actionChanges": [],
@@ -1467,9 +1467,9 @@
    ]
   },
   {
-   "id": "LTS_C01_P19",
+   "id": "LT_C01_P19",
    "title": "The Flats",
-   "file": "data/shows/low-tide-signal/pages_ch01_ch03_compiled.json",
+   "file": "data/shows/low-tide/pages_ch01_ch03_compiled.json",
    "setPromptPanelMode": "clean",
    "panelPlanSourceShape": "string",
    "changed": true,
@@ -1539,22 +1539,22 @@
    },
    "characters": {
     "current": [
-     "C_lts_matt_donnelly",
-     "C_lts_ryan_kelleher",
-     "C_lts_chris_barlow",
-     "C_lts_nicole_hanley"
+     "C_lt_matt_donnelly",
+     "C_lt_ryan_kelleher",
+     "C_lt_chris_barlow",
+     "C_lt_nicole_hanley"
     ],
     "add": [
-     "C_lts_justin_rourke",
-     "C_lts_kevin_marsh"
+     "C_lt_justin_rourke",
+     "C_lt_kevin_marsh"
     ],
     "proposed": [
-     "C_lts_matt_donnelly",
-     "C_lts_ryan_kelleher",
-     "C_lts_chris_barlow",
-     "C_lts_nicole_hanley",
-     "C_lts_justin_rourke",
-     "C_lts_kevin_marsh"
+     "C_lt_matt_donnelly",
+     "C_lt_ryan_kelleher",
+     "C_lt_chris_barlow",
+     "C_lt_nicole_hanley",
+     "C_lt_justin_rourke",
+     "C_lt_kevin_marsh"
     ]
    },
    "actionChanges": [],
@@ -1564,9 +1564,9 @@
    ]
   },
   {
-   "id": "LTS_C01_P20",
+   "id": "LT_C01_P20",
    "title": "The Flats",
-   "file": "data/shows/low-tide-signal/pages_ch01_ch03_compiled.json",
+   "file": "data/shows/low-tide/pages_ch01_ch03_compiled.json",
    "setPromptPanelMode": "clean",
    "panelPlanSourceShape": "string",
    "changed": false,
@@ -1618,21 +1618,21 @@
    },
    "characters": {
     "current": [
-     "C_lts_matt_donnelly",
-     "C_lts_ryan_kelleher",
-     "C_lts_chris_barlow",
-     "C_lts_justin_rourke",
-     "C_lts_nicole_hanley",
-     "C_lts_kevin_marsh"
+     "C_lt_matt_donnelly",
+     "C_lt_ryan_kelleher",
+     "C_lt_chris_barlow",
+     "C_lt_justin_rourke",
+     "C_lt_nicole_hanley",
+     "C_lt_kevin_marsh"
     ],
     "add": [],
     "proposed": [
-     "C_lts_matt_donnelly",
-     "C_lts_ryan_kelleher",
-     "C_lts_chris_barlow",
-     "C_lts_justin_rourke",
-     "C_lts_nicole_hanley",
-     "C_lts_kevin_marsh"
+     "C_lt_matt_donnelly",
+     "C_lt_ryan_kelleher",
+     "C_lt_chris_barlow",
+     "C_lt_justin_rourke",
+     "C_lt_nicole_hanley",
+     "C_lt_kevin_marsh"
     ]
    },
    "actionChanges": [],
@@ -1641,9 +1641,9 @@
    ]
   },
   {
-   "id": "LTS_C01_P21",
+   "id": "LT_C01_P21",
    "title": "The Flats",
-   "file": "data/shows/low-tide-signal/pages_ch01_ch03_compiled.json",
+   "file": "data/shows/low-tide/pages_ch01_ch03_compiled.json",
    "setPromptPanelMode": "clean",
    "panelPlanSourceShape": "string",
    "changed": true,
@@ -1713,22 +1713,22 @@
    },
    "characters": {
     "current": [
-     "C_lts_ryan_kelleher",
-     "C_lts_kevin_marsh",
-     "C_lts_nicole_hanley"
+     "C_lt_ryan_kelleher",
+     "C_lt_kevin_marsh",
+     "C_lt_nicole_hanley"
     ],
     "add": [
-     "C_lts_matt_donnelly",
-     "C_lts_chris_barlow",
-     "C_lts_justin_rourke"
+     "C_lt_matt_donnelly",
+     "C_lt_chris_barlow",
+     "C_lt_justin_rourke"
     ],
     "proposed": [
-     "C_lts_ryan_kelleher",
-     "C_lts_kevin_marsh",
-     "C_lts_nicole_hanley",
-     "C_lts_matt_donnelly",
-     "C_lts_chris_barlow",
-     "C_lts_justin_rourke"
+     "C_lt_ryan_kelleher",
+     "C_lt_kevin_marsh",
+     "C_lt_nicole_hanley",
+     "C_lt_matt_donnelly",
+     "C_lt_chris_barlow",
+     "C_lt_justin_rourke"
     ]
    },
    "actionChanges": [],
@@ -1738,9 +1738,9 @@
    ]
   },
   {
-   "id": "LTS_C01_P22",
+   "id": "LT_C01_P22",
    "title": "The Flats",
-   "file": "data/shows/low-tide-signal/pages_ch01_ch03_compiled.json",
+   "file": "data/shows/low-tide/pages_ch01_ch03_compiled.json",
    "setPromptPanelMode": "clean",
    "panelPlanSourceShape": "string",
    "changed": true,
@@ -1819,22 +1819,22 @@
    },
    "characters": {
     "current": [
-     "C_lts_matt_donnelly",
-     "C_lts_ryan_kelleher",
-     "C_lts_chris_barlow",
-     "C_lts_justin_rourke",
-     "C_lts_kevin_marsh"
+     "C_lt_matt_donnelly",
+     "C_lt_ryan_kelleher",
+     "C_lt_chris_barlow",
+     "C_lt_justin_rourke",
+     "C_lt_kevin_marsh"
     ],
     "add": [
-     "C_lts_nicole_hanley"
+     "C_lt_nicole_hanley"
     ],
     "proposed": [
-     "C_lts_matt_donnelly",
-     "C_lts_ryan_kelleher",
-     "C_lts_chris_barlow",
-     "C_lts_justin_rourke",
-     "C_lts_kevin_marsh",
-     "C_lts_nicole_hanley"
+     "C_lt_matt_donnelly",
+     "C_lt_ryan_kelleher",
+     "C_lt_chris_barlow",
+     "C_lt_justin_rourke",
+     "C_lt_kevin_marsh",
+     "C_lt_nicole_hanley"
     ]
    },
    "actionChanges": [],
@@ -1844,9 +1844,9 @@
    ]
   },
   {
-   "id": "LTS_C01_P23",
+   "id": "LT_C01_P23",
    "title": "The Flats",
-   "file": "data/shows/low-tide-signal/pages_ch01_ch03_compiled.json",
+   "file": "data/shows/low-tide/pages_ch01_ch03_compiled.json",
    "setPromptPanelMode": "clean",
    "panelPlanSourceShape": "string",
    "changed": false,
@@ -1880,21 +1880,21 @@
    },
    "characters": {
     "current": [
-     "C_lts_matt_donnelly",
-     "C_lts_ryan_kelleher",
-     "C_lts_chris_barlow",
-     "C_lts_justin_rourke",
-     "C_lts_nicole_hanley",
-     "C_lts_kevin_marsh"
+     "C_lt_matt_donnelly",
+     "C_lt_ryan_kelleher",
+     "C_lt_chris_barlow",
+     "C_lt_justin_rourke",
+     "C_lt_nicole_hanley",
+     "C_lt_kevin_marsh"
     ],
     "add": [],
     "proposed": [
-     "C_lts_matt_donnelly",
-     "C_lts_ryan_kelleher",
-     "C_lts_chris_barlow",
-     "C_lts_justin_rourke",
-     "C_lts_nicole_hanley",
-     "C_lts_kevin_marsh"
+     "C_lt_matt_donnelly",
+     "C_lt_ryan_kelleher",
+     "C_lt_chris_barlow",
+     "C_lt_justin_rourke",
+     "C_lt_nicole_hanley",
+     "C_lt_kevin_marsh"
     ]
    },
    "actionChanges": [],
