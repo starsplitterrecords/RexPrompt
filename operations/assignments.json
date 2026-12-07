@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-07T18:40:55Z",
+  "updatedAt": "2026-12-07T18:56:35Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -5569,7 +5569,7 @@
         "RexPrompt #618 (43 occurrences in Stormwell Archive characters.json and pages_i01.json; id C_velma_maris; tests pass). Note: same series has Keo Maren"
       ],
       "createdAt": "2026-12-07T18:32:55Z",
-      "updatedAt": "2026-12-07T18:34:40Z",
+      "updatedAt": "2026-12-07T18:56:33Z",
       "checkpoints": [
         {
           "at": "2026-12-07T18:32:55Z",
@@ -5588,6 +5588,12 @@
           "by": "can",
           "status": "review",
           "note": "Submitted for review"
+        },
+        {
+          "at": "2026-12-07T18:56:33Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Publisher 2026-12-07: not this one; names are Velma Guest and Keo Martin (Keo Maren renamed too). CAN updating #618"
         }
       ]
     },
@@ -5671,7 +5677,7 @@
       "role": "qa",
       "series": null,
       "priority": "P2",
-      "status": "blocked",
+      "status": "in_progress",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -5685,7 +5691,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-07T18:34:40Z",
-      "updatedAt": "2026-12-07T18:40:55Z",
+      "updatedAt": "2026-12-07T18:56:30Z",
       "checkpoints": [
         {
           "at": "2026-12-07T18:34:40Z",
@@ -5704,14 +5710,44 @@
           "by": "cos",
           "status": "blocked",
           "note": "Blocked on publisher: QA operations/qa/2026-12-07-stardust-i01-redo.md Q1-Q4: script to letter (rec WR reconciles), scope (rec WR pass then regenerate 22 pages), Inspector design (rec man in gray coat), cover (rec keep)"
+        },
+        {
+          "at": "2026-12-07T18:56:30Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Publisher 2026-12-07: regenerate all 22 interior pages from the current recipes (images were poor). WR aligns panel actions to current dialogue first (no dialogue change); Inspector = man in gray coat; cover kept"
         }
+      ]
+    },
+    {
+      "id": "OPS-0124",
+      "title": "Azure Reach I1 dialogue pass: remove meta-writing jokes, fix lines that don't make sense, make consistent",
+      "role": "wr",
+      "series": null,
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Proposal file lists every changed line; publisher approves by number; WR compiles; IMG re-letters released pages"
       ],
-      "blockedBy": {
-        "on": "publisher",
-        "kind": "publisher-decision",
-        "detail": "QA operations/qa/2026-12-07-stardust-i01-redo.md Q1-Q4: script to letter (rec WR reconciles), scope (rec WR pass then regenerate 22 pages), Inspector design (rec man in gray coat), cover (rec keep)",
-        "since": "2026-12-07T18:40:55Z"
-      }
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-07T18:56:35Z",
+      "updatedAt": "2026-12-07T18:56:35Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-07T18:56:35Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
     }
   ]
 }
