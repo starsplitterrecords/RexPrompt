@@ -41,7 +41,7 @@ The approved-draft column is counted against each issue's complete-book manifest
 | **Division Threshold** | Coming-soon entry only. | 8 issues, 232 units. | I1: 27/29 (cover, four prologue pages, P01–P22). | I1 frontier: `DT_E001_INTRO`. Its approved draft was cleared on 2026-12-02 as a byte duplicate of another unit (OPS-0056, #509). I1 is missing the intro and `DT_E001_TEASER`. |
 | **Echoes of a Forgotten War** | Not on Visions. | 8 issues, 306 units (12-page story runs plus covers and editorial). | I1: 2/24 (cover, opening editorial). Covers for I2–I3 and I5–I8. | Story frontier: `EFW_S1E01_S01`. No I4 cover is approved yet. No story page is approved in any issue. |
 | **Forces of Darkness, LLC.** | Daily strip reader live. Strips 1–6 (V01 S01–S06) released 2026-12-01 to 12-06. The schedule runs through V01 S24. | 8 volumes, 200 strips (25 each). | V01: 24/25. V02: 24/25. | V01 frontier: `FOD_V01_S25`. V02 frontier: `FOD_V02_S11`, with S12–S25 approved after the gap. Both volumes are one strip short. The release schedule stops at V01 S24 until S25 is approved. |
-| **Low Tide Signal** | Coming-soon entry only. | 7 chapters, 199 units. | C1: 3/27 (cover, P02, P03). | Frontier: `LTS_C01_EDITOR_OPEN`, cleared on 2026-12-02 as a byte duplicate (OPS-0056). P01 is also missing ahead of the approved P02–P03. No Keeper references exist for this series. |
+| **Low Tide** | Coming-soon entry only. | 7 chapters, 199 units. | C1: 3/27 (cover, P02, P03). | Frontier: `LT_C01_EDITOR_OPEN`, cleared on 2026-12-02 as a byte duplicate (OPS-0056). P01 is also missing ahead of the approved P02–P03. No Keeper references exist for this series. |
 | **Rex Fleet** | Issue 1: 22 reader pages + PDF. | 12 issues, 314 units. | I1: 22/22. I2: 23/24. I3: 35/35. I4: 36/36. | I2 frontier: `RF_I02_CAST`, cleared on 2026-12-02 as a byte duplicate (OPS-0056); I2 is no longer complete. I3 and I4 are complete and unreleased. I5 frontier: `RF_I05_COVER` (nothing approved in I5–I12). |
 | **Rex Fleet — Full Performance** | Not on Visions. | 12 issues, 437 units. | I1: 22/54. | Frontier: `RFFP_I01_COVER`, which comes before the 22 approved pages. Missing from I1: cover, cast page, P016–P044, closing editorial. |
 | **Shattering** | Not on Visions. | 6 issues, 150 units. | I1: 24/25. | I1 is missing only `SHAT_I01_COVER`. No Keeper references are registered. |
@@ -55,17 +55,17 @@ The approved-draft column is counted against each issue's complete-book manifest
 
 1. **Complete against their book manifests:** Azure Reach I1 and I2, Rex Fleet I1, I3 and I4, and Vikings I1, I2 and I4. Rex Fleet I2 dropped out when its cast page was cleared.
 2. **Approved but unreleased complete issues:** Azure Reach I2, Rex Fleet I3 and I4, and Vikings I2 and I4. Release state still lags production state. Only Forces of Darkness has new released material since 2026-11-28, through the daily strip schedule.
-3. **Four OPS-0056 duplicate clears reopened frontiers** at `DT_E001_INTRO`, `LTS_C01_EDITOR_OPEN`, `RF_I02_CAST` and `SUN_S1E01_P08`. Each needs a replacement image.
+3. **Four OPS-0056 duplicate clears reopened frontiers** at `DT_E001_INTRO`, `LT_C01_EDITOR_OPEN`, `RF_I02_CAST` and `SUN_S1E01_P08`. Each needs a replacement image.
 4. **Noncontiguous issues:** Forces of Darkness V02 (S11 missing, S12–S25 approved), Division Threshold I1, Low Tide C1, Rex Fleet I2, Rex Fleet Full Performance I1 and Sunforge I1. An approved later page does not move the frontier past an earlier gap.
 5. **The audit tool reports 327 duplicate-registration warnings,** mostly Backyard Rockets recipes that appear in both the season configuration and a per-issue configuration. These are warnings, not errors.
-6. **Shattering, Low Tide Signal and Rex Fleet Full Performance have no registered Keeper references.**
+6. **Shattering, Low Tide and Rex Fleet Full Performance have no registered Keeper references.**
 7. **The art-direction pass (PRs #521–#568) touched recipe text only.** It did not change unit counts or approved-draft state, so it does not move any frontier.
 
 ## Immediate work queue
 
 1. **QA on the drafts stored on 2026-12-06:** Vikings I4, Rex Fleet I4, Forces of Darkness V02 S12–S25 and Stardust I2 (assignments opened in #573).
 2. **Releases:** Azure Reach I2, Rex Fleet I3 and I4, and Vikings I2 and I4 are complete and unreleased. Each is subject to mastering and the release skill's verification gates.
-3. **Single-unit gaps:** `FOD_V01_S25` (it also holds the daily strip schedule after strip 24), `FOD_V02_S11`, `SHAT_I01_COVER`, and the four OPS-0056 replacements (`DT_E001_INTRO`, `RF_I02_CAST`, `SUN_S1E01_P08`, `LTS_C01_EDITOR_OPEN`).
+3. **Single-unit gaps:** `FOD_V01_S25` (it also holds the daily strip schedule after strip 24), `FOD_V02_S11`, `SHAT_I01_COVER`, and the four OPS-0056 replacements (`DT_E001_INTRO`, `RF_I02_CAST`, `SUN_S1E01_P08`, `LT_C01_EDITOR_OPEN`).
 4. **Short runs to finish an issue:** Stardust I2 (P21, P22, teaser), Vikings I3 (P19–P21), Division Threshold I1 (intro and teaser).
 5. **Carried forward, not re-verified here:** Sunforge Outlaw Issues 13–16 and the final causal answer remain in development. Sun Comes Through stays in dramatic development.
 

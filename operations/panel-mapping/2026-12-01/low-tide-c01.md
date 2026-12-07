@@ -1,9 +1,9 @@
-# Panel-to-dialogue mapping proposal: Low Tide Signal — Chapter 1 — The Flats (`low-tide-signal::low-tide-signal-c01`)
+# Panel-to-dialogue mapping proposal: Low Tide — Chapter 1 — The Flats (`low-tide::low-tide-c01`)
 
 1. **Scope:** 19 story pages (P04–P10, P12–P23) with no approved draft and a multi-entry plan; all recommended for `promptPanelMode: "clean"`. CLEAR 63, JUDGMENT 24.
 2. **Action changes:** none. No panel action contradicts its dialogue, and no line carries `Panel N` subtext.
 3. **Cast gaps (5 pages):** P14 +Justin, P18 +Nicole, P19 +Justin +Kevin, P21 +Matt +Chris +Justin, P22 +Nicole. Each is drawn in an action but missing from `characters`, so its visual identity is not in the prompt.
-4. **Handles:** not needed. References match by `C_lts_*` id. Flag: only Matt has an approved identity image; the other five match only the cover, which shows small figures from behind.
+4. **Handles:** not needed. References match by `C_lt_*` id. Flag: only Matt has an approved identity image; the other five match only the cover, which shows small figures from behind.
 5. **Verified:** applied to a scratch copy of origin/main 355fb52a; `tools/assemble_recipes.cjs` assembled all 27 units without error, every converted page lists each line as `Panel N —`.
 
 Status: PROPOSAL for publisher approval (Option B). Nothing has been written to `data/`. Dialogue is unchanged and governs; action wording is kept except where it contradicts the dialogue, and then it is minimally fixed so it is drawable and names who is present or speaking (the approach approved for Sunforge).
@@ -14,21 +14,21 @@ Totals: CLEAR 63, JUDGMENT 24 across 19 units.
 
 Every source panelPlan entry is a string; clean mode needs `{panel, action, dialogueIndices}`, so each string becomes `action` with the wording unchanged except where listed.
 
-Machine-readable: `low-tide-signal-c01.json` (full proposed panelPlan, per-line panel and confidence, cast additions, old/new actions).
+Machine-readable: `low-tide-c01.json` (full proposed panelPlan, per-line panel and confidence, cast additions, old/new actions).
 
 ## Character handles and references
 
-The six friends' shelf entries (`data/shows/low-tide-signal/characters.json`) have no `handle`. The recipes do not need handles for references to attach:
+The six friends' shelf entries (`data/shows/low-tide/characters.json`) have no `handle`. The recipes do not need handles for references to attach:
 
-- `tools/assemble_recipes.cjs` reports each page's cast from its `characters` array, so the ids (`C_lts_*`) are the match keys, and `tools/build_work_order_package.py` matches approved pages by those same ids. A scratch work order for P04, P05 and P14 attached `LTS_C01_P03.png` for Matt and `LTS_C01_COVER.png` for Ryan, Chris, Kevin and Justin.
+- `tools/assemble_recipes.cjs` reports each page's cast from its `characters` array, so the ids (`C_lt_*`) are the match keys, and `tools/build_work_order_package.py` matches approved pages by those same ids. A scratch work order for P04, P05 and P14 attached `LT_C01_P03.png` for Matt and `LT_C01_COVER.png` for Ryan, Chris, Kevin and Justin.
 - The assembled prompts carry each friend as `Name — Visual: <shelf visual>` (`promptVisibleCastOnly`), so the text identity reaches the image model without a handle.
-- Keeper: the manifest has no Low Tide Signal entries. Any character sheet added later must list the `C_lts_*` ids (not names or invented handles) in its `characters`, or it will not attach.
+- Keeper: the manifest has no Low Tide entries. Any character sheet added later must list the `C_lt_*` ids (not names or invented handles) in its `characters`, or it will not attach.
 
-Flag (identity): apart from Matt (P02/P03), the only approved image any friend appears in is the cover, which by its recipe shows six small figures from low and behind at the floodwall. In practice P05 (Chris, Ryan, Kevin) and P06 (Justin, Nicole) will set those five faces. `production/references/low-tide-signal/README.md` asks for approved identity references before character-bearing pages; the publisher may want character sheets first.
+Flag (identity): apart from Matt (P02/P03), the only approved image any friend appears in is the cover, which by its recipe shows six small figures from low and behind at the floodwall. In practice P05 (Chris, Ryan, Kevin) and P06 (Justin, Nicole) will set those five faces. `production/references/low-tide/README.md` asks for approved identity references before character-bearing pages; the publisher may want character sheets first.
 
-## LTS_C01_P04 — The Flats
+## LT_C01_P04 — The Flats
 
-- File: `data/shows/low-tide-signal/pages_ch01_ch03_compiled.json`
+- File: `data/shows/low-tide/pages_ch01_ch03_compiled.json`
 - Set `promptPanelMode: "clean"` on scene: YES
 - Lines: 3; CLEAR 2, JUDGMENT 1
 
@@ -42,9 +42,9 @@ Flags:
 
 - P1 receives no dialogue (silent beats).
 
-## LTS_C01_P05 — The Flats
+## LT_C01_P05 — The Flats
 
-- File: `data/shows/low-tide-signal/pages_ch01_ch03_compiled.json`
+- File: `data/shows/low-tide/pages_ch01_ch03_compiled.json`
 - Set `promptPanelMode: "clean"` on scene: YES
 - Lines: 6; CLEAR 5, JUDGMENT 1
 
@@ -54,9 +54,9 @@ Flags:
 | 2 | Ryan braces a marine assembly on a workbench, ignores the replacement prompt on a nearby display and turns the worn part in oily hands. | L2 DISPLAY: "Recommended replacement: Assembly Unit 4." [CLEAR]<br>L3 Ryan Kelleher: "Nope." [CLEAR] |
 | 3 | Kevin at a risk workstation leans toward an anomalous tide graph, saves the chart and looks from the screen toward rain outside. | L4 SYSTEM: "Recreational hazard potential: moderate." [JUDGMENT: Readout on Kevin's workstation; P3 names the tide graph, not this text.]<br>L5 Kevin Marsh: "Moderate my ass." [CLEAR] |
 
-## LTS_C01_P06 — The Flats
+## LT_C01_P06 — The Flats
 
-- File: `data/shows/low-tide-signal/pages_ch01_ch03_compiled.json`
+- File: `data/shows/low-tide/pages_ch01_ch03_compiled.json`
 - Set `promptPanelMode: "clean"` on scene: YES
 - Lines: 3; CLEAR 3, JUDGMENT 0
 
@@ -71,9 +71,9 @@ Flags:
 
 - P3 receives no dialogue (silent beats).
 
-## LTS_C01_P07 — The Flats
+## LT_C01_P07 — The Flats
 
-- File: `data/shows/low-tide-signal/pages_ch01_ch03_compiled.json`
+- File: `data/shows/low-tide/pages_ch01_ch03_compiled.json`
 - Set `promptPanelMode: "clean"` on scene: YES
 - Lines: 8; CLEAR 8, JUDGMENT 0
 
@@ -88,9 +88,9 @@ Flags:
 
 - P1 receives no dialogue (silent beats).
 
-## LTS_C01_P08 — The Flats
+## LT_C01_P08 — The Flats
 
-- File: `data/shows/low-tide-signal/pages_ch01_ch03_compiled.json`
+- File: `data/shows/low-tide/pages_ch01_ch03_compiled.json`
 - Set `promptPanelMode: "clean"` on scene: YES
 - Lines: 7; CLEAR 5, JUDGMENT 2
 
@@ -101,9 +101,9 @@ Flags:
 | 3 | Chris answers “I like it here,” shoulders slightly raised, while Justin turns between them. | L4 Chris Barlow: "I like it here." [CLEAR] |
 | 4 | End on Justin’s grin after “Strong argument,” with Chris rubbing his forehead before the final line. | L5 Justin Rourke: "Strong argument." [CLEAR]<br>L6 Chris Barlow: "Yeah, I know. That’s not helping me." [CLEAR] |
 
-## LTS_C01_P09 — The Flats
+## LT_C01_P09 — The Flats
 
-- File: `data/shows/low-tide-signal/pages_ch01_ch03_compiled.json`
+- File: `data/shows/low-tide/pages_ch01_ch03_compiled.json`
 - Set `promptPanelMode: "clean"` on scene: YES
 - Lines: 9; CLEAR 4, JUDGMENT 5
 
@@ -118,9 +118,9 @@ Flags:
 
 - Ryan (L5) is named in no panel action; his question sits in the P2 all-six wide.
 
-## LTS_C01_P10 — The Flats
+## LT_C01_P10 — The Flats
 
-- File: `data/shows/low-tide-signal/pages_ch01_ch03_compiled.json`
+- File: `data/shows/low-tide/pages_ch01_ch03_compiled.json`
 - Set `promptPanelMode: "clean"` on scene: YES
 - Lines: 1; CLEAR 1, JUDGMENT 0
 
@@ -137,9 +137,9 @@ Flags:
 
 - P1, P2, P4, P5, P6 receive no dialogue (silent beats).
 
-## LTS_C01_P12 — The Flats
+## LT_C01_P12 — The Flats
 
-- File: `data/shows/low-tide-signal/pages_ch01_ch03_compiled.json`
+- File: `data/shows/low-tide/pages_ch01_ch03_compiled.json`
 - Set `promptPanelMode: "clean"` on scene: YES
 - Lines: 5; CLEAR 4, JUDGMENT 1
 
@@ -154,9 +154,9 @@ Flags:
 
 - P1, P4 receive no dialogue (silent beats).
 
-## LTS_C01_P13 — The Flats
+## LT_C01_P13 — The Flats
 
-- File: `data/shows/low-tide-signal/pages_ch01_ch03_compiled.json`
+- File: `data/shows/low-tide/pages_ch01_ch03_compiled.json`
 - Set `promptPanelMode: "clean"` on scene: YES
 - Lines: 6; CLEAR 4, JUDGMENT 2
 
@@ -167,12 +167,12 @@ Flags:
 | 3 | Nicole gives him a dry flat look; Chris appears beside her with an immediate grin. | L4 Nicole Hanley: "I know it with my whole heart." [CLEAR] |
 | 4 | Group panel catches “Visionary” while Ryan remains in the background facing the water. | L5 Chris Barlow: "Visionary." [CLEAR] |
 
-## LTS_C01_P14 — The Flats
+## LT_C01_P14 — The Flats
 
-- File: `data/shows/low-tide-signal/pages_ch01_ch03_compiled.json`
+- File: `data/shows/low-tide/pages_ch01_ch03_compiled.json`
 - Set `promptPanelMode: "clean"` on scene: YES
 - Lines: 8; CLEAR 3, JUDGMENT 5
-- Characters: add `C_lts_justin_rourke` (Justin Rourke) — existing shelf entry
+- Characters: add `C_lt_justin_rourke` (Justin Rourke) — existing shelf entry
 
 | Panel | Action | Lines |
 |---|---|---|
@@ -187,9 +187,9 @@ Flags:
 - Speaker not named in the panel action: Ryan (L6) in P4.
 - Cast gap: Justin is drawn in P5 ('Justin laughs behind him') but missing from the cast.
 
-## LTS_C01_P15 — The Flats
+## LT_C01_P15 — The Flats
 
-- File: `data/shows/low-tide-signal/pages_ch01_ch03_compiled.json`
+- File: `data/shows/low-tide/pages_ch01_ch03_compiled.json`
 - Set `promptPanelMode: "clean"` on scene: YES
 - Lines: 5; CLEAR 3, JUDGMENT 2
 
@@ -200,9 +200,9 @@ Flags:
 | 3 | Ryan points beyond the floodwall toward a darker cut in the exposed seabed. | L3 Ryan Kelleher: "Public model doesn’t walk home." [JUDGMENT: Ryan's reply as he points to the real cut; P3.] |
 | 4 | A low warning siren sounds; runners across the lot close trunks, switch on headlamps and start toward the steps. | L4 SFX: "BWWWWAAAAAAM" [CLEAR] |
 
-## LTS_C01_P16 — The Flats
+## LT_C01_P16 — The Flats
 
-- File: `data/shows/low-tide-signal/pages_ch01_ch03_compiled.json`
+- File: `data/shows/low-tide/pages_ch01_ch03_compiled.json`
 - Set `promptPanelMode: "clean"` on scene: YES
 - Lines: 1; CLEAR 0, JUDGMENT 1
 
@@ -217,9 +217,9 @@ Flags:
 
 - P2, P3, P4 receive no dialogue (silent beats).
 
-## LTS_C01_P17 — The Flats
+## LT_C01_P17 — The Flats
 
-- File: `data/shows/low-tide-signal/pages_ch01_ch03_compiled.json`
+- File: `data/shows/low-tide/pages_ch01_ch03_compiled.json`
 - Set `promptPanelMode: "clean"` on scene: YES
 - Lines: 4; CLEAR 4, JUDGMENT 0
 
@@ -235,12 +235,12 @@ Flags:
 
 - P3 receives no dialogue (silent beats).
 
-## LTS_C01_P18 — The Flats
+## LT_C01_P18 — The Flats
 
-- File: `data/shows/low-tide-signal/pages_ch01_ch03_compiled.json`
+- File: `data/shows/low-tide/pages_ch01_ch03_compiled.json`
 - Set `promptPanelMode: "clean"` on scene: YES
 - Lines: 6; CLEAR 5, JUDGMENT 1
-- Characters: add `C_lts_nicole_hanley` (Nicole Hanley) — existing shelf entry
+- Characters: add `C_lt_nicole_hanley` (Nicole Hanley) — existing shelf entry
 
 | Panel | Action | Lines |
 |---|---|---|
@@ -255,12 +255,12 @@ Flags:
 - P1, P4 receive no dialogue (silent beats).
 - Cast gap: Nicole is drawn in P4 ('until Nicole steers back toward the group line') but missing from the cast.
 
-## LTS_C01_P19 — The Flats
+## LT_C01_P19 — The Flats
 
-- File: `data/shows/low-tide-signal/pages_ch01_ch03_compiled.json`
+- File: `data/shows/low-tide/pages_ch01_ch03_compiled.json`
 - Set `promptPanelMode: "clean"` on scene: YES
 - Lines: 4; CLEAR 3, JUDGMENT 1
-- Characters: add `C_lts_justin_rourke` (Justin Rourke), `C_lts_kevin_marsh` (Kevin Marsh) — existing shelf entries
+- Characters: add `C_lt_justin_rourke` (Justin Rourke), `C_lt_kevin_marsh` (Kevin Marsh) — existing shelf entries
 
 | Panel | Action | Lines |
 |---|---|---|
@@ -274,9 +274,9 @@ Flags:
 - P1, P2 receive no dialogue (silent beats).
 - Cast gap: P4 shows 'the six figures', but Justin and Kevin are missing from the cast.
 
-## LTS_C01_P20 — The Flats
+## LT_C01_P20 — The Flats
 
-- File: `data/shows/low-tide-signal/pages_ch01_ch03_compiled.json`
+- File: `data/shows/low-tide/pages_ch01_ch03_compiled.json`
 - Set `promptPanelMode: "clean"` on scene: YES
 - Lines: 2; CLEAR 2, JUDGMENT 0
 
@@ -291,12 +291,12 @@ Flags:
 
 - P1, P2, P3 receive no dialogue (silent beats).
 
-## LTS_C01_P21 — The Flats
+## LT_C01_P21 — The Flats
 
-- File: `data/shows/low-tide-signal/pages_ch01_ch03_compiled.json`
+- File: `data/shows/low-tide/pages_ch01_ch03_compiled.json`
 - Set `promptPanelMode: "clean"` on scene: YES
 - Lines: 4; CLEAR 4, JUDGMENT 0
-- Characters: add `C_lts_matt_donnelly` (Matt Donnelly), `C_lts_chris_barlow` (Chris Barlow), `C_lts_justin_rourke` (Justin Rourke) — existing shelf entries
+- Characters: add `C_lt_matt_donnelly` (Matt Donnelly), `C_lt_chris_barlow` (Chris Barlow), `C_lt_justin_rourke` (Justin Rourke) — existing shelf entries
 
 | Panel | Action | Lines |
 |---|---|---|
@@ -310,12 +310,12 @@ Flags:
 - P1 receives no dialogue (silent beats).
 - Cast gap: P4 shows 'the group' receding behind Nicole, but only Ryan, Kevin and Nicole are in the cast.
 
-## LTS_C01_P22 — The Flats
+## LT_C01_P22 — The Flats
 
-- File: `data/shows/low-tide-signal/pages_ch01_ch03_compiled.json`
+- File: `data/shows/low-tide/pages_ch01_ch03_compiled.json`
 - Set `promptPanelMode: "clean"` on scene: YES
 - Lines: 5; CLEAR 3, JUDGMENT 2
-- Characters: add `C_lts_nicole_hanley` (Nicole Hanley) — existing shelf entry
+- Characters: add `C_lt_nicole_hanley` (Nicole Hanley) — existing shelf entry
 
 | Panel | Action | Lines |
 |---|---|---|
@@ -329,9 +329,9 @@ Flags:
 - P1, P3 receive no dialogue (silent beats).
 - Cast gap: P2 has 'the others stop and turn' (all six have been walking together since P16), but Nicole is missing from the cast.
 
-## LTS_C01_P23 — The Flats
+## LT_C01_P23 — The Flats
 
-- File: `data/shows/low-tide-signal/pages_ch01_ch03_compiled.json`
+- File: `data/shows/low-tide/pages_ch01_ch03_compiled.json`
 - Set `promptPanelMode: "clean"` on scene: YES
 - Lines: 0; CLEAR 0, JUDGMENT 0
 
@@ -348,11 +348,11 @@ Flags:
 
 ## Not in scope (left as is)
 
-- LTS_C01_COVER: cover; approved draft.
-- LTS_C01_EDITOR_OPEN: editorial; approved draft, single-entry plan. Its approved draft is a duplicate of P02's image; the publisher will clear it.
-- LTS_C01_P02, LTS_C01_P03: approved drafts.
-- LTS_C01_P01, LTS_C01_P11, LTS_C01_P24: single-entry splash panelPlan; clean mode is not needed.
-- LTS_C01_EDITOR_NEXT: editorial teaser, single-entry plan.
+- LT_C01_COVER: cover; approved draft.
+- LT_C01_EDITOR_OPEN: editorial; approved draft, single-entry plan. Its approved draft is a duplicate of P02's image; the publisher will clear it.
+- LT_C01_P02, LT_C01_P03: approved drafts.
+- LT_C01_P01, LT_C01_P11, LT_C01_P24: single-entry splash panelPlan; clean mode is not needed.
+- LT_C01_EDITOR_NEXT: editorial teaser, single-entry plan.
 
 ## Verification
 

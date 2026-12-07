@@ -66,7 +66,7 @@ function dedupe(rows) {
 const issueInTitle = t => { const m = String(t || '').match(/\b(?:Issue\s*|I)0*(\d{1,2})\b/); return m ? Number(m[1]) : null; };
 
 // Number shown in "Issues 3, 5–12": the parsed issue number, else the number in the label
-// (Low Tide Signal chapters have no issue number in the model).
+// (Low Tide chapters have no issue number in the model).
 const numberOf = r => r.issueNumber ?? (Number((String(r.issueLabel).match(/\b(?:Issue|Chapter|Volume)\s*(\d+)/i) || [])[1]) || null);
 const nounOf = r => /^Chapter\b/i.test(issueLabel(r)) ? 'Chapter' : /^Volume\b/i.test(issueLabel(r)) ? 'Volume' : 'Issue';
 

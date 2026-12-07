@@ -18,7 +18,7 @@ Continuity:
 - Theo's hair drifts from wavy dark brown to tighter auburn curls (S11 on). Acceptable.
 - Vark, Adrian, Caelum, Starbreaker consistent.
 
-## Low Tide Signal, Chapter 1 (EDITOR_OPEN, P01, P04)
+## Low Tide, Chapter 1 (EDITOR_OPEN, P01, P04)
 
 | Unit | Verdict | Finding |
 |---|---|---|
@@ -26,7 +26,7 @@ Continuity:
 | P01 | Publisher question | Captions exact. Storm water breaks against the gate and reaches the dinner walkway, so the closed gate doesn't visibly hold the sea back. Tide-height stripe missing. |
 | P04 | Pass, optional lettering | Lines exact. "Booth?" bubble tail points at Matt, which could read as him speaking; tailless phone bubbles would remove that. |
 
-## Stored LTS C01 P02 and P03 are from the old pagination
+## Stored LT C01 P02 and P03 are from the old pagination
 
 Approved 2026-11-08, they carry printed page numbers 1 and 2 and don't match the current recipes:
 - Stored P02 combines the current P01 captions and current P03 drone screens.
