@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-01T18:19:26Z",
+  "updatedAt": "2026-12-07T04:27:01Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -229,7 +229,7 @@
       "role": "img",
       "series": "division-threshold",
       "priority": "P1",
-      "status": "blocked",
+      "status": "cancelled",
       "executor": {
         "platform": "image-system",
         "context": "Image production system"
@@ -244,7 +244,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-12-01T16:18:43Z",
+      "updatedAt": "2026-12-02T20:33:05Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -257,14 +257,14 @@
           "by": "cos",
           "status": "blocked",
           "note": "Blocked on publisher: 2026-12-01 status sweep: DT teaser image is missing (operations/repairs/division-threshold-i01.md); publisher to say whether one exists or it must be made; Division Threshold postponed"
+        },
+        {
+          "at": "2026-12-02T20:33:05Z",
+          "by": "cos",
+          "status": "cancelled",
+          "note": "Publisher 2026-12-02: the old teaser can't be found; it is redone as part of the Division Threshold I1 regeneration (after the critique fixes are approved)."
         }
-      ],
-      "blockedBy": {
-        "on": "publisher",
-        "kind": "information",
-        "detail": "2026-12-01 status sweep: DT teaser image is missing (operations/repairs/division-threshold-i01.md); publisher to say whether one exists or it must be made; Division Threshold postponed",
-        "since": "2026-12-01T16:18:43Z"
-      }
+      ]
     },
     {
       "id": "OPS-0006",
@@ -286,7 +286,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-12-01T16:18:43Z",
+      "updatedAt": "2026-12-02T20:46:48Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -299,6 +299,12 @@
           "by": "cos",
           "status": "blocked",
           "note": "Blocked on publisher: 2026-12-01 status sweep: does an approved Shattering I1 cover exist anywhere?"
+        },
+        {
+          "at": "2026-12-02T20:46:48Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Publisher 2026-12-02: tabled; publisher has a Shattering I1 cover and will find it."
         }
       ],
       "blockedBy": {
@@ -656,11 +662,11 @@
     },
     {
       "id": "OPS-0013",
-      "title": "Register durable core-cast references for Low Tide Signal",
+      "title": "Register durable core-cast references for Low Tide",
       "role": "ref",
-      "series": "low-tide-signal",
+      "series": "low-tide",
       "priority": "P2",
-      "status": "blocked",
+      "status": "in_progress",
       "executor": {
         "platform": "image-system",
         "context": "Image production system"
@@ -674,7 +680,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-12-01T16:18:43Z",
+      "updatedAt": "2026-12-06T04:04:16Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -687,14 +693,38 @@
           "by": "cos",
           "status": "blocked",
           "note": "Blocked on publisher: 2026-12-01 status sweep: publisher will supply proper Low Tide character sheets (12-01)"
+        },
+        {
+          "at": "2026-12-02T20:46:48Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Publisher 2026-12-02: build a character-sheet package from the descriptions. Package lt-character-sheets.zip sent to IMG Low Tide; faces from approved LT_C01_P02/P03."
+        },
+        {
+          "at": "2026-12-02T20:47:49Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Question for publisher: sheet faces were mapped from approved LT_C01_P02/P03 by each panel's job (Chris = programmer, Ryan = repair shop, Kevin = hazard forecast, Justin = gym, Nicole = newspaper, Matt = P02). Kevin there looks about 50 against 'late 20s/early 30s'; the sheets follow the art. Confirm the mapping and Kevin's age."
+        },
+        {
+          "at": "2026-12-02T23:50:31Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Publisher 2026-12-02: Kevin can't look 50. Sheet reissued with no face reference: late 20s/early 30s, sandy hair kept. The approved LT_C01_P03 shows the old Kevin (panel 3 and montage); regenerate that page once his sheet is approved."
+        },
+        {
+          "at": "2026-12-06T03:46:33Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on publisher: Publisher's LowTide_Named_Character_Cards (2026-12-06) name the faces differently from approved C01 P05/P06: curly hair + yellow jacket is Chris in the approved art (programmer) but Justin on the cards; wavy hair + olive jacket is Ryan (repair shop) vs Chris; gray-haired man is Kevin (hazard forecast) vs Ryan; buzz cut is Justin (climbing gym) vs Kevin. Decide: (A) cards win, regenerate C01 P05/P06; or (B) approved art wins, rename the cards. Either way the gray-haired face (about 55) and buzz-cut face (about 45) don't fit canon ages (late 20s/early 30s; Ryan early 30s), and card text contradicts canon roles for Ryan, Justin and Chris."
+        },
+        {
+          "at": "2026-12-06T04:04:16Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Publisher 2026-12-06: the named character cards are set aside. The approved C01 art's face mapping stands; the reissued sheet package (Kevin with no face reference, late 20s/early 30s) is the path."
         }
-      ],
-      "blockedBy": {
-        "on": "publisher",
-        "kind": "information",
-        "detail": "2026-12-01 status sweep: publisher will supply proper Low Tide character sheets (12-01)",
-        "since": "2026-12-01T16:18:43Z"
-      }
+      ]
     },
     {
       "id": "OPS-0014",
@@ -805,7 +835,7 @@
       "role": "mkt",
       "series": null,
       "priority": "P3",
-      "status": "in_progress",
+      "status": "review",
       "executor": {
         "platform": "claude-code",
         "context": "Claude Code session"
@@ -817,9 +847,11 @@
       ],
       "approvalBoundary": "Nothing posted or announced.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "operations/marketing/charter.md and calendar-2026-12.md (17 posts, Dec 8-21, all draft); publisher questions in OPS-0109"
+      ],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-12-01T16:18:43Z",
+      "updatedAt": "2026-12-07T04:04:36Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -844,6 +876,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "2026-12-01 status sweep: no work since 11-28; charter still to draft"
+        },
+        {
+          "at": "2026-12-07T04:04:36Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Submitted for review"
         }
       ]
     },
@@ -927,13 +965,19 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-12-02T20:46:48Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned from the 2026-11-28 weekly audit and repository review"
+        },
+        {
+          "at": "2026-12-02T20:46:48Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Publisher 2026-12-02: deferred; not needed now."
         }
       ]
     },
@@ -1103,7 +1147,7 @@
       "role": "cos",
       "series": null,
       "priority": "P1",
-      "status": "review",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": "Claude Code session"
@@ -1116,10 +1160,11 @@
       "approvalBoundary": "Audit only; no creative changes.",
       "dependsOn": [],
       "evidence": [
-        "Scheduled task 'Visions weekly production audit': Saturdays 07:24 America/New_York, fresh session per run, first run 2026-12-05; output is a dated report and one PR"
+        "Scheduled task 'Visions weekly production audit': Saturdays 07:24 America/New_York, fresh session per run, first run 2026-12-05; output is a dated report and one PR",
+        "Publisher 2026-12-06: weekly audit re-created to fire into the COS session (trig_011i8J6nJvocBcJkZWDkvk18, Saturdays 7:24 ET), which has push access; the old task (trig_01FvkcoCG6YmX4zg8W9gGW3T) is disabled. The 2026-12-05 run could not push; today's control board (#574) covers it."
       ],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-12-01T16:18:43Z",
+      "updatedAt": "2026-12-06T16:36:47Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -1150,6 +1195,12 @@
           "by": "cos",
           "status": "review",
           "note": "2026-12-01 status sweep: scheduled task exists (Saturdays 07:24 ET, fresh session). Risk: fresh sessions could not push to Visions on 12-01 — verify the 12-05 run can open its PR"
+        },
+        {
+          "at": "2026-12-06T16:36:47Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
@@ -1201,7 +1252,7 @@
       "role": "img",
       "series": null,
       "priority": "P1",
-      "status": "blocked",
+      "status": "in_progress",
       "executor": {
         "platform": "image-system",
         "context": "Image production system"
@@ -1216,7 +1267,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T17:21:10Z",
-      "updatedAt": "2026-12-01T16:18:43Z",
+      "updatedAt": "2026-12-02T20:33:05Z",
       "checkpoints": [
         {
           "at": "2026-11-28T17:21:10Z",
@@ -1229,14 +1280,20 @@
           "by": "cos",
           "status": "blocked",
           "note": "Blocked on publisher: 2026-12-01 status sweep: complete originals of AZR_S1E01_P11 and VIK_S1I01_P09 needed; both block GlobalComix export"
+        },
+        {
+          "at": "2026-12-02T20:33:05Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Publisher 2026-12-02: originals can't be recovered; both pages are regenerated. Packages issued: VIK_S1I01_P09 (12-01), AZR_S1E01_P11 (12-02)."
+        },
+        {
+          "at": "2026-12-02T20:33:05Z",
+          "by": "img",
+          "status": "in_progress",
+          "note": "Regenerating from work orders"
         }
-      ],
-      "blockedBy": {
-        "on": "publisher",
-        "kind": "information",
-        "detail": "2026-12-01 status sweep: complete originals of AZR_S1E01_P11 and VIK_S1I01_P09 needed; both block GlobalComix export",
-        "since": "2026-12-01T16:18:43Z"
-      }
+      ]
     },
     {
       "id": "OPS-0026",
@@ -2137,7 +2194,7 @@
       "role": "publisher",
       "series": "azure-reach",
       "priority": "P2",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "human",
         "context": "Publisher"
@@ -2151,9 +2208,11 @@
       ],
       "approvalBoundary": "Creative and policy decisions; masterPolicy may need a ruling on registering enlarged drafts in place.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "publisher decision 2026-12-02"
+      ],
       "createdAt": "2026-11-28T21:18:49Z",
-      "updatedAt": "2026-11-30T17:55:09Z",
+      "updatedAt": "2026-12-02T20:46:48Z",
       "checkpoints": [
         {
           "at": "2026-11-28T21:18:49Z",
@@ -2178,6 +2237,12 @@
           "by": "cos",
           "status": "queued",
           "note": "Publisher 2026-11-30: deferred."
+        },
+        {
+          "at": "2026-12-02T20:46:48Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Publisher 2026-12-02: leave the Azure I1 masters as they are."
         }
       ]
     },
@@ -2991,7 +3056,7 @@
       "role": "publisher",
       "series": "vikings-2026",
       "priority": "P3",
-      "status": "blocked",
+      "status": "in_progress",
       "executor": {
         "platform": "human",
         "context": "Publisher"
@@ -3005,7 +3070,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-30T17:59:16Z",
-      "updatedAt": "2026-12-01T16:18:43Z",
+      "updatedAt": "2026-12-02T20:51:07Z",
       "checkpoints": [
         {
           "at": "2026-11-30T17:59:16Z",
@@ -3024,14 +3089,20 @@
           "by": "cos",
           "status": "blocked",
           "note": "Blocked on publisher: 2026-12-01 status sweep: publisher to choose and provide the inset"
+        },
+        {
+          "at": "2026-12-02T20:46:48Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Publisher 2026-12-02: yes, credits page like Issue 1, and continue it in the other series. WR proposal in progress (wr/credits-pages)."
+        },
+        {
+          "at": "2026-12-02T20:51:07Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Proposal operations/credits-pages/proposal.md. Questions for publisher: (1) VIK I2 CR-02 inset panel and checkboxes (draft: housing placement done, placement mark witnessed, fire-escape follow-up open, story not concluded); (2) add credits pages to already-released issues, or start at each series' next unreleased issue (default); (3) Forces of Darkness: one strip per volume or one site-level strip; (4) approve the per-series concepts."
         }
-      ],
-      "blockedBy": {
-        "on": "publisher",
-        "kind": "information",
-        "detail": "2026-12-01 status sweep: publisher to choose and provide the inset",
-        "since": "2026-12-01T16:18:43Z"
-      }
+      ]
     },
     {
       "id": "OPS-0066",
@@ -3039,7 +3110,7 @@
       "role": "publisher",
       "series": null,
       "priority": "P1",
-      "status": "blocked",
+      "status": "review",
       "executor": {
         "platform": "human",
         "context": "Publisher"
@@ -3047,13 +3118,15 @@
       "assignedBy": "cos",
       "sourceRevision": null,
       "acceptance": [
-        "Publisher clears RF_I03_P08, RF_I03_P10, SUN_S1E01_P08, VIK_S1E03_P01, DT_E001_INTRO, LTS_C01_EDITOR_OPEN and RF_I02_CAST with Clear Approved Draft (see operations/repairs/duplicate-approved-drafts.md), or tells COS to do it from the command line"
+        "Publisher clears RF_I03_P08, RF_I03_P10, SUN_S1E01_P08, VIK_S1E03_P01, DT_E001_INTRO, LT_C01_EDITOR_OPEN and RF_I02_CAST with Clear Approved Draft (see operations/repairs/duplicate-approved-drafts.md), or tells COS to do it from the command line"
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "RexPrompt PR #509"
+      ],
       "createdAt": "2026-11-30T18:07:04Z",
-      "updatedAt": "2026-12-01T16:18:43Z",
+      "updatedAt": "2026-12-02T20:46:48Z",
       "checkpoints": [
         {
           "at": "2026-11-30T18:07:04Z",
@@ -3065,15 +3138,15 @@
           "at": "2026-12-01T16:18:43Z",
           "by": "cos",
           "status": "blocked",
-          "note": "Blocked on publisher: 2026-12-01 status sweep: VIK I3 P01 fixed; RF I3 P08/P10 fixed by regeneration; still to clear: SUN_S1E01_P08, DT_E001_INTRO, LTS_C01_EDITOR_OPEN, RF_I02_CAST"
+          "note": "Blocked on publisher: 2026-12-01 status sweep: VIK I3 P01 fixed; RF I3 P08/P10 fixed by regeneration; still to clear: SUN_S1E01_P08, DT_E001_INTRO, LT_C01_EDITOR_OPEN, RF_I02_CAST"
+        },
+        {
+          "at": "2026-12-02T20:46:48Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Publisher 2026-12-02: clear where the keeper is clear. Four cleared in #509 (SUN P08, DT INTRO, LT EDITOR_OPEN, RF I2 CAST); the other three were fixed earlier."
         }
-      ],
-      "blockedBy": {
-        "on": "publisher",
-        "kind": "publisher-decision",
-        "detail": "2026-12-01 status sweep: VIK I3 P01 fixed; RF I3 P08/P10 fixed by regeneration; still to clear: SUN_S1E01_P08, DT_E001_INTRO, LTS_C01_EDITOR_OPEN, RF_I02_CAST",
-        "since": "2026-12-01T16:18:43Z"
-      }
+      ]
     },
     {
       "id": "OPS-0067",
@@ -3149,7 +3222,7 @@
       "role": "publisher",
       "series": null,
       "priority": "P1",
-      "status": "queued",
+      "status": "review",
       "executor": {
         "platform": "human",
         "context": "Publisher"
@@ -3161,9 +3234,11 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "branch wr/rf-p01-cast-template (in progress)"
+      ],
       "createdAt": "2026-11-30T19:49:51Z",
-      "updatedAt": "2026-12-01T16:18:43Z",
+      "updatedAt": "2026-12-02T20:46:48Z",
       "checkpoints": [
         {
           "at": "2026-11-30T19:49:51Z",
@@ -3182,6 +3257,12 @@
           "by": "cos",
           "status": "queued",
           "note": "2026-12-01 status sweep: write-backs compiled (#485); open: RF_I04_P01 Mother's two old-script lines (keep as drawn or regenerate)"
+        },
+        {
+          "at": "2026-12-02T20:46:48Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Publisher 2026-12-02: RF I4 P01 keeps the art's Mother lines; write-back being compiled."
         }
       ]
     },
@@ -3191,7 +3272,7 @@
       "role": "publisher",
       "series": "rex-fleet",
       "priority": "P2",
-      "status": "blocked",
+      "status": "in_progress",
       "executor": {
         "platform": "human",
         "context": "Publisher"
@@ -3205,7 +3286,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-30T20:40:54Z",
-      "updatedAt": "2026-12-01T16:18:43Z",
+      "updatedAt": "2026-12-02T20:47:49Z",
       "checkpoints": [
         {
           "at": "2026-11-30T20:40:54Z",
@@ -3218,18 +3299,24 @@
           "by": "cos",
           "status": "blocked",
           "note": "Blocked on publisher: 2026-12-01 status sweep: proposal: released I1 cast layout with each issue's roster"
+        },
+        {
+          "at": "2026-12-02T20:46:48Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Publisher 2026-12-02: approved: I1 cast layout for every issue, each with its own roster. WR compiling."
+        },
+        {
+          "at": "2026-12-02T20:47:49Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Question for publisher (PR #513): cast labels become name-only like I1 (drops ranks and titles such as Dr., Councilor); validator check adjusted to match. Approve with merge."
         }
-      ],
-      "blockedBy": {
-        "on": "publisher",
-        "kind": "publisher-decision",
-        "detail": "2026-12-01 status sweep: proposal: released I1 cast layout with each issue's roster",
-        "since": "2026-12-01T16:18:43Z"
-      }
+      ]
     },
     {
       "id": "OPS-0071",
-      "title": "Approve panel mapping: Low Tide Signal C01 and Backyard Rockets I3; name the Low Tide faces",
+      "title": "Approve panel mapping: Low Tide C01 and Backyard Rockets I3; name the Low Tide faces",
       "role": "publisher",
       "series": null,
       "priority": "P1",
@@ -3241,7 +3328,7 @@
       "assignedBy": "cos",
       "sourceRevision": null,
       "acceptance": [
-        "Publisher approves operations/panel-mapping/2026-12-01/ (LTS C01: 19 pages, cast gaps on P14, P18, P19, P21, P22; BR I3: 19 pages incl. 10 action fixes) and names the seven people in the Low Tide group image so it becomes the Keeper cast sheet."
+        "Publisher approves operations/panel-mapping/2026-12-01/ (LT C01: 19 pages, cast gaps on P14, P18, P19, P21, P22; BR I3: 19 pages incl. 10 action fixes) and names the seven people in the Low Tide group image so it becomes the Keeper cast sheet."
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
@@ -3259,7 +3346,7 @@
           "at": "2026-12-01T16:15:29Z",
           "by": "cos",
           "status": "cancelled",
-          "note": "Publisher 2026-12-01: not approved — publisher will do better (both the Low Tide references and the LTS C01 / BR I3 mapping). Proposals stay in operations/panel-mapping/2026-12-01/ for reference only."
+          "note": "Publisher 2026-12-01: not approved — publisher will do better (both the Low Tide references and the LT C01 / BR I3 mapping). Proposals stay in operations/panel-mapping/2026-12-01/ for reference only."
         }
       ]
     },
@@ -3397,7 +3484,7 @@
       "role": "publisher",
       "series": null,
       "priority": "P1",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "human",
         "context": "Publisher"
@@ -3409,9 +3496,11 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "Decided 12-01: Azure I2 option A (P01–P11 package issued); RF I4 regeneration package issued; SUN I2 P09 publisher fixes; SUN I2 P07 written back (#497); VIK I2/I3 covers in the Issue 1 trade dress"
+      ],
       "createdAt": "2026-12-01T16:30:25Z",
-      "updatedAt": "2026-12-01T18:06:49Z",
+      "updatedAt": "2026-12-02T20:33:05Z",
       "checkpoints": [
         {
           "at": "2026-12-01T16:30:25Z",
@@ -3424,6 +3513,12 @@
           "by": "cos",
           "status": "queued",
           "note": "Publisher 2026-12-01: will delete old Rex Fleet I4 packages; Azure I2 option A (regenerate P01–P11; package issued); SUN_S1E02_P09 publisher fixes the tail; SUN_S1E02_P07 write back — speaker is not the Sand Rider (WR in progress); VIK I3 cover regenerated from a cover package (sun in the east, Issue 1 trade dress)."
+        },
+        {
+          "at": "2026-12-02T20:33:05Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
@@ -3469,7 +3564,7 @@
       "role": "publisher",
       "series": "sunforge-outlaw",
       "priority": "P2",
-      "status": "queued",
+      "status": "review",
       "executor": {
         "platform": "human",
         "context": "Publisher"
@@ -3481,15 +3576,29 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "RexPrompt PR #510"
+      ],
       "createdAt": "2026-12-01T18:12:39Z",
-      "updatedAt": "2026-12-01T18:12:39Z",
+      "updatedAt": "2026-12-02T20:46:48Z",
       "checkpoints": [
         {
           "at": "2026-12-01T18:12:39Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-02T20:33:05Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Publisher 2026-12-02: the Sand Rider is a distant, spectral follower on horseback, never with Los Lagartos, not in Issue 1; first seen far off in Issue 2. WR planning his season arc (operations/sunforge/sand-rider-arc.md)."
+        },
+        {
+          "at": "2026-12-02T20:46:48Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Publisher 2026-12-02: one merged rider, speaker-only change, first sighting I2 P20, distant sightings later, I2 cover redo. Compiled in #510."
         }
       ]
     },
@@ -3499,7 +3608,7 @@
       "role": "web",
       "series": "vikings-2026",
       "priority": "P1",
-      "status": "in_progress",
+      "status": "review",
       "executor": {
         "platform": "claude-code",
         "context": "WEB"
@@ -3511,9 +3620,11 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "Candidate staged, not merged: StarSplitterVisions #168 (release/vikings-issue-01-canon 0c0da60, 26 to 18 pages, check/build/strict deep audit pass) and RexPrompt #503 (released-links P01-P18). Pending: P09 keeps current released page 9 (same scene, lacks approved 4th panel) until OPS-0025; P01 cover awaits the publisher's new cover. Publisher authorization needed to merge both."
+      ],
       "createdAt": "2026-12-01T18:14:54Z",
-      "updatedAt": "2026-12-01T18:14:54Z",
+      "updatedAt": "2026-12-01T18:20:51Z",
       "checkpoints": [
         {
           "at": "2026-12-01T18:14:54Z",
@@ -3526,6 +3637,12 @@
           "by": "web",
           "status": "in_progress",
           "note": "Started"
+        },
+        {
+          "at": "2026-12-01T18:20:51Z",
+          "by": "web",
+          "status": "review",
+          "note": "Submitted for review"
         }
       ]
     },
@@ -3535,7 +3652,7 @@
       "role": "publisher",
       "series": "vikings-2026",
       "priority": "P1",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "human",
         "context": "Publisher"
@@ -3547,9 +3664,11 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "Publisher 2026-12-01: the original Issue 1 cover design is the standard (released I1 = approved VIK_S1I01_P01). Explorations A–D rejected. I1 cover stays as is; the I2 band-fix and I3 sun-fix cover packages (both copy the I1 band) are back in use."
+      ],
       "createdAt": "2026-12-01T18:14:54Z",
-      "updatedAt": "2026-12-01T18:19:26Z",
+      "updatedAt": "2026-12-01T18:46:08Z",
       "checkpoints": [
         {
           "at": "2026-12-01T18:14:54Z",
@@ -3562,6 +3681,1026 @@
           "by": "cos",
           "status": "queued",
           "note": "Publisher 2026-12-01: the cover concept is a civic government pamphlet — deadpan, standard-issue municipal joke. Exploration package reissued with three pamphlet options (department brochure, public notice, official form)."
+        },
+        {
+          "at": "2026-12-01T18:46:08Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0081",
+      "title": "Art-direction pass on ungenerated pages (VIK I4, RF I4, SDS I2, EOW I1)",
+      "role": "wr",
+      "series": null,
+      "priority": "P1",
+      "status": "review",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Each page: one image idea, a dominant panel, per-panel angle/light/color, a page-specific layout; dialogue and beats unchanged"
+      ],
+      "approvalBoundary": "Proposal per issue; publisher approves before compile. Question for publisher: run the pass on these four, and hold their image chats until each lands?",
+      "dependsOn": [],
+      "evidence": [
+        "Story and editorial pages without approved art directed in every active series: PRs #521–#566 and #568 (stacked per series). Backfill found Azure I1–I2, Backyard Rockets I1–I2, Vikings I1–I4 and Stardust E01 story pages already approved or released. Not done: covers; DT I2 (OPS-0068); RF spinoffs have empty page files; Full Performance is a non-art dev edition."
+      ],
+      "createdAt": "2026-12-04T20:11:23Z",
+      "updatedAt": "2026-12-04T21:44:21Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-04T20:11:23Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-04T21:10:26Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Publisher 2026-12-04: approved and widened to every page. Rounds 1–3 done (PRs #521–#549); round 4 next."
+        },
+        {
+          "at": "2026-12-04T21:44:21Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Submitted for review"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0082",
+      "title": "Division Threshold: assign lines to panels (I1, I3, I4); I1 P20 panel 3 speakers",
+      "role": "wr",
+      "series": "division-threshold",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Every line on a panel: I1 PROLOGUE_04, P01, P02, P04–P07, P10, P11, P16, P20; I3 P01–P21, P23–P26; I4 P01–P26. I1 P20 panel 3 action and dialogue agree."
+      ],
+      "approvalBoundary": "Question for publisher: (1) let WR propose panel placements for these pages before regeneration? (2) I1 P20 panel 3 says Nathan asks/John answers; the dialogue has John ask/Nathan answer — which is right?",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-04T20:51:03Z",
+      "updatedAt": "2026-12-04T21:10:26Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-04T20:51:03Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-04T21:10:26Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Also I5 and I6: no story page assigns lines to panels."
+        }
+      ]
+    },
+    {
+      "id": "OPS-0083",
+      "title": "Echoes: approved I1 EDITOR_OPEN image is Issue 2 S02",
+      "role": "qa",
+      "series": "echoes-forgotten-war",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Image moved to EFW_S1E02_S02 or cleared; I1 editor's opener regenerated"
+      ],
+      "approvalBoundary": "Question for publisher: move the image to I2 S02 (it renders S02's exact dialogue, Starbreaker, Mero, map and bridge) and regenerate the I1 opener?",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-04T20:51:03Z",
+      "updatedAt": "2026-12-04T20:51:03Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-04T20:51:03Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0084",
+      "title": "Echoes I3: panel text and dialogue list disagree",
+      "role": "wr",
+      "series": "echoes-forgotten-war",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "One lettering version per line: S06, S10, 'No.' (S02/S03), S01/S08/S11 list-only lines, S12 'Yes.'"
+      ],
+      "approvalBoundary": "Question for publisher: where they differ, do the lines written into the panels win, or the dialogue list?",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-04T20:51:03Z",
+      "updatedAt": "2026-12-04T21:10:26Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-04T20:51:03Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-04T21:10:26Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Same question for E04 (S03, S08 list-only lines) and E05 (S01, S03, S05/S06, S11, S12, S13, S15/S16 mismatches); E05 S02/S05 directions say 'do not reveal' but panel 4 reveals; Starbreaker's I1 line 'if I do' vs E05 'if I wait'. Details in PR #549."
+        }
+      ]
+    },
+    {
+      "id": "OPS-0085",
+      "title": "Rex Fleet: wrong setting ids on I4 P12, P22, P30 and I5 P06, P14; missing on I6 P12 and some I7 pages",
+      "role": "can",
+      "series": "rex-fleet",
+      "priority": "P3",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Each page points at the setting it depicts"
+      ],
+      "approvalBoundary": "Data fix; no prompt effect today.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-04T20:51:03Z",
+      "updatedAt": "2026-12-04T20:51:03Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-04T20:51:03Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0086",
+      "title": "Stardust I4 P21 panel 6: 'Nobody speaks' but Mira has a line",
+      "role": "wr",
+      "series": "stardust-station",
+      "priority": "P3",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Panel action and dialogue agree"
+      ],
+      "approvalBoundary": "Question for publisher: keep Mira's line (action now reads 'For a moment nobody speaks; then Mira's dry line') or cut it?",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-04T20:51:03Z",
+      "updatedAt": "2026-12-04T20:51:03Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-04T20:51:03Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0087",
+      "title": "Rex Fleet I9 opening recap contradicts I8",
+      "role": "wr",
+      "series": "rex-fleet",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Recap captions match I8"
+      ],
+      "approvalBoundary": "Question for publisher: the I9 recap says 'Get up.' and 'Seven captains moved to Abby and Tess's side'; I8 has Tess say 'Yield.' and two new captains join the seven. Which is right?",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-04T21:10:26Z",
+      "updatedAt": "2026-12-04T21:10:26Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-04T21:10:26Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0088",
+      "title": "Vikings I9: panel actions quote lines missing from the dialogue",
+      "role": "wr",
+      "series": "vikings-2026",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Each quoted line is in the dialogue or removed from the action: P05, P09, P10 (2), P20 (2), P23, P24"
+      ],
+      "approvalBoundary": "Question for publisher: restore those lines to the dialogue, or strip them from the panel text?",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-04T21:10:26Z",
+      "updatedAt": "2026-12-04T21:10:26Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-04T21:10:26Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0089",
+      "title": "Art-direction details to confirm (Sunforge, Low Tide, Shattering, Stardust)",
+      "role": "wr",
+      "series": null,
+      "priority": "P3",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Each kept or cut"
+      ],
+      "approvalBoundary": "Questions for publisher: (1) Sunforge I6–I7 invented details: Mira's chair and shawl, Nessa's ochre bag, mural hand worn to wood, red sun on the mural, memory color on I6 P05/P07; and the pre-existing tiny rider in the I7 teaser — keep? (2) Low Tide: Chris's faded Mariners jacket as faded navy with a washed-out orange stripe? (3) Shattering: Alan is 'he' (I3 P16 changed 'herself' to 'himself')? I3 P20 direction says 'No new dialogue' but has 3 lines; I4 P11 cites Pages 6–7 for P07–P08. (4) Stardust E07: P22 'bring exact change' not in dialogue; 'next week' vs 'eleven hours'.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-04T21:10:26Z",
+      "updatedAt": "2026-12-04T21:10:26Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-04T21:10:26Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0090",
+      "title": "Echoes I6–I7: panel text and dialogue list disagree (I7 S07, S16 are different conversations)",
+      "role": "wr",
+      "series": "echoes-forgotten-war-s1",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "Found in art pass PR #553. I6: S01, S02, S04–S07, S10, S12, S14. I7: S02–S04, S06, S07, S08/S10, S14–S16. Full list in the PR #553 agent report."
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher picks which version is canon per scene; WR aligns the other"
+      ],
+      "approvalBoundary": "Do not rewrite publisher-authored lines",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-04T21:26:25Z",
+      "updatedAt": "2026-12-04T21:26:25Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-04T21:26:25Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0091",
+      "title": "Stardust E08–E09: panel actions name a different speaker than the dialogue",
+      "role": "wr",
+      "series": "stardust-station",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "Found in PR #554. E08 P03 p3, E08 P15 p6; E09 P01 (weekly vs monthly target), P06 p3–4, P09 p3, P14 p2."
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher rules per item; WR aligns action or dialogue"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-04T21:26:25Z",
+      "updatedAt": "2026-12-04T21:26:25Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-04T21:26:25Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0092",
+      "title": "Vikings I10–I11: panel actions describe lines the dialogue doesn't have",
+      "role": "wr",
+      "series": "vikings-2026-s1",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "Found in PR #558. I10 P08 p3 (Bjorn's rejection missing), P15 p4, P19 p3; actions one panel off in I10 P12, I11 P06, P19; I11 P09 book closed then open (staged as reopened)."
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher confirms whether lines were dropped; WR restores or adjusts actions"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-04T21:26:26Z",
+      "updatedAt": "2026-12-04T21:26:26Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-04T21:26:26Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0093",
+      "title": "Shattering I5–I6: confirm Lochran staging; continuity and cast slips",
+      "role": "wr",
+      "series": "shattering",
+      "priority": "P3",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "PR #552. I6 P9–P10: Lochran on the call from a shuttle in P9, steps off in person in P10 — confirm. I5 P22 continuityFrom P21 but cuts to Orban; P23 continuityFrom P22 but is an Outer Ring montage. I5 P22 lists Ruben and Iskara who don't appear."
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher confirms P9–P10; WR fixes continuityFrom and cast lists"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-04T21:26:26Z",
+      "updatedAt": "2026-12-04T21:26:26Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-04T21:26:26Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0094",
+      "title": "Rex Fleet I10–I11 art calls: I11 cover duplicate hull vs P12; invented end-matter scenes",
+      "role": "publisher",
+      "series": "rex-fleet",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "human",
+        "context": "PR #555. RF_I11_COVER asks for an opaque, physically lit duplicate hull; I11 P12 says echoes are instrument returns, not solid duplicates. I10/I11 end-matter images are new scenes written by the art pass (Tess at the empty Scythe berth; Skiff Four pilot at an Auric berth)."
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher keeps or changes the cover idea and approves or replaces the end-matter scenes"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-04T21:26:41Z",
+      "updatedAt": "2026-12-04T21:26:41Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-04T21:26:41Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0095",
+      "title": "Vikings I12: panel actions describe lines the dialogue doesn't have",
+      "role": "wr",
+      "series": "vikings-2026-s1",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "PR #561. P08 p1, p4; P10 p3; P12 p1, p6 (answer to 'Would you miss New York?' missing); P14 p3; P20 p5 (action 'No.' vs line 'Not for me.'); P25 p5 ('Good'). Also P03 p3 Carrie speaks P02's caption; P03 p4–5 'chooses not to' speak yet speaks."
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher confirms dropped lines; WR restores or adjusts actions"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-04T21:39:50Z",
+      "updatedAt": "2026-12-04T21:39:50Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-04T21:39:50Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0096",
+      "title": "Stardust E10: panel actions name a different speaker than the dialogue",
+      "role": "wr",
+      "series": "stardust-station",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "PR #563. P01 p2, P03 p4, P04 p4, P06 p3–4, P07 p3, P09 p2–5 (Kreeb/Glorp swapped), P10 p4–5, P11 p2–6 (one step ahead), P13 p3, P15 p3, p5, P18 p2, p4."
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher rules; WR aligns action or dialogue"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-04T21:39:50Z",
+      "updatedAt": "2026-12-04T21:39:50Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-04T21:39:50Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0097",
+      "title": "Echoes E08: panel text and dialogue list disagree",
+      "role": "wr",
+      "series": "echoes-forgotten-war-s1",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "PR #566. S01, S02, S03 (Kyn lines in no panel), S05, S06, S07/S08 ('They were stolen from them.'), S08 (no overlap), S09, S11, S13, S17 (Adrian and Rae lines missing)."
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher picks canon per scene; WR aligns the other"
+      ],
+      "approvalBoundary": "Do not rewrite publisher-authored lines",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-04T21:39:50Z",
+      "updatedAt": "2026-12-04T21:39:50Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-04T21:39:50Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0098",
+      "title": "Finale art calls: invented details and canon lines (RF I12, Sunforge I10–I12, LT C07)",
+      "role": "publisher",
+      "series": null,
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "human",
+        "context": "RF I12 (#562): Skiff Four flying with a mismatched jet and radiator half-patched (P21), Scythe named as escort (P13), small props. Sunforge (#564): characters.json still calls the Sand Rider 'almost spectral' and it prints in I12 P22's cast block; invented props listed in the PR report (Tova's yoke, Brandon's awl, the blue cup returning). LT C07 P02 says Chris secures his recorder but P02 p3 and P06 say he has none (staged as zipped away)."
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher approves or strikes the details; CAN updates the Sand Rider entry if wanted; WR settles C07 P02"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-04T21:39:50Z",
+      "updatedAt": "2026-12-04T21:39:50Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-04T21:39:50Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0099",
+      "title": "QA Vikings I4 (27 approved pages, stored 2026-12-06)",
+      "role": "qa",
+      "series": "vikings-2026",
+      "priority": "P1",
+      "status": "review",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Reader test, continuity, lettering and recipe-fidelity notes per page; regenerate list if any"
+      ],
+      "approvalBoundary": "Read-only; no edits to approved bytes",
+      "dependsOn": [],
+      "evidence": [
+        "operations/qa/2026-12-06-new-approvals.md: 4 lettering fixes, Bjorn costume decision, no regeneration on story grounds"
+      ],
+      "createdAt": "2026-12-06T14:54:49Z",
+      "updatedAt": "2026-12-06T15:03:15Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-06T14:54:49Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-06T14:54:55Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "QA worker started 2026-12-06"
+        },
+        {
+          "at": "2026-12-06T15:03:15Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Submitted for review"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0100",
+      "title": "QA Rex Fleet I4 (36 approved units, stored 2026-12-06)",
+      "role": "qa",
+      "series": "rex-fleet",
+      "priority": "P1",
+      "status": "review",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Reader test, continuity, lettering and recipe-fidelity notes per page; regenerate list if any"
+      ],
+      "approvalBoundary": "Read-only; no edits to approved bytes",
+      "dependsOn": [],
+      "evidence": [
+        "operations/qa/2026-12-06-new-approvals.md: P01, P04–P09 old script; 6 identity/faction regenerations; P18 tail"
+      ],
+      "createdAt": "2026-12-06T14:54:49Z",
+      "updatedAt": "2026-12-06T15:03:15Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-06T14:54:49Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-06T14:54:55Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "QA worker started 2026-12-06"
+        },
+        {
+          "at": "2026-12-06T15:03:15Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Submitted for review"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0101",
+      "title": "QA Forces of Darkness V02 S12–S25 (stored 2026-12-06; S11 still missing)",
+      "role": "qa",
+      "series": "forces-of-darkness-llc",
+      "priority": "P2",
+      "status": "review",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Joke timing, lettering and recipe-fidelity notes per strip"
+      ],
+      "approvalBoundary": "Read-only",
+      "dependsOn": [],
+      "evidence": [
+        "operations/qa/2026-12-06-new-approvals.md: S15 lettering; S12 red cross decision; no regeneration"
+      ],
+      "createdAt": "2026-12-06T14:54:49Z",
+      "updatedAt": "2026-12-06T15:03:15Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-06T14:54:49Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-06T14:54:55Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "QA worker started 2026-12-06"
+        },
+        {
+          "at": "2026-12-06T15:03:15Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Submitted for review"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0102",
+      "title": "QA Stardust Station I2 approved units so far (P21, P22, teaser still missing)",
+      "role": "qa",
+      "series": "stardust-station",
+      "priority": "P2",
+      "status": "review",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Reader test, continuity, lettering and recipe-fidelity notes per page"
+      ],
+      "approvalBoundary": "Read-only",
+      "dependsOn": [],
+      "evidence": [
+        "operations/qa/2026-12-06-new-approvals.md: 5 lettering fixes; P05, P16, P06–P07 regeneration calls"
+      ],
+      "createdAt": "2026-12-06T14:54:49Z",
+      "updatedAt": "2026-12-06T15:03:15Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-06T14:54:49Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-06T14:54:55Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "QA worker started 2026-12-06"
+        },
+        {
+          "at": "2026-12-06T15:03:15Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Submitted for review"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0103",
+      "title": "QA 2026-12-06 decisions: Bjorn's I4 look, RF I4 old-script pages, SDS I2 regenerations, FoD S12 red cross",
+      "role": "publisher",
+      "series": null,
+      "priority": "P1",
+      "status": "in_progress",
+      "executor": {
+        "platform": "human",
+        "context": "operations/qa/2026-12-06-new-approvals.md. (1) Vikings I4 P01–P09 medallion vs P10+ cloak and brooch: which is canon? (2) Rex Fleet I4 P01, P04–P09 lettered with the pre-punch-up script: re-letter to the recipe, or write the drawn lines back? (3) Stardust I2 P05 panel order, P16 panel 4 touch, P06–P07 microwave: regenerate or accept? (4) FoD V02 S12 red cross on crates: keep or remove?"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher answers each; COS turns them into image-system or WR work"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-06T15:03:15Z",
+      "updatedAt": "2026-12-06T19:23:21Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-06T15:03:15Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-06T19:23:21Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "(1) answered: medallion for I4; fur is a shoulder mantle. In #580, and the I4 full-regeneration package has been sent. (2)-(4) still open."
+        }
+      ]
+    },
+    {
+      "id": "OPS-0104",
+      "title": "Fix list from QA 2026-12-06 (lettering and regenerations)",
+      "role": "prod",
+      "series": null,
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "image-system",
+        "context": "Lettering: VIK I4 P04, P10, P13, P24; RF I4 P18; FoD V02 S15; SDS I2 P02, P04, P09, P16, P19. Regenerate (identity/faction): RF I4 P11, P13, P15, P26, P30, P31 (one consistent look for the Tal Corvus mother, no Verge patch, matching P01–P03). Pending publisher decisions: VIK I4 P01–P09, RF I4 P01/P04–P09, SDS I2 P05/P16/P06–P07, FoD S12."
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Each fix approved and stored; QA notes cleared"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-06T15:03:15Z",
+      "updatedAt": "2026-12-06T15:03:15Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-06T15:03:15Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0105",
+      "title": "Vikings I4 style drift: regenerate after the house-style lock (#577)?",
+      "role": "publisher",
+      "series": "vikings-2026",
+      "priority": "P1",
+      "status": "done",
+      "executor": {
+        "platform": "human",
+        "context": "New IMG generator produced I4 in HDR/photographic rendering with cream italic balloons and a tan masthead; Issue 1 is painted, white upright balloons, off-white masthead. #577 spells the Issue 1 style into every Vikings prompt."
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher merges #577 and decides: regenerate all of I4, only the cover and balloon-heavy pages, or keep I4 as stored."
+      ],
+      "approvalBoundary": "Approved I4 images stay locked until the publisher chooses.",
+      "dependsOn": [],
+      "evidence": [
+        "Publisher merged #577 and chose a full I4 regeneration; package IMG-Vikings-2026__vikings-2026-s1-e04__2026-12-06 (27 units) sent."
+      ],
+      "createdAt": "2026-12-06T17:23:48Z",
+      "updatedAt": "2026-12-06T19:10:16Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-06T17:23:48Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-06T19:10:16Z",
+          "by": "publisher",
+          "status": "done",
+          "note": "Verified complete"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0106",
+      "title": "QA 2026-12-07 decisions: Echoes I1 Rae shaved side, S18 sigil; Low Tide C01 P01 gate, P04 tails, stale P02/P03",
+      "role": "publisher",
+      "series": "echoes-forgotten-war",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "human",
+        "context": "operations/qa/2026-12-07-echoes-i01-low-tide-c01.md. (1) Echoes: lock Rae's shaved side (about 8 pages to fix) or accept? (2) Echoes S18 + EDITOR_CLOSE: accept the sigil drawing or regenerate with the S03 curve-and-joint geometry? (3) Low Tide P01: regenerate so the gate visibly holds back the sea? (4) Low Tide P04: make Booth?/Ten. tailless? (5) Low Tide stored P02/P03 are old-pagination pages: retire them and generate current P02, P03, P05, P06?"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher answers each; COS turns them into image-system work."
+      ],
+      "approvalBoundary": "Approved images stay locked until the publisher chooses.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-07T03:19:35Z",
+      "updatedAt": "2026-12-07T03:19:35Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-07T03:19:35Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0107",
+      "title": "Echoes I1 S12: point Vark's panel 4 balloon tail at Vark",
+      "role": "img",
+      "series": "echoes-forgotten-war",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "operations/qa/2026-12-07-echoes-i01-low-tide-c01.md"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "S12 regenerated or re-lettered with the tail on Vark; wording unchanged."
+      ],
+      "approvalBoundary": "Lettering fix only.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-07T03:19:35Z",
+      "updatedAt": "2026-12-07T03:19:35Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-07T03:19:35Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0108",
+      "title": "Low Tide: regenerate covers with the LOW TIDE masthead and the definitive cast",
+      "role": "img",
+      "series": "low-tide",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "Series renamed from Low Tide Signal (#583, Visions #169). The approved LT_C01_COVER and both website cover images (sites/visions/public/images/covers/low-tide-issue-01*.png) still show LOW TIDE SIGNAL and the old cast. Use the four cast sheets in production/references/low-tide/keeper/character/ and the Issue 1 trade-dress rule."
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "New C01 cover approved by the publisher and stored; website cover images replaced."
+      ],
+      "approvalBoundary": "Image work only; publisher approves the art.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-07T03:48:44Z",
+      "updatedAt": "2026-12-07T03:48:44Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-07T03:48:44Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0109",
+      "title": "Marketing: approve the charter and answer the posting questions",
+      "role": "publisher",
+      "series": null,
+      "priority": "P2",
+      "status": "in_progress",
+      "executor": {
+        "platform": "human",
+        "context": "operations/marketing/charter.md (questions at the end) and calendar-2026-12.md. (1) Approve the charter? (2) Which Buffer channels besides Instagram and TikTok; any off limits? (3) Pad unaltered art onto a plain canvas for 4:5 and 9:16, and in what color? (4) Daily strip: panel carousel, full strip padded, or both? (5) Weekly approval batch or post by post? (6) Posting time (Eastern), and when does the strip go live? (7) Can the Low Tide coming-soon cover be used, and from when? (8) May captions quote site taglines exactly? (9) Fixed hashtag set or none? (10) Draft replies to comments and DMs for approval, or leave replies to you? (11) Site analytics available for the weekly review? (12) Draft release-day posts ahead for finished but unreleased issues? Also: connect the Buffer connector on claude.ai."
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher answers; COS updates the charter and queues approved posts in Buffer."
+      ],
+      "approvalBoundary": "Nothing is posted without the publisher's explicit approval.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-07T04:04:36Z",
+      "updatedAt": "2026-12-07T04:27:01Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-07T04:04:36Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-07T04:10:58Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Publisher 2026-12-07: promotional posts for issues; carousel slideshows of panels (pages cut into panels). Panel-cut prototype works on released pages (gutter detection, 4:5 slides). Open: wide-panel handling and the other questions."
+        },
+        {
+          "at": "2026-12-07T04:12:48Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Publisher 2026-12-07: wide panels as recommended: whole when unlettered, split left/right between balloons when lettered. Recorded in charter section 4a."
+        },
+        {
+          "at": "2026-12-07T04:27:01Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Publisher 2026-12-07: TikTok only (no Instagram yet); 8 pm Eastern. Three cover promos saved as Buffer drafts (Rex Fleet 12-12, Vikings 12-16, Azure Reach 12-19). Daily FoD release now drafts that evening's TikTok carousel. Open: approval cadence, captions/taglines, hashtags, which domain to name in captions."
+        }
+      ]
+    },
+    {
+      "id": "OPS-0110",
+      "title": "Visions: reconcile reader URL formats in routes.js and routes.ts",
+      "role": "web",
+      "series": null,
+      "priority": "P3",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "src/utils/routes.js builds /read/<slug>/<n>; routes.ts builds /read/<slug>/page/NNN. Marketing links use the .js form; confirm which the live site serves and remove the other."
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "One reader URL format, verified on the live site; marketing links match."
+      ],
+      "approvalBoundary": "Website code; publisher merges.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-07T04:04:36Z",
+      "updatedAt": "2026-12-07T04:04:36Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-07T04:04:36Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
         }
       ]
     }

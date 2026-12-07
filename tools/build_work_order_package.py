@@ -183,7 +183,13 @@ def main():
             else:  # no approved page yet: a Keeper sheet that lists the character still fixes the look
                 char_refs[h] = keeper_for.get(h)
         name = f"units/{order.index(unit) + 1:03d}__{unit}.txt"
-        panel_nums = [int(m) for m in re.findall(r"^Panel (\d+):", u.get("text") or "", re.M)]
+        text = u.get("text") or ""
+        # Count panels from the panel plan as well as the dialogue: silent panels have no dialogue label.
+        panel_nums = [int(m) for m in re.findall(r"^Panel (\d+)\b", text, re.M)]
+        plan_block = re.search(r"^\[PANEL PLAN\]\n(.*?)(?=^\[|\Z)", text, re.M | re.S)
+        # A full-page splash numbers its notes, not its panels: count it from the dialogue labels only.
+        if plan_block and not re.search(r"full-page|splash", plan_block.group(1), re.I):
+            panel_nums += [int(m) for m in re.findall(r"^(\d+)\.\s", plan_block.group(1), re.M)]
         canon = {h: keeper_for[h] for h in u.get("characters", []) if h in keeper_for and char_refs.get(h) != keeper_for[h]}
         plan.append({"sequence": pos, "canonReferences": canon, "readingOrder": order.index(unit) + 1, "unit": unit, "recipe": name,
                      "recipeError": u.get("error"), "panels": max(panel_nums) if panel_nums else None, "previousApproved": prev, "previousApprovedUnit": prev_unit,

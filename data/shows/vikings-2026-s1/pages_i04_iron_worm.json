@@ -27,6 +27,51 @@
       "The composition should visually oppose Issue 3's final clear sky: yesterday Gunnar recovered direction by looking up; today the city asks him to go down.",
       "Do not show the train, platform, later transfer, annex, or return trip."
     ],
+    "pageLayout": {
+      "composition": "open",
+      "primaryPanel": 1,
+      "visualPriority": "Open sky above, a stairwell dropping into fluorescent darkness below: the city asks Gunnar to go down.",
+      "readingFlow": "One full-bleed image read top to bottom from sky to street to stair; entries 2-4 are staging and restriction notes for that same image, not extra panels.",
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Single borderless full-page image: open sky and familiar street in the upper portion, the stairwell cutting sharply down into fluorescent dark below."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "micro",
+          "placement": "No separate frame: staging inside panel 1. Carrie already on the top steps; Bjorn and Gunnar stopped at the top edge with commuters streaming past."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "micro",
+          "placement": "No separate frame: the vertical sky-to-stair split of panel 1 is what carries this note."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "micro",
+          "placement": "No separate frame: restriction on panel 1's content; the stair ends in fluorescent dark with no train or platform visible."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "open sky at the top of the page",
+          "purpose": "the opening captions"
+        },
+        {
+          "where": "darkening stairwell at the bottom",
+          "purpose": "the final caption, Welcome to THE IRON WORM"
+        }
+      ],
+      "lettering": {
+        "strategy": "Keep every existing line on its exact scripted panel; the captions step down the page from sky to stair in scripted order."
+      }
+    },
     "dialogueInline": [
       {
         "fid": "VIK_S1E04_P02_L01",
@@ -102,12 +147,60 @@
       }
     ],
     "panelPlan": [
-      "Wide: Breakfast in 5B. Astrid and the Kin remain in the apartment while Carrie stands near the door with coffee in one hand and a neat DTI folder under the other arm; she looks prepared for an easy errand.",
-      "Medium: Carrie shows Bjorn and Gunnar the single paper that needs to be carried to another DTI office; neither reads it. Gunnar asks how far; Carrie tells them the trip requires the underground train.",
-      "Medium: as Bjorn prepares to leave, he takes the brass key from its fixed place, looks back at Astrid and places it in her palm.",
-      "Wide: Carrie, Bjorn and Gunnar step into the hall. Astrid closes the door from inside.",
-      "Insert from the hallway: the lock turns behind them while Carrie finishes the last of her coffee."
+      "Wide, eye level from the window wall: breakfast in 5B on a cool, clear morning, flat window daylight with the bare ceiling bulb still on. The room is cramped but newly ordered: bedding rolled against the wall, bread and a jar on the folding table, boots lined up by the door. Astrid and the Kin remain in the apartment at the table while Carrie stands near the door in her navy DTI jacket, coffee in one hand and a neat DTI folder squared under the other arm, weight on one hip; she looks prepared for an easy errand.",
+      "Medium over Carrie's shoulder: Carrie shows Bjorn and Gunnar the single paper that needs to be carried to another DTI office; the two men lean in and regard it the way men regard a map in a script they do not know. Neither reads it. Gunnar asks how far, his eyes going to the window and the sky; Carrie tells them the trip requires the underground train. Window daylight on the men's faces.",
+      "Medium close, slightly low from table height: as Bjorn prepares to leave, he takes the brass key from its fixed place on the wooden hook rack by the door, looks back at Astrid and places it in her palm, folding her fingers over it with his thumb. Astrid holds his eye, steady, the faintest dry lift at one corner of her mouth. Window light catches the brass: the brightest warm point on the page.",
+      "Wide from inside the room looking out through the open door: Carrie, Bjorn and Gunnar step into the narrow fifth-floor hall under its practical ceiling light. Astrid closes the door from inside, one hand on its edge, the key still closed in her other fist; Gunnar glances back past her at the window.",
+      "Insert from the hallway, tight on the door: the lock turns behind them, the bolt sliding home; at the frame's edge Carrie tips her head back and finishes the last of her coffee."
     ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "primaryPanel": 3,
+      "visualPriority": "Bjorn putting the brass key into Astrid's palm: the household stays anchored while he goes.",
+      "readingFlow": "A wide breakfast tier on top; a broad dialogue panel and a tall key panel side by side in the middle; a hallway panel at the bottom with the lock-turn inset in its corner.",
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top tier, full width: breakfast in 5B, Astrid and the Kin at the table, Carrie by the door with coffee and folder."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Middle tier left, about three-fifths wide: Carrie showing the paper to Bjorn and Gunnar, with plenty of headroom for the six-line exchange."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Middle tier right, tall upright frame reaching into the bottom tier: Bjorn placing the brass key in Astrid's palm, their eyes meeting; the key is the brightest point on the page."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom tier, left of panel 3's lower edge: Carrie, Bjorn and Gunnar stepping into the hall while Astrid closes the door."
+        },
+        {
+          "panel": 5,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Small inset over panel 4's lower corner: the lock turning, Carrie's coffee cup tipping back.",
+          "insetOf": 4
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "wall and ceiling above the three in panel 2",
+          "purpose": "the six panel 2 balloons in a clean zigzag"
+        }
+      ],
+      "lettering": {
+        "strategy": "Keep every existing line on its exact scripted panel; panel 3's three lines sit above the hands, never over the key."
+      }
+    },
     "dialogueInline": [
       {
         "fid": "VIK_S1E04_P03_L01",
@@ -199,12 +292,59 @@
       }
     ],
     "panelPlan": [
-      "Wide: Carrie starts down the station stairs without ceremony while Bjorn and Gunnar stop at the top.",
-      "Medium: Gunnar looks from the open sky behind him to the fluorescent stairwell below.",
-      "Wide: ordinary commuters pass around them and descend without hesitation. Carrie is already several steps down, coffee and folder in hand, waiting only long enough to confirm they are following.",
-      "Two-shot: Bjorn looks down the stairwell, then at Gunnar.",
-      "Wide: the two men finally follow Carrie underground."
+      "Wide, eye level on the sidewalk in clear morning sun: Carrie starts down the station stairs without ceremony, coffee and folder in hand, never breaking stride, while Bjorn and Gunnar stop at the top by the entrance railing. Commuters part around the two big men in fur cloaks without looking up; brick, blue sky, a delivery bike chained to a signpost.",
+      "Medium, low angle from three steps down: Gunnar looks from the open sky behind him to the fluorescent stairwell below. The top of the frame is bright cool sky with sun in his hair; from below, green-white tile light climbs his beard. Jaw set, one hand clamped on the rail: the stubborn dignity of a navigator asked to put away his instrument.",
+      "Wide, high angle down the stair: ordinary commuters pass around them and descend without hesitation: a nurse in scrubs, a kid with a skateboard, a man reading his phone. Carrie is already several steps down, coffee and folder in hand, turned back with one eyebrow up, waiting only long enough to confirm they are following.",
+      "Two-shot at the stair rail, eye level: Bjorn looks down the stairwell, then at Gunnar. The two men stand shoulder to shoulder in their cloaks sharing the misgiving like old comrades at a bad river crossing, daylight behind them, fluorescent glow below.",
+      "Wide, from the bottom of the stair looking up: the two men finally follow Carrie underground, the top edge of the frame cutting off the last strip of sky. The darkest panel on the page, lit green-white by ceiling tubes; Gunnar's head is turned back over his shoulder one last time."
     ],
+    "pageLayout": {
+      "composition": "freeform",
+      "primaryPanel": 2,
+      "visualPriority": "Gunnar caught between open sky and the fluorescent stairwell: the decision to give up the sky.",
+      "readingFlow": "Panels step down the page like stairs, top-left to bottom-right; each step is darker and more enclosed, ending underground.",
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top step, upper-left: street level in daylight, Carrie already starting down, Bjorn and Gunnar stopped at the top."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Tall upright panel spanning the left side below panel 1: open sky at the top of the frame, Gunnar in the middle, the fluorescent stairwell dropping away at the bottom."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Second step, right of panel 2 and lower: commuters flowing past and down, Carrie several steps below looking back."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Third step, lower again: Bjorn/Gunnar two-shot at the stair rail, Bjorn looking down."
+        },
+        {
+          "panel": 5,
+          "role": "quiet",
+          "scale": "medium",
+          "placement": "Bottom step, the darkest panel, along the lower edge: the two men going under, the top of the frame cutting off the sky."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "sky at the top of panel 2",
+          "purpose": "Gunnar's three lines, so the words hang in the air he is losing"
+        }
+      ],
+      "lettering": {
+        "strategy": "Keep every existing line on its exact scripted panel; balloons follow the descent and never sit in the dark of panel 5."
+      }
+    },
     "dialogueInline": [
       {
         "fid": "VIK_S1E04_P04_L01",
@@ -272,12 +412,53 @@
       }
     ],
     "panelPlan": [
-      "Medium: Carrie taps a small transit card on the reader; the gate releases and she goes through.",
-      "Medium: Gunnar holds his card against the wrong part of the reader. Nothing happens. Carrie points once to the correct spot without stopping to explain the mechanism.",
-      "Close: Gunnar watches one commuter tap the correct spot without slowing.",
-      "Medium: Gunnar copies the physical action and the gate opens.",
-      "Wide: Bjorn follows after watching once; all three are through."
+      "Medium, fixed side angle at the fare gates under flat green-white fluorescent light, scuffed steel and smeared tile behind: Carrie taps a small transit card on the reader without looking; the gate releases and she goes through, folder under her arm.",
+      "Medium, same fixed angle: Gunnar holds his card flat against the wrong part of the reader with total concentration, as if pressing a seal into wax. Nothing happens. On the far side, Carrie points once to the correct spot without stopping to explain the mechanism.",
+      "Close, same angle: one commuter taps the correct spot without slowing; Gunnar, in the foreground, watches the hand the way he watched the stars, eyes narrowed, filing it away.",
+      "Medium, same angle: Gunnar copies the physical action exactly, down to the commuter's flick of the wrist, and the gate opens; a small private satisfaction crosses his face.",
+      "Wide, eye level from the platform side: Bjorn follows after watching once, passing through with ceremonial dignity, cloak gathered in one hand. All three are through into a long tiled station, columns marching back into the dark, the yellow platform-edge strip the one bright accent; Carrie is already walking."
     ],
+    "pageLayout": {
+      "composition": "grid",
+      "primaryPanel": 5,
+      "visualPriority": "The fare gate as a repeated physical rhythm (tap, fail, watch, copy) that releases into all three through.",
+      "readingFlow": "Four equal frames in a two-by-two grid like a row of turnstile bays, read left to right and top to bottom, then one wide panel across the bottom. The equal grid is deliberate: the page is a repeated mechanical action.",
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Grid top-left: Carrie taps her card and passes; the gate and reader framed identically from one fixed angle."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Grid top-right, same angle: Gunnar's card held to the wrong spot, Carrie's single pointing finger."
+        },
+        {
+          "panel": 3,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Grid bottom-left, same angle: a commuter's tap, which Gunnar watches."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Grid bottom-right, same angle: Gunnar copying the motion, the gate arm swinging open."
+        },
+        {
+          "panel": 5,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Full-width bottom tier: all three past the gates into the wide station, Bjorn last through."
+        }
+      ],
+      "lettering": {
+        "strategy": "Keep every existing line on its exact scripted panel; keep balloons in the upper corners of each grid frame, clear of the reader and hands."
+      }
+    },
     "dialogueInline": [
       {
         "fid": "VIK_S1E04_P05_L01",
@@ -327,12 +508,59 @@
       }
     ],
     "panelPlan": [
-      "Wide: headlight glare appears in the tunnel before the train itself. Wind pushes along the platform; Carrie automatically tucks the DTI folder tight against her body.",
-      "Large panel: the train roars into the station, metal, sparks, brake noise and reflected fluorescent light filling the space.",
-      "Medium: Bjorn sets his stance instinctively. Gunnar tracks the doors and wheels with intense attention. Carrie finishes the last of her coffee.",
-      "Medium: as the train stops, Bjorn looks along the length of it for the person visibly directing the operation; all he sees are doors opening and commuters moving.",
-      "Three-shot: Carrie bins or crushes the empty coffee cup and steps through the doors, turning back once to make sure the two men follow."
+      "Wide, low along the platform looking into the tunnel mouth: headlight glare appears in the tunnel before the train itself, a growing white star in the black. Wind pushes along the platform, lifting Gunnar's hair and the hem of Bjorn's cloak; Carrie automatically tucks the DTI folder tight against her body.",
+      "Large, low tilted angle from near track level: the train roars into the station, scratched silver steel, sparks at the wheels, brake noise drawn as motion, reflected fluorescent light streaking along its flanks; metal, sparks and light filling the space. The three are small figures at the platform edge.",
+      "Medium, eye level: Bjorn sets his stance instinctively, feet wide, one hand drifting to where a weapon would hang. Gunnar tracks the doors and wheels with intense attention, head turning with them. Beside them Carrie finishes the last of her coffee, unbothered.",
+      "Medium along the stopped train: as it stops, Bjorn leans out and looks along the length of it for the person visibly directing the operation; all he sees are doors opening and commuters moving in and out. The cab at the far end is only a dark window.",
+      "Three-shot at the open doors, the car's cold white interior light spilling onto the platform: Carrie crushes the empty coffee cup and drops it in a bin in one motion, steps through the doors and turns back once to make sure the two men follow. Bjorn and Gunnar stand at the platform edge framed by the doorway like a threshold they are deciding to cross."
     ],
+    "pageLayout": {
+      "composition": "freeform",
+      "primaryPanel": 2,
+      "visualPriority": "The train exploding into the station on a steep diagonal: metal, sparks and light.",
+      "readingFlow": "A shallow tunnel panel at the top; then the train panel cuts down across the page on a diagonal from the upper-left tunnel mouth to the lower right; the reaction panels sit in the wedges beside it; one panel across the bottom closes.",
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top, shallow and wide: deep tunnel perspective, headlight glare growing, wind pushing along the platform, Carrie tucking the folder."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "A diagonal band filling most of the page center: the train roaring in at a slant, sparks and reflected fluorescent light, its frame edges tilted with the motion."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Triangular wedge below the diagonal at the left: Bjorn setting his stance, Gunnar's eyes on the wheels, Carrie finishing her coffee."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Wedge below the diagonal at the right: Bjorn looking down the length of the stopped train for a commander, room for four balloons."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom tier, level again: Carrie through the doors, turning back for the men."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "tunnel dark above the headlight in panel 1",
+          "purpose": "no lettering; let the light build"
+        }
+      ],
+      "lettering": {
+        "strategy": "Keep every existing line on its exact scripted panel; no balloons cross the diagonal train band."
+      }
+    },
     "dialogueInline": [
       {
         "fid": "VIK_S1E04_P06_L01",
@@ -406,13 +634,66 @@
       }
     ],
     "panelPlan": [
-      "Wide: the doors close with the three inside a crowded car. Carrie wedges the folder safely between herself and the wall without losing track of either man.",
-      "Medium: the train accelerates into darkness. Gunnar looks through the window and gets only tunnel wall and reflected passengers.",
-      "Close: Gunnar braces through a curve, trying to feel direction through motion.",
-      "Medium: Bjorn watches riders make room at the doors, trade pole space and reposition for exits without anyone visibly directing them.",
-      "Medium: Bjorn asks an ordinary commuter who is responsible for where people stand; Carrie listens while shifting the folder to her other arm.",
-      "Wide: the car settles into its ordinary rhythm. Gunnar remains physically disoriented; Bjorn watches the crowd solve itself; Carrie has already begun looking like the only person in the group doing two jobs at once."
+      "Wide, deep perspective down the crowded car from one end: the doors close with the three inside, rows of seats, poles and ceiling ad frames receding under flat white-green light. Carrie wedges the folder safely between herself and the wall without losing track of either man, her eyes flicking between them. Bjorn and Gunnar tower over a crowd that does not look up.",
+      "Medium, narrow, through the window: the train accelerates into darkness. Gunnar looks through the glass and gets only black tunnel wall and reflected passengers, his own painted eyes staring back at him over the reflected crowd.",
+      "Close, slightly tilted with the curve: Gunnar braces on a pole through the curve, feet planted, eyes half-closed, trying to feel direction through motion like a man reading a swell. Carrie stands unbraced beside him, balanced by habit.",
+      "Medium over Bjorn's shoulder: Bjorn watches riders make room at the doors, trade pole space and reposition for exits without anyone visibly directing them: a woman angling a stroller, a man lifting his bag onto his lap.",
+      "Medium, eye level: Bjorn bends to ask an ordinary commuter, a middle-aged man in a work jacket, who is responsible for where people stand; the commuter answers without taking out his earbud. Carrie listens while shifting the folder to her other arm, lips pressed against a smile.",
+      "Wide shallow strip, side-on through the length of the car: the car settles into its ordinary rhythm. Gunnar remains physically disoriented, gripping the pole too hard; Bjorn watches the crowd solve itself, arms folded; Carrie, between them with phone in one hand and folder in the other, already looks like the only person in the group doing two jobs at once."
     ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "primaryPanel": 1,
+      "visualPriority": "The long car interior: three strangers to the system sealed inside a crowd that organizes itself.",
+      "readingFlow": "A wide establishing tier shows the full length of the car; two rows of smaller beats below; a slim wide strip at the bottom returns to the whole car.",
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Top tier, full width and deep: long perspective down the crowded car, doors closing, Carrie wedging the folder against the wall."
+        },
+        {
+          "panel": 2,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Second tier left, narrow upright: the dark window showing only tunnel wall and Gunnar's reflection."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Second tier right, wider: Gunnar braced on a pole through the curve, room for four balloons."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Third tier left: riders trading pole space and making room at the doors, seen past Bjorn's shoulder."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Third tier right, wider: Bjorn asking an ordinary commuter, Carrie listening while shifting the folder."
+        },
+        {
+          "panel": 6,
+          "role": "quiet",
+          "scale": "medium",
+          "placement": "Bottom strip, full width and shallow: the car settled into its rhythm; Gunnar, Bjorn and Carrie each in their own state."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "ceiling ads and grab-bars above figures in panels 3 and 5",
+          "purpose": "the two talk-heavy exchanges"
+        }
+      ],
+      "lettering": {
+        "strategy": "Keep every existing line on its exact scripted panel; panels 1, 2 and 6 stay wordless."
+      }
+    },
     "dialogueInline": [
       {
         "fid": "VIK_S1E04_P07_L01",
@@ -492,12 +773,59 @@
       }
     ],
     "panelPlan": [
-      "Medium: Gunnar watches station lights flick past in the tunnel.",
-      "Close: he looks upward as if the ceiling itself is an offense.",
-      "Two-shot Carrie/Gunnar: Carrie can tell him when they will get off, but not how the hidden route relates to the world above.",
-      "Medium: Bjorn watches riders begin gathering near the doors before the stop, apparently from memory rather than instruction.",
-      "Wide: the train continues through darkness; Gunnar gives up reconstructing every turn while Bjorn remains suspicious of a system that depends on everyone already knowing their part."
+      "Medium, narrow upright through the window: Gunnar watches station lights flick past in the tunnel, smeared into horizontal white streaks across the dark glass with his reflection laid over them.",
+      "Close, low angle up past his beard: he looks upward as if the ceiling itself is an offense; fluorescent tubes, ad frames and grab bars crowd the top edge. Hard green-white light flattens his face; brows drawn, nostrils flared, a navigator insulted.",
+      "Two-shot Carrie/Gunnar pressed close by the crowd: Carrie, wedged at his elbow and looking up at him, can tell him when they will get off, but not how the hidden route relates to the world above; she holds up two fingers. Gunnar's frown deepens into honest bafflement.",
+      "Medium past a seated rider's shoulder: Bjorn watches riders begin gathering near the doors before the stop, apparently from memory rather than instruction; his head turns slowly, counting them like warriors forming up without a horn.",
+      "Wide, exterior, side-on: the lit train continues through black tunnel, darkness pressing on the windows. Through the glass, small: Gunnar gives up reconstructing every turn and lets his shoulders drop, while Bjorn remains suspicious of a system that depends on everyone already knowing their part, still watching the crowd."
     ],
+    "pageLayout": {
+      "composition": "vertical",
+      "primaryPanel": 2,
+      "visualPriority": "The ceiling pressing down on Gunnar: no sky, no horizon, nothing to steer by.",
+      "readingFlow": "Three tall upright panels fill the top two-thirds, read left to right; below, a medium dialogue panel and a wide black tunnel panel.",
+      "panels": [
+        {
+          "panel": 1,
+          "role": "detail",
+          "scale": "medium",
+          "placement": "Top-left tall narrow upright: station lights smearing past the window in streaks."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Top-center tall upright, the widest of the three: low angle on Gunnar looking up, the car ceiling and fluorescent tubes crowding the top edge of the frame."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top-right tall upright: Carrie/Gunnar two-shot pressed close by the crowd, room above for the exchange."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom-left: Bjorn watching riders gather at the doors before the stop."
+        },
+        {
+          "panel": 5,
+          "role": "quiet",
+          "scale": "medium",
+          "placement": "Bottom-right, the wider of the two: the lit car moving through black tunnel, darkness pressing on the windows; inside, Gunnar has stopped tracking the turns and Bjorn still watches the crowd with suspicion."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "black tunnel around the train in panel 5",
+          "purpose": "a silent beat; no lettering"
+        }
+      ],
+      "lettering": {
+        "strategy": "Keep every existing line on its exact scripted panel; balloons in panels 2 and 3 hang below the ceiling line, never across Gunnar's upward look."
+      }
+    },
     "dialogueInline": [
       {
         "fid": "VIK_S1E04_P08_L01",
@@ -581,12 +909,60 @@
       }
     ],
     "panelPlan": [
-      "Medium: a busker performs briefly in the car or at the platform edge during a stop.",
-      "Close: Bjorn listens with full seriousness.",
-      "Medium: Carrie puts a dollar into the busker's container.",
-      "Two-shot: Bjorn watches the exchange and contributes a small coin or bill Carrie gives him for that purpose.",
-      "Close: Gunnar listens as the train noise returns."
+      "Medium-wide, eye level: a busker performs briefly in the car by the open doors during a stop, a big-voiced man with a battered acoustic guitar and its open case at his feet. Passengers behind him mostly keep reading; one woman taps her foot. The light seems warmer here than anywhere underground; the music lives in his body, head back, eyes shut.",
+      "Close, slightly low: Bjorn listens with full seriousness, the way he would listen to a skald in a hall: perfectly still, chin lifted, eyes bright.",
+      "Medium: Carrie puts a dollar into the busker's container, the open guitar case, without breaking stride; Bjorn watches the bill drop with keen interest.",
+      "Two-shot: Bjorn watches the exchange and contributes a small bill Carrie gives him for that purpose, laying it in the case with a slight formal bow of the head. The busker nods back, still strumming.",
+      "Close, cold light returning: Gunnar listens as the train noise returns, eyes closed, head tipped toward the fading song while screeching motion lines crowd the frame edges."
     ],
+    "pageLayout": {
+      "composition": "open",
+      "primaryPanel": 1,
+      "visualPriority": "The busker: something legible underground, a performer and an audience.",
+      "readingFlow": "The busker panel opens borderless across the upper half; the listener panels sit framed below and inside it; the last panel's hard border marks the train noise coming back.",
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Borderless upper half of the page: the busker performing in the car or at the platform edge, passengers in the background, the music given silent room."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Small framed inset over panel 1's lower edge: Bjorn listening with complete seriousness.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower-left: Carrie dropping a dollar into the busker's container."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower-center: Bjorn adding the coin or bill Carrie gave him."
+        },
+        {
+          "panel": 5,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Lower-right, heavy border: Gunnar listening as the train noise returns."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "open area around the busker in panel 1",
+          "purpose": "the music, drawn only with the performer's body, no musical notes or captions"
+        }
+      ],
+      "lettering": {
+        "strategy": "Keep every existing line on its exact scripted panel; lower-tier balloons stay inside their frames."
+      }
+    },
     "dialogueInline": [
       {
         "fid": "VIK_S1E04_P09_L01",
@@ -658,12 +1034,59 @@
       }
     ],
     "panelPlan": [
-      "Medium: Carrie's phone rings. She answers with the train moving behind her, pinning the folder under one arm to free a hand.",
-      "Medium: the supervisor tells her the appointment is now at the temporary annex.",
-      "Close: Carrie closes her eyes for one beat, then looks up sharply as the train slows at a station.",
-      "Three-shot: she ends the call, puts the phone away badly rather than neatly, and tells Bjorn and Gunnar they are getting off now.",
-      "Wide: the doors open. Carrie moves quickly; Bjorn follows while looking back down the train as it continues along the route it was already taking."
+      "Medium, narrow upright: Carrie's phone rings. She answers with the dark window and the moving train behind her, pinning the folder under one arm to free a hand, shoulder hunched against the noise.",
+      "Medium, tighter: the supervisor tells her the appointment is now at the temporary annex. Carrie's free hand presses flat to her forehead; phone glow on her cheek under the cold ceiling light.",
+      "Close: Carrie closes her eyes for one beat, the morning's composure visibly draining, then looks up sharply as the train slows at a station; behind her, warm station lights begin sliding past the window in streaks.",
+      "Three-shot, eye level: she ends the call, shoves the phone into her jacket pocket badly rather than neatly, one corner sticking out, and tells Bjorn and Gunnar they are getting off now, already turning for the doors. Gunnar just grips the pole.",
+      "Wide on the platform as the doors open: Carrie moves quickly out, folder clamped to her side; Bjorn follows while looking back over his shoulder down the train as it continues along the route it was already taking, its lit windows sliding into the tunnel."
     ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "primaryPanel": 3,
+      "visualPriority": "Carrie's one-beat eyes-closed reaction as the office moves out from under her.",
+      "readingFlow": "Two narrow phone panels stack down the left; the large eyes-closed close fills the upper right; a three-shot and a wide doors-open panel cross the bottom.",
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper-left narrow upright: Carrie answering the phone, folder pinned under her arm, train moving behind her."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Left, under panel 1: tighter on Carrie listening to the supervisor, room for two balloons."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Upper-right large: close on Carrie, eyes closed for one beat, station lights beginning to slide past the window behind her as the train slows. Silent."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom-left: three-shot, phone shoved away badly, Carrie telling the men they are getting off; room for three balloons."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom-right, wide: doors open, Carrie moving fast, Bjorn looking back down the train as it continues on."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "window area around Carrie in panel 3",
+          "purpose": "the silent beat; no lettering"
+        }
+      ],
+      "lettering": {
+        "strategy": "Keep every existing line on its exact scripted panel; the supervisor's lines in panel 2 are phone balloons with tails to the phone."
+      }
+    },
     "dialogueInline": [
       {
         "fid": "VIK_S1E04_P10_L01",
@@ -741,12 +1164,56 @@
       }
     ],
     "panelPlan": [
-      "Wide: the trio stands at a busy transfer junction with multiple stairs and platforms. Carrie's folder is now tucked under her arm at a slight angle rather than held neatly.",
-      "Medium: Carrie checks her phone, then the station information, then the movement of passengers.",
-      "Medium: she stops a passing commuter rather than pretending certainty.",
-      "Close: the commuter points toward a stair and gives one simple direction.",
-      "Wide: Carrie moves immediately. Bjorn watches the commuter disappear into the crowd before following; Gunnar follows Carrie. She does not stop to explain why asking worked."
+      "Wide, high angle from a mezzanine railing: the trio stands at a busy transfer junction with multiple stairs and platforms crossing at different levels, crowds flowing in every direction like currents at a river mouth; colored line markers and arrows on the tile read as shape and color only, no legible text. The three are small and still at the center. Carrie's folder is now tucked under her arm at a slight angle rather than held neatly.",
+      "Medium: Carrie checks her phone, then the station information overhead, then the movement of passengers: three quick glances, lips moving silently.",
+      "Medium: she stops a passing commuter, a young man with a tote bag, rather than pretending certainty, one hand raised politely.",
+      "Close: the commuter points toward a stair and gives one simple direction without breaking stride, his pointing finger the clearest line in the panel.",
+      "Wide, bottom strip, eye level: Carrie moves immediately and Gunnar follows Carrie close behind. Bjorn watches the commuter disappear into the crowd before following, with the respect of a man who has just met a good guide. She does not stop to explain why asking worked."
     ],
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "primaryPanel": 1,
+      "visualPriority": "The transfer junction as a maze of stairs, levels and crowds that no one commands.",
+      "readingFlow": "The large junction view fills the top of the page; three small insets sit over it in the crowd; a wide strip at the bottom follows Carrie into motion.",
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Top two-thirds: high angle on a busy transfer junction, multiple stairs and platforms crossing at different levels, the trio small at the center, Carrie's folder now at a slant."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Inset over panel 1's upper-left: Carrie checking her phone, then the signage, then the crowd.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Inset over panel 1's right side: Carrie stopping a passing commuter.",
+          "insetOf": 1
+        },
+        {
+          "panel": 4,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Inset over panel 1's lower edge: close on the commuter pointing toward one stair.",
+          "insetOf": 1
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom strip, full width: Carrie moving at once, Gunnar following, Bjorn glancing back as the commuter disappears into the crowd."
+        }
+      ],
+      "lettering": {
+        "strategy": "Keep every existing line on its exact scripted panel; insets sit over crowd areas and never cover the trio in panel 1."
+      }
+    },
     "dialogueInline": [
       {
         "fid": "VIK_S1E04_P11_L01",
@@ -796,12 +1263,59 @@
       }
     ],
     "panelPlan": [
-      "Wide: the trio emerges into daylight among traffic, scaffolding and tall buildings. Carrie visibly relaxes for half a second at open air, then immediately pulls out her phone again.",
-      "Medium: Gunnar looks to the sky and fixes north using the sun and shadows now available.",
-      "Close: Carrie checks the destination while turning slowly at the corner; her hair and jacket are slightly less composed than they were at breakfast.",
-      "Two-shot: Gunnar gives her north; Carrie answers without looking up from the address.",
-      "Wide: they start walking, with Carrie leading."
+      "Tall, low angle from inside the stair mouth looking up: the trio emerges into daylight among traffic, scaffolding and tall buildings, a strip of bright sky at the very top. Carrie visibly relaxes for half a second at open air, shoulders dropping and face tipped to the sun, then immediately pulls out her phone again. Late-morning light warm on brick, cool in the street's shadowed canyon.",
+      "Medium, low angle: Gunnar looks to the sky and fixes north using the sun and shadows now available, one flat hand raised like a sighting board; relief plain on his face.",
+      "Close: Carrie checks the destination while turning slowly at the corner, phone held close; strands have slipped out of her bun and her jacket collar is twisted, her hair and jacket slightly less composed than they were at breakfast.",
+      "Two-shot, eye level: Gunnar gives her north with a pleased point of the arm; Carrie answers without looking up from the address on her screen.",
+      "Wide shallow strip: they start walking up the sidewalk past a scaffolding tunnel and a hardware store, Carrie leading, the two cloaked men behind her like an honor guard nobody requested; New Yorkers step around them without looking."
     ],
+    "pageLayout": {
+      "composition": "vertical",
+      "primaryPanel": 1,
+      "visualPriority": "Back into open daylight: sky and tall buildings return, but the street is unknown.",
+      "readingFlow": "One tall panel on the left runs from the subway stair up to a strip of sky; three beats stack down the right; one wide panel across the bottom starts the walk.",
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Left column, nearly full page height: the trio climbing out among scaffolding and tall buildings, open sky at the top of the frame, Carrie relaxing for half a second."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Right column, top: Gunnar looking up, fixing north by sun and shadow."
+        },
+        {
+          "panel": 3,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Right column, middle: Carrie turning at the corner with her phone, a little less composed."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Right column, bottom: Gunnar/Carrie two-shot, she answers without looking up."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom tier, full width and shallow: the three walking off, Carrie leading."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "sky at the top of panel 1",
+          "purpose": "the reader's breath after three underground pages; no lettering"
+        }
+      ],
+      "lettering": {
+        "strategy": "Keep every existing line on its exact scripted panel; right-column balloons are kept short and stay high in each frame."
+      }
+    },
     "dialogueInline": [
       {
         "fid": "VIK_S1E04_P12_L01",
@@ -867,12 +1381,53 @@
       }
     ],
     "panelPlan": [
-      "Wide: Carrie stops at a street food cart because the reroute has consumed the morning. She is already opening the folder with one hand while ordering with the other.",
-      "Medium: the vendor hands over three simple lunches. Carrie takes hers and immediately steps aside to check the annex address again.",
-      "Medium: Bjorn watches Carrie eat standing up while still working; this is the first time all day he sees the cost of the errand on her rather than in money.",
-      "Medium: Gunnar watches the street while eating, still using people and physical movement rather than signs as his useful information.",
-      "Wide: Carrie finishes first, folds the wrapper into one hand, closes the folder and starts moving again before Bjorn and Gunnar have fully finished."
+      "Wide, eye level at the curb in midday sun: Carrie stops at a steaming street food cart under a striped umbrella because the reroute has consumed the morning. She is already opening the folder with one hand while ordering with the other.",
+      "Medium, narrow: the vendor hands over three simple foil-wrapped lunches. Carrie takes hers and immediately steps aside to check the annex address again, lunch in one hand, phone in the other.",
+      "Medium, large: Bjorn in the near foreground in profile, his lunch held untouched in his big hands; beyond him Carrie eats standing up while still working, the folder balanced on a newspaper box. Bjorn watches her; this is the first time all day he sees the cost of the errand on her rather than in money. His face softens and tightens at once. At the frame's edge the vendor leans out with the onions on his spatula and Gunnar answers him.",
+      "Medium, narrow, silent: Gunnar eats while watching the street, still using people and physical movement rather than signs as his useful information, eyes tracking delivery riders and office workers; a fleck of onion in his beard he has not noticed.",
+      "Wide: Carrie finishes first, folds the wrapper into one hand, closes the folder and starts moving again before Bjorn and Gunnar have fully finished; the two men follow still chewing, lunches in hand."
     ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "primaryPanel": 3,
+      "visualPriority": "Bjorn seeing the errand's cost on Carrie: eating standing up, still working.",
+      "readingFlow": "A wide cart panel across the top; a center row with the dominant Bjorn-watching panel between two small flanking beats; a wide panel at the bottom as Carrie moves on.",
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top tier, full width: street food cart, Carrie ordering with one hand and opening the folder with the other."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Middle row left, narrow: vendor handing over three lunches, Carrie already stepping aside."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Middle row center, largest: Bjorn in the foreground; behind him Carrie eats standing up while checking the address."
+        },
+        {
+          "panel": 4,
+          "role": "quiet",
+          "scale": "small",
+          "placement": "Middle row right, narrow: Gunnar eating and reading the street by its movement. Silent."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom tier, full width: Carrie folding the wrapper, closing the folder and walking off while the men are still eating."
+        }
+      ],
+      "lettering": {
+        "strategy": "Keep every existing line on its exact scripted panel; keep the short lines tight to speakers so panel 3's faces stay clear."
+      }
+    },
     "dialogueInline": [
       {
         "fid": "VIK_S1E04_P13_L01",
@@ -944,12 +1499,54 @@
       }
     ],
     "panelPlan": [
-      "Wide: Carrie stops at the correct street number, but the obvious public door is locked or inactive while temporary paper notices crowd the glass.",
-      "Medium: she studies the posted notices. For the first time all day she simply stands still for a beat, visibly tired of being redirected.",
-      "Medium: Bjorn watches a delivery worker disappear around the side of the building.",
-      "Close: Gunnar notices an employee with coffee use the same side entrance without hesitation.",
-      "Three-shot: Gunnar points to the people rather than the signs. Carrie looks once, accepts it immediately, and starts around the side without further investigation."
+      "Wide, eye level from across the street: a plain mid-block municipal building. Carrie stops at the correct street number, but the obvious public glass door is locked or inactive while temporary paper notices, taped and overlapping with curling corners, crowd the glass. A narrow side alley shows at the frame's edge.",
+      "Medium, tall: she studies the posted notices. For the first time all day she simply stands still for a beat, folder hanging at her side, visibly tired of being redirected. Bjorn stands behind her, reading her more than the door.",
+      "Medium: Bjorn's eyeline leads to a delivery worker with a hand truck who disappears around the side of the building.",
+      "Close: Gunnar notices an employee with coffee and a lanyard use the same side entrance without hesitation, bumping the door open with her hip.",
+      "Three-shot, eye level: Gunnar points to the people rather than the signs, arm out like a navigator calling a landmark. Carrie looks once, accepts it immediately, and starts around the side without further investigation; Bjorn gives Gunnar a small approving nod."
     ],
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "primaryPanel": 1,
+      "visualPriority": "The annex that hides its own door: locked glass and paper notices, while the real entrance is around the side.",
+      "readingFlow": "The large facade view on top carries a small inset of the delivery worker at its side alley; below, Carrie at the notices, the employee close, and the three-shot.",
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Top half or more: the annex facade, locked door with temporary notices crowding the glass, Carrie at the street number, a side alley visible at the edge of the frame."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower-left tall: Carrie standing still in front of the notices, visibly tired of being redirected."
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Inset over panel 1 at the side-alley corner: a delivery worker disappearing around the building, Bjorn's eyeline leading to it.",
+          "insetOf": 1
+        },
+        {
+          "panel": 4,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Lower-center: close on the employee with coffee entering the side door, Gunnar's attention in frame."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower-right: Gunnar pointing at the people, not the signs; Carrie heading around the side."
+        }
+      ],
+      "lettering": {
+        "strategy": "Keep every existing line on its exact scripted panel; no balloon covers the notices or the side alley."
+      }
+    },
     "dialogueInline": [
       {
         "fid": "VIK_S1E04_P14_L01",
@@ -1009,12 +1606,59 @@
       }
     ],
     "panelPlan": [
-      "Wide: plain municipal reception desk, stacked folders, chained pen, stamp pad. Carrie arrives with the once-neat folder now slightly bent from the trip.",
-      "Medium: she gives the clerk the paper and asks for the exact confirmation she needs with the automatic precision of someone finally back inside her own expertise.",
-      "Close: the clerk checks the file and reaches for the stamp.",
-      "Medium: Bjorn and Gunnar watch the physical object that the whole trip has been for. Carrie leans one forearm on the counter while she waits.",
-      "Insert: the rubber stamp comes down on the paper."
+      "Wide, eye level, lots of empty pale-green wall under flat fluorescent light: a plain municipal reception desk with stacked folders, a chained pen, a stamp pad and a tired potted plant. Carrie arrives with the once-neat folder now slightly bent from the trip, the two men looming behind her in the low-ceilinged room.",
+      "Medium: she gives the clerk the paper and asks for the exact confirmation she needs with the automatic precision of someone finally back inside her own expertise: straight back, one finger on the line that needs stamping.",
+      "Close: the clerk, a tired middle-aged woman in a cardigan, checks the file and reaches for the stamp.",
+      "Medium, shallow: Bjorn and Gunnar watch the physical object that the whole trip has been for, leaning in with grave attention as if before a relic. Carrie leans one forearm on the counter while she waits.",
+      "Insert, low angle at dramatic scale: the rubber stamp comes down on the paper like a falling hammer; the fresh red ink is the page's one bright accent."
     ],
+    "pageLayout": {
+      "composition": "quiet",
+      "primaryPanel": 5,
+      "visualPriority": "The whole journey reduced to one desk and one stamp.",
+      "readingFlow": "Plain, spacious panels with wide gutters reflect the bare office; the reading slows down the page until the stamp lands in the biggest panel at the bottom.",
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top tier, full width: plain municipal desk, stacked folders, chained pen, stamp pad; Carrie arriving with the bent folder. Lots of empty wall."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Second tier left: Carrie handing over the paper, precise and in her element."
+        },
+        {
+          "panel": 3,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Second tier right: close on the clerk's hand reaching for the stamp."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Third tier, full width and shallow: Bjorn and Gunnar watching; Carrie leaning one forearm on the counter."
+        },
+        {
+          "panel": 5,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Bottom tier, the biggest frame: insert of the rubber stamp coming down on the paper, held at dramatic scale."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "empty office wall in panel 1",
+          "purpose": "the anticlimax; no lettering"
+        }
+      ],
+      "lettering": {
+        "strategy": "Keep every existing line on its exact scripted panel; panel 5's one-word line is set small beside the stamp, not over it."
+      }
+    },
     "dialogueInline": [
       {
         "fid": "VIK_S1E04_P15_L01",
@@ -1076,12 +1720,59 @@
       }
     ],
     "panelPlan": [
-      "Insert: the fresh stamp on the document.",
-      "Medium: Carrie checks it once, closes the folder, and lets her shoulders drop for the first time all day.",
-      "Two-shot: Gunnar looks at the mark, then at Bjorn.",
-      "Medium: Bjorn gives his assessment of the journey. Carrie looks at him with no energy left to argue.",
-      "Wide: the three walk back toward the exit as another case replaces them at the desk; Carrie is already heading toward the subway again."
+      "Insert: the fresh stamp on the document, red ink still wet on the plain paper.",
+      "Medium: Carrie checks it once, closes the folder, and lets her shoulders drop for the first time all day, exhaling with her eyes closed. Gunnar peers over her shoulder at the paper.",
+      "Two-shot, narrow: Gunnar looks at the mark, then at Bjorn, eyebrows raised in silent comment.",
+      "Medium, large, eye level: Bjorn gives his assessment of the journey with one raised hand and the gravity of a man reporting on a campaign. Carrie, folder hugged to her chest, looks at him with no energy left to argue: flat eyes and the smallest twitch of a smile she refuses to allow.",
+      "Wide shallow: the three walk back toward the exit as another case, a woman with a toddler and an overstuffed accordion file, replaces them at the desk; Carrie is already heading toward the subway again."
     ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "primaryPanel": 4,
+      "visualPriority": "Bjorn's verdict on the journey, and Carrie with no energy left to argue.",
+      "readingFlow": "A small stamp insert and Carrie's release share the top; the Gunnar look sits above the large panel for Bjorn's assessment; a shallow wide strip at the bottom shows them leaving.",
+      "panels": [
+        {
+          "panel": 1,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Top-left, small: the fresh stamp on the document."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top-right, wider: Carrie closing the folder, shoulders dropping."
+        },
+        {
+          "panel": 3,
+          "role": "quiet",
+          "scale": "small",
+          "placement": "Middle-left, narrow: Gunnar looking from the mark to Bjorn. Silent."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Middle-right and down, largest: Bjorn delivering his assessment, Carrie's flat look, plenty of headroom for the long line."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom strip, full width: the three heading for the exit, another case already at the desk."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "ceiling and wall above Bjorn in panel 4",
+          "purpose": "the 23-word exchange"
+        }
+      ],
+      "lettering": {
+        "strategy": "Keep every existing line on its exact scripted panel; panel 4 balloons sit high so both faces stay visible."
+      }
+    },
     "dialogueInline": [
       {
         "fid": "VIK_S1E04_P16_L01",
@@ -1137,11 +1828,46 @@
       }
     ],
     "panelPlan": [
-      "Wide: Carrie leaves the annex and turns directly toward the nearest subway entrance without proposing a break.",
-      "Medium: Gunnar looks at the open sky one last time before descending again. Bjorn asks whether the same underground road returns them home; Carrie keeps walking.",
-      "Quick sequence: at fare control Carrie taps through; Gunnar and Bjorn repeat the physical action they learned that morning without comment.",
-      "Wide: Carrie leads them through the return transfer. By the time they reach the final train toward Bushwick, she finally gets a seat."
+      "Wide, street level in afternoon light, the sun lower and warmer on the facades: Carrie leaves the annex and turns directly toward the nearest subway entrance without proposing a break, the men a step behind.",
+      "Medium, tall, low angle from the stair: Gunnar looks at the open sky one last time before descending again, a long, almost tender look upward. Bjorn, beside him, asks whether the same underground road returns them home; Carrie keeps walking down past them.",
+      "Quick sequence in one panel, fixed side angle at fare control: Carrie taps through; Gunnar and Bjorn repeat the physical action they learned that morning without comment, one behind the other, Gunnar's wrist-flick copied perfectly.",
+      "Wide: Carrie leads them through the return transfer. By the time they reach the final train toward Bushwick, she finally gets a seat, sinking into it with the folder on her lap while the two men stand over her holding the bar."
     ],
+    "pageLayout": {
+      "composition": "montage",
+      "primaryPanel": 2,
+      "visualPriority": "Gunnar's last look at the sky before going back under.",
+      "readingFlow": "A street panel across the top; Gunnar's tall sky panel on the left; the fare-gate repetition compressed into one panel on the right; a wide transfer-and-seat panel at the bottom.",
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top tier, full width: Carrie leaving the annex and heading straight for the subway entrance."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Left, tall upright: Gunnar looking up at a strip of open sky above the stair, Bjorn and Carrie at the edge of the frame for their lines."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Right of panel 2: one compressed panel at fare control: Carrie tapping through ahead, Gunnar and Bjorn repeating the same motion behind her in a line. No lettering."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom tier, full width: the return transfer and the final train, Carrie dropping into a seat at last."
+        }
+      ],
+      "lettering": {
+        "strategy": "Keep every existing line on its exact scripted panel; panel 2's three lines hang near the stair, under the sky."
+      }
+    },
     "dialogueInline": [
       {
         "fid": "VIK_S1E04_P17_L01",
@@ -1191,12 +1917,59 @@
       }
     ],
     "panelPlan": [
-      "Wide: Carrie sits with the closed DTI folder on her lap, staring ahead. Bjorn and Gunnar stand nearby, no longer braced for immediate danger; for the first time underground they have room to wonder.",
-      "Medium: Gunnar studies the tunnel wall sliding past and wonders aloud how many men it took to dig a road this long beneath the city. Carrie does not answer.",
-      "Medium: Bjorn studies the metal car, rails and fittings and wonders aloud where anyone could have obtained so much iron.",
-      "Close on Bjorn as another question follows immediately: what sort of horses draw the train, and whether they mind living underground.",
-      "Close on Carrie. Same flat stare. She gives no indication that any answer is coming."
+      "Wide shallow, side-on down the car in cold fluorescent light: Carrie sits with the closed DTI folder on her lap, staring ahead. Bjorn and Gunnar stand nearby holding the bar loosely, weight easy, no longer braced for immediate danger; for the first time underground they have room to wonder.",
+      "Medium, tall upright: Gunnar studies the tunnel wall sliding past, palm almost on the glass, and wonders aloud how many men it took to dig a road this long beneath the city. Carrie does not answer.",
+      "Medium, tall upright: Bjorn studies the metal car, rails and fittings, running a thumb along a riveted seam, and wonders aloud where anyone could have obtained so much iron.",
+      "Close, tall upright on Bjorn as another question follows immediately: what sort of horses draw the train, and whether they mind living underground. His brow is knit with sincere concern for the horses.",
+      "Close on Carrie, wide frame: same flat stare, eyes on nothing, under the flat fluorescent light. She gives no indication that any answer is coming."
     ],
+    "pageLayout": {
+      "composition": "vertical",
+      "primaryPanel": 5,
+      "visualPriority": "Carrie's flat stare as the first wave of questions washes past her.",
+      "readingFlow": "A shallow wide car panel opens; three tall narrow question panels stand side by side like riders in the crowd; one wide close on Carrie closes the page.",
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top, full width and shallow: the long car, Carrie seated with the folder, Bjorn and Gunnar standing at ease. Silent."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Middle row left, tall narrow upright: Gunnar at the window, tunnel wall sliding past, room above for his long question."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Middle row center, tall narrow upright: Bjorn examining rails and fittings."
+        },
+        {
+          "panel": 4,
+          "role": "detail",
+          "scale": "medium",
+          "placement": "Middle row right, tall narrow upright: close on Bjorn, the next question already coming."
+        },
+        {
+          "panel": 5,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Bottom tier, full width: tight close on Carrie's unchanged flat stare. Silent."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "space around Carrie's face in panel 5",
+          "purpose": "the non-answer; no lettering"
+        }
+      ],
+      "lettering": {
+        "strategy": "Keep every existing line on its exact scripted panel; question balloons sit high in each tall frame."
+      }
+    },
     "dialogueInline": [
       {
         "fid": "VIK_S1E04_P18_L01",
@@ -1246,13 +2019,66 @@
       }
     ],
     "panelPlan": [
-      "Wide: the train continues. Bjorn and Gunnar are now fully curious, talking past Carrie's silence rather than asking her directly.",
-      "Quick alternating panels: Gunnar wonders why the meeting moved; Bjorn wonders why the paper could not have been stamped at the first place; Gunnar wonders who had authority to move it.",
-      "Widen to the full car: Bjorn wonders where everyone is going and whether they all live nearby. Commuters sit, stand, read, sleep and stare at phones with complete indifference.",
-      "Medium: Bjorn asks why nobody seems surprised by any of this. Gunnar wonders whether all the passengers are also traveling somewhere to have papers stamped.",
-      "Hold one full silent beat after the last question. Carrie does not change expression.",
-      "Close on Carrie: she finally speaks. Bjorn recognizes the boundary immediately, begins an Astrid story, thinks better of extending the conversation, and accepts it."
+      "Wide, small: the train continues. Bjorn and Gunnar, standing, are now fully curious, leaning toward each other over Carrie's head and talking past her silence rather than asking her directly.",
+      "Quick alternating beats in one frame: Gunnar wonders why the meeting moved; Bjorn wonders why the paper could not have been stamped at the first place; Gunnar wonders who had authority to move it. Their heads turn to each other like two men working a riddle at a fire.",
+      "Widen to the full car, eye level, long and shallow: Bjorn wonders where everyone is going and whether they all live nearby. Commuters sit, stand, read, sleep and stare at phones with complete indifference: a man asleep against his own shoulder, a girl doing homework on her knee.",
+      "Medium: Bjorn asks why nobody seems surprised by any of this, opening a hand at the car. Gunnar wonders whether all the passengers are also traveling somewhere to have papers stamped, eyeing a rider's bulging tote.",
+      "Hold one full silent beat after the last question, a narrow upright frame with real empty space: Carrie does not change expression.",
+      "Close on Carrie, large: she finally speaks without turning her head. At the frame's edge Bjorn recognizes the boundary immediately, begins an Astrid story with a fond faraway smile, thinks better of extending the conversation, and accepts it with a raised palm."
     ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "primaryPanel": 6,
+      "visualPriority": "The questions pile up and then stop; Carrie sets the boundary.",
+      "readingFlow": "A small car panel and a wide question panel share the top; the long full-width car runs through the middle; a dialogue panel and a narrow silent pause lead to the largest panel, the close on Carrie.",
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Top-left, small: Bjorn and Gunnar talking past Carrie."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top-right, wider: Gunnar and Bjorn alternating within one frame, heads turned to each other; room for three balloons."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Middle tier, full width and shallow: the whole car, indifferent commuters reading, sleeping and on phones."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom-left: Bjorn and Gunnar's last two questions."
+        },
+        {
+          "panel": 5,
+          "role": "quiet",
+          "scale": "small",
+          "placement": "Bottom-center, narrow upright: the silent beat, Carrie unchanged, with real empty space."
+        },
+        {
+          "panel": 6,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Bottom-right, the biggest frame: close on Carrie speaking, Bjorn's reaction at the edge; room for four balloons."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "empty space in panel 5",
+          "purpose": "the held silence; no lettering"
+        }
+      ],
+      "lettering": {
+        "strategy": "Keep every existing line on its exact scripted panel; panel 2's balloons alternate speakers left and right."
+      }
+    },
     "dialogueInline": [
       {
         "fid": "VIK_S1E04_P19_L01",
@@ -1350,11 +2176,46 @@
       }
     ],
     "panelPlan": [
-      "Wide: Carrie leads them up a staircase they did not use that morning, moving slowly now with the closed folder tucked under one arm.",
-      "Medium: Bjorn notices the change before they reach daylight but does not ask Carrie about it.",
-      "Wide: they emerge on the opposite side of the avenue from the entrance they remember. Carrie stops and simply waits.",
-      "Medium: Gunnar immediately looks for open sky and physical landmarks while Bjorn scans the block. Carrie says nothing."
+      "Tall, low angle up a staircase they did not use that morning: green-white fluorescent light at the bottom fading into warm late-afternoon daylight at the top. Carrie leads them up, moving slowly now with the closed folder tucked under one arm and a hand on the rail; the men climb behind her.",
+      "Medium: Bjorn notices the change before they reach daylight, eyes on the unfamiliar tile and railing, but does not ask Carrie about it.",
+      "Wide: they emerge on the opposite side of the avenue from the entrance they remember, traffic streaming between them and it. Carrie stops and simply waits, folder held against her chest.",
+      "Medium, silent: Gunnar immediately looks for open sky and physical landmarks, face tilted up; Bjorn scans the block with a soldier's slow sweep. Carrie says nothing."
     ],
+    "pageLayout": {
+      "composition": "vertical",
+      "primaryPanel": 1,
+      "visualPriority": "Climbing up out of the station to an exit they have never seen.",
+      "readingFlow": "One tall panel on the left climbs from fluorescent dark at the bottom to daylight at the top; three beats on the right.",
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Left column, full height: low angle up a staircase, fluorescent light at the bottom fading into daylight at the top; Carrie climbing slowly with the folder, the men behind."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Right, top: Bjorn noticing the different stair."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Right, middle: the trio coming out on the wrong side of the avenue, Carrie stopping."
+        },
+        {
+          "panel": 4,
+          "role": "quiet",
+          "scale": "small",
+          "placement": "Right, bottom: Gunnar searching the sky and landmarks, Bjorn scanning the block. Silent."
+        }
+      ],
+      "lettering": {
+        "strategy": "Keep every existing line on its exact scripted panel; keep panel 2 and 3 balloons short and high."
+      }
+    },
     "dialogueInline": [
       {
         "fid": "VIK_S1E04_P20_L01",
@@ -1398,11 +2259,47 @@
       }
     ],
     "panelPlan": [
-      "Wide: traffic and buildings initially make the block look unfamiliar. Carrie remains a few steps behind rather than taking over.",
-      "Close: Gunnar checks the afternoon sky and fixes north.",
-      "Medium: he turns slowly, looking for something actually known rather than pretending direction alone solves the neighborhood.",
-      "Two-shot: Bjorn waits with him. Neither asks Carrie."
+      "Wide, eye level from the curb in late-afternoon gold light: traffic, a passing bus, murals and buildings initially make the block look unfamiliar from this side. Bjorn and Gunnar stand at the front of the sidewalk; Carrie remains a few steps behind rather than taking over, leaning on a lamppost.",
+      "Close: Gunnar checks the afternoon sky and fixes north, squinting at the low sun, one finger raised.",
+      "Medium, eye level: he turns slowly, looking for something actually known rather than pretending direction alone solves the neighborhood; Bjorn stands at his side, asking.",
+      "Two-shot, silent: Bjorn waits with him, hands clasped behind his back, patient as a man waiting out a fog. Neither asks Carrie, who is a small figure in the background."
     ],
+    "pageLayout": {
+      "composition": "open",
+      "primaryPanel": 1,
+      "visualPriority": "Gunnar has north but does not know the block.",
+      "readingFlow": "An unframed street view across the top half; Gunnar's sky check as an inset in it; two framed panels below.",
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Borderless top half: an unfamiliar-looking Bushwick block, traffic and buildings, Carrie a few steps behind the men."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Inset over panel 1's sky: close on Gunnar checking the afternoon sky.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower-left: Gunnar turning slowly, looking for something known."
+        },
+        {
+          "panel": 4,
+          "role": "quiet",
+          "scale": "medium",
+          "placement": "Lower-right: Bjorn waiting with him; neither looks at Carrie. Silent."
+        }
+      ],
+      "lettering": {
+        "strategy": "Keep every existing line on its exact scripted panel; panel 2 and 3 lines sit above the speakers' heads."
+      }
+    },
     "dialogueInline": [
       {
         "fid": "VIK_S1E04_P21_L01",
@@ -1452,12 +2349,53 @@
       }
     ],
     "panelPlan": [
-      "Wide: Gunnar catches sight of the familiar bodega awning or window across the avenue.",
-      "Medium: Bjorn recognizes the entrance where he offered hacksilver.",
-      "Three-shot: the entire block resolves around that known point. Carrie sees that they have recognized it before she has to tell them.",
-      "Close: Carrie's shoulders loosen slightly. Bjorn and Gunnar start toward 5B; Carrie simply follows.",
-      "Wide: for the first time all day, Carrie is not leading the group."
+      "Wide shallow across the avenue: Gunnar catches sight of the familiar bodega awning and window across the avenue, produce crates out front and the store cat in the window; his whole body turns toward it like a needle finding north.",
+      "Medium, narrow: Bjorn recognizes the entrance where he offered hacksilver, a short huff of a laugh at the memory.",
+      "Three-shot, large, eye level, with the bodega anchoring the block behind them: the entire block resolves around that known point. Gunnar faces it with a quiet grin; Carrie, behind the two men, sees that they have recognized it before she has to tell them.",
+      "Close, silent: Carrie's shoulders loosen slightly and her grip on the folder relaxes; past her, Bjorn and Gunnar start toward 5B, and Carrie simply follows.",
+      "Wide, silent, low angle down the sidewalk in long late-afternoon shadows: for the first time all day, Carrie is not leading the group; the two men ahead, she a step behind."
     ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "primaryPanel": 3,
+      "visualPriority": "The bodega making the block legible.",
+      "readingFlow": "A shallow wide panel across the avenue; a small Bjorn panel and the large three-shot side by side; a small close on Carrie and a wide panel of the new walking order at the bottom.",
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top, full width and shallow: across the avenue, the familiar bodega awning catching Gunnar's eye."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Middle-left, narrow: Bjorn recognizing the entrance."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Middle-right, largest: three-shot with the bodega anchoring the block behind them; Carrie seeing that they know it."
+        },
+        {
+          "panel": 4,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Bottom-left, small: close on Carrie's shoulders loosening. Silent."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom-right, wider: Bjorn and Gunnar leading, Carrie following. Silent."
+        }
+      ],
+      "lettering": {
+        "strategy": "Keep every existing line on its exact scripted panel; each line stays near its speaker; panels 4 and 5 are wordless."
+      }
+    },
     "dialogueInline": [
       {
         "fid": "VIK_S1E04_P22_L01",
@@ -1507,12 +2445,59 @@
       }
     ],
     "panelPlan": [
-      "Wide: Bjorn and Gunnar walk ahead at an ordinary pace toward the apartment building; Carrie follows several steps behind with the folder tucked under her arm.",
-      "Medium: Gunnar checks the next corner against the bodega behind them and chooses the familiar direction.",
-      "Medium: Bjorn notices Carrie lagging, slows the pace slightly, and says nothing.",
-      "Close: Carrie notices the adjustment but does not acknowledge it aloud.",
-      "Wide: the three continue toward 5B in silence. Do not insert financial, transit or explanatory dialogue."
+      "Wide, eye level down a long Bushwick sidewalk in early evening, first streetlights on and the sky going from peach to blue: Bjorn and Gunnar walk ahead at an ordinary pace toward the apartment building; Carrie follows several steps behind with the folder tucked under her arm, her steps heavy.",
+      "Medium: Gunnar checks the next corner against the bodega behind them with a glance over his shoulder, and chooses the familiar direction with a small nod.",
+      "Medium: Bjorn notices Carrie lagging, slows the pace slightly without turning fully around, and says nothing.",
+      "Close: Carrie notices the adjustment, a flicker in her eyes and at the corner of her mouth, but does not acknowledge it aloud.",
+      "Wide, from behind: the three continue toward 5B in silence, walking closer together now, the building's lit windows ahead. Do not insert financial, transit or explanatory dialogue."
     ],
+    "pageLayout": {
+      "composition": "quiet",
+      "primaryPanel": 1,
+      "visualPriority": "The walking order: the men ahead, Carrie behind; the care is in what they do, not what they say.",
+      "readingFlow": "Wide silent panels with generous gutters; one large opening panel shows the order of the walk, smaller middle beats, a calm wide ending.",
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Top half: long sidewalk, Bjorn and Gunnar ahead, Carrie several steps behind with the folder."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Middle-left: Gunnar checking the corner against the bodega behind them."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Middle-center: Bjorn glancing back and slowing."
+        },
+        {
+          "panel": 4,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Middle-right: close on Carrie noticing."
+        },
+        {
+          "panel": 5,
+          "role": "quiet",
+          "scale": "medium",
+          "placement": "Bottom, full width: the three continuing toward 5B in silence."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "sidewalk and sky in panels 1 and 5",
+          "purpose": "silence"
+        }
+      ],
+      "lettering": {
+        "strategy": "Wordless page; add no captions, balloons or sound effects."
+      }
+    },
     "dialogueInline": [],
     "status": "draft",
     "source": "Issue 4 redevelopment draft, October 4, 2026.",
@@ -1555,11 +2540,46 @@
       }
     ],
     "panelPlan": [
-      "Wide: Bjorn and Gunnar reach the familiar final stair first. Carrie comes behind them, one hand briefly on the rail, folder tucked against her side.",
-      "Medium: Bjorn knocks once rather than reaching for a key he does not have.",
-      "Medium: Astrid opens the door from inside with the brass key in hand; the Kin are visible behind her continuing ordinary household activity.",
-      "Wide: Bjorn and Gunnar cross back into the functioning room. Carrie enters last and sets the stamped folder down immediately."
+      "Tall, looking up the last flight of the worn stairwell under a bare practical bulb: Bjorn and Gunnar reach the familiar final stair first. Carrie comes behind them, one hand briefly on the rail, folder tucked against her side.",
+      "Medium, tight: Bjorn knocks once rather than reaching for a key he does not have, big knuckles against the 5B door.",
+      "Medium, large, from the hallway: Astrid opens the door from inside with the brass key in hand; behind her the room is lit and lived-in, the Kin visible continuing ordinary household activity, one at the kitchenette, one folding a blanket. Astrid's look at Bjorn is dry and quietly pleased.",
+      "Wide: Bjorn and Gunnar cross back into the functioning room. Carrie enters last and sets the stamped folder down immediately on the folding table, as if setting down something heavy."
     ],
+    "pageLayout": {
+      "composition": "vertical",
+      "primaryPanel": 3,
+      "visualPriority": "The door opening from inside: the household was holding the key all along.",
+      "readingFlow": "A tall stairwell panel on the left; a small knock detail and the large doorway panel on the right; the wide room at the bottom.",
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Left column, tall: the final stair climbing to the fifth floor, the men ahead, Carrie's hand on the rail."
+        },
+        {
+          "panel": 2,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Right, top, small: Bjorn's knuckles on the door."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Right, below panel 2, large: Astrid in the open doorway with the brass key, warm room and the Kin behind her; room for three balloons."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom, full width: Bjorn and Gunnar back in the room, Carrie entering last and putting the folder down."
+        }
+      ],
+      "lettering": {
+        "strategy": "Keep every existing line on its exact scripted panel; panel 3 balloons hang in the hallway above the door."
+      }
+    },
     "dialogueInline": [
       {
         "fid": "VIK_S1E04_P24_L01",
@@ -1621,12 +2641,61 @@
       }
     ],
     "panelPlan": [
-      "Wide: the household resumes around dinner. Carrie sits at the edge of the room with both hands around a glass of water; the stamped DTI folder lies closed nearby.",
-      "Medium: Gunnar starts toward Carrie with the alert expression of someone who has thought of another question.",
-      "Two-shot: Bjorn catches Gunnar's eye and gives one small head shake. Gunnar changes course without speaking.",
-      "Medium: Carrie sees none of this or chooses not to react; for once nobody needs anything from her.",
-      "Wide: Gunnar goes to the window instead. Bjorn rejoins the household."
+      "Wide, high corner angle on 5B at dusk: the household resumes around dinner at the folding table under the bare ceiling bulb, blue evening light in the window. Carrie sits at the edge of the room with both hands around a glass of water; the stamped DTI folder lies closed nearby.",
+      "Medium: Gunnar starts toward Carrie with the alert expression of someone who has thought of another question, one finger already half-raised.",
+      "Two-shot: Bjorn catches Gunnar's eye and gives one small head shake. Gunnar changes course without speaking, the finger lowering.",
+      "Medium: Carrie sees none of this or chooses not to react, eyes resting on her water; for once nobody needs anything from her.",
+      "Wide: Gunnar goes to the window instead, a dark shape against the dusk sky. Bjorn rejoins the household at the table."
     ],
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "primaryPanel": 1,
+      "visualPriority": "The whole evening room with Carrie at its edge; the silent exchange happens over her head.",
+      "readingFlow": "The wide room fills the top; the two silent beats between Gunnar and Bjorn are insets over it; Carrie and the room close the page below.",
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Top two-thirds: wide 5B at dinner, Carrie seated at the edge with her water, the folder closed nearby."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Inset over panel 1's upper-right: Gunnar heading for Carrie with a question in his face.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Inset next to panel 2: Bjorn's small head shake, Gunnar changing course.",
+          "insetOf": 1
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom-left: Carrie with her water, needed by nobody."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom-right: Gunnar at the window, Bjorn back with the household."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "room around Carrie in panel 1",
+          "purpose": "silence"
+        }
+      ],
+      "lettering": {
+        "strategy": "Wordless page; add no captions, balloons or sound effects."
+      }
+    },
     "dialogueInline": [],
     "status": "draft",
     "source": "Issue 4 redevelopment draft, October 4, 2026.",
@@ -1669,12 +2738,59 @@
       }
     ],
     "panelPlan": [
-      "Medium: Gunnar stands at the window with open sky visible again.",
-      "Close: he locates north without effort now that he can see the sky.",
-      "Medium from Gunnar's viewpoint: the familiar bodega corner is visible through the urban gap below.",
-      "Wide interior: Gunnar looks from that known point back into 5B. Carrie remains seated with her water; Bjorn and the household continue ordinary evening activity.",
+      "Medium: Gunnar stands at the window with open sky visible again, both hands on the sill, the dusk blue on his face.",
+      "Close: he locates north without effort now that he can see the sky, a small satisfied breath out.",
+      "Medium from Gunnar's viewpoint, looking down: the familiar bodega corner is visible through the urban gap below, its lit awning a small warm square at the bottom of a canyon of brick and fire escapes, deep blue sky with the first stars at the top.",
+      "Wide interior: Gunnar looks from that known point back into 5B. Carrie remains seated with her water; Bjorn and the household continue ordinary evening activity under the bare bulb.",
       "Final quiet panel: Gunnar leaves the window and rejoins the room. No one assesses what he learned, and no modern system is treated as mastered."
     ],
+    "pageLayout": {
+      "composition": "vertical",
+      "primaryPanel": 3,
+      "visualPriority": "The view down through the urban gap: north, sky and the bodega corner connected.",
+      "readingFlow": "Two small panels open on the left; the tall point-of-view panel dominates the right; the wide room and the final quiet panel share the bottom tier.",
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Top-left: Gunnar at the window, open sky."
+        },
+        {
+          "panel": 2,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Left, below panel 1: close on Gunnar finding north."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Right, tall upright: Gunnar's view down through the gap between buildings, sky at the top, the bodega corner far below."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom-left, wide: Gunnar looking from the bodega back into 5B, Carrie seated with her water, Bjorn and the household in evening activity."
+        },
+        {
+          "panel": 5,
+          "role": "quiet",
+          "scale": "small",
+          "placement": "Bottom-right corner, small: Gunnar rejoining the room."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "sky at the top of panel 3",
+          "purpose": "silence"
+        }
+      ],
+      "lettering": {
+        "strategy": "Wordless page; add no captions, balloons or sound effects."
+      }
+    },
     "dialogueInline": [],
     "status": "draft",
     "source": "Issue 4 redevelopment draft, October 4, 2026.",
@@ -1697,11 +2813,56 @@
       }
     ],
     "panelPlan": [
-      "Full-page closing teaser built around one ordinary Bushwick block at dawn: apartment stoops, storefront shutters lifting, the bodega, a coffee cart beginning service, and the route back toward 5B.",
-      "Bjorn may appear as a small figure on the sidewalk. The hook is not navigation mastery but repetition beginning to form local familiarity.",
+      "Full-page closing teaser built around one ordinary Bushwick block at dawn, eye level down the sidewalk: apartment stoops, storefront shutters lifting, the bodega with its lights coming on, a coffee cart beginning service with its first steam, and the route back toward 5B. Pale pink-gold dawn sky, damp sidewalk, long cool shadows.",
+      "Bjorn may appear as a small figure on the sidewalk, standing at the corner with his hands behind his back, watching the block wake up. The hook is not navigation mastery but repetition beginning to form local familiarity.",
       "Use awnings, pale sky and sidewalk negative space for captions.",
       "Do not show later Issue 5 payoffs such as remembered orders, established laundry routines or developed neighbor relationships."
     ],
+    "pageLayout": {
+      "composition": "open",
+      "primaryPanel": 1,
+      "visualPriority": "One ordinary Bushwick block at dawn, starting to look familiar.",
+      "readingFlow": "One borderless full-page image; entries 2-4 are staging and restriction notes for that same image, not extra panels.",
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Single borderless full-page image: one Bushwick block at dawn, stoops, shutters lifting, the bodega, a coffee cart opening, the route to 5B."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "micro",
+          "placement": "No separate frame: staging inside panel 1. Bjorn as a small figure on the sidewalk."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "micro",
+          "placement": "No separate frame: awnings, pale sky and sidewalk in panel 1 hold the captions."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "micro",
+          "placement": "No separate frame: restriction on panel 1's content."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "pale dawn sky and awnings",
+          "purpose": "the opening captions"
+        },
+        {
+          "where": "open sidewalk at the bottom",
+          "purpose": "the closing NEXT caption"
+        }
+      ],
+      "lettering": {
+        "strategy": "Keep every existing line on its exact scripted panel; the captions step down the page in scripted order."
+      }
+    },
     "dialogueInline": [
       {
         "fid": "VIK_S1E04_P27_L01",
