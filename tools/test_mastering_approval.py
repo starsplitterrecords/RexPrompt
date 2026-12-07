@@ -7,7 +7,7 @@ import json
 import tempfile
 from pathlib import Path
 from PIL import Image, ImageCms
-from verify_mastering_approval import CHECKS, ISSUE_CHECKS, verify
+from verify_mastering_approval import GATES, verify
 
 def write_json(path,value):
     path.parent.mkdir(parents=True,exist_ok=True)
@@ -30,14 +30,13 @@ def valid(root):
     write_json(root/"production/book-manifests.json",{"issues":{"test-series::test-issue":{"units":["UNIT1"]}}})
     write_json(root/"production/drafts/manifest.json",{"drafts":{"test-series::test-issue::UNIT1":{
              "status":"approved-production-draft","image":"production/drafts/test-series/test-issue/UNIT1.png"}}})
-    review={k:{"status":"pass","reviewer":"Synthetic Test Reviewer","evidence":"Fixture review only"} for k in CHECKS}
-    issue={k:{"status":"pass","reviewer":"Synthetic Test Reviewer","evidence":"Fixture review only"} for k in ISSUE_CHECKS}
+    gates={k:{"status":"pass","reviewer":"Synthetic Test Reviewer","evidence":"Fixture review only"} for k in GATES}
     record={
-      "schemaVersion":2,"state":"reviewed","issue":"test-series::test-issue",
+      "schemaVersion":3,"state":"reviewed","issue":"test-series::test-issue",
       "publicationProfile":"synthetic","machine":{"errors":[]},
       "pages":[{"recipeId":"UNIT1","sourceSha256":sha,"machineDeficiencies":[],
-                "review":review,"proposedColorDecision":"approved-unchanged"}],
-      "issueReviews":issue,
+                "colorDecision":"approved-unchanged"}],
+      "gates":gates,
       "pressProof":{"printer":"Synthetic print fixture", "outputIccFile":"production/mastering/press-icc/srgb-fixture.icc",
                     "outputIccSha256":hashlib.sha256(icc).hexdigest(),
                     "printSpecificationApproval":"Fixture only; technical gate test"},
@@ -52,15 +51,16 @@ def main():
         assert verify(r,Path(tmp))==[], "Valid synthetic fixture must pass documentary gate"
         print("PASS synthetic full signoff with matching actual source pixels")
         cases=[
-          ("missing-lettering",lambda x:x["pages"][0]["review"]["letteringExact"].update(status="pending")),
-          ("no-whole-book",lambda x:x["issueReviews"]["wholeBookFlow"].update(status="pending")),
+          ("old-schema",lambda x:x.update(schemaVersion=2)),
+          ("missing-lettering",lambda x:x["gates"]["LETTERING"].update(status="pending")),
+          ("no-persistence",lambda x:x["gates"]["PERSISTENCE"].update(reviewer=None)),
           ("no-approval",lambda x:x["approval"].update(status="not-approved")),
           ("pending-press-profile",lambda x:x.update(publicationProfile="unapproved")),
           ("source-defect",lambda x:x["pages"][0]["machineDeficiencies"].append("native-resolution-deficit")),
           ("changed-hash",lambda x:x["pages"][0].update(sourceSha256="bad-hash")),
           ("wrong-page-order",lambda x:x["pages"][0].update(recipeId="WRONG")),
-          ("intentional-variation-without-review",lambda x:x["pages"][0]["review"]["gradeIntent"].update(status="pending")),
-          ("missing-proof",lambda x:x["pages"][0].update(proposedColorDecision="approved-graded",gradeProofSha256=None))
+          ("intentional-variation-without-review",lambda x:x["pages"][0].update(colorDecision="unreviewed")),
+          ("missing-graded-checksum",lambda x:x["pages"][0].update(colorDecision="approved-graded",gradedSha256=None))
         ]
         for name,mutate in cases:
             bad=copy.deepcopy(r);mutate(bad)
