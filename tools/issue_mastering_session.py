@@ -2,7 +2,9 @@
 """Issue-wide, non-destructive production mastering session.
 
 Reuses master_issue_proofs.py, reads all pages in complete-book order, generates
-source correction requirements and a locked-review template. No auto-approval.
+source correction requirements and a locked-review template (schema 3: the eight
+mastering gates of docs/standards/source/comic-issue-production-mastering.md).
+No auto-approval.
 """
 import argparse
 import hashlib
@@ -13,12 +15,10 @@ import subprocess
 import sys
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageOps
+from verify_mastering_approval import GATES
 
 ROOT=Path(__file__).resolve().parents[1]
 DRAFTS=(ROOT/"production/drafts").resolve()
-FIELDS=["nativePixels","printGeometry","colorProfile","gradeIntent","letteringExact",
-        "letteringSpeakerAndBalloonOrder","letteringAtPrintSize","continuity",
-        "readerFlow","safeAreaAndBleed"]
 
 def load(path):
     return json.loads(Path(path).read_text(encoding="utf-8"))
@@ -30,7 +30,7 @@ def main():
     parser.add_argument("--out",required=True)
     parser.add_argument("--profiles",default="production/mastering/publication-profiles.json")
     parser.add_argument("--profile",help="Explicit configured profile ID; overrides series mapping")
-    parser.add_argument("--grade-plan",help="Optional grade proposal: legacy {unit: {brightness, contrast, saturation}} or a rexprompt-issue-grade-plan (apply with tools/grade_issue_masters.py); NEVER a release master")
+    parser.add_argument("--grade-plan",help="Optional rexprompt-issue-grade-plan (render with tools/grade_issue_masters.py); NEVER a release master")
     parser.add_argument("--native-tiles",action="store_true",help="Produce 1:1 pixel four-tile lettering inspection sheets")
     args=parser.parse_args()
     target=Path(args.out).resolve()
@@ -76,8 +76,9 @@ def main():
     draft=load(ROOT/"production/drafts/manifest.json")["drafts"]
     warnings=machine["warnings"]; records=[]; corrections=[]
     look=load(args.grade_plan) if args.grade_plan else {}
-    engine_plan=isinstance(look,dict) and look.get("kind")=="rexprompt-issue-grade-plan"
-    if engine_plan:
+    if args.grade_plan:
+        if not (isinstance(look,dict) and look.get("kind")=="rexprompt-issue-grade-plan"):
+            parser.error("Grade plan must be a rexprompt-issue-grade-plan (see tools/grade_issue_masters.py)")
         if look.get("issue")!=key:
             parser.error("Grade plan is for "+str(look.get("issue"))+", not "+key)
         look={u:page.get("grade",{}) for u,page in look.get("pages",{}).items()}
@@ -127,28 +128,18 @@ def main():
             issues.append("palette-variation-requires-intent-review")
             instructions.append("Compare with adjacent pages, setting and scene lighting; record intentional difference or approve a specific restrained grade. Do not normalize to issue median.")
         if unit in look:
-            grade=look[unit]
-            if engine_plan:
-                if not isinstance(grade,dict):
-                    parser.error("Invalid grade plan for "+unit)
-                instructions.append("Grade decision recorded in the issue grade plan. Render a preview and native candidates with tools/grade_issue_masters.py, review before/after, and keep the approved original untouched.")
-            else:
-                if not isinstance(grade,dict) or any(k not in ("brightness","contrast","saturation") for k in grade):
-                    parser.error("Invalid grade plan for "+unit)
-                if any(type(v) not in (int,float) or not 0.5<=v<=1.5 for v in grade.values()):
-                    parser.error("Grade factors must be in [0.5,1.5]")
-                instructions.append("Grade adjustment is proposed ONLY. Make a comparison proof, confirm scene intent, and keep approved original untouched.")
+            if not isinstance(look[unit],dict):
+                parser.error("Invalid grade plan for "+unit)
+            instructions.append("Grade decision recorded in the issue grade plan. Render a preview and native candidates with tools/grade_issue_masters.py, review before/after, and keep the approved original untouched.")
         if not instructions:
             instructions.append("Inspect native pixels, full issue continuity, exact lettering, and print geometry; no automatic correction required.")
         # A present ICC is not proof of the intended press ICC.
-        review={k:{"status":"pending","reviewer":None,"evidence":None} for k in FIELDS}
         rec={"readingOrder":index,"recipeId":unit,"role":role(unit),
              "source":item["source"] if item else None,"sourceSha256":item["sha256"] if item else None,
              "nativePixels":[item["nativeWidth"],item["nativeHeight"]] if item else None,
              "effectiveDpiOnBleedCanvas":item["effectiveDpiAtTrim"] if item else None,
              "machineDeficiencies":issues,"machineCorrectionRequirements":instructions,
-             "gradeProposal":look.get(unit),"gradeProofSha256":None,"proposedColorDecision":"unreviewed",
-             "review":review}
+             "gradeProposal":look.get(unit),"colorDecision":"unreviewed","gradedSha256":None}
         records.append(rec)
         corrections.append((index,unit,rec["role"],issues,instructions))
         if item:
@@ -167,7 +158,7 @@ def main():
         draw.text((955,y),f"{luma:.0f}/{sat:.0f}",fill="white")
     canvas.save(target/"palette-diagnostic.png")
     report={
-      "schemaVersion":2,"state":"needs-review","issue":key,
+      "schemaVersion":3,"state":"needs-review","issue":key,
       "publicationProfile":profile_id,"profileDefinition":profile,
       "publicationGeometry":{"trimInches":[trim["width"],trim["height"]],
        "bleedInches":bleed,"safeInsetInches":safe,"minimumTrueNativeDpi":dpi,
@@ -176,10 +167,7 @@ def main():
        "errors":machine["errors"],"warnings":warnings,
        "sourceArtDeficiencies":sum(bool(set(x["machineDeficiencies"])&{"native-resolution-deficit","missing-or-undecodable-approved-image"}) for x in records),
        "toolsDefects":[]},
-      "issueReviews":{k:{"status":"pending","reviewer":None,"evidence":None} for k in
-          ["wholeBookFlow","crossPageCharacterAndCostume","crossPagePaletteIntent",
-           "letteringAndEditorialContent","printTrimAndBleed","colorManagedProof",
-           "frontBackCoverProduction","finalProofAtIntendedSize"]},
+      "gates":{k:{"status":"pending","reviewer":None,"evidence":None} for k in GATES},
       "pressProof":{"printer":None,"outputIccFile":None,"outputIccSha256":None,
                     "printSpecificationApproval":None,"status":"unresolved"},
       "approval":{"status":"not-approved","reviewer":None,"approvedAt":None,
