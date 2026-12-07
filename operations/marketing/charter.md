@@ -1,4 +1,4 @@
-# Marketing and distribution charter (draft)
+# Marketing and distribution charter
 
 Ledger: OPS-0017. Owner: MKT, reporting to COS. Status: **draft for publisher approval**. Until the publisher approves this charter, MKT drafts and plans only. Nothing is posted, scheduled or announced.
 
@@ -103,18 +103,20 @@ If a released item is pulled from the site, its queued posts are removed from Bu
 
 Charter changes, each approval batch and each open question are tracked under OPS-0017 (or follow-up assignments) through `tools/ops_ledger.cjs`. Questions for the publisher are recorded as `publisher` blocks, so the dashboard queue holds them.
 
-## Publisher questions
+## Publisher decisions (2026-12-07)
 
-Decided 2026-12-07: TikTok now, YouTube next, no Instagram; 8:00 pm Eastern; dark 4:5 panel slides; FoD as a three-panel carousel; captions show the vercel.app address; issue promos, panel carousels and label-track read-through videos. Each question below can be answered in one word.
+Decided 2026-12-07: TikTok now, YouTube next, no Instagram; 8:00 pm Eastern; dark 4:5 panel slides; FoD as a three-panel carousel; captions show the vercel.app address; issue promos, panel carousels and label-track read-through videos.
 
-1. **Charter.** "approve" or "change". *Recommend: approve.*
-2. **Approval cadence.** "weekly" (one batch in chat each Monday covering the next seven days, approved by row) or "each" (every post separately). *Recommend: weekly.* FoD drafts still wait until the strip is live.
-3. **Taglines.** May captions quote the site's series taglines exactly? "yes" or "no" (titles and link only). *Recommend: yes.*
-4. **Hashtags.** "fixed" (three per post, set per series, as in the calendar) or "none". *Recommend: fixed.*
-5. **Replies.** "you" (you handle all comments and DMs) or "drafts" (MKT drafts replies for your approval). *Recommend: you,* until volume makes drafts worth it.
-6. **Analytics.** The Visions site has no visitor analytics installed. "add" (WEB enables Vercel Web Analytics; you merge) or "buffer" (Buffer post numbers only). *Recommend: add,* since the goal is site visits.
-7. **YouTube channel name.** "same" (Star Splitter Visions, matching the one brand account) or give the name. *Recommend: same.*
-8. **Read-through videos on YouTube.** "direct" (full video as a regular YouTube video you upload in YouTube Studio; MKT drafts title and description) or "shorts" (only cut-downs under the Shorts limit via Buffer). *Recommend: direct.*
-9. **YouTube Shorts cadence.** "weekly" (one or two Shorts a week from issue promos and panel carousels) or "daily" (mirror every TikTok post, including the FoD strip as a slideshow video). *Recommend: weekly.*
+Check-in 2026-12-07 (operations/checkins/2026-12-07.md, Q40–Q48), all as recommended:
 
-Defaults that stand unless you say otherwise: Low Tide art is not used until you approve it by name; release-day posts for finished issues may be drafted ahead but are never queued before the issue is live and you approve the post.
+1. Charter approved.
+2. Approval cadence: weekly batch each Monday for the next seven days, approved by row. FoD drafts still wait until the strip is live.
+3. Captions may quote the site's series taglines exactly.
+4. Hashtags: three fixed per series.
+5. The publisher handles all comments and DMs.
+6. Analytics: WEB adds Vercel Web Analytics (publisher merges and enables it in Vercel).
+7. YouTube channel name: Star Splitter Visions.
+8. Full read-through videos go up as regular YouTube videos the publisher uploads in YouTube Studio; MKT drafts title and description.
+9. YouTube Shorts: weekly (one or two a week from promos and carousels).
+
+Open: whether the label tracks are registered with a content-ID service (Q49).
