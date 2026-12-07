@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-07T23:49:37Z",
+  "updatedAt": "2026-12-07T23:53:52Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -5886,7 +5886,7 @@
       "role": "wr",
       "series": null,
       "priority": "P1",
-      "status": "queued",
+      "status": "blocked",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -5900,15 +5900,33 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-07T23:39:26Z",
-      "updatedAt": "2026-12-07T23:39:26Z",
+      "updatedAt": "2026-12-07T23:53:52Z",
       "checkpoints": [
         {
           "at": "2026-12-07T23:39:26Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-07T23:53:52Z",
+          "by": "wr",
+          "status": "in_progress",
+          "note": "Started"
+        },
+        {
+          "at": "2026-12-07T23:53:52Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on publisher: operations/checkins/2026-12-08-dialogue-pass-approvals.md: 18 proposal files (#643-#652), ~910 entries; SDS I1 and RF I1 first"
         }
-      ]
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "publisher-decision",
+        "detail": "operations/checkins/2026-12-08-dialogue-pass-approvals.md: 18 proposal files (#643-#652), ~910 entries; SDS I1 and RF I1 first",
+        "since": "2026-12-07T23:53:52Z"
+      }
     },
     {
       "id": "OPS-0127",
