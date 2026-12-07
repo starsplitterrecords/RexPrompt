@@ -13,16 +13,12 @@ from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
 DRAFTS=(ROOT/"production/drafts").resolve()
-CHECKS=["nativePixels","printGeometry","colorProfile","gradeIntent","letteringExact",
-"letteringSpeakerAndBalloonOrder","letteringAtPrintSize","continuity",
-"readerFlow","safeAreaAndBleed"]
-ISSUE_CHECKS=["wholeBookFlow","crossPageCharacterAndCostume","crossPagePaletteIntent",
-"letteringAndEditorialContent","printTrimAndBleed","colorManagedProof",
-"frontBackCoverProduction","finalProofAtIntendedSize"]
+# The eight independent quality gates, docs/standards/source/comic-issue-production-mastering.md §8.
+GATES=["INVENTORY","CONTINUITY","LETTERING","ARTWORK","TECHNICAL","ASSEMBLY","PROVENANCE","PERSISTENCE"]
 
 def verify(data,root=ROOT):
     errors=[]
-    if data.get("schemaVersion")!=2:errors.append("Unknown mastering record schema")
+    if data.get("schemaVersion")!=3:errors.append("Unknown mastering record schema")
     if data.get("state")!="reviewed":errors.append("Mastering session state must be reviewed, not draft")
     issue=data.get("issue","")
     bm=json.loads((root/"production/book-manifests.json").read_text())["issues"]
@@ -70,21 +66,16 @@ def verify(data,root=ROOT):
                "source-color-profile-unresolved")]
         if hard:
             errors.append(str(unit)+": unresolved source-art blockers: "+",".join(hard))
-        # Color/geometry observation flags require documented reviewer decisions,
-        # not arbitrary automated normalization. Page review gates below enforce that.
-
-        for name in CHECKS:
-            check=item.get("review",{}).get(name,{})
-            if check.get("status")!="pass" or not check.get("reviewer") or not check.get("evidence"):
-                errors.append(f"{unit}: {name} requires documented human pass")
-        if item.get("proposedColorDecision") not in ("approved-unchanged","approved-graded"):
+        # Color/geometry observation flags require documented reviewer decisions
+        # (the ARTWORK and TECHNICAL gates), not automated normalization.
+        if item.get("colorDecision") not in ("approved-unchanged","approved-graded"):
             errors.append(str(unit)+": grading intent decision not approved")
-        if item.get("proposedColorDecision")=="approved-graded" and not item.get("gradeProofSha256"):
-            errors.append(str(unit)+": graded proof source/approval checksum missing")
-    for k in ISSUE_CHECKS:
-        check=data.get("issueReviews",{}).get(k,{})
+        if item.get("colorDecision")=="approved-graded" and not item.get("gradedSha256"):
+            errors.append(str(unit)+": graded candidate checksum (grade-record.json outputSha256) missing")
+    for k in GATES:
+        check=data.get("gates",{}).get(k,{})
         if check.get("status")!="pass" or not check.get("reviewer") or not check.get("evidence"):
-            errors.append("Whole issue: "+k+" requires documented human pass")
+            errors.append("Gate "+k+" requires documented human pass")
     press=data.get("pressProof",{})
     if not all(press.get(x) for x in ("printer","outputIccFile","outputIccSha256","printSpecificationApproval")):
         errors.append("Printer, verified press ICC, and publication specification approval required")

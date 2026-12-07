@@ -129,7 +129,7 @@ CAPTION: "This bright string carries no scent of flax nor tar. I don't even know
 Panel 2: DTI Officer Miller waits on the pier with takeaway coffee under a rusted crane, watching with ordinary patience.
 
 Panel 3: Bjorn adjusts the front of his heavy coat while approaching through the city canyon; Gunnar and shield remain behind him as Bjorn addresses the agent.
-Bjorn: "Where are you taking us?"
+Bjorn: "Take me to your jarl."
 
 ## VIK_S1I01_P08 — The DTI agent fits Bjorn with a fluorescent intake wristband; Bjorn interprets it as a fragile parley token.
 
