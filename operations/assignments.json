@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-07T23:45:16Z",
+  "updatedAt": "2026-12-07T23:49:37Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -5221,7 +5221,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-07T05:43:17Z",
-      "updatedAt": "2026-12-07T18:32:55Z",
+      "updatedAt": "2026-12-07T23:49:37Z",
       "checkpoints": [
         {
           "at": "2026-12-07T05:43:17Z",
@@ -5246,6 +5246,12 @@
           "by": "cos",
           "status": "queued",
           "note": "Fix packages issued 2026-12-07: Vikings I4 P06/P11/P15/P16/P19 (FIXES.md) and RF I4 re-letter P01/P06/P08 (FIXES.md)"
+        },
+        {
+          "at": "2026-12-07T23:49:37Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "IMG adds (2026-12-08 QA): LT C01 P18 tail/placement for Chris's line, P13 stray mark; BR I3 PS_A01_SC01 regenerate in I1-I2 inked style"
         }
       ]
     },
@@ -5910,7 +5916,7 @@
       "role": "qa",
       "series": null,
       "priority": "P2",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -5922,15 +5928,29 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "operations/qa/2026-12-08-low-tide-c01-br-i03-approvals.md: LT 19/21 pass (P13, P18 fix-lettering); BR I3 EDITOR_OPEN pass, PS_A01_SC01 regenerate; 3 publisher questions"
+      ],
       "createdAt": "2026-12-07T23:44:31Z",
-      "updatedAt": "2026-12-07T23:44:31Z",
+      "updatedAt": "2026-12-07T23:49:37Z",
       "checkpoints": [
         {
           "at": "2026-12-07T23:44:31Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-07T23:49:37Z",
+          "by": "qa",
+          "status": "in_progress",
+          "note": "Started"
+        },
+        {
+          "at": "2026-12-07T23:49:37Z",
+          "by": "qa",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
