@@ -7,9 +7,9 @@
 | PR | What merging approves | Items |
 |---|---|---|
 | #513 (updated onto main today) | Rex Fleet I4 P01 Mother lines as lettered in the approved art; one cast-page template (the released I1 layout) for I2–I12, with name-only labels | OPS-0069, OPS-0070 |
-| Stardust PR | E07–E10 panel actions restaged to the dialogue as written. No line changed. | OPS-0091, OPS-0096, OPS-0089 (4) |
-| Vikings PR | I9–I12 panel actions restaged to the dialogue as written. The quoted lines in the actions were outline wording from 2026-09-28 and were never lettering, so they are removed, not restored. No line changed. | OPS-0088, OPS-0092, OPS-0095 |
-| Division Threshold and Shattering PR | DT I1: every line is placed on a panel (PROLOGUE_04, P01, P02, P04–P07, P10, P11, P16, P20). P20 panel 3 and P07 panel 3 follow the dialogue. Shattering I5 P22/P23 continuity and cast fixed; I4 P11 page citation fixed. | OPS-0082 (I1), OPS-0093 (partial), OPS-0089 (3, partial) |
+| #592 | E07–E10 panel actions restaged to the dialogue as written. No line changed. | OPS-0091, OPS-0096, OPS-0089 (4) |
+| #593 | I9–I12 panel actions restaged to the dialogue as written. The quoted lines in the actions were outline wording from 2026-09-28 and were never lettering, so they are removed, not restored. No line changed. | OPS-0088, OPS-0092, OPS-0095 |
+| #594 | DT I1: every line is placed on a panel (PROLOGUE_04, P01, P02, P04–P07, P10, P11, P16, P20). P20 panel 3 and P07 panel 3 follow the dialogue. Shattering I5 P22/P23 continuity and cast fixed; I4 P11 page citation fixed. | OPS-0082 (I1), OPS-0093 (partial), OPS-0089 (3, partial) |
 
 The rule behind these PRs: **when a panel's action and its dialogue disagree, the dialogue is the lettering and stays word for word; WR restages the action.** Where the action carried a story beat that the dialogue no longer has, WR did not restage it and asks below (questions 3 and 4).
 
@@ -26,7 +26,7 @@ History: the panel quotes come from the August drafts. The 2026-09-20 voice pass
 **2. Echoes I4 and I5: issues other than quotes (OPS-0084).**
 - (2.1) I5 S02 has Starbreaker say "You know what happens if I wait." I1 S05, the approved art, has "You know what happens if I do." Options: (a) I5 takes I1's line; (b) keep both. **Recommendation: (a)**, because I5 replays the I1 memory.
 - (2.2) The I5 directions say "Do not reveal ancient Theo yet" (S02) and "Do not reveal ancient Rae yet" (S05), but panel 4 of each page shows the face. Options: (a) keep the reveal and delete the "do not reveal" note; (b) hold the reveal and restage panel 4. **Recommendation: (b)** if the reveals come later in I5 or I6; otherwise (a). Tell WR which issue reveals them.
-- (2.3) Some list lines have no panel: I4 S03 and S08, and the I5 lines named in PR #549. **Recommendation:** WR places them on panels in the same way as the DT I1 PR. Approve?
+- (2.3) Some list lines have no panel: I4 S03 and S08, and the I5 lines named in PR #549. **Recommendation:** WR places them on panels in the same way as #594. Approve?
 
 **3. Stardust I9 P01: weekly or monthly target?**
 The dialogue says "a monthly material-output benchmark" (P01) and "They projected a monthly target from one good batch" (P02). Every panel, screen and graphic says WEEKLY MATERIAL TARGET: 240 g, with 34 g × 7 days, and later pages show "weekly total" and "final weekly report".
@@ -73,4 +73,4 @@ The panels are built around Kreeb asking whether Astra would move the job withou
 **11. Division Threshold I3–I6: lines on panels (OPS-0082).** The DT I1 PR is the sample: lines placed on panels in the existing clean panel format, with line text and order unchanged.
 - (a) Approve WR doing the same for I3 (P01–P21, P23–P26), I4 (P01–P26), I5 and I6 as proposal PRs before those pages are generated.
 - (b) Hold until you have reviewed the I1 sample.
-- **Recommendation: (a)**, once you have looked at the I1 PR.
+- **Recommendation: (a)**, once you have looked at #594.
