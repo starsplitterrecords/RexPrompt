@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-07T18:40:41Z",
+  "updatedAt": "2026-12-07T18:40:55Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -5671,7 +5671,7 @@
       "role": "qa",
       "series": null,
       "priority": "P2",
-      "status": "in_progress",
+      "status": "blocked",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -5685,7 +5685,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-07T18:34:40Z",
-      "updatedAt": "2026-12-07T18:40:41Z",
+      "updatedAt": "2026-12-07T18:40:55Z",
       "checkpoints": [
         {
           "at": "2026-12-07T18:34:40Z",
@@ -5698,8 +5698,20 @@
           "by": "qa",
           "status": "in_progress",
           "note": "Started"
+        },
+        {
+          "at": "2026-12-07T18:40:55Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on publisher: QA operations/qa/2026-12-07-stardust-i01-redo.md Q1-Q4: script to letter (rec WR reconciles), scope (rec WR pass then regenerate 22 pages), Inspector design (rec man in gray coat), cover (rec keep)"
         }
-      ]
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "publisher-decision",
+        "detail": "QA operations/qa/2026-12-07-stardust-i01-redo.md Q1-Q4: script to letter (rec WR reconciles), scope (rec WR pass then regenerate 22 pages), Inspector design (rec man in gray coat), cover (rec keep)",
+        "since": "2026-12-07T18:40:55Z"
+      }
     }
   ]
 }
