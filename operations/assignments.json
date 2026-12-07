@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-07T05:05:40Z",
+  "updatedAt": "2026-12-07T05:26:08Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -552,7 +552,7 @@
       "role": "web",
       "series": null,
       "priority": "P2",
-      "status": "queued",
+      "status": "review",
       "executor": {
         "platform": "claude-code",
         "context": "Claude Code session"
@@ -566,15 +566,23 @@
       ],
       "approvalBoundary": "Verification only.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "WEB 2026-12-07: all 227 site images decode; VIK and RF I1 PDFs byte-identical to reader pages; Backyard Rockets PDFs use a different crop of the art; deep audit not run (PyMuPDF missing)"
+      ],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-12-07T05:25:59Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned from the 2026-11-28 weekly audit and repository review"
+        },
+        {
+          "at": "2026-12-07T05:25:59Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Submitted for review"
         }
       ]
     },
@@ -634,7 +642,7 @@
       "role": "prod",
       "series": null,
       "priority": "P2",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": "Claude Code session"
@@ -648,15 +656,23 @@
       "dependsOn": [
         "OPS-0003"
       ],
-      "evidence": [],
+      "evidence": [
+        "All five original issues now contiguous; remaining in-issue gaps need images or decisions and are tracked in the production frontier (check-in 2026-12-07)"
+      ],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-12-07T05:25:59Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned from the 2026-11-28 weekly audit and repository review"
+        },
+        {
+          "at": "2026-12-07T05:25:59Z",
+          "by": "prod",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
@@ -762,7 +778,7 @@
       "role": "can",
       "series": null,
       "priority": "P3",
-      "status": "queued",
+      "status": "review",
       "executor": {
         "platform": "claude-code",
         "context": "Claude Code session"
@@ -775,15 +791,23 @@
       ],
       "approvalBoundary": "No rename without publisher approval.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "CAN report in operations/checkins/2026-12-07.md Q36-Q37: Maya Serrano released canon (keep); Mara Veld and Dr. Aris Thorne unreleased"
+      ],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T15:00:00Z",
+      "updatedAt": "2026-12-07T05:25:59Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned from the 2026-11-28 weekly audit and repository review"
+        },
+        {
+          "at": "2026-12-07T05:25:59Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Submitted for review"
         }
       ]
     },
@@ -1648,7 +1672,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T20:49:51Z",
-      "updatedAt": "2026-12-01T16:18:43Z",
+      "updatedAt": "2026-12-07T05:25:59Z",
       "checkpoints": [
         {
           "at": "2026-11-28T20:49:51Z",
@@ -1661,6 +1685,12 @@
           "by": "cos",
           "status": "queued",
           "note": "2026-12-01 status sweep: pass 3a merged (#412); 3b (slim mastering record, proof tool on grading engine) not started"
+        },
+        {
+          "at": "2026-12-07T05:25:59Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Plan for 3b reported 2026-12-07; awaiting publisher (operations/checkins/2026-12-07.md Q39)"
         }
       ]
     },
@@ -1879,7 +1909,7 @@
       "role": "can",
       "series": "rex-fleet",
       "priority": "P2",
-      "status": "queued",
+      "status": "review",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -1891,15 +1921,23 @@
       ],
       "approvalBoundary": "Recipe data only; publisher approves the correction.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "RexPrompt #591 (CI pass), awaiting publisher merge; operations/checkins/2026-12-07.md Q19"
+      ],
       "createdAt": "2026-11-28T21:03:23Z",
-      "updatedAt": "2026-11-28T21:03:23Z",
+      "updatedAt": "2026-12-07T05:25:58Z",
       "checkpoints": [
         {
           "at": "2026-11-28T21:03:23Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-07T05:25:58Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Submitted for review"
         }
       ]
     },
@@ -2157,7 +2195,7 @@
       "role": "eng",
       "series": null,
       "priority": "P1",
-      "status": "queued",
+      "status": "blocked",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -2172,7 +2210,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T21:15:05Z",
-      "updatedAt": "2026-11-28T21:36:24Z",
+      "updatedAt": "2026-12-07T05:26:08Z",
       "checkpoints": [
         {
           "at": "2026-11-28T21:15:05Z",
@@ -2185,8 +2223,20 @@
           "by": "cos",
           "status": "queued",
           "note": "Reframed: the primary fix is a write-back step at approval (approved lettering compiled back into the recipe when a page is approved); recording the recipe hash remains the safety net that reports any later divergence."
+        },
+        {
+          "at": "2026-12-07T05:26:08Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on publisher: Approve the two-part design (operations/checkins/2026-12-07.md Q38)"
         }
-      ]
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "publisher-decision",
+        "detail": "Approve the two-part design (operations/checkins/2026-12-07.md Q38)",
+        "since": "2026-12-07T05:26:08Z"
+      }
     },
     {
       "id": "OPS-0046",
@@ -3394,7 +3444,7 @@
       "role": "web",
       "series": "forces-of-darkness-llc",
       "priority": "P1",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": "WEB"
@@ -3406,15 +3456,23 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "Already done in StarSplitterVisions #167 (2026-12-02); fingerprints S01-S24 verified against approved drafts 2026-12-07"
+      ],
       "createdAt": "2026-12-01T16:18:43Z",
-      "updatedAt": "2026-12-01T16:18:43Z",
+      "updatedAt": "2026-12-07T05:25:59Z",
       "checkpoints": [
         {
           "at": "2026-12-01T16:18:43Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-07T05:25:59Z",
+          "by": "web",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
@@ -3424,7 +3482,7 @@
       "role": "qa",
       "series": null,
       "priority": "P1",
-      "status": "queued",
+      "status": "review",
       "executor": {
         "platform": "claude-code",
         "context": "QA"
@@ -3436,15 +3494,29 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "operations/qa/2026-12-07-azure-i02-recheck-echoes-open-vikings-i01-site.md; 2026-12-01-new-approvals.md restored; questions operations/checkins/2026-12-07.md"
+      ],
       "createdAt": "2026-12-01T16:18:43Z",
-      "updatedAt": "2026-12-01T16:18:43Z",
+      "updatedAt": "2026-12-07T05:25:59Z",
       "checkpoints": [
         {
           "at": "2026-12-01T16:18:43Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-07T05:25:59Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Started"
+        },
+        {
+          "at": "2026-12-07T05:25:59Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Submitted for review"
         }
       ]
     },
@@ -3528,7 +3600,7 @@
       "role": "wr",
       "series": "division-threshold",
       "priority": "P1",
-      "status": "in_progress",
+      "status": "review",
       "executor": {
         "platform": "claude-code",
         "context": "WR Div"
@@ -3540,9 +3612,11 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "Deliverable merged #501; publisher option A compiled #512; image regeneration remains (OPS-0044)"
+      ],
       "createdAt": "2026-12-01T18:02:39Z",
-      "updatedAt": "2026-12-01T18:02:41Z",
+      "updatedAt": "2026-12-07T05:25:59Z",
       "checkpoints": [
         {
           "at": "2026-12-01T18:02:39Z",
@@ -3555,6 +3629,12 @@
           "by": "wr",
           "status": "in_progress",
           "note": "Started"
+        },
+        {
+          "at": "2026-12-07T05:25:59Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Submitted for review"
         }
       ]
     },
@@ -3747,7 +3827,7 @@
       "role": "wr",
       "series": "division-threshold",
       "priority": "P2",
-      "status": "queued",
+      "status": "review",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -3759,9 +3839,11 @@
       ],
       "approvalBoundary": "Question for publisher: (1) let WR propose panel placements for these pages before regeneration? (2) I1 P20 panel 3 says Nathan asks/John answers; the dialogue has John ask/Nathan answer — which is right?",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "RexPrompt #594 (I1 sample); I3-I6 await operations/checkins/2026-12-07.md Q35"
+      ],
       "createdAt": "2026-12-04T20:51:03Z",
-      "updatedAt": "2026-12-04T21:10:26Z",
+      "updatedAt": "2026-12-07T05:26:00Z",
       "checkpoints": [
         {
           "at": "2026-12-04T20:51:03Z",
@@ -3774,6 +3856,18 @@
           "by": "cos",
           "status": "queued",
           "note": "Also I5 and I6: no story page assigns lines to panels."
+        },
+        {
+          "at": "2026-12-07T05:26:00Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Started"
+        },
+        {
+          "at": "2026-12-07T05:26:00Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Submitted for review"
         }
       ]
     },
@@ -3783,7 +3877,7 @@
       "role": "qa",
       "series": "echoes-forgotten-war",
       "priority": "P2",
-      "status": "queued",
+      "status": "review",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -3795,15 +3889,29 @@
       ],
       "approvalBoundary": "Question for publisher: move the image to I2 S02 (it renders S02's exact dialogue, Starbreaker, Mero, map and bridge) and regenerate the I1 opener?",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "operations/qa/2026-12-07-azure-i02-recheck-echoes-open-vikings-i01-site.md; 2026-12-01-new-approvals.md restored; questions operations/checkins/2026-12-07.md"
+      ],
       "createdAt": "2026-12-04T20:51:03Z",
-      "updatedAt": "2026-12-04T20:51:03Z",
+      "updatedAt": "2026-12-07T05:25:59Z",
       "checkpoints": [
         {
           "at": "2026-12-04T20:51:03Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-07T05:25:59Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Started"
+        },
+        {
+          "at": "2026-12-07T05:25:59Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Submitted for review"
         }
       ]
     },
@@ -3827,7 +3935,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-04T20:51:03Z",
-      "updatedAt": "2026-12-04T21:10:26Z",
+      "updatedAt": "2026-12-07T05:26:00Z",
       "checkpoints": [
         {
           "at": "2026-12-04T20:51:03Z",
@@ -3840,6 +3948,12 @@
           "by": "cos",
           "status": "queued",
           "note": "Same question for E04 (S03, S08 list-only lines) and E05 (S01, S03, S05/S06, S11, S12, S13, S15/S16 mismatches); E05 S02/S05 directions say 'do not reveal' but panel 4 reveals; Starbreaker's I1 line 'if I do' vs E05 'if I wait'. Details in PR #549."
+        },
+        {
+          "at": "2026-12-07T05:26:00Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "WR check-in 2026-12-07: publisher questions in operations/checkins/2026-12-07.md section C and operations/proposals/2026-12-07-wr-checkin.md (#595)"
         }
       ]
     },
@@ -3849,7 +3963,7 @@
       "role": "can",
       "series": "rex-fleet",
       "priority": "P3",
-      "status": "queued",
+      "status": "review",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -3861,15 +3975,23 @@
       ],
       "approvalBoundary": "Data fix; no prompt effect today.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "RexPrompt #591 (CI pass), awaiting publisher merge; operations/checkins/2026-12-07.md Q19"
+      ],
       "createdAt": "2026-12-04T20:51:03Z",
-      "updatedAt": "2026-12-04T20:51:03Z",
+      "updatedAt": "2026-12-07T05:25:58Z",
       "checkpoints": [
         {
           "at": "2026-12-04T20:51:03Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-07T05:25:58Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Submitted for review"
         }
       ]
     },
@@ -3893,13 +4015,19 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-04T20:51:03Z",
-      "updatedAt": "2026-12-04T20:51:03Z",
+      "updatedAt": "2026-12-07T05:26:00Z",
       "checkpoints": [
         {
           "at": "2026-12-04T20:51:03Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-07T05:26:00Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "WR check-in 2026-12-07: publisher questions in operations/checkins/2026-12-07.md section C and operations/proposals/2026-12-07-wr-checkin.md (#595)"
         }
       ]
     },
@@ -3923,13 +4051,19 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-04T21:10:26Z",
-      "updatedAt": "2026-12-04T21:10:26Z",
+      "updatedAt": "2026-12-07T05:26:00Z",
       "checkpoints": [
         {
           "at": "2026-12-04T21:10:26Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-07T05:26:00Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "WR check-in 2026-12-07: publisher questions in operations/checkins/2026-12-07.md section C and operations/proposals/2026-12-07-wr-checkin.md (#595)"
         }
       ]
     },
@@ -3939,7 +4073,7 @@
       "role": "wr",
       "series": "vikings-2026",
       "priority": "P2",
-      "status": "queued",
+      "status": "review",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -3951,15 +4085,29 @@
       ],
       "approvalBoundary": "Question for publisher: restore those lines to the dialogue, or strip them from the panel text?",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "RexPrompt #593"
+      ],
       "createdAt": "2026-12-04T21:10:26Z",
-      "updatedAt": "2026-12-04T21:10:26Z",
+      "updatedAt": "2026-12-07T05:25:59Z",
       "checkpoints": [
         {
           "at": "2026-12-04T21:10:26Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-07T05:25:59Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Started"
+        },
+        {
+          "at": "2026-12-07T05:25:59Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Submitted for review"
         }
       ]
     },
@@ -3983,13 +4131,19 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-04T21:10:26Z",
-      "updatedAt": "2026-12-04T21:10:26Z",
+      "updatedAt": "2026-12-07T05:26:00Z",
       "checkpoints": [
         {
           "at": "2026-12-04T21:10:26Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-07T05:26:00Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "WR check-in 2026-12-07: publisher questions in operations/checkins/2026-12-07.md section C and operations/proposals/2026-12-07-wr-checkin.md (#595)"
         }
       ]
     },
@@ -4013,13 +4167,19 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-04T21:26:25Z",
-      "updatedAt": "2026-12-04T21:26:25Z",
+      "updatedAt": "2026-12-07T05:26:00Z",
       "checkpoints": [
         {
           "at": "2026-12-04T21:26:25Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-07T05:26:00Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "WR check-in 2026-12-07: publisher questions in operations/checkins/2026-12-07.md section C and operations/proposals/2026-12-07-wr-checkin.md (#595)"
         }
       ]
     },
@@ -4029,7 +4189,7 @@
       "role": "wr",
       "series": "stardust-station",
       "priority": "P2",
-      "status": "queued",
+      "status": "review",
       "executor": {
         "platform": "claude-code",
         "context": "Found in PR #554. E08 P03 p3, E08 P15 p6; E09 P01 (weekly vs monthly target), P06 p3–4, P09 p3, P14 p2."
@@ -4041,15 +4201,29 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "RexPrompt #592; operations/checkins/2026-12-07.md Q26-Q27"
+      ],
       "createdAt": "2026-12-04T21:26:25Z",
-      "updatedAt": "2026-12-04T21:26:25Z",
+      "updatedAt": "2026-12-07T05:25:59Z",
       "checkpoints": [
         {
           "at": "2026-12-04T21:26:25Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-07T05:25:59Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Started"
+        },
+        {
+          "at": "2026-12-07T05:25:59Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Submitted for review"
         }
       ]
     },
@@ -4059,7 +4233,7 @@
       "role": "wr",
       "series": "vikings-2026-s1",
       "priority": "P2",
-      "status": "queued",
+      "status": "review",
       "executor": {
         "platform": "claude-code",
         "context": "Found in PR #558. I10 P08 p3 (Bjorn's rejection missing), P15 p4, P19 p3; actions one panel off in I10 P12, I11 P06, P19; I11 P09 book closed then open (staged as reopened)."
@@ -4071,15 +4245,29 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "RexPrompt #593"
+      ],
       "createdAt": "2026-12-04T21:26:26Z",
-      "updatedAt": "2026-12-04T21:26:26Z",
+      "updatedAt": "2026-12-07T05:25:59Z",
       "checkpoints": [
         {
           "at": "2026-12-04T21:26:26Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-07T05:25:59Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Started"
+        },
+        {
+          "at": "2026-12-07T05:25:59Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Submitted for review"
         }
       ]
     },
@@ -4103,13 +4291,19 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-04T21:26:26Z",
-      "updatedAt": "2026-12-04T21:26:26Z",
+      "updatedAt": "2026-12-07T05:26:00Z",
       "checkpoints": [
         {
           "at": "2026-12-04T21:26:26Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-07T05:26:00Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "WR check-in 2026-12-07: publisher questions in operations/checkins/2026-12-07.md section C and operations/proposals/2026-12-07-wr-checkin.md (#595)"
         }
       ]
     },
@@ -4149,7 +4343,7 @@
       "role": "wr",
       "series": "vikings-2026-s1",
       "priority": "P2",
-      "status": "queued",
+      "status": "review",
       "executor": {
         "platform": "claude-code",
         "context": "PR #561. P08 p1, p4; P10 p3; P12 p1, p6 (answer to 'Would you miss New York?' missing); P14 p3; P20 p5 (action 'No.' vs line 'Not for me.'); P25 p5 ('Good'). Also P03 p3 Carrie speaks P02's caption; P03 p4–5 'chooses not to' speak yet speaks."
@@ -4161,15 +4355,29 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "RexPrompt #593"
+      ],
       "createdAt": "2026-12-04T21:39:50Z",
-      "updatedAt": "2026-12-04T21:39:50Z",
+      "updatedAt": "2026-12-07T05:25:59Z",
       "checkpoints": [
         {
           "at": "2026-12-04T21:39:50Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-07T05:25:59Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Started"
+        },
+        {
+          "at": "2026-12-07T05:25:59Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Submitted for review"
         }
       ]
     },
@@ -4179,7 +4387,7 @@
       "role": "wr",
       "series": "stardust-station",
       "priority": "P2",
-      "status": "queued",
+      "status": "review",
       "executor": {
         "platform": "claude-code",
         "context": "PR #563. P01 p2, P03 p4, P04 p4, P06 p3–4, P07 p3, P09 p2–5 (Kreeb/Glorp swapped), P10 p4–5, P11 p2–6 (one step ahead), P13 p3, P15 p3, p5, P18 p2, p4."
@@ -4191,15 +4399,29 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "RexPrompt #592; operations/checkins/2026-12-07.md Q26-Q27"
+      ],
       "createdAt": "2026-12-04T21:39:50Z",
-      "updatedAt": "2026-12-04T21:39:50Z",
+      "updatedAt": "2026-12-07T05:25:59Z",
       "checkpoints": [
         {
           "at": "2026-12-04T21:39:50Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-07T05:25:59Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Started"
+        },
+        {
+          "at": "2026-12-07T05:25:59Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Submitted for review"
         }
       ]
     },
@@ -4223,13 +4445,19 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-04T21:39:50Z",
-      "updatedAt": "2026-12-04T21:39:50Z",
+      "updatedAt": "2026-12-07T05:26:00Z",
       "checkpoints": [
         {
           "at": "2026-12-04T21:39:50Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-07T05:26:00Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "WR check-in 2026-12-07: publisher questions in operations/checkins/2026-12-07.md section C and operations/proposals/2026-12-07-wr-checkin.md (#595)"
         }
       ]
     },
@@ -4459,7 +4687,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-06T15:03:15Z",
-      "updatedAt": "2026-12-06T19:23:21Z",
+      "updatedAt": "2026-12-07T05:26:00Z",
       "checkpoints": [
         {
           "at": "2026-12-06T15:03:15Z",
@@ -4472,6 +4700,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "(1) answered: medallion for I4; fur is a shoulder mantle. In #580, and the I4 full-regeneration package has been sent. (2)-(4) still open."
+        },
+        {
+          "at": "2026-12-07T05:26:00Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Items (2)-(4) restated as operations/checkins/2026-12-07.md Q3-Q5"
         }
       ]
     },
@@ -4563,13 +4797,19 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-07T03:19:35Z",
-      "updatedAt": "2026-12-07T03:19:35Z",
+      "updatedAt": "2026-12-07T05:26:00Z",
       "checkpoints": [
         {
           "at": "2026-12-07T03:19:35Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-07T05:26:00Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Restated as operations/checkins/2026-12-07.md Q9-Q13"
         }
       ]
     },
@@ -4653,7 +4893,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-07T04:04:36Z",
-      "updatedAt": "2026-12-07T04:27:01Z",
+      "updatedAt": "2026-12-07T05:26:00Z",
       "checkpoints": [
         {
           "at": "2026-12-07T04:04:36Z",
@@ -4678,6 +4918,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "Publisher 2026-12-07: TikTok only (no Instagram yet); 8 pm Eastern. Three cover promos saved as Buffer drafts (Rex Fleet 12-12, Vikings 12-16, Azure Reach 12-19). Daily FoD release now drafts that evening's TikTok carousel. Open: approval cadence, captions/taglines, hashtags, which domain to name in captions."
+        },
+        {
+          "at": "2026-12-07T05:26:00Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Publisher 2026-12-07: plan on YouTube as a second channel. MKT updated the charter and calendar (Vikings I1 now 18 pages; read-through videos; YouTube Shorts plus direct long-form). Questions reduced to operations/checkins/2026-12-07.md Q40-Q49."
         }
       ]
     },
@@ -4687,7 +4933,7 @@
       "role": "web",
       "series": null,
       "priority": "P3",
-      "status": "queued",
+      "status": "review",
       "executor": {
         "platform": "claude-code",
         "context": "src/utils/routes.js builds /read/<slug>/<n>; routes.ts builds /read/<slug>/page/NNN. Marketing links use the .js form; confirm which the live site serves and remove the other."
@@ -4699,12 +4945,56 @@
       ],
       "approvalBoundary": "Website code; publisher merges.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "StarSplitterVisions #171, awaiting publisher merge"
+      ],
       "createdAt": "2026-12-07T04:04:36Z",
-      "updatedAt": "2026-12-07T04:04:36Z",
+      "updatedAt": "2026-12-07T05:25:59Z",
       "checkpoints": [
         {
           "at": "2026-12-07T04:04:36Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-07T05:25:59Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Started"
+        },
+        {
+          "at": "2026-12-07T05:25:59Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Submitted for review"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0111",
+      "title": "Check-in 2026-12-07: 6 merges and 50 questions",
+      "role": "publisher",
+      "series": null,
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "human",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher answers operations/checkins/2026-12-07.md (reply 'recs' or exceptions) and merges or declines the six listed PRs; COS turns answers into work"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-07T05:26:00Z",
+      "updatedAt": "2026-12-07T05:26:00Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-07T05:26:00Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
