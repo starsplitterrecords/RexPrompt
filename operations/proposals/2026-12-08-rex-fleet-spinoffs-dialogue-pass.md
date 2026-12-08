@@ -398,7 +398,9 @@ These are not entries. They are listed for the publisher to decide.
 
 No other caption in the batch uses "Then."
 
-## Questions for the publisher
+## Questions
+
+*Publisher 2026-12-08: naming questions (Rhea Orun/Calder, names reused across books, Far Lantern and Glass Horizon) are DEFERRED to a future pass under the name rules. Not decided now.* for the publisher
 
 1. **Between the Beacons: Rhea Orun or Rhea Calder?** The private survey captain is introduced as "Captain Rhea Orun" in Jia's P12 balloon and in the P12 panel plan. Her shelf record, her handle and the speaker labels on all 20 of her lines say "Captain Rhea Calder." Aegis Vigil already has a different Chief Rhea Calder. Recommended: make her **Rhea Orun** everywhere (shelf name, handle `@starsplit.rhea.orun`, speaker labels) and leave the dialogue as written. Alternative: keep Calder and change Jia's balloon to "Captain Rhea Calder. Private survey.," accepting two unrelated Rhea Calders in the same universe.
 2. **Name reuse across the Rex Fleet books.** These 13 books reuse many first and last names for unrelated people. Pell appears five times (Niko, Jonas, Joren, Oren, Iona) and Tomas six. Rhea appears five times (Solenne, Calder ×2, Kell, Malk) and Kade four (Imani, Elian, Tomas, Sera). Mira appears four times (Tann, Dace, Cale, Sen), and Imani, Korr, Nadi, Lysa and Renn three each. Released canon adds Billie Rusk beside Stormwell's Imani Rusk. Recommended: no change in this pass, and a separate naming pass later if you want one, starting with the pairs readers will meet side by side in the Academy line. Alternative: accept the reuse as a deliberately common naming culture.
