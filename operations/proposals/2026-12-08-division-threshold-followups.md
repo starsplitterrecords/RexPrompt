@@ -1,6 +1,6 @@
 # Division Threshold: dialogue pass follow-ups (proposal)
 
-**Status: NEEDS PUBLISHER APPROVAL.** Draft only. Nothing in this file is compiled.
+**Status: APPROVED AND COMPILED.** The publisher approved both drafts (I2 P01 and I2 P02) as written on 2026-12-08. WR compiled them into `data/shows/division-threshold-s1/pages_e02_compiled.json`, replacing each page's summary, panel plan and dialogue (including compiled entries 12–15). Each page keeps its existing performance and material direction text.
 **Prepared by:** WR, 2026-12-08
 **Source:** `2026-12-08-division-threshold-i01-i04-dialogue-pass.md`, Question 1 (approved as recommended: "rewrite I2 P01–P02 under OPS-0068").
 **Related:** OPS-0068 (Division Threshold I2: reconcile with the written-back I1).
