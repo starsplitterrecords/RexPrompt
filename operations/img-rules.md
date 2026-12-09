@@ -28,7 +28,10 @@ These rules ship as `RULES.md` in every work-order package. They are the only st
 
 ## Output
 
-- Generate at the tool's largest portrait size (currently 1024 × 1536). That is the draft. 2400 × 3840 masters are made later, outside this chat.
+- **Size: native 5:8 portrait.** Width divided by height must be exactly 0.625, for example 960 × 1536, 1000 × 1600 or 1200 × 1920. The minimum is 960 × 1536.
+- Generate at 5:8 from the start. A 2:3 image (such as 1024 × 1536), or any other ratio, is rejected, even if it would crop to 5:8.
+- If your tool cannot output 5:8, stop and say so before making any page.
+- State each page's pixel size when you present it.
 - One page per image. No stretching, squeezing, cropping to fit, added margins or bands.
 
 ## Lettering
