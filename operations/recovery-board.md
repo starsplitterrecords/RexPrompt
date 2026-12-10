@@ -22,6 +22,41 @@ Approved by the publisher on 2026-12-10. COS keeps this board current. Ledger: s
 
 The 12-09 5:8 packages for Rex Fleet I1, Backyard Rockets I3 and Division Threshold I1 are void, and so is every earlier Stardust I1 package. The 12-08 packages match the current recipes except for the size line.
 
+## Package table (2026-12-10)
+
+Packages hold at most **10 images** from now on (publisher, 2026-12-10). The four packages already out stay as sent.
+
+**Out, waiting to come back**
+
+| Package | Size | Out | Back | Still to come |
+|---|---|---|---|---|
+| Stardust I1 (12-10) | 2:3 | 14 | 0 | 14 |
+| Backyard Rockets I3 (12-08, SC01–A02_SC04) | 2:3 | 11 | 0 | 11 |
+| Rex Fleet I1 (12-08) | 2:3* | 21 | 1 | 20 |
+| Division Threshold I1 (12-08) | 2:3* | 7 | 1 | 6 |
+
+\* Policy says 5:8 for these two; publisher to decide whether to resend.
+
+**Revisions to send** (from QA of the 12-10 delivery)
+
+| Package | Size | Pages |
+|---|---|---|
+| Backyard Rockets I3 fixes | 2:3 | A03_SC03 (FIX); A02_SC06, A03_SC02, SC04, SC05, SC06, EDITOR_CLOSE (MINOR, if the publisher wants them redone) |
+| FoD V02 S11 "Weapons Check" | strip | S11 (FIX: staging in all 3 panels) |
+| Division Threshold I1 P06 | per DT decision | P06 (MINOR: director at the window wall in panel 5), or fold into a DT resend |
+
+**Revisions waiting to come back:** none besides the four packages above.
+
+**New packages to send** (gaps first: each finishes an issue)
+
+| Package | Size | Pages | Finishes |
+|---|---|---|---|
+| Gap batch 1 | per issue | RF_I02_CAST; SUN_S1E01_P08; DT_E001_INTRO, DT_E001_TEASER; VIK_S1E03_P19–P21; EFW_S1E01_EDITOR_OPEN, EFW_S1E01_S01 (10) | RF I2, SUN I1, DT I1, VIK I3, EFW I1 |
+| Gap batch 2 | per issue | SDS_S1E01_EDITOR, SDS_S1E01_TEASER; BR I1 and I2 cover, EDITOR_OPEN, EDITOR_CLOSE (8) | SDS I1, BR I1, BR I2 |
+| Sunforge I2 | 2:3 | P11–P20 (10), then the teaser | SUN I2 |
+| Full Performance I1 | 2:3 | cover, cast, P016–P044, closing editorial (32, in 4 batches) | RFFP I1 |
+| Next issues (AZR I3, RF I5, VIK I5, SDS I3 and on) | 5:8 | 10 at a time | publisher to pick the order; WR to confirm each issue's writing is approved |
+
 ## Order of work
 
 1. **Now:** close the four active packages. Stardust I1 comes first because of the 12-22 calendar.
