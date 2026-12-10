@@ -28,7 +28,8 @@ These rules ship as `RULES.md` in every work-order package. They are the only st
 
 ## Output
 
-- **Size: 1024 × 1536 portrait (2:3).** That is the tool's largest portrait size, and the standard for every page. State the pixel size when you present each page.
+- **Size: as stated at the top of the package's `ORDER.md`.** New issues are native 5:8 portrait (e.g. 992 × 1586). An issue that is already mostly 2:3 is finished at 1024 × 1536. FoD strips are 1774 × 887. A page in the other shape is rejected.
+- State the pixel size when you present each page.
 - One page per image. No stretching, squeezing, cropping to fit, added margins or bands.
 
 ## Lettering
