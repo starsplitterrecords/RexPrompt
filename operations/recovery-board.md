@@ -10,24 +10,21 @@ Approved by the publisher on 2026-12-10. COS keeps this board current. Ledger: s
 4. **Check facts in the files,** not from memory or the rules file, before saying something can't be done.
 5. **Track it here.** This board is the single list; chat is not.
 
-## Active packages
+## Active packages (2:3)
 
-| Issue | Package | Units | Status |
+| Issue | Package in use | Units | Status |
 |---|---|---|---|
-| Rex Fleet I1 | IMG-Rex-Fleet__rex-fleet-i01__2026-12-09.zip | 21 | out; RF_I01_EDITOR_OPEN came back 2:3 on 12-10 and was rejected |
-| Backyard Rockets I3 | IMG-Backyard-Rockets__backyard-rockets-s1-e03__2026-12-09.zip | 11 (SC01 to A02_SC04) | out |
-| Division Threshold I1 | IMG-Division-Threshold__division-threshold-s1-e01__2026-12-09.zip | 7 | out; DT_E001_P06 came back 2:3 on 12-10 and was rejected |
-| Stardust I1 | IMG-Stardust-Station__stardust-station__2026-12-09.zip (rebuilt after #676) | 22 | ready to send. **Deadline:** re-release before the next posting calendar (from 2026-12-22) |
+| Rex Fleet I1 | IMG-Rex-Fleet__rex-fleet-i01__2026-12-08.zip | 21 | out. RF_I01_EDITOR_OPEN delivered 12-10, in QA |
+| Backyard Rockets I3 | IMG-Backyard-Rockets__backyard-rockets-s1-e03__2026-12-08.zip (SC01 to A02_SC04); A02_SC05 onward and EDITOR_CLOSE came from an older work order | 11, plus 9 delivered | 9 delivered 12-10, in QA against current recipes |
+| Division Threshold I1 | IMG-Division-Threshold__division-threshold-s1-e01__2026-12-08.zip | 7 | out. DT_E001_P06 delivered 12-10, in QA |
+| Stardust I1 | IMG-Stardust-Station__stardust-station__2026-12-10.zip | 14 (P06–P17, P20, P21) | sent 12-10. The other 8 pages are approved. **Deadline:** re-release before the 12-22 posting calendar |
 
-Every 12-07 and 12-08 package for these four issues is void.
+The 12-09 5:8 packages for Rex Fleet I1, Backyard Rockets I3 and Division Threshold I1 are void, and so is every earlier Stardust I1 package. The 12-08 packages match the current recipes except for the size line.
 
 ## Order of work
 
 1. **Now:** close the four active packages. Stardust I1 comes first because of the 12-22 calendar.
-2. **Next:**
-   - Fix the cover template margins once for all series. The logo and issue box sits at the crop line.
-   - Set per-page crop offsets for the 53 tight pages and about 15 near misses from the 5:8 audit, then QA them.
-3. **Then:** redraw the remaining 5:8 failures, about 95, one issue at a time in release order. The heaviest are Rex Fleet I4, Rex Fleet Full Performance, Stardust I2, Sunforge I2 and Vikings I4.
+2. **5:8 work is withdrawn** (publisher, 2026-12-10). The audit below is kept for reference only. Nothing is redrawn for shape.
 4. **Background:** the daily FoD strip continues. Buffer stays on hold. The FoD schedule ends at strip 24 (12-24) unless V01 S25 is approved.
 
 ## Waiting on the publisher
