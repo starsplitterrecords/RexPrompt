@@ -297,7 +297,7 @@ if not any("Deka" in d.get("text", "") for d in discipline.get("dialogueInline",
 # Carry the same authenticated Fleet chain of command through the relief convoys.
 for issue, page_ids in (
     (5, ("RF_I05_P12",)),
-    (6, ("RF_I06_P04", "RF_I06_P09", "RF_I06_P15")),
+    (6, ("RF_I06_P04", "RF_I06_P09", "RF_I06_P14")),
 ):
     for page_id in page_ids:
         page = json.loads(page_blob(issue, page_id))
