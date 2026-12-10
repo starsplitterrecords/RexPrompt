@@ -1,16 +1,16 @@
-# Recovery board (5:8 and package reset)
+# Recovery board (package reset)
 
 Approved by the publisher on 2026-12-10. COS keeps this board current. Ledger: see the OPS item titled "Recovery board".
 
 ## Working rules
 
 1. **One active package per issue.** Nothing new goes out for an issue until its current package is closed. When a package is superseded, COS names the void zip in chat and moves it out of the working folder.
-2. **QA every delivery before reporting it.** Check lettering, characters, style and size. Any page that is not 5:8 (within 0.5%, minimum 960 × 1536) is rejected without further QA.
+2. **QA every delivery before reporting it.** Check lettering, characters, style and size. Pages are 1024 × 1536 (2:3). Publisher 2026-12-10: the 5:8 rule is withdrawn, and nothing is redrawn for shape.
 3. **Settle decisions before packaging.** Character looks, sizes and lines are fixed before a package is built, so packages don't change after they are sent.
 4. **Check facts in the files,** not from memory or the rules file, before saying something can't be done.
 5. **Track it here.** This board is the single list; chat is not.
 
-## Active packages (all native 5:8)
+## Active packages
 
 | Issue | Package | Units | Status |
 |---|---|---|---|
