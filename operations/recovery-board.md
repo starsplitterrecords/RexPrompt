@@ -73,7 +73,7 @@ IMG's own queue is out of date. COS keeps the queue on this board, and IMG works
 | Vikings: prepare next issue | I3 P19–P21 sent 12-10 (2:3). I5 is next (5:8), after WR's writing check. |
 | Shattering: missing cover | **Out of date.** The I1 cover is approved (25 of 25). |
 | Echoes: production checkpoint | **On hold.** Story audit 12-10; 5 publisher questions open. Gap zip held. |
-| Fracture: production checkpoint | **Not a registered series** in RexPrompt. Publisher to say what it refers to. |
+| Fracture: production checkpoint | **Not relevant:** a far-future project (publisher, 12-10). Removed from the queue. |
 | (missing from IMG's list) Division Threshold | 6 of 7 pages still out (12-08). INTRO and TEASER gap zip held. Story audit 12-10; 5 questions open. |
 
 ## Order of work

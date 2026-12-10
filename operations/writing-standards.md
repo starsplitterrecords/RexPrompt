@@ -10,6 +10,12 @@ WR reads this before drafting or revising any script, and checks every draft aga
 - Summaries and art directions stage people acting, not people reading orders, records or screens.
 - The story has to make sense to a first-time reader: name things plainly, give motives, and make each event follow from the one before (2026-12-10: "the writing in both of those doesn't really make sense").
 
+## Cargo, timing and paperwork
+
+- **2026-12-10:** "There is too much of a focus on 'grain'. it could be supplies. medicine, freight, cargo, trade materials, industrial or maintenance components, scrubber filters, heaters, even water where that makes sense. all kind of thing can be cargo."
+- **2026-12-10:** "'windows' as scheduling slots is kind of opaque and obscure, and not the common use of the word... (and scheduling is not a good dramatic device by the way)." A window is something you look through. Never use it for timing; say what you mean: "twenty minutes", "before the field shifts", "the next crossing".
+- **2026-12-10:** "we need to be conscious that scheduling coordination and archive reviews are not interesting." Don't build scenes on scheduling, bookings, record reconciliation or archive review. If a plot needs one, keep it short and put the drama in what people do and feel.
+
 ## No slogan lines
 
 - **2026-12-10:** "'Inspect the cases. Not the people.' thats dumb writing. I don't like this kind of thing."
