@@ -215,8 +215,7 @@ def main():
         *(["**Regeneration:** these units replace existing approved pages. Do not look at or reuse the pages being replaced; "
            "the references below are the only approved art to match."] if replaced else []),
         "",
-        "**Output size: native 5:8 portrait (width ÷ height = 0.625 within 0.5%, e.g. 992 × 1586), at least 960 × 1536.** "
-        "2:3 images such as 1024 × 1536 are rejected. See `RULES.md`, Output.",
+        "**Output size: 1024 × 1536 portrait (2:3).** See `RULES.md`, Output.",
         "",
         f"Follow `RULES.md` (version {rules_version}) for every unit. It covers receiving the package, one unit per page, "
         f"sources, output size, lettering and how to present each page.",
