@@ -32,6 +32,12 @@ These rules ship as `RULES.md` in every work-order package. They are the only st
 - State the pixel size when you present each page.
 - One page per image. No stretching, squeezing, cropping to fit, added margins or bands.
 
+## Acting and props
+
+- **Characters are actors, not portraits.** Use reference sheets and portraits for identity only (face, hair, build, costume). Never copy their pose or expression.
+- Bodies are in motion, doing a physical task, with expressions specific to the moment. Vary the camera angle and shot size, with at most one head-and-shoulders talking panel per page. People handle props and each other, listeners react, and background people are busy with their own lives.
+- **Keep these to a minimum** unless the recipe says the story needs one: hanging banners, holographic or glowing displays and screens, paper records and legal documents, and signs with readable text or symbols.
+
 ## Lettering
 
 - Letter exactly the recipe's lines, in its order, each balloon's tail on its speaker.
