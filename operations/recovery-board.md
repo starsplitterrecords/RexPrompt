@@ -51,7 +51,7 @@ Packages hold at most **10 images** from now on (publisher, 2026-12-10). The fou
 
 | Package | Size | Pages | Finishes |
 |---|---|---|---|
-| Gap batch 1 | per issue | **Sent 12-10:** RF_I02_CAST (5:8); SUN_S1E01_P08 (5:8); VIK_S1E03_P19–P21 (2:3); EFW_S1E01_EDITOR_OPEN, EFW_S1E01_S01 (5:8). **Held:** DT_E001_INTRO, DT_E001_TEASER (5:8) until the 12-08 DT package closes (publisher, 12-10); zip in COS scratchpad `held-packages/` | RF I2, SUN I1, VIK I3, EFW I1; DT I1 when released |
+| Gap batch 1 | per issue | **Sent 12-10:** RF_I02_CAST (5:8); SUN_S1E01_P08 (5:8); VIK_S1E03_P19–P21 (2:3). **Held:** DT_E001_INTRO, DT_E001_TEASER (5:8) until the 12-08 DT package closes; EFW_S1E01_EDITOR_OPEN, EFW_S1E01_S01 (5:8) until Echoes has had its character pass (publisher, 12-10); zip in COS scratchpad `held-packages/` | RF I2, SUN I1, VIK I3; DT I1 and EFW I1 when released |
 | Gap batch 2 | per issue | SDS_S1E01_EDITOR, SDS_S1E01_TEASER; BR I1 and I2 cover, EDITOR_OPEN, EDITOR_CLOSE (8) | SDS I1, BR I1, BR I2 |
 | Sunforge I2 | 2:3 | P11–P20 (10), then the teaser | SUN I2 |
 | Full Performance I1 | 2:3 | cover, cast, P016–P044, closing editorial (32, in 4 batches) | RFFP I1 |
