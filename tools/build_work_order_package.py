@@ -67,6 +67,56 @@ def latest_released_pdf(visions, slug, current_number):
     return best[1] if best else None
 
 
+SIZE_LINES = {
+    "5:8": "**Output size: native 5:8 portrait, e.g. 992 × 1586 (width ÷ height = 0.625 within 0.5%).** 2:3 is rejected for this issue.",
+    "2:3": "**Output size: 1024 × 1536 portrait (2:3).** This issue is being finished at 2:3; 5:8 is rejected for this issue.",
+    "strip": "**Output size: 1774 × 887 landscape strip**, matching the approved strips.",
+}
+
+
+def image_size(path):
+    """(width, height) of a PNG or JPEG without third-party libraries."""
+    data = Path(path).read_bytes()
+    if data[:8] == b"\x89PNG\r\n\x1a\n":
+        return int.from_bytes(data[16:20], "big"), int.from_bytes(data[20:24], "big")
+    i = 2
+    while i < len(data):
+        if data[i] != 0xFF:
+            i += 1
+            continue
+        marker = data[i + 1]
+        if marker in (0xC0, 0xC1, 0xC2):
+            return int.from_bytes(data[i + 7:i + 9], "big"), int.from_bytes(data[i + 5:i + 7], "big")
+        i += 2 + int.from_bytes(data[i + 2:i + 4], "big")
+    return None
+
+
+def choose_size(requested, approved_drafts):
+    """Publisher 2026-12-10: new packages are 5:8; an issue already mostly 2:3 is finished at 2:3."""
+    counts = {"2:3": 0, "5:8": 0, "strip": 0, "other": 0}
+    for d in approved_drafts:
+        try:
+            wh = image_size(ROOT / d["image"])
+        except OSError:
+            wh = None
+        if not wh:
+            continue
+        r = wh[0] / wh[1]
+        if r > 1.2:
+            counts["strip"] += 1
+        elif abs(r - 0.625) / 0.625 <= 0.01:
+            counts["5:8"] += 1
+        elif abs(r - 2 / 3) / (2 / 3) <= 0.02:
+            counts["2:3"] += 1
+        else:
+            counts["other"] += 1
+    if requested != "auto":
+        return requested, counts
+    if counts["strip"] and counts["strip"] >= counts["2:3"] + counts["5:8"]:
+        return "strip", counts
+    return ("2:3" if counts["2:3"] > counts["5:8"] else "5:8"), counts
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--issue", required=True)
@@ -74,6 +124,9 @@ def main():
     ap.add_argument("--out", required=True)
     ap.add_argument("--visions", default=str(ROOT.parent / "starsplittervisions"))
     ap.add_argument("--chat")
+    ap.add_argument("--size", choices=["auto", "5:8", "2:3"], default="auto",
+                    help="Output shape. auto (default): finish an issue that is already mostly 2:3 at 2:3; "
+                         "everything else, including new issues, is 5:8 (publisher, 2026-12-10)")
     ap.add_argument("--regenerate", action="store_true",
                     help="The listed --units replace existing approved drafts: never use those drafts as references")
     a = ap.parse_args()
@@ -94,6 +147,7 @@ def main():
     drafts = {k: d for k, d in drafts.items()
               if not (d["seriesId"] == series and d["issueId"] == issue and d["recipeId"] in replaced)}
     approved = {d["recipeId"]: d for d in drafts.values() if d["seriesId"] == series and d["issueId"] == issue}
+    size, shape_counts = choose_size(a.size, approved.values())
     units = a.units or [u for u in order if u not in approved]
     stray = [u for u in units if u not in order]
     if stray:
@@ -215,7 +269,7 @@ def main():
         *(["**Regeneration:** these units replace existing approved pages. Do not look at or reuse the pages being replaced; "
            "the references below are the only approved art to match."] if replaced else []),
         "",
-        "**Output size: 1024 × 1536 portrait (2:3).** See `RULES.md`, Output.",
+        SIZE_LINES[size] + (f" (Approved pages in this issue: {shape_counts['2:3']} at 2:3, {shape_counts['5:8']} at 5:8.)" if size != "strip" else "") + " See `RULES.md`, Output.",
         "",
         f"Follow `RULES.md` (version {rules_version}) for every unit. It covers receiving the package, one unit per page, "
         f"sources, output size, lettering and how to present each page.",
@@ -246,7 +300,7 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     chat_slug = re.sub(r"[^A-Za-z0-9]+", "-", chat).strip("-")
     zpath = out / f"{chat_slug}__{issue}__{today}.zip"
-    manifest = {"schemaVersion": 1, "issue": a.issue, "chat": chat, "prepared": today, "rulesVersion": rules_version, "units": plan,
+    manifest = {"schemaVersion": 1, "issue": a.issue, "chat": chat, "prepared": today, "rulesVersion": rules_version, "outputSize": size, "units": plan,
                 "keeper": keeper_files, "releasedPdf": pdf_arc, "files": {}}
     with zipfile.ZipFile(zpath, "w", zipfile.ZIP_DEFLATED) as z:
         for p in plan:
