@@ -12,9 +12,17 @@ Publisher, 2026-12-10: "the acting needs to be dictated by the page, not the ref
 - **Background:** plain neutral. Name label only; no other text.
 - **Style and size:** the series' current approved page style; 1536 × 1024 landscape.
 
+## Canon crops come first
+
+Publisher, 2026-12-10: "the image references for the core are coming out badly. they should consistent with previous cannon... I think we need to use images clipped from the previous generations, even if the style is different."
+
+- Every reference request sends IMG 2–4 crops from released pages (first choice) or approved drafts showing that setting or character, together with the prompt. The prompt opens: "Match the attached canon crops for architecture, layout, materials and color; render in the current <series> page style."
+- Where shelf text contradicts canon, canon wins (apart from the publisher's prop rules and later publisher decisions), and CAN proposes a text fix.
+- A setting or character with no canon image is marked prompt-only.
+
 ## Setting references
 
-The publisher likes these as they are (2026-12-10).
+The publisher likes the format (2026-12-10).
 
 - One establishing image per setting, in the series' current approved page style, with people going about their business for scale.
 - Each prompt carries the setting's signature: materials, light, scale, landmark and texture of use.
