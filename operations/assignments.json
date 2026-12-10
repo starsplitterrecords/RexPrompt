@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-08T13:24:06Z",
+  "updatedAt": "2026-12-10T02:55:11Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -6061,6 +6061,38 @@
           "by": "cos",
           "status": "done",
           "note": "Verified complete"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0129",
+      "title": "Recovery board: 5:8 reset and package discipline",
+      "role": "cos",
+      "series": null,
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "operations/recovery-board.md, approved by the publisher 2026-12-10"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Four active packages (RF I1, BR I3, DT I1, SDS I1) closed with QA-passed 5:8 pages",
+        "Cover template margins fixed and crop offsets set for tight/near-miss pages",
+        "Remaining 5:8 failures redrawn issue by issue in release order"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-10T02:55:11Z",
+      "updatedAt": "2026-12-10T02:55:11Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-10T02:55:11Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
         }
       ]
     }
