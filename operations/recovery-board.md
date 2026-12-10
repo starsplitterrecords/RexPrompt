@@ -57,6 +57,25 @@ Packages hold at most **10 images** from now on (publisher, 2026-12-10). The fou
 | Full Performance I1 | 2:3 | cover, cast, P016–P044, closing editorial (32, in 4 batches) | RFFP I1 |
 | Next issues (AZR I3, RF I5, VIK I5, SDS I3 and on) | 5:8 | 10 at a time | publisher to pick the order; WR to confirm each issue's writing is approved |
 
+## IMG queue reconciliation (2026-12-10)
+
+IMG's own queue is out of date. COS keeps the queue on this board, and IMG works only from packages COS sends.
+
+| IMG item | Status now |
+|---|---|
+| Backyard Rockets: finish I3 | **Active.** 11 pages out (12-08 package, 2:3). Of the 9 delivered 12-10: A02_SC05 and A03_SC01 passed QA and await the publisher's approval. A03_SC03 needs a fix; 6 have minor notes, and the publisher decides whether to redo them. |
+| Low Tide: resume at P05 | **Out of date.** Chapter 1 is complete (27 of 27). Chapter 2 is next, once WR confirms its writing is approved. |
+| FoD: finish S11 and continue | **S11:** the publisher must choose redo or accept (QA: staging fix). **Daily releases:** COS runs them (strip 10 out 12-10). The V01 schedule ends at S24 unless V01 S25 is approved. |
+| Azure Reach: resume | I1 and I2 complete. I3 is a new issue (5:8). Not queued until WR checks the writing. |
+| Sunforge: resume I2 | **Queued** after the current packages: P11–P20 (10, 2:3), then the teaser. The I1 P08 gap was sent 12-10. |
+| Rex Fleet: reconcile I4 | **Out of date.** I4 is complete (36 of 36). Rex Fleet now: I1 approved as working draft 12-10, with a 10-page redo after the new setting text (P15, P16, P14, P17, P08, P13, P04, P06, P09, P07) and EDITOR_OPEN at 5:8. I2 CAST was sent 12-10. I5–I12 are held for the rewrite. |
+| Stardust: resume I2 | **Out of date.** I2 is complete (25 of 25). Active: the I1 redo, 14 pages out (12-10, 2:3). |
+| Vikings: prepare next issue | I3 P19–P21 sent 12-10 (2:3). I5 is next (5:8), after WR's writing check. |
+| Shattering: missing cover | **Out of date.** The I1 cover is approved (25 of 25). |
+| Echoes: production checkpoint | **On hold.** Story audit 12-10; 5 publisher questions open. Gap zip held. |
+| Fracture: production checkpoint | **Not a registered series** in RexPrompt. Publisher to say what it refers to. |
+| (missing from IMG's list) Division Threshold | 6 of 7 pages still out (12-08). INTRO and TEASER gap zip held. Story audit 12-10; 5 questions open. |
+
 ## Order of work
 
 1. **Now:** close the four active packages. Stardust I1 comes first because of the 12-22 calendar.
