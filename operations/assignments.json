@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-12T03:18:43Z",
+  "updatedAt": "2026-12-12T12:33:37Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -1085,7 +1085,7 @@
       "role": "cos",
       "series": null,
       "priority": "P1",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": "Claude Code session"
@@ -1100,9 +1100,11 @@
       "dependsOn": [
         "OPS-0003"
       ],
-      "evidence": [],
+      "evidence": [
+        "Control board snapshot 2026-12-06 merged as 702cd37b (#574); findings ledgered as QA assignments in #573 (032ed82c). Superseded by the 2026-12-12 audit."
+      ],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-11-28T16:42:48Z",
+      "updatedAt": "2026-12-12T12:31:23Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -1115,6 +1117,12 @@
           "by": "cos",
           "status": "queued",
           "note": "Will be performed by the scheduled run on 2026-12-05"
+        },
+        {
+          "at": "2026-12-12T12:31:23Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified on RexPrompt main 465c9d06"
         }
       ]
     },
@@ -2656,7 +2664,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-29T17:15:23Z",
-      "updatedAt": "2026-12-01T16:18:43Z",
+      "updatedAt": "2026-12-12T12:31:24Z",
       "checkpoints": [
         {
           "at": "2026-11-29T17:15:23Z",
@@ -2693,6 +2701,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "2026-12-01 status sweep: strip 1 released manually; new task fires into the COS session; first automated release 2026-12-02 to verify"
+        },
+        {
+          "at": "2026-12-12T12:31:24Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Audit 2026-12-12: strips 7-12 released on Visions main (048a7f8, a0ba30f, 0a3c254, d8ff93c, ed02357, ffd32b8). Strip 11 (2026-12-11) landed at 03:14 UTC 12-12, about 16 hours late; the others at about 06:16 ET. The release depends on the COS session; the permanent fix (scheduled task with push access) is still open. Schedule ends with strip 24 on 2026-12-24."
         }
       ]
     },
@@ -3210,7 +3224,7 @@
       "role": "publisher",
       "series": null,
       "priority": "P1",
-      "status": "review",
+      "status": "blocked",
       "executor": {
         "platform": "human",
         "context": "Publisher"
@@ -3226,7 +3240,7 @@
         "RexPrompt PR #509"
       ],
       "createdAt": "2026-11-30T18:07:04Z",
-      "updatedAt": "2026-12-02T20:46:48Z",
+      "updatedAt": "2026-12-12T12:31:23Z",
       "checkpoints": [
         {
           "at": "2026-11-30T18:07:04Z",
@@ -3245,8 +3259,20 @@
           "by": "cos",
           "status": "review",
           "note": "Publisher 2026-12-02: clear where the keeper is clear. Four cleared in #509 (SUN P08, DT INTRO, LT EDITOR_OPEN, RF I2 CAST); the other three were fixed earlier."
+        },
+        {
+          "at": "2026-12-12T12:31:23Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on publisher: Audit 2026-12-12: SHA-256 at RexPrompt 465c9d06 shows RF_I03_P08 still byte-identical to RF_I03_P07 and RF_I03_P10 to RF_I03_P11 (manifest entries dated 2026-10-10). The 12-01 note 'fixed by regeneration' never reached the manifest. Publisher: clear RF_I03_P08 and RF_I03_P10 (Clear Approved Draft), or approve replacement images. Until then Rex Fleet I3 is 35/35 by count but 33 distinct."
         }
-      ]
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "publisher-decision",
+        "detail": "Audit 2026-12-12: SHA-256 at RexPrompt 465c9d06 shows RF_I03_P08 still byte-identical to RF_I03_P07 and RF_I03_P10 to RF_I03_P11 (manifest entries dated 2026-10-10). The 12-01 note 'fixed by regeneration' never reached the manifest. Publisher: clear RF_I03_P08 and RF_I03_P10 (Clear Approved Draft), or approve replacement images. Until then Rex Fleet I3 is 35/35 by count but 33 distinct.",
+        "since": "2026-12-12T12:31:23Z"
+      }
     },
     {
       "id": "OPS-0067",
@@ -3658,7 +3684,7 @@
       "role": "wr",
       "series": "division-threshold",
       "priority": "P1",
-      "status": "review",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": "WR Div"
@@ -3671,10 +3697,11 @@
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
       "evidence": [
-        "Deliverable merged #501; publisher option A compiled #512; image regeneration remains (OPS-0044)"
+        "Deliverable merged #501; publisher option A compiled #512; image regeneration remains (OPS-0044)",
+        "operations/division-threshold/i01-critique-fixes.md merged in #501 (c7b82cf3); publisher option A compiled in #512 (785dbef9). Image regeneration is tracked in OPS-0044."
       ],
       "createdAt": "2026-12-01T18:02:39Z",
-      "updatedAt": "2026-12-07T05:25:59Z",
+      "updatedAt": "2026-12-12T12:31:23Z",
       "checkpoints": [
         {
           "at": "2026-12-01T18:02:39Z",
@@ -3693,6 +3720,12 @@
           "by": "cos",
           "status": "review",
           "note": "Submitted for review"
+        },
+        {
+          "at": "2026-12-12T12:31:23Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified on RexPrompt main 465c9d06"
         }
       ]
     },
@@ -3702,7 +3735,7 @@
       "role": "publisher",
       "series": "sunforge-outlaw",
       "priority": "P2",
-      "status": "review",
+      "status": "done",
       "executor": {
         "platform": "human",
         "context": "Publisher"
@@ -3715,10 +3748,11 @@
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
       "evidence": [
-        "RexPrompt PR #510"
+        "RexPrompt PR #510",
+        "Publisher decision 2026-12-02 compiled in #510 (cdfb53ab) on RexPrompt main"
       ],
       "createdAt": "2026-12-01T18:12:39Z",
-      "updatedAt": "2026-12-02T20:46:48Z",
+      "updatedAt": "2026-12-12T12:31:23Z",
       "checkpoints": [
         {
           "at": "2026-12-01T18:12:39Z",
@@ -3737,6 +3771,12 @@
           "by": "cos",
           "status": "review",
           "note": "Publisher 2026-12-02: one merged rider, speaker-only change, first sighting I2 P20, distant sightings later, I2 cover redo. Compiled in #510."
+        },
+        {
+          "at": "2026-12-12T12:31:23Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified on RexPrompt main 465c9d06"
         }
       ]
     },
@@ -5674,7 +5714,7 @@
       "role": "mkt",
       "series": null,
       "priority": "P3",
-      "status": "queued",
+      "status": "blocked",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -5688,15 +5728,27 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-07T18:32:55Z",
-      "updatedAt": "2026-12-07T18:32:55Z",
+      "updatedAt": "2026-12-12T12:31:40Z",
       "checkpoints": [
         {
           "at": "2026-12-07T18:32:55Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-12T12:31:40Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on publisher: TikTok/Buffer on hold since 2026-12-07, 'probably until the weekend of Dec 12-13'. Publisher: resume or keep holding; decide the strip 7 Buffer draft (delete or keep)."
         }
-      ]
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "publisher-decision",
+        "detail": "TikTok/Buffer on hold since 2026-12-07, 'probably until the weekend of Dec 12-13'. Publisher: resume or keep holding; decide the strip 7 Buffer draft (delete or keep).",
+        "since": "2026-12-12T12:31:40Z"
+      }
     },
     {
       "id": "OPS-0123",
@@ -5704,7 +5756,7 @@
       "role": "qa",
       "series": null,
       "priority": "P2",
-      "status": "in_progress",
+      "status": "blocked",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -5718,7 +5770,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-07T18:34:40Z",
-      "updatedAt": "2026-12-08T13:24:06Z",
+      "updatedAt": "2026-12-12T12:31:40Z",
       "checkpoints": [
         {
           "at": "2026-12-07T18:34:40Z",
@@ -5779,8 +5831,20 @@
           "by": "cos",
           "status": "in_progress",
           "note": "2026-12-08: P01/P03/P04/P10/P12/P13 approved and stored (c23fce2c). P02/P05/P06/P07/P08/P09/P11/P14 were lettered from the held 12-07 package; re-letter list sent (P10/P12/P13 also re-lettered for an upright face). P15-P22 pending."
+        },
+        {
+          "at": "2026-12-12T12:31:40Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on publisher: Reported in the COS session 2026-12-12 (not yet in the repo): IMG returned the 14-page Stardust I1 redo (P06-P17, P20, P21). QA: 13 pass, P14 minor/fix. Publisher: approve the 13 passing pages so they can be stored; P14 goes back to IMG. Deadline: re-release before the 12-22 posting calendar."
         }
-      ]
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "publisher-decision",
+        "detail": "Reported in the COS session 2026-12-12 (not yet in the repo): IMG returned the 14-page Stardust I1 redo (P06-P17, P20, P21). QA: 13 pass, P14 minor/fix. Publisher: approve the 13 passing pages so they can be stored; P14 goes back to IMG. Deadline: re-release before the 12-22 posting calendar.",
+        "since": "2026-12-12T12:31:40Z"
+      }
     },
     {
       "id": "OPS-0124",
@@ -5804,7 +5868,7 @@
         "Proposal operations/proposals/2026-12-07-azure-reach-i01-dialogue-pass.md (#630): 95 entries (40 meta-jokes, 46 unclear, 9 inconsistent); released P18 duplicates P15"
       ],
       "createdAt": "2026-12-07T18:56:35Z",
-      "updatedAt": "2026-12-07T20:13:11Z",
+      "updatedAt": "2026-12-12T12:31:24Z",
       "checkpoints": [
         {
           "at": "2026-12-07T18:56:35Z",
@@ -5835,6 +5899,12 @@
           "by": "cos",
           "status": "review",
           "note": "WR #637 compiles all 95 entries and Q1-Q6, A2-A4; awaiting publisher merge; re-letter list ready for IMG after merge"
+        },
+        {
+          "at": "2026-12-12T12:31:24Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Audit 2026-12-12: compile #637 merged (33cb9fff). Remaining: IMG re-letters the released Azure I1 pages; not started in any durable record."
         }
       ]
     },
@@ -5844,7 +5914,7 @@
       "role": "wr",
       "series": null,
       "priority": "P1",
-      "status": "in_progress",
+      "status": "blocked",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -5858,7 +5928,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-07T19:07:18Z",
-      "updatedAt": "2026-12-08T01:03:38Z",
+      "updatedAt": "2026-12-12T12:31:40Z",
       "checkpoints": [
         {
           "at": "2026-12-07T19:07:18Z",
@@ -5907,8 +5977,20 @@
           "by": "cos",
           "status": "in_progress",
           "note": "Rex Fleet I1 regeneration package built 2026-12-08 (21 units, cover kept), with released P03/P05/P13 style refs; sent to publisher."
+        },
+        {
+          "at": "2026-12-12T12:31:40Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on publisher: Reported in the COS session 2026-12-12 (not yet in the repo): IMG returned the 10-page Rex Fleet I1 redo (P04, P06-P09, P13-P17) at 5:8. QA: all 10 pass. Publisher: approve them so they can be stored over the 12-10 working draft."
         }
-      ]
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "publisher-decision",
+        "detail": "Reported in the COS session 2026-12-12 (not yet in the repo): IMG returned the 10-page Rex Fleet I1 redo (P04, P06-P09, P13-P17) at 5:8. QA: all 10 pass. Publisher: approve them so they can be stored over the 12-10 working draft.",
+        "since": "2026-12-12T12:31:40Z"
+      }
     },
     {
       "id": "OPS-0126",
@@ -6070,7 +6152,7 @@
       "role": "cos",
       "series": null,
       "priority": "P1",
-      "status": "queued",
+      "status": "blocked",
       "executor": {
         "platform": "claude-code",
         "context": "operations/recovery-board.md, approved by the publisher 2026-12-10"
@@ -6086,15 +6168,27 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-10T02:55:11Z",
-      "updatedAt": "2026-12-10T02:55:11Z",
+      "updatedAt": "2026-12-12T12:31:40Z",
       "checkpoints": [
         {
           "at": "2026-12-10T02:55:11Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-12T12:31:40Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on publisher: Division Threshold I1 output size: finish at 2:3 or resend at 5:8 (issue is 26 of 27 at 5:8). Reported 2026-12-12: the six DT I1 replacements came back QA 2 minor, 2 fix, 2 redo, and the package carried the wrong reference images. Also open on this board: BR I3 12-08 returns all 11 rejected by QA (recipes stale against BR-R1/BR-R2), SDS I1 and RF I1 returns awaiting approval (OPS-0123, OPS-0125)."
         }
-      ]
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "publisher-decision",
+        "detail": "Division Threshold I1 output size: finish at 2:3 or resend at 5:8 (issue is 26 of 27 at 5:8). Reported 2026-12-12: the six DT I1 replacements came back QA 2 minor, 2 fix, 2 redo, and the package carried the wrong reference images. Also open on this board: BR I3 12-08 returns all 11 rejected by QA (recipes stale against BR-R1/BR-R2), SDS I1 and RF I1 returns awaiting approval (OPS-0123, OPS-0125).",
+        "since": "2026-12-12T12:31:40Z"
+      }
     },
     {
       "id": "OPS-0130",
@@ -6165,7 +6259,7 @@
       "role": "cos",
       "series": null,
       "priority": "P1",
-      "status": "queued",
+      "status": "blocked",
       "executor": {
         "platform": "claude-code",
         "context": "WR audit 2026-12-10 (32 sense problems): 1 what the program is and wants; 2 Ostra's story or six-lead ensemble; 3 why each lead gets involved (accept Lucy, Nathan calibration, Kellen's signed report?); 4 how much plain explaining, and the jargon; 5 how much time I2 covers. I2 P03-P05 drafts and the I1 lettering adds are provisional until answered."
@@ -6180,15 +6274,33 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-10T04:06:55Z",
-      "updatedAt": "2026-12-10T04:06:55Z",
+      "updatedAt": "2026-12-12T12:32:08Z",
       "checkpoints": [
         {
           "at": "2026-12-10T04:06:55Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-12T12:31:33Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on OPS-0150: Publisher answers recorded in operations/publisher-decisions-2026-12-11.md (#708) and the full sheet operations/publisher-decision-sheet-2026-12-10.md (#709). WR Option B drafts delivered 2026-12-12 outside the repo (/home/user/WR-Drafts-2026-12-12); they wait on the publisher's review under OPS-0150, then WR compiles."
+        },
+        {
+          "at": "2026-12-12T12:32:08Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on publisher: Answers recorded (#708, #709). WR Option B drafts delivered 2026-12-12 (/home/user/WR-Drafts-2026-12-12, outside the repo). Waiting on the publisher's review of the packet under OPS-0150; WR compiles after approval. (Re-pointed from OPS-0150: a block on an assignment id is not followed to the publisher on the dashboard.)"
         }
-      ]
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "publisher-decision",
+        "detail": "Answers recorded (#708, #709). WR Option B drafts delivered 2026-12-12 (/home/user/WR-Drafts-2026-12-12, outside the repo). Waiting on the publisher's review of the packet under OPS-0150; WR compiles after approval. (Re-pointed from OPS-0150: a block on an assignment id is not followed to the publisher on the dashboard.)",
+        "since": "2026-12-12T12:32:08Z"
+      }
     },
     {
       "id": "OPS-0133",
@@ -6196,7 +6308,7 @@
       "role": "cos",
       "series": null,
       "priority": "P1",
-      "status": "queued",
+      "status": "blocked",
       "executor": {
         "platform": "claude-code",
         "context": "WR audit 2026-12-10: 1 what the war was and what the fracture is; 2 what the Reset did to Theo and Rae, and how long ago; 3 who Adrian is and what he wants; 4 who Theo and Rae are outside the mystery, and whether Vark and Caelum recur; 5 keep the approved I1/I2 S02 art (light re-letter plus added pages) or rewrite and set some aside. File: COS scratchpad efw-story-sense/00-story-sense.md"
@@ -6211,15 +6323,33 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-10T04:07:18Z",
-      "updatedAt": "2026-12-10T04:07:18Z",
+      "updatedAt": "2026-12-12T12:32:08Z",
       "checkpoints": [
         {
           "at": "2026-12-10T04:07:18Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-12T12:31:33Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on OPS-0150: Publisher answers recorded in operations/publisher-decisions-2026-12-11.md (#708) and the full sheet operations/publisher-decision-sheet-2026-12-10.md (#709). WR Option B drafts delivered 2026-12-12 outside the repo (/home/user/WR-Drafts-2026-12-12); they wait on the publisher's review under OPS-0150, then WR compiles."
+        },
+        {
+          "at": "2026-12-12T12:32:08Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on publisher: Answers recorded (#708, #709). WR Option B drafts delivered 2026-12-12 (/home/user/WR-Drafts-2026-12-12, outside the repo). Waiting on the publisher's review of the packet under OPS-0150; WR compiles after approval. (Re-pointed from OPS-0150: a block on an assignment id is not followed to the publisher on the dashboard.)"
         }
-      ]
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "publisher-decision",
+        "detail": "Answers recorded (#708, #709). WR Option B drafts delivered 2026-12-12 (/home/user/WR-Drafts-2026-12-12, outside the repo). Waiting on the publisher's review of the packet under OPS-0150; WR compiles after approval. (Re-pointed from OPS-0150: a block on an assignment id is not followed to the publisher on the dashboard.)",
+        "since": "2026-12-12T12:32:08Z"
+      }
     },
     {
       "id": "OPS-0134",
@@ -6367,7 +6497,7 @@
       "role": "wr",
       "series": null,
       "priority": "P1",
-      "status": "queued",
+      "status": "blocked",
       "executor": {
         "platform": "claude-code",
         "context": "Report /tmp/claude-0/-home-user/a18e749b-af21-5b21-8d8b-600c94186d30/scratchpad/dt-story-check/00-story-check.md (6 questions: face of the system, backstories, timeline captions, jargon, rewrite scope, evidence without paper/screens)."
@@ -6382,15 +6512,33 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-10T15:24:04Z",
-      "updatedAt": "2026-12-10T15:24:04Z",
+      "updatedAt": "2026-12-12T12:32:08Z",
       "checkpoints": [
         {
           "at": "2026-12-10T15:24:04Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-12T12:31:33Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on OPS-0150: Publisher answers recorded in operations/publisher-decisions-2026-12-11.md (#708) and the full sheet operations/publisher-decision-sheet-2026-12-10.md (#709). WR Option B drafts delivered 2026-12-12 outside the repo (/home/user/WR-Drafts-2026-12-12); they wait on the publisher's review under OPS-0150, then WR compiles."
+        },
+        {
+          "at": "2026-12-12T12:32:08Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on publisher: Answers recorded (#708, #709). WR Option B drafts delivered 2026-12-12 (/home/user/WR-Drafts-2026-12-12, outside the repo). Waiting on the publisher's review of the packet under OPS-0150; WR compiles after approval. (Re-pointed from OPS-0150: a block on an assignment id is not followed to the publisher on the dashboard.)"
         }
-      ]
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "publisher-decision",
+        "detail": "Answers recorded (#708, #709). WR Option B drafts delivered 2026-12-12 (/home/user/WR-Drafts-2026-12-12, outside the repo). Waiting on the publisher's review of the packet under OPS-0150; WR compiles after approval. (Re-pointed from OPS-0150: a block on an assignment id is not followed to the publisher on the dashboard.)",
+        "since": "2026-12-12T12:32:08Z"
+      }
     },
     {
       "id": "OPS-0139",
@@ -6398,7 +6546,7 @@
       "role": "wr",
       "series": null,
       "priority": "P1",
-      "status": "queued",
+      "status": "blocked",
       "executor": {
         "platform": "claude-code",
         "context": "Report /tmp/claude-0/-home-user/a18e749b-af21-5b21-8d8b-600c94186d30/scratchpad/efw-story-sense/00-story-sense.md (5 questions: war/fracture, Reset, Adrian, Theo/Rae/Vark/Caelum, keep I1 art)."
@@ -6413,15 +6561,33 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-10T15:24:04Z",
-      "updatedAt": "2026-12-10T15:24:04Z",
+      "updatedAt": "2026-12-12T12:32:08Z",
       "checkpoints": [
         {
           "at": "2026-12-10T15:24:04Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-12T12:31:33Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on OPS-0150: Publisher answers recorded in operations/publisher-decisions-2026-12-11.md (#708) and the full sheet operations/publisher-decision-sheet-2026-12-10.md (#709). WR Option B drafts delivered 2026-12-12 outside the repo (/home/user/WR-Drafts-2026-12-12); they wait on the publisher's review under OPS-0150, then WR compiles."
+        },
+        {
+          "at": "2026-12-12T12:32:08Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on publisher: Answers recorded (#708, #709). WR Option B drafts delivered 2026-12-12 (/home/user/WR-Drafts-2026-12-12, outside the repo). Waiting on the publisher's review of the packet under OPS-0150; WR compiles after approval. (Re-pointed from OPS-0150: a block on an assignment id is not followed to the publisher on the dashboard.)"
         }
-      ]
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "publisher-decision",
+        "detail": "Answers recorded (#708, #709). WR Option B drafts delivered 2026-12-12 (/home/user/WR-Drafts-2026-12-12, outside the repo). Waiting on the publisher's review of the packet under OPS-0150; WR compiles after approval. (Re-pointed from OPS-0150: a block on an assignment id is not followed to the publisher on the dashboard.)",
+        "since": "2026-12-12T12:32:08Z"
+      }
     },
     {
       "id": "OPS-0140",
@@ -6429,7 +6595,7 @@
       "role": "wr",
       "series": null,
       "priority": "P1",
-      "status": "queued",
+      "status": "blocked",
       "executor": {
         "platform": "claude-code",
         "context": "Report /tmp/claude-0/-home-user/a18e749b-af21-5b21-8d8b-600c94186d30/scratchpad/story-check/shat/00-story-check.md (6 questions)."
@@ -6444,15 +6610,33 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-10T15:24:04Z",
-      "updatedAt": "2026-12-10T15:24:04Z",
+      "updatedAt": "2026-12-12T12:32:08Z",
       "checkpoints": [
         {
           "at": "2026-12-10T15:24:04Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-12T12:31:33Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on OPS-0150: Publisher answers recorded in operations/publisher-decisions-2026-12-11.md (#708) and the full sheet operations/publisher-decision-sheet-2026-12-10.md (#709). WR Option B drafts delivered 2026-12-12 outside the repo (/home/user/WR-Drafts-2026-12-12); they wait on the publisher's review under OPS-0150, then WR compiles."
+        },
+        {
+          "at": "2026-12-12T12:32:08Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on publisher: Answers recorded (#708, #709). WR Option B drafts delivered 2026-12-12 (/home/user/WR-Drafts-2026-12-12, outside the repo). Waiting on the publisher's review of the packet under OPS-0150; WR compiles after approval. (Re-pointed from OPS-0150: a block on an assignment id is not followed to the publisher on the dashboard.)"
         }
-      ]
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "publisher-decision",
+        "detail": "Answers recorded (#708, #709). WR Option B drafts delivered 2026-12-12 (/home/user/WR-Drafts-2026-12-12, outside the repo). Waiting on the publisher's review of the packet under OPS-0150; WR compiles after approval. (Re-pointed from OPS-0150: a block on an assignment id is not followed to the publisher on the dashboard.)",
+        "since": "2026-12-12T12:32:08Z"
+      }
     },
     {
       "id": "OPS-0141",
@@ -6460,7 +6644,7 @@
       "role": "wr",
       "series": null,
       "priority": "P1",
-      "status": "queued",
+      "status": "blocked",
       "executor": {
         "platform": "claude-code",
         "context": "Report /tmp/claude-0/-home-user/a18e749b-af21-5b21-8d8b-600c94186d30/scratchpad/story-check/lt/00-story-check.md (6 questions: kid's fate, Ryan beat, South Teeth climb, prop cuts, editor-page slogans, Nicole)."
@@ -6475,15 +6659,33 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-10T15:24:04Z",
-      "updatedAt": "2026-12-10T15:24:04Z",
+      "updatedAt": "2026-12-12T12:32:08Z",
       "checkpoints": [
         {
           "at": "2026-12-10T15:24:04Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-12T12:31:33Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on OPS-0150: Publisher answers recorded in operations/publisher-decisions-2026-12-11.md (#708) and the full sheet operations/publisher-decision-sheet-2026-12-10.md (#709). WR Option B drafts delivered 2026-12-12 outside the repo (/home/user/WR-Drafts-2026-12-12); they wait on the publisher's review under OPS-0150, then WR compiles."
+        },
+        {
+          "at": "2026-12-12T12:32:08Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on publisher: Answers recorded (#708, #709). WR Option B drafts delivered 2026-12-12 (/home/user/WR-Drafts-2026-12-12, outside the repo). Waiting on the publisher's review of the packet under OPS-0150; WR compiles after approval. (Re-pointed from OPS-0150: a block on an assignment id is not followed to the publisher on the dashboard.)"
         }
-      ]
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "publisher-decision",
+        "detail": "Answers recorded (#708, #709). WR Option B drafts delivered 2026-12-12 (/home/user/WR-Drafts-2026-12-12, outside the repo). Waiting on the publisher's review of the packet under OPS-0150; WR compiles after approval. (Re-pointed from OPS-0150: a block on an assignment id is not followed to the publisher on the dashboard.)",
+        "since": "2026-12-12T12:32:08Z"
+      }
     },
     {
       "id": "OPS-0142",
@@ -6491,7 +6693,7 @@
       "role": "wr",
       "series": null,
       "priority": "P1",
-      "status": "queued",
+      "status": "blocked",
       "executor": {
         "platform": "claude-code",
         "context": "Report /tmp/claude-0/-home-user/a18e749b-af21-5b21-8d8b-600c94186d30/scratchpad/story-check/sds/00-story-check.md (6 questions: residue-emotion link, restructure I3/I9, on-page gathering, Dock 2 apology, Central/Liaison, bracket)."
@@ -6506,15 +6708,33 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-10T15:24:04Z",
-      "updatedAt": "2026-12-10T15:24:04Z",
+      "updatedAt": "2026-12-12T12:32:08Z",
       "checkpoints": [
         {
           "at": "2026-12-10T15:24:04Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-12T12:31:33Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on OPS-0150: Publisher answers recorded in operations/publisher-decisions-2026-12-11.md (#708) and the full sheet operations/publisher-decision-sheet-2026-12-10.md (#709). WR Option B drafts delivered 2026-12-12 outside the repo (/home/user/WR-Drafts-2026-12-12); they wait on the publisher's review under OPS-0150, then WR compiles."
+        },
+        {
+          "at": "2026-12-12T12:32:08Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on publisher: Answers recorded (#708, #709). WR Option B drafts delivered 2026-12-12 (/home/user/WR-Drafts-2026-12-12, outside the repo). Waiting on the publisher's review of the packet under OPS-0150; WR compiles after approval. (Re-pointed from OPS-0150: a block on an assignment id is not followed to the publisher on the dashboard.)"
         }
-      ]
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "publisher-decision",
+        "detail": "Answers recorded (#708, #709). WR Option B drafts delivered 2026-12-12 (/home/user/WR-Drafts-2026-12-12, outside the repo). Waiting on the publisher's review of the packet under OPS-0150; WR compiles after approval. (Re-pointed from OPS-0150: a block on an assignment id is not followed to the publisher on the dashboard.)",
+        "since": "2026-12-12T12:32:08Z"
+      }
     },
     {
       "id": "OPS-0143",
@@ -6522,7 +6742,7 @@
       "role": "wr",
       "series": null,
       "priority": "P1",
-      "status": "queued",
+      "status": "blocked",
       "executor": {
         "platform": "claude-code",
         "context": "Report /tmp/claude-0/-home-user/a18e749b-af21-5b21-8d8b-600c94186d30/scratchpad/story-check/azr/00-story-check.md (6 questions)."
@@ -6537,15 +6757,33 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-10T15:24:04Z",
-      "updatedAt": "2026-12-10T15:24:04Z",
+      "updatedAt": "2026-12-12T12:32:08Z",
       "checkpoints": [
         {
           "at": "2026-12-10T15:24:04Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-12T12:31:33Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on OPS-0150: Publisher answers recorded in operations/publisher-decisions-2026-12-11.md (#708) and the full sheet operations/publisher-decision-sheet-2026-12-10.md (#709). WR Option B drafts delivered 2026-12-12 outside the repo (/home/user/WR-Drafts-2026-12-12); they wait on the publisher's review under OPS-0150, then WR compiles."
+        },
+        {
+          "at": "2026-12-12T12:32:08Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on publisher: Answers recorded (#708, #709). WR Option B drafts delivered 2026-12-12 (/home/user/WR-Drafts-2026-12-12, outside the repo). Waiting on the publisher's review of the packet under OPS-0150; WR compiles after approval. (Re-pointed from OPS-0150: a block on an assignment id is not followed to the publisher on the dashboard.)"
         }
-      ]
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "publisher-decision",
+        "detail": "Answers recorded (#708, #709). WR Option B drafts delivered 2026-12-12 (/home/user/WR-Drafts-2026-12-12, outside the repo). Waiting on the publisher's review of the packet under OPS-0150; WR compiles after approval. (Re-pointed from OPS-0150: a block on an assignment id is not followed to the publisher on the dashboard.)",
+        "since": "2026-12-12T12:32:08Z"
+      }
     },
     {
       "id": "OPS-0144",
@@ -6553,7 +6791,7 @@
       "role": "wr",
       "series": null,
       "priority": "P1",
-      "status": "queued",
+      "status": "blocked",
       "executor": {
         "platform": "claude-code",
         "context": "Report /tmp/claude-0/-home-user/a18e749b-af21-5b21-8d8b-600c94186d30/scratchpad/story-check/vik/00-story-check.md (6 questions: income, Astrid, names, compress I11, I8 threads, Carrie)."
@@ -6568,15 +6806,33 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-10T15:24:04Z",
-      "updatedAt": "2026-12-10T15:24:04Z",
+      "updatedAt": "2026-12-12T12:32:08Z",
       "checkpoints": [
         {
           "at": "2026-12-10T15:24:04Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-12T12:31:33Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on OPS-0150: Publisher answers recorded in operations/publisher-decisions-2026-12-11.md (#708) and the full sheet operations/publisher-decision-sheet-2026-12-10.md (#709). WR Option B drafts delivered 2026-12-12 outside the repo (/home/user/WR-Drafts-2026-12-12); they wait on the publisher's review under OPS-0150, then WR compiles."
+        },
+        {
+          "at": "2026-12-12T12:32:08Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on publisher: Answers recorded (#708, #709). WR Option B drafts delivered 2026-12-12 (/home/user/WR-Drafts-2026-12-12, outside the repo). Waiting on the publisher's review of the packet under OPS-0150; WR compiles after approval. (Re-pointed from OPS-0150: a block on an assignment id is not followed to the publisher on the dashboard.)"
         }
-      ]
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "publisher-decision",
+        "detail": "Answers recorded (#708, #709). WR Option B drafts delivered 2026-12-12 (/home/user/WR-Drafts-2026-12-12, outside the repo). Waiting on the publisher's review of the packet under OPS-0150; WR compiles after approval. (Re-pointed from OPS-0150: a block on an assignment id is not followed to the publisher on the dashboard.)",
+        "since": "2026-12-12T12:32:08Z"
+      }
     },
     {
       "id": "OPS-0145",
@@ -6584,7 +6840,7 @@
       "role": "wr",
       "series": null,
       "priority": "P1",
-      "status": "queued",
+      "status": "blocked",
       "executor": {
         "platform": "claude-code",
         "context": "Report /tmp/claude-0/-home-user/a18e749b-af21-5b21-8d8b-600c94186d30/scratchpad/story-check/sun/00-story-check.md (5 questions: Raina/Samuel reasons, Brandon past, Eva home, threads, scope)."
@@ -6599,15 +6855,33 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-10T15:24:04Z",
-      "updatedAt": "2026-12-10T15:24:04Z",
+      "updatedAt": "2026-12-12T12:32:08Z",
       "checkpoints": [
         {
           "at": "2026-12-10T15:24:04Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-12T12:31:33Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on OPS-0150: Publisher answers recorded in operations/publisher-decisions-2026-12-11.md (#708) and the full sheet operations/publisher-decision-sheet-2026-12-10.md (#709). WR Option B drafts delivered 2026-12-12 outside the repo (/home/user/WR-Drafts-2026-12-12); they wait on the publisher's review under OPS-0150, then WR compiles."
+        },
+        {
+          "at": "2026-12-12T12:32:08Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on publisher: Answers recorded (#708, #709). WR Option B drafts delivered 2026-12-12 (/home/user/WR-Drafts-2026-12-12, outside the repo). Waiting on the publisher's review of the packet under OPS-0150; WR compiles after approval. (Re-pointed from OPS-0150: a block on an assignment id is not followed to the publisher on the dashboard.)"
         }
-      ]
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "publisher-decision",
+        "detail": "Answers recorded (#708, #709). WR Option B drafts delivered 2026-12-12 (/home/user/WR-Drafts-2026-12-12, outside the repo). Waiting on the publisher's review of the packet under OPS-0150; WR compiles after approval. (Re-pointed from OPS-0150: a block on an assignment id is not followed to the publisher on the dashboard.)",
+        "since": "2026-12-12T12:32:08Z"
+      }
     },
     {
       "id": "OPS-0146",
@@ -6615,7 +6889,7 @@
       "role": "wr",
       "series": null,
       "priority": "P1",
-      "status": "queued",
+      "status": "blocked",
       "executor": {
         "platform": "claude-code",
         "context": "Report /tmp/claude-0/-home-user/a18e749b-af21-5b21-8d8b-600c94186d30/scratchpad/story-check/br/00-story-check.md (6 questions: launch cause, Cyrus leak, Rhonda, cleanup, Arvin/Milo look, editor pages)."
@@ -6630,15 +6904,33 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-10T15:24:04Z",
-      "updatedAt": "2026-12-10T15:24:04Z",
+      "updatedAt": "2026-12-12T12:32:08Z",
       "checkpoints": [
         {
           "at": "2026-12-10T15:24:04Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-12T12:31:33Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on OPS-0150: Publisher answers recorded in operations/publisher-decisions-2026-12-11.md (#708) and the full sheet operations/publisher-decision-sheet-2026-12-10.md (#709). WR Option B drafts delivered 2026-12-12 outside the repo (/home/user/WR-Drafts-2026-12-12); they wait on the publisher's review under OPS-0150, then WR compiles."
+        },
+        {
+          "at": "2026-12-12T12:32:08Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on publisher: Answers recorded (#708, #709). WR Option B drafts delivered 2026-12-12 (/home/user/WR-Drafts-2026-12-12, outside the repo). Waiting on the publisher's review of the packet under OPS-0150; WR compiles after approval. (Re-pointed from OPS-0150: a block on an assignment id is not followed to the publisher on the dashboard.)"
         }
-      ]
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "publisher-decision",
+        "detail": "Answers recorded (#708, #709). WR Option B drafts delivered 2026-12-12 (/home/user/WR-Drafts-2026-12-12, outside the repo). Waiting on the publisher's review of the packet under OPS-0150; WR compiles after approval. (Re-pointed from OPS-0150: a block on an assignment id is not followed to the publisher on the dashboard.)",
+        "since": "2026-12-12T12:32:08Z"
+      }
     },
     {
       "id": "OPS-0147",
@@ -6646,7 +6938,7 @@
       "role": "can",
       "series": null,
       "priority": "P1",
-      "status": "queued",
+      "status": "review",
       "executor": {
         "platform": "claude-code",
         "context": "Zip /home/user/IMG-Rex-Fleet__setting-references__2026-12-10.zip sent. Decide Auric Civic Core look, Relic Court emblem and bow, settings.json rewrite to canon."
@@ -6659,15 +6951,23 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "Publisher decisions recorded in #708/#709 (RF-R*, DT-R*, AZR-R*). Reference zips rebuilt 2026-12-12 03:21-03:28 in /home/user/IMG/3-REFERENCES and listed as released to IMG in /home/user/IMG/INDEX.md (local files, not in the repo). COS checked file presence and dates only; prompt content not reviewed line by line."
+      ],
       "createdAt": "2026-12-10T15:24:04Z",
-      "updatedAt": "2026-12-10T15:24:04Z",
+      "updatedAt": "2026-12-12T12:31:33Z",
       "checkpoints": [
         {
           "at": "2026-12-10T15:24:04Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-12T12:31:33Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Recorded by COS from local files during the 2026-12-12 audit"
         }
       ]
     },
@@ -6677,7 +6977,7 @@
       "role": "can",
       "series": null,
       "priority": "P1",
-      "status": "queued",
+      "status": "review",
       "executor": {
         "platform": "claude-code",
         "context": "Prompts /tmp/claude-0/-home-user/a18e749b-af21-5b21-8d8b-600c94186d30/scratchpad/references/div/prompts.md. 8 decisions: Nico body, Mercer costume, Price look, Axiom, invented names, safehouse, Data Core, 14 crop-less settings."
@@ -6690,15 +6990,23 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "Publisher decisions recorded in #708/#709 (RF-R*, DT-R*, AZR-R*). Reference zips rebuilt 2026-12-12 03:21-03:28 in /home/user/IMG/3-REFERENCES and listed as released to IMG in /home/user/IMG/INDEX.md (local files, not in the repo). COS checked file presence and dates only; prompt content not reviewed line by line."
+      ],
       "createdAt": "2026-12-10T15:24:04Z",
-      "updatedAt": "2026-12-10T15:24:04Z",
+      "updatedAt": "2026-12-12T12:31:33Z",
       "checkpoints": [
         {
           "at": "2026-12-10T15:24:04Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-12T12:31:33Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Recorded by COS from local files during the 2026-12-12 audit"
         }
       ]
     },
@@ -6708,7 +7016,7 @@
       "role": "can",
       "series": null,
       "priority": "P1",
-      "status": "queued",
+      "status": "review",
       "executor": {
         "platform": "claude-code",
         "context": "Prompts /tmp/claude-0/-home-user/a18e749b-af21-5b21-8d8b-600c94186d30/scratchpad/references/azr/prompts.md. 8 decisions: Fleur, Pip, Kid, Father, generic roles, concept crops, unused settings, page style."
@@ -6721,15 +7029,23 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "Publisher decisions recorded in #708/#709 (RF-R*, DT-R*, AZR-R*). Reference zips rebuilt 2026-12-12 03:21-03:28 in /home/user/IMG/3-REFERENCES and listed as released to IMG in /home/user/IMG/INDEX.md (local files, not in the repo). COS checked file presence and dates only; prompt content not reviewed line by line."
+      ],
       "createdAt": "2026-12-10T15:24:04Z",
-      "updatedAt": "2026-12-10T15:24:04Z",
+      "updatedAt": "2026-12-12T12:31:33Z",
       "checkpoints": [
         {
           "at": "2026-12-10T15:24:04Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-12T12:31:33Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Recorded by COS from local files during the 2026-12-12 audit"
         }
       ]
     },
@@ -6739,7 +7055,7 @@
       "role": "cos",
       "series": null,
       "priority": "P1",
-      "status": "queued",
+      "status": "blocked",
       "executor": {
         "platform": "claude-code",
         "context": "Resolved sheet: operations/publisher-decisions-2026-12-11.md. WR drafts per series; CAN rebuilds RF-R1/R2/R3 and DT-R8 prompts; repair packages for FIX-1..6 and FIX-8."
@@ -6755,13 +7071,253 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-12T03:18:43Z",
-      "updatedAt": "2026-12-12T03:18:43Z",
+      "updatedAt": "2026-12-12T12:31:33Z",
       "checkpoints": [
         {
           "at": "2026-12-12T03:18:43Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-12T12:31:33Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Recorded from the COS session of 2026-12-12 and local files (not in the repo): WR Option B drafts for all 9 series in /home/user/WR-Drafts-2026-12-12 (00-REVIEW-PACKET.md), nothing compiled; CAN rebuilt reference zips 2026-12-12 03:21-03:31 for DT, RF (part 4 and setting zip), AZR, SHAT, LT, BR, VIK, SDS; Echoes zips unchanged from 12-10 pending the story pass (/home/user/IMG/INDEX.md). Repair packages FIX-1..6 and FIX-8 wait for the active packages to close."
+        },
+        {
+          "at": "2026-12-12T12:31:33Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on publisher: Review the WR Option B packet /home/user/WR-Drafts-2026-12-12/00-REVIEW-PACKET.md: approve (all, or with exceptions); give the names left as [NAME?] (rule of 2026-12-12, #710: the publisher names all new characters and places), keep or replace Dace, Ines Barrow, Dana and Rinn's pronoun; decide the page-count calls (Sunforge I10 19 pages, Vikings I11 five pages shorter, BR I4-I8 96 units, renumbering). WR compiles only after approval."
+        }
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "publisher-decision",
+        "detail": "Review the WR Option B packet /home/user/WR-Drafts-2026-12-12/00-REVIEW-PACKET.md: approve (all, or with exceptions); give the names left as [NAME?] (rule of 2026-12-12, #710: the publisher names all new characters and places), keep or replace Dace, Ines Barrow, Dana and Rinn's pronoun; decide the page-count calls (Sunforge I10 19 pages, Vikings I11 five pages shorter, BR I4-I8 96 units, renumbering). WR compiles only after approval.",
+        "since": "2026-12-12T12:31:33Z"
+      }
+    },
+    {
+      "id": "OPS-0151",
+      "title": "Backyard Rockets I3: bring recipes in line with BR-R1/BR-R2 (Arvin and Milo look B, Milo's costume)",
+      "role": "wr",
+      "series": "backyard-rockets",
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt 465c9d06 · StarSplitterVisions ffd32b8",
+      "acceptance": [
+        "Draft diff of every BR I3 recipe line that states the Issue 3 look, for publisher approval",
+        "Compiled after approval; BR I3 recipes describe the released Issue 1-2 look (BR-R1 B) and the approved costume (BR-R2)"
+      ],
+      "approvalBoundary": "Option B: WR drafts, the publisher approves, then WR compiles. No new names (publisher names all new characters and places, #710).",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-12T12:31:53Z",
+      "updatedAt": "2026-12-12T12:31:53Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-12T12:31:53Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0152",
+      "title": "Backyard Rockets I3: regenerate the 11 units QA rejected from the 12-08 package",
+      "role": "img",
+      "series": "backyard-rockets",
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "image-system",
+        "context": "IMG Backyard Rockets"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt 465c9d06 · StarSplitterVisions ffd32b8",
+      "acceptance": [
+        "COS builds a fresh BR I3 package from the corrected recipes and voids the 12-08 zip",
+        "11 units regenerated, QA-passed and approved by the publisher, then stored"
+      ],
+      "approvalBoundary": "Image work only; the publisher approves the art. One active package per issue.",
+      "dependsOn": [
+        "OPS-0151"
+      ],
+      "evidence": [],
+      "createdAt": "2026-12-12T12:31:53Z",
+      "updatedAt": "2026-12-12T12:31:53Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-12T12:31:53Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0153",
+      "title": "Division Threshold I1: rebuild the replacement package with the correct reference images at the decided size",
+      "role": "cos",
+      "series": "division-threshold",
+      "priority": "P1",
+      "status": "blocked",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt 465c9d06 · StarSplitterVisions ffd32b8",
+      "acceptance": [
+        "Cause found for the wrong reference images in the DT I1 replacement package (12-08) and recorded",
+        "Package rebuilt at the publisher's size (2:3 or 5:8) for the 2 fix and 2 redo pages, plus the 2 minor pages if the publisher wants them",
+        "Held INTRO/TEASER zip rebuilt to match"
+      ],
+      "approvalBoundary": "No creative approval; the publisher decides the size and approves the art.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-12T12:31:53Z",
+      "updatedAt": "2026-12-12T12:31:53Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-12T12:31:53Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-12T12:31:53Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on publisher: Division Threshold I1 output size: 2:3 or 5:8 (same decision as OPS-0129)."
+        }
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "publisher-decision",
+        "detail": "Division Threshold I1 output size: 2:3 or 5:8 (same decision as OPS-0129).",
+        "since": "2026-12-12T12:31:53Z"
+      }
+    },
+    {
+      "id": "OPS-0154",
+      "title": "Forces of Darkness V01 S25: approved strip before the schedule runs out on 2026-12-24",
+      "role": "img",
+      "series": "forces-of-darkness-llc",
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "image-system",
+        "context": "IMG Forces of Darkness"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt 465c9d06 · StarSplitterVisions ffd32b8",
+      "acceptance": [
+        "FOD_V01_S25 produced, QA-passed, approved by the publisher and stored before 2026-12-24, so the daily schedule continues into Volume 02",
+        "FOD_V02_S11 repaired (QA: staging in all 3 panels) or accepted by the publisher, so the schedule can run past V02 S10"
+      ],
+      "approvalBoundary": "Image work only; the publisher approves the art and the schedule.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-12T12:31:53Z",
+      "updatedAt": "2026-12-12T12:31:53Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-12T12:31:53Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0155",
+      "title": "Weekly production audit for 2026-12-12",
+      "role": "cos",
+      "series": null,
+      "priority": "P1",
+      "status": "review",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt 465c9d06 · StarSplitterVisions ffd32b8",
+      "acceptance": [
+        "operations/audits/2026-12-12.md saved",
+        "production/CONTROL_BOARD.md regenerated",
+        "Findings converted into ledger assignments"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [
+        "operations/audits/2026-12-12.md and production/CONTROL_BOARD.md (snapshot 2026-12-12) on branch ops/weekly-audit-20261212"
+      ],
+      "createdAt": "2026-12-12T12:31:53Z",
+      "updatedAt": "2026-12-12T12:33:32Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-12T12:31:53Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-12T12:31:53Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Started"
+        },
+        {
+          "at": "2026-12-12T12:33:32Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Submitted for review"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0156",
+      "title": "Proposal: generate the control board's frontier table from the audit tool",
+      "role": "eng",
+      "series": null,
+      "priority": "P3",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt 465c9d06 · StarSplitterVisions ffd32b8",
+      "acceptance": [
+        "One script or audit-tool flag prints each issue's approved/expected count, first missing unit in reading order and whether approved units follow a gap (the hand step in every weekly audit)",
+        "Byte-duplicate approved drafts reported alongside (the RF I3 P08/P10 duplicates went unnoticed for 10 days)"
+      ],
+      "approvalBoundary": "Automation of an existing manual step, not a new validator or workflow. Tool changes need the publisher's approval to merge.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-12T12:31:53Z",
+      "updatedAt": "2026-12-12T12:33:37Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-12T12:31:53Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-12T12:33:37Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Correction to acceptance wording: the RF I3 P08/P10 duplicates were taken as fixed on 2026-12-01 and stayed in the manifest until the 2026-12-12 audit."
         }
       ]
     }
