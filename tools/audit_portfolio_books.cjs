@@ -8,6 +8,7 @@
  * Does not infer or invent missing production units.
  */
 const fs=require('node:fs'),path=require('node:path'),zlib=require('node:zlib'),crypto=require('node:crypto'),assert=require('node:assert/strict');
+const {orderByPage,storyPageErrors}=require('./book_page_order.cjs');
 const ROOT=path.resolve(__dirname,'..');
 const SHOWS=JSON.parse(fs.readFileSync(path.join(ROOT,'data/shows.json'),'utf8'));
 const BOOK_PATH=path.join(ROOT,'production/book-manifests.json');
@@ -158,15 +159,15 @@ function countApproved(series,issue,units){
  return {approvedCount:approved.length,missingImages:missing,unapprovedImages:invalid,
    corruptImages:corrupt,missingCount:missing.length+invalid.length+corrupt.length};
 }
-function structureCheck(units){
+function structureCheck(units,records){
  const errs=[];
  if(!units.length)errs.push('no-production-units');
  if(units.length!==new Set(units).size)errs.push('duplicate-production-units');
  const covers=units.filter(x=>/(?:_COVER|_COVER_PAGE)$/.test(x));
  if(covers.length>1)errs.push('multiple-covers');
  if(covers.length&&units[0]!==covers[0])errs.push('cover-not-first');
- const pages=units.filter(x=>/_P\d+$/.test(x));
- if(pages.length>1){const nums=pages.map(x=>Number(x.match(/_P(\d+)$/)[1]));for(let i=1;i<nums.length;i++)if(nums[i]!==nums[i-1]+1){errs.push('nonconsecutive-story-pages');break;}}
+ // Story pages read in `page` order; unit IDs may skip numbers after compiles.
+ errs.push(...storyPageErrors(units,records));
  return errs;
 }
 for(const show of SHOWS){
@@ -199,8 +200,9 @@ for(const show of SHOWS){
  }
  const cur=CURRENT.issues[[seriesId,issueId].join('::')];
  const sup=supplement(show,selected);
- const proposed=sup.units;
- const errs=[...sup.risks,...structureCheck(proposed)];
+ const records=sourceRecords(show,sup.units);
+ const proposed=orderByPage(sup.units,records);
+ const errs=[...sup.risks,...structureCheck(proposed,records)];
  // A cover recorded only by an external shelf or a historic book manifest
  // cannot make the current issue complete. Require it in the loaded issue
  // selector itself, first in the compiled order.
