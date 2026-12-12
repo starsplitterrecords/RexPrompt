@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-10T15:24:04Z",
+  "updatedAt": "2026-12-12T03:18:43Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -6727,6 +6727,38 @@
       "checkpoints": [
         {
           "at": "2026-12-10T15:24:04Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0150",
+      "title": "Execute publisher ballot of 2026-12-11 (Option B drafting, reference rebuilds, page repairs)",
+      "role": "cos",
+      "series": null,
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "Resolved sheet: operations/publisher-decisions-2026-12-11.md. WR drafts per series; CAN rebuilds RF-R1/R2/R3 and DT-R8 prompts; repair packages for FIX-1..6 and FIX-8."
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "WR drafts delivered for publisher approval for all 9 series",
+        "Affected reference zips rebuilt",
+        "Repair packages built under one-active-package rule"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-12T03:18:43Z",
+      "updatedAt": "2026-12-12T03:18:43Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-12T03:18:43Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
