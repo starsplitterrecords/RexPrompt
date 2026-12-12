@@ -1587,7 +1587,7 @@
     ],
     "panelPlan": [
       "Damian scans world channels with different needs and different surviving capabilities. Medium: Damian at a comms bank, a grid of world channels in front of him, each square a different kind of place: a port, a ring habitat, a farm world, a relay station.",
-      "He stops editing one central statement and begins routing practical guidance outward. Close: Damian sliding the single big central-statement window aside and opening many small ones, sleeves rolled, a stylus behind his ear.",
+      "He stops editing one central statement and begins routing practical guidance outward. Close: Damian pushing the single long central statement off his screen and opening many short ones, sleeves rolled, a stylus behind his ear.",
       "Lochran and Iskara remain divided behind him while the communications work becomes decentralized. Medium: Damian in the foreground working; behind him, out of focus, Lochran and Iskara standing apart on either side of the rail, not looking at each other.",
       "End on multiple separate world messages leaving the chamber instead of one Cooperative broadcast. The big image: from the comms bank, many small separate lines of light leave through the chamber's high windows, each a different color for its world, fanning out like the triage orders at the end of Issue 3, while the great central broadcast mast above the hall stays dark."
     ],
@@ -1619,7 +1619,7 @@
       },
       {
         "handle": "@starsplit.damian.cole",
-        "text": "If people can use it, it survives. If they can't, it doesn't."
+        "text": "I don't know. Right now Outer needs to know which conduit to brace."
       }
     ],
     "sceneId": "SCN_SHAT_I04_S07",
@@ -1639,7 +1639,7 @@
           "panel": 2,
           "role": "supporting",
           "scale": "small",
-          "placement": "Top right cell: the central window slid aside."
+          "placement": "Top right cell: the long central statement pushed off the screen."
         },
         {
           "panel": 3,
@@ -1936,20 +1936,26 @@
   },
   {
     "id": "SHAT_I04_P23",
-    "summary": "Liora watches the final five network nodes die in synchrony and understands that the Cooperative Network itself is gone.",
+    "summary": "Owen comes for every note Liora made in the chamber, for the Core alone; she doesn't answer. Together they watch the final five network nodes die in synchrony, and Liora understands that the Cooperative Network itself is gone.",
     "setting": "S_CoopHall",
     "region": "HighEraCore",
     "factions": [
       "F_Coop"
     ],
     "characters": [
-      "C_liora"
+      "C_liora",
+      "C_owen"
     ],
     "panelPlan": [
-      "Nearly full-page panel: Liora watches five remaining network nodes blink out one by one across an otherwise dark system map, each loss leaving more empty space than the last. A vast dark system map filling the page, Liora a small silhouette standing in front of it, lit only by its last green-white points; the eye counts them down across the map, each one gone leaving a fading ring of afterglow in a wider stretch of dark.",
+      "Small opening panel: Owen Hale in the doorway behind Liora, a hand lamp held low, his BHA coat torn at the shoulder; Liora does not turn around, her hand closing over the notebook in her coat pocket, her eyes on the map.",
+      "Nearly full-page panel: Liora watches the five remaining network nodes blink out one by one across an otherwise dark system map, each loss leaving more empty space than the last. A vast dark system map filling the page, Liora a small silhouette standing in front of it and Owen a second, smaller one by the door, both lit only by its last green-white points; the eye counts them down across the map, each one gone leaving a fading ring of afterglow in a wider stretch of dark.",
       "Small final panel: the last trace disappears and Liora is left reflected in a dead display. Inset, close: the black glass of the dead map with nothing on it but Liora's own faint reflection, her face tired, one hand raised toward the glass."
     ],
     "dialogueInline": [
+      {
+        "handle": "@starsplit.owen.hale",
+        "text": "Engineer Virelia. The Core wants every note you made in that chamber. For them alone. No copies."
+      },
       {
         "handle": "@starsplit.liora.virelia",
         "text": "Five."
@@ -1966,37 +1972,48 @@
     "sceneId": "SCN_SHAT_I04_S09",
     "pageLayout": {
       "composition": "splash-with-insets",
-      "visualPriority": "A small silhouette of Liora in front of a vast, dark system map with its last few green-white points going out.",
-      "readingFlow": "The map fills the page and the eye counts down its last lights from left to right; a small inset sits in the lower right corner where the reflection is all that is left.",
-      "primaryPanel": 1,
+      "visualPriority": "A small silhouette of Liora in front of a vast, dark system map with its last few green-white points going out, Owen a smaller silhouette by the door.",
+      "readingFlow": "A narrow strip at the top lets Owen in behind her; then the map fills the rest of the page and the eye counts down its last lights from left to right; a small inset sits in the lower right corner where the reflection is all that is left.",
+      "primaryPanel": 2,
       "panels": [
         {
           "panel": 1,
-          "role": "dominant",
-          "scale": "large",
-          "placement": "The whole page, near full-bleed: Liora and the dying map."
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Narrow full-width strip across the top: Owen in the doorway, Liora's back to him."
         },
         {
           "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The rest of the page, near full-bleed: Liora, Owen by the door and the dying map."
+        },
+        {
+          "panel": 3,
           "role": "inset",
           "scale": "small",
-          "placement": "Small inset in the lower right corner of panel 1: the dead glass and her reflection.",
-          "insetOf": 1
+          "placement": "Small inset in the lower right corner of panel 2: the dead glass and her reflection.",
+          "insetOf": 2
         }
       ],
       "negativeSpace": [
         {
-          "where": "the dark map near the remaining points in panel 1",
+          "where": "the dark doorway above Owen in panel 1",
+          "purpose": "Owen's request"
+        },
+        {
+          "where": "the dark map near the remaining points in panel 2",
           "purpose": "'Five.' and 'Four.', each beside a light as it goes"
         },
         {
-          "where": "the black glass above the reflection in panel 2",
+          "where": "the black glass above the reflection in panel 3",
           "purpose": "Liora's last line"
         }
       ]
     },
     "directionInline": [
-      "Light and color: almost total dark; a handful of small green-white points and their fading afterglow, then none. The last panel's only light is the faint room light on her reflection."
+      "Light and color: almost total dark; a handful of small green-white points and their fading afterglow, then none. The last panel's only light is the faint room light on her reflection.",
+      "Owen's request is quiet, not a threat, and Liora does not answer; he stays and watches with her. This seeds why she is in hiding in Issue 5. The page ends on her last line."
     ]
   },
   {

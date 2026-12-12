@@ -118,15 +118,17 @@ The six-issue arc remains:
 | source scene | Active page range |
 |---|---|
 | `SCN_SHAT_I06_S01` | `SHAT_I06_P02`–`SHAT_I06_P03` |
-| `SCN_SHAT_I06_S02` | `SHAT_I06_P04`–`SHAT_I06_P06` |
-| `SCN_SHAT_I06_S03` | `SHAT_I06_P07`–`SHAT_I06_P08` |
-| `SCN_SHAT_I06_S04` | `SHAT_I06_P09`–`SHAT_I06_P10` |
-| `SCN_SHAT_I06_S05` | `SHAT_I06_P11`–`SHAT_I06_P13` |
-| `SCN_SHAT_I06_S06` | `SHAT_I06_P14`–`SHAT_I06_P15` |
-| `SCN_SHAT_I06_S07` | `SHAT_I06_P16`–`SHAT_I06_P17` |
-| `SCN_SHAT_I06_S08` | `SHAT_I06_P18`–`SHAT_I06_P19` |
-| `SCN_SHAT_I06_S09` | `SHAT_I06_P20`–`SHAT_I06_P21` |
+| `SCN_SHAT_I06_S02` | `SHAT_I06_P04`–`SHAT_I06_P05` |
+| `SCN_SHAT_I06_S03` | `SHAT_I06_P06`–`SHAT_I06_P07` |
+| `SCN_SHAT_I06_S04` | `SHAT_I06_P08`–`SHAT_I06_P10` |
+| `SCN_SHAT_I06_S05` | `SHAT_I06_P11`–`SHAT_I06_P12` |
+| `SCN_SHAT_I06_S06` | merged into `SHAT_I06_P12` |
+| `SCN_SHAT_I06_S07` | `SHAT_I06_P13`–`SHAT_I06_P13` |
+| `SCN_SHAT_I06_S08` | `SHAT_I06_P14`, `SHAT_I06_P21` |
+| `SCN_SHAT_I06_S09` | `SHAT_I06_P15`–`SHAT_I06_P20` |
 | `SCN_SHAT_I06_S10` | `SHAT_I06_P22`–`SHAT_I06_P23` |
+
+Issue 6 was restructured at the 2026-12-12 compile: page IDs are slots, so content moved between them (old P04+P05 → P04, P06–P10 → P05–P09, P11+P12 → P11, P13–P15 → P12, P16+P17 → P13, P18+P19 → P14, P20 → P18, P21 → P19; P10, P15, P16, P17, P20 and P21 are new).
 
 ## Production readiness
 
