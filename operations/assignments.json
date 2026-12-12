@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-12T16:37:18Z",
+  "updatedAt": "2026-12-12T16:45:17Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -1812,7 +1812,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T21:02:27Z",
-      "updatedAt": "2026-12-01T16:18:43Z",
+      "updatedAt": "2026-12-12T16:45:17Z",
       "checkpoints": [
         {
           "at": "2026-11-28T21:02:27Z",
@@ -1825,6 +1825,12 @@
           "by": "img",
           "status": "in_progress",
           "note": "2026-12-01 status sweep: produced so far: RF I3 complete (now regenerating), AZR I2 complete, SUN I1 complete, VIK I3 18/21, RF I4 13/36, SUN I2 12/23, FoD V01 24/25, V02 10/25"
+        },
+        {
+          "at": "2026-12-12T16:45:17Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Verified on main cdaed9e1 (2026-12-12): VIK_S1E03_P19 and P20 ingested and registered; P21 still out at IMG (vikings-2026-s1-e03__2026-12-10). Same commit: 9 Stardust keeper character sheets ingested (Astra, Mira, Jax, Noola, Zib, Glorp, Kreeb, Pixa, Brick); Inspector keeps the 12-09 publisher sheet."
         }
       ]
     },
@@ -2072,7 +2078,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T21:05:02Z",
-      "updatedAt": "2026-11-29T03:49:01Z",
+      "updatedAt": "2026-12-12T16:45:17Z",
       "checkpoints": [
         {
           "at": "2026-11-28T21:05:02Z",
@@ -2091,6 +2097,12 @@
           "by": "cos",
           "status": "queued",
           "note": "After PR #425 merges, the six P04/P20 lettering items are no longer art fixes. The remaining 41 art fixes are listed in operations/writeback/2026-11-28/vikings-2026-i02.md (P04 L07 'iron stair' is still an art fix)."
+        },
+        {
+          "at": "2026-12-12T16:45:17Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "CAN checks Gunnar's beard and hair color against released I1 and FIX-6 (OPS-0165)."
         }
       ]
     },
@@ -2225,7 +2237,7 @@
       ],
       "evidence": [],
       "createdAt": "2026-11-28T21:15:05Z",
-      "updatedAt": "2026-12-12T15:30:15Z",
+      "updatedAt": "2026-12-12T16:45:17Z",
       "checkpoints": [
         {
           "at": "2026-11-28T21:15:05Z",
@@ -2254,6 +2266,12 @@
           "at": "2026-12-12T15:30:15Z",
           "by": "cos",
           "status": "queued"
+        },
+        {
+          "at": "2026-12-12T16:45:17Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "2026-12-12 WR drafts: PROLOGUE_02 is regenerated with the DT-R10 direction entry after wr/compile-dt-1212 merges; PROLOGUE_03 drops the Series One Organic and its caption; QA checks both. P22 organizer gets the smallest Organic cue (DT-R8, shelf entry in OPS-0159). Any invented-lettering fix from OPS-0159 is added here. Still subject to the DT I1 size decision (OPS-0153)."
         }
       ]
     },
@@ -3620,7 +3638,7 @@
       "role": "img",
       "series": "sunforge-outlaw",
       "priority": "P2",
-      "status": "queued",
+      "status": "blocked",
       "executor": {
         "platform": "image-system",
         "context": "IMG Sunforge Outlaw"
@@ -3634,15 +3652,27 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-01T16:18:43Z",
-      "updatedAt": "2026-12-01T16:18:43Z",
+      "updatedAt": "2026-12-12T16:45:17Z",
       "checkpoints": [
         {
           "at": "2026-12-01T16:18:43Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-12T16:45:17Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on OPS-0170: IMG return QA 2026-12-12 rejected SUN_S1E01_P08: recipe lacks C_sun_jessie, so Jessie's wardrobe broke continuity with approved P09. Redo P08 in the existing sunforge-outlaw-s1-e01__2026-12-10 package after OPS-0170 merges; the rest of this repair list follows when that package closes."
         }
-      ]
+      ],
+      "blockedBy": {
+        "on": "OPS-0170",
+        "kind": "dependency",
+        "detail": "IMG return QA 2026-12-12 rejected SUN_S1E01_P08: recipe lacks C_sun_jessie, so Jessie's wardrobe broke continuity with approved P09. Redo P08 in the existing sunforge-outlaw-s1-e01__2026-12-10 package after OPS-0170 merges; the rest of this repair list follows when that package closes.",
+        "since": "2026-12-12T16:45:17Z"
+      }
     },
     {
       "id": "OPS-0076",
@@ -5049,13 +5079,19 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-07T03:19:35Z",
-      "updatedAt": "2026-12-07T03:19:35Z",
+      "updatedAt": "2026-12-12T16:45:17Z",
       "checkpoints": [
         {
           "at": "2026-12-07T03:19:35Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-12T16:45:17Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Folded into the EFW I1 package OPS-0167 (S12 re-letter and tail in one pass). Close together."
         }
       ]
     },
@@ -5271,7 +5307,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-07T05:43:17Z",
-      "updatedAt": "2026-12-08T13:24:06Z",
+      "updatedAt": "2026-12-12T16:45:17Z",
       "checkpoints": [
         {
           "at": "2026-12-07T05:43:17Z",
@@ -5308,6 +5344,12 @@
           "by": "cos",
           "status": "queued",
           "note": "2026-12-08: Vikings I4 P06/P11/P15/P16/P19 corrections approved and stored (c23fce2c). Backyard Rockets I3: first delivery failed QA (old text, painted/3D style); fresh package for SC01 + 10 units sent."
+        },
+        {
+          "at": "2026-12-12T16:45:17Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "2026-12-12 routing: AZR I2 P13 panel 4 moved to OPS-0166; EFW EDITOR_OPEN and S18 Marker recheck moved to OPS-0167; EFW EDITOR_CLOSE goes in the next EFW I1 package after OPS-0167 closes (10-image cap)."
         }
       ]
     },
@@ -7091,7 +7133,7 @@
       "role": "cos",
       "series": null,
       "priority": "P1",
-      "status": "blocked",
+      "status": "in_progress",
       "executor": {
         "platform": "claude-code",
         "context": "Resolved sheet: operations/publisher-decisions-2026-12-11.md. WR drafts per series; CAN rebuilds RF-R1/R2/R3 and DT-R8 prompts; repair packages for FIX-1..6 and FIX-8."
@@ -7107,7 +7149,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-12T03:18:43Z",
-      "updatedAt": "2026-12-12T16:37:18Z",
+      "updatedAt": "2026-12-12T16:45:17Z",
       "checkpoints": [
         {
           "at": "2026-12-12T03:18:43Z",
@@ -7131,14 +7173,14 @@
           "at": "2026-12-12T16:37:18Z",
           "by": "cos",
           "status": "blocked"
+        },
+        {
+          "at": "2026-12-12T16:45:17Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Publisher approved all 9 WR draft sets 2026-12-12 (#723). Compile branches wr/compile-{azr,br,dt,efw,lt,sds,shat,sun,vik}-1212 exist at main tip; no PRs yet. Handoffs routed: CAN OPS-0157..0165, IMG OPS-0166, OPS-0167, QA OPS-0168, PROD OPS-0169; WR-at-compile: BR reassemble with byte-identical check, EFW README.md:227 series name ('Echoes of a Forgotten War'). Staging notes riding first production packages: AZR I3 P12 camera and cart path, SHAT ships (lag phases, three escort groups, prototype at the gantry)."
         }
-      ],
-      "blockedBy": {
-        "on": "publisher",
-        "kind": "publisher-decision",
-        "detail": "Review the WR Option B packet /home/user/WR-Drafts-2026-12-12/00-REVIEW-PACKET.md: approve (all, or with exceptions); give the names left as [NAME?] (rule of 2026-12-12, #710: the publisher names all new characters and places), keep or replace Dace, Ines Barrow, Dana and Rinn's pronoun; decide the page-count calls (Sunforge I10 19 pages, Vikings I11 five pages shorter, BR I4-I8 96 units, renumbering). WR compiles only after approval.",
-        "since": "2026-12-12T12:31:33Z"
-      }
+      ]
     },
     {
       "id": "OPS-0151",
@@ -7161,13 +7203,19 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-12T12:31:53Z",
-      "updatedAt": "2026-12-12T12:31:53Z",
+      "updatedAt": "2026-12-12T16:45:17Z",
       "checkpoints": [
         {
           "at": "2026-12-12T12:31:53Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-12T16:45:17Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "CAN fixes the Milo wardrobe shelf text (BR-R2) in OPS-0158."
         }
       ]
     },
@@ -7359,6 +7407,523 @@
           "by": "cos",
           "status": "queued",
           "note": "Correction to acceptance wording: the RF I3 P08/P10 duplicates were taken as fixed on 2026-12-01 and stayed in the manifest until the 2026-12-12 audit."
+        }
+      ]
+    },
+    {
+      "id": "OPS-0157",
+      "title": "CAN work order, Azure Reach (WR drafts 2026-12-12)",
+      "role": "can",
+      "series": "azure-reach",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "Routing: operations/handoffs/2026-12-12-wr-drafts.md"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt 554f2a16 (main); WR drafts /home/user/WR-Drafts-2026-12-12 approved 2026-12-12",
+      "acceptance": [
+        "Now: off-duty looks for Maya (I4 P22) and Dora (I5 P17), both major recurring",
+        "Now: new setting, Beatrice's apartment living room (I6 P14)",
+        "Now: look notes only (sheets dropped, role-labeled minor roles): the Sponsor is a man matching the I1 art; the I3 VIP's face carries to I6 P16 (AZR-R6)",
+        "After wr/compile-azr-1212 merges: rename Turtle-Helmet Kid to Turtle-Cap Kid in characters.json (AZR_Kid, AZR_Father notes) and covers.json (I5 cover); keep @azr.Kid; blue turtle cap"
+      ],
+      "approvalBoundary": "No creative approval. Minor and one-off roles get role labels and no sheet (operations/writing-standards.md). The publisher approves any new look; data changes go by PR for the publisher to merge.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-12T16:44:27Z",
+      "updatedAt": "2026-12-12T16:44:27Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-12T16:44:27Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0158",
+      "title": "CAN work order, Backyard Rockets (WR drafts 2026-12-12)",
+      "role": "can",
+      "series": "backyard-rockets",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "Routing: operations/handoffs/2026-12-12-wr-drafts.md"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt 554f2a16 (main); WR drafts /home/user/WR-Drafts-2026-12-12 approved 2026-12-12",
+      "acceptance": [
+        "Now: Milo's wardrobe state per continuous scene (BR-R2: teal-trimmed jacket by default, studded-vest variant); replace the text shelf's 'brown mechanical vest'. Feeds OPS-0151."
+      ],
+      "approvalBoundary": "No creative approval. Minor and one-off roles get role labels and no sheet (operations/writing-standards.md). The publisher approves any new look; data changes go by PR for the publisher to merge.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-12T16:44:27Z",
+      "updatedAt": "2026-12-12T16:44:27Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-12T16:44:27Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0159",
+      "title": "CAN work order, Division Threshold (WR drafts 2026-12-12)",
+      "role": "can",
+      "series": "division-threshold",
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "Routing: operations/handoffs/2026-12-12-wr-drafts.md"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt 554f2a16 (main); WR drafts /home/user/WR-Drafts-2026-12-12 approved 2026-12-12",
+      "acceptance": [
+        "Now: shelf entry DT_MaraSen (approved face, Organic, small plates at jaw and forearms, braces on fixed things); this is also the Concourse 17 organizer's smallest Organic cue (DT-R8). The I1 P22 art fix stays on OPS-0044.",
+        "Now: shelf entry for Lucy (Baseline, about nine), before any I2-I7 page with her is drawn",
+        "Now: shelf entries and provisional crops for the nine new settings (decision 18)",
+        "Now: recheck Mr. Sael (I1 P10) vs Director Rinn (I1 P06); fix visual-reference-pack.json line 174 key 'Block 9 Commuter Checkpoint'; list invented lettering in I1 art such as CITY OF VELLEN on P06 (DT-R5). Any art fix is reported to COS for OPS-0044.",
+        "After wr/compile-dt-1212 merges: confirm the Series One design in the PROLOGUE_02 direction entry, or provide a shelf entry (DT-R10)"
+      ],
+      "approvalBoundary": "No creative approval. Minor and one-off roles get role labels and no sheet (operations/writing-standards.md). The publisher approves any new look; data changes go by PR for the publisher to merge.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-12T16:44:27Z",
+      "updatedAt": "2026-12-12T16:44:27Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-12T16:44:27Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0160",
+      "title": "CAN work order, Echoes of a Forgotten War (WR drafts 2026-12-12)",
+      "role": "can",
+      "series": "echoes-forgotten-war",
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "Routing: operations/handoffs/2026-12-12-wr-drafts.md"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt 554f2a16 (main); WR drafts /home/user/WR-Drafts-2026-12-12 approved 2026-12-12",
+      "acceptance": [
+        "Now, before S01 is generated: match the DRILLER's build, gender and coloring to the sling-wearing worker in approved I1 S06 (continuity check, no sheet)",
+        "Now: layout note for I1 EDITOR_OPEN with room for nine caption lines including the signature, for the EFW I1 package",
+        "Now: Nuxis reading room (table, green lamp, kettle and mugs, drip bucket) consistent across I2 S00A, S00B, S01 and EDITOR_OPEN; recommend whether it needs a setting reference"
+      ],
+      "approvalBoundary": "No creative approval. Minor and one-off roles get role labels and no sheet (operations/writing-standards.md). The publisher approves any new look; data changes go by PR for the publisher to merge.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-12T16:44:27Z",
+      "updatedAt": "2026-12-12T16:44:27Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-12T16:44:27Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0161",
+      "title": "CAN work order, Low Tide (WR drafts 2026-12-12)",
+      "role": "can",
+      "series": "low-tide",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "Routing: operations/handoffs/2026-12-12-wr-drafts.md; LT C06 renumber mapping is OPS-0169 (PROD)"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt 554f2a16 (main); WR drafts /home/user/WR-Drafts-2026-12-12 approved 2026-12-12",
+      "acceptance": [
+        "Now: ROOF KID look note (no sheet): about nineteen, skinny, oversized yellow rain shell hood up, cheap headlamp held in his fist (strap snapped); same on C03_P15, C05_P10, C05_P21",
+        "After wr/compile-lt-1212 merges, in one settings.json change with the C02 re-tags: retire S_lt_mall_atrium_hold, _atrium_routes, _exit, _corridor, _map",
+        "Same change: LT_LMK_ServiceTower renamed South Teeth (jagged broken top platform), two states: standing in water (C04_P01) and base dry (C05)",
+        "Same change: add the identical row-house street (C07_P13) and the seawall end of the street (C07_P17) to S_lt_deep_reach"
+      ],
+      "approvalBoundary": "No creative approval. Minor and one-off roles get role labels and no sheet (operations/writing-standards.md). The publisher approves any new look; data changes go by PR for the publisher to merge.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-12T16:44:27Z",
+      "updatedAt": "2026-12-12T16:44:27Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-12T16:44:27Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0162",
+      "title": "CAN work order, Stardust Station (WR drafts 2026-12-12)",
+      "role": "can",
+      "series": "stardust-station",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "Routing: operations/handoffs/2026-12-12-wr-drafts.md"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt 554f2a16 (main); WR drafts /home/user/WR-Drafts-2026-12-12 approved 2026-12-12",
+      "acceptance": [
+        "Now: setting reference for Kreeb's quarters (folding table, mismatched chairs, hot plate, potted cuttings, string lights, bunk; E06_P21-P22)",
+        "Now: Nell Varo sheet as a DRAFT PROPOSAL for publisher approval (dock crew lead, fifties, broad-shouldered, cropped gray hair under knit cap, orange dock vest over thermal shirt, work gloves; E09_P04-P17, E10_P08)",
+        "After wr/compile-sds-1212 merges: SDS_Liaison display name 'Ellis Ward', visual anchor to the accepted SDS-R3 look (charcoal suit, forties, they/them) in characters.json; rebuild the held Liaison reference prompt"
+      ],
+      "approvalBoundary": "No creative approval. Minor and one-off roles get role labels and no sheet (operations/writing-standards.md). The publisher approves any new look; data changes go by PR for the publisher to merge. Nell Varo's look is a draft proposal for publisher approval.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-12T16:44:27Z",
+      "updatedAt": "2026-12-12T16:44:27Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-12T16:44:27Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0163",
+      "title": "CAN work order, Shattering (WR drafts 2026-12-12)",
+      "role": "can",
+      "series": "shattering",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "Routing: operations/handoffs/2026-12-12-wr-drafts.md"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt 554f2a16 (main); WR drafts /home/user/WR-Drafts-2026-12-12 approved 2026-12-12",
+      "acceptance": [
+        "Now: the mark (SHAT-R1, guide p18): ring, base break, beacon bar; notch only after the collapse; green verified, red default unsafe; I02 P15 lever pre-collapse; I05 onward and I06 hatches notched, painted three ways",
+        "Now: Tavi Orrel (I02, I06) distinct from the Coalition technician and the earlier ship captain; she is the pilot in I06 P15, P19, P20",
+        "Now: look notes, Alan healed brow scar from I05 P18 onward; Owen torn BHA coat in I04 P23 and I06 P13",
+        "After wr/compile-shat-1212 merges: characters.json registry entry for Jalen (I05 only; no sheet)"
+      ],
+      "approvalBoundary": "No creative approval. Minor and one-off roles get role labels and no sheet (operations/writing-standards.md). The publisher approves any new look; data changes go by PR for the publisher to merge.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-12T16:44:27Z",
+      "updatedAt": "2026-12-12T16:44:27Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-12T16:44:27Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0164",
+      "title": "CAN work order, Sunforge Outlaw (WR drafts 2026-12-12)",
+      "role": "can",
+      "series": "sunforge-outlaw",
+      "priority": "P3",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "Routing: operations/handoffs/2026-12-12-wr-drafts.md"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt 554f2a16 (main); WR drafts /home/user/WR-Drafts-2026-12-12 approved 2026-12-12",
+      "acceptance": [
+        "Now: prompt-level look note for the green-scarf traveler (I12 P07, P11) so she never reads as Rosa: shaved left temple, green scarf at throat, dusty brown coat, no gold or black. No sheet unless the publisher makes her a recurring major character."
+      ],
+      "approvalBoundary": "No creative approval. Minor and one-off roles get role labels and no sheet (operations/writing-standards.md). The publisher approves any new look; data changes go by PR for the publisher to merge.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-12T16:44:27Z",
+      "updatedAt": "2026-12-12T16:44:27Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-12T16:44:27Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0165",
+      "title": "CAN work order, Vikings 2026 (WR drafts 2026-12-12)",
+      "role": "can",
+      "series": "vikings-2026",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "Routing: operations/handoffs/2026-12-12-wr-drafts.md"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt 554f2a16 (main); WR drafts /home/user/WR-Drafts-2026-12-12 approved 2026-12-12",
+      "acceptance": [
+        "Now: Gunnar beard and hair color (guide p24 says enormous blond beard, long hair, black eye paint) checked against released I1 and the FIX-6 work for I02 P11-P22 (OPS-0041); report a conflict to COS",
+        "Now: Bjorn's hearing mail (VIK-R1 A): medallion and shoulder-only fur confirmed on the shelf",
+        "Now: settings for the small neighborhood noodle restaurant (I12 'First') and the DTI building (concrete exterior and stone entrance on one building, VIK-R7); recommend whether the implied community-garden bed (I10 P18) needs one",
+        "Now: seating and sightline plan for the I12 P06 name strip (guide p26); hearing officer and Officer Miller (both wear glasses) confirmed distinct",
+        "After wr/compile-vik-1212 merges: names Rafi and Carmen Rivera (she/her) attached to the existing CoffeeVendor and UpstairsNeighbor entries in characters.json"
+      ],
+      "approvalBoundary": "No creative approval. Minor and one-off roles get role labels and no sheet (operations/writing-standards.md). The publisher approves any new look; data changes go by PR for the publisher to merge.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-12T16:44:27Z",
+      "updatedAt": "2026-12-12T16:44:27Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-12T16:44:27Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0166",
+      "title": "IMG package: Azure Reach I2 repair (FIX-8 P09, P10 + P13 panel 4), 3 images at 2:3",
+      "role": "img",
+      "series": "azure-reach",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "image-system",
+        "context": "IMG Azure Reach. Routing: operations/handoffs/2026-12-12-wr-drafts.md"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt 554f2a16 (main); WR drafts /home/user/WR-Drafts-2026-12-12 approved 2026-12-12",
+      "acceptance": [
+        "P09 redone at the actual food counter (actual menu) with Guest 1 and Guest 2, without Julian, Pip, Fleur, Kyler, Sal or Dora",
+        "P10 redone at the reef gallery glass without Kyler and Elliot; Fleur's jacket back on Fleur",
+        "P13 panel 4: Nia on her own model (moved here from OPS-0112)",
+        "Each page QA-passed, approved by the publisher and registered"
+      ],
+      "approvalBoundary": "Recipes unchanged (FIX-8). Issue is 25/25 at 2:3, so it finishes at 2:3. One active package for AZR I2. The publisher approves each page.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-12T16:45:17Z",
+      "updatedAt": "2026-12-12T16:45:17Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-12T16:45:17Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0167",
+      "title": "IMG package: Echoes I1 gaps and re-letters (EDITOR_OPEN, S01 + 8 re-letters), 10 images",
+      "role": "img",
+      "series": "echoes-forgotten-war",
+      "priority": "P1",
+      "status": "blocked",
+      "executor": {
+        "platform": "image-system",
+        "context": "IMG Echoes of a Forgotten War. Routing: operations/handoffs/2026-12-12-wr-drafts.md"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt 554f2a16 (main); WR drafts /home/user/WR-Drafts-2026-12-12 approved 2026-12-12",
+      "acceptance": [
+        "EDITOR_OPEN generated with room for nine caption lines including the signature (CAN layout note, OPS-0160)",
+        "S01 generated, DRILLER matched to the S06 sling-wearing worker (OPS-0160)",
+        "Re-lettered to the compiled recipe: S06, S10, S11, S12 (with Vark's panel 4 tail, OPS-0107), S13, S14, S16, S18 (with the Marker recheck, OPS-0112)",
+        "Each page QA-passed, approved by the publisher and registered"
+      ],
+      "approvalBoundary": "Built from compiled recipes only. New generations at 5:8 (issue is 14 of 22 at 5:8); re-letters keep each approved page's size and art. At most 10 images. Replaces the held echoes-forgotten-war-s1-e01__2026-12-10 zip (void it when built). EDITOR_CLOSE regeneration (OPS-0112) goes in the next EFW I1 package after this one closes.",
+      "dependsOn": [
+        "OPS-0160"
+      ],
+      "evidence": [],
+      "createdAt": "2026-12-12T16:45:17Z",
+      "updatedAt": "2026-12-12T16:45:17Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-12T16:45:17Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-12T16:45:17Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on wr: Waits for wr/compile-efw-1212 to merge (branch exists at main tip, no commits, no PR yet) and for the CAN work order OPS-0160."
+        }
+      ],
+      "blockedBy": {
+        "on": "wr",
+        "kind": "dependency",
+        "detail": "Waits for wr/compile-efw-1212 to merge (branch exists at main tip, no commits, no PR yet) and for the CAN work order OPS-0160.",
+        "since": "2026-12-12T16:45:17Z"
+      }
+    },
+    {
+      "id": "OPS-0168",
+      "title": "QA: Echoes I1 facing pages and page-turn reveals after the S15 reorder",
+      "role": "qa",
+      "series": "echoes-forgotten-war",
+      "priority": "P2",
+      "status": "blocked",
+      "executor": {
+        "platform": "claude-code",
+        "context": "Routing: operations/handoffs/2026-12-12-wr-drafts.md"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt 554f2a16 (main); WR drafts /home/user/WR-Drafts-2026-12-12 approved 2026-12-12",
+      "acceptance": [
+        "After wr/compile-efw-1212 merges: issue preview checked with S15 after S19; facing pages and the page-turn reveals protected by PR 606 still hold; findings reported to COS"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-12T16:45:17Z",
+      "updatedAt": "2026-12-12T16:45:17Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-12T16:45:17Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-12T16:45:17Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on wr: Waits for wr/compile-efw-1212 to merge (no PR yet)."
+        }
+      ],
+      "blockedBy": {
+        "on": "wr",
+        "kind": "dependency",
+        "detail": "Waits for wr/compile-efw-1212 to merge (no PR yet).",
+        "since": "2026-12-12T16:45:17Z"
+      }
+    },
+    {
+      "id": "OPS-0169",
+      "title": "PROD: Low Tide C06 renumbering (P11-P24) in manifests, prompts and panel mapping",
+      "role": "prod",
+      "series": "low-tide",
+      "priority": "P2",
+      "status": "blocked",
+      "executor": {
+        "platform": "claude-code",
+        "context": "Routing: operations/handoffs/2026-12-12-wr-drafts.md; with CAN (OPS-0161)"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt 554f2a16 (main); WR drafts /home/user/WR-Drafts-2026-12-12 approved 2026-12-12",
+      "acceptance": [
+        "After wr/compile-lt-1212 merges: every manifest, prompt and panel mapping keyed to LT_C06_P11-P24 matches the compiled C06 order (P10A, P23A added)"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-12T16:45:17Z",
+      "updatedAt": "2026-12-12T16:45:17Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-12T16:45:17Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-12T16:45:17Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on wr: Waits for wr/compile-lt-1212 to merge (no PR yet)."
+        }
+      ],
+      "blockedBy": {
+        "on": "wr",
+        "kind": "dependency",
+        "detail": "Waits for wr/compile-lt-1212 to merge (no PR yet).",
+        "since": "2026-12-12T16:45:17Z"
+      }
+    },
+    {
+      "id": "OPS-0170",
+      "title": "Sunforge I1 P08 recipe: add C_sun_jessie (header lists @sun.thekid, omits @sun.thepilot)",
+      "role": "wr",
+      "series": "sunforge-outlaw",
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "IMG return QA 2026-12-12: SUN_S1E01_P08 rejected. Routing: operations/handoffs/2026-12-12-wr-drafts.md"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt cdaed9e1 (main)",
+      "acceptance": [
+        "P08 header lists @sun.thepilot and C_sun_jessie, pointing to approved P09 panel 1",
+        "P09 wardrobe spelled out: dark-brown leather jacket, scarf, loose dark bun, patterned leather satchel; backlit silhouette kept",
+        "Recipe reassembled; untouched units byte-identical"
+      ],
+      "approvalBoundary": "Recipe fix only, no new dialogue; the publisher merges the PR.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-12T16:45:17Z",
+      "updatedAt": "2026-12-12T16:45:17Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-12T16:45:17Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0171",
+      "title": "Stardust I1: Jax wardrobe variance on P11, P12, P13, P20 (navy button work shirt vs SDS-R1)",
+      "role": "img",
+      "series": "stardust-station",
+      "priority": "P3",
+      "status": "queued",
+      "executor": {
+        "platform": "image-system",
+        "context": "IMG Stardust Station. IMG return QA 2026-12-12. Routing: operations/handoffs/2026-12-12-wr-drafts.md"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt cdaed9e1 (main)",
+      "acceptance": [
+        "If a Stardust I1 repair package is built: P11, P12, P13 and P20 show Jax in the SDS-R1 navy jacket over a white tee, matching the 12-12 keeper sheet sds-jax.png; otherwise cancelled at I1 mastering"
+      ],
+      "approvalBoundary": "COS ruling 2026-12-12: no repaint now. Include only if a next Stardust I1 repair package happens; never a package on its own.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-12T16:45:17Z",
+      "updatedAt": "2026-12-12T16:45:17Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-12T16:45:17Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
         }
       ]
     }
