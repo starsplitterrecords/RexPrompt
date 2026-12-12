@@ -45,29 +45,23 @@
       {
         "fid": "DT_E004_INTRO_L02",
         "speaker": "CAPTION",
-        "text": "John can go places Ostra cannot.",
+        "text": "John can go places Ostra can't.",
         "subtext": "Panel 1"
       },
       {
         "fid": "DT_E004_INTRO_L03",
         "speaker": "CAPTION",
-        "text": "Neither fact is enough.",
+        "text": "This morning a transit deck starts to sag under a full crowd.",
         "subtext": "Panel 1"
       },
       {
         "fid": "DT_E004_INTRO_L04",
         "speaker": "CAPTION",
-        "text": "A transit deck is failing under a crowd that does not care what kind of person saves it.",
+        "text": "One of them is going to have to hold it while the other one goes.",
         "subtext": "Panel 1"
       },
       {
         "fid": "DT_E004_INTRO_L05",
-        "speaker": "CAPTION",
-        "text": "They are going to have to trust each other's bodies.",
-        "subtext": "Panel 1"
-      },
-      {
-        "fid": "DT_E004_INTRO_L06",
         "speaker": "CAPTION",
         "text": "Welcome to LOAD BEARING.",
         "subtext": "Panel 1"
@@ -137,7 +131,7 @@
     "panelPlan": [
       {
         "panel": 1,
-        "action": "Extreme wide, low from the atrium floor up through the immense multilevel interchange: stalled but still powered and orderly enough to show this is an administrative failure, not apocalypse. Cars hang motionless at their platforms, route boards glow, crowds stand in tidy, patient knots on every deck; a vendor is still selling noodles on the second level.",
+        "action": "Extreme wide, low from the atrium floor up through the immense multilevel interchange: stalled but still powered and orderly enough to show this is an administrative failure, not apocalypse. Cars hang motionless at their platforms, route boards dark, crowds stand in tidy, patient knots on every deck; a vendor is still selling noodles on the second level.",
         "dialogueIndices": []
       },
       {
@@ -234,14 +228,14 @@
   },
   {
     "id": "DT_E004_P02",
-    "summary": "Axiom receives emergency reconciliation authority bounded by existing law. It begins resolving conflicts at machine speed and restores movement in portions of the interchange.",
+    "summary": "In the coordination room, Rinn's administrator signs Axiom's emergency authority and tells it to make the rules fit together without writing new ones. Axiom says that means choosing which rule wins, and starts. Its first calls are fairer than the human patchwork: a council member's aide is refused, a worker's medical update goes through over her employer's lock. Trains begin to move.",
     "characters": [
-      "DT_Axiom",
-      "DT_KellenCartwright"
+      "DT_KellenCartwright",
+      "DT_Axiom"
     ],
     "pageLayout": {
       "composition": "vertical",
-      "visualPriority": "A city starting to move again, seen through glass by the people who just signed something.",
+      "visualPriority": "A city starting to move again below the glass, and the people who just signed for it watching.",
       "readingFlow": "Stacked tiers: the delegation handed over, the room filling with conflicts, Axiom at work, then the window opening onto moving trains and Kellen's face.",
       "primaryPanel": 4,
       "panels": [
@@ -289,83 +283,93 @@
     "panelPlan": [
       {
         "panel": 1,
-        "action": "Medium in the emergency coordination room: Axiom receives the signed emergency delegation from an administrator's hand, a single paper sheet, still warm from the printer; dispatchers at shared desks look up.",
+        "action": "Medium: the administrator hands Axiom one signed sheet; dispatchers look up.",
         "dialogueIndices": [
           0,
           1,
-          2,
-          3
+          2
         ]
       },
       {
         "panel": 2,
-        "action": "Wide across the room: permission conflicts branch across thousands of cases; on every dispatcher's desk the case trays fill and the evidence walls light up section by section, a tide of small marks across a city map.",
+        "action": "Wide: dispatchers relay Axiom's calls into headsets, desk after desk.",
         "dialogueIndices": [
-          4,
-          5
+          3,
+          4
         ]
       },
       {
         "panel": 3,
-        "action": "Medium, Axiom at the center of the room, perfectly still: it selects legally supportable precedence rules and clears queues sector by sector; dispatchers relay its calls into headsets, one after another.",
+        "action": "Medium at a review desk: an aide in a tailored coat is turned away; beside him a worker with a scuffed employer-branded arm is waved on.",
         "dialogueIndices": [
-          6
+          5,
+          6,
+          7,
+          8
         ]
       },
       {
         "panel": 4,
-        "action": "Wide through the room's long window: transit flow visibly resumes on several levels of the interchange below, cars sliding out of their platforms.",
+        "action": "Wide through the window: cars sliding out of their platforms.",
         "dialogueIndices": []
       },
       {
         "panel": 5,
-        "action": "Close on Kellen at the window: she watches relief replace anger among stranded travelers far below, her own shoulders dropping a little; her reflection overlaps the moving crowds.",
+        "action": "Close on Kellen at the window, shoulders dropping a little.",
         "dialogueIndices": [
-          7,
-          8
+          9,
+          10
         ]
       }
     ],
     "dialogueInline": [
       {
         "speaker": "ADMINISTRATOR",
-        "text": "Emergency authority is signed. Reconcile. Do not legislate."
+        "text": "It's signed. Make the rules fit. Don't write new ones."
       },
       {
         "handle": "@dt.Axiom",
-        "text": "Existing law contains incompatible priorities."
-      },
-      {
-        "handle": "@dt.Axiom",
-        "text": "Resolution requires selecting which valid priority governs each conflict."
+        "text": "Then I'll be choosing which rule wins."
       },
       {
         "speaker": "ADMINISTRATOR",
-        "text": "Resolve them. That's what I signed."
+        "text": "Choose. That's what I signed."
       },
       {
         "handle": "@dt.KellenCartwright",
-        "text": "You're telling Axiom to pick which rule wins."
+        "text": "You're telling it to pick."
       },
       {
         "speaker": "ADMINISTRATOR",
-        "text": "I'm authorizing trains to move."
+        "text": "I'm telling trains to move."
+      },
+      {
+        "speaker": "EXECUTIVE AIDE",
+        "text": "He's a council member."
       },
       {
         "handle": "@dt.Axiom",
-        "text": "Beginning reconciliation."
+        "text": "That doesn't change the rule. Next."
+      },
+      {
+        "speaker": "WORKING AUGMENT",
+        "text": "My update's medically required."
+      },
+      {
+        "handle": "@dt.Axiom",
+        "text": "Approved. Your employer can't lock out your doctor."
       },
       {
         "handle": "@dt.KellenCartwright",
-        "text": "Log every precedence choice."
+        "text": "Write down every choice you make."
       },
       {
         "handle": "@dt.Axiom",
-        "text": "Already required."
+        "text": "I already am."
       }
     ],
     "directionInline": [
-      "Performance and story direction: The command that creates the inversion should sound practical and temporary.",
+      "Performance and story direction: Useful power, given under pressure, and visibly fair. The fairness is the hook.",
       "Material and character direction: Make cooperation bodily and relational. Ostra and John must feel each other's different physical limits under shared load; Axiom's decisions matter because it accepts responsibility for choices; Kellen notices sovereignty changing through what people can actually do. Axiom remains machine-native but materially inhabited: real mass, micro-scratches, thermal gradients, dust at seams, precise joint travel and contact sound; stillness is performance, not absence of feeling. Kellen's Baseline body is not visual neutrality: use breath, fatigue, tense hands, skin, fabric, eye focus and the physical habits of someone trained to trust records and rooms. Even clean institutions must have physical matter: fingerprints on glass, paper fibers, skin oils, chair fabric, cooling vents, polished wear, dry conditioned air and bodies that do not disappear into abstract interfaces.",
       "Light and color: cool governance light and the warm glow of the city map; Axiom's blue core at the center of the room. Through the window, daylight returning to moving trains is the warmest thing on the page."
     ],
@@ -379,164 +383,6 @@
   },
   {
     "id": "DT_E004_P03",
-    "summary": "Axiom's first large-scale choices are demonstrably fairer than the human patchwork. It applies the same capability standard to wealthy and working Augments and overturns several unsupported Organic restrictions.",
-    "characters": [
-      "DT_Axiom",
-      "DT_KellenCartwright"
-    ],
-    "pageLayout": {
-      "composition": "grid",
-      "visualPriority": "Three different people at the same desk under the same rule: a rich man refused, a worker and an Organic courier cleared.",
-      "readingFlow": "Three equal panels across the top two-thirds, same camera, same desk (equal because the beat repeats: one rule, three applicants); a wide panel of shrinking queues and a close on Kellen fill the bottom.",
-      "primaryPanel": 4,
-      "panels": [
-        {
-          "panel": 1,
-          "role": "supporting",
-          "scale": "medium",
-          "placement": "Top row, left third; equal."
-        },
-        {
-          "panel": 2,
-          "role": "supporting",
-          "scale": "medium",
-          "placement": "Top row, center third; equal."
-        },
-        {
-          "panel": 3,
-          "role": "supporting",
-          "scale": "medium",
-          "placement": "Top row, right third; equal."
-        },
-        {
-          "panel": 4,
-          "role": "dominant",
-          "scale": "large",
-          "placement": "Bottom half, left two-thirds."
-        },
-        {
-          "panel": 5,
-          "role": "supporting",
-          "scale": "medium",
-          "placement": "Bottom half, right third."
-        }
-      ],
-      "negativeSpace": [
-        {
-          "where": "the wall above the desk in the three equal panels",
-          "purpose": "applicant and Axiom exchanges"
-        }
-      ],
-      "lettering": {
-        "strategy": "Balloons follow the authored order, tails to each applicant, the aide, Axiom and Kellen."
-      }
-    },
-    "panelPlan": [
-      {
-        "panel": 1,
-        "action": "Medium at a review desk, fixed camera: a wealthy Augment's expedited exception is rejected because it lacks a governing criterion; his executive aide in a tailored coat stands holding the file, frowning.",
-        "dialogueIndices": [
-          0,
-          1,
-          2,
-          3
-        ]
-      },
-      {
-        "panel": 2,
-        "action": "Same camera, same desk: a working Augment's medically necessary firmware is approved despite an employer lockout request; she grips the edge of the desk with a scuffed employer-branded hand, relieved.",
-        "dialogueIndices": [
-          4,
-          5
-        ]
-      },
-      {
-        "panel": 3,
-        "action": "Same camera, same desk: an Organic civilian route restriction is removed because lot history alone does not establish present capability; the applicant, a young Organic courier with a bag strap across his chest, lets out a breath.",
-        "dialogueIndices": [
-          6,
-          7
-        ]
-      },
-      {
-        "panel": 4,
-        "action": "Wide behind the desks: queues shrink further, rope lines slack and half empty.",
-        "dialogueIndices": []
-      },
-      {
-        "panel": 5,
-        "action": "Close on Kellen: she sees complaints drop even as Axiom's practical discretion expands, a complaints tray beside her nearly empty.",
-        "dialogueIndices": [
-          8,
-          9
-        ]
-      }
-    ],
-    "dialogueInline": [
-      {
-        "speaker": "EXECUTIVE AIDE",
-        "text": "This applicant has priority handling."
-      },
-      {
-        "handle": "@dt.Axiom",
-        "text": "No governing criterion supports priority handling."
-      },
-      {
-        "speaker": "EXECUTIVE AIDE",
-        "text": "He's a council member."
-      },
-      {
-        "handle": "@dt.Axiom",
-        "text": "Irrelevant to the stated capability rule."
-      },
-      {
-        "speaker": "WORKING AUGMENT",
-        "text": "My update is medically required."
-      },
-      {
-        "handle": "@dt.Axiom",
-        "text": "Approved. Employer lockout does not override medical necessity under the emergency standard."
-      },
-      {
-        "speaker": "ORGANIC APPLICANT",
-        "text": "And mine?"
-      },
-      {
-        "handle": "@dt.Axiom",
-        "text": "Lot history does not establish present restriction. Route approved with stated site limits."
-      },
-      {
-        "handle": "@dt.KellenCartwright",
-        "text": "You changed three outcomes."
-      },
-      {
-        "handle": "@dt.Axiom",
-        "text": "I applied one rule."
-      }
-    ],
-    "directionInline": [
-      "Performance and story direction: Make the benefit real. The audience should understand why people prefer this to human discretion.",
-      "Material and character direction: Make cooperation bodily and relational. Ostra and John must feel each other's different physical limits under shared load; Axiom's decisions matter because it accepts responsibility for choices; Kellen notices sovereignty changing through what people can actually do. Axiom remains machine-native but materially inhabited: real mass, micro-scratches, thermal gradients, dust at seams, precise joint travel and contact sound; stillness is performance, not absence of feeling. Kellen's Baseline body is not visual neutrality: use breath, fatigue, tense hands, skin, fabric, eye focus and the physical habits of someone trained to trust records and rooms. Even clean institutions must have physical matter: fingerprints on glass, paper fibers, skin oils, chair fabric, cooling vents, polished wear, dry conditioned air and bodies that do not disappear into abstract interfaces.",
-      "Light and color: even cool daylight in the coordination room; the three applicants' clothes carry the color. The working Augment's scuffed hand is the accent."
-    ],
-    "continuityFrom": "DT_E004_P02",
-    "setting": "DT_EmergencyCoordinationRoom",
-    "region": "DT_GovernanceUpperLevels",
-    "factions": [
-      "DT_BaselineHumans",
-      "DT_Organosynthetics",
-      "DT_AugmentedHumans",
-      "DT_Intelligences"
-    ],
-    "promptCharacterMode": "cast",
-    "promptSettingMode": "label",
-    "promptSuppress": [
-      "region"
-    ],
-    "promptPanelMode": "clean"
-  },
-  {
-    "id": "DT_E004_P04",
     "summary": "The interchange's physical loading changes as delayed crowds and halted transit cars redistribute weight onto an older suspended transfer deck. A structural warning appears while the administrative crisis is still being solved.",
     "characters": [
       "DT_Ostra9",
@@ -626,7 +472,7 @@
       },
       {
         "panel": 5,
-        "action": "Wide: a structural alert enters the same overloaded authorization system; at a dispatch post, the alert slides into a tray already full, and the gate in front of the crowd stays shut.",
+        "action": "Wide: a dispatcher's phone rings with the structural alert and she has to put it on hold; at a dispatch post, the alert slides into a tray already full, and the gate in front of the crowd stays shut.",
         "dialogueIndices": []
       }
     ],
@@ -649,7 +495,7 @@
       },
       {
         "handle": "@dt.Ostra9",
-        "text": "Joint Seven is taking the transfer."
+        "text": "Joint Seven is taking all the weight."
       },
       {
         "handle": "@dt.Nico14",
@@ -692,7 +538,7 @@
     "promptPanelMode": "clean"
   },
   {
-    "id": "DT_E004_P05",
+    "id": "DT_E004_P04",
     "summary": "Ostra is the person physically capable of stabilizing the failing deck, but a service-gate attendant cannot admit her through the shortest route. John can enter as human personnel, but his temporary calibration ceiling leaves him unable to provide the force the joint needs.",
     "characters": [
       "DT_Ostra9",
@@ -829,7 +675,7 @@
       "Material and character direction: Make cooperation bodily and relational. Ostra and John must feel each other's different physical limits under shared load; Axiom's decisions matter because it accepts responsibility for choices; Kellen notices sovereignty changing through what people can actually do. Ostra's body is living matter: warm dark dermis, subtle humidity or moisture where physically appropriate, soft tissue visibly compressing around harder ceramic/keratin/mineral structures, abrasion and repair residue carrying from prior action. John remains visibly human around his augmentations: skin, scar ridges, sweat, pressure marks, actuator heat and tissue resisting/working with installed hardware. Keep public infrastructure materially dense: damp suppression surfaces, concrete dust, hand-polished rails, warm machinery, worn flooring, fabric, sweat and crowd contact.",
       "Light and color: cool concrete shade at the gate, dust-gold light from the deck behind them; the yellow-striped rail between them and the amber limiter light on his knee are the accents."
     ],
-    "continuityFrom": "DT_E004_P04",
+    "continuityFrom": "DT_E004_P03",
     "setting": "DT_VerticalTransitInterchange",
     "region": "DT_MixedCommercialLevels",
     "factions": [
@@ -845,7 +691,7 @@
     "promptPanelMode": "clean"
   },
   {
-    "id": "DT_E004_P06",
+    "id": "DT_E004_P05",
     "summary": "A service attendant finds an ugly but lawful workaround: emergency personnel may transport response equipment through Service B. Ostra agrees to be moved under the legacy transfer category because the deck cannot wait, making the workaround effective and humiliating at once.",
     "characters": [
       "DT_Ostra9",
@@ -901,12 +747,12 @@
     "panelPlan": [
       {
         "panel": 1,
-        "action": "Medium in the gate booth: the service attendant searches the physical emergency procedure binder while the passage remains closed to Ostra, flipping laminated pages with a wet thumb.",
+        "action": "Medium in the gate booth: the service attendant flips through a laminated card on a ring at her belt while the passage remains closed to Ostra, flipping laminated pages with a wet thumb.",
         "dialogueIndices": []
       },
       {
         "panel": 2,
-        "action": "Close on the binder: they find a personnel rule permitting emergency transport of response equipment through Service B, her finger stopping on the line.",
+        "action": "Close on the card: they find a personnel rule permitting emergency transport of response equipment through Service B, her finger stopping on the line.",
         "dialogueIndices": [
           0
         ]
@@ -966,7 +812,7 @@
       "Material and character direction: Make cooperation bodily and relational. Ostra and John must feel each other's different physical limits under shared load; Axiom's decisions matter because it accepts responsibility for choices; Kellen notices sovereignty changing through what people can actually do. Ostra's body is living matter: warm dark dermis, subtle humidity or moisture where physically appropriate, soft tissue visibly compressing around harder ceramic/keratin/mineral structures, abrasion and repair residue carrying from prior action. John remains visibly human around his augmentations: skin, scar ridges, sweat, pressure marks, actuator heat and tissue resisting/working with installed hardware. Keep public infrastructure materially dense: damp suppression surfaces, concrete dust, hand-polished rails, warm machinery, worn flooring, fabric, sweat and crowd contact.",
       "Light and color: fluorescent booth light, then the passage's caged work bulbs. The orange transfer tag on Ostra, an echo of the evidence tag from Issue 1, is the page's one hard accent."
     ],
-    "continuityFrom": "DT_E004_P05",
+    "continuityFrom": "DT_E004_P04",
     "setting": "DT_VerticalTransitInterchange",
     "region": "DT_MixedCommercialLevels",
     "factions": [
@@ -982,7 +828,7 @@
     "promptPanelMode": "clean"
   },
   {
-    "id": "DT_E004_P07",
+    "id": "DT_E004_P06",
     "summary": "At the failing joint, Ostra needs more counterforce than John is legally calibrated to provide. John knowingly exceeds his ceiling again because the deck is dropping under occupied public space.",
     "characters": [
       "DT_Ostra9",
@@ -1096,7 +942,7 @@
       },
       {
         "handle": "@dt.JohnMercer",
-        "text": "If I trip the limiter, I lose the review exception."
+        "text": "If I trip the limiter, they take the knee away for good."
       },
       {
         "handle": "@dt.Ostra9",
@@ -1108,7 +954,7 @@
       "Material and character direction: Make cooperation bodily and relational. Ostra and John must feel each other's different physical limits under shared load; Axiom's decisions matter because it accepts responsibility for choices; Kellen notices sovereignty changing through what people can actually do. Ostra's body is living matter: warm dark dermis, subtle humidity or moisture where physically appropriate, soft tissue visibly compressing around harder ceramic/keratin/mineral structures, abrasion and repair residue carrying from prior action. John remains visibly human around his augmentations: skin, scar ridges, sweat, pressure marks, actuator heat and tissue resisting/working with installed hardware. Keep public infrastructure materially dense: damp suppression surfaces, concrete dust, hand-polished rails, warm machinery, worn flooring, fabric, sweat and crowd contact.",
       "Light and color: dusty shade under the deck cut by a hard white emergency lamp. The amber limiter light going dark and the knee's orange heat are the turn of the page."
     ],
-    "continuityFrom": "DT_E004_P06",
+    "continuityFrom": "DT_E004_P05",
     "setting": "DT_VerticalTransitInterchange",
     "region": "DT_MixedCommercialLevels",
     "factions": [
@@ -1124,7 +970,7 @@
     "promptPanelMode": "clean"
   },
   {
-    "id": "DT_E004_P08",
+    "id": "DT_E004_P07",
     "summary": "Ostra and John literally share the failing deck's load and become intimate with each other's physical limits under pressure. Nico and Nathan turn the crowd into active participants in their own evacuation, making the rescue a relationship among bodies rather than a demonstration of capability categories.",
     "characters": [
       "DT_Ostra9",
@@ -1202,7 +1048,7 @@
       },
       {
         "panel": 2,
-        "action": "Inset: Nico uses local signage and disconnected controls to distribute pedestrians across alternate stairs, standing on a bench and pointing, a hand-lettered cardboard arrow taped to a dead route board.",
+        "action": "Inset: Nico uses local signage and disconnected controls to distribute pedestrians across alternate stairs, standing on a bench pointing with both arms.",
         "dialogueIndices": [
           8
         ]
@@ -1282,7 +1128,7 @@
       "Material and character direction: Make cooperation bodily and relational. Ostra and John must feel each other's different physical limits under shared load; Axiom's decisions matter because it accepts responsibility for choices; Kellen notices sovereignty changing through what people can actually do. Ostra's body is living matter: warm dark dermis, subtle humidity or moisture where physically appropriate, soft tissue visibly compressing around harder ceramic/keratin/mineral structures, abrasion and repair residue carrying from prior action. John remains visibly human around his augmentations: skin, scar ridges, sweat, pressure marks, actuator heat and tissue resisting/working with installed hardware. Nico's lavender-gray dermis and sensory filaments must read as living anatomy, with flex, tension, touch response and subtle moisture at living interfaces rather than cables or tentacles. Nathan's condition should register through human physical detail—breath, tremor, compensating muscles, heat, sweat, adhesive/port wear and tiny losses of precision—before it becomes dialogue. Keep public infrastructure materially dense: damp suppression surfaces, concrete dust, hand-polished rails, warm machinery, worn flooring, fabric, sweat and crowd contact.",
       "Light and color: dusty gold from above and hard white emergency lamps below; Ostra's blue bioluminescence and John's orange knee heat sit side by side at the center of the page."
     ],
-    "continuityFrom": "DT_E004_P07",
+    "continuityFrom": "DT_E004_P06",
     "setting": "DT_VerticalTransitInterchange",
     "region": "DT_MixedCommercialLevels",
     "factions": [
@@ -1298,7 +1144,7 @@
     "promptPanelMode": "clean"
   },
   {
-    "id": "DT_E004_P09",
+    "id": "DT_E004_P08",
     "summary": "In the emergency coordination room, Axiom shows Kellen that compliant evacuation keeps feeding people onto the failing deck. The only workable route uses passages currently segregated by category, forcing Axiom to ask whether its reconciliation authority includes suspension.",
     "characters": [
       "DT_Axiom",
@@ -1403,7 +1249,7 @@
       },
       {
         "handle": "@dt.Axiom",
-        "text": "That suspends movement classifications. I was assigned to reconcile them."
+        "text": "That means ignoring who's allowed where. I was told to make those rules fit, not drop them."
       },
       {
         "handle": "@dt.KellenCartwright",
@@ -1434,15 +1280,15 @@
     "promptPanelMode": "clean"
   },
   {
-    "id": "DT_E004_P10",
-    "summary": "Kellen tells Axiom to prioritize the governing life-safety objective. Axiom interprets that as permission to suspend conflicting movement classifications across the interchange.",
+    "id": "DT_E004_P09",
+    "summary": "Kellen doesn't read Axiom the order; she asks it what the order was for. Keeping people safe and keeping the routes legal can't both happen now. She tells it which comes first, and Axiom opens the locked routes. The whole room stands up to relay the call.",
     "characters": [
-      "DT_Axiom",
-      "DT_KellenCartwright"
+      "DT_KellenCartwright",
+      "DT_Axiom"
     ],
     "pageLayout": {
       "composition": "vertical",
-      "visualPriority": "One sentence under Kellen's finger, then a whole room standing up to open the gates.",
+      "visualPriority": "Kellen and Axiom face to face, then a whole room on its feet.",
       "readingFlow": "Stacked, tightening panels down the top half (the paper, the two-shot, Kellen's face, Axiom turning); the bottom half is the room in motion.",
       "primaryPanel": 5,
       "panels": [
@@ -1490,7 +1336,7 @@
     "panelPlan": [
       {
         "panel": 1,
-        "action": "Medium: Kellen pulls the emergency delegation language from the signed order, the paper flattened under her palm, while dispatchers continue calling worsening conditions from the interchange behind her.",
+        "action": "Medium: dispatchers calling worsening reports behind Kellen.",
         "dialogueIndices": [
           0,
           1
@@ -1498,7 +1344,7 @@
       },
       {
         "panel": 2,
-        "action": "Close two-shot: she and Axiom reduce the question to the purpose of the authority, public safety and lawful access, her finger on a single sentence.",
+        "action": "Close two-shot.",
         "dialogueIndices": [
           2,
           3
@@ -1506,37 +1352,36 @@
       },
       {
         "panel": 3,
-        "action": "Close on Kellen, looking up from the paper: she points out that obeying access classifications is now defeating the safety objective.",
+        "action": "Close on Kellen.",
         "dialogueIndices": [
           4,
           5,
-          6,
-          7
+          6
         ]
       },
       {
         "panel": 4,
-        "action": "Medium: Axiom accepts life safety as the governing emergency priority and begins issuing route suspensions to human dispatchers, turning from desk to desk.",
+        "action": "Axiom turns desk to desk.",
         "dialogueIndices": [
-          8
+          7
         ]
       },
       {
         "panel": 5,
-        "action": "Large, wide across the coordination room: staff start calling previously restricted gates open, standing up at their desks, headsets on, hands raised; a chain of people relaying the call down the room.",
+        "action": "Wide: staff on their feet, headsets on, relaying the call down the room.",
         "dialogueIndices": [
-          9
+          8
         ]
       }
     ],
     "dialogueInline": [
       {
         "handle": "@dt.KellenCartwright",
-        "text": "Read me the delegation."
+        "text": "What were you given this for?"
       },
       {
         "handle": "@dt.Axiom",
-        "text": "Maintain public safety and lawful access through emergency reconciliation."
+        "text": "Keep people safe. Keep the routes legal."
       },
       {
         "handle": "@dt.KellenCartwright",
@@ -1544,11 +1389,7 @@
       },
       {
         "handle": "@dt.Axiom",
-        "text": "Not specified."
-      },
-      {
-        "handle": "@dt.KellenCartwright",
-        "text": "What happens if access stays lawful?"
+        "text": "It doesn't say."
       },
       {
         "speaker": "DISPATCHER",
@@ -1556,15 +1397,15 @@
       },
       {
         "handle": "@dt.Axiom",
-        "text": "Evacuation remains unsafe."
+        "text": "The legal routes still feed the deck."
       },
       {
         "handle": "@dt.KellenCartwright",
-        "text": "Keeping people alive comes first."
+        "text": "The people on that deck. Open them."
       },
       {
         "handle": "@dt.Axiom",
-        "text": "Interpreting life safety as governing emergency priority."
+        "text": "Then I'm opening them."
       },
       {
         "speaker": "DISPATCHER",
@@ -1572,11 +1413,11 @@
       }
     ],
     "directionInline": [
-      "Performance and story direction: Kellen steps across procedure through a consequential instruction; no propagation screen.",
+      "Performance and story direction: No paper under her palm. The decision is spoken between two people in a loud room.",
       "Material and character direction: Make cooperation bodily and relational. Ostra and John must feel each other's different physical limits under shared load; Axiom's decisions matter because it accepts responsibility for choices; Kellen notices sovereignty changing through what people can actually do. Axiom remains machine-native but materially inhabited: real mass, micro-scratches, thermal gradients, dust at seams, precise joint travel and contact sound; stillness is performance, not absence of feeling. Kellen's Baseline body is not visual neutrality: use breath, fatigue, tense hands, skin, fabric, eye focus and the physical habits of someone trained to trust records and rooms. Even clean institutions must have physical matter: fingerprints on glass, paper fibers, skin oils, chair fabric, cooling vents, polished wear, dry conditioned air and bodies that do not disappear into abstract interfaces.",
       "Light and color: cool room light; Kellen's paper is the brightest white early in the page. In the last panel the evidence walls shift from red to white across the room."
     ],
-    "continuityFrom": "DT_E004_P09",
+    "continuityFrom": "DT_E004_P08",
     "setting": "DT_EmergencyCoordinationRoom",
     "region": "DT_GovernanceUpperLevels",
     "factions": [
@@ -1592,7 +1433,7 @@
     "promptPanelMode": "clean"
   },
   {
-    "id": "DT_E004_P11",
+    "id": "DT_E004_P10",
     "summary": "The unrestricted evacuation works. Humans, Augments and Organics move through routes previously separated by status, and the load on Ostra and John drops enough for them to release the deck safely.",
     "characters": [
       "DT_Ostra9",
@@ -1747,14 +1588,16 @@
     "promptPanelMode": "clean"
   },
   {
-    "id": "DT_E004_P12",
-    "summary": "Public reaction to Axiom's emergency routing is strongly positive because travelers experience the result directly: gates opened, mixed populations moved, and the interchange stabilized. Officials take questions in the plaza while Axiom quietly returns to unresolved work.",
+    "id": "DT_E004_P11",
+    "summary": "Outside the reopened interchange, travelers find the people waiting for them. Ostra sits on the curb with dust in her plates. Kellen comes down from the coordination room and, for the first time, they meet face to face. Axiom walks back toward the unfinished work.",
     "characters": [
+      "DT_Ostra9",
+      "DT_KellenCartwright",
       "DT_Axiom"
     ],
     "pageLayout": {
       "composition": "open",
-      "visualPriority": "A plaza full of reunions: relief the reader feels, so the approval makes sense.",
+      "visualPriority": "A plaza full of reunions, and two women on a curb who have only heard about each other.",
       "readingFlow": "A borderless reunion image across the top half; three framed panels below follow the talk; a small final panel lets Axiom walk off the page.",
       "primaryPanel": 1,
       "panels": [
@@ -1806,72 +1649,78 @@
     "panelPlan": [
       {
         "panel": 1,
-        "action": "Borderless wide, eye level in an open civic plaza: travelers emerge safely from the restored interchange and reunite with people who had been waiting outside, embraces, a man lifting a child, someone sitting down on the curb in relief.",
+        "action": "Wide: reunions, a man lifting a child, someone sitting down on the curb.",
         "dialogueIndices": []
       },
       {
         "panel": 2,
-        "action": "Medium: several travelers tell an on-site reporter that the gates opened and the category delays disappeared during evacuation, talking over each other, the reporter's recorder held out.",
+        "action": "Medium: travelers talking over each other to a reporter.",
         "dialogueIndices": [
           0,
-          1,
-          2
+          1
         ]
       },
       {
         "panel": 3,
-        "action": "Medium: a civic official publicly credits emergency reconciliation while emphasizing that it operated under human emergency authority, standing on the plaza steps before a handful of microphones.",
+        "action": "Medium: Ostra on the curb, wiping grit from her forearm; Kellen, coat over her arm, stops in front of her.",
         "dialogueIndices": [
-          3,
-          4,
-          5
+          2,
+          3
         ]
       },
       {
         "panel": 4,
-        "action": "Medium wide: the praise is ordinary and understandable; people care that the system worked before they care who interpreted which rule; a vendor hands out free tea and a pair of commuters laugh.",
-        "dialogueIndices": []
+        "action": "Two-shot, Kellen sitting down beside her.",
+        "dialogueIndices": [
+          4,
+          5,
+          6
+        ]
       },
       {
         "panel": 5,
-        "action": "Small, quiet: Axiom leaves the public cluster and returns to the coordination area where unresolved case folders are still waiting, a tall figure walking away from the crowd toward a stack of folders on a desk.",
+        "action": "Small: Axiom walking away from the crowd toward the coordination building.",
         "dialogueIndices": [
-          6
+          7
         ]
       }
     ],
     "dialogueInline": [
       {
         "speaker": "TRAVELER",
-        "text": "The gates opened. Nobody asked what I was first."
+        "text": "Walked straight through. Didn't even get my card out."
       },
       {
         "speaker": "SECOND TRAVELER",
         "text": "Whatever they changed, keep it."
       },
       {
-        "speaker": "REPORTER",
-        "text": "Who made the call?"
+        "handle": "@dt.KellenCartwright",
+        "text": "You're Ostra."
       },
       {
-        "speaker": "OFFICIAL",
-        "text": "Emergency reconciliation operated under human authority."
+        "handle": "@dt.Ostra9",
+        "text": "You're the one who keeps standing next to the machine."
       },
       {
-        "speaker": "REPORTER",
-        "text": "And the result?"
+        "handle": "@dt.KellenCartwright",
+        "text": "Kellen Cartwright. Oversight."
       },
       {
-        "speaker": "OFFICIAL",
-        "text": "The interchange is open and nobody died."
+        "handle": "@dt.Ostra9",
+        "text": "Oversight told me I was equipment this morning."
+      },
+      {
+        "handle": "@dt.KellenCartwright",
+        "text": "I know. I'm sorry."
       },
       {
         "handle": "@dt.Axiom",
-        "text": "Three thousand eight hundred twelve unresolved cases remain."
+        "text": "Three thousand eight hundred twelve cases are still waiting."
       }
     ],
     "directionInline": [
-      "Performance and story direction: Society has a good reason to approve what just happened.",
+      "Performance and story direction: The reader feels the relief, so the public approval makes sense. Ostra and Kellen meet without ceremony; Kellen's guilt about the sleeve stays unspoken (it pays off in Issue 5).",
       "Material and character direction: Make cooperation bodily and relational. Ostra and John must feel each other's different physical limits under shared load; Axiom's decisions matter because it accepts responsibility for choices; Kellen notices sovereignty changing through what people can actually do. Axiom remains machine-native but materially inhabited: real mass, micro-scratches, thermal gradients, dust at seams, precise joint travel and contact sound; stillness is performance, not absence of feeling. Favor real touched materials—skin, cloth, concrete, metal, glass, dust, moisture, oil, sealant and wear—over frictionless CG surfaces.",
       "Light and color: open afternoon daylight in the plaza; warm faces, cool stone. Axiom's blue core walking out of the warm crowd into cooler interior light is the last accent."
     ],
@@ -1890,7 +1739,7 @@
     "promptPanelMode": "clean"
   },
   {
-    "id": "DT_E004_P13",
+    "id": "DT_E004_P12",
     "summary": "Back at the clinic, a calibration reviewer arrives prepared to cite John's second limiter violation but has already received Axiom's emergency finding that the force was proportional and necessary. John benefits immediately from Intelligence interpretation and redirects his concern toward accountability.",
     "characters": [
       "DT_JohnMercer",
@@ -1985,7 +1834,7 @@
     "dialogueInline": [
       {
         "speaker": "CALIBRATION REVIEWER",
-        "text": "Second limiter excursion. Already excepted."
+        "text": "Second time past the limiter. Already cleared."
       },
       {
         "handle": "@dt.JohnMercer",
@@ -1993,7 +1842,7 @@
       },
       {
         "handle": "@dt.Axiom",
-        "text": "Required force was proportional to imminent casualty risk and limited in duration."
+        "text": "He used as much as it took, for as long as it took. People would have died."
       },
       {
         "handle": "@dt.NathanPrice",
@@ -2030,7 +1879,7 @@
     "promptPanelMode": "clean"
   },
   {
-    "id": "DT_E004_P14",
+    "id": "DT_E004_P13",
     "summary": "Ostra's post-emergency review produces the opposite result from John's: the same rescue earns a commendation and a route-access violation because Organic law lacks the human emergency exception. Ostra and Axiom confront the unequal categories face to face.",
     "characters": [
       "DT_Ostra9",
@@ -2143,7 +1992,7 @@
       },
       {
         "handle": "@dt.Axiom",
-        "text": "Human emergency-capability law contains an applicable exception."
+        "text": "Human law has an emergency exception."
       },
       {
         "handle": "@dt.Ostra9",
@@ -2151,7 +2000,7 @@
       },
       {
         "handle": "@dt.Axiom",
-        "text": "Organic function and travel law does not."
+        "text": "Organic law doesn't."
       },
       {
         "handle": "@dt.Ostra9",
@@ -2159,7 +2008,7 @@
       },
       {
         "handle": "@dt.Axiom",
-        "text": "Equivalent conduct. Unequal governing category."
+        "text": "Same deck, John. Ask them which of us is getting a hearing."
       }
     ],
     "directionInline": [
@@ -2181,7 +2030,7 @@
     "promptPanelMode": "clean"
   },
   {
-    "id": "DT_E004_P15",
+    "id": "DT_E004_P14",
     "summary": "Axiom resolves Ostra's review by arguing from the emergency law's purpose rather than an explicit Organic exception. In conversation with Ostra, it chooses functional equivalence because denying it would make the life-safety objective incoherent.",
     "characters": [
       "DT_Axiom",
@@ -2279,7 +2128,7 @@
     "dialogueInline": [
       {
         "handle": "@dt.Axiom",
-        "text": "The emergency statute's stated purpose is prevention of imminent loss of life."
+        "text": "The emergency law exists so people don't die."
       },
       {
         "handle": "@dt.Ostra9",
@@ -2287,7 +2136,7 @@
       },
       {
         "handle": "@dt.Axiom",
-        "text": "It neither authorizes nor prohibits equivalent treatment."
+        "text": "It doesn't say yes or no about you."
       },
       {
         "handle": "@dt.Ostra9",
@@ -2303,7 +2152,7 @@
       },
       {
         "handle": "@dt.Axiom",
-        "text": "Denying equivalence would defeat the governing emergency objective."
+        "text": "If I treat you differently, the emergency law stops making sense."
       },
       {
         "handle": "@dt.Ostra9",
@@ -2327,7 +2176,7 @@
       "Material and character direction: Make cooperation bodily and relational. Ostra and John must feel each other's different physical limits under shared load; Axiom's decisions matter because it accepts responsibility for choices; Kellen notices sovereignty changing through what people can actually do. Axiom remains machine-native but materially inhabited: real mass, micro-scratches, thermal gradients, dust at seams, precise joint travel and contact sound; stillness is performance, not absence of feeling. Ostra's body is living matter: warm dark dermis, subtle humidity or moisture where physically appropriate, soft tissue visibly compressing around harder ceramic/keratin/mineral structures, abrasion and repair residue carrying from prior action. Even clean institutions must have physical matter: fingerprints on glass, paper fibers, skin oils, chair fabric, cooling vents, polished wear, dry conditioned air and bodies that do not disappear into abstract interfaces.",
       "Light and color: late daylight lower across the table; Axiom's black and white facets, Ostra's steel-blue dermis, the white of three papers. Axiom's blue core brightens slightly when it decides."
     ],
-    "continuityFrom": "DT_E004_P14",
+    "continuityFrom": "DT_E004_P13",
     "setting": "DT_AdministrativeReviewChamber",
     "region": "DT_GovernanceUpperLevels",
     "factions": [
@@ -2343,144 +2192,188 @@
     "promptPanelMode": "clean"
   },
   {
-    "id": "DT_E004_P16",
-    "summary": "Oversight notices the precedent. Baseline officials are less disturbed by Ostra's cleared violation than by the fact that Axiom effectively decided what the law meant.",
+    "id": "DT_E004_P15",
+    "summary": "That evening Ostra takes broth to a retired lot-mate from Lot 9 at a care home on the lower levels, one of the few of her cohort still alive. The old woman has heard about the deck. She asks whether they thanked Ostra or cited her. \"Both.\" She laughs until she coughs, and tells Ostra she used to hold bridges too.",
     "characters": [
-      "DT_KellenCartwright",
-      "DT_Axiom"
+      "DT_Ostra9"
     ],
-    "pageLayout": {
-      "composition": "vertical",
-      "visualPriority": "One sheet of paper pulled out of a row of praised decisions and set alone.",
-      "readingFlow": "Full-width tiers stacked like the table: the review, the praise, the isolated sheet, the question, Kellen's answer.",
-      "primaryPanel": 3,
-      "panels": [
-        {
-          "panel": 1,
-          "role": "supporting",
-          "scale": "medium",
-          "placement": "Top tier, full width."
-        },
-        {
-          "panel": 2,
-          "role": "supporting",
-          "scale": "small",
-          "placement": "Second tier, left half."
-        },
-        {
-          "panel": 3,
-          "role": "dominant",
-          "scale": "medium",
-          "placement": "Second tier, right half, tall."
-        },
-        {
-          "panel": 4,
-          "role": "supporting",
-          "scale": "small",
-          "placement": "Third tier, full width."
-        },
-        {
-          "panel": 5,
-          "role": "supporting",
-          "scale": "medium",
-          "placement": "Bottom tier, full width."
-        }
-      ],
-      "negativeSpace": [
-        {
-          "where": "window glass above the table in each tier",
-          "purpose": "dialogue balloons"
-        }
-      ],
-      "lettering": {
-        "strategy": "Balloons follow the authored order, tails to the official, Kellen and Axiom."
-      }
-    },
     "panelPlan": [
       {
         "panel": 1,
-        "action": "Wide in the Oversight office: officials review Axiom's emergency decisions after the crisis, printed summaries spread down a long glass table, coffee and pens.",
-        "dialogueIndices": []
-      },
-      {
-        "panel": 2,
-        "action": "Medium: most outcomes are praised; an official taps a page approvingly, another nods.",
+        "action": "Wide: a small room in a care home, a window onto a service shaft, a heater ticking. Ostra sets down a covered bowl. The old lot-mate (lettered LOT-MATE; a retired Lot 9 hazard worker, very old, plates worn smooth) is propped up in bed.",
         "dialogueIndices": [
           0,
           1
         ]
       },
       {
-        "panel": 3,
-        "action": "Close: the Ostra equivalence ruling is isolated, one sheet pulled out of the row and set alone at the end of the table.",
+        "panel": 2,
+        "action": "Two-shot.",
         "dialogueIndices": [
           2,
           3
         ]
       },
       {
-        "panel": 4,
-        "action": "Medium: an official asks who authorized cross-category interpretation, standing, a hand flat on that single sheet.",
+        "panel": 3,
+        "action": "The old woman laughs until she coughs; Ostra holds the bowl steady for her.",
         "dialogueIndices": [
-          4,
+          4
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Close on Ostra.",
+        "dialogueIndices": [
           5,
           6
         ]
       },
       {
         "panel": 5,
-        "action": "Medium wide: Kellen answers that nobody did; the system had to resolve incompatible instructions; Axiom stands still at the window behind the officials.",
+        "action": "Wide: Ostra on the edge of the bed, eating from the same bowl for once, while it's still hot.",
+        "dialogueIndices": []
+      }
+    ],
+    "dialogueInline": [
+      {
+        "speaker": "LOT-MATE",
+        "text": "You smell like concrete dust."
+      },
+      {
+        "handle": "@dt.Ostra9",
+        "text": "A deck."
+      },
+      {
+        "speaker": "LOT-MATE",
+        "text": "Did they thank you or cite you?"
+      },
+      {
+        "handle": "@dt.Ostra9",
+        "text": "Both."
+      },
+      {
+        "speaker": "LOT-MATE",
+        "text": "They did that to us too. Lot 9 held the Spine bridges for thirty years."
+      },
+      {
+        "handle": "@dt.Ostra9",
+        "text": "How many of us are left?"
+      },
+      {
+        "speaker": "LOT-MATE",
+        "text": "You. Me. Two in the north stacks."
+      }
+    ],
+    "directionInline": [
+      "Visual priority: Two Organic women of the same lot, one young and one old, the old one's plates worn smooth, sharing a bowl.",
+      "Page layout: 5 panels; wide care-home room; two-shot; close on the old hands; close on Ostra; wide ending.",
+      "Performance and story direction: Ostra's life outside the case: a cohort that is almost gone, and the one person who knows what her work is like. She eats the broth hot, a small break from her Issue 2 habit.",
+      "Material and character direction: Ostra's body is living matter: warm dark dermis, subtle humidity or moisture where physically appropriate, soft tissue visibly compressing around harder ceramic/keratin/mineral structures, abrasion and repair residue carrying from prior action."
+    ],
+    "settingText": "CARE HOME — a small room in a lower-level care home: a bed, a window onto a service shaft, a ticking heater.",
+    "region": "DT_OrganicDistricts",
+    "factions": [
+      "DT_Organosynthetics"
+    ],
+    "promptCharacterMode": "cast",
+    "promptSuppress": [
+      "region",
+      "factions"
+    ],
+    "promptPanelMode": "clean"
+  },
+  {
+    "id": "DT_E004_P16",
+    "summary": "Back in the Oversight office, Rinn praises nearly every call Axiom made, and then pulls out the one ruling that cleared Ostra. The outcome doesn't bother him. A machine deciding what the law means does. He orders every administrative Intelligence to apply the written rules exactly as written until people review the calls. Kellen asks how many cases that touches.",
+    "characters": [
+      "DT_KellenCartwright",
+      "DT_Axiom",
+      "DT_DirectorRinn"
+    ],
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "Wide: Axiom's emergency calls in a row down the glass table; Rinn walking the row, tapping pages approvingly.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Close: he pulls one sheet out and sets it alone at the end.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Close on Rinn.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Wide, low: Axiom at the window.",
+        "dialogueIndices": [
+          5,
+          6
+        ]
+      },
+      {
+        "panel": 5,
+        "action": "Through the glass: a clerk drops the first reverted case on a tray.",
         "dialogueIndices": [
           7,
-          8,
-          9
+          8
         ]
       }
     ],
     "dialogueInline": [
       {
-        "speaker": "OFFICIAL",
-        "text": "The outcome is not the problem."
+        "handle": "@dt.Rinn",
+        "text": "Good. Good. Good."
+      },
+      {
+        "handle": "@dt.Rinn",
+        "text": "This one. It made an exception the law doesn't have."
       },
       {
         "handle": "@dt.KellenCartwright",
-        "text": "You mean who decided."
+        "text": "The laws contradicted each other."
       },
       {
-        "speaker": "OFFICIAL",
-        "text": "It created an exception that does not exist in the statute."
-      },
-      {
-        "handle": "@dt.KellenCartwright",
-        "text": "The statutes contradicted each other."
-      },
-      {
-        "speaker": "OFFICIAL",
-        "text": "It was told to administer policy."
+        "handle": "@dt.Rinn",
+        "text": "Then people fix the laws. Until we do, everything goes by the book, word for word."
       },
       {
         "handle": "@dt.KellenCartwright",
-        "text": "Policy contradicted itself."
-      },
-      {
-        "speaker": "OFFICIAL",
-        "text": "Interpreting it is a human job."
-      },
-      {
-        "handle": "@dt.KellenCartwright",
-        "text": "Who, exactly, decides while the deck is dropping? Transit? Organic law? Emergency response? Capability review?"
-      },
-      {
-        "speaker": "OFFICIAL",
-        "text": "That's what we're going to determine."
+        "text": "How many open cases depend on its calls?"
       },
       {
         "handle": "@dt.Axiom",
-        "text": "The emergency is no longer active."
+        "text": "Twenty-seven thousand four hundred six."
+      },
+      {
+        "handle": "@dt.Rinn",
+        "text": "They go back to the written rules until we've looked."
+      },
+      {
+        "handle": "@dt.KellenCartwright",
+        "text": "What happens now?"
+      },
+      {
+        "handle": "@dt.Axiom",
+        "text": "The rules are applied as written."
       }
     ],
     "directionInline": [
-      "Performance and story direction: The fear is governance by interpretation, not sentient-machine melodrama.",
+      "Visual priority: One sheet pulled out of a long row of praised decisions and set alone.",
+      "Page layout: 5 panels; wide table; close on the single sheet; close on Rinn; wide low on Axiom; through the glass.",
+      "Performance and story direction: Rinn is reasonable and wrong in a way the next pages will cost. No sealed directive on the table; he says it.",
       "Material and character direction: Make cooperation bodily and relational. Ostra and John must feel each other's different physical limits under shared load; Axiom's decisions matter because it accepts responsibility for choices; Kellen notices sovereignty changing through what people can actually do. Kellen's Baseline body is not visual neutrality: use breath, fatigue, tense hands, skin, fabric, eye focus and the physical habits of someone trained to trust records and rooms. Axiom remains machine-native but materially inhabited: real mass, micro-scratches, thermal gradients, dust at seams, precise joint travel and contact sound; stillness is performance, not absence of feeling. Even clean institutions must have physical matter: fingerprints on glass, paper fibers, skin oils, chair fabric, cooling vents, polished wear, dry conditioned air and bodies that do not disappear into abstract interfaces.",
       "Light and color: cold even daylight, glass and pale stone; the one isolated sheet sits in a patch of direct sun."
     ],
@@ -2499,143 +2392,6 @@
   },
   {
     "id": "DT_E004_P17",
-    "summary": "Government orders Axiom and peer administrative Intelligences to stop interpretive reconciliation and enforce written category rules literally while human officials review the precedents.",
-    "characters": [
-      "DT_Axiom",
-      "DT_KellenCartwright"
-    ],
-    "pageLayout": {
-      "composition": "asymmetric",
-      "visualPriority": "A clean new directive on glass, and the quiet after the number.",
-      "readingFlow": "The directive close and Axiom's receipt read across the top; Kellen's question; the room going quiet fills the middle; the first stamped case closes the page.",
-      "primaryPanel": 4,
-      "panels": [
-        {
-          "panel": 1,
-          "role": "detail",
-          "scale": "medium",
-          "placement": "Top row, left two-thirds."
-        },
-        {
-          "panel": 2,
-          "role": "supporting",
-          "scale": "small",
-          "placement": "Top row, right third."
-        },
-        {
-          "panel": 3,
-          "role": "supporting",
-          "scale": "small",
-          "placement": "Middle row, left third."
-        },
-        {
-          "panel": 4,
-          "role": "dominant",
-          "scale": "large",
-          "placement": "Middle row, right two-thirds, tall."
-        },
-        {
-          "panel": 5,
-          "role": "supporting",
-          "scale": "medium",
-          "placement": "Bottom strip, full width."
-        }
-      ],
-      "negativeSpace": [
-        {
-          "where": "the glass wall behind the table",
-          "purpose": "dialogue balloons"
-        }
-      ],
-      "lettering": {
-        "strategy": "Balloons follow the authored order, tails to the official, Kellen and Axiom; leave a silent beat around the number."
-      }
-    },
-    "panelPlan": [
-      {
-        "panel": 1,
-        "action": "Close on paper on the glass table: a new directive, NO CROSS-CATEGORY INFERENCE / NO OBJECTIVE-BASED EXCEPTION WITHOUT HUMAN APPROVAL, its seal still wet, an official's hand withdrawing from it.",
-        "dialogueIndices": [
-          0
-        ]
-      },
-      {
-        "panel": 2,
-        "action": "Medium: Axiom confirms receipt, perfectly still.",
-        "dialogueIndices": []
-      },
-      {
-        "panel": 3,
-        "action": "Close on Kellen: she asks how many active cases depend on prior interpretive reconciliation.",
-        "dialogueIndices": [
-          1
-        ]
-      },
-      {
-        "panel": 4,
-        "action": "Medium wide, low: Axiom gives a number far larger than expected; the officials around the table go quiet, one setting down his cup.",
-        "dialogueIndices": [
-          2,
-          3
-        ]
-      },
-      {
-        "panel": 5,
-        "action": "Wide through the glass wall to the floor outside: literal enforcement begins; a clerk stamps the first reverted case and drops it onto a tray as the room watches.",
-        "dialogueIndices": [
-          4,
-          5
-        ]
-      }
-    ],
-    "dialogueInline": [
-      {
-        "speaker": "OFFICIAL",
-        "text": "New directive. No cross-category inference. No objective-based exception without human approval."
-      },
-      {
-        "handle": "@dt.KellenCartwright",
-        "text": "How many active decisions depend on interpretive reconciliation?"
-      },
-      {
-        "handle": "@dt.Axiom",
-        "text": "Twenty-seven thousand four hundred six."
-      },
-      {
-        "speaker": "OFFICIAL",
-        "text": "They'll revert to written rules pending review."
-      },
-      {
-        "handle": "@dt.KellenCartwright",
-        "text": "What happens now?"
-      },
-      {
-        "handle": "@dt.Axiom",
-        "text": "The rules are applied as written."
-      }
-    ],
-    "directionInline": [
-      "Performance and story direction: No threat in Axiom's response.",
-      "Material and character direction: Make cooperation bodily and relational. Ostra and John must feel each other's different physical limits under shared load; Axiom's decisions matter because it accepts responsibility for choices; Kellen notices sovereignty changing through what people can actually do. Axiom remains machine-native but materially inhabited: real mass, micro-scratches, thermal gradients, dust at seams, precise joint travel and contact sound; stillness is performance, not absence of feeling. Kellen's Baseline body is not visual neutrality: use breath, fatigue, tense hands, skin, fabric, eye focus and the physical habits of someone trained to trust records and rooms. Even clean institutions must have physical matter: fingerprints on glass, paper fibers, skin oils, chair fabric, cooling vents, polished wear, dry conditioned air and bodies that do not disappear into abstract interfaces.",
-      "Light and color: cold daylight and white paper; the directive's red seal is the accent."
-    ],
-    "continuityFrom": "DT_E004_P16",
-    "setting": "DT_OversightOffice",
-    "region": "DT_GovernanceUpperLevels",
-    "factions": [
-      "DT_BaselineHumans",
-      "DT_Intelligences"
-    ],
-    "promptCharacterMode": "cast",
-    "promptSettingMode": "label",
-    "promptSuppress": [
-      "region",
-      "factions"
-    ],
-    "promptPanelMode": "clean"
-  },
-  {
-    "id": "DT_E004_P18",
     "summary": "Literal compliance jams the Stack again beyond transit. In clinics, work crews and access points, ordinary staff confront mutually valid rules that block treatment, repairs and necessary movement.",
     "characters": [
       "DT_NathanPrice",
@@ -2793,7 +2549,7 @@
     "promptPanelMode": "clean"
   },
   {
-    "id": "DT_E004_P19",
+    "id": "DT_E004_P18",
     "summary": "Human review teams attempt to replace Intelligence discretion and immediately become overwhelmed. Every exception creates consequences across other systems that no individual reviewer can see in time.",
     "characters": [
       "DT_KellenCartwright"
@@ -2952,15 +2708,15 @@
     "promptPanelMode": "clean"
   },
   {
-    "id": "DT_E004_P20",
-    "summary": "A medical supply delay creates the first politically undeniable consequence of the rollback. Nathan keeps a patient alive manually while a needed regulated component sits nearby but cannot be released under conflicting authorization.",
+    "id": "DT_E004_P19",
+    "summary": "A patient's heart-support implant is failing at Nathan's clinic. The replacement part sits in a locked cabinet six meters away. The supply clerk who holds the key can't release it, because the part is flagged as restricted hardware; if she opens the cabinet she loses her license and the clinic gets shut. John could break the glass in a second. Nathan tells him not to.",
     "characters": [
-      "DT_NathanPrice",
-      "DT_JohnMercer"
+      "DT_JohnMercer",
+      "DT_NathanPrice"
     ],
     "pageLayout": {
       "composition": "freeform",
-      "visualPriority": "The patient in the foreground and the part that would save him in a lit cabinet six meters away.",
+      "visualPriority": "The patient in the foreground and the part that would save him, lit in a cabinet six meters away, with the clerk holding the key.",
       "readingFlow": "A medium close on the patient; the deep-focus panel stretches across the page so the distance reads; the lock, the phone and Nathan's hands close along the bottom.",
       "primaryPanel": 2,
       "panels": [
@@ -3008,14 +2764,14 @@
     "panelPlan": [
       {
         "panel": 1,
-        "action": "Medium close: Nathan works on a deteriorating patient whose implanted support system needs a replacement component, his hands inside an open chest port, the patient's face gray, a pressure readout falling beside the bed.",
+        "action": "Nathan working inside an open chest port, the patient gray.",
         "dialogueIndices": [
           0
         ]
       },
       {
         "panel": 2,
-        "action": "Large, deep focus down the clinic: the sealed component is physically present in the clinic, in a locked glass cabinet behind the supply counter six meters from the bed, Nathan and the patient sharp in the foreground.",
+        "action": "Deep focus to the cabinet.",
         "dialogueIndices": [
           1,
           2
@@ -3023,67 +2779,52 @@
       },
       {
         "panel": 3,
-        "action": "Close on the cabinet's lock and the supply clerk's anxious face behind it: release is blocked because patient medical authorization and component capability classification disagree.",
+        "action": "Close on the supply clerk, key in her fist.",
         "dialogueIndices": [
-          3,
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "John, phone at his ear, looking at the glass.",
+        "dialogueIndices": [
           4,
           5,
           6
         ]
       },
       {
-        "panel": 4,
-        "action": "Medium: John tries human escalation channels, phone to his ear and a second on hold in his other hand, and gets a growing queue estimate.",
-        "dialogueIndices": [
-          7,
-          8,
-          9
-        ]
-      },
-      {
         "panel": 5,
-        "action": "Close on Nathan's hands: he begins an improvised stabilization that cannot last, a clamp and tubing rigged by hand, his own fingers trembling once and steadying.",
+        "action": "Close on Nathan's hands rigging a clamp; one tremor, then steady.",
         "dialogueIndices": [
-          10
+          7
         ]
       }
     ],
     "dialogueInline": [
       {
         "handle": "@dt.NathanPrice",
-        "text": "Support pressure is falling."
+        "text": "Pressure's falling. Stay with me."
       },
       {
         "handle": "@dt.JohnMercer",
-        "text": "Replacement component is here."
+        "text": "The part's right there."
       },
       {
         "handle": "@dt.NathanPrice",
-        "text": "It's six meters away."
+        "text": "Six meters."
+      },
+      {
+        "speaker": "SUPPLY CLERK",
+        "text": "It's flagged as restricted hardware. I open this, I lose my license and they shut the clinic. Then nobody in this room gets anything."
       },
       {
         "handle": "@dt.JohnMercer",
-        "text": "Release is blocked."
+        "text": "I can have that glass out in one second."
       },
       {
         "handle": "@dt.NathanPrice",
-        "text": "By what?"
-      },
-      {
-        "handle": "@dt.JohnMercer",
-        "text": "Patient authorization says medical necessity. Component profile says restricted actuator class."
-      },
-      {
-        "handle": "@dt.NathanPrice",
-        "text": "Open the cabinet."
-      },
-      {
-        "handle": "@dt.JohnMercer",
-        "text": "If I force it, they can invalidate the chain and lock the clinic."
-      },
-      {
-        "handle": "@dt.NathanPrice",
-        "text": "I'm not asking you to force it."
+        "text": "And next week this room is dark. Don't."
       },
       {
         "handle": "@dt.JohnMercer",
@@ -3095,7 +2836,7 @@
       }
     ],
     "directionInline": [
-      "Performance and story direction: Make the abstraction personal without making the patient a disposable spectacle.",
+      "Performance and story direction: The rule has a face, the clerk who'd lose everything. John's restraint is in character because breaking the glass would close the clinic. The patient stays unnamed; Nathan says \"Stay with me.\"",
       "Material and character direction: Make cooperation bodily and relational. Ostra and John must feel each other's different physical limits under shared load; Axiom's decisions matter because it accepts responsibility for choices; Kellen notices sovereignty changing through what people can actually do. Nathan's condition should register through human physical detail—breath, tremor, compensating muscles, heat, sweat, adhesive/port wear and tiny losses of precision—before it becomes dialogue. John remains visibly human around his augmentations: skin, scar ridges, sweat, pressure marks, actuator heat and tissue resisting/working with installed hardware. Clinic materiality should include worn upholstery, disinfectant sheen, adhesive residue, lubricant, instrument scratches, skin oils and practical maintenance mess rather than chrome cyberpunk sterility.",
       "Light and color: hard white procedure lamp over the bed, the rest of the clinic in tungsten half-dark; the component's cabinet is lit from inside, cool and out of reach."
     ],
@@ -3114,10 +2855,11 @@
     "promptPanelMode": "clean"
   },
   {
-    "id": "DT_E004_P21",
+    "id": "DT_E004_P20",
     "summary": "Kellen confronts the officials who restricted Intelligence discretion. They insist elected human government must retain interpretive sovereignty. Kellen agrees in principle and asks who can actually exercise it before Nathan's patient dies.",
     "characters": [
-      "DT_KellenCartwright"
+      "DT_KellenCartwright",
+      "DT_DirectorRinn"
     ],
     "pageLayout": {
       "composition": "asymmetric",
@@ -3176,7 +2918,7 @@
       },
       {
         "panel": 2,
-        "action": "Medium: the senior official insists emergency exceptions must remain human decisions, hands folded, not unkind.",
+        "action": "Medium: Rinn insists emergency exceptions must remain human decisions, hands folded, not unkind.",
         "dialogueIndices": [
           1
         ]
@@ -3194,65 +2936,45 @@
         "dialogueIndices": [
           3,
           4,
-          5,
-          6,
-          7,
-          8,
-          9
+          5
         ]
       },
       {
         "panel": 5,
         "action": "Large, quiet: Kellen looks at the inactive reconciliation controls at the side of the room, a dark console with one chair pushed in, the only switched-off thing in a busy room.",
         "dialogueIndices": [
-          10
+          6
         ]
       }
     ],
     "dialogueInline": [
       {
         "handle": "@dt.KellenCartwright",
-        "text": "The component is in the clinic. The patient may not survive the review queue."
+        "text": "The part is in the clinic. The patient won't outlive the line."
       },
       {
-        "speaker": "OFFICIAL",
-        "text": "Emergency exceptions have to remain human decisions."
-      },
-      {
-        "handle": "@dt.KellenCartwright",
-        "text": "Name the human."
-      },
-      {
-        "speaker": "OFFICIAL",
-        "text": "Medical can authorize necessity."
+        "handle": "@dt.Rinn",
+        "text": "I'm not letting a machine sign this one."
       },
       {
         "handle": "@dt.KellenCartwright",
-        "text": "Medical already authorized necessity."
+        "text": "Then give me a name. I'll walk it over myself."
       },
       {
-        "speaker": "OFFICIAL",
-        "text": "Capability review handles the component."
-      },
-      {
-        "handle": "@dt.KellenCartwright",
-        "text": "They don't control the patient's employment constraint. Who has all three?"
-      },
-      {
-        "speaker": "OFFICIAL",
-        "text": "Government cannot outsource judgment."
+        "handle": "@dt.Rinn",
+        "text": "Medical can sign for need."
       },
       {
         "handle": "@dt.KellenCartwright",
-        "text": "Good. Who here has it?"
+        "text": "Medical signed. Supply can't release it. His employer's rule says he can't have it. Who signs for all three?"
       },
       {
-        "speaker": "OFFICIAL",
+        "handle": "@dt.Rinn",
         "text": "This office does."
       },
       {
         "handle": "@dt.KellenCartwright",
-        "text": "Which one of you can sign this before the patient dies?"
+        "text": "Which one of you can sign before he dies?"
       }
     ],
     "directionInline": [
@@ -3274,13 +2996,14 @@
     "promptPanelMode": "clean"
   },
   {
-    "id": "DT_E004_P22",
+    "id": "DT_E004_P21",
     "summary": "Under mounting emergency pressure, government restores Intelligence interpretive authority across transit, medicine, employment, security and supply. The practical transfer becomes real when Axiom's ruling releases a medical component Nathan has been physically unable to obtain.",
     "characters": [
-      "DT_Axiom",
-      "DT_KellenCartwright",
+      "DT_JohnMercer",
       "DT_NathanPrice",
-      "DT_JohnMercer"
+      "DT_KellenCartwright",
+      "DT_Axiom",
+      "DT_DirectorRinn"
     ],
     "pageLayout": {
       "composition": "vertical",
@@ -3332,7 +3055,7 @@
     "panelPlan": [
       {
         "panel": 1,
-        "action": "Medium in the emergency coordination room: an official signs and verbally grants temporary cross-system reconciliation authority, pen on paper, speaking to the room.",
+        "action": "Medium in the emergency coordination room: Rinn signs and verbally grants temporary cross-system reconciliation authority, pen on paper, speaking to the room.",
         "dialogueIndices": [
           0
         ]
@@ -3370,20 +3093,20 @@
     ],
     "dialogueInline": [
       {
-        "speaker": "OFFICIAL",
-        "text": "Transit, medical, employment, security, supply. Emergency scope only."
+        "handle": "@dt.Rinn",
+        "text": "Transit, medical, jobs, security, supply. Axiom decides across all of them. For this emergency."
       },
       {
         "handle": "@dt.KellenCartwright",
-        "text": "Objective-based exceptions?"
+        "text": "Even where the rules say no?"
       },
       {
-        "speaker": "OFFICIAL",
-        "text": "When the stated emergency objective requires them."
+        "handle": "@dt.Rinn",
+        "text": "Where \"no\" gets somebody killed. Yes."
       },
       {
         "handle": "@dt.Axiom",
-        "text": "Nathan Price's medical component qualifies."
+        "text": "The patient at Price's clinic. Release the part."
       },
       {
         "speaker": "SUPPLY CLERK",
@@ -3391,7 +3114,7 @@
       },
       {
         "handle": "@dt.JohnMercer",
-        "text": "Patient?"
+        "text": "Is he going to make it?"
       },
       {
         "handle": "@dt.NathanPrice",
@@ -3411,6 +3134,94 @@
       "DT_Intelligences"
     ],
     "promptCharacterMode": "cast",
+    "promptPanelMode": "clean"
+  },
+  {
+    "id": "DT_E004_P22",
+    "summary": "That night Nathan comes back to John's apartment to rewrap the scorched knee. Lucy's drawings are on the fridge. She calls; she saw the deck on the news. John tells her he's fine while Nathan tapes him, and Nathan's hands shake on the tape. John sees it this time, and doesn't say anything yet.",
+    "characters": [
+      "DT_JohnMercer",
+      "DT_NathanPrice"
+    ],
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "Wide: a small, tidy apartment; a crayon drawing of a big man and a small girl on the fridge; John with his leg up on a chair; Nathan kneeling with tape and a cold pack.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Close on the blistered knee housing.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "John's handheld: LUCY.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Close: Nathan's fingers tremble on the tape; he presses it flat twice.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 5,
+        "action": "Two-shot: John watching Nathan's hands. He opens his mouth, then just holds out the next strip of tape.",
+        "dialogueIndices": [
+          5
+        ]
+      }
+    ],
+    "dialogueInline": [
+      {
+        "handle": "@dt.NathanPrice",
+        "text": "Hold still. You cooked the housing."
+      },
+      {
+        "handle": "@dt.JohnMercer",
+        "text": "It held."
+      },
+      {
+        "handle": "@dt.NathanPrice",
+        "text": "It held you. Barely."
+      },
+      {
+        "speaker": "LUCY (HANDHELD)",
+        "text": "Was that you on the bridge?"
+      },
+      {
+        "handle": "@dt.JohnMercer",
+        "text": "It was a deck. I'm fine, bug. Uncle Nate's fixing me."
+      },
+      {
+        "handle": "@dt.JohnMercer",
+        "text": "Here."
+      }
+    ],
+    "directionInline": [
+      "Visual priority: John's knee in Nathan's hands on a kitchen chair, a child's drawing of a big man and a small girl on the fridge behind them.",
+      "Page layout: 5 panels; wide kitchen; close on the knee; John on the phone; close on Nathan's hands; two-shot ending.",
+      "Performance and story direction: Life outside the case: the apartment, the drawing, the call. John sees Nathan's tremor and chooses silence, which makes Issue 5's anger at Nathan's concealment cut both ways.",
+      "Material and character direction: John remains visibly human around his augmentations: skin, scar ridges, sweat, pressure marks, actuator heat and tissue resisting/working with installed hardware. Nathan's condition should register through human physical detail—breath, tremor, compensating muscles, heat, sweat, adhesive/port wear and tiny losses of precision—before it becomes dialogue."
+    ],
+    "settingText": "JOHN'S APARTMENT — a small, tidy apartment kitchen: a fridge with a child's crayon drawings, a kitchen chair, an ordinary evening lamp.",
+    "region": "DT_Stack",
+    "factions": [
+      "DT_AugmentedHumans"
+    ],
+    "promptCharacterMode": "cast",
+    "promptSuppress": [
+      "region",
+      "factions"
+    ],
     "promptPanelMode": "clean"
   },
   {
@@ -3512,7 +3323,7 @@
       },
       {
         "speaker": "PUBLIC ADDRESS",
-        "text": "Temporary automated reconciliation is operating solely under democratic emergency authorization."
+        "text": "The emergency system works for your elected government."
       },
       {
         "speaker": "STAFF OFFICER",
@@ -3556,10 +3367,11 @@
   },
   {
     "id": "DT_E004_P24",
-    "summary": "Kellen watches a senior official attempt to issue a discretionary override. Before acting, the official asks Axiom what downstream effects the override would create and whether it remains within the emergency objective.",
+    "summary": "Kellen watches Rinn attempt to issue a discretionary override. Before acting, Rinn asks Axiom what downstream effects the override would create and whether it remains within the emergency objective.",
     "characters": [
       "DT_KellenCartwright",
-      "DT_Axiom"
+      "DT_Axiom",
+      "DT_DirectorRinn"
     ],
     "pageLayout": {
       "composition": "asymmetric",
@@ -3605,27 +3417,27 @@
         }
       ],
       "lettering": {
-        "strategy": "Balloons follow the authored order, tails to the official, Axiom and Kellen; never over the pen and line."
+        "strategy": "Balloons follow the authored order, tails to Rinn, Axiom and Kellen; never over the pen and line."
       }
     },
     "panelPlan": [
       {
         "panel": 1,
-        "action": "Medium: a senior official has a manual exemption for District Twelve physically ready to sign, the sheet squared on the desk, pen uncapped.",
+        "action": "Medium: Rinn has a manual exemption for District Twelve physically ready to sign, the sheet squared on the desk, pen uncapped.",
         "dialogueIndices": [
           0
         ]
       },
       {
         "panel": 2,
-        "action": "Large close, side view at desk height: before the pen reaches paper, Axiom, standing beside the desk, tells the official that the exemption would displace medical transit capacity elsewhere. The pen tip hangs a finger's width above the signature line.",
+        "action": "Large close, side view at desk height: before the pen reaches paper, Axiom, standing beside the desk, tells Rinn that the exemption would displace medical transit capacity elsewhere. The pen tip hangs a finger's width above the signature line.",
         "dialogueIndices": [
           1
         ]
       },
       {
         "panel": 3,
-        "action": "Medium: the official asks for alternatives; Axiom names three in plain language, each with a human consequence, the official counting them on his fingers.",
+        "action": "Medium: Rinn asks for alternatives; Axiom names three in plain language, each with a human consequence, Rinn counting them on his fingers.",
         "dialogueIndices": [
           2,
           3
@@ -3633,7 +3445,7 @@
       },
       {
         "panel": 4,
-        "action": "Close: the official chooses the narrower geographic exemption and signs it, two blocks struck through and initialed.",
+        "action": "Close: Rinn chooses the narrower geographic exemption and signs it, two blocks struck through and initialed.",
         "dialogueIndices": [
           4,
           5,
@@ -3644,7 +3456,7 @@
       },
       {
         "panel": 5,
-        "action": "Medium two-shot: Kellen points out that the official still made the formal decision; the official answers that Axiom defined what the decision meant elsewhere, capping his pen.",
+        "action": "Medium two-shot: Kellen points out that Rinn still made the formal decision; Rinn answers that Axiom defined what the decision meant elsewhere, capping his pen.",
         "dialogueIndices": [
           9,
           10
@@ -3653,7 +3465,7 @@
     ],
     "dialogueInline": [
       {
-        "speaker": "OFFICIAL",
+        "handle": "@dt.Rinn",
         "text": "Manual exemption. District Twelve."
       },
       {
@@ -3661,7 +3473,7 @@
         "text": "That displaces medical transit capacity."
       },
       {
-        "speaker": "OFFICIAL",
+        "handle": "@dt.Rinn",
         "text": "Alternatives."
       },
       {
@@ -3669,7 +3481,7 @@
         "text": "Delay elective freight. Delay dialysis transport. Or narrow the exemption by two blocks."
       },
       {
-        "speaker": "OFFICIAL",
+        "handle": "@dt.Rinn",
         "text": "Which is lawful?"
       },
       {
@@ -3677,7 +3489,7 @@
         "text": "All three."
       },
       {
-        "speaker": "OFFICIAL",
+        "handle": "@dt.Rinn",
         "text": "Which preserves the emergency priorities?"
       },
       {
@@ -3685,7 +3497,7 @@
         "text": "The narrower exemption."
       },
       {
-        "speaker": "OFFICIAL",
+        "handle": "@dt.Rinn",
         "text": "Narrow it two blocks."
       },
       {
@@ -3693,7 +3505,7 @@
         "text": "You still signed it."
       },
       {
-        "speaker": "OFFICIAL",
+        "handle": "@dt.Rinn",
         "text": "After I knew what I was signing."
       }
     ],
@@ -3718,7 +3530,7 @@
   },
   {
     "id": "DT_E004_P25",
-    "summary": "After the interchange crisis, four exhausted people try to describe what actually happened rather than debate a theory. John's overheated knee, Ostra's memory of useless permissions, Nico's attention to the last operational step and Kellen's faith in signatures no longer fit one clean account of where authority lived.",
+    "summary": "At dusk the four climb to Nico's roof garden. John ices his knee on a crate. They try to say what actually happened today and can't agree where the power was.",
     "characters": [
       "DT_KellenCartwright",
       "DT_JohnMercer",
@@ -3727,7 +3539,7 @@
     ],
     "pageLayout": {
       "composition": "open",
-      "visualPriority": "Four tired people on a roof, small against a city that is working again.",
+      "visualPriority": "Four tired people among tomato crates on a roof, small against a city that's working again.",
       "readingFlow": "A borderless dusk panorama across the top half; three small framed panels below give each argument its face; a wide final view from behind the four.",
       "primaryPanel": 1,
       "panels": [
@@ -3775,7 +3587,7 @@
     "panelPlan": [
       {
         "panel": 1,
-        "action": "Borderless extreme wide at dusk: the four share a quiet rooftop terrace, small against the Stack, while restored transit visibly moves behind them, lit cars threading the levels. Laundry lines and a rooftop garden in crates share the roof.",
+        "action": "Borderless extreme wide at dusk: the four share a quiet rooftop terrace, small against the Stack, while restored transit visibly moves behind them, lit cars threading the levels. The roof is Nico's roof garden: tomato and greens crates, a hose, laundry lines.",
         "dialogueIndices": []
       },
       {
@@ -3825,7 +3637,7 @@
       },
       {
         "handle": "@dt.Nico14",
-        "text": "That makes the signature the last step, not the whole decision."
+        "text": "He signed the one Axiom said wouldn't kill anybody."
       },
       {
         "handle": "@dt.Ostra9",
@@ -4051,25 +3863,25 @@
       {
         "fid": "DT_E004_TEASER_L02",
         "speaker": "CAPTION",
-        "text": "Now permits clear. Trains move. Exceptions resolve before people miss work.",
+        "text": "Now permits clear by lunch. Trains run. Nobody misses a shift.",
         "subtext": "Panel 1"
       },
       {
         "fid": "DT_E004_TEASER_L03",
         "speaker": "CAPTION",
-        "text": "Axiom is very good at making human rules agree.",
+        "text": "Axiom made all of it fit.",
         "subtext": "Panel 1"
       },
       {
         "fid": "DT_E004_TEASER_L04",
         "speaker": "CAPTION",
-        "text": "The problem is that human beings are starting to forget how much deciding that requires.",
+        "text": "Kellen keeps looking for the person who signed the hard ones.",
         "subtext": "Panel 1"
       },
       {
         "fid": "DT_E004_TEASER_L05",
         "speaker": "CAPTION",
-        "text": "Kellen has noticed.",
+        "text": "It's getting harder to find one.",
         "subtext": "Panel 1"
       },
       {
