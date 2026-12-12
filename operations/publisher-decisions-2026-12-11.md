@@ -1,5 +1,7 @@
 # Publisher decisions, resolved 2026-12-11
 
+> **Superseded 2026-12-12** by the publisher's full decision sheet, `operations/publisher-decision-sheet-2026-12-10.md`. Where they differ, the full sheet wins.
+
 Source: the publisher's ballot ruling of 2026-12-11 ("Approve the bulk of the ballot for Option B drafting"), applied to the 2026-12-10 ballot. Every ID not listed as changed takes its recommendation. Approval is for drafting and repair planning under Option B: WR drafts, the publisher approves the drafts, then WR compiles. New names, motives and scene details below are draft proposals until the drafts are approved.
 
 - **DT-1** Who is the face of the system?: A. Rinn already exists and needs only one person.
