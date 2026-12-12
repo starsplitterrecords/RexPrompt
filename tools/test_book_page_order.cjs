@@ -31,6 +31,11 @@ assert.deepEqual(run([['X_P01',1,'OTHER_P30'],['X_P02',2,'X_P01']]).errs,[]);
 // Sources without any `page` field keep the unit-ID rule.
 assert.deepEqual(run([['X_P01'],['X_P02'],['X_P03']]).errs,[]);
 assert.deepEqual(run([['X_P01'],['X_P03']]).errs,['nonconsecutive-story-pages']);
+{
+ const {ordered,errs}=run([['X_COVER'],['X_P02'],['X_P01'],['X_P03']]);
+ assert.deepEqual(ordered,['X_COVER','X_P02','X_P01','X_P03'],'without page, source order is not sorted');
+ assert.deepEqual(errs,['nonconsecutive-story-pages']);
+}
 // Some story pages with `page` and some without cannot be ordered.
 {
  const {ordered,errs}=run([['X_P02',2],['X_P01']]);

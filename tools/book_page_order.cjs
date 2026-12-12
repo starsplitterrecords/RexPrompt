@@ -3,7 +3,7 @@
  * Story-page reading order for complete-book manifests.
  * Reading order comes from each story unit's `page` field, not from its unit ID:
  * compiles keep unit IDs when they cut, merge or add pages and renumber `page`.
- * A source with no `page` field on any story unit keeps the unit-ID number.
+ * A source with no `page` field on any story unit keeps source order and the unit-ID check.
  * Used by tools/audit_portfolio_books.cjs; tested by tools/test_book_page_order.cjs.
  */
 const isStory=id=>/_P\d+$/.test(id);
@@ -19,9 +19,11 @@ function storyPositions(story,records){
 
 // Fill the story-page slots of `units` with the story units in page order.
 // Non-story units (covers, editorials, teasers) keep their positions.
+// Without `page` on every story unit, source order is kept unchanged.
 function orderByPage(units,records){
- const story=units.filter(isStory),pos=storyPositions(story,records);
- if(!pos)return units.slice();
+ const story=units.filter(isStory);
+ if(!story.every(id=>pageField(records.get(id))!==null))return units.slice();
+ const pos=story.map(id=>pageField(records.get(id)));
  const sorted=story.map((id,i)=>({id,i,pos:pos[i]})).sort((a,b)=>a.pos-b.pos||a.i-b.i).map(x=>x.id);
  let k=0;
  return units.map(id=>isStory(id)?sorted[k++]:id);

@@ -32,6 +32,8 @@ jobs:
           node --check visuals.js
           node --check visuals-core.js
           node --check issue-publishing.js
+      - name: Test complete-book story page order
+        run: node tools/test_book_page_order.cjs
       - name: Validate Rex Fleet production data
         run: python tools/validate_rex_fleet.py
       - name: Validate visual state

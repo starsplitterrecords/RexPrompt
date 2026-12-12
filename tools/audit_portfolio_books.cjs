@@ -219,6 +219,8 @@ for(const show of SHOWS){
    const missingFromProposal=proposed.filter(x=>!cur.units.includes(x));
    const phantom=cur.units.filter(x=>!proposed.includes(x));
    if(missingFromProposal.length||phantom.length)errs.push('existing-manifest-source-mismatch');
+   // Same units in a different order is a stale reading order: drop it so it is re-derived.
+   else if(cur.units.join('\n')!==proposed.join('\n'))errs.push('existing-manifest-order-mismatch');
    if(!errs.length)issues[[seriesId,issueId].join('::')]=cur;
  }else if(!errs.length){
    issues[[seriesId,issueId].join('::')]={
