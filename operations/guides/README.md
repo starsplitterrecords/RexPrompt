@@ -31,3 +31,5 @@ Guides the publisher wrote for WR. They hold answers and guidance, **not new can
 | Rex-Fleet-Thunderbreak-Production-Guide.md (+ .pdf) | Rex Fleet Thunderbreak | 2026-12-12 |
 | Sunforge-Outlaw-Production-Guide.md (+ .pdf) | Sunforge Outlaw | 2026-12-12 |
 | The-Forces-of-Darkness-LLC-Production-Guide.md (+ .pdf) | The Forces of Darkness LLC | 2026-12-12 |
+| Rex-Fleet-Crimson-Warden-Production-Guide.md (+ .pdf) | Rex Fleet Crimson Warden | 2026-12-12 |
+| Sun-Comes-Through-The-Musical-Production-Guide.md (+ .pdf) | Sun Comes Through The Musical | 2026-12-12 |
