@@ -35,4 +35,6 @@ WR reads this before drafting or revising any script, and checks every draft aga
 
 - Agents do not invent names for characters, places, ships, organizations or awards.
 - Where a page needs a new name, write [NAME?] with a one-line description, and ask the publisher.
+- Minor characters use role labels, not names: BYSTANDER 1, VILLAGER 3, DOCKWORKER, TECHNICIAN, LIEUTENANT, COFFEE GUY. Don't ask the publisher about them, and don't have anyone say a role-labeled character's name aloud (publisher, 2026-12-12).
+- Only a major character who recurs across issues needs a name question and a CAN reference sheet. Minor and one-off roles get neither.
 - Keep standards proportionate: fix what blocks publication and skip optional polish.
