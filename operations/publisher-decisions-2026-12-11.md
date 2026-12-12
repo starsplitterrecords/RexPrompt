@@ -1,0 +1,145 @@
+# Publisher decisions, resolved 2026-12-11
+
+Source: the publisher's ballot ruling of 2026-12-11 ("Approve the bulk of the ballot for Option B drafting"), applied to the 2026-12-10 ballot. Every ID not listed as changed takes its recommendation. Approval is for drafting and repair planning under Option B: WR drafts, the publisher approves the drafts, then WR compiles. New names, motives and scene details below are draft proposals until the drafts are approved.
+
+- **DT-1** Who is the face of the system?: A. Rinn already exists and needs only one person.
+- **DT-2** Do you approve these backstories?: Yes, all four.
+- **DT-3** Timeline: Yes.
+- **DT-4** Plain words in lettering and art text: Yes.
+- **DT-5** Rewrite scope: Yes to all three.
+- **DT-6** Evidence without paper or screens: Yes.
+- **EFW-1** The war, in one sentence: Answered from the foundations, except the war itself: WR drafts the one-sentence war from the eight-issue plan and the war chronology, for approval.
+- **EFW-2** Theo and Rae: Theo and Rae are the same people who lived through the war. The Reset severed their personal memories; their bodies, the ruins and the consequences survived. Leave the elapsed years open.
+- **EFW-3** Adrian: Adrian was the neutral envoy who executed the Reset under Mero's authority. Vark calls him for an ordinary reason: someone has to help close a dangerous excavation.
+- **EFW-4** Theo and Rae as people: Keep Vark and Caelum recurring. Theo and Rae's first meeting goes at Nuxis, between I01 (their stories will collide) and I02's opening conversation; approved art is preserved.
+- **EFW-5** Issue 1: A: light patch.
+- **SHAT-1** Lochran's reckoning: Yes, privately. Not public.
+- **SHAT-2** Liora in hiding: A.
+- **SHAT-3** Archive and roster: Yes.
+- **SHAT-4** The captainless launch: Yes.
+- **SHAT-5** Loose ends: Yes. WR proposes a name for you to approve.
+- **SHAT-6** Scope: Yes.
+- **LT-1** The kid: Seed the younger runner (C03 P15, C05 P10, C05 P21). He survives: recovered alive in C06. No death without a separate, explicit publisher decision. *(changed from Rec)*
+- **LT-2** Ryan: Yes.
+- **LT-3** The South Teeth climb: A.
+- **LT-4** Props: Yes.
+- **LT-5** Editor pages: Yes. Trim the "Not X. Not Y." lines and the motive lists.
+- **LT-6** Nicole: No romance this season. The worn Sector 14 map shows Nicole wanted this place before the others understood it; she recognizes a turn before anyone unfolds the map. Her hand on the salt-crusted rail and the quiet "Nothing." carry the rest.
+- **SDS-1** Do the crystals respond to feelings?: A, with a distinction: stress grows the crystals; honesty sometimes relieves stress; an honest confession that makes the room more uncomfortable can make them grow.
+- **SDS-2** Restructure I3 and I9, with the same outcomes: Yes.
+- **SDS-3** One gathering on the page: Yes, Kreeb's dinner.
+- **SDS-4** Astra's apology: Yes.
+- **SDS-5** Central and the Liaison: Central stays faceless. The Liaison gets a name, proposed by WR.
+- **SDS-6** The bracket: Still temporary; the finale already says the replacement is due in two days.
+- **AZR-1** Life outside the shift: Yes.
+- **AZR-2** I5 counting: Yes.
+- **AZR-3** I6 rehearsal: Yes.
+- **AZR-4** Payoffs: Yes.
+- **AZR-5** Issue 3 premise: Yes.
+- **AZR-6** The sunset ending and the sponsor being won over: Keep the sunset as the signature, and vary whether the sponsor is won over.
+- **VIK-1** Money: A program stipend, named once. Bjorn repays the $50 in I10 or I12 with money he earned. This ties to VIK-5.
+- **VIK-2** Astrid: Yes, in one image in I12. Answer "hold" to keep it for Season 2.
+- **VIK-3** Names: The Kin are Eirik (the one who has put down roots on the block) and Ivar (the one who stays without promising forever). Each answers for himself at "Names first." (I12 P06). Coffee vendor and upstairs neighbor: WR proposes names as drafts.
+- **VIK-4** I11–I12 scope: Yes.
+- **VIK-5** I8 threads: Yes.
+- **VIK-6** Carrie: Yes. Carrie keeps her job: the hearing ends intensive supervision, not her employment. Beat: a standing dinner with a friend who usually orders without her; this time Carrie gets there first.
+- **SUN-1** Raina and Samuel: Yes. WR proposes the reasons for you to approve.
+- **SUN-2** Brandon's past: Yes to one detail. Keep the rest of his past blank.
+- **SUN-3** Eva goes home in I06: Yes.
+- **SUN-4** Threads: Tie the blue room and Merritt's source to the traveler. Carry both the flare and the Rider forward. I09: four days at Saint Oren's with no Rider sighting, so Alec and his daughter are the story; Raina gets a choice to stay with them. I12's distant silhouette keeps its purpose; a meeting belongs in I13–I16. *(changed from Rec)*
+- **SUN-5** Scope: Yes.
+- **BR-1** How does Sky-Piercer launch?: A.
+- **BR-2** Cyrus and the forecast: He leaked it, and yes to the rest.
+- **BR-3** Rhonda: Yes.
+- **BR-4** Cleanup: Yes.
+- **BR-5** Arvin and Milo's look: B. Released Issues 1–2 are the stronger canon, and the Issue 3 look appears only in that package. CAN BR's reference prompts include crops of both looks.
+- **BR-6** Editor pages: Same as LT-5: the slogan rule applies to the editor pages.
+- **RF-R1** Auric Civic Core: B: keep the canvas-roofed shed in the bazaar (approved 12-10). Remove the page-18 civic-core crops from that prompt. *(changed from Rec)*
+- **RF-R2** Relic Court bow: Keep the salvaged bow (approved 12-10). *(changed from Rec)*
+- **RF-R3** Thunderbreak hull: B: dark navy hull with the gold crown, per the current I01 directions and released P09–P10. (The crown stays on the hull only; Fleet insignia stays the compass star.) *(changed from Rec)*
+- **RF-R4** 8 new settings: Yes.
+- **RF-R5** Abby's cheek scar: Yes.
+- **RF-R6** Shard caregiver: Yes.
+- **RF-R7** Description fixes: Yes.
+- **DT-R1** Nico-14: As drawn.
+- **DT-R2** John Mercer: A.
+- **DT-R3** Nathan Price: A.
+- **DT-R4** Axiom: A, and retire the amber-eyed version.
+- **DT-R5** Names the art invented: Rule them out. They never reach the prompts.
+- **DT-R6** Organic safehouse: A.
+- **DT-R7** Data Core: Yes.
+- **DT-R8** Concourse organizer: B: she is Organic, per the active I01 ending; keep her approved face and make her population legible. Name: Mara Sen (draft proposal). *(changed from Rec)*
+- **DT-R9** Opening clerk: Accept.
+- **DT-R10** Series One Organosynthetic: Follow the shelf: unmistakably grown. WR fixes the prologue.
+- **DT-R11** 14 settings with no canon: Generate now.
+- **AZR-R1** Fleur: A.
+- **AZR-R2** Pip: A.
+- **AZR-R3** The Kid: A, renamed "Turtle-Cap Kid".
+- **AZR-R4** Father: A.
+- **AZR-R5** Ray species: A.
+- **AZR-R6** Sponsor, VIP and Educator: Yes.
+- **AZR-R7** Concept-sheet crops: Yes.
+- **AZR-R8** 11 unused settings: Yes.
+- **AZR-R9** Page style: Yes.
+- **SHAT-R1** Safety sigil: Accept. This releases 3 held prompts.
+- **SHAT-R2** Outer Technician's name: WR proposes a name.
+- **SHAT-R3** Lochran and Damian: Yes.
+- **SHAT-R4** Staff character: Yes.
+- **SHAT-R5** Co-op Hall: Yes.
+- **SHAT-R6** Looks for 13 characters with no canon: Accept.
+- **SDS-R1** Jax's costume: A.
+- **SDS-R2** Inspector: Yes.
+- **SDS-R3** Operations Liaison: Accept, and choose the pronouns.
+- **SDS-R4** West Corridor: A.
+- **SDS-R5** Stress crystal: Yes.
+- **SDS-R6** Yellow chair: A.
+- **LT-R1** The missing kid: Yes.
+- **LT-R2** South Teeth: Yes.
+- **LT-R3** Leasing display: Yes.
+- **LT-R4** Mall interiors: Merge.
+- **LT-R5** Inland montage: One.
+- **LT-R6** Mariners jacket: A.
+- **EFW-R1** Mero: A.
+- **EFW-R2** Arbiter: Yes.
+- **EFW-R3** Afterlight: Yes.
+- **EFW-R4** Zenith archive columns: Yes.
+- **EFW-R5** Desert Marker and dreadnought: Yes, pending the story pass.
+- **EFW-R6** Ancient-era Theo, Rae and Adrian: Hold.
+- **EFW-R7** Regent: Skip, because he appears on no page.
+- **SUN-R1** Brandon: A.
+- **SUN-R2** Eva: A.
+- **SUN-R3** Samuel: A.
+- **SUN-R4** Marcus: A.
+- **SUN-R5** Los Lagartos: Paint on a few members.
+- **SUN-R6** Rig cab: A.
+- **SUN-R7** Lighting: Yes.
+- **SUN-R8** Retired name "Kael": Yes.
+- **SUN-R9** Visions series page: No, revise it. That would be a WEB task for your approval.
+- **BR-R1** Arvin and Milo's look: B.
+- **BR-R2** Milo's costume: Yes.
+- **BR-R3** Dryline Reporter: Yes.
+- **BR-R4** Launch-Shop rig: Yes.
+- **BR-R5** Public Sky rocket: A.
+- **BR-R6** Rhonda and Sylvie: Accept the ages, and skip Sylvie.
+- **BR-R7** Tethergrid technicians: Yes.
+- **VIK-R1** Bjorn's hearing armor: A.
+- **VIK-R2** Officer Miller: Yes.
+- **VIK-R3** Coffee Vendor: Yes.
+- **VIK-R4** Laundromat Regular: Yes.
+- **VIK-R5** Group Facilitator: A man in his fifties, or keep it neutral. Your call.
+- **VIK-R6** 1987 Participant: Yes.
+- **VIK-R7** DTI exterior: Yes.
+- **VIK-R8** Coffee cart: Yes.
+- **VIK-R9** Bank: Yes.
+- **VIK-R10** Sal: Yes.
+
+## Page repairs
+
+- **FIX-1** Stardust I1 redo P10, P12, P13: Redo with corrected hair: Jax has short, tousled dark-brown waves (no tight curls); the Inspector has a short, straight mid-brown fringe, gray stubble and tired eyes.
+- **FIX-2** Shattering I1 P07, P09, P10, P12, P14, P16, P22: Re-letter; redo the readable board on P16.
+- **FIX-3** Sunforge I1 P01: Re-letter KAEL to BRANDON.
+- **FIX-4** Sunforge I1 P10: Redo (Jessie off-model).
+- **FIX-5** Low Tide C1 cover, P02, P03: Redo.
+- **FIX-6** Vikings I2 P11–P22: Redo Gunnar (war paint and fur), in two packages.
+- **FIX-7** Vikings I3 cover, I4 P17, P21–P27: Accept as is.
+- **FIX-8** Azure I2 P09, P10: Keep the Food Court and Reef Gallery in the recipes (no recipe change). If the latest pages still show the Guest Experience Suite, redo the settings on those pages: P09 needs the actual menu, P10 needs the reef glass.
