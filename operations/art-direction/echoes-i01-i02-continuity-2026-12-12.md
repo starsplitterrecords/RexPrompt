@@ -35,7 +35,7 @@ The room appears on I2 EDITOR_OPEN, S00A, S00B, S01 and S15, and the approved I1
 | S00A | Long, scarred wooden worktable | Yes | Yes, on the filing cabinet | Yes, under the window | none |
 | S00B | Same | Yes | Yes (Rae pours) | Yes | none |
 | S01 | Same | Yes (direction) | Two unmatched mugs | Yes | none |
-| EDITOR_OPEN | Long, scarred worktable | **missing** | **missing** | **missing** | Add to the panel plan: "one green-shaded desk lamp on the table between them; the dented kettle and two unmatched mugs on a filing cabinet by the door; a bucket under the rain-streaked window catching a drip." |
+| EDITOR_OPEN | Long, scarred worktable | in the LIGHT AND COLOR direction only | in the direction only | in the direction only | Already stated in the direction line ("one green-shaded desk lamp… a dented electric kettle and two unmatched mugs on a filing cabinet… a bucket under the window catching a slow drip"). No change needed. |
 | S15 (also in the room) | Same | "practical lamp" | not stated | not stated | Change "practical lamp" to "the green-shaded desk lamp". |
 
 After #724 merges, also tag these five units with `"setting": "EFW_NuxisArchive"` (`region` stays empty; Nuxis has no region entry, and the I1 opener doesn't say whether Olyria-Prime, Zenith and Nuxis share a world).
