@@ -30,3 +30,9 @@ WR reads this before drafting or revising any script, and checks every draft aga
 
 - **2026-12-10, Rex Fleet I1 review:** "the characters are very static, they look like the profiles got made into clip art, not actors."
 - Reference portraits are for identity only. Write bodies in motion doing physical tasks, with expressions specific to the beat, varied shots, and listeners who react.
+
+## Names belong to the publisher (2026-12-12)
+
+- Agents do not invent names for characters, places, ships, organizations or awards.
+- Where a page needs a new name, write [NAME?] with a one-line description, and ask the publisher.
+- Keep standards proportionate: fix what blocks publication and skip optional polish.
