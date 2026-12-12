@@ -21,7 +21,7 @@ Recipe text from the Sunforge compile PR #729:
 
 | Unit | Panel | Compiled text | Change after #729 merges |
 |---|---|---|---|
-| SUN_S1E12_P07 | Large memory panel | Already has the scarf at the throat, nothing on her head, the shaved left temple and "must not read as Rosa". The coat is only "a dusty long coat". | Make it "a dusty brown long coat; no gold, no black, no jewelry". |
+| SUN_S1E12_P07 | Large memory panel | Already has the scarf at the throat, nothing on her head, the shaved left temple, "must not read as Rosa" and, as compiled in #729, "her coat is dusty brown" with no gold or black. | Add only "no jewelry". |
 | SUN_S1E12_P11 | Memory panel at the Bells' well | "a woman with a long green scarf at her throat and the left temple shaved waters a horse, half turned away" | Add "short dark hair, nothing on her head, a dusty brown long coat; no gold, no black, no jewelry. She must not read as Rosa." |
 
-P10, P13 and P20 only mention her in dialogue or by description, and don't draw her. No change is needed there.
+P08, P10, P13, P16 and P20 only mention her in dialogue or by description, and don't draw her. No change is needed there.
