@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-13T22:32:06Z",
+  "updatedAt": "2026-12-13T23:17:12Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -8533,6 +8533,96 @@
       "checkpoints": [
         {
           "at": "2026-12-13T19:03:16Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0183",
+      "title": "Work-order builder: map recipe DT_* ids to keeper @dt.* handles, and attach keeper sheets with no handle (e.g. BR Tethergrid Technician) so page packages pick up keepers automatically",
+      "role": "eng",
+      "series": null,
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "build_work_order_package.py attaches DT and BR keeper sheets without manual patching; tests pass"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-13T23:17:12Z",
+      "updatedAt": "2026-12-13T23:17:12Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-13T23:17:12Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0184",
+      "title": "Sunforge characters.json entries for Nico, Neral and Tova (sheets accepted 12-13, unlinked); follow the #753 minor-character format",
+      "role": "can",
+      "series": "sunforge-outlaw",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "PR; independent audit PASS"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-13T23:17:12Z",
+      "updatedAt": "2026-12-13T23:17:12Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-13T23:17:12Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0185",
+      "title": "BR I3 next package: A03_SC03 (recorded 12-10 fix) and A01_SC01 after the 12-13 rebuild returns",
+      "role": "prod",
+      "series": "backyard-rockets",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Package in 1-OUT, verified"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-13T23:17:12Z",
+      "updatedAt": "2026-12-13T23:17:12Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-13T23:17:12Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
