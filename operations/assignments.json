@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-13T04:06:38Z",
+  "updatedAt": "2026-12-13T17:56:13Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -8122,7 +8122,7 @@
         "main b40e2bd6: 15 Vikings keeper sheets (4 replaced, 11 added; PNG bytes identical to returns; reference-keeper-manifest.json and vikings-2026/keeper/characters-from-released.json updated; variances in source notes). validate_canonical_source_integrity PASS, approved_bytes_lock 0 problems, test_prompt_assembly PASS, validate_visual_state PASS, keeper contract 0 Vikings errors. Package /home/user/IMG/3-REFERENCES/vikings-2026/IMG-Vikings-2026__references-redo__2026-12-13.zip (C03, C05, C11, C19; manifest.json SHA-256 verified); INDEX.md line added."
       ],
       "createdAt": "2026-12-13T04:03:07Z",
-      "updatedAt": "2026-12-13T04:06:38Z",
+      "updatedAt": "2026-12-13T17:56:13Z",
       "checkpoints": [
         {
           "at": "2026-12-13T04:03:07Z",
@@ -8141,6 +8141,122 @@
           "by": "can",
           "status": "review",
           "note": "Submitted for review"
+        },
+        {
+          "at": "2026-12-13T17:56:13Z",
+          "by": "cos",
+          "status": "review",
+          "note": "12-13 ingest batch landed in 6ab2764c; Vikings redo (C03, C05, C11, C19) still out with IMG."
+        }
+      ]
+    },
+    {
+      "id": "OPS-0173",
+      "title": "Ingest QA-passed keeper refs 12-13: Stardust, Sunforge, Backyard Rockets, Azure Reach",
+      "role": "can",
+      "series": null,
+      "priority": "P2",
+      "status": "done",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Passed refs on main; lock 0 problems; validators pass"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [
+        "RexPrompt 6ab2764c: 62 PNGs (SDS 11, SUN 30 incl. Brandon/Eva/Jessie replacing promo posters, Los Lagartos identityUse false; BR 3 replaced + 2 added; AZR 16). Lock 563/0 problems; canonical integrity PASS; prompt assembly PASS; visual state PASS; keeper contract errors 26->23."
+      ],
+      "createdAt": "2026-12-13T17:56:02Z",
+      "updatedAt": "2026-12-13T17:56:13Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-13T17:56:02Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-13T17:56:13Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Started"
+        },
+        {
+          "at": "2026-12-13T17:56:13Z",
+          "by": "can",
+          "status": "done",
+          "note": "Verified complete"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0174",
+      "title": "Reference redo packages 12-13 (SDS 8, SUN 8, BR Cyrus, AZR 12 in 2 parts) for IMG",
+      "role": "can",
+      "series": null,
+      "priority": "P2",
+      "status": "in_progress",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Zips in IMG/3-REFERENCES with verified manifests and INDEX rows"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-13T17:56:13Z",
+      "updatedAt": "2026-12-13T17:56:13Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-13T17:56:13Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-13T17:56:13Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Cyrus fix realigned to released I1 P13/I2 P09; Azure split to 2 parts."
+        }
+      ]
+    },
+    {
+      "id": "OPS-0175",
+      "title": "SDS Quiet Room settings.json: sign is outside by the door (I6 P20), none inside; door across hall from multipurpose room",
+      "role": "wr",
+      "series": "stardust-station",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "settings.json Quiet Room entry matches I6 P20"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-13T17:56:13Z",
+      "updatedAt": "2026-12-13T17:56:13Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-13T17:56:13Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
         }
       ]
     }
