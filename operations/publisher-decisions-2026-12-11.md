@@ -79,6 +79,7 @@ Source: the publisher's ballot ruling of 2026-12-11 ("Approve the bulk of the ba
 - **AZR-R3** The Kid: A, renamed "Turtle-Cap Kid".
 - **AZR-R4** Father: A.
 - **AZR-R5** Ray species: A.
+  - *Amended 2026-12-13:* gallery and backstage rays accepted as drawn (spotted eagle rays, manta-like ray); southern stingray stands for the cover and the ray animal sheet.
 - **AZR-R6** Sponsor, VIP and Educator: Yes.
 - **AZR-R7** Concept-sheet crops: Yes.
 - **AZR-R8** 11 unused settings: Yes.
