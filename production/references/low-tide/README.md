@@ -24,10 +24,10 @@ Current story production uses page-level `LT_CNN_PNN` recipes, wrapped by explic
 - Chapter 3: `LT_C03_EDITOR_OPEN` + 28 story pages + `LT_C03_EDITOR_NEXT`
 - Chapter 4: `LT_C04_EDITOR_OPEN` + 26 story pages + `LT_C04_EDITOR_NEXT`
 - Chapter 5: `LT_C05_EDITOR_OPEN` + 24 story pages + `LT_C05_EDITOR_NEXT`
-- Chapter 6: `LT_C06_EDITOR_OPEN` + 24 story pages + `LT_C06_EDITOR_NEXT`
+- Chapter 6: `LT_C06_EDITOR_OPEN` + 26 story pages + `LT_C06_EDITOR_NEXT`
 - Chapter 7: `LT_C07_EDITOR_OPEN` + 26 story pages + `LT_C07_EDITOR_CLOSE`
 
-The 178 story-page recipes remain unchanged. Editorial framing lives in separate opener/closer overlays so story payloads and story IDs are not renumbered. The retired scene-level Chapter 1 recovery structure is not an active production contract and must not be mixed with current page IDs. No approved Low Tide production image is currently persisted in the draft manifest.
+The 180 story-page recipes remain unchanged. Editorial framing lives in separate opener/closer overlays so story payloads and story IDs are not renumbered. The retired scene-level Chapter 1 recovery structure is not an active production contract and must not be mixed with current page IDs. No approved Low Tide production image is currently persisted in the draft manifest.
 
 ## Character visual state
 
