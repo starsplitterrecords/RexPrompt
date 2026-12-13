@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-13T00:12:01Z",
+  "updatedAt": "2026-12-13T04:03:09Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -8096,6 +8096,43 @@
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0172",
+      "title": "Vikings 12-12 character sheets: ingest keepers (COS rulings 12-13) and build references-redo package (C03, C05, C11, C19)",
+      "role": "can",
+      "series": "vikings-2026",
+      "priority": "P1",
+      "status": "in_progress",
+      "executor": {
+        "platform": "claude-code",
+        "context": "CAN session 2026-12-13; returns-1213 Vikings 01-03 of 03"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "15 sheets ingested as keepers per COS rulings; manifests updated; integrity, bytes-lock and prompt-assembly checks pass; pushed to main",
+        "Redo package for C03, C05, C11, C19 at /home/user/IMG/3-REFERENCES/vikings-2026 with manifest.json SHA-256 and README; INDEX.md line"
+      ],
+      "approvalBoundary": "No naming, identity or canon changes; accepted variances per COS ruling only",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-13T04:03:07Z",
+      "updatedAt": "2026-12-13T04:03:09Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-13T04:03:07Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-13T04:03:09Z",
+          "by": "can",
+          "status": "in_progress",
+          "note": "Started 2026-12-13 from origin/main 9fcb827a"
         }
       ]
     }
