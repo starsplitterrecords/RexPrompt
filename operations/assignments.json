@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-13T04:03:09Z",
+  "updatedAt": "2026-12-13T04:06:38Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -8105,7 +8105,7 @@
       "role": "can",
       "series": "vikings-2026",
       "priority": "P1",
-      "status": "in_progress",
+      "status": "review",
       "executor": {
         "platform": "claude-code",
         "context": "CAN session 2026-12-13; returns-1213 Vikings 01-03 of 03"
@@ -8118,9 +8118,11 @@
       ],
       "approvalBoundary": "No naming, identity or canon changes; accepted variances per COS ruling only",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "main b40e2bd6: 15 Vikings keeper sheets (4 replaced, 11 added; PNG bytes identical to returns; reference-keeper-manifest.json and vikings-2026/keeper/characters-from-released.json updated; variances in source notes). validate_canonical_source_integrity PASS, approved_bytes_lock 0 problems, test_prompt_assembly PASS, validate_visual_state PASS, keeper contract 0 Vikings errors. Package /home/user/IMG/3-REFERENCES/vikings-2026/IMG-Vikings-2026__references-redo__2026-12-13.zip (C03, C05, C11, C19; manifest.json SHA-256 verified); INDEX.md line added."
+      ],
       "createdAt": "2026-12-13T04:03:07Z",
-      "updatedAt": "2026-12-13T04:03:09Z",
+      "updatedAt": "2026-12-13T04:06:38Z",
       "checkpoints": [
         {
           "at": "2026-12-13T04:03:07Z",
@@ -8133,6 +8135,12 @@
           "by": "can",
           "status": "in_progress",
           "note": "Started 2026-12-13 from origin/main 9fcb827a"
+        },
+        {
+          "at": "2026-12-13T04:06:38Z",
+          "by": "can",
+          "status": "review",
+          "note": "Submitted for review"
         }
       ]
     }
