@@ -354,7 +354,7 @@ Keep retired material available in version history.
 - **FIX-4: Redo.** Sunforge I01 P10. Restore Jessie Petrescu's approved likeness, costume, and position relative to the rig and the other characters.
 - **FIX-5: Redo.** Low Tide C01 cover, P02 and P03. Use the current Low Tide title, the established adult ensemble and each page's own recipe. Restore P02's single page of action, and use the active P03.
 - **FIX-6: Redo P11–22 as needed for identity, split into two packages.**
-  - Use Gunnar's black eye paint, enormous blond beard, build, and scene-appropriate shoulder fur.
+  - Use Gunnar's black eye paint, enormous copper beard, build, and scene-appropriate shoulder fur.
   - Keep the two male Kin distinct, and preserve the correct speaker.
   - Compare the latest P09–10 as adjacent references.
   - The earlier QA found Kin drift starting on P09 and a local defect on P22, so preserve any later approved correction that already solves the page.
