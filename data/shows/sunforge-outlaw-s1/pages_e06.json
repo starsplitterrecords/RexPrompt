@@ -99,7 +99,7 @@
       "C_sun_eva",
       "C_sun_jessie"
     ],
-    "summary": "The trio deliberately backtracks toward the Last Drop to examine the one identity event known to predate Raina and Samuel.",
+    "summary": "The trio turns the rig around and heads back to the Last Drop, the one wrong name nobody planted. Eva wants to look at it again. Brandon wants to know if Tomas lived. Jessie notices they are taking Eva home.",
     "panelPlan": [
       {
         "panel": 1,
@@ -108,7 +108,7 @@
       },
       {
         "panel": 2,
-        "action": "MEDIUM inside the cab, from the dashboard looking back: in the rear seat Eva reviews the competing explanations: ordinary rumor growth, later Samuel contamination, or some other source. Her notebook is open on her knees, three short columns started, pencil in her teeth before she speaks.",
+        "action": "MEDIUM inside the cab, from the dashboard looking back: Eva leans forward between the seats with her notebook shut in one hand, pencil in her teeth before she speaks.",
         "dialogueIndices": [
           0
         ]
@@ -122,18 +122,20 @@
       },
       {
         "panel": 4,
-        "action": "MEDIUM two-shot through the windshield glare, Brandon in the passenger seat with his hat on his knee and Eva leaning forward between the seats: Brandon is less interested in theory than whether Tomas survived and whether Marcus still controls the town. He looks straight ahead at the road, not at her notebook.",
+        "action": "MEDIUM two-shot through the windshield glare, Brandon in the passenger seat with his hat on his knee and Eva leaning forward between them: Brandon cares less about the story than whether Tomas survived. He looks straight ahead at the road. Jessie glances sideways at Eva on her last line; Eva answers too quickly.",
         "dialogueIndices": [
           2,
           3,
-          4
+          4,
+          5,
+          6
         ]
       }
     ],
     "dialogueInline": [
       {
         "speaker": "Eva",
-        "text": "If Samuel never touched the first Brannock story, this is our cleanest case."
+        "text": "Samuel never went near the Last Drop. If any of it's simple, it's that one."
       },
       {
         "speaker": "Jessie",
@@ -150,10 +152,23 @@
       {
         "speaker": "Brandon",
         "text": "It's useful to Tomas."
+      },
+      {
+        "speaker": "Jessie",
+        "text": "You're going home, Eva."
+      },
+      {
+        "speaker": "Eva",
+        "text": "For an afternoon."
       }
     ],
     "direction": [
       "sunforge-story"
+    ],
+    "directionInline": [
+      {
+        "text": "The cab is one front bench for three: Eva leans forward from the cargo space behind the bench, not from a rear seat."
+      }
     ],
     "pageLayout": {
       "composition": "asymmetric",
@@ -416,10 +431,139 @@
     "promptPanelMode": "clean"
   },
   {
-    "id": "SUN_S1E06_P04",
+    "id": "SUN_S1E06_P23",
     "unit": "PAGE",
     "issue": 6,
     "page": 5,
+    "title": "Eva's Step",
+    "setting": "last-drop",
+    "region": "sunfields",
+    "characters": [
+      "C_sun_eva",
+      "C_sun_brandon",
+      "C_sun_jessie"
+    ],
+    "summary": "On the porch, the old woman in the big chair opens one eye as Eva passes. She has kept Eva's step empty since she left and is put out that Eva went without a word; she had to hear it from the mill crew, who had Eva riding off with an outlaw. Eva sits back down on her old step as if she never left, and tells her why she went: she wanted to see what happened down the road before everyone came home and improved the story.",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "MEDIUM along the porch in deep shade against the white street: the old woman asleep in the big chair (from P03) opens one eye as Eva passes and points a stockinged foot at the top step by the end of the rail, where a flattened cushion still sits.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "CLOSE on Eva, caught mid-stride, a guilty half-smile. Brandon and Jessie, a step behind her, stop too.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "MEDIUM: Eva sits down on the old cushion without thinking about it, knees up, the way she must have sat every afternoon. The old woman leans over the arm of her chair toward her.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "WIDE, eye level along the porch: The old woman sits back, satisfied for now, and waves Brandon and Jessie on into the saloon with the back of her hand. Eva stays on the step a moment longer before she gets up to follow.",
+        "dialogueIndices": [
+          5,
+          6,
+          7
+        ]
+      }
+    ],
+    "dialogueInline": [
+      {
+        "speaker": "PORCH WOMAN",
+        "text": "Your step's been empty since you left."
+      },
+      {
+        "speaker": "Eva",
+        "text": "Hi."
+      },
+      {
+        "speaker": "PORCH WOMAN",
+        "text": "Don't 'hi' me. I had to hear it from the mill crew. They had you riding off with an outlaw."
+      },
+      {
+        "speaker": "PORCH WOMAN",
+        "text": "Not even goodbye."
+      },
+      {
+        "speaker": "Eva",
+        "text": "You always got it from the wagons after. Three days late, with extra fighting. I wanted to see one myself."
+      },
+      {
+        "speaker": "PORCH WOMAN",
+        "text": "And? Did they improve it?"
+      },
+      {
+        "speaker": "Eva",
+        "text": "They painted him on a wall."
+      },
+      {
+        "speaker": "PORCH WOMAN",
+        "text": "Go on, then. Come back and tell me the rest."
+      }
+    ],
+    "direction": [
+      "sunforge-story"
+    ],
+    "directionInline": [
+      {
+        "text": "PORCH WOMAN is the old woman asleep in the big porch chair on the previous page: shoes off, shawl, sharp eyes. She is a porch regular who sat with Eva every afternoon, not family."
+      }
+    ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "Eva on her old step, the old woman leaning over the arm of her chair toward her.",
+      "readingFlow": "The panels read in order along the porch; Eva on her step is the largest frame.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top tier, left."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Top tier, right."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Middle, full width."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom tier, full width."
+        }
+      ]
+    },
+    "promptCharacterMode": "cast",
+    "promptSettingMode": "label",
+    "promptSuppress": [
+      "region"
+    ],
+    "promptPanelMode": "clean"
+  },
+  {
+    "id": "SUN_S1E06_P04",
+    "unit": "PAGE",
+    "issue": 6,
+    "page": 6,
     "title": "Tomas Standing",
     "setting": "last-drop",
     "region": "sunfields",
@@ -527,7 +671,7 @@
     "id": "SUN_S1E06_P05",
     "unit": "PAGE",
     "issue": 6,
-    "page": 6,
+    "page": 7,
     "title": "Marcus Left",
     "setting": "last-drop",
     "region": "sunfields",
@@ -642,7 +786,7 @@
     "id": "SUN_S1E06_P06",
     "unit": "PAGE",
     "issue": 6,
-    "page": 7,
+    "page": 8,
     "title": "What People Say Happened",
     "setting": "last-drop",
     "region": "sunfields",
@@ -760,7 +904,7 @@
     "id": "SUN_S1E06_P07",
     "unit": "PAGE",
     "issue": 6,
-    "page": 8,
+    "page": 9,
     "title": "The Chain",
     "setting": "last-drop",
     "region": "sunfields",
@@ -769,11 +913,11 @@
       "C_sun_hanging_man",
       "C_sun_jessie"
     ],
-    "summary": "Tomas helps Eva reconstruct how the original story spread after the trio left: scarred patron to bartender, bartender to workers, workers to families and travelers.",
+    "summary": "Tomas tells Eva how the story got away from them: the scarred man who misheard Jessie told the bartender before the rig was out of sight, the bartender told the mill crew, and the mill crew improved it.",
     "panelPlan": [
       {
         "panel": 1,
-        "action": "MEDIUM at a corner table, a low lamp not yet needed in the afternoon glare from the door: Eva draws a simple sequence in her notebook while Tomas names who told whom, counting the names off on his fingers.",
+        "action": "MEDIUM at a corner table, a low lamp not yet needed in the afternoon glare from the door: Tomas counts the names off on his fingers while Eva listens with her chin on her fists, notebook shut by her elbow.",
         "dialogueIndices": [
           0,
           1
@@ -793,7 +937,7 @@
       },
       {
         "panel": 4,
-        "action": "MEDIUM, back in the present: Jessie points out that no single reteller invented the final legend, tipping her chair back against the wall. Eva looks up from the notebook, pleased and unsettled.",
+        "action": "MEDIUM, back in the present: Jessie points out that no single person made the legend, tipping her chair back against the wall. Eva sits back, pleased and unsettled.",
         "dialogueIndices": [
           3,
           4
@@ -868,7 +1012,7 @@
     "id": "SUN_S1E06_P08",
     "unit": "PAGE",
     "issue": 6,
-    "page": 9,
+    "page": 10,
     "title": "Two Dead Brothers",
     "setting": "last-drop",
     "region": "sunfields",
@@ -976,7 +1120,7 @@
     "id": "SUN_S1E06_P09",
     "unit": "PAGE",
     "issue": 6,
-    "page": 10,
+    "page": 11,
     "title": "Not Theirs",
     "setting": "last-drop",
     "region": "sunfields",
@@ -987,7 +1131,7 @@
       "C_sun_jessie",
       "C_sun_hanging_man"
     ],
-    "summary": "Raina and Samuel arrive later and confirm the chronology. Samuel never visited the Last Drop before Brandon; Raina heard the Brannock story only after it had already traveled.",
+    "summary": "Raina and Samuel walk into the saloon. Samuel had never been to the Last Drop, and Raina only heard the Brannock story after it had already traveled. Tomas never saw either of them before today.",
     "panelPlan": [
       {
         "panel": 1,
@@ -996,19 +1140,19 @@
       },
       {
         "panel": 2,
-        "action": "MEDIUM at the corner table: Eva puts Tomas's timeline beside Raina's earliest Brannock note, sliding her notebook across with two fingers.",
+        "action": "MEDIUM at the corner table: Eva asks straight out, pencil pointed at the two of them.",
         "dialogueIndices": [
           0
         ]
       },
       {
         "panel": 3,
-        "action": "EXTREME CLOSE, overhead on the table: the two pages side by side, Eva's pencil chain and Raina's neat compact notebook; Raina's date is clearly later than the original incident and early local retellings. Raina's gloved finger rests just below the last of Eva's lines.",
+        "action": "MEDIUM CLOSE: Raina takes the question seriously and glances at Tomas; Tomas, standing behind with his tray, shakes his head. He never saw either of them before today.",
         "dialogueIndices": []
       },
       {
         "panel": 4,
-        "action": "MEDIUM, eye level around the table, Tomas standing behind with his tray: Samuel says he had never been to the Last Drop, his hat in both hands. Raina admits Brannock is why she started looking for Brandon. Jessie draws the conclusion; Raina concedes it, closing her notebook.",
+        "action": "MEDIUM, eye level around the table, Tomas standing behind with his tray: Samuel says he had never been to the Last Drop, his hat in both hands. Raina admits Brannock is why she started looking for Brandon. Jessie draws the conclusion; Raina concedes it.",
         "dialogueIndices": [
           1,
           2,
@@ -1045,7 +1189,7 @@
     "pageLayout": {
       "composition": "vertical",
       "visualPriority": "Raina and Samuel arriving as silhouettes in a blinding doorway, too late to have started anything.",
-      "readingFlow": "The doorway runs tall down the left side; the two pages meet in two small stacked panels on the right; the full table spans the bottom.",
+      "readingFlow": "The doorway runs tall down the left side; Eva's question and Tomas's head-shake sit in two small stacked panels on the right; the full table spans the bottom.",
       "primaryPanel": 1,
       "panels": [
         {
@@ -1062,7 +1206,7 @@
         },
         {
           "panel": 3,
-          "role": "detail",
+          "role": "supporting",
           "scale": "small",
           "placement": "Right column, middle."
         },
@@ -1085,7 +1229,7 @@
     "id": "SUN_S1E06_P10",
     "unit": "PAGE",
     "issue": 6,
-    "page": 11,
+    "page": 12,
     "title": "The Man on the Wall",
     "setting": "last-drop",
     "region": "sunfields",
@@ -1095,7 +1239,7 @@
       "C_sun_jessie",
       "C_sun_hanging_man"
     ],
-    "summary": "Eva studies the Brannock mural as evidence of how memory hardens into an image. Brandon sees a version of himself the town can use without him.",
+    "summary": "Out back, the mural fills the wall: a broad black-coated Brannock cutting a rope under a red sun. Eva picks it apart. Brandon sees a version of himself the town can use without him.",
     "panelPlan": [
       {
         "panel": 1,
@@ -1195,7 +1339,7 @@
     "id": "SUN_S1E06_P11",
     "unit": "PAGE",
     "issue": 6,
-    "page": 12,
+    "page": 13,
     "title": "Put My Face On Him",
     "setting": "last-drop",
     "region": "sunfields",
@@ -1298,7 +1442,7 @@
     "id": "SUN_S1E06_P12",
     "unit": "PAGE",
     "issue": 6,
-    "page": 13,
+    "page": 14,
     "title": "What the Mural Means Here",
     "setting": "last-drop",
     "region": "sunfields",
@@ -1406,7 +1550,7 @@
     "id": "SUN_S1E06_P13",
     "unit": "PAGE",
     "issue": 6,
-    "page": 14,
+    "page": 15,
     "title": "A Committee",
     "setting": "last-drop",
     "region": "sunfields",
@@ -1512,7 +1656,7 @@
     "id": "SUN_S1E06_P14",
     "unit": "PAGE",
     "issue": 6,
-    "page": 15,
+    "page": 16,
     "title": "Sign It Brannock",
     "setting": "last-drop",
     "region": "sunfields",
@@ -1614,7 +1758,7 @@
     "id": "SUN_S1E06_P15",
     "unit": "PAGE",
     "issue": 6,
-    "page": 16,
+    "page": 17,
     "title": "The Next Brannock",
     "setting": "last-drop",
     "region": "sunfields",
@@ -1623,7 +1767,7 @@
       "C_sun_eva",
       "C_sun_jessie"
     ],
-    "summary": "Brandon shows the committee the structural problem with borrowing Brannock's authority: once the invented identity can legitimize policy, anyone who controls the story can claim to speak for him later.",
+    "summary": "Brandon shows the committee the trouble with borrowing Brannock: anybody who tells the story can sign for him later, Marcus included. When they ask what to show Marcus instead, he points them at the porch.",
     "panelPlan": [
       {
         "panel": 1,
@@ -1648,7 +1792,7 @@
       },
       {
         "panel": 4,
-        "action": "LARGE, a little high over the table: the committee members look at the blank endorsement line differently. One asks what they should show Marcus instead; Brandon answers. The three of them look up from the paper at one another, really looking.",
+        "action": "LARGE, a little high over the table: the committee members look at the blank endorsement line differently. One asks what they should show Marcus instead. Brandon tips his head toward the open front doors and the crowded porch beyond them; the three committee members turn to look.",
         "dialogueIndices": [
           3,
           4
@@ -1666,7 +1810,7 @@
       },
       {
         "speaker": "Jessie",
-        "text": "A legend is a poor lock. Anybody with the story can try the key."
+        "text": "Anybody who tells the story can sign for him. Marcus too."
       },
       {
         "speaker": "Local",
@@ -1674,7 +1818,7 @@
       },
       {
         "speaker": "Brandon",
-        "text": "Each other."
+        "text": "Look out there."
       }
     ],
     "direction": [
@@ -1682,8 +1826,8 @@
     ],
     "pageLayout": {
       "composition": "quiet",
-      "visualPriority": "Three neighbors looking up from a paper at each other.",
-      "readingFlow": "Three conversation beats step across the top half; the committee's glance at one another settles in the large lower panel.",
+      "visualPriority": "Three neighbors turning from the paper to look out at the crowded porch.",
+      "readingFlow": "Three conversation beats step across the top half; the committee's turn toward the porch settles in the large lower panel.",
       "primaryPanel": 4,
       "panels": [
         {
@@ -1723,8 +1867,8 @@
     "id": "SUN_S1E06_P16",
     "unit": "PAGE",
     "issue": 6,
-    "page": 17,
-    "title": "Hear the Rules",
+    "page": 18,
+    "title": "Their Names",
     "setting": "last-drop",
     "region": "sunfields",
     "characters": [
@@ -1733,34 +1877,36 @@
       "C_sun_jessie",
       "C_sun_hanging_man"
     ],
-    "summary": "Brandon refuses the endorsement but agrees to listen to the committee's actual plan, separating rejection of borrowed authority from indifference to what the town is building.",
+    "summary": "Brandon won't sign as Brannock, but he pulls his chair in and listens to what they wrote. He spots that one man would hold the store keys and run the watch; Tomas has been saying so for a week. The committee strikes the Brannock line and signs their own names, some of them nervously. Tomas signs last, slowly.",
     "panelPlan": [
       {
         "panel": 1,
-        "action": "MEDIUM: the committee assumes Brandon's refusal means he is leaving the conversation; one man has already folded the paper. Brandon pulls his chair closer to the table instead.",
+        "action": "MEDIUM: the committee assumes Brandon's refusal means he is leaving; one man has already folded the paper. Brandon pulls his chair closer to the table instead.",
         "dialogueIndices": [
           0
         ]
       },
       {
         "panel": 2,
-        "action": "LARGE, over Brandon's shoulder: instead, Brandon reads the rotation on the agreement and frowns, his finger following a line down the list. The locals lean in around him; a local asks whether he thinks it is wrong.",
+        "action": "MEDIUM over Brandon's shoulder: the locals lean in around him as he listens to one of them talk the rotation through. He frowns and asks one question. Tomas, setting down a tray of cups, grins.",
         "dialogueIndices": [
-          1
+          1,
+          2
         ]
       },
       {
         "panel": 3,
-        "action": "MEDIUM: Tomas joins them, setting down a tray of cups. Brandon credits him with the weakness: the storekeeper and the watch leader should not be the same person. Tomas is happy to have points again, grinning.",
+        "action": "MEDIUM, a little high: a local strikes the blank Brannock line with one firm stroke; a broad farmer's hand signs beneath it; a young woman hesitates with the pen above the line.",
         "dialogueIndices": [
-          2,
           3
         ]
       },
       {
         "panel": 4,
-        "action": "SMALL, CLOSE on Eva at the end of the table, the lamplight on her face: Eva realizes Brandon is willing to discuss the substance as Brandon, not bless it as Brannock. A small, private smile.",
-        "dialogueIndices": []
+        "action": "LARGE, over the table in lamplight: Tomas signs slowly, steadying his weak wrist with his other hand. Jessie and Eva watch him, Eva on her toes, Jessie with her arms folded and the faintest smile.",
+        "dialogueIndices": [
+          4
+        ]
       }
     ],
     "dialogueInline": [
@@ -1769,16 +1915,20 @@
         "text": "I won't sign as Brannock. But I'll listen to what you wrote."
       },
       {
-        "speaker": "Local",
-        "text": "You think the rotation is wrong?"
-      },
-      {
         "speaker": "Brandon",
-        "text": "I think Tomas has a point about putting the keys and the watch in one hand."
+        "text": "Same man keeps the store keys and runs the watch?"
       },
       {
         "speaker": "Tomas",
-        "text": "I have several points now that nobody is hanging me."
+        "text": "I said that a week ago. I have several points now that nobody is hanging me."
+      },
+      {
+        "speaker": "Local",
+        "text": "He may laugh at us."
+      },
+      {
+        "speaker": "Tomas",
+        "text": "Marcus laughed before. We still stopped listening."
       }
     ],
     "direction": [
@@ -1786,9 +1936,9 @@
     ],
     "pageLayout": {
       "composition": "freeform",
-      "visualPriority": "Brandon's finger moving down a town's handwritten rotation, neighbors leaning over his shoulders.",
-      "readingFlow": "The page opens on a narrow beat, widens into the reading over Brandon's shoulder, and closes small on Eva's face.",
-      "primaryPanel": 2,
+      "visualPriority": "Tomas signing slowly in lamplight, under the struck-out Brannock line.",
+      "readingFlow": "The page opens on a narrow beat, moves over Brandon's shoulder to the rotation, steps down to the struck line and the first signatures, and closes large on Tomas signing.",
+      "primaryPanel": 4,
       "panels": [
         {
           "panel": 1,
@@ -1798,118 +1948,15 @@
         },
         {
           "panel": 2,
-          "role": "dominant",
-          "scale": "large",
-          "placement": "Top right to the middle of the page, wide."
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top right."
         },
         {
           "panel": 3,
           "role": "supporting",
           "scale": "medium",
-          "placement": "Bottom tier, left two thirds."
-        },
-        {
-          "panel": 4,
-          "role": "quiet",
-          "scale": "small",
-          "placement": "Bottom tier, right third."
-        }
-      ]
-    },
-    "promptCharacterMode": "cast",
-    "promptSettingMode": "label",
-    "promptSuppress": [
-      "region"
-    ],
-    "promptPanelMode": "clean"
-  },
-  {
-    "id": "SUN_S1E06_P17",
-    "unit": "PAGE",
-    "issue": 6,
-    "page": 18,
-    "title": "Their Names",
-    "setting": "last-drop",
-    "region": "sunfields",
-    "characters": [
-      "C_sun_brandon",
-      "C_sun_hanging_man",
-      "C_sun_eva",
-      "C_sun_jessie"
-    ],
-    "summary": "The committee removes the Brannock endorsement line and replaces it with the names of the actual residents agreeing to the plan.",
-    "panelPlan": [
-      {
-        "panel": 1,
-        "action": "CLOSE on the sheet: a local strikes through the blank Brannock line, one firm stroke.",
-        "dialogueIndices": []
-      },
-      {
-        "panel": 2,
-        "action": "CLOSE, same framing as panel 1: one by one, residents sign their own names beneath the agreement; a broad farmer's hand in mid-signature.",
-        "dialogueIndices": []
-      },
-      {
-        "panel": 3,
-        "action": "CLOSE, same framing again: some sign confidently; others hesitate because public ownership feels riskier than mythical backing. A young woman's pen hovers above the line.",
-        "dialogueIndices": [
-          0
-        ]
-      },
-      {
-        "panel": 4,
-        "action": "LARGE, MEDIUM over the table in lamplight: Tomas signs slowly, still recovering strength in one hand, steadying his wrist with the other hand. Jessie and Eva watch him sign, Eva on her toes, Jessie with her arms folded and the faintest smile.",
-        "dialogueIndices": [
-          1,
-          2,
-          3
-        ]
-      }
-    ],
-    "dialogueInline": [
-      {
-        "speaker": "Local",
-        "text": "He may laugh at us."
-      },
-      {
-        "speaker": "Tomas",
-        "text": "Marcus laughed before. We still stopped listening."
-      },
-      {
-        "speaker": "Jessie",
-        "text": "That part matters more than the paper."
-      },
-      {
-        "speaker": "Eva",
-        "text": "The paper helps you remember who agreed."
-      }
-    ],
-    "direction": [
-      "sunforge-story"
-    ],
-    "pageLayout": {
-      "composition": "asymmetric",
-      "visualPriority": "Tomas's scarred, unsteady hand signing his own name.",
-      "readingFlow": "Three equal close panels across the top half, the same framing each time because the beat repeats: strike, sign, hesitate. Tomas signing fills the bottom half.",
-      "primaryPanel": 4,
-      "panels": [
-        {
-          "panel": 1,
-          "role": "detail",
-          "scale": "small",
-          "placement": "Top half, left; equal to panels 2 and 3."
-        },
-        {
-          "panel": 2,
-          "role": "detail",
-          "scale": "small",
-          "placement": "Top half, center; equal."
-        },
-        {
-          "panel": 3,
-          "role": "detail",
-          "scale": "small",
-          "placement": "Top half, right; equal."
+          "placement": "Middle tier, full width, shallow."
         },
         {
           "panel": 4,
@@ -1985,7 +2032,7 @@
       },
       {
         "speaker": "Eva",
-        "text": "No Brannock required."
+        "text": "Can I go tell it on the porch? Somebody out there will want it first."
       }
     ],
     "direction": [
@@ -2251,7 +2298,7 @@
     "unit": "PAGE",
     "issue": 6,
     "page": 22,
-    "title": "Raina's Control Case",
+    "title": "A Man Misheard a Name",
     "setting": "sunfields",
     "region": "sunfields",
     "characters": [
@@ -2261,7 +2308,7 @@
       "C_sun_jessie",
       "C_sun_brandon"
     ],
-    "summary": "On the road, Raina concedes that the first Brannock case demonstrates how much pattern can emerge from ordinary social processes without her intervention.",
+    "summary": "On the road at dusk, Raina walks beside the rig and admits nobody needed her at the Last Drop: a man at the bar misheard a name and a town liked the story. Samuel says the town did in a week what they spent a season arranging. Jessie points out it doesn't cover Merritt or Bellweather. Raina knows.",
     "panelPlan": [
       {
         "panel": 1,
@@ -2270,7 +2317,7 @@
       },
       {
         "panel": 2,
-        "action": "MEDIUM, walking two-shot and more: Raina summarizes only what the Last Drop actually proved: initial mishearing, resemblance, old local legend and uncontrolled retelling. Eva walks backward in front of her to answer; Samuel, hands clasped behind him, adds his line.",
+        "action": "MEDIUM, walking two-shot and more: Raina watches Brandon walking ahead beside the rig. Eva walks backward in front of her to answer; Samuel, hands clasped behind him, adds his line.",
         "dialogueIndices": [
           0,
           1,
@@ -2279,14 +2326,14 @@
       },
       {
         "panel": 3,
-        "action": "SMALL: Jessie points out that it still doesn't explain everything, elbow on the rig's window frame. Merritt and the blue-room phrase stay open in Raina's notes.",
+        "action": "SMALL: Jessie, elbow on the rig's window frame, points out what it still doesn't cover.",
         "dialogueIndices": [
           3
         ]
       },
       {
         "panel": 4,
-        "action": "CLOSE on Raina's notebook in the last light: Raina agrees by leaving those items uncrossed in her notes; a column of crossed-out lines and two left standing.",
+        "action": "CLOSE on Raina walking in the last light, looking ahead at Brandon's back, her hat in her hand.",
         "dialogueIndices": [
           4
         ]
@@ -2295,23 +2342,23 @@
     "dialogueInline": [
       {
         "speaker": "Raina",
-        "text": "Brannock does not require a hidden organizer."
+        "text": "Nobody needed me here. Nobody needed you either, Samuel."
       },
       {
         "speaker": "Eva",
-        "text": "It requires people, time and a story they want."
+        "text": "Just a man at the bar who misheard Jessie, and a town that liked the story."
       },
       {
         "speaker": "Samuel",
-        "text": "That is enough more often than investigators like to admit."
+        "text": "A week. It took them a week. We were at it all season."
       },
       {
         "speaker": "Jessie",
-        "text": "It still doesn't explain everything."
+        "text": "Doesn't cover Merritt. Or Bellweather."
       },
       {
         "speaker": "Raina",
-        "text": "No. It explains one case properly instead of all cases badly."
+        "text": "I know."
       }
     ],
     "direction": [
@@ -2320,7 +2367,7 @@
     "pageLayout": {
       "composition": "vertical",
       "visualPriority": "Five long shadows walking the same road at dusk.",
-      "readingFlow": "The dusk road runs full width across the upper half; the conversation and the notebook stack below, ending on the two uncrossed lines.",
+      "readingFlow": "The dusk road runs full width across the upper half; the conversation stacks below, ending on Raina watching Brandon's back.",
       "primaryPanel": 1,
       "panels": [
         {
@@ -2343,7 +2390,7 @@
         },
         {
           "panel": 4,
-          "role": "detail",
+          "role": "supporting",
           "scale": "small",
           "placement": "Bottom half, right, bottom."
         }
