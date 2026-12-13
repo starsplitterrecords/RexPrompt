@@ -39,14 +39,37 @@ body{font-family:sans-serif;padding:20px;margin:0;max-width:100%;box-sizing:bord
 #productionUtilities{margin-top:12px}
 #productionUtilities button{font-size:.82rem;margin:0;padding:8px 10px}
 @media(max-width:640px){
-body{padding:10px}
-.production-dock{padding:9px 10px}
-.production-selector-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+/* Phone: header, controls and the current page image share the first screen. */
+body{padding:8px 10px}
+.header-row{gap:4px 8px;margin-bottom:6px}
+.header-row h3{font-size:1rem;margin:2px auto 2px 0}
+.header-row a{font-size:.78rem!important}
+.header-row .mode-switch{gap:4px}
+.header-row .mode-switch button,.header-row .theme-toggle{margin:0;padding:5px 6px;font-size:.72rem}
+.production-dock{padding:8px 9px;border-radius:0 0 8px 8px}
+.production-selector-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;align-items:end}
 .production-field:last-child{grid-column:1/-1}
-.production-field select{font-size:.85rem;padding:7px}
-.production-actions{gap:6px;margin-top:8px}
-.production-actions>button,.production-upload-slot .visual-actions button{min-height:42px;padding:8px 5px;font-size:.82rem}
-.production-section{padding:10px;margin-top:12px}
+.production-field{gap:2px;font-size:.7rem}
+.production-field .issue-image-coverage{margin-left:4px;font-size:.66rem}
+.production-field select{font-size:.85rem;padding:6px}
+/* One row of actions: Copy, Replace, Clear (when present), Next. */
+.production-actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px;align-items:stretch}
+.production-upload-slot,.production-upload-slot .visual-actions{display:contents}
+.production-actions>button,.production-upload-slot .visual-actions button{flex:1 1 0;min-width:0;min-height:40px;padding:6px 4px;font-size:.76rem;line-height:1.15}
+.production-upload-slot #clearDraftBtn{flex-grow:1.4}
+.production-actions>.production-next{order:1}
+.production-upload-slot .visual-token-panel,.production-upload-slot .visual-upload-status{order:2;flex:1 0 100%;margin-top:0}
+.production-upload-slot .visual-upload-status{font-size:.7rem;line-height:1.3}
+.production-dock .status{margin-top:4px;font-size:.7rem}
+.production-section{padding:8px;margin-top:8px}
+#productionPreview{padding:0;border:0}
+#productionPreview>h4{display:none}
+#productionPreview .visual-workspace{padding:8px}
+#productionPreview .visual-workspace-title span{font-size:.72rem}
+#productionPreview .visual-workspace-title{margin-bottom:6px}
+#productionPreview .visual-card{padding:8px}
+#productionPreview .visual-badge{margin-bottom:5px}
+#productionPreview .issue-quality-panel{margin-top:8px}
 }
 </style>
 </head>
@@ -559,7 +582,7 @@ window.RexPromptDialogueEditor.mount({button:document.getElementById("dialogueEd
 init().catch(err=>document.getElementById("out").textContent=err instanceof Error?err.message:String(err));
 </script>
 <script src="prompt-suppress.js?v=20261018-data-profile-1"></script>
-<script src="visuals.js?v=20261130-dup-clear-1"></script>
+<script src="visuals.js?v=20261213-mobile-1"></script>
 <script src="reference-keeper-contract.js?v=20261025-portfolio-1"></script>
 <script src="reference-keeper.js?v=20261109-clipboard-2"></script>
 <script src="issue-publishing.js?v=20261108-page-one-cover-1"></script>
