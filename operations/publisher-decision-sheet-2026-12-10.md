@@ -259,6 +259,7 @@ Keep retired material available in version history.
 - **AZR-R3: A. Turtle-Cap Kid.** Blue cap. Update the display name and retain prior page links.
 - **AZR-R4: A.** The Issue 1 father.
 - **AZR-R5: A.** Southern stingray.
+  - *Amended by the publisher 2026-12-13:* the Ray Gallery and Ray Backstage rays are accepted as drawn (spotted eagle rays and a manta-like ray). The southern stingray stands for the cover and the ray animal sheet.
 - **AZR-R6:** Separate Sponsor, VIP and Educator sheets. Carry the I03 VIP's face into I06.
 - **AZR-R7:** Use concept crops for the four settings, and mark their origin as concept art.
 - **AZR-R8:** Skip the eleven unused settings, and retire the near-duplicates from active selection. Preserve their files and any needed ID mappings.
