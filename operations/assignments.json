@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-13T18:32:51Z",
+  "updatedAt": "2026-12-13T19:03:16Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -8262,6 +8262,250 @@
       "checkpoints": [
         {
           "at": "2026-12-13T17:56:13Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0176",
+      "title": "Ingest QA-passed keeper refs 12-13 batch 2: Low Tide, Echoes, Division Threshold, Backyard Rockets",
+      "role": "can",
+      "series": null,
+      "priority": "P2",
+      "status": "done",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Passed refs on main; lock 0 problems; validators pass"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [
+        "RexPrompt 3ca5eb42: 58 images (LT 6; EFW 16 added + 9 replaced; DT 15 + 4 replaced; BR 8). Lock 563/0; canonical integrity PASS; assembly PASS; visual state PASS; keeper contract no new errors. Held: LT Younger Runner, EFW Mero."
+      ],
+      "createdAt": "2026-12-13T19:03:16Z",
+      "updatedAt": "2026-12-13T19:03:16Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-13T19:03:16Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-13T19:03:16Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Started"
+        },
+        {
+          "at": "2026-12-13T19:03:16Z",
+          "by": "can",
+          "status": "done",
+          "note": "Verified complete"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0177",
+      "title": "Reference redo packages 12-13b (LT 2, EFW 6, DT 16 in 2 parts, BR 11 in 2 parts) for IMG",
+      "role": "can",
+      "series": null,
+      "priority": "P2",
+      "status": "in_progress",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Zips in IMG/3-REFERENCES with verified manifests and INDEX rows"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-13T19:03:16Z",
+      "updatedAt": "2026-12-13T19:03:16Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-13T19:03:16Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-13T19:03:16Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Crops showing named cast withdrawn; BR rocket proportions set to released I2 P19. EFW Pax Aeterna Vault follows the Chamber redo."
+        }
+      ]
+    },
+    {
+      "id": "OPS-0178",
+      "title": "Keeper sourceFilename backfill (23) and 8 Sunforge character entries (PR #753)",
+      "role": "can",
+      "series": null,
+      "priority": "P2",
+      "status": "review",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Keeper contract 0 errors; independent QA audit PASS"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [
+        "PR #753; independent QA audit PASS (all 23 crops pixel-match released pages; only SUN I9 P13-P16 recipes gain one look line). Awaiting publisher merge."
+      ],
+      "createdAt": "2026-12-13T19:03:16Z",
+      "updatedAt": "2026-12-13T19:03:16Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-13T19:03:16Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-13T19:03:16Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Started"
+        },
+        {
+          "at": "2026-12-13T19:03:16Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Submitted for review"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0179",
+      "title": "Low Tide Younger Runner sheet (LT-R1 prompt-only design): approve as drawn or redo",
+      "role": "publisher",
+      "series": "low-tide",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "human",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher ruling recorded"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-13T19:03:16Z",
+      "updatedAt": "2026-12-13T19:03:16Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-13T19:03:16Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0180",
+      "title": "Echoes General Mero: adopt PC1 leather field jacket sheet as keeper (replaces dark-armor mero.jpg)?",
+      "role": "publisher",
+      "series": "echoes-forgotten-war",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "human",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher ruling recorded"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-13T19:03:16Z",
+      "updatedAt": "2026-12-13T19:03:16Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-13T19:03:16Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0181",
+      "title": "EFW characters.json: Vark look text to match approved sheet (gray curly hair and beard); EFW DesertMarkerSettlement setting id",
+      "role": "can",
+      "series": "echoes-forgotten-war",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "PR with data change; validators pass"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-13T19:03:16Z",
+      "updatedAt": "2026-12-13T19:03:16Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-13T19:03:16Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0182",
+      "title": "REFERENCE_KEEPER.md lists four retired keeper validators; point to reference-keeper-contract.js",
+      "role": "eng",
+      "series": null,
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Doc matches tools"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-13T19:03:16Z",
+      "updatedAt": "2026-12-13T19:03:16Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-13T19:03:16Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
