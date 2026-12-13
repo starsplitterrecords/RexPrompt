@@ -45,7 +45,7 @@ Searched: all Sunforge shelf files (`pages_e01`–`e12`, `covers`, `characters`,
 | I12 P22 (final panel) | "far on a remote ridge, an unreadable rider silhouette may or may not be the same Rider seen before". Not in the cast list. | Yes. |
 | `series.json` | The rule for the Rider (`mysteryPrinciples`): "attempts to approach increase apparent distance; abandoning pursuit can make the Rider appear nearer". The I5–I8 arc: "backtracking exposes the first appearances of the distant Rider". | Fits. Only the "separate from the ordinary Sand Rider" clause conflicts. |
 | Operations | OPS-0076: P07 speaker "is not the Sand Rider" (done, #497). OPS-0078 (queued): "where does the Sand Rider first appear?"; P11 is too soon; P11 p4 and P12–P13 still stage him. QA 2026-11-30: the I2 cover shows the Sand Rider, and the publisher ordered a cover regeneration for trade dress (OPS-0069). | This proposal answers OPS-0078. |
-| Keeper | Sunforge Keeper sheets cover Eva, Brandon, Los Lagartos and Jessa only. There is no sheet for either rider. | His look comes from `characters.json` alone. |
+| Keeper | At the time of this proposal, Sunforge Keeper sheets covered Eva, Brandon, Los Lagartos and Jessa only, with no sheet for either rider. (Update 2026-12-13: 28 character sheets ingested in 6ab2764c, including the Rider; the promo-poster sheets are retired.) | His look comes from `characters.json` alone. |
 
 ## 3. Where his story is told, and the arc as written
 
