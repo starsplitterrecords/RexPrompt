@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-13T19:03:16Z",
+  "updatedAt": "2026-12-13T22:32:06Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -8354,7 +8354,7 @@
       "role": "can",
       "series": null,
       "priority": "P2",
-      "status": "review",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -8367,10 +8367,11 @@
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
       "evidence": [
-        "PR #753; independent QA audit PASS (all 23 crops pixel-match released pages; only SUN I9 P13-P16 recipes gain one look line). Awaiting publisher merge."
+        "PR #753; independent QA audit PASS (all 23 crops pixel-match released pages; only SUN I9 P13-P16 recipes gain one look line). Awaiting publisher merge.",
+        "Publisher: merge 753 (2026-12-13). Merged as 4465394c."
       ],
       "createdAt": "2026-12-13T19:03:16Z",
-      "updatedAt": "2026-12-13T19:03:16Z",
+      "updatedAt": "2026-12-13T22:32:05Z",
       "checkpoints": [
         {
           "at": "2026-12-13T19:03:16Z",
@@ -8389,6 +8390,12 @@
           "by": "cos",
           "status": "review",
           "note": "Submitted for review"
+        },
+        {
+          "at": "2026-12-13T22:32:05Z",
+          "by": "can",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
@@ -8398,7 +8405,7 @@
       "role": "publisher",
       "series": "low-tide",
       "priority": "P2",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "human",
         "context": null
@@ -8410,15 +8417,29 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "Publisher 2026-12-13: Younger Runner is fine. CAN ingesting to keeper."
+      ],
       "createdAt": "2026-12-13T19:03:16Z",
-      "updatedAt": "2026-12-13T19:03:16Z",
+      "updatedAt": "2026-12-13T22:32:05Z",
       "checkpoints": [
         {
           "at": "2026-12-13T19:03:16Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-13T22:32:05Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Started"
+        },
+        {
+          "at": "2026-12-13T22:32:05Z",
+          "by": "publisher",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
@@ -8442,13 +8463,19 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-13T19:03:16Z",
-      "updatedAt": "2026-12-13T19:03:16Z",
+      "updatedAt": "2026-12-13T22:32:06Z",
       "checkpoints": [
         {
           "at": "2026-12-13T19:03:16Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-13T22:32:06Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Publisher 2026-12-13: not happy with Mero yet. The PC1 field-jacket sheet is not adopted; mero.jpg (dark armor) stays as keeper. Awaiting publisher direction before any regeneration."
         }
       ]
     },
