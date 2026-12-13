@@ -323,6 +323,22 @@ function decorateSceneOptions(sel,canonMode=false,audit=null){
     option.textContent=option.dataset.visualBaseLabel+(tags.length?' '+tags.join(' '):'');
   }
 }
+// Phones: the coverage panel sits below the page image so the image is on the first screen.
+const PHONE_LAYOUT=window.matchMedia('(max-width:640px)');
+function placeQualityPanel(panel){
+  const dock=document.getElementById('productionDock'),mount=document.getElementById('visualPreviewMount');
+  if(PHONE_LAYOUT.matches&&mount){mount.insertAdjacentElement('afterend',panel);return}
+  const actions=dock?.querySelector('.production-actions');
+  if(actions)actions.insertAdjacentElement('afterend',panel);else dock?.appendChild(panel);
+}
+// Phones: after Next Page, bring the page image up under the sticky controls if it is out of view.
+function keepPreviewInView(){
+  if(!PHONE_LAYOUT.matches)return;
+  const dock=document.getElementById('productionDock'),mount=document.getElementById('visualPreviewMount');
+  if(!dock||!mount)return;
+  const dockBottom=Math.max(0,dock.getBoundingClientRect().bottom),top=mount.getBoundingClientRect().top;
+  if(top<dockBottom||top>window.innerHeight*0.6)window.scrollBy({top:top-dockBottom-8,behavior:'smooth'});
+}
 function updateIssueImageCoverage(sel,audit){
   const heading=document.querySelector('label[for="issueSel"] > span');
   const dock=document.getElementById('productionDock');
@@ -339,8 +355,8 @@ function updateIssueImageCoverage(sel,audit){
   if(!panel){
     panel=document.createElement('section');panel.id='issueQualityPanel';
     panel.className='issue-quality-panel';panel.setAttribute('aria-label','Issue production quality');
-    const actions=dock.querySelector('.production-actions');
-    if(actions)actions.insertAdjacentElement('afterend',panel);else dock.appendChild(panel);
+    placeQualityPanel(panel);
+    PHONE_LAYOUT.addEventListener?.('change',()=>placeQualityPanel(panel));
   }
   const coverage=document.createElement('div');
   coverage.appendChild(document.createTextNode('Image coverage: '));
@@ -549,7 +565,7 @@ function bindRefreshEvents(){
   ['showSel','issueSel'].forEach(id=>document.getElementById(id)?.addEventListener('change',()=>{const indicator=document.getElementById('issueImageCoverage');if(indicator)indicator.style.display='none'}));
   ['showSel','issueSel','sceneSel'].forEach(id=>document.getElementById(id)?.addEventListener('change',()=>setTimeout(()=>void refreshVisuals(),0)));
   const sceneSel=document.getElementById('sceneSel');if(sceneSel)new MutationObserver(()=>setTimeout(()=>void refreshVisuals(),0)).observe(sceneSel,{childList:true});
-  document.getElementById('commitBtn')?.addEventListener('click',()=>setTimeout(()=>void refreshVisuals(),0));
+  document.getElementById('commitBtn')?.addEventListener('click',()=>setTimeout(()=>{keepPreviewInView();void refreshVisuals()},0));
 }
 
 async function start(){injectStyles();createUi();bindRefreshEvents();await loadState();await refreshVisuals()}
