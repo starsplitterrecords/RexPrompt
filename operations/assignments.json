@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-14T22:53:02Z",
+  "updatedAt": "2026-12-14T22:54:26Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -9467,6 +9467,72 @@
           "by": "cos",
           "status": "queued",
           "note": "12-14 follow-up: AZR parts 5-6 (12), VIK part 5 (1), BR references part 1 (2). 31 zips, 261 prompts, all verified. AZR_Sponsor and AZR_VIP skipped (role labels, no sheet). BR_DrylineReporter kept per BR-R3."
+        }
+      ]
+    },
+    {
+      "id": "OPS-0205",
+      "title": "Issue ready check (tools/issue_readiness.cjs, superseded.json); READY only when no open item, decision or pending return",
+      "role": "eng",
+      "series": null,
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher merges RexPrompt #790; PROD board lists READY/NOT READY from the report"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-14T22:54:26Z",
+      "updatedAt": "2026-12-14T22:54:26Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-14T22:54:26Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-14T22:54:26Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Built in RexPrompt PR #790 (CI green; COS re-ran check: 279 items, 0 errors, 0 READY of 28). Awaiting publisher merge. Also covers OPS-0045 drift line."
+        }
+      ]
+    },
+    {
+      "id": "OPS-0206",
+      "title": "Route superseded items with no assignment: AZR I2 P01-P08,P11; RF I3 P01-P27 regenerate, P28-P29 repair; LT P02,P03,P13; BR I3 COVER; RF I4 P01,P06; SUN I2 P09 (publisher fixing)",
+      "role": "prod",
+      "series": null,
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Each item linked to a package or decision in superseded.json"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-14T22:54:26Z",
+      "updatedAt": "2026-12-14T22:54:26Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-14T22:54:26Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
         }
       ]
     }
