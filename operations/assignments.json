@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-14T14:43:00Z",
+  "updatedAt": "2026-12-14T15:06:31Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -1313,7 +1313,7 @@
       "role": "img",
       "series": null,
       "priority": "P1",
-      "status": "in_progress",
+      "status": "done",
       "executor": {
         "platform": "image-system",
         "context": "Image production system"
@@ -1326,9 +1326,11 @@
       ],
       "approvalBoundary": "Replace only with the same approved artwork; no regeneration without publisher approval.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "8f10bd45: P09 repaired from approved file; AZR P11 restored from released page (publisher 12-14)"
+      ],
       "createdAt": "2026-11-28T17:21:10Z",
-      "updatedAt": "2026-12-14T14:11:46Z",
+      "updatedAt": "2026-12-14T15:06:31Z",
       "checkpoints": [
         {
           "at": "2026-11-28T17:21:10Z",
@@ -1359,6 +1361,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "12-14 currency audit: AZR_S1E01_P11 draft 45% decodable (Visions page-011 is the only complete copy); VIK_S1I01_P09 96.8% decodable. Vikings I1 page 9 on Visions/PDF stays old until P09 is fixed."
+        },
+        {
+          "at": "2026-12-14T15:06:31Z",
+          "by": "publisher",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
