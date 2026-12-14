@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-14T13:16:53Z",
+  "updatedAt": "2026-12-14T13:17:33Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -8685,7 +8685,7 @@
       "role": "publisher",
       "series": "division-threshold",
       "priority": "P2",
-      "status": "blocked",
+      "status": "done",
       "executor": {
         "platform": "human",
         "context": null
@@ -8697,9 +8697,11 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "Publisher 12-14: redo. Clinic too focused on prosthetics; Augments are serviced for many reasons and should not all look injured. Redo prompt in IMG-Division-Threshold__references-redo__2026-12-14.zip"
+      ],
       "createdAt": "2026-12-14T13:16:50Z",
-      "updatedAt": "2026-12-14T13:16:53Z",
+      "updatedAt": "2026-12-14T13:17:33Z",
       "checkpoints": [
         {
           "at": "2026-12-14T13:16:50Z",
@@ -8712,14 +8714,14 @@
           "by": "cos",
           "status": "blocked",
           "note": "Blocked on publisher: Look call on DT_AugmentClinic (QA-passed 12-14 return, held from keeper ingest d89f185f): ingest as drawn or send for redo."
+        },
+        {
+          "at": "2026-12-14T13:17:33Z",
+          "by": "publisher",
+          "status": "done",
+          "note": "Verified complete"
         }
-      ],
-      "blockedBy": {
-        "on": "publisher",
-        "kind": "publisher-decision",
-        "detail": "Look call on DT_AugmentClinic (QA-passed 12-14 return, held from keeper ingest d89f185f): ingest as drawn or send for redo.",
-        "since": "2026-12-14T13:16:53Z"
-      }
+      ]
     }
   ]
 }
