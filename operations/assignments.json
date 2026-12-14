@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-14T22:12:14Z",
+  "updatedAt": "2026-12-14T22:33:29Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -5742,7 +5742,7 @@
       "role": "wr",
       "series": null,
       "priority": "P3",
-      "status": "review",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -5756,10 +5756,11 @@
       "dependsOn": [],
       "evidence": [
         "Proposal operations/proposals/2026-12-07-backyard-rockets-i01-i02-editorials.md (#619): 5 lines; awaiting publisher approval by item",
-        "PR #784: items 1-4 compiled into editorial_e01_close.json and editorial_e02_open.json; assembled before/after differ only in those 4 CAPTION lines; item 5 unchanged (not approved); integrity, assembly, visual-state and bytes-lock checks pass. Awaiting publisher 'merge 784'."
+        "PR #784: items 1-4 compiled into editorial_e01_close.json and editorial_e02_open.json; assembled before/after differ only in those 4 CAPTION lines; item 5 unchanged (not approved); integrity, assembly, visual-state and bytes-lock checks pass. Awaiting publisher 'merge 784'.",
+        "Publisher approved items 1-4 on 2026-12-14; WR compiled them in #784, merged to main as 973fa081 (verified on origin/main). Item 5 not approved, unchanged."
       ],
       "createdAt": "2026-12-07T18:32:55Z",
-      "updatedAt": "2026-12-14T22:12:14Z",
+      "updatedAt": "2026-12-14T22:33:29Z",
       "checkpoints": [
         {
           "at": "2026-12-07T18:32:55Z",
@@ -5802,6 +5803,12 @@
           "by": "wr",
           "status": "review",
           "note": "Submitted for review"
+        },
+        {
+          "at": "2026-12-14T22:33:29Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
@@ -7446,13 +7453,19 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-12T12:31:53Z",
-      "updatedAt": "2026-12-12T12:31:53Z",
+      "updatedAt": "2026-12-14T22:33:24Z",
       "checkpoints": [
         {
           "at": "2026-12-12T12:31:53Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-14T22:33:24Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "12-14: acceptance 2 met. Publisher accepted FOD_V02_S11 as delivered on 12-10 (no redo; QA staging correction not applied); stored as approved draft in 6e42cdc9 (blob fb1cab6f), V02 25/25. Recorded as done in a dedicated item. Still open on acceptance 1: FOD_V01_S25 not yet produced/approved (V01 24/25)."
         }
       ]
     },
@@ -9256,6 +9269,44 @@
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0200",
+      "title": "Forces of Darkness V02 S11: publisher decision redo or accept (QA staging fix)",
+      "role": "publisher",
+      "series": "forces-of-darkness-llc",
+      "priority": "P1",
+      "status": "done",
+      "executor": {
+        "platform": "human",
+        "context": "Publisher"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher decides redo or accept for the 12-10 FOD_V02_S11 return; if accepted, stored as approved production draft"
+      ],
+      "approvalBoundary": "Publisher creative approval.",
+      "dependsOn": [],
+      "evidence": [
+        "Publisher 2026-12-14: \"accept\" - 12-10 strip accepted as delivered, no redo, staging correction not applied. Stored as approved draft in RexPrompt 6e42cdc9 (production/drafts/forces-of-darkness-llc/forces-of-darkness-llc-v02/fod_v02_s11.png, blob fb1cab6f, 1774x887); bytes lock 0 problems; FoD V02 25/25."
+      ],
+      "createdAt": "2026-12-14T22:33:24Z",
+      "updatedAt": "2026-12-14T22:33:29Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-14T22:33:24Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-14T22:33:29Z",
+          "by": "publisher",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     }
