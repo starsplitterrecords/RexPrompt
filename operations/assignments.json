@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-14T21:09:26Z",
+  "updatedAt": "2026-12-14T21:11:33Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -9153,6 +9153,52 @@
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0198",
+      "title": "Release candidates Rex Fleet I4, Azure Reach I2, Sunforge Outlaw I1 (series launch) from current approved drafts",
+      "role": "web",
+      "series": null,
+      "priority": "P1",
+      "status": "review",
+      "executor": {
+        "platform": "claude-code",
+        "context": "WEB (Claude Code), publisher request 2026-12-14"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt 3ceca008 (drafts unchanged at 22b66126); StarSplitterVisions 770b0cf",
+      "acceptance": [
+        "Three Visions candidate PRs (method of #174-#179, placeholder date 2099-12-31, currentRelease/homepage unchanged) and three paired RexPrompt released-links PRs, all unmerged",
+        "Checks pass: npm ci/check/build, deep-release-audit --strict, Playwright with clock 2100, PDF images byte-identical to reader pages",
+        "Not-final pages listed as blockers for the publisher"
+      ],
+      "approvalBoundary": "No merge: the publisher merges with 'merge N'. No creative, title or date decisions.",
+      "dependsOn": [],
+      "evidence": [
+        "Visions #182 (Rex Fleet I4: 36 reader pages 23-58, PDF 36 pp) + RexPrompt #779; Visions #183 (Azure Reach I2: editor/teaser in reader+PDF, 24 reader pages 25-48, PDF cover+24) + RexPrompt #780; Visions #184 (Sunforge I1 series launch, Azure Reach layout, 24 reader pages 1-24, PDF cover+24; status/currentRelease/homepage unchanged) + RexPrompt #781. All unmerged, date 2099-12-31. npm ci/check/build, deep-release-audit --strict, Playwright clock 2100, PDF images byte-identical: pass. Blockers listed in each PR: RF I4 re-letter P01/P06/P08 + dialogue pass P05/P08/P12/P14/P18/P22/P25/P29/P30, I2/I3 gap renumbers I4, stale #164 collides; AZR I2 P01-P09/P11 superseded script (option A undelivered), P09 FIX-8 still at IMG, P14/P19 re-letter; SUN I1 OPS-0075 mostly open (P16-P20 slot mapping, FIX-3 P01 KAEL, FIX-4 P10), dialogue-pass re-letters, P08 992x1586 among 2400x3840, SUN-R9 copy. Publisher: merge N, dates, titles, current release, Sunforge status flip."
+      ],
+      "createdAt": "2026-12-14T21:11:27Z",
+      "updatedAt": "2026-12-14T21:11:33Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-14T21:11:27Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-14T21:11:33Z",
+          "by": "web",
+          "status": "in_progress",
+          "note": "Started"
+        },
+        {
+          "at": "2026-12-14T21:11:33Z",
+          "by": "web",
+          "status": "review",
+          "note": "Submitted for review"
         }
       ]
     }
