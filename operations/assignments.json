@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-14T14:21:36Z",
+  "updatedAt": "2026-12-14T14:25:46Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -8774,7 +8774,7 @@
       "role": "web",
       "series": null,
       "priority": "P2",
-      "status": "queued",
+      "status": "review",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -8786,15 +8786,29 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "Visions #177 (6a9e5c5): page-001..022 = SDS_S1E01_P01-P22 converted (#168 method) from RexPrompt 68ecf23b; cover unchanged (= approved SDS_S1E01_COVER); PDF cover+22 = 23 pages 16,389,799 B, every image byte-identical to reader/cover; npm check/build, deep audit --strict (SDS-E001 22/22 conf 1.0), Playwright pass. released-links unchanged (paths same; noted in RP #770). Flag: OPS-0171 wardrobe variance on P11-P13, P20 ships as approved. Awaits publisher 'merge 177'."
+      ],
       "createdAt": "2026-12-14T14:11:46Z",
-      "updatedAt": "2026-12-14T14:11:46Z",
+      "updatedAt": "2026-12-14T14:25:40Z",
       "checkpoints": [
         {
           "at": "2026-12-14T14:11:46Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-14T14:25:40Z",
+          "by": "web",
+          "status": "in_progress",
+          "note": "Started"
+        },
+        {
+          "at": "2026-12-14T14:25:40Z",
+          "by": "web",
+          "status": "review",
+          "note": "Submitted for review"
         }
       ]
     },
@@ -8804,7 +8818,7 @@
       "role": "web",
       "series": null,
       "priority": "P2",
-      "status": "queued",
+      "status": "review",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -8816,15 +8830,29 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "Visions #178 (c2bf517) + RP #770: page-002..022 = RF_I01_EDITOR_OPEN, CAST, P01-P18, EDITOR_CLOSE converted (#168 method) from RexPrompt 68ecf23b; page-001/cover unchanged (conversion of RF_I01_COVER reproduces them byte for byte); PDF 22 pages 16,932,334 B, images byte-identical; checks pass (REX-E001 22/22 conf 1.0). EDITOR_OPEN is 1024x1536 (2:3), kept native like precedent (per-page 300 ppi media box, no resize). RP #770 adds 22 RF I1 released-links keys. Awaits publisher 'merge 178' with RP #770."
+      ],
       "createdAt": "2026-12-14T14:11:46Z",
-      "updatedAt": "2026-12-14T14:11:46Z",
+      "updatedAt": "2026-12-14T14:25:40Z",
       "checkpoints": [
         {
           "at": "2026-12-14T14:11:46Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-14T14:25:40Z",
+          "by": "web",
+          "status": "in_progress",
+          "note": "Started"
+        },
+        {
+          "at": "2026-12-14T14:25:40Z",
+          "by": "web",
+          "status": "review",
+          "note": "Submitted for review"
         }
       ]
     },
@@ -8921,6 +8949,80 @@
           "by": "cos",
           "status": "queued",
           "note": "Built 12-14, all checks pass. Blocked: VIK I2 Gunnar redo P11-P22 (FIX-6), OPS-0041 repairs, #661 re-letters P03,P05-P10,P13,P14,P16,P18,P19, credits CR-02; VIK I4 #661 re-letters P09,P10,P14,P22, I3 unreleased; SDS I2 #667 re-letters P02,P05,P06,P10,P12,P14-P18,P21 + teaser, EDITOR/TEASER inclusion undecided. #174 supersedes #165."
+        }
+      ]
+    },
+    {
+      "id": "OPS-0194",
+      "title": "Azure Reach I1: release approved EDITOR_INTRO and EDITOR_TEASER (Visions #179, RP #771)",
+      "role": "web",
+      "series": "azure-reach",
+      "priority": "P2",
+      "status": "review",
+      "executor": {
+        "platform": "claude-code",
+        "context": "Claude Code session"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Reader and PDF carry the approved editor pages in book order; story pages keep released bytes; publisher merges"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [
+        "Visions #179 (422503c) + RP #771: page-001 = AZR_S1E01_EDITOR_INTRO, page-002..023 = released P01-P22 byte-identical (shifted), page-024 = EDITOR_TEASER; azure-reach.json dailyPages 23-24; PDF cover+24 = 25 pages 15,486,453 B (was 23 pages 6,323,929 B gs build), images byte-identical; checks pass (AZR-E001 24/24 conf 1.0). P01-P10 drafts banded (OPS-0047), P11 truncated, P12-P22 same art as released (canvas only), cover same art: none replaced. Live site unreachable from cloud (proxy 403); GitHub deployment shows production at main e94bcd4, AZR PDF unchanged since e24d9db. Reader-numbering choice is OPS-0195."
+      ],
+      "createdAt": "2026-12-14T14:25:40Z",
+      "updatedAt": "2026-12-14T14:25:46Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-14T14:25:40Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-14T14:25:46Z",
+          "by": "web",
+          "status": "in_progress",
+          "note": "Started"
+        },
+        {
+          "at": "2026-12-14T14:25:46Z",
+          "by": "web",
+          "status": "review",
+          "note": "Submitted for review"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0195",
+      "title": "Azure Reach I1 editor pages: merge #179 as built (reader + PDF, story pages move to /read/azure-reach/2-23) or PDF only? Teaser page previews unreleased I2",
+      "role": "publisher",
+      "series": "azure-reach",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "human",
+        "context": "Publisher"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher picks reader+PDF (merge 179 + RP 771) or PDF-only rebuild"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-14T14:25:40Z",
+      "updatedAt": "2026-12-14T14:25:40Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-14T14:25:40Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
         }
       ]
     }
