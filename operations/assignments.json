@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-14T14:04:24Z",
+  "updatedAt": "2026-12-14T14:11:46Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -1328,7 +1328,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T17:21:10Z",
-      "updatedAt": "2026-12-02T20:33:05Z",
+      "updatedAt": "2026-12-14T14:11:46Z",
       "checkpoints": [
         {
           "at": "2026-11-28T17:21:10Z",
@@ -1353,6 +1353,12 @@
           "by": "img",
           "status": "in_progress",
           "note": "Regenerating from work orders"
+        },
+        {
+          "at": "2026-12-14T14:11:46Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "12-14 currency audit: AZR_S1E01_P11 draft 45% decodable (Visions page-011 is the only complete copy); VIK_S1I01_P09 96.8% decodable. Vikings I1 page 9 on Visions/PDF stays old until P09 is fixed."
         }
       ]
     },
@@ -8759,6 +8765,126 @@
           "by": "publisher",
           "status": "done",
           "note": "Verified complete"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0189",
+      "title": "Re-release Stardust I1 reader pages 1-22 and PDF from current approved drafts",
+      "role": "web",
+      "series": null,
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Visions pages and PDF sha-match SDS_S1E01_P01-P22; cover unchanged; awaits publisher go"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-14T14:11:46Z",
+      "updatedAt": "2026-12-14T14:11:46Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-14T14:11:46Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0190",
+      "title": "Rex Fleet I1 re-release (21 stale pages + PDF) once publisher declares new-style drafts final",
+      "role": "web",
+      "series": null,
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher decision recorded; then pages and PDF sha-match RF_I01 drafts"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-14T14:11:46Z",
+      "updatedAt": "2026-12-14T14:11:46Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-14T14:11:46Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0191",
+      "title": "Add missing released-links records: Azure Reach I1 (22 + cover), FoD strips 1-14 if schema covers strips; fix vikings issue_01_released_reference pageCount",
+      "role": "eng",
+      "series": null,
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Records sha-match Visions main; audit passes"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-14T14:11:46Z",
+      "updatedAt": "2026-12-14T14:11:46Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-14T14:11:46Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0192",
+      "title": "Visions cleanup: BR page-001 broken letter spacing (re-set to match PDF p2); unreferenced backyard-rockets/issue-01 pages; Stardust hero uses older cover (publisher call)",
+      "role": "web",
+      "series": null,
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Fixed or publisher-declined"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-14T14:11:46Z",
+      "updatedAt": "2026-12-14T14:11:46Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-14T14:11:46Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
         }
       ]
     }
