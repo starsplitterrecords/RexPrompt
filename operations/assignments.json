@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-14T22:39:47Z",
+  "updatedAt": "2026-12-14T22:42:00Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -9337,6 +9337,58 @@
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0202",
+      "title": "QA disposition: publisher upload IMG-Dec14-New-Images-Batch-01 (6 images)",
+      "role": "qa",
+      "series": null,
+      "priority": "P2",
+      "status": "done",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Every image in the upload has a recorded disposition",
+        "QA-passed references ingested to keeper refs with SHA-256 evidence"
+      ],
+      "approvalBoundary": "QA disposition only; publisher approves SDS_S1E01 EDITOR/TEASER; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [
+        "IMG-Dec14-New-Images-Batch-01 dispositions: (1) RF_CHAR_Janet_Keating INGESTED as rex-fleet::character::janet-keating (69fda5ef; sha256 f6023fa8ec5f679559373a947c40d85339b823b0f6e8f1854a8656ad8182476a; accepted variance: scowl rather than neutral expression; shoulder boards differ front vs profile). (2) SDS_S1E01_EDITOR FIX (pasted flat text band; regenerate full-bleed) - awaiting publisher. (3) SDS_S1E01_TEASER APPROVE-with-minor - awaiting publisher approval. (4) S_CoopHall FIX (named cast / cast costumes in setting; rebuilt in the Vol 2b triage packages). (5) S_lt_inland_montage FIX (named cast / cast costumes in setting; rebuilt in the Vol 2b triage packages). (6) S_lt_inland_bar FIX (named cast / cast costumes in setting; rebuilt in the Vol 2b triage packages).",
+        "Verified: main 69fda5ef adds production/references/rex-fleet/keeper/character/janet-keating.png (bytes identical to upload, sha256 f6023fa8...476a), manifest + characters-from-released entries; checks pass (bytes lock, canonical source, prompt assembly, visual state, checkManifest 0 errors before/after). Other five dispositions recorded in review note."
+      ],
+      "createdAt": "2026-12-14T22:41:52Z",
+      "updatedAt": "2026-12-14T22:42:00Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-14T22:41:52Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-14T22:41:59Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "QA of the six-image upload"
+        },
+        {
+          "at": "2026-12-14T22:42:00Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Submitted for review"
+        },
+        {
+          "at": "2026-12-14T22:42:00Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     }
