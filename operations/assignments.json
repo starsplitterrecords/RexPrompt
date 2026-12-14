@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-14T13:17:33Z",
+  "updatedAt": "2026-12-14T14:04:24Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -8717,6 +8717,45 @@
         },
         {
           "at": "2026-12-14T13:17:33Z",
+          "by": "publisher",
+          "status": "done",
+          "note": "Verified complete"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0188",
+      "title": "Ingest publisher-approved 2026-12-14 pages: Sunforge I1 P08, Azure Reach I2 P10/P13 (replacements), Backyard Rockets I3 P4/P5/P7/P13",
+      "role": "cos",
+      "series": null,
+      "priority": "P2",
+      "status": "done",
+      "executor": {
+        "platform": "claude-code",
+        "context": "Publisher approved 2026-12-14: 'Approve Sunforge I1 P08, Azure Reach I2 P10 and P13, and Backyard Rockets I3 P4, P5, P7 and P13'. SUN P08 is 992x1586 and needs upscale at mastering. AZR P13 accepted variance: Fleur navy zip jacket vs P12 sleeveless jumpsuit. Excludes AZR_S1E02_P09 and BR_S1E03_DOC_TG03."
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "SUN_S1E01_P08, AZR_S1E02_P10, AZR_S1E02_P13, BR_S1E03_PS_A01_SC02/SC03/SC04, BR_S1E03_PS_A02_SC04 stored as approved production drafts in production/drafts/manifest.json and locked in tools/fixtures/approved-draft-blob-locks.json",
+        "Lock check 0 problems; canonical source integrity, prompt assembly, visual state and portfolio audit pass"
+      ],
+      "approvalBoundary": "Publisher approved the pages; no release or released-link changes",
+      "dependsOn": [],
+      "evidence": [
+        "rexprompt main 4cd84d1b: 7 pages ingested and locked (lock 568, 0 problems); validators pass; coverage SUN I1 25/25, AZR I2 25/25, BR I3 6/22"
+      ],
+      "createdAt": "2026-12-14T14:04:19Z",
+      "updatedAt": "2026-12-14T14:04:24Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-14T14:04:19Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-14T14:04:24Z",
           "by": "publisher",
           "status": "done",
           "note": "Verified complete"
