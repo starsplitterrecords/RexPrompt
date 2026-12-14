@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-13T23:17:12Z",
+  "updatedAt": "2026-12-14T13:16:53Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -8628,6 +8628,98 @@
           "note": "Assigned"
         }
       ]
+    },
+    {
+      "id": "OPS-0186",
+      "title": "Ingest 12-14 keeper refs (34)",
+      "role": "cos",
+      "series": null,
+      "priority": "P2",
+      "status": "done",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "QA-passed 12-14 refs on RexPrompt main as keepers (BR 11, AZR 10, DT 10, LT 3); lock 0 problems; validators pass; keeper contract errors not increased"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [
+        "RexPrompt d89f185f: 34 PNGs (BR 11 incl. Cyrus replacing the released-page crop; AZR 10; DT 10 incl. John Mercer replacing john-mercer.jpg, old file removed; LT 3). Lock 563/0 problems; canonical integrity PASS; prompt assembly PASS; visual state PASS; keeper contract errors 0->0 (22 warnings unchanged). Held: DT_AugmentClinic (publisher look call). Not ingested: BR_Vehicle_PublicSky_Rocket, BR_S1E03 pages, AZR_S1E02 pages, DT_CivicVerificationGate and DT_Concourse17 (redo)."
+      ],
+      "createdAt": "2026-12-14T13:16:50Z",
+      "updatedAt": "2026-12-14T13:16:50Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-14T13:16:50Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-14T13:16:50Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Started"
+        },
+        {
+          "at": "2026-12-14T13:16:50Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
+        },
+        {
+          "at": "2026-12-14T13:16:50Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Held, not ingested: DT_AugmentClinic (returns-1214b DT 01-of-04) awaits the publisher's look call; tracked in OPS-0187."
+        }
+      ]
+    },
+    {
+      "id": "OPS-0187",
+      "title": "Division Threshold Augment Clinic setting sheet (DT_AugmentClinic, 12-14 return): look call, ingest as drawn or redo",
+      "role": "publisher",
+      "series": "division-threshold",
+      "priority": "P2",
+      "status": "blocked",
+      "executor": {
+        "platform": "human",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher ruling recorded"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-14T13:16:50Z",
+      "updatedAt": "2026-12-14T13:16:53Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-14T13:16:50Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-14T13:16:53Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on publisher: Look call on DT_AugmentClinic (QA-passed 12-14 return, held from keeper ingest d89f185f): ingest as drawn or send for redo."
+        }
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "publisher-decision",
+        "detail": "Look call on DT_AugmentClinic (QA-passed 12-14 return, held from keeper ingest d89f185f): ingest as drawn or send for redo.",
+        "since": "2026-12-14T13:16:53Z"
+      }
     }
   ]
 }
