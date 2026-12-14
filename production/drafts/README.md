@@ -71,6 +71,10 @@ Example entry:
 
 The active manifest contains only the current approved draft. Replacing a draft replaces the active file/mapping; Git history provides durable history without cluttering current production state.
 
+## Superseded approved drafts and issue readiness
+
+An approved draft can be superseded by a later publisher decision (a dialogue pass, a regenerate ruling, a repair list) without its manifest entry changing. Those units are recorded in `superseded.json` in this directory, which is edited with `tools/issue_readiness.cjs`, not by hand. Storing a replacement draft resolves the unit's item automatically. An issue is READY only when every unit has an approved draft, no unit has an open item and nothing awaits disposition; see `docs/issue-readiness.md`.
+
 ## Recovery
 
 IMG recovery uses the same direct persistence transaction. Historical generated images that are correctly mapped to an exact recipe and pass recovery evaluation should be written directly into the normal approved-draft storage and manifest. Recovery must not create a second cursor, staging authority, or parallel image state.
