@@ -9129,7 +9129,7 @@
         "RexPrompt main de2d621a: BR_S1E01_COVER (covers/backyard-rockets-issue-01.jpg exact bytes), BR_S1E01_EDITOR_OPEN (I1 PDF p.2 rasterized 150dpi PNG; reader page-001 has broken spacing), BR_S1E02_COVER (covers/backyard-rockets-issue-02.jpg exact bytes), BR_S1E02_EDITOR_OPEN (combined PDF p.24 embedded JPEG unchanged). Lock 572 locked 0 problems; canonical integrity PASS; prompt assembly PASS; visual state pass; audit_portfolio_books --check exit 0. BR I1 22/23, I2 26/27 (EDITOR_CLOSE outstanding)."
       ],
       "createdAt": "2026-12-14T20:57:13Z",
-      "updatedAt": "2026-12-14T20:57:13Z",
+      "updatedAt": "2026-12-14T22:11:28Z",
       "checkpoints": [
         {
           "at": "2026-12-14T20:57:13Z",
@@ -9142,6 +9142,12 @@
           "by": "publisher",
           "status": "done",
           "note": "Verified complete"
+        },
+        {
+          "at": "2026-12-14T22:11:28Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Publisher 2026-12-14 withdrew BR_S1E01_EDITOR_OPEN and BR_S1E02_EDITOR_OPEN: website-generated text cards (not drawn editor pages) with production-process talk and writing-standards violations. RexPrompt main 1c1821de removed both via approved_bytes_lock.cjs clear (manifest, image files, locks; recorded under cleared) and their released-links entries. BR_S1E01_COVER and BR_S1E02_COVER kept unchanged. Lock 570 locked 0 problems; canonical integrity PASS; prompt assembly PASS; visual state pass; audit_portfolio_books --check exit 0. BR I1 21/23, I2 25/27."
         }
       ]
     },
@@ -9218,6 +9224,38 @@
           "by": "web",
           "status": "review",
           "note": "Submitted for review"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0199",
+      "title": "Replace BR I1/I2 site editor text cards (reader issue-02 page-001 and page-023, both PDFs) with drawn editor pages at the BR I1/I2 re-release",
+      "role": "web",
+      "series": "backyard-rockets",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": "Publisher 2026-12-14 withdrew BR_S1E01_EDITOR_OPEN and BR_S1E02_EDITOR_OPEN as approved drafts (RexPrompt 1c1821de): the released Visions editor pages are website-generated text cards with production-process talk and writing-standards violations. Replace them with drawn editor pages when BR I1/I2 are re-released."
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Cards gone from reader and PDFs"
+      ],
+      "approvalBoundary": "Site change ships only with the publisher-approved BR I1/I2 re-release",
+      "dependsOn": [
+        "OPS-0196"
+      ],
+      "evidence": [],
+      "createdAt": "2026-12-14T22:11:29Z",
+      "updatedAt": "2026-12-14T22:11:29Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-14T22:11:29Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
         }
       ]
     }
