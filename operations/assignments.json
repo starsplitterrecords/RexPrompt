@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-15T15:09:01Z",
+  "updatedAt": "2026-12-15T15:35:24Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -9735,6 +9735,42 @@
           "by": "cos",
           "status": "in_progress",
           "note": "Merged #809 (test expectation after #807; 8c6e790b). Triage of 44 returns: 10 keep, 17 edit bases, 19 not used. State-reference packages built and verified: pilot part1 (HM-1, FHC-2, FW-3, FL-4, DD-1 edits; DD-2 new) sent to publisher; parts 2-3 (19) in 2-HELD until pilot judged. Held: leasing model (G1). To fix before part 3 release: GR-1 'six runners' to a few anonymous runners. WR item: South Teeth has no recipe handle (LT_LMK_ServiceTower)."
+        }
+      ]
+    },
+    {
+      "id": "OPS-0211",
+      "title": "QA dispositions: publisher upload 12-15 (33 pages: SUN I2 P11-P20, VIK I2 P03-P10, RF priority 4, SDS I2 re-letter 10) + AZR new references A (5)",
+      "role": "qa",
+      "series": null,
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Every page has a recorded disposition; accepted pages ingested after publisher approval; fixes packaged"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-15T15:35:24Z",
+      "updatedAt": "2026-12-15T15:35:24Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-15T15:35:24Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-15T15:35:24Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "QA recommendations (awaiting publisher): SUN accept-minor P11-P14,P17; fix P15,P16,P19 (midday light), P18 (rig panel 4), P20 (rig). SDS accept P02,P05,P06,P10,P14-P18; fix P12 (panel 5 balloon). VIK accept P03,P05,P08; fix P04 (panel 2 Bjorn/Eirik), P06 (Bjorn face), P07 (balloon over Gunnar, seam), P09 (Carrie), P10 (Carmen drawn as boy). RF accept I01_EDITOR_OPEN, I03_P08; I03_P10 only with regenerated P09; I02_CAST reject (Jex silver-white again, uniforms near-black). AZR refs A (5) publisher-approved; COS cast check passed; ingest with part B. Reports: COS scratchpad returns-1215/QA-*.md."
         }
       ]
     }
