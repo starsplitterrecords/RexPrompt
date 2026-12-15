@@ -48,14 +48,18 @@ Once approved, use those images as identity authority for faces, apparent ages, 
 
 ## Environment baseline
 
-Use the current Low Tide production data and approved creative source for the established contrast:
+The publisher's art direction of 2026-12-15 (`operations/art-direction/low-tide-publisher-direction-2026-12-15.md`) governs. Low Tide has four kinds of beauty, each with its own palette, light and materials:
 
-- **Inland Harbor Phase:** safe, optimized, gray-blue, glassy, softly lit, automated, comfortable, emotionally flat.
-- **Threshold / Floodwall:** wet asphalt, cold mist, vehicle headlights, contractor work lights, dark concrete.
-- **The Flats:** black tidal mud, old pavement, channels, broken pilings, shell debris, fog, returning water.
-- **The Reach:** fixed physical abandoned offshore districts; wet concrete, rust orange, black water, deep cyan, faded institutional green; beautiful because real, never supernatural.
+- **Inland Harbor Phase (civilization):** the future that succeeded. Comfortable, predictable and genuinely attractive, with warmth, history and individuality; never sterile white or cyan-heavy. Nighttime Harbor Phase is beautiful. Porcelain #E8E5DC, warm limestone #C9C2B3, coastal sage #8D9F91, harbor blue #56788B, brushed aluminum #A8B0B1, honey oak #B68B58, soft amber #EABD79, deep navy #253B48, botanical green #52745C.
+- **Threshold / Floodwall:** the boundary between managed life and personal consequence. Sealed concrete, flood steps, tide board, wet asphalt, open car trunks. On the inland side, civilization's light: warm civic wall lamps (never sodium), the tide board, vehicle lights and the runners' own lights. Beyond the wall there is no powered light at all.
+- **The Flats (abandonment):** tidal-brown mud, sea-glass pools and channels, old painted road, foundations, broken pilings, shell and weed, fog and returning water. Lit only by the sky, the fog, reflected water, the distant inhabited coastline and the runners' own lights.
+- **The District (abandonment):** fixed physical abandoned offshore geography, beautiful even when completely empty and never welcoming by design. Abyssal black #101D20, petroleum teal #19383B, oceanic green #315354, estuary gray #526B69, sea glass #78958E, moonlit silver #B5C6C4, fog white #D3DCD6, algae green #536648, tidal brown #594D3C; reclaimed materials in oxidized iron #874A2D, burnt copper #A76C42, weathered ochre #A28B4D, institutional green #59766A, faded industrial blue #456479, salt-stained ivory #BCB9A4, wet concrete #48504D, old brick red #784C42.
+- **The color people bring:** rescue orange #F16B32, marigold #E3AF35, vermilion #C84936, cobalt blue #346DB8, aquamarine #36B3AF, acid yellow #CBDB48, berry red #A93E59, electric violet #815DA6, battery white #E2F0F1, portable amber #F2BD70. More saturated than the surroundings, used with restraint: distribution, hierarchy and recognizable individual choices.
+- **The original District:** sun-faded coral #D28A75, butter yellow #E2C879, powder blue #91B6C6, mint green #94BBA3, terracotta #B87556, cream #E5DAC0, dusty lavender #A99EB6, weathered turquoise #69A39D, coastal white #E8E8DD, sun-bleached wood #B7A486. Glimpsed only through night, moisture and distance until the Issue 7 daylight.
 
-Practical light only: headlamps, cheap LEDs, phone lights, contractor work lights, battery flood bars, emergency strobes, scanner screens, distant infrastructure glow, vehicle headlights.
+Light: there is no power in the District or on the Flats. No sodium light anywhere. No lit fixtures, signs or screens beyond the floodwall, and no vehicle lights beyond it. District light comes from moonlight, cloud cover, atmospheric scattering, reflected light from water, twilight, distant light from the inhabited coastline, and daylight entering through damaged or unfinished structures. Everything else is carried in by people: headlamps, handheld and battery lights, rechargeable string lights, portable work lights, camping lights and phone screens. Headlamps and portable lights are battery white #E2F0F1; temporary social light is portable amber #F2BD70. Moonlight is diffuse; use relatively few dramatic shafts of light, and let moisture fill the space between objects.
+
+References are made per story state, not per location label. The state list and look briefs are the `S_lt_*__*` state settings in `data/shows/low-tide/settings.json`.
 
 No lanterns. No supernatural effects. No generic cyberpunk neon. No apocalypse-brown filler. No superhero posing.
 
