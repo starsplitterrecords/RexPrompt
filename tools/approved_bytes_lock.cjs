@@ -21,6 +21,10 @@
 //         the clear under `cleared` in the lock file. The RexPrompt uploader's
 //         "Clear Approved Draft" button makes the same change in one commit.
 //
+// update and accept also prune production/drafts/superseded.json: readiness
+// items whose unit now holds a different approved draft move to `resolved`
+// (tools/issue_readiness.cjs). Pruning never fails the lock.
+//
 // The lock uses Git's blob SHA-1, so it matches `git hash-object`.
 const fs = require('node:fs');
 const path = require('node:path');
@@ -58,6 +62,14 @@ function save(lock) {
   fs.writeFileSync(LOCK, JSON.stringify(guard.sortedLock(lock), null, 2) + '\n');
 }
 
+function pruneReadiness() {
+  if (!fs.existsSync(path.join(__dirname, 'issue_readiness.cjs'))) return;
+  const result = require('./issue_readiness.cjs').pruneFile(root);
+  if (result && (result.moved.length || result.lapsedReviews)) {
+    console.log(`Readiness: ${result.moved.length} superseded items resolved by a stored replacement (${result.moved.map(e => e.key.split('::')[2] + ' ' + e.kind).join(', ')}); ${result.lapsedReviews} drift reviews lapsed.`);
+  }
+}
+
 function main() {
   const [cmd, key] = process.argv.slice(2);
   const lock = readJson(LOCK);
@@ -85,6 +97,7 @@ function main() {
     }
     if (added) save(lock);
     console.log(`Locked ${added} new approved drafts.`);
+    pruneReadiness();
     return;
   }
 
@@ -103,6 +116,7 @@ function main() {
     };
     save(lock);
     console.log(`Re-locked ${key}: ${reason}`);
+    pruneReadiness();
     return;
   }
 

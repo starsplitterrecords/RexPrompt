@@ -6,9 +6,15 @@
  * structure; --check rejects stale committed data. Coverage is printed, not stored:
  * the production dashboard is the status view.
  * Does not infer or invent missing production units.
+ * Each curated issue also gets a readiness verdict (tools/issue_readiness.cjs):
+ * READY only when every unit has an approved draft, no unit has an open item in
+ * production/drafts/superseded.json, and nothing awaits disposition. --drift adds
+ * the "possibly stale" lettering signal (needs full Git history). --check also
+ * rejects malformed readiness data; NOT READY never fails.
  */
 const fs=require('node:fs'),path=require('node:path'),zlib=require('node:zlib'),crypto=require('node:crypto'),assert=require('node:assert/strict');
 const {orderByPage,storyPageErrors}=require('./book_page_order.cjs');
+const readiness=require('./issue_readiness.cjs');
 const ROOT=path.resolve(__dirname,'..');
 const SHOWS=JSON.parse(fs.readFileSync(path.join(ROOT,'data/shows.json'),'utf8'));
 const BOOK_PATH=path.join(ROOT,'production/book-manifests.json');
@@ -235,6 +241,8 @@ for(const show of SHOWS){
    expectedUnits:book?.units.length||proposed.length,approvedImages:counts.approvedCount,missingImageCount:counts.missingCount,
    missingImageIds:counts.missingImages,unapprovedImageIds:counts.unapprovedImages,corruptImageIds:counts.corruptImages,
    reason:errs.length?errs.join(', '):counts.missingCount?'missing-approved-images':null,
+   bookUnits:book?.units||null,
+   notApprovedIds:[...counts.missingImages,...counts.unapprovedImages,...counts.corruptImages.map(x=>x.id)],
    inventorySource:cur?.inventorySource||(cur?'preexisting-verified':book?'derived-from-registered-source':'candidate-needs-curation'),
    sourceShowId:show.id});
  if(errs.length)diagnostics.push({selectorId:show.id,errors:errs});
@@ -244,6 +252,26 @@ for(const [key,value] of Object.entries(CURRENT.issues)){
   diagnostics.push({selectorId:key,errors:['orphan-manifest-no-selector']});
  }
 }
+// Readiness: approved drafts are necessary, not sufficient.
+const READY_CTX=readiness.context(ROOT);
+const READY_DATA=readiness.load(ROOT)||{schemaVersion:1,open:[],driftReviewed:[],resolved:[]};
+const readyCheck=readiness.validate(READY_DATA,READY_CTX);
+const readyRows=[];
+{
+ const books=rows.filter(r=>r.kind==='issue'&&r.bookUnits);
+ const keyOf=r=>[r.seriesId,r.selectorId].join('::');
+ const drift=process.argv.includes('--drift')&&!readyCheck.errors.length
+   ?readiness.drift(READY_CTX,books.map(keyOf),{log:m=>process.stderr.write(m+'\n')}):null;
+ const named=readiness.ledgerNamedUnits(READY_CTX);
+ for(const r of books){
+  const bad=new Set(r.notApprovedIds);
+  const x=readiness.issueReadiness(keyOf(r),r.bookUnits,{ctx:READY_CTX,data:READY_DATA,named,drift,
+    approvedOf:k=>!bad.has(k.split('::')[2])});
+  r.readiness=x.verdict;
+  readyRows.push(x);
+ }
+}
+for(const r of rows){delete r.bookUnits;delete r.notApprovedIds;}
 const report={schemaVersion:1,registrySelectors:SHOWS.length,
   issuesWithManifest:Object.keys(issues).length,
   sourceAudit:'registered issue sources, including gzip-base64 overlays and explicitly authored editorial material; covers must load directly as first issue units',
@@ -257,11 +285,20 @@ if(process.argv.includes('--write')){
  fs.writeFileSync(BOOK_PATH,normalized(manifest));
  fs.writeFileSync(STRUCT_PATH,normalized(structure));
 }else if(process.argv.includes('--check')){
+ readyCheck.warnings.forEach(w=>console.log('READINESS WARN '+w));
+ assert.deepEqual(readyCheck.errors,[],'Malformed readiness data in '+readiness.DATA_PATH);
  assert.equal(fs.readFileSync(BOOK_PATH,'utf8'),normalized(manifest),'Complete-book inventory out of sync with registered source');
  assert.equal(fs.readFileSync(STRUCT_PATH,'utf8'),normalized(structure),'Issue structural roles out of sync');
 }
 console.log('AUDIT_SUMMARY '+JSON.stringify({registered:report.registrySelectors,manifests:report.issuesWithManifest,statuses:report.statuses,issues:rows.filter(x=>x.kind==='issue').length}));
-for(const r of rows)console.log('AUDIT_ISSUE '+JSON.stringify({selector:r.selectorId,series:r.seriesId,status:r.status,expected:r.expectedUnits,approved:r.approvedImages,missing:r.missingImageCount,reason:r.reason}));
+for(const r of rows)console.log('AUDIT_ISSUE '+JSON.stringify({selector:r.selectorId,series:r.seriesId,status:r.status,readiness:r.readiness,expected:r.expectedUnits,approved:r.approvedImages,missing:r.missingImageCount,reason:r.reason}));
+// "complete-draft-export-supported" only means every unit has an approved draft.
+for(const x of readyRows)if(x.approved)console.log('AUDIT_READINESS '+JSON.stringify({issue:x.issue,verdict:x.verdict,units:x.units,approved:x.approved,
+  missing:x.missing.length,open:x.open,awaitingDisposition:x.awaitingDisposition,possiblyStale:x.possiblyStale}));
+console.log('READINESS_SUMMARY '+JSON.stringify({ready:readyRows.filter(x=>x.verdict==='READY').map(x=>x.issue),
+  notReadyWithApprovedDrafts:readyRows.filter(x=>x.verdict!=='READY'&&x.approved).length,
+  fullyCoveredButNotReady:readyRows.filter(x=>x.verdict!=='READY'&&!x.missing.length).map(x=>x.issue),
+  driftChecked:process.argv.includes('--drift'),dataErrors:readyCheck.errors.length}));
 if(process.argv.includes('--strict')){
  const bad=rows.filter(r=>r.status==='uncurated');
  if(bad.length)process.exitCode=1;

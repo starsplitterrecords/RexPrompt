@@ -9,6 +9,8 @@ on:
       - 'production/drafts/**'
       - 'tools/fixtures/approved-draft-blob-locks.json'
       - 'tools/approved_bytes_lock.cjs'
+      - 'tools/issue_readiness.cjs'
+      - 'tools/test_issue_readiness.cjs'
       - 'tools/check_approved_images.py'
       - '.github/workflows/approved-bytes-lock.yml'
   pull_request:
@@ -16,6 +18,8 @@ on:
       - 'production/drafts/**'
       - 'tools/fixtures/approved-draft-blob-locks.json'
       - 'tools/approved_bytes_lock.cjs'
+      - 'tools/issue_readiness.cjs'
+      - 'tools/test_issue_readiness.cjs'
       - 'tools/check_approved_images.py'
       - '.github/workflows/approved-bytes-lock.yml'
   workflow_dispatch:
@@ -30,6 +34,10 @@ jobs:
         with:
           node-version: '22'
       - run: node tools/approved_bytes_lock.cjs check
+      # Readiness data (production/drafts/superseded.json) must be well formed.
+      # NOT READY issues never fail this step.
+      - run: node tools/issue_readiness.cjs check
+      - run: node tools/test_issue_readiness.cjs
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
