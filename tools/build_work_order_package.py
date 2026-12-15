@@ -3,6 +3,7 @@
 
   python3 tools/build_work_order_package.py --issue rex-fleet::rex-fleet-i03 --out DIR
         [--units RF_I03_P28 RF_I03_P29 ...] [--visions /path/to/StarSplitterVisions] [--chat NAME]
+        [--skip-previous-page UNIT ... | all]
 
 Without --units, the package covers every unit of the issue's complete-book manifest
 that has no approved draft yet, in reading order.
@@ -13,9 +14,21 @@ The zip holds, for that issue:
   manifest.json                 machine-readable contents with SHA-256 of every file
   units/NN__UNIT.txt            the exact assembled recipe (RexPrompt's real assembler)
   references/approved/UNIT.ext  approved drafts used as previous-page or character references
-  references/keeper/...         the series' Keeper reference images
+  references/keeper/...         the series' Keeper reference images (see below)
   released/*.pdf                the series' latest released issue, if one exists
 The IMG chat comes from operations/img-chats.json (or --chat). Read-only toward the repository.
+
+Keeper references:
+  - An entry with no `settings` (or an empty one) is a series reference: it goes in every
+    package and is listed once under "Series references", as before.
+  - An entry with `settings: [SETTING_ID, ...]` is a setting reference: it goes only to the
+    units whose recipe `setting` is one of those IDs, listed on the unit as "Setting reference".
+    (It is still used as a character sheet if its `characters` lists a unit's character.)
+
+Previous approved page: each unit normally gets the latest earlier approved page for immediate
+continuity, lighting included. When the setting state changes at a unit (a different time,
+tide or light from the page before), pass --skip-previous-page with those units, or `all` for
+every unit in the package. Those units get no previous page; character references are unchanged.
 """
 import argparse
 import datetime as dt
@@ -117,6 +130,19 @@ def choose_size(requested, approved_drafts):
     return ("2:3" if counts["2:3"] > counts["5:8"] else "5:8"), counts
 
 
+def setting_reference_split(entries):
+    """Split Keeper entries into (series-wide, setting-linked). Setting-linked entries have a non-empty settings[]."""
+    series_wide = [e for e in entries if not e.get("settings")]
+    linked = [e for e in entries if e.get("settings")]
+    return series_wide, linked
+
+
+def setting_references_for(unit_settings, linked):
+    """Setting-linked Keeper entries whose settings[] names one of the unit's setting IDs, in manifest order."""
+    wanted = set(unit_settings or [])
+    return [e for e in linked if wanted.intersection(e["settings"])]
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--issue", required=True)
@@ -127,6 +153,9 @@ def main():
     ap.add_argument("--size", choices=["auto", "5:8", "2:3"], default="auto",
                     help="Output shape. auto (default): finish an issue that is already mostly 2:3 at 2:3; "
                          "everything else, including new issues, is 5:8 (publisher, 2026-12-10)")
+    ap.add_argument("--skip-previous-page", nargs="+", metavar="UNIT", default=[],
+                    help="Units (or `all`) whose setting state changes: do not attach the previous approved page "
+                         "for lighting continuity. Default: every unit gets it")
     ap.add_argument("--regenerate", action="store_true",
                     help="The listed --units replace existing approved drafts: never use those drafts as references")
     a = ap.parse_args()
@@ -155,6 +184,12 @@ def main():
     units = [u for u in order if u in units]
     if not units:
         sys.exit("ERROR: nothing to order; every unit has an approved draft")
+    skip_prev = set(a.skip_previous_page)
+    if "all" in skip_prev:
+        skip_prev = set(units)
+    stray = sorted(skip_prev - set(units))
+    if stray:
+        sys.exit(f"ERROR: --skip-previous-page units not in this package: {stray}")
 
     chats = read_json(ROOT / "operations/img-chats.json")["chats"]
     chat = a.chat or chats.get(series, {}).get("chat")
@@ -204,26 +239,40 @@ def main():
         return arc
 
     keeper = read_json(ROOT / "production/references/reference-keeper-manifest.json")["references"]
-    keeper_files = []
+    keeper_all = []
     for r in keeper.values():
         if r.get("seriesId") == series and (ROOT / r["image"]).is_file():
             arc = f"references/keeper/{r.get('type', 'other')}/{Path(r['image']).name}"
-            files[arc] = ROOT / r["image"]
-            keeper_files.append({"file": arc, "type": r.get("type"), "name": r.get("name") or "(unnamed)",
-                                 "characters": r.get("characters", [])})
+            k = {"file": arc, "type": r.get("type"), "name": r.get("name") or "(unnamed)",
+                 "characters": r.get("characters", [])}
+            if r.get("settings"):
+                k["settings"] = r["settings"]
+            k["_src"] = ROOT / r["image"]
+            keeper_all.append(k)
+    series_refs, setting_linked = setting_reference_split(keeper_all)
+    keeper_used = set()
+
+    def add_keeper(k):
+        files[k["file"]] = k["_src"]
+        keeper_used.add(k["file"])
+        return k["file"]
+
+    for k in series_refs:
+        add_keeper(k)
     extras_file = ROOT / "production/references/generic-extras.json"
     extras = set(read_json(extras_file)["series"].get(series, {}).get("characters", [])) if extras_file.is_file() else set()
-    keeper_for = {}  # character id/handle -> Keeper file that shows it
-    for k in keeper_files:
+    keeper_for = {}  # character id/handle -> Keeper entry that shows it
+    for k in keeper_all:
         for c in k["characters"]:
-            keeper_for.setdefault(c, k["file"])
+            keeper_for.setdefault(c, k)
 
     plan = []
     for pos, unit in enumerate(units, 1):
         u = info["units"].get(unit, {})
         before = approved_before(unit)
-        prev = add_approved(before[0][0], before[0][1]) if before else None
-        prev_unit = before[0][0] if before else None
+        skipped = unit in skip_prev
+        prev = add_approved(before[0][0], before[0][1]) if before and not skipped else None
+        prev_unit = before[0][0] if before and not skipped else None
         char_refs = {}
         after = approved_after(unit)
         for h in u.get("characters", []):
@@ -235,7 +284,7 @@ def main():
             elif h in extras:
                 char_refs[h] = "generic"
             else:  # no approved page yet: a Keeper sheet that lists the character still fixes the look
-                char_refs[h] = keeper_for.get(h)
+                char_refs[h] = add_keeper(keeper_for[h]) if h in keeper_for else None
         name = f"units/{order.index(unit) + 1:03d}__{unit}.txt"
         text = u.get("text") or ""
         # Count panels from the panel plan as well as the dialogue: silent panels have no dialogue label.
@@ -244,10 +293,15 @@ def main():
         # A full-page splash numbers its notes, not its panels: count it from the dialogue labels only.
         if plan_block and not re.search(r"full-page|splash", plan_block.group(1), re.I):
             panel_nums += [int(m) for m in re.findall(r"^(\d+)\.\s", plan_block.group(1), re.M)]
-        canon = {h: keeper_for[h] for h in u.get("characters", []) if h in keeper_for and char_refs.get(h) != keeper_for[h]}
+        canon = {h: add_keeper(keeper_for[h]) for h in u.get("characters", [])
+                 if h in keeper_for and char_refs.get(h) != keeper_for[h]["file"]}
+        unit_settings = u.get("settings", [])
+        setting_refs = [add_keeper(k) for k in setting_references_for(unit_settings, setting_linked)]
         plan.append({"sequence": pos, "canonReferences": canon, "readingOrder": order.index(unit) + 1, "unit": unit, "recipe": name,
                      "recipeError": u.get("error"), "panels": max(panel_nums) if panel_nums else None, "previousApproved": prev, "previousApprovedUnit": prev_unit,
-                     "characterReferences": char_refs})
+                     "previousApprovedSkipped": skipped, "characterReferences": char_refs,
+                     "settings": unit_settings, "settingReferences": setting_refs})
+    keeper_files = [{x: v for x, v in k.items() if x != "_src"} for k in keeper_all if k["file"] in keeper_used]
 
     slug = read_json(ROOT / "production/visual-sources.json")["series"].get(series, {}).get("visionsSlug", series)
     pdf = latest_released_pdf(a.visions, slug, issue_number(issue))
@@ -282,7 +336,13 @@ def main():
         lines.append(f"- Recipe: `{p['recipe']}`" + (f" — **could not assemble: {p['recipeError']}**" if p["recipeError"] else ""))
         if p["panels"]:
             lines.append(f"- Panels: {p['panels']}")
-        lines.append(f"- Previous approved page: `{p['previousApproved']}` ({p['previousApprovedUnit']})" if p["previousApproved"] else "- Previous approved page: none yet")
+        if p["previousApprovedSkipped"]:
+            lines.append("- Previous approved page: withheld; the setting state changes here, so do not carry over its light. "
+                         "Use the recipe and any setting reference.")
+        else:
+            lines.append(f"- Previous approved page: `{p['previousApproved']}` ({p['previousApprovedUnit']})" if p["previousApproved"] else "- Previous approved page: none yet")
+        for f in p["settingReferences"]:
+            lines.append(f"- Setting reference ({', '.join(p['settings'])}): `{f}`")
         for h, f in p["characterReferences"].items():
             if f == "generic":
                 lines.append(f"- {h}: generic extra, no fixed look")
@@ -293,7 +353,9 @@ def main():
             lines.append(f"- {h}: `{f}`" + (" (Keeper sheet: find this character on it)" if f and f.startswith("references/keeper/") else "") if f else f"- {h}: **no approved image yet — this page sets the look; flag it for the publisher**")
         lines.append("")
     lines += ["## Series references", ""]
-    lines += [f"- {k['type']}: {k['name']} — `{k['file']}`" for k in keeper_files] or ["- No Keeper references for this series."]
+    lines += [f"- {k['type']}: {k['name']} — `{k['file']}`" for k in series_refs] or (
+        ["- None for the whole series; Keeper setting references are attached to the units above."] if setting_linked
+        else ["- No Keeper references for this series."])
     lines += ["", "## Released canon", "", f"- `{pdf_arc}`" if pdf_arc else "- No released issue of this series yet.", ""]
 
     out = Path(a.out)

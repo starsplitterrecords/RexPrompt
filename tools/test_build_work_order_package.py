@@ -1,0 +1,86 @@
+#!/usr/bin/env python3
+"""Work-order packages: Keeper setting references go to the units whose setting they name,
+references without settings[] stay series-wide, and --skip-previous-page withholds the
+previous approved page per unit or for the whole package."""
+import importlib.util
+import json
+import subprocess
+import sys
+import tempfile
+import zipfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+BUILDER = ROOT / "tools/build_work_order_package.py"
+spec = importlib.util.spec_from_file_location("wop", BUILDER)
+wop = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(wop)
+
+
+def build(issue, units, *extra):
+    with tempfile.TemporaryDirectory() as t:
+        r = subprocess.run([sys.executable, str(BUILDER), "--issue", issue, "--units", *units, "--out", t,
+                            "--chat", "TEST", "--visions", str(Path(t) / "none"), *extra],
+                           cwd=ROOT, capture_output=True, text=True)
+        if r.returncode:
+            return r, None, None, None
+        z = zipfile.ZipFile(json.loads(r.stdout)["package"])
+        return r, json.loads(z.read("manifest.json")), z.read("ORDER.md").decode(), set(z.namelist())
+
+
+# 1. Selection logic.
+a = {"file": "a", "characters": [], "settings": ["S_x"]}
+b = {"file": "b", "characters": [], "settings": ["S_y", "S_x__c05"]}
+c = {"file": "c", "characters": ["C_1"]}
+d = {"file": "d", "characters": [], "settings": []}
+series_wide, linked = wop.setting_reference_split([a, b, c, d])
+assert series_wide == [c, d], "entries with no or empty settings[] stay series-wide"
+assert linked == [a, b]
+assert wop.setting_references_for(["S_x"], linked) == [a]
+assert wop.setting_references_for(["S_x__c05"], linked) == [b]
+assert wop.setting_references_for(["S_z"], linked) == []
+assert wop.setting_references_for([], linked) == []
+
+# 2. Low Tide: the control-room sheet goes only to the control-room unit, not to the whole package.
+keeper = json.loads((ROOT / "production/references/reference-keeper-manifest.json").read_text())["references"]
+lt = [r for r in keeper.values() if r["seriesId"] == "low-tide"]
+control = "references/keeper/setting/lt-municipal-control-room.png"
+r, m, order, names = build("low-tide::low-tide-c04", ["LT_C04_P17", "LT_C04_P18"])
+assert m, r.stderr
+units = {u["unit"]: u for u in m["units"]}
+assert units["LT_C04_P18"]["settings"] == ["S_lt_municipal_control_room"]
+assert units["LT_C04_P18"]["settingReferences"] == [control]
+assert units["LT_C04_P17"]["settingReferences"] == []
+assert control in names
+for other in ("lt-harbor-phase.png", "lt-harbor-phase-transit.png"):
+    assert f"references/keeper/setting/{other}" not in names, f"{other} serves no unit in this package"
+assert f"- Setting reference (S_lt_municipal_control_room): `{control}`" in order
+series_section = order.split("## Series references", 1)[1].split("## Released canon", 1)[0]
+assert "setting:" not in series_section, "setting-linked references are not series-wide"
+assert sum(1 for r_ in lt if not r_.get("settings")) == sum(1 for k in m["keeper"] if "settings" not in k)
+# Default: both units get their previous approved page.
+assert all(u["previousApproved"] and not u["previousApprovedSkipped"] for u in units.values())
+
+# 3. --skip-previous-page for one unit, then for the package.
+r, m, order, _ = build("low-tide::low-tide-c04", ["LT_C04_P17", "LT_C04_P18"], "--skip-previous-page", "LT_C04_P18")
+units = {u["unit"]: u for u in m["units"]}
+assert units["LT_C04_P18"]["previousApproved"] is None and units["LT_C04_P18"]["previousApprovedSkipped"]
+assert units["LT_C04_P17"]["previousApproved"] and not units["LT_C04_P17"]["previousApprovedSkipped"]
+assert units["LT_C04_P18"]["characterReferences"], "character references are unchanged"
+assert "Previous approved page: withheld" in order
+r, m, _, _ = build("low-tide::low-tide-c04", ["LT_C04_P17", "LT_C04_P18"], "--skip-previous-page", "all")
+assert all(u["previousApproved"] is None and u["previousApprovedSkipped"] for u in m["units"])
+r, m, _, _ = build("low-tide::low-tide-c04", ["LT_C04_P17"], "--skip-previous-page", "LT_C04_P18")
+assert m is None and "not in this package" in r.stderr
+
+# 4. A series with no settings[] keeps every Keeper reference series-wide, as before.
+ar = [r_ for r_ in keeper.values() if r_["seriesId"] == "azure-reach" and (ROOT / r_["image"]).is_file()]
+assert ar and not any(r_.get("settings") for r_ in ar)
+r, m, order, names = build("azure-reach::azure-reach-s1-e02", ["AZR_S1E02_P01"])
+assert m, r.stderr
+assert sorted(k["file"] for k in m["keeper"]) == sorted(
+    f"references/keeper/{r_['type']}/{Path(r_['image']).name}" for r_ in ar), "every Keeper reference is attached"
+assert all("settings" not in k for k in m["keeper"])
+assert all(u["settingReferences"] == [] for u in m["units"])
+assert "Setting reference" not in order and "Previous approved page: withheld" not in order
+print("Work-order package setting references and previous-page skip: ok")

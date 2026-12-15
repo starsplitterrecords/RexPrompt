@@ -107,6 +107,11 @@ python3 tools/build_work_order_package.py --issue rex-fleet::rex-fleet-i03 --out
 
 The package contains `ORDER.md` (which chat gets it, the units in reading order, and each unit's sources and panel count), `RULES.md` (a copy of `img-rules.md`, the single source of the standing image rules), each unit's assembled recipe, the previous approved page for each unit, the latest approved image of each character the unit shows, the series' Keeper references, the series' latest released issue as a PDF, and a manifest with SHA-256 for every file. Without `--units` it covers every unit of the issue that has no approved draft. The chat for each series comes from `operations/img-chats.json`; chats are named `IMG <Series name>`. Recipes are assembled with `tools/assemble_recipes.cjs`, which runs the assembler from `index.html`. Each IMG project's instructions only point at `RULES.md`; the text to paste is in `img-project-instructions.md`. Change the rules in `img-rules.md` and every new package carries the change.
 
+Setting references and the previous page (OPS-0210):
+
+- A Keeper entry with a `settings` array (setting IDs from the series' `settings.json`) goes only to the units whose recipe `setting` is one of those IDs, listed on the unit as "Setting reference". An entry without `settings` goes in every package and is listed under "Series references", as before. To give one place several states, register one reference per state-variant setting ID.
+- Each unit normally gets the previous approved page, which carries its light forward. Where the setting state changes (time, tide or light differs from the page before), withhold it with `--skip-previous-page UNIT ...`, or `--skip-previous-page all` for every unit in the package. Character references are unaffected. Without the flag, packages are built as before.
+
 ## Merge rule
 
 Approved by the publisher on 2026-11-28. COS may merge its own pull requests without asking when every changed file is one of:

@@ -7,6 +7,7 @@ Keeper stores visual reference images in RexPrompt; it does not grant creative a
 - Canonical series IDs follow RexPrompt index.html seriesId(show): use an explicit seriesId when present; for legacy shows without one, derive the ID from the normalized seriesName (not individual issue titles). All registered series can use Keeper, including those with no entries yet.
 - The sole manifest is production/references/reference-keeper-manifest.json (schemaVersion 1). Each entry has a stable key, seriesId, seriesName, type, name, image, mimeType, sourceFilename and updatedAt.
 - Categories: character, setting, vehicle, item.
+- Optional links: `characters` lists the character IDs a reference shows; `settings` lists the setting IDs (keys of the series' `settings.json`) a setting or landmark reference serves. `tools/build_work_order_package.py` attaches an entry with `settings` only to the units set there; entries without it go to every package of the series. `checkManifest` checks the shape of `settings`, and checks that each ID exists when given the series' setting IDs (`tools/test_setting_references.cjs`). Keep `production/references/SERIES_ID/keeper/characters-from-released.json` in step with the manifest.
 - Files: production/references/SERIES_ID/keeper/CATEGORY/REFERENCE_NAME.png (or .jpg/.webp).
 - Existing valid identity corrections, approved references and released canon remain unchanged; historical keys may differ from current name slugs. Never register the known malformed Division Threshold Checkpoint 9 image.
 
