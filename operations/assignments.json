@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-15T14:55:09Z",
+  "updatedAt": "2026-12-15T15:09:01Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -9684,7 +9684,7 @@
       "role": "cos",
       "series": null,
       "priority": "P2",
-      "status": "queued",
+      "status": "in_progress",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -9698,7 +9698,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-15T13:59:55Z",
-      "updatedAt": "2026-12-15T14:55:09Z",
+      "updatedAt": "2026-12-15T15:09:01Z",
       "checkpoints": [
         {
           "at": "2026-12-15T13:59:55Z",
@@ -9723,6 +9723,18 @@
           "by": "cos",
           "status": "queued",
           "note": "Publisher merged RexPrompt #806 (per-setting keeper refs, C01 recipe lock; 2891ce97) and #807 (Low Tide direction compiled into C02-C07: series core + issue sentences, 4 v2 regions, 23 state settings, 40 page light/palette fixes; C01 byte-identical; f44b3568). All 44 12-14 reference renders received from publisher; PROD triaging for edit-in-place per state."
+        },
+        {
+          "at": "2026-12-15T15:09:01Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Started"
+        },
+        {
+          "at": "2026-12-15T15:09:01Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Merged #809 (test expectation after #807; 8c6e790b). Triage of 44 returns: 10 keep, 17 edit bases, 19 not used. State-reference packages built and verified: pilot part1 (HM-1, FHC-2, FW-3, FL-4, DD-1 edits; DD-2 new) sent to publisher; parts 2-3 (19) in 2-HELD until pilot judged. Held: leasing model (G1). To fix before part 3 release: GR-1 'six runners' to a few anonymous runners. WR item: South Teeth has no recipe handle (LT_LMK_ServiceTower)."
         }
       ]
     }
