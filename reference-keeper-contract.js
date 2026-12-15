@@ -48,7 +48,9 @@
       (!q||[x.name,x.id,x.sourceFilename,x.type].some(v=>String(v||'').toLowerCase().includes(q)))
     ).sort((a,b)=>(a.type+' '+a.name).localeCompare(b.type+' '+b.name));
   }
-  function checkManifest(manifest,shows){
+  // settingIds (optional, Node callers): {seriesId: [setting IDs from that series' settings.json]}.
+  // Without it, settings[] is checked for shape only.
+  function checkManifest(manifest,shows,settingIds){
     const errors=[],warnings=[];
     if(manifest?.schemaVersion!==1||!manifest.references||typeof manifest.references!=='object'||Array.isArray(manifest.references)){
       return {errors:['Keeper manifest must contain schemaVersion=1 and references object'],warnings};
@@ -77,6 +79,15 @@
       const keyName=r.seriesId+'::'+r.type+'::'+safe(r.name);
       if(names.has(keyName))errors.push(tag+'duplicate normalized identity of '+names.get(keyName));
       else names.set(keyName,key);
+      // Optional settings[]: the setting IDs a setting or landmark reference serves (mirrors characters[]).
+      if(r.settings!==undefined){
+        if(!Array.isArray(r.settings)||r.settings.some(x=>typeof x!=='string'||!/^[A-Za-z0-9][A-Za-z0-9_.:-]*$/.test(x)))errors.push(tag+'settings must be an array of setting IDs');
+        else if(new Set(r.settings).size!==r.settings.length)errors.push(tag+'duplicate setting ID in settings');
+        else if(settingIds){
+          const known=new Set(Object.prototype.hasOwnProperty.call(settingIds,r.seriesId)?settingIds[r.seriesId]:[]);
+          for(const x of r.settings)if(!known.has(x))errors.push(tag+'setting ID '+x+' not in the series settings.json');
+        }
+      }
       if(series.has(r.seriesId)&&r.seriesName&&
          r.seriesName.toLowerCase()!==series.get(r.seriesId).toLowerCase())
         warnings.push(tag+'series display name differs from registry');

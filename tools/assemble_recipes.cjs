@@ -5,7 +5,7 @@
 //   node tools/assemble_recipes.cjs REQUEST.json OUT.json
 //
 // REQUEST: {"issues": {"<series>::<issue>": ["UNIT", ...]}, "seriesCharacters": ["<series>", ...]}
-// OUT:     {"issues": {key: {issueLabel, seriesName, order, units: {UNIT: {text} | {error}}}},
+// OUT:     {"issues": {key: {issueLabel, seriesName, order, units: {UNIT: {text, characters, settings} | {error}}}},
 //           "characters": {series: {"<series>::<issue>": {order: [...], units: {UNIT: [handles]}}}}}
 // Runs the same code the browser runs (SHOW_MANIFEST .. safeFilePart), reading files from disk.
 const fs = require('node:fs');
@@ -40,6 +40,12 @@ function handles(scene) {
   return [...out];
 }
 
+// Setting IDs a unit is set in: its `setting` field (a settings.json key), as an array.
+function settingIds(scene) {
+  const v = scene.setting;
+  return typeof v === 'string' && v.trim() ? [v.trim()] : [];
+}
+
 (async () => {
   const [reqPath, outPath] = process.argv.slice(2);
   if (!reqPath || !outPath) throw Error('usage: assemble_recipes.cjs REQUEST.json OUT.json');
@@ -58,7 +64,7 @@ function handles(scene) {
     for (const id of ids) {
       const i = scenes.findIndex(s => s.id === id);
       if (i < 0) { res.units[id] = { error: 'no recipe with this id' }; continue; }
-      try { res.units[id] = { text: api.assembleScene(scenes[i], store, i, { includeManual: false }), characters: handles(scenes[i]) }; }
+      try { res.units[id] = { text: api.assembleScene(scenes[i], store, i, { includeManual: false }), characters: handles(scenes[i]), settings: settingIds(scenes[i]) }; }
       catch (e) { res.units[id] = { error: 'assembleScene failed: ' + e.message }; }
     }
     out.issues[key] = res;
