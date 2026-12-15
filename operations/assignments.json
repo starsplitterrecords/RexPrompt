@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-15T00:22:39Z",
+  "updatedAt": "2026-12-15T13:18:29Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -9564,7 +9564,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-15T00:06:16Z",
-      "updatedAt": "2026-12-15T00:20:17Z",
+      "updatedAt": "2026-12-15T13:18:29Z",
       "checkpoints": [
         {
           "at": "2026-12-15T00:06:16Z",
@@ -9589,6 +9589,12 @@
           "by": "cos",
           "status": "queued",
           "note": "PROD 12-15 packages (all HELD, verified): BR I3 2026-12-15-redraw (8); DT I1 2026-12-15-part1 (10) and part2 (10; adds COVER and PROLOGUE_01 re-letters; DT 12-14 parts voided); RF references 2026-12-15 part1 (Jex, Erin) sent to publisher. BR I3 12-14-fix restored to 1-OUT (it was sent 12-14). COS call: keep the STAR SPLITTER VISIONS badge on the DT cover (series trade dress). Publisher question: BR I3 A02_SC06 recipe says the rocket is white; the 12-14 rocket redo says no white paint."
+        },
+        {
+          "at": "2026-12-15T13:18:29Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Publisher merged RexPrompt #795 (Jex brown-gray, d9df2259) and #799 (readiness items, fd926a92). Post-merge checks pass. Next: rebuild RF I2 CAST package with the new Jex line."
         }
       ]
     },
@@ -9628,7 +9634,7 @@
       "role": "web",
       "series": null,
       "priority": "P2",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -9640,9 +9646,11 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "merge 185 (Visions 580182f4, Vercel success) + merge 797 (RexPrompt fa9ca376)"
+      ],
       "createdAt": "2026-12-15T00:22:39Z",
-      "updatedAt": "2026-12-15T00:22:39Z",
+      "updatedAt": "2026-12-15T13:18:29Z",
       "checkpoints": [
         {
           "at": "2026-12-15T00:22:39Z",
@@ -9655,6 +9663,12 @@
           "by": "cos",
           "status": "queued",
           "note": "Built: Visions #185 (74caf94b) + RP #797 (d896b8db). Mirrors #179: editor = reader page 1, P01-P22 shift to 2-23 byte-identical, teaser = 24; PDF 25 pages 17,396,860 B; deep audit strict pass, Playwright pass. Awaiting publisher merge."
+        },
+        {
+          "at": "2026-12-15T13:18:29Z",
+          "by": "publisher",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     }
