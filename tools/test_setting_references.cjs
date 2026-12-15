@@ -73,7 +73,7 @@ try {
   const res = JSON.parse(fs.readFileSync(out, 'utf8')).issues;
   const lt = res['low-tide::low-tide-c04'].units;
   assert.deepEqual(lt.LT_C04_P18.settings, ['S_lt_municipal_control_room']);
-  assert.deepEqual(lt.LT_C04_P12.settings, ['S_lt_glass_rail']);
+  assert.deepEqual(lt.LT_C04_P12.settings, ['S_lt_glass_rail__gr2_crowded_night']);
   assert(lt.LT_C04_P18.text.includes('=== PAGE: LT_C04_P18 ==='));
   assert(Array.isArray(lt.LT_C04_P18.characters));
   assert.deepEqual(res['shattering::shattering-i01'].units.SHAT_I01_P01.settings, [], 'a unit with no setting reports none');
