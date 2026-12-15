@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-15T00:20:17Z",
+  "updatedAt": "2026-12-15T00:22:39Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -9619,6 +9619,42 @@
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0209",
+      "title": "Re-release Stardust I1 with editor page and teaser (reader 24, PDF 25)",
+      "role": "web",
+      "series": null,
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher merges Visions #185 with RexPrompt #797"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-15T00:22:39Z",
+      "updatedAt": "2026-12-15T00:22:39Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-15T00:22:39Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-15T00:22:39Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Built: Visions #185 (74caf94b) + RP #797 (d896b8db). Mirrors #179: editor = reader page 1, P01-P22 shift to 2-23 byte-identical, teaser = 24; PDF 25 pages 17,396,860 B; deep audit strict pass, Playwright pass. Awaiting publisher merge."
         }
       ]
     }
