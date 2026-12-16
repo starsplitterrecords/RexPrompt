@@ -74,13 +74,21 @@ r, m, _, _ = build("low-tide::low-tide-c04", ["LT_C04_P17"], "--skip-previous-pa
 assert m is None and "not in this package" in r.stderr
 
 # 4. A series with no settings[] keeps every Keeper reference series-wide, as before.
-ar = [r_ for r_ in keeper.values() if r_["seriesId"] == "azure-reach" and (ROOT / r_["image"]).is_file()]
-assert ar and not any(r_.get("settings") for r_ in ar)
-r, m, order, names = build("azure-reach::azure-reach-s1-e02", ["AZR_S1E02_P01"])
+ss = [r_ for r_ in keeper.values() if r_["seriesId"] == "stardust-station" and (ROOT / r_["image"]).is_file()]
+assert ss and not any(r_.get("settings") for r_ in ss)
+r, m, order, names = build("stardust-station::stardust-station-e02", ["SDS_S1E02_P01"])
 assert m, r.stderr
 assert sorted(k["file"] for k in m["keeper"]) == sorted(
-    f"references/keeper/{r_['type']}/{Path(r_['image']).name}" for r_ in ar), "every Keeper reference is attached"
+    f"references/keeper/{r_['type']}/{Path(r_['image']).name}" for r_ in ss), "every Keeper reference is attached"
 assert all("settings" not in k for k in m["keeper"])
 assert all(u["settingReferences"] == [] for u in m["units"])
 assert "Setting reference" not in order and "Previous approved page: withheld" not in order
+
+# 5. Azure Reach setting references (keeper ingest 55470fa6) are linked per unit, not series-wide.
+ar = [r_ for r_ in keeper.values() if r_["seriesId"] == "azure-reach"]
+_, ar_linked = wop.setting_reference_split(ar)
+assert ar_linked, "Azure Reach has setting-linked Keeper references"
+r, m, _, _ = build("azure-reach::azure-reach-s1-e02", ["AZR_S1E02_P01"])
+assert m, r.stderr
+assert all("settings" not in k for k in m["keeper"]), "setting-linked references are not series-wide"
 print("Work-order package setting references and previous-page skip: ok")
