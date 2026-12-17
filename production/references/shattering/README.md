@@ -1,6 +1,10 @@
 # Shattering visual references
 
-No approved canonical or current-production image reference is stored in this directory at this checkpoint.
+No approved page image (canonical or current-production draft) is stored in this directory at this checkpoint.
+
+## Keeper
+
+`keeper/` holds the reference sheets the publisher approved on 2026-12-17 (characters, settings, props and vehicles from the 12-15/12-16 returns). Each is registered in `production/references/reference-keeper-manifest.json` and in `keeper/characters-from-released.json`, with its SHA-256 and QA notes in the source record. Characters are listed by data ID (`data/characters.json`); setting sheets carry `settings[]` with their `data/settings.json` ID.
 
 `recovery-binary-note.md` contains provenance for historical image-generation candidates only. Those candidates are not approved drafts and must not be used as visual continuity authority until their original pixels are recovered, inspected, mapped to an exact active page recipe, and approved.
 
