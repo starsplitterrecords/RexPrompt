@@ -14,19 +14,27 @@ The zip holds, for that issue:
   manifest.json                 machine-readable contents with SHA-256 of every file
   units/NN__UNIT.txt            the exact assembled recipe (RexPrompt's real assembler)
   references/approved/UNIT.ext  approved drafts used as previous-page or character references
-  references/keeper/...         the series' Keeper reference images (see below)
-  released/*.pdf                the series' latest released issue, if one exists
+  references/keeper/...         the Keeper reference images the package's units need (see below)
+  released/*.pdf                the series' latest released issue, only if a unit's recipe names it
 The IMG chat comes from operations/img-chats.json (or --chat). Read-only toward the repository.
 
-Keeper references:
-  - An entry with no `settings` (or an empty one) is a series reference: it goes in every
-    package and is listed once under "Series references", as before.
-  - An entry with `settings: [SETTING_ID, ...]` is a setting reference: it goes only to the
-    units whose recipe `setting` is one of those IDs, listed on the unit as "Setting reference".
-    If no recipe of the series uses any of those IDs yet, it is a series reference until one does.
-    (It is still used as a character sheet if its `characters` lists a unit's character.)
-  - A recipe character ID (e.g. DT_Ostra9) whose characters.json `handle` (@dt.Ostra9) is in an
-    entry's `characters` gets that entry as its character sheet.
+Keeper references go only to the units that need them:
+  - Character sheets: a recipe character ID, or its characters.json `handle` (DT_Ostra9 -> @dt.Ostra9),
+    listed in an entry's `characters` gets that entry, on the units whose cast includes it.
+    A character sheet linked to no character ID ships nowhere.
+  - Setting sheets: an entry with `settings: [SETTING_ID, ...]` goes to the units whose recipe
+    `setting` is one of those IDs. A link no unit of the series uses ships nowhere. A setting sheet
+    without `settings` is a series reference (every package) only if the series has no
+    setting-linked sheet at all; otherwise it ships nowhere.
+  - Vehicle, item and prop sheets: recipes do not tag them, so a sheet goes to the units whose
+    assembled text names it (case-insensitive whole-name match on the sheet name before " — ",
+    without a parenthetical: "Thunderbreak — Encyclopedia V2 plate" -> "Thunderbreak").
+  - A Keeper image whose bytes duplicate one already attached is not attached again.
+  Sheets that can reach no unit of the series are listed under `keeperNotShipped` in the build report.
+
+Released issue PDF: attached only when a unit's recipe names the released issue PDF (its file
+name, or "PDF" beside "released" or "Issue N"). Style lines such as "locked to released Issue 1"
+do not attach it.
 
 Previous approved page: each unit normally gets the latest earlier approved page for immediate
 continuity, lighting included. When the setting state changes at a unit (a different time,
@@ -133,12 +141,62 @@ def choose_size(requested, approved_drafts):
     return ("2:3" if counts["2:3"] > counts["5:8"] else "5:8"), counts
 
 
-def setting_reference_split(entries, in_use=None):
-    """Split Keeper entries into (series-wide, setting-linked). Setting-linked entries have a non-empty settings[]
-    naming a setting some unit of the series uses (`in_use`, when given); the rest stay series-wide."""
-    linked = [e for e in entries if e.get("settings") and (in_use is None or set(in_use) & set(e["settings"]))]
-    series_wide = [e for e in entries if e not in linked]
-    return series_wide, linked
+def keeper_routes(entries, in_use=None):
+    """Route a series' Keeper entries. Returns {"series_wide", "linked", "named", "not_shipped"}:
+    series_wide go in every package; linked are setting sheets for the units whose setting they name
+    (`in_use`: setting IDs some unit of the series uses; None means all); named are vehicle, item and
+    prop sheets for the units whose text names them; not_shipped are (entry, reason) pairs that reach
+    no unit. Character sheets reach units through keeper_character_index() and appear in none of the
+    lists unless they are linked to no character ID."""
+    out = {"series_wide": [], "linked": [], "named": [], "not_shipped": []}
+    series_has_links = any(e.get("settings") for e in entries)
+    for e in entries:
+        if e.get("settings"):
+            if in_use is None or set(in_use) & set(e["settings"]):
+                out["linked"].append(e)
+            elif not e.get("characters"):
+                out["not_shipped"].append((e, "linked to setting " + ", ".join(e["settings"]) + ", which no unit uses"))
+        elif e.get("characters"):
+            continue
+        elif e.get("type") == "character":
+            out["not_shipped"].append((e, "character sheet linked to no character ID"))
+        elif e.get("type") == "setting":
+            if series_has_links:
+                out["not_shipped"].append((e, "setting sheet linked to no setting ID"))
+            else:
+                out["series_wide"].append(e)
+        else:
+            out["named"].append(e)
+    return out
+
+
+def sheet_label(name):
+    """What a sheet shows: its name before " — ", without a parenthetical ("Sea turtle (animal)" -> "Sea turtle")."""
+    base = re.split(r"\s+—\s+", name or "", maxsplit=1)[0]
+    return re.sub(r"\s*\([^)]*\)", "", base).strip()
+
+
+def _fold(text):
+    return re.sub(r"['’]", "", text or "").lower()
+
+
+def text_names(text, label):
+    """Case-insensitive whole-name match of `label` in `text` (apostrophes ignored)."""
+    words = _fold(label).split()
+    if not words:
+        return False
+    pattern = r"(?<![a-z0-9])" + r"\s+".join(re.escape(w) for w in words) + r"(?![a-z0-9])"
+    return re.search(pattern, _fold(text)) is not None
+
+
+def names_released_pdf(text, pdf):
+    """True when recipe text names the released issue PDF: its file name or stem, or "PDF" beside
+    "released" or "Issue N" in the same sentence."""
+    low = (text or "").lower()
+    if pdf is not None and (pdf.name.lower() in low or pdf.stem.lower() in low):
+        return True
+    return re.search(r"\b(released|issue\s*\d+)\b[^.\n]{0,80}\bpdf\b|\bpdf\b[^.\n]{0,80}\b(released|issue\s*\d+)\b",
+                     low) is not None
 
 
 def settings_in_use(series_issues):
@@ -288,12 +346,16 @@ def main():
                 k["settings"] = r["settings"]
             k["_src"] = ROOT / r["image"]
             keeper_all.append(k)
-    series_refs, setting_linked = setting_reference_split(keeper_all, settings_in_use(series_issues))
-    for k in series_refs:  # a link no unit uses yet: listed as a series reference, without settings
-        k.pop("settings", None)
+    routes = keeper_routes(keeper_all, settings_in_use(series_issues))
+    series_refs, setting_linked = routes["series_wide"], routes["linked"]
     keeper_used = set()
+    keeper_by_digest = {}  # SHA-256 of an attached Keeper image -> its arcname (OPS-0216: no byte duplicates)
 
     def add_keeper(k):
+        digest = sha256(Path(k["_src"]).read_bytes())
+        if digest in keeper_by_digest:
+            return keeper_by_digest[digest]
+        keeper_by_digest[digest] = k["file"]
         files[k["file"]] = k["_src"]
         keeper_used.add(k["file"])
         return k["file"]
@@ -334,18 +396,28 @@ def main():
         canon = {h: add_keeper(keeper_for[h]) for h in u.get("characters", [])
                  if h in keeper_for and char_refs.get(h) != keeper_for[h]["file"]}
         unit_settings = u.get("settings", [])
-        setting_refs = [add_keeper(k) for k in setting_references_for(unit_settings, setting_linked)]
+        setting_refs = list(dict.fromkeys(add_keeper(k) for k in setting_references_for(unit_settings, setting_linked)))
+        named_refs = {}
+        for k in routes["named"]:
+            if text_names(text, sheet_label(k["name"])):
+                f = add_keeper(k)
+                if f not in named_refs:
+                    named_refs[f] = f"{k['type']} reference ({sheet_label(k['name'])})"
         plan.append({"sequence": pos, "canonReferences": canon, "readingOrder": order.index(unit) + 1, "unit": unit, "recipe": name,
                      "recipeError": u.get("error"), "panels": max(panel_nums) if panel_nums else None, "previousApproved": prev, "previousApprovedUnit": prev_unit,
                      "previousApprovedSkipped": skipped, "characterReferences": char_refs,
-                     "settings": unit_settings, "settingReferences": setting_refs})
+                     "settings": unit_settings, "settingReferences": setting_refs, "namedReferences": list(named_refs),
+                     "_namedLabels": named_refs})
     keeper_files = [{x: v for x, v in k.items() if x != "_src"} for k in keeper_all if k["file"] in keeper_used]
 
     slug = read_json(ROOT / "production/visual-sources.json")["series"].get(series, {}).get("visionsSlug", series)
     pdf = latest_released_pdf(a.visions, slug, issue_number(issue))
-    pdf_arc = f"released/{pdf.name}" if pdf else None
-    if pdf:
+    pdf_units = [p["unit"] for p in plan if pdf and names_released_pdf(info["units"].get(p["unit"], {}).get("text"), pdf)]
+    pdf_arc = f"released/{pdf.name}" if pdf and pdf_units else None
+    if pdf_arc:
         files[pdf_arc] = pdf
+    for p in plan:
+        p["releasedPdf"] = pdf_arc if p["unit"] in pdf_units else None
 
     today = dt.date.today().isoformat()
     label = f"{info.get('seriesName', series)} — {info.get('issueLabel', issue)}"
@@ -381,6 +453,10 @@ def main():
             lines.append(f"- Previous approved page: `{p['previousApproved']}` ({p['previousApprovedUnit']})" if p["previousApproved"] else "- Previous approved page: none yet")
         for f in p["settingReferences"]:
             lines.append(f"- Setting reference ({', '.join(p['settings'])}): `{f}`")
+        for f, label in p.pop("_namedLabels").items():
+            lines.append(f"- {label[0].upper()}{label[1:]}: `{f}`")
+        if p["releasedPdf"]:
+            lines.append(f"- Released issue PDF (the recipe names it): `{p['releasedPdf']}`")
         for h, f in p["characterReferences"].items():
             if f == "generic":
                 lines.append(f"- {h}: generic extra, no fixed look")
@@ -392,9 +468,12 @@ def main():
         lines.append("")
     lines += ["## Series references", ""]
     lines += [f"- {k['type']}: {k['name']} — `{k['file']}`" for k in series_refs] or (
-        ["- None for the whole series; Keeper setting references are attached to the units above."] if setting_linked
-        else ["- No Keeper references for this series."])
-    lines += ["", "## Released canon", "", f"- `{pdf_arc}`" if pdf_arc else "- No released issue of this series yet.", ""]
+        ["- None; Keeper references are attached to the units above that need them."] if keeper_used
+        else ["- No Keeper references for these units."])
+    lines += ["", "## Released canon", "",
+              f"- `{pdf_arc}` (named by {', '.join(pdf_units)})" if pdf_arc
+              else "- Not attached: no unit's recipe names the released issue PDF." if pdf
+              else "- No released issue of this series yet.", ""]
 
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
@@ -416,7 +495,8 @@ def main():
         z.writestr("ORDER.md", "\n".join(lines) + "\n")
         z.writestr("manifest.json", json.dumps(manifest, indent=2) + "\n")
     print(json.dumps({"package": str(zpath), "chat": chat, "units": len(plan),
-                      "bytes": zpath.stat().st_size, "releasedPdf": pdf_arc,
+                      "bytes": zpath.stat().st_size, "files": len(manifest["files"]) + 2, "releasedPdf": pdf_arc,
+                      "keeperNotShipped": [{"file": e["file"], "name": e["name"], "reason": why} for e, why in routes["not_shipped"]],
                       "firstAppearances": sorted({h for p in plan for h, f in p["characterReferences"].items() if not f})}, indent=2))
 
 
