@@ -161,6 +161,19 @@ def character_handles(series):
     return out
 
 
+def keeper_character_index(series, entries):
+    """Character ID or handle -> the first Keeper entry whose `characters` lists it. A recipe ID
+    also reaches the entry of its characters.json handle."""
+    index = {}
+    for k in entries:
+        for c in k.get("characters", []):
+            index.setdefault(c, k)
+    for cid, handle in character_handles(series).items():
+        if cid not in index and handle in index:
+            index[cid] = index[handle]
+    return index
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--issue", required=True)
@@ -279,13 +292,7 @@ def main():
         add_keeper(k)
     extras_file = ROOT / "production/references/generic-extras.json"
     extras = set(read_json(extras_file)["series"].get(series, {}).get("characters", [])) if extras_file.is_file() else set()
-    keeper_for = {}  # character id/handle -> Keeper entry that shows it
-    for k in keeper_all:
-        for c in k["characters"]:
-            keeper_for.setdefault(c, k)
-    for cid, handle in character_handles(series).items():  # recipe ID -> the Keeper sheet of its handle
-        if cid not in keeper_for and handle in keeper_for:
-            keeper_for[cid] = keeper_for[handle]
+    keeper_for = keeper_character_index(series, keeper_all)
 
     plan = []
     for pos, unit in enumerate(units, 1):
