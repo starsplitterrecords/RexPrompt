@@ -90,5 +90,9 @@ _, ar_linked = wop.setting_reference_split(ar)
 assert ar_linked, "Azure Reach has setting-linked Keeper references"
 r, m, _, _ = build("azure-reach::azure-reach-s1-e02", ["AZR_S1E02_P01"])
 assert m, r.stderr
-assert all("settings" not in k for k in m["keeper"]), "setting-linked references are not series-wide"
+# P01 is in AZR_DolphinGallery, which has a setting sheet since the 12-18 ingest: only that sheet comes along.
+unit_refs = {f: set(u["settings"]) for u in m["units"] for f in u["settingReferences"]}
+assert all(set(k["settings"]) & unit_refs.get(k["file"], set()) for k in m["keeper"] if "settings" in k), \
+    "setting-linked references are not series-wide"
+assert len([k for k in m["keeper"] if "settings" in k]) < len(ar_linked)
 print("Work-order package setting references and previous-page skip: ok")
