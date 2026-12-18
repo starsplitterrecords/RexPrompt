@@ -46,13 +46,34 @@ details summary{cursor:pointer;color:LinkText}
 details ul{margin:4px 0;padding-left:18px}
 .foot{margin:30px 0 20px}
 .error{color:var(--bad)}
-@media (max-width:600px){.indent{margin-left:8px;padding-left:8px}nav a{margin:0 12px 0 0}}
+.views{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 4px}
+#views{display:contents}
+.views button,.card button,#nextMore{font:inherit;font-size:.84rem;background:Canvas;color:CanvasText;border:1px solid GrayText;border-radius:16px;padding:6px 12px;cursor:pointer}
+.views button[aria-pressed=true]{outline:2px solid LinkText;font-weight:600}
+.views label{display:flex;gap:6px;align-items:center;margin-left:auto}.views input{display:inline;min-width:0;width:auto}
+.next{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
+.card{border:1px solid GrayText;border-radius:8px;padding:10px 12px;font-size:.86rem;min-width:0;overflow-wrap:anywhere}
+.card.pub{border-left:5px solid var(--bad)}.card h3{font-size:.9rem}.card p{margin:4px 0}
+.card .actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.card button{border-radius:5px;padding:4px 10px}
+.stale{border-color:var(--warn);color:var(--warn)}
+@media (max-width:600px){.next{grid-template-columns:1fr}.views label{margin-left:0}.indent{margin-left:8px;padding-left:8px}nav a{margin:0 12px 0 0}}
 </style></head>
 <body>
 <header>
   <div><h1>Visions agent operations</h1><small id="stamp">Loading the operations ledger…</small></div>
   <nav><a href="production-dashboard.html">Production dashboard</a><a href="index.html">RexPrompt assembler</a></nav>
 </header>
+<p><strong>Paste a copied line to COS to act on it.</strong> <span class="muted">This page is read-only; it cannot change the ledger.</span></p>
+
+<div class="views" role="group" aria-label="Show">
+  <span id="views"></span>
+  <label><input id="showFinished" type="checkbox"> <span id="showFinishedLabel">Show finished</span></label>
+</div>
+
+<h2>Next up</h2>
+<p class="muted">Publisher items first, then P1 before P2, then the least recently updated. The next step is the latest checkpoint note starting with "NEXT: ".</p>
+<div id="next" class="next"></div>
+<p><button id="nextMore" type="button" hidden></button></p>
 
 <section id="metrics" class="metrics" aria-label="Ledger totals"></section>
 

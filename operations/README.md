@@ -87,6 +87,8 @@ node tools/ops_ledger.cjs validate
 
 Each command validates the whole ledger before saving and refuses an invalid change.
 
+The dashboard's "Next up" list shows each open assignment's next step: its latest checkpoint note that starts with `NEXT: `. Set it with `node tools/ops_ledger.cjs note OPS-0005 --by img --note "NEXT: ask the IMG chat for the teaser file"`. The dashboard is read-only: its buttons copy a line to paste to COS, who changes the ledger. `node tools/test_operations_core.cjs` tests the dashboard's filtering and next-step logic.
+
 ### Rules for every agent
 
 1. Start from durable evidence: the live repositories, the manifest and the ledger. Do not rely on recollection.
