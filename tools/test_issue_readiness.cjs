@@ -71,6 +71,15 @@ try {
     assert.equal(R.issueReadiness('s::i', ['A', 'B'], { ctx, data: reviewed, approvedOf: () => true, drift }).verdict, 'READY');
     const redialogued = new Map([['s::i::B', { state: 'changed', dialogueSha256: 'e'.repeat(64) }]]);
     assert.equal(R.issueReadiness('s::i', ['A', 'B'], { ctx, data: reviewed, approvedOf: () => true, drift: redialogued }).verdict, 'NOT READY', 'a later dialogue change lapses the review');
+    // Frontier and byte duplicates: first missing unit in reading order, approved units after it,
+    // and approved drafts with identical bytes.
+    const frontier = R.issueReadiness('s::i', ['X', 'A', 'B'], { ctx, data: clear, approvedOf: k => !!ctx.drafts[k] });
+    assert.equal(frontier.firstMissing, 'X');
+    assert.deepEqual(frontier.approvedAfterGap, ['A', 'B']);
+    assert.deepEqual(frontier.duplicates, []);
+    const dupCtx = { ...ctx, currentSha: k => 'same' };
+    assert.deepEqual(R.issueReadiness('s::i', ['A', 'B'], { ctx: dupCtx, data: clear, approvedOf: () => true }).duplicates, [['A', 'B']]);
+    assert.equal(R.issueReadiness('s::i', ['A', 'B'], { ctx, data: clear, approvedOf: () => true }).firstMissing, null);
     assert.equal(R.dialogue('[SETTING]\nx\n[DIALOGUE]\nPanel 1 — A: "Hi."\n[CONTINUITY]\ny'), 'Panel 1 — A: "Hi."');
   }
 

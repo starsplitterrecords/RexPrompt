@@ -14,6 +14,8 @@
 //
 //   node tools/issue_readiness.cjs check
 //   node tools/issue_readiness.cjs report [--issue SERIES::ISSUE]... [--drift] [--json] [--all]
+//        (also prints each issue's first missing unit in reading order, the approved
+//        units after that gap, and byte-identical approved drafts)
 //   node tools/issue_readiness.cjs add KEY --kind KIND --reason TEXT [--decision REF]
 //        [--ledger OPS-0000] [--coverage TEXT] [--by ROLE]
 //   node tools/issue_readiness.cjs resolve KEY [--kind KIND] --note TEXT [--by ROLE]
@@ -176,6 +178,17 @@ function issueReadiness(issueKey, units, { ctx, data, approvedOf, drift = null, 
     kindsByUnit.get(u).push(e);
   }
   const missing = units.filter(u => !approvedOf(issueKey + '::' + u));
+  // The production frontier: first unit without an approved draft in reading order, and
+  // approved units after it (work done out of order). Byte-identical approved drafts in the
+  // issue are reported too (RF I3 P08/P10 sat duplicated for 10 days). Reports, never blocks.
+  const firstMissing = missing[0] || null;
+  const approvedAfterGap = firstMissing ? units.slice(units.indexOf(firstMissing) + 1).filter(u => !missing.includes(u)) : [];
+  const bySha = new Map();
+  for (const u of units) {
+    const sha = missing.includes(u) || !ctx.currentSha ? null : ctx.currentSha(issueKey + '::' + u);
+    if (sha) bySha.set(sha, [...(bySha.get(sha) || []), u]);
+  }
+  const duplicates = [...bySha.values()].filter(us => us.length > 1);
   const open = [...kindsByUnit].filter(([, es]) => es.some(e => KINDS[e.kind] === 'open')).map(([u]) => u);
   const awaiting = [...kindsByUnit].filter(([, es]) => es.some(e => KINDS[e.kind] === 'awaiting')).map(([u]) => u);
   let possiblyStale = null, driftUnavailable = null;
@@ -199,7 +212,7 @@ function issueReadiness(issueKey, units, { ctx, data, approvedOf, drift = null, 
     approved: units.length - missing.length,
     notReadyUnits: [...blocking].filter(u => u !== '(issue)').length,
     issueItems,
-    missing, open, awaitingDisposition: awaiting,
+    missing, firstMissing, approvedAfterGap, duplicates, open, awaitingDisposition: awaiting,
     possiblyStale, driftChecked: !!drift, driftUnavailable,
     ledgerNamed: units.filter(u => named.has(u)).map(u => ({ unit: u, ledger: named.get(u) })),
     items: active.map(e => ({ unit: unitOf(e.key) || '(issue)', kind: e.kind, reason: e.reason, decision: e.decision || null, ledger: e.ledger || null, coverage: e.coverage || null }))
@@ -395,6 +408,8 @@ function main(root = path.resolve(__dirname, '..')) {
     for (const r of rows) {
       console.log(formatRow(r));
       if (r.missing.length) console.log('    missing: ' + r.missing.join(' '));
+      if (r.firstMissing) console.log(`    first missing: ${r.firstMissing}; ${r.approvedAfterGap.length} approved after the gap${r.approvedAfterGap.length ? ', from ' + r.approvedAfterGap[0] : ''}`);
+      for (const d of r.duplicates) console.log('    byte-identical approved drafts: ' + d.join(' = '));
       const byKind = {};
       for (const it of r.items) (byKind[it.kind] = byKind[it.kind] || []).push(it.unit);
       for (const [kind, us] of Object.entries(byKind)) console.log(`    ${kind}: ${[...new Set(us)].join(' ')}`);
