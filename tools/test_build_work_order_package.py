@@ -250,4 +250,18 @@ r, m, _, _ = build("stardust-station::stardust-station-e04", ["SDS_S1E04_P01"])
 assert m, r.stderr
 refs = {**m["units"][0]["characterReferences"], **m["units"][0]["canonReferences"]}
 assert any(v and "/keeper/character/" in v for v in refs.values()), refs
+# 10. Spin-off ship plates (publisher, 12-18: RF plates no RF recipe names go in the spin-off keepers).
+# Between the Beacons P21 names the Verdant Tides: its own keeper's copy attaches there and nothing else
+# does; P20 gets no Keeper image; the Rex Fleet keeper keeps its plate.
+r, m, order, names = build("rex-fleet-academy-between-beacons::rex-fleet-academy-between-beacons-i01",
+                           ["RFA_BB_I01_P20", "RFA_BB_I01_P21"])
+assert m, r.stderr
+units = {u["unit"]: u for u in m["units"]}
+verdant = "references/keeper/vehicle/verdant-tides-encyclopedia-v2-plate.jpg"
+assert units["RFA_BB_I01_P21"]["namedReferences"] == [verdant], units["RFA_BB_I01_P21"]["namedReferences"]
+assert units["RFA_BB_I01_P20"]["namedReferences"] == []
+assert [n for n in names if n.startswith("references/")] == [verdant]
+assert keeper["rex-fleet-academy-between-beacons::vehicle::verdant-tides-encyclopedia-v2-plate"]["image"].startswith(
+    "production/references/rex-fleet-academy-between-beacons/keeper/vehicle/")
+assert "rex-fleet::vehicle::verdant-tides-encyclopedia-v2-plate" in keeper
 print("Work-order package setting references and previous-page skip: ok")
