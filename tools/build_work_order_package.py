@@ -23,7 +23,10 @@ Keeper references:
     package and is listed once under "Series references", as before.
   - An entry with `settings: [SETTING_ID, ...]` is a setting reference: it goes only to the
     units whose recipe `setting` is one of those IDs, listed on the unit as "Setting reference".
+    If no recipe of the series uses any of those IDs yet, it is a series reference until one does.
     (It is still used as a character sheet if its `characters` lists a unit's character.)
+  - A recipe character ID (e.g. DT_Ostra9) whose characters.json `handle` (@dt.Ostra9) is in an
+    entry's `characters` gets that entry as its character sheet.
 
 Previous approved page: each unit normally gets the latest earlier approved page for immediate
 continuity, lighting included. When the setting state changes at a unit (a different time,
@@ -130,17 +133,53 @@ def choose_size(requested, approved_drafts):
     return ("2:3" if counts["2:3"] > counts["5:8"] else "5:8"), counts
 
 
-def setting_reference_split(entries):
-    """Split Keeper entries into (series-wide, setting-linked). Setting-linked entries have a non-empty settings[]."""
-    series_wide = [e for e in entries if not e.get("settings")]
-    linked = [e for e in entries if e.get("settings")]
+def setting_reference_split(entries, in_use=None):
+    """Split Keeper entries into (series-wide, setting-linked). Setting-linked entries have a non-empty settings[]
+    naming a setting some unit of the series uses (`in_use`, when given); the rest stay series-wide."""
+    linked = [e for e in entries if e.get("settings") and (in_use is None or set(in_use) & set(e["settings"]))]
+    series_wide = [e for e in entries if e not in linked]
     return series_wide, linked
+
+
+def settings_in_use(series_issues):
+    """Every setting ID a unit of the series uses (assemble_recipes.cjs seriesCharacters output)."""
+    return {s for v in series_issues.values() if not v.get("error")
+            for ids in (v.get("settings") or {}).values() for s in ids}
 
 
 def setting_references_for(unit_settings, linked):
     """Setting-linked Keeper entries whose settings[] names one of the unit's setting IDs, in manifest order."""
     wanted = set(unit_settings or [])
     return [e for e in linked if wanted.intersection(e["settings"])]
+
+
+def character_handles(series):
+    """Recipe character ID -> production handle (characters.json `handle`, as index.html getHandle),
+    for every show of the series. Division Threshold recipes name DT_* IDs; Keeper lists @dt.* handles."""
+    out = {}
+    for show in read_json(ROOT / "data/shows.json"):
+        name = str(show.get("seriesName") or show.get("name") or show.get("id") or "").split(" — ")[0].strip()
+        if (show.get("seriesId") or re.sub(r"^-|-$", "", re.sub(r"[^a-z0-9]+", "-", name.lower()))) != series:
+            continue
+        f = ROOT / (show.get("basePath") or "data") / "characters.json"
+        if f.is_file():
+            for cid, e in read_json(f).items():
+                if isinstance(e, dict) and isinstance(e.get("handle"), str) and e["handle"] != cid:
+                    out.setdefault(cid, e["handle"])
+    return out
+
+
+def keeper_character_index(series, entries):
+    """Character ID or handle -> the first Keeper entry whose `characters` lists it. A recipe ID
+    also reaches the entry of its characters.json handle."""
+    index = {}
+    for k in entries:
+        for c in k.get("characters", []):
+            index.setdefault(c, k)
+    for cid, handle in character_handles(series).items():
+        if cid not in index and handle in index:
+            index[cid] = index[handle]
+    return index
 
 
 def main():
@@ -249,7 +288,9 @@ def main():
                 k["settings"] = r["settings"]
             k["_src"] = ROOT / r["image"]
             keeper_all.append(k)
-    series_refs, setting_linked = setting_reference_split(keeper_all)
+    series_refs, setting_linked = setting_reference_split(keeper_all, settings_in_use(series_issues))
+    for k in series_refs:  # a link no unit uses yet: listed as a series reference, without settings
+        k.pop("settings", None)
     keeper_used = set()
 
     def add_keeper(k):
@@ -261,10 +302,7 @@ def main():
         add_keeper(k)
     extras_file = ROOT / "production/references/generic-extras.json"
     extras = set(read_json(extras_file)["series"].get(series, {}).get("characters", [])) if extras_file.is_file() else set()
-    keeper_for = {}  # character id/handle -> Keeper entry that shows it
-    for k in keeper_all:
-        for c in k["characters"]:
-            keeper_for.setdefault(c, k)
+    keeper_for = keeper_character_index(series, keeper_all)
 
     plan = []
     for pos, unit in enumerate(units, 1):
