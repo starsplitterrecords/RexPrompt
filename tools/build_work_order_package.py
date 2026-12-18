@@ -25,8 +25,11 @@ Keeper references go only to the units that need them; nothing goes to every pac
   - Setting sheets linked by ID: an entry with `settings: [SETTING_ID, ...]` goes to the units whose
     recipe `setting` is one of those IDs. A link no unit of the series uses ships nowhere.
   - Every other sheet (unlinked characters and settings, vehicles, items, props) goes to the units
-    whose assembled text names it: case-insensitive whole-name match on the sheet name before " — ",
-    without a parenthetical or a leading "The", each " / " part a name of its own
+    whose scene text names it: the [SETTING], [SETTING CONTINUITY], [PANEL PLAN], [CAST] and
+    [CHARACTERS] sections and the dialogue speaker labels. Page-composition, direction, region,
+    continuity and house-style prose never counts. An unlinked character sheet reads only the panel
+    plan, cast sections and speaker labels. Case-insensitive whole-name match on the sheet name
+    before " — ", without a parenthetical or a leading "The"; a " / " name needs every part
     ("Thunderbreak — Encyclopedia V2 plate" -> "Thunderbreak"). A sheet linked by ID never uses this.
   - Generic or concept sheets (concepts, guide, lineup, worldbuilding, environments) and released
     story pages ("Released Issue 1 — ... (Page 004; Story Reference)", which may show cast) ship nowhere.
@@ -36,6 +39,11 @@ Keeper references go only to the units that need them; nothing goes to every pac
 Released issue PDF: attached only when a unit's recipe names the released issue PDF (its file
 name, or "PDF" beside "released" or "Issue N"). Style lines such as "locked to released Issue 1"
 do not attach it.
+
+Character pages: a character's approved-page reference is the nearest approved page that shows them and
+is neither a cover nor a draft superseded in production/drafts/superseded.json (re-letter, redraw, repair,
+new). With none, no page is attached (a Keeper sheet may still be) and the build report lists the unit and
+character under `characterPageIneligible`.
 
 Previous approved page: each unit normally gets the latest earlier approved page for immediate
 continuity, lighting included. When the setting state changes at a unit (a different time,
@@ -187,14 +195,55 @@ def sheet_label(name):
 
 
 def sheet_names(name):
-    """The names a sheet answers to: sheet_label(), split on " / ", each without a leading "The"
-    ("Undercity Transit / Service Spine" -> both; "The Last Drop Saloon" -> "Last Drop Saloon")."""
+    """The parts of a sheet's name, each without a leading "The". A " / " name has several parts and
+    matches only when every part is named ("Hearing Media / Service Corridor" needs both)."""
     return [re.sub(r"^the\s+", "", n.strip(), flags=re.I) for n in sheet_label(name).split(" / ") if n.strip()]
 
 
-def unit_names_sheet(text, name):
-    """True when the unit text names any of the sheet's names."""
-    return any(text_names(text, n) for n in sheet_names(name))
+# Recipe sections that describe what is on the page. Everything else (page composition, direction,
+# region, continuity, house style) talks about the page or the production and is never name-matched.
+SCENE_SECTIONS = ("SETTING", "SETTING CONTINUITY", "PANEL PLAN", "CAST", "CHARACTERS")
+CAST_SECTIONS = ("PANEL PLAN", "CAST", "CHARACTERS")
+
+
+def _sections(text):
+    return {m.group(1): m.group(2) for m in re.finditer(r"^\[([A-Z][A-Z /&-]+)\]\s*\n(.*?)(?=^\[[A-Z][A-Z /&-]+\]\s*$|\Z)",
+                                                         text or "", re.M | re.S)}
+
+
+def dialogue_speakers(text):
+    """Speaker labels of the [DIALOGUE] section ("Panel 2 — MAINTENANCE CLERK says" -> "MAINTENANCE CLERK says"),
+    without the spoken words."""
+    out = []
+    for line in _sections(text).get("DIALOGUE", "").splitlines():
+        label = re.split(r"[\"“]", line, maxsplit=1)[0]
+        label = re.sub(r"^\s*panel\s+\d+\s*[—:-]?\s*", "", label, flags=re.I)
+        if label.strip():
+            out.append(label.strip())
+    return out
+
+
+def scene_text(text, character=False):
+    """The parts of a recipe a name match may use: setting, panel plan, cast sections and dialogue speaker
+    labels. A character sheet uses only the panel plan, cast sections and speaker labels."""
+    secs = _sections(text)
+    return "\n".join([secs.get(n, "") for n in (CAST_SECTIONS if character else SCENE_SECTIONS)] + dialogue_speakers(text))
+
+
+def name_match(text, name, character=False):
+    """The matched snippet when the unit's scene text names the sheet (every " / " part), else None."""
+    scene = scene_text(text, character)
+    hits = []
+    for part in sheet_names(name):
+        m = text_names(scene, part)
+        if not m:
+            return None
+        hits.append(m)
+    return " | ".join(hits) or None
+
+
+def unit_names_sheet(text, name, character=False):
+    return name_match(text, name, character) is not None
 
 
 def _fold(text):
@@ -203,12 +252,16 @@ def _fold(text):
 
 
 def text_names(text, label):
-    """Case-insensitive whole-name match of `label` in `text`, plural allowed ("dolphins" names "Dolphin")."""
+    """Case-insensitive whole-name match of `label` in `text`, plural allowed ("dolphins" names "Dolphin").
+    Returns the matched text with some context (truthy) or None."""
     words = _fold(label).split()
     if not words:
-        return False
-    pattern = r"(?<![a-z0-9])" + r"\s+".join(re.escape(w) for w in words) + r"(?:e?s)?(?![a-z0-9])"
-    return re.search(pattern, _fold(text)) is not None
+        return None
+    folded = _fold(text)
+    m = re.search(r"(?<![a-z0-9])" + r"\s+".join(re.escape(w) for w in words) + r"(?:e?s)?(?![a-z0-9])", folded)
+    if not m:
+        return None
+    return re.sub(r"\s+", " ", folded[max(0, m.start() - 40):m.end() + 40]).strip()
 
 
 def names_released_pdf(text, pdf):
@@ -278,6 +331,36 @@ def keeper_character_index(series, entries):
     return index
 
 
+def git_blob_sha(path):
+    data = Path(path).read_bytes()
+    return hashlib.sha1(b"blob %d\0" % len(data) + data).hexdigest()
+
+
+def superseded_drafts(series, approved_series):
+    """{(issueId, recipeId): kind} for approved drafts of the series that an open readiness item
+    (re-letter, redraw, repair, new) supersedes, when the item names the current draft blob or none."""
+    f = ROOT / "production/drafts/superseded.json"
+    out = {}
+    if not f.is_file():
+        return out
+    for e in read_json(f).get("open", []):
+        parts = e.get("key", "").split("::")
+        if len(parts) != 3 or parts[0] != series or e.get("kind") not in ("re-letter", "redraw", "repair", "new"):
+            continue
+        d = approved_series.get((parts[1], parts[2]))
+        if d and (not e.get("draftBlobSha") or (ROOT / d["image"]).is_file() and git_blob_sha(ROOT / d["image"]) == e["draftBlobSha"]):
+            out[(parts[1], parts[2])] = e["kind"]
+    return out
+
+
+def reference_ineligible(unit, draft, superseded):
+    """Why an approved draft may not be a character reference, or None."""
+    if "COVER" in unit.upper():
+        return "cover"
+    kind = superseded.get((draft["issueId"], unit))
+    return f"superseded: {kind}" if kind else None
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--issue", required=True)
@@ -343,6 +426,7 @@ def main():
         for u in v["order"]:
             series_order.append((key, u, v["units"].get(u, [])))
     approved_series = {(d["issueId"], d["recipeId"]): d for d in drafts.values() if d["seriesId"] == series}
+    superseded = superseded_drafts(series, approved_series)
 
     def approved_before(unit):
         """Approved drafts that come before `unit` in series reading order, latest first."""
@@ -405,6 +489,7 @@ def main():
     keeper_for = keeper_character_index(series, keeper_all)
 
     plan = []
+    no_page = []  # characters whose only approved pages are covers or superseded drafts
     for pos, unit in enumerate(units, 1):
         u = info["units"].get(unit, {})
         before = approved_before(unit)
@@ -414,9 +499,16 @@ def main():
         char_refs = {}
         after = approved_after(unit)
         for h in u.get("characters", []):
-            hit = next(((bu, bd) for bu, bd, chars in before if h in chars), None)
+            # A character's approved page is never a cover or a superseded draft (redraw, repair, re-letter,
+            # new; production/drafts/superseded.json). Drafts replaced by --regenerate are already gone.
+            shown = [(bu, bd) for bu, bd, chars in before + after if h in chars]
+            eligible = [(bu, bd) for bu, bd in shown if not reference_ineligible(bu, bd, superseded)]
+            hit = next(((bu, bd) for bu, bd, chars in before if h in chars and (bu, bd) in eligible), None)
             if not hit:  # inside a gap: a later approved page of this issue may already show the character
-                hit = next(((bu, bd) for bu, bd, chars in after if h in chars), None)
+                hit = next(((bu, bd) for bu, bd, chars in after if h in chars and (bu, bd) in eligible), None)
+            if not hit and shown:
+                no_page.append({"unit": unit, "character": h,
+                                "skipped": [f"{bu} ({reference_ineligible(bu, bd, superseded)})" for bu, bd in shown]})
             if hit:
                 char_refs[h] = add_approved(hit[0], hit[1])
             elif h in extras:
@@ -437,7 +529,7 @@ def main():
         setting_refs = list(dict.fromkeys(add_keeper(k) for k in setting_references_for(unit_settings, setting_linked)))
         named_refs = {}
         for k in routes["named"]:
-            if unit_names_sheet(text, k["name"]):
+            if unit_names_sheet(text, k["name"], character=k["type"] == "character"):
                 f = add_keeper(k)
                 if f not in named_refs:
                     named_refs[f] = f"{k['type']} reference ({sheet_label(k['name'])})"
@@ -535,6 +627,7 @@ def main():
     print(json.dumps({"package": str(zpath), "chat": chat, "units": len(plan),
                       "bytes": zpath.stat().st_size, "files": len(manifest["files"]) + 2, "releasedPdf": pdf_arc,
                       "keeperNotShipped": [{"file": e["file"], "name": e["name"], "reason": why} for e, why in routes["not_shipped"]],
+                      "characterPageIneligible": no_page,
                       "firstAppearances": sorted({h for p in plan for h, f in p["characterReferences"].items() if not f})}, indent=2))
 
 

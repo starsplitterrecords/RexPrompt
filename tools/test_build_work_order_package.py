@@ -75,9 +75,19 @@ assert routes["linked"] == [a] and [x for x, _ in routes["not_shipped"]] == [b] 
 assert wop.keeper_routes([c, d, e])["series_wide"] == []
 assert wop.sheet_names("The Last Drop Saloon — setting sheet") == ["Last Drop Saloon"]
 assert wop.sheet_names("Undercity Transit / Service Spine — setting sheet") == ["Undercity Transit", "Service Spine"]
-assert wop.unit_names_sheet("Redlin says take Iva to Vael-Tor.", "Vael Tor — location studies")
-assert wop.unit_names_sheet("Two dolphins surface.", "Dolphin (animal) — animal sheet")
-assert not wop.unit_names_sheet("A dolphinarium sign.", "Dolphin (animal) — animal sheet")
+# Name match reads only scene text: setting, panel plan, cast sections and dialogue speaker labels.
+scene = "Style line: Vael Tor house look.\n[SETTING]\nVael-Tor ridge.\n[PANEL PLAN]\n1. Two dolphins surface.\n" \
+        "[PAGE COMPOSITION]\n- reserve for the opening clerk exchange.\n[DIALOGUE]\nPanel 1 — RAE says \"Iva went to the librarian.\"\n"
+assert wop.unit_names_sheet(scene, "Vael Tor — location studies")
+assert wop.unit_names_sheet(scene, "Dolphin (animal) — animal sheet", character=True)
+assert not wop.unit_names_sheet(scene.replace("dolphins", "dolphinarium"), "Dolphin (animal) — animal sheet")
+assert not wop.unit_names_sheet(scene, "Opening Clerk — character sheet", character=True), "page-composition prose"
+assert not wop.unit_names_sheet(scene, "Iva — character sheet", character=True), "spoken words are not cast"
+assert wop.unit_names_sheet(scene, "Rae — character sheet", character=True), "speaker labels are cast"
+assert not wop.unit_names_sheet(scene.replace("[SETTING]\nVael-Tor ridge.", "[SETTING]\nRidge."),
+                                "Vael Tor — location studies"), "style lines outside the sections never match"
+assert not wop.unit_names_sheet("[PANEL PLAN]\n1. Outside in the damp service corridor.\n",
+                                "Hearing Media / Service Corridor — setting sheet"), "a / name needs every part"
 assert wop.settings_in_use({"s::i": {"settings": {"U1": ["S_x"], "U2": []}}, "s::j": {"error": "x"}}) == {"S_x"}
 # Vehicle and item sheets: case-insensitive whole-name match on the name before " — ", no parenthetical.
 assert wop.sheet_label("Thunderbreak — Encyclopedia V2 plate") == "Thunderbreak"
@@ -203,7 +213,7 @@ for series in all_series:
             for sid in u.get("settings", []):
                 want = [e for e in linked if sid in e["settings"]]
                 assert wop.setting_references_for([sid], linked) == want, f"{k} {unit}: setting {sid}"
-            named_hits |= {e["id"] for e in routes["named"] if wop.unit_names_sheet(u.get("text"), e["name"])}
+            named_hits |= {e["id"] for e in routes["named"] if wop.unit_names_sheet(u.get("text"), e["name"], character=e.get("type") == "character")}
     for e in entries:
         # Keeper records stay in step with the manifest for the links the builder reads.
         if e["id"] in records:
@@ -264,4 +274,34 @@ assert [n for n in names if n.startswith("references/")] == [verdant]
 assert keeper["rex-fleet-academy-between-beacons::vehicle::verdant-tides-encyclopedia-v2-plate"]["image"].startswith(
     "production/references/rex-fleet-academy-between-beacons/keeper/vehicle/")
 assert "rex-fleet::vehicle::verdant-tides-encyclopedia-v2-plate" in keeper
+# 10. DT Issue 1 P16 (PROD, 12-18): the maintenance clerk page gets neither the Opening Clerk sheet (named
+# only in page-composition prose) nor the Hearing Media / Service Corridor sheet (only "service corridor").
+r, m, order, names = build("division-threshold::division-threshold-s1-e01", ["DT_E001_P16"], "--regenerate")
+assert m, r.stderr
+assert m["units"][0]["namedReferences"] == [], m["units"][0]["namedReferences"]
+assert "references/keeper/character/opening-clerk.png" not in names
+assert "references/keeper/setting/hearing-media-corridor.png" not in names
+
+# 11. Ostra-9's approved-page reference is never a cover or a superseded draft. With every DT Issue 1 page
+# that shows her being redrawn, only the cover is left: nothing is attached from it, the Keeper sheet
+# carries her look, and the build report names what was skipped.
+ostra_units = ["DT_E001_INTRO", "DT_E001_P01", "DT_E001_P02", "DT_E001_P03", "DT_E001_P04", "DT_E001_P05", "DT_E001_P08",
+               "DT_E001_P09", "DT_E001_P14", "DT_E001_P15", "DT_E001_P19", "DT_E001_P22", "DT_E001_TEASER"]
+r, m, order, names = build("division-threshold::division-threshold-s1-e01", ostra_units, "--regenerate")
+assert m, r.stderr
+assert not any("COVER" in n for n in names), "no cover as a character reference"
+for u in m["units"]:
+    ref = u["characterReferences"].get("DT_Ostra9")
+    assert ref is None or "/approved/" not in ref or "COVER" not in ref, (u["unit"], ref)
+    assert ref == "references/keeper/character/ostra-9.png", (u["unit"], ref)
+skips = json.loads(r.stdout)["characterPageIneligible"]
+assert any(s["character"] == "DT_Ostra9" and "DT_E001_COVER (cover)" in s["skipped"] for s in skips)
+# Superseded drafts (production/drafts/superseded.json) are never a character's approved page either.
+r, m, order, names = build("division-threshold::division-threshold-s1-e01", ["DT_E001_P16"], "--regenerate")
+sup = wop.superseded_drafts("division-threshold", {(d["issueId"], d["recipeId"]): d for d in drafts.values()
+                                                   if d["seriesId"] == "division-threshold"})
+assert sup, "DT Issue 1 has superseded drafts"
+for f in m["units"][0]["characterReferences"].values():
+    if f and "/approved/" in f:
+        assert ("division-threshold-s1-e01", Path(f).stem) not in sup, f
 print("Work-order package setting references and previous-page skip: ok")
