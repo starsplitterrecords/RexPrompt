@@ -47,10 +47,28 @@ function clearDraft(manifest,lock,key,{reason,by='publisher',at,gitBlobSha=null}
   return {entry,image:stillUsed?null:entry.image};
 }
 
+// OPS-0045: SHA-256 (lowercase hex) of the assembled recipe a draft was approved
+// from: assembleScene(scene, store, i, {includeManual:false}) as UTF-8, the same
+// text tools/assemble_recipes.cjs produces. Async because the browser only has
+// crypto.subtle. Returns null when there is no recipe text.
+async function recipeSha256(text){
+  if(typeof text!=='string'||!text)return null;
+  const digest=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(text));
+  return Array.from(new Uint8Array(digest),b=>b.toString(16).padStart(2,'0')).join('');
+}
+
+// The manifest entry written when a draft is approved. recipeSha256 is
+// omitted (not null) when the uploader could not assemble the recipe.
+function approvalEntry({seriesId,issueId,recipeId,image,mimeType,updatedAt,recipeSha256:hash=null}){
+  const entry={seriesId,issueId,recipeId,status:'approved-production-draft',image,mimeType,updatedAt};
+  if(hash)entry.recipeSha256=hash;
+  return entry;
+}
+
 function sortedLock(lock){
   const records=Object.fromEntries(Object.entries(lock.records||{}).sort(([a],[b])=>a.localeCompare(b)));
   return {...lock,records};
 }
 
-return Object.freeze({LOCK_PATH,findDuplicate,duplicateMessage,clearDraft,sortedLock});
+return Object.freeze({LOCK_PATH,findDuplicate,duplicateMessage,clearDraft,sortedLock,recipeSha256,approvalEntry});
 });
