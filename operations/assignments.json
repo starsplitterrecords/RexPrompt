@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-18T17:56:23Z",
+  "updatedAt": "2026-12-18T18:49:39Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -9354,7 +9354,7 @@
       "role": "can",
       "series": "sunforge-outlaw",
       "priority": "P2",
-      "status": "review",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -9367,10 +9367,11 @@
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
       "evidence": [
-        "RexPrompt #833 merged 12-18 (04229845): C_sun_neral and C_sun_tova added to data/shows/sunforge-outlaw-s1/characters.json in the #753 format; Keeper characters[] linked for nico, neral and tova in the manifest and keeper/characters-from-released.json; all 292 Sunforge units byte-identical; checkManifest 0 errors, 22 warnings as before. COS confirmed both IDs on main 693cfcb4."
+        "RexPrompt #833 merged 12-18 (04229845): C_sun_neral and C_sun_tova added to data/shows/sunforge-outlaw-s1/characters.json in the #753 format; Keeper characters[] linked for nico, neral and tova in the manifest and keeper/characters-from-released.json; all 292 Sunforge units byte-identical; checkManifest 0 errors, 22 warnings as before. COS confirmed both IDs on main 693cfcb4.",
+        "PR #833 (04229845): C_sun_neral, C_sun_tova, Keeper links. Independent QA audit 12-18: Neral/Tova PASS; 292 SUN units byte-identical; checkManifest unchanged; manifest and keeper agree. QA FAIL on the nico link (eye-rings sheet vs the 12-15 full-skull ruling), fixed by #835 (e85378b3, publisher merge): nico characters [] restored. Nico has no full-skull sheet yet."
       ],
       "createdAt": "2026-12-13T23:17:12Z",
-      "updatedAt": "2026-12-18T17:55:53Z",
+      "updatedAt": "2026-12-18T18:49:39Z",
       "checkpoints": [
         {
           "at": "2026-12-13T23:17:12Z",
@@ -9395,6 +9396,12 @@
           "by": "cos",
           "status": "review",
           "note": "NEXT: QA runs the independent audit of #833 against the accepted neral.png and tova.png sheets and their part 4 prompts; COS marks done on PASS."
+        },
+        {
+          "at": "2026-12-18T18:49:39Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
