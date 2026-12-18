@@ -70,18 +70,41 @@
     {
       "id": "wr",
       "code": "WR",
-      "title": "Recipe compilation and drafting",
+      "title": "Creative writer and editor",
+      "kind": "agent",
+      "reportsTo": "prod",
+      "owns": [
+        "Drafting writing for publisher approval: scripts, dialogue, captions, continuations and gap fills",
+        "Editing and sharpening drafts: story logic, voice, joke timing, continuity of character and plot",
+        "Writing review packets so the publisher can approve or change writing quickly"
+      ],
+      "mayNot": [
+        "Compile writing into recipes (DIR compiles approved writing)",
+        "Make the creative call (the publisher decides)",
+        "Rewrite lines the publisher wrote",
+        "Change released canon"
+      ],
+      "skills": [
+        "rexprompt-development"
+      ]
+    },
+    {
+      "id": "dir",
+      "code": "DIR",
+      "title": "Direction and recipe hygiene",
       "kind": "agent",
       "reportsTo": "prod",
       "owns": [
         "Compiling the publisher's approved writing into RexPrompt recipes",
-        "Drafting or proposing writing (ingest, extend, enhance) for publisher approval",
-        "Checking assembled prompts carry every required ingredient"
+        "Recipe hygiene: direction, generation lines, lighting, style canon and setting pointers stay consistent with what the publisher approved",
+        "Keeping character and setting descriptions in line with approved Keeper sheets and pages",
+        "Checking assembled prompts carry every required ingredient and no stale or contradictory instruction"
       ],
       "mayNot": [
-        "Compile unapproved writing into RexPrompt",
-        "Make the creative call (the publisher decides)",
-        "Change released canon"
+        "Write or change story, dialogue or captions (WR drafts, the publisher approves)",
+        "Make look or story calls (the publisher decides; DIR proposes)",
+        "Rewrite lines the publisher wrote",
+        "Change approved or released recipe text without publisher approval"
       ],
       "skills": [
         "rexprompt-development"
