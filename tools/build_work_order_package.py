@@ -24,6 +24,8 @@ Keeper references:
   - An entry with `settings: [SETTING_ID, ...]` is a setting reference: it goes only to the
     units whose recipe `setting` is one of those IDs, listed on the unit as "Setting reference".
     (It is still used as a character sheet if its `characters` lists a unit's character.)
+  - A recipe character ID (e.g. DT_Ostra9) whose characters.json `handle` (@dt.Ostra9) is in an
+    entry's `characters` gets that entry as its character sheet.
 
 Previous approved page: each unit normally gets the latest earlier approved page for immediate
 continuity, lighting included. When the setting state changes at a unit (a different time,
@@ -141,6 +143,22 @@ def setting_references_for(unit_settings, linked):
     """Setting-linked Keeper entries whose settings[] names one of the unit's setting IDs, in manifest order."""
     wanted = set(unit_settings or [])
     return [e for e in linked if wanted.intersection(e["settings"])]
+
+
+def character_handles(series):
+    """Recipe character ID -> production handle (characters.json `handle`, as index.html getHandle),
+    for every show of the series. Division Threshold recipes name DT_* IDs; Keeper lists @dt.* handles."""
+    out = {}
+    for show in read_json(ROOT / "data/shows.json"):
+        name = str(show.get("seriesName") or show.get("name") or show.get("id") or "").split(" — ")[0].strip()
+        if (show.get("seriesId") or re.sub(r"^-|-$", "", re.sub(r"[^a-z0-9]+", "-", name.lower()))) != series:
+            continue
+        f = ROOT / (show.get("basePath") or "data") / "characters.json"
+        if f.is_file():
+            for cid, e in read_json(f).items():
+                if isinstance(e, dict) and isinstance(e.get("handle"), str) and e["handle"] != cid:
+                    out.setdefault(cid, e["handle"])
+    return out
 
 
 def main():
@@ -265,6 +283,9 @@ def main():
     for k in keeper_all:
         for c in k["characters"]:
             keeper_for.setdefault(c, k)
+    for cid, handle in character_handles(series).items():  # recipe ID -> the Keeper sheet of its handle
+        if cid not in keeper_for and handle in keeper_for:
+            keeper_for[cid] = keeper_for[handle]
 
     plan = []
     for pos, unit in enumerate(units, 1):

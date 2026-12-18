@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Work-order packages: Keeper setting references go to the units whose setting they name,
 references without settings[] stay series-wide, and --skip-previous-page withholds the
-previous approved page per unit or for the whole package."""
+previous approved page per unit or for the whole package. Recipe character IDs reach the
+Keeper sheet of their characters.json handle (Division Threshold)."""
 import importlib.util
 import json
 import subprocess
@@ -95,4 +96,12 @@ unit_refs = {f: set(u["settings"]) for u in m["units"] for f in u["settingRefere
 assert all(set(k["settings"]) & unit_refs.get(k["file"], set()) for k in m["keeper"] if "settings" in k), \
     "setting-linked references are not series-wide"
 assert len([k for k in m["keeper"] if "settings" in k]) < len(ar_linked)
+# 6. Division Threshold recipes name DT_* character IDs; Keeper lists @dt.* handles (characters.json `handle`).
+handles = wop.character_handles("division-threshold")
+assert handles["DT_Ostra9"] == "@dt.Ostra9" and handles["DT_DirectorRinn"] == "@dt.Rinn"
+r, m, order, _ = build("division-threshold::division-threshold-s1-e02", ["DT_E002_P01"])
+assert m, r.stderr
+canon = m["units"][0]["canonReferences"]
+assert canon.get("DT_Ostra9") == "references/keeper/character/ostra-9.png", canon
+assert canon.get("DT_Nico14") == "references/keeper/character/nico-14.png", canon
 print("Work-order package setting references and previous-page skip: ok")
