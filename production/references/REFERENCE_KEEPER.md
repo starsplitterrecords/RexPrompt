@@ -19,26 +19,22 @@ Keeper stores visual reference images in RexPrompt; it does not grant creative a
 4. The shared reference-keeper-contract.js enforces ID construction, safe paths, duplicate identities, file destination collision checks, canonical series IDs and binary checks. Existing IDs are stable: use the card's Replace control to replace an already registered identity.
 5. The UI reads fresh GitHub main and the current manifest inside the serialized write lane; validates the entire manifest, stores the original bytes as a Git blob, and commits the binary and manifest atomically. A concurrent non-fast-forward update retries from fresh main; it never silently recreates a missing manifest.
 6. Refresh Library to verify the correct series and category, search by name/ID/source filename, and enlarge the original preview. A failed preview is explicitly reported instead of counted as a success.
-7. Run the asset-recovery CI checks before merging any chat-based import PR. Do not create a second manifest format or overwrite an unrelated stored image.
+7. Run `node tools/test_setting_references.cjs` before merging any chat-based import PR. Do not create a second manifest format or overwrite an unrelated stored image.
 
 ## Exact-byte retrieval
 
 1. Resolve a record using its exact manifest key, series and category.
-2. Dispatch the existing IMG Binary Readback workflow with asset_kind=reference and asset_key=EXACT_KEEPER_KEY. It invokes tools/prepare_img_readback.cjs against the authoritative manifest.
-3. Download its artifact containing original.png, original.jpg, or original.webp plus readback.json. Confirm the SHA-256, Git blob SHA, byte count, series, path and MIME against the stored original.
-4. Bring actual pixels into the IMG session before visual continuity work. GitHub text API output, metadata, remembered images or a URL alone are not image-pixel inspection.
+2. Read the original bytes from Git at the entry's `image` path on main, for example `git show origin/main:IMAGE_PATH > original.png`. Confirm the Git blob SHA (`git rev-parse origin/main:IMAGE_PATH`), byte count and MIME against the stored file. (The IMG Binary Readback workflow and tools/prepare_img_readback.cjs were retired on 2026-11-28, RexPrompt #409.)
+3. Bring actual pixels into the IMG session before visual continuity work. GitHub text API output, metadata, remembered images or a URL alone are not image-pixel inspection.
 
 ## Validation and scope
 
 Run:
-- node tools/validate_reference_keeper.cjs
-- node tools/test_reference_keeper_series.cjs
-- node tools/test_keeper_curated_byte_identity.cjs
-- node tools/test_keeper_portfolio.cjs
+- node tools/test_setting_references.cjs
 
-The portfolio validator checks all existing entries for missing files, symlinks, stale or unknown series associations, unsafe or incorrect paths, duplicate identities and images, mismatched MIME/signatures/extensions and incorrect categories. It also verifies portfolio UI selection semantics.
+It runs `checkManifest` from reference-keeper-contract.js over the whole manifest: keys and entry IDs, registered series, categories, names, source filenames, safe series/category image paths, MIME and file-extension agreement, reused image paths, duplicate normalized identities and `settings` shape and IDs. It also runs in the "Validate page assembly" workflow when the manifest, the contract or a keeper record changes. `tools/test_build_work_order_package.py` checks that page packages pick up the right Keeper sheets.
 
-The portfolio tests simulate original-image intake, manifest update, search/category filtering, reload, and byte-exact readback through the existing readback bridge for representative references from each category present in each populated series. This tests the reusable contract for current and future registered series. These checks run on demand with `node tools/audit_asset_recovery.cjs`, `node tools/test_keeper_curated_byte_identity.cjs`, `node tools/test_keeper_portfolio.cjs`, `node tools/test_keeper_render.cjs`, `node tools/test_reference_keeper_series.cjs`, `node tools/validate_reference_keeper.cjs`; their automatic workflow was retired in the 2026-11-28 validator review.
+`checkManifest` does not open the image files. Image signatures are checked at intake by `planIntake` in the same contract. The earlier portfolio validators and tests (validate_reference_keeper.cjs, test_reference_keeper_series.cjs, test_keeper_curated_byte_identity.cjs, test_keeper_portfolio.cjs, test_keeper_render.cjs and audit_asset_recovery.cjs) were retired on 2026-11-28 (RexPrompt #409).
 
 ## Distinguish registered integrity from outstanding historical recovery
 
