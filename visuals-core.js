@@ -484,6 +484,12 @@ async function clearApprovedDraft(){
     syncTokenButton();
   }
 }
+// OPS-0045: hash of the recipe on screen, only when it is the selected unit.
+async function activeRecipeSha256(sel){
+  const a=window.__rexPromptActiveAssembly;
+  if(!a||typeof a.recipeText!=='function'||a.scene?.id!==sel.recipeId||a.seriesId!==sel.seriesId||a.issueId!==sel.issueId)return null;
+  try{return await window.RexPromptApprovedDraftGuard.recipeSha256(a.recipeText())}catch{return null}
+}
 async function uploadApprovedDraft(file){
   const ui=state.ui,sel=currentSelection();if(!ui||!sel)return;
   if(!CONFIG.acceptedTypes.has(file.type)){ui.uploadStatus.textContent='Upload failed: use JPEG, PNG, or WebP.';return}
@@ -502,6 +508,7 @@ async function uploadApprovedDraft(file){
     // Uploading the immutable blob before taking the write lock keeps the
     // exclusive commit window short. Retrying never re-encodes the image.
     const bytes=new Uint8Array(await file.arrayBuffer());
+    const recipeSha256=await activeRecipeSha256(sel);
     const imageBlob=await gh(token,prefix+'/git/blobs',{method:'POST',body:{content:bytesToBase64(bytes),encoding:'base64'}});
     const result=await window.RexPromptGithubWrites.run(()=>
       window.RexPromptGithubWrites.retryConflicts(async()=>{
@@ -517,11 +524,10 @@ async function uploadApprovedDraft(file){
         const dup=window.RexPromptApprovedDraftGuard.findDuplicate(manifest.drafts,await draftBlobShas(token,prefix,commit.tree.sha),key,imageBlob.sha);
         if(dup)throw new Error(window.RexPromptApprovedDraftGuard.duplicateMessage(sel.recipeId,dup));
         manifest.schemaVersion=1;
-        manifest.drafts[key]={
+        manifest.drafts[key]=window.RexPromptApprovedDraftGuard.approvalEntry({
           seriesId:sel.seriesId,issueId:sel.issueId,recipeId:sel.recipeId,
-          status:'approved-production-draft',image:imagePath,
-          mimeType:file.type,updatedAt:new Date().toISOString()
-        };
+          image:imagePath,mimeType:file.type,updatedAt:new Date().toISOString(),recipeSha256
+        });
         const manifestBlob=await gh(token,prefix+'/git/blobs',{method:'POST',body:{content:JSON.stringify(manifest,null,2)+'\n',encoding:'utf-8'}});
         const tree=[
           {path:imagePath,mode:'100644',type:'blob',sha:imageBlob.sha},
@@ -539,7 +545,7 @@ async function uploadApprovedDraft(file){
     );
     state.draftManifest=result.manifest;
     state.pendingSourceAudit.add(key);
-    ui.uploadStatus.textContent='Approved draft stored. Git commit '+result.sha.slice(0,7)+'.';
+    ui.uploadStatus.textContent='Approved draft stored. Git commit '+result.sha.slice(0,7)+'.'+(recipeSha256?'':' Recipe hash not recorded (recipe not assembled on screen).');
     await refreshVisuals(true);
   }catch(err){
     ui.uploadStatus.textContent='Upload failed: '+(err instanceof Error?err.message:String(err));

@@ -4,6 +4,7 @@ name: Validate page assembly
 # dialogue line and panel instruction. Per-series layout, density and
 # sanitation guards were retired; they pinned creative structure.
 # Low Tide Issue 1 recipe lock and Keeper setting references: OPS-0210.
+# Recipe hash recorded at approval: OPS-0045.
 on:
   push:
     branches: [main]
@@ -21,6 +22,8 @@ on:
       - 'tools/build_work_order_package.py'
       - 'tools/test_build_work_order_package.py'
       - 'reference-keeper-contract.js'
+      - 'approved-draft-guard.js'
+      - 'tools/test_recipe_hash.cjs'
       - 'production/references/reference-keeper-manifest.json'
       - 'production/references/*/keeper/characters-from-released.json'
       - '.github/workflows/validate-prompt-assembly.yml'
@@ -39,6 +42,8 @@ on:
       - 'tools/build_work_order_package.py'
       - 'tools/test_build_work_order_package.py'
       - 'reference-keeper-contract.js'
+      - 'approved-draft-guard.js'
+      - 'tools/test_recipe_hash.cjs'
       - 'production/references/reference-keeper-manifest.json'
       - 'production/references/*/keeper/characters-from-released.json'
       - '.github/workflows/validate-prompt-assembly.yml'
@@ -61,6 +66,8 @@ jobs:
         run: node tools/test_prompt_assembly.cjs
       - name: Low Tide Issue 1 (approved) recipes are unchanged
         run: node tools/test_low_tide_c01_recipe_lock.cjs
+      - name: Approvals record the assembled recipe hash (OPS-0045)
+        run: node tools/test_recipe_hash.cjs
       - name: Keeper setting references reach the units they name
         run: |
           node tools/test_setting_references.cjs
