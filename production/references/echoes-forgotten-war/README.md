@@ -31,7 +31,7 @@ The current recovered visual-reference pack is `visual-reference-pack.json`. Its
 - Regent
 - Arbiter
 - Kyn
-- General Mero
+- General Mero (since 2026-12-18 the pack points at the Keeper sheet `keeper/character/mero.png`; the dark-armor `characters/mero.jpg` was retired)
 
 These references are approved current-production identity and pantheon-differentiation references. They supplement the assembler-visible character anchors. They are not released canon and do not control page layout, lettering, captions, story staging, or promotional typography.
 
