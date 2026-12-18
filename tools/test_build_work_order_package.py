@@ -79,7 +79,23 @@ assert wop.sheet_names("Undercity Transit / Service Spine — setting sheet") ==
 scene = "Style line: Vael Tor house look.\n[SETTING]\nVael-Tor ridge.\n[PANEL PLAN]\n1. Two dolphins surface.\n" \
         "[PAGE COMPOSITION]\n- reserve for the opening clerk exchange.\n[DIALOGUE]\nPanel 1 — RAE says \"Iva went to the librarian.\"\n"
 assert wop.unit_names_sheet(scene, "Vael Tor — location studies")
-assert wop.unit_names_sheet(scene, "Dolphin (animal) — animal sheet", character=True)
+assert wop.unit_names_sheet(scene, "Dolphin (animal) — animal sheet")
+assert not wop.unit_names_sheet(scene, "Dolphin (animal) — animal sheet", character=True), \
+    "an unlinked character sheet reads only [CAST], [CHARACTERS] and speaker labels, not the panel plan"
+assert wop.cast_only({"type": "character", "name": "Librarian — character sheet"})
+assert not wop.cast_only({"type": "character", "name": "Ray (animal) — animal sheet"}), "animals match scene text"
+assert wop.unit_names_sheet(scene + "[CAST]\nA librarian at the desk.\n", "Librarian — character sheet", character=True)
+# A distinguishing word after the first " — " must appear as well as the name.
+assert wop.sheet_qualifier("Last Drop — back lot — setting sheet") == ["back lot"]
+assert wop.sheet_qualifier("Thunderbreak — Reference plate") == [] and wop.sheet_qualifier("Vael Tor — location studies") == []
+assert not wop.unit_names_sheet("[SETTING]\nThe Last Drop saloon.\n", "Last Drop — back lot — setting sheet")
+assert wop.unit_names_sheet("[SETTING]\nThe Last Drop saloon.\n[PANEL PLAN]\n1. The rig slews into the back lot.\n",
+                            "Last Drop — back lot — setting sheet")
+# Re-letter drafts stay eligible references; redraw, repair, new and covers do not.
+dd = {"issueId": "i"}
+assert wop.reference_ineligible("X_P01", dd, {("i", "X_P01"): {"re-letter"}}) is None
+assert wop.reference_ineligible("X_P01", dd, {("i", "X_P01"): {"re-letter", "repair"}}) == "superseded: repair"
+assert wop.reference_ineligible("X_COVER", dd, {}) == "cover"
 assert not wop.unit_names_sheet(scene.replace("dolphins", "dolphinarium"), "Dolphin (animal) — animal sheet")
 assert not wop.unit_names_sheet(scene, "Opening Clerk — character sheet", character=True), "page-composition prose"
 assert not wop.unit_names_sheet(scene, "Iva — character sheet", character=True), "spoken words are not cast"
@@ -213,7 +229,7 @@ for series in all_series:
             for sid in u.get("settings", []):
                 want = [e for e in linked if sid in e["settings"]]
                 assert wop.setting_references_for([sid], linked) == want, f"{k} {unit}: setting {sid}"
-            named_hits |= {e["id"] for e in routes["named"] if wop.unit_names_sheet(u.get("text"), e["name"], character=e.get("type") == "character")}
+            named_hits |= {e["id"] for e in routes["named"] if wop.unit_names_sheet(u.get("text"), e["name"], character=wop.cast_only(e))}
     for e in entries:
         # Keeper records stay in step with the manifest for the links the builder reads.
         if e["id"] in records:
@@ -240,8 +256,11 @@ assert m, r.stderr
 assert "references/keeper/character/nico.png" not in names
 r, m, order, names = build("sunforge-outlaw::sunforge-outlaw-s1-e01", ["SUN_S1E01_P03"])
 assert m, r.stderr
-assert "references/keeper/setting/last-drop-saloon.png" in m["units"][0]["namedReferences"] or any(
-    False), m["units"][0]["namedReferences"]
+assert m["units"][0]["namedReferences"] == ["references/keeper/setting/last-drop-saloon.png"], m["units"][0]["namedReferences"]
+r, m, order, names = build("sunforge-outlaw::sunforge-outlaw-s1-e01", ["SUN_S1E01_P02"])
+assert m, r.stderr
+assert {"references/keeper/setting/last-drop-street.png", "references/keeper/setting/last-drop-back-lot.png"} <= set(
+    m["units"][0]["namedReferences"]), m["units"][0]["namedReferences"]
 
 # 9. Rex Fleet Issue 6 P04 names the Thunderbreak: both Thunderbreak plates, no other vehicle plate,
 # no unrelated character sheet, never the a8939324 duplicate of thunderbreak-bridge.
@@ -301,7 +320,13 @@ r, m, order, names = build("division-threshold::division-threshold-s1-e01", ["DT
 sup = wop.superseded_drafts("division-threshold", {(d["issueId"], d["recipeId"]): d for d in drafts.values()
                                                    if d["seriesId"] == "division-threshold"})
 assert sup, "DT Issue 1 has superseded drafts"
-for f in m["units"][0]["characterReferences"].values():
+dt_drafts = {d["recipeId"]: d for d in drafts.values() if d["issueId"] == "division-threshold-s1-e01"}
+p16 = m["units"][0]
+for f in [*p16["characterReferences"].values(), p16["previousApproved"]]:
     if f and "/approved/" in f:
-        assert ("division-threshold-s1-e01", Path(f).stem) not in sup, f
+        assert wop.reference_ineligible(Path(f).stem, dt_drafts[Path(f).stem], sup) is None, f
+# P15 to P10 are redraws or repairs: the previous page passes over them to the nearest eligible page.
+assert p16["previousApprovedUnit"] not in {"DT_E001_P15", "DT_E001_P14", "DT_E001_P13", "DT_E001_P12"}, p16["previousApprovedUnit"]
+assert any(x["unit"] == "DT_E001_P16" and x["skipped"][0].startswith("DT_E001_P15 (superseded: redraw")
+           for x in json.loads(r.stdout)["previousPageIneligible"])
 print("Work-order package setting references and previous-page skip: ok")
