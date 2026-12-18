@@ -18,19 +18,20 @@ The zip holds, for that issue:
   released/*.pdf                the series' latest released issue, only if a unit's recipe names it
 The IMG chat comes from operations/img-chats.json (or --chat). Read-only toward the repository.
 
-Keeper references go only to the units that need them:
-  - Character sheets: a recipe character ID, or its characters.json `handle` (DT_Ostra9 -> @dt.Ostra9),
-    listed in an entry's `characters` gets that entry, on the units whose cast includes it.
-    A character sheet linked to no character ID ships nowhere.
-  - Setting sheets: an entry with `settings: [SETTING_ID, ...]` goes to the units whose recipe
-    `setting` is one of those IDs. A link no unit of the series uses ships nowhere. A setting sheet
-    without `settings` is a series reference (every package) only if the series has no
-    setting-linked sheet at all; otherwise it ships nowhere.
-  - Vehicle, item and prop sheets: recipes do not tag them, so a sheet goes to the units whose
-    assembled text names it (case-insensitive whole-name match on the sheet name before " — ",
-    without a parenthetical: "Thunderbreak — Encyclopedia V2 plate" -> "Thunderbreak").
+Keeper references go only to the units that need them; nothing goes to every package:
+  - Character sheets linked by ID: a recipe character ID, or its characters.json `handle`
+    (DT_Ostra9 -> @dt.Ostra9), listed in an entry's `characters` gets that entry, on the units
+    whose cast includes it.
+  - Setting sheets linked by ID: an entry with `settings: [SETTING_ID, ...]` goes to the units whose
+    recipe `setting` is one of those IDs. A link no unit of the series uses ships nowhere.
+  - Every other sheet (unlinked characters and settings, vehicles, items, props) goes to the units
+    whose assembled text names it: case-insensitive whole-name match on the sheet name before " — ",
+    without a parenthetical or a leading "The", each " / " part a name of its own
+    ("Thunderbreak — Encyclopedia V2 plate" -> "Thunderbreak"). A sheet linked by ID never uses this.
+  - Generic or concept sheets (concepts, guide, lineup, worldbuilding, environments) and released
+    story pages ("Released Issue 1 — ... (Page 004; Story Reference)", which may show cast) ship nowhere.
   - A Keeper image whose bytes duplicate one already attached is not attached again.
-  Sheets that can reach no unit of the series are listed under `keeperNotShipped` in the build report.
+  Sheets that ship nowhere by rule are listed under `keeperNotShipped` in the build report.
 
 Released issue PDF: attached only when a unit's recipe names the released issue PDF (its file
 name, or "PDF" beside "released" or "Issue N"). Style lines such as "locked to released Issue 1"
@@ -141,16 +142,26 @@ def choose_size(requested, approved_drafts):
     return ("2:3" if counts["2:3"] > counts["5:8"] else "5:8"), counts
 
 
-def keeper_routes(entries, in_use=None):
-    """Route a series' Keeper entries. Returns {"series_wide", "linked", "named", "not_shipped"}:
-    series_wide go in every package; linked are setting sheets for the units whose setting they name
-    (`in_use`: setting IDs some unit of the series uses; None means all); named are vehicle, item and
-    prop sheets for the units whose text names them; not_shipped are (entry, reason) pairs that reach
-    no unit. Character sheets reach units through keeper_character_index() and appear in none of the
-    lists unless they are linked to no character ID."""
+GENERIC_SHEET = re.compile(r"(?<![a-z])(concepts?|guide|line-?up|worldbuilding|environments?)(?![a-z])", re.I)
+RELEASED_PAGE_SHEET = re.compile(r"^released issue\b|\bstory reference\b", re.I)
+
+
+def keeper_routes(entries, in_use=None, cast_names=()):
+    """Route a series' Keeper entries. Returns {"series_wide", "linked", "named", "not_shipped"}.
+    Nothing goes to every package: series_wide is always empty and kept for callers.
+    - linked: sheets with settings[], for the units whose setting they name (`in_use`: setting IDs some
+      unit of the series uses; None means all). A link no unit uses ships nowhere.
+    - Sheets with characters[] reach units through keeper_character_index() only.
+    - named: every other sheet (unlinked character, setting, vehicle, item, prop), for the units whose
+      text names it (sheet_names / text_names). A sheet linked by ID never uses the name match.
+    - not_shipped: (entry, reason) pairs that reach no unit by rule: generic or concept sheets, and
+      released story pages (they may show cast), and unlinked character sheets named after a character
+      that has a recipe ID (`cast_names`, from character_names()): those ship only when linked by ID,
+      so a sheet left unlinked on purpose (Sunforge Nico, #835) never ships by name."""
+    cast = {_fold(n) for n in cast_names}
     out = {"series_wide": [], "linked": [], "named": [], "not_shipped": []}
-    series_has_links = any(e.get("settings") for e in entries)
     for e in entries:
+        name = e.get("name") or ""
         if e.get("settings"):
             if in_use is None or set(in_use) & set(e["settings"]):
                 out["linked"].append(e)
@@ -158,13 +169,12 @@ def keeper_routes(entries, in_use=None):
                 out["not_shipped"].append((e, "linked to setting " + ", ".join(e["settings"]) + ", which no unit uses"))
         elif e.get("characters"):
             continue
-        elif e.get("type") == "character":
-            out["not_shipped"].append((e, "character sheet linked to no character ID"))
-        elif e.get("type") == "setting":
-            if series_has_links:
-                out["not_shipped"].append((e, "setting sheet linked to no setting ID"))
-            else:
-                out["series_wide"].append(e)
+        elif RELEASED_PAGE_SHEET.search(name):
+            out["not_shipped"].append((e, "released story page (may show cast); not name-matched"))
+        elif GENERIC_SHEET.search(name):
+            out["not_shipped"].append((e, "generic or concept sheet"))
+        elif e.get("type") == "character" and cast & {_fold(n) for n in sheet_names(name)}:
+            out["not_shipped"].append((e, "names a character with a recipe ID but is not linked to it; ships only when linked"))
         else:
             out["named"].append(e)
     return out
@@ -176,16 +186,28 @@ def sheet_label(name):
     return re.sub(r"\s*\([^)]*\)", "", base).strip()
 
 
+def sheet_names(name):
+    """The names a sheet answers to: sheet_label(), split on " / ", each without a leading "The"
+    ("Undercity Transit / Service Spine" -> both; "The Last Drop Saloon" -> "Last Drop Saloon")."""
+    return [re.sub(r"^the\s+", "", n.strip(), flags=re.I) for n in sheet_label(name).split(" / ") if n.strip()]
+
+
+def unit_names_sheet(text, name):
+    """True when the unit text names any of the sheet's names."""
+    return any(text_names(text, n) for n in sheet_names(name))
+
+
 def _fold(text):
-    return re.sub(r"['’]", "", text or "").lower()
+    """Lower case, apostrophes dropped, hyphens and underscores as spaces ("Vael-Tor" = "Vael Tor")."""
+    return re.sub(r"[-_]", " ", re.sub(r"['’]", "", text or "")).lower()
 
 
 def text_names(text, label):
-    """Case-insensitive whole-name match of `label` in `text` (apostrophes ignored)."""
+    """Case-insensitive whole-name match of `label` in `text`, plural allowed ("dolphins" names "Dolphin")."""
     words = _fold(label).split()
     if not words:
         return False
-    pattern = r"(?<![a-z0-9])" + r"\s+".join(re.escape(w) for w in words) + r"(?![a-z0-9])"
+    pattern = r"(?<![a-z0-9])" + r"\s+".join(re.escape(w) for w in words) + r"(?:e?s)?(?![a-z0-9])"
     return re.search(pattern, _fold(text)) is not None
 
 
@@ -224,6 +246,22 @@ def character_handles(series):
             for cid, e in read_json(f).items():
                 if isinstance(e, dict) and isinstance(e.get("handle"), str) and e["handle"] != cid:
                     out.setdefault(cid, e["handle"])
+    return out
+
+
+def character_names(series):
+    """Every character name, recipe ID and handle of the series' characters.json files."""
+    out = set()
+    for show in read_json(ROOT / "data/shows.json"):
+        name = str(show.get("seriesName") or show.get("name") or show.get("id") or "").split(" — ")[0].strip()
+        if (show.get("seriesId") or re.sub(r"^-|-$", "", re.sub(r"[^a-z0-9]+", "-", name.lower()))) != series:
+            continue
+        f = ROOT / (show.get("basePath") or "data") / "characters.json"
+        if f.is_file():
+            for cid, e in read_json(f).items():
+                out.add(cid)
+                if isinstance(e, dict):
+                    out.update(v for v in (e.get("name"), e.get("handle")) if isinstance(v, str))
     return out
 
 
@@ -346,7 +384,7 @@ def main():
                 k["settings"] = r["settings"]
             k["_src"] = ROOT / r["image"]
             keeper_all.append(k)
-    routes = keeper_routes(keeper_all, settings_in_use(series_issues))
+    routes = keeper_routes(keeper_all, settings_in_use(series_issues), character_names(series))
     series_refs, setting_linked = routes["series_wide"], routes["linked"]
     keeper_used = set()
     keeper_by_digest = {}  # SHA-256 of an attached Keeper image -> its arcname (OPS-0216: no byte duplicates)
@@ -399,7 +437,7 @@ def main():
         setting_refs = list(dict.fromkeys(add_keeper(k) for k in setting_references_for(unit_settings, setting_linked)))
         named_refs = {}
         for k in routes["named"]:
-            if text_names(text, sheet_label(k["name"])):
+            if unit_names_sheet(text, k["name"]):
                 f = add_keeper(k)
                 if f not in named_refs:
                     named_refs[f] = f"{k['type']} reference ({sheet_label(k['name'])})"

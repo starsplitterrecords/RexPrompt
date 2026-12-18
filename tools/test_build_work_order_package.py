@@ -55,19 +55,29 @@ c = {"file": "c", "type": "character", "characters": ["C_1"]}
 d = {"file": "d", "type": "setting", "characters": [], "settings": []}
 e = {"file": "e", "type": "character", "characters": []}
 v = {"file": "v", "type": "vehicle", "name": "Thunderbreak — Encyclopedia V2 plate", "characters": []}
-routes = wop.keeper_routes([a, b, c, d, e, v])
-assert routes["linked"] == [a, b] and routes["named"] == [v]
-assert routes["series_wide"] == [], "character sheets never go series-wide"
-assert [x for x, _ in routes["not_shipped"]] == [d, e], "unlinked setting (series has links) and unlinked character ship nowhere"
+g = {"file": "g", "type": "setting", "name": "Sunforge Worldbuilding Setting Guide", "characters": []}
+g2 = {"file": "g2", "type": "setting", "name": "Exterior_Environments", "characters": []}
+rp = {"file": "rp", "type": "setting", "name": "Released Issue 1 — Municipal Office (Page 014; Story Reference)"}
+n = {"file": "n", "type": "character", "name": "Nico — character sheet", "characters": []}
+routes = wop.keeper_routes([a, b, c, d, e, v, g, g2, rp, n], None, {"Nico", "C_sun_nico"})
+assert routes["linked"] == [a, b] and routes["series_wide"] == [], "nothing goes to every package"
+assert routes["named"] == [d, e, v], "unlinked character, setting and vehicle sheets route by name"
+assert [x for x, _ in routes["not_shipped"]] == [g, g2, rp, n], \
+    "generic sheets, released story pages and an unlinked sheet of a character with an ID ship nowhere"
 assert wop.setting_references_for(["S_x"], routes["linked"]) == [a]
 assert wop.setting_references_for(["S_x__c05"], routes["linked"]) == [b]
 assert wop.setting_references_for(["S_z"], routes["linked"]) == []
 assert wop.setting_references_for([], routes["linked"]) == []
 # A link no unit of the series uses ships nowhere (reverses the 3b0e0bd8 series-wide fallback).
 routes = wop.keeper_routes([a, b, c, d], {"S_x"})
-assert routes["linked"] == [a] and [x for x, _ in routes["not_shipped"]] == [b, d] and routes["series_wide"] == []
-# A series with no setting-linked sheet keeps its unlinked setting sheets series-wide.
-assert wop.keeper_routes([c, d, e])["series_wide"] == [d]
+assert routes["linked"] == [a] and [x for x, _ in routes["not_shipped"]] == [b] and routes["named"] == [d]
+# No series-wide fallback, even in a series with no setting-linked sheet (Vikings).
+assert wop.keeper_routes([c, d, e])["series_wide"] == []
+assert wop.sheet_names("The Last Drop Saloon — setting sheet") == ["Last Drop Saloon"]
+assert wop.sheet_names("Undercity Transit / Service Spine — setting sheet") == ["Undercity Transit", "Service Spine"]
+assert wop.unit_names_sheet("Redlin says take Iva to Vael-Tor.", "Vael Tor — location studies")
+assert wop.unit_names_sheet("Two dolphins surface.", "Dolphin (animal) — animal sheet")
+assert not wop.unit_names_sheet("A dolphinarium sign.", "Dolphin (animal) — animal sheet")
 assert wop.settings_in_use({"s::i": {"settings": {"U1": ["S_x"], "U2": []}}, "s::j": {"error": "x"}}) == {"S_x"}
 # Vehicle and item sheets: case-insensitive whole-name match on the name before " — ", no parenthetical.
 assert wop.sheet_label("Thunderbreak — Encyclopedia V2 plate") == "Thunderbreak"
@@ -119,16 +129,17 @@ assert all(u["previousApproved"] is None and u["previousApprovedSkipped"] for u 
 r, m, _, _ = build("low-tide::low-tide-c04", ["LT_C04_P17"], "--skip-previous-page", "LT_C04_P18")
 assert m is None and "not in this package" in r.stderr
 
-# 4. A series with no settings[] keeps its setting sheets series-wide; character sheets go to the cast only.
+# 4. Vikings has no settings[]: nothing goes series-wide; its released story pages (they show cast) ship
+# nowhere; character sheets go to the cast only.
 ss = [r_ for r_ in keeper.values() if r_["seriesId"] == "vikings-2026" and (ROOT / r_["image"]).is_file()]
 assert ss and not any(r_.get("settings") for r_ in ss)
 r, m, order, names = build("vikings-2026::vikings-2026-s1-e04", ["VIK_S1E04_P01"])
 assert m, r.stderr
 canon = set(m["units"][0]["canonReferences"].values())
-assert sorted(k["file"] for k in m["keeper"]) == sorted(
-    {f"references/keeper/setting/{Path(r_['image']).name}" for r_ in ss if r_["type"] == "setting"} | canon)
-assert len(m["keeper"]) < len(ss), "Vikings character sheets no unit needs stay out"
-assert all("settings" not in k for k in m["keeper"])
+assert sorted(k["file"] for k in m["keeper"]) == sorted(canon | set(m["units"][0]["namedReferences"]))
+assert not any(n.startswith("references/keeper/setting/") for n in names), "released story pages stay out"
+not_shipped = {x["name"] for x in json.loads(r.stdout)["keeperNotShipped"]}
+assert any(x.startswith("Released Issue 1") for x in not_shipped)
 assert all(u["settingReferences"] == [] for u in m["units"])
 assert "Setting reference" not in order and "Previous approved page: withheld" not in order
 
@@ -171,13 +182,13 @@ records = {}
 for f in ROOT.glob("production/references/*/keeper/characters-from-released.json"):
     for e in json.loads(f.read_text())["entries"]:
         records[e["id"]] = e
-unreachable = []
+unreachable, name_routed = [], []
 for series in all_series:
     entries = [r_ for r_ in keeper.values() if r_["seriesId"] == series and (ROOT / r_["image"]).is_file()]
     index = wop.keeper_character_index(series, entries)
     handles = wop.character_handles(series)
     in_use = wop.settings_in_use(series_blocks.get(series, {}))
-    routes = wop.keeper_routes(entries, in_use)
+    routes = wop.keeper_routes(entries, in_use, wop.character_names(series))
     linked = routes["linked"]
     named_hits = set()
     unreachable += [(series, e["name"], why) for e, why in routes["not_shipped"]]
@@ -192,7 +203,7 @@ for series in all_series:
             for sid in u.get("settings", []):
                 want = [e for e in linked if sid in e["settings"]]
                 assert wop.setting_references_for([sid], linked) == want, f"{k} {unit}: setting {sid}"
-            named_hits |= {e["id"] for e in routes["named"] if wop.text_names(u.get("text"), wop.sheet_label(e["name"]))}
+            named_hits |= {e["id"] for e in routes["named"] if wop.unit_names_sheet(u.get("text"), e["name"])}
     for e in entries:
         # Keeper records stay in step with the manifest for the links the builder reads.
         if e["id"] in records:
@@ -200,6 +211,9 @@ for series in all_series:
                 assert (records[e["id"]].get(field) or []) == (e.get(field) or []), f"{e['id']}: {field} differs from its keeper record"
     unreachable += [(series, e["name"], "no unit's text names " + repr(wop.sheet_label(e["name"])))
                     for e in routes["named"] if e["id"] not in named_hits]
+    if routes["named"]:
+        name_routed.append(f"  {series}: {len(named_hits)} of {len(routes['named'])} name-routed sheets reach a unit")
+print("Keeper sheets routed by name match, per series:", *name_routed, sep="\n")
 print(f"Keeper sheets that reach no unit ({len(unreachable)}):")
 for series, name, why in unreachable:
     print(f"  {series}: {name} — {why}")
@@ -209,6 +223,15 @@ mangrove = "references/keeper/setting/mangrove-walk.png"
 r, m, order, names = build("azure-reach::azure-reach-s1-e02", ["AZR_S1E02_P01"])
 assert mangrove not in names and mangrove not in order
 assert any(x["file"] == mangrove for x in json.loads(r.stdout)["keeperNotShipped"])
+
+# Sunforge Nico (unlinked on purpose, #835) never ships by name; the Last Drop sheets do.
+r, m, order, names = build("sunforge-outlaw::sunforge-outlaw-s1-e02", ["SUN_S1E02_P01"])
+assert m, r.stderr
+assert "references/keeper/character/nico.png" not in names
+r, m, order, names = build("sunforge-outlaw::sunforge-outlaw-s1-e01", ["SUN_S1E01_P03"])
+assert m, r.stderr
+assert "references/keeper/setting/last-drop-saloon.png" in m["units"][0]["namedReferences"] or any(
+    False), m["units"][0]["namedReferences"]
 
 # 9. Rex Fleet Issue 6 P04 names the Thunderbreak: both Thunderbreak plates, no other vehicle plate,
 # no unrelated character sheet, never the a8939324 duplicate of thunderbreak-bridge.
@@ -220,7 +243,7 @@ assert units["RF_I06_P04"]["namedReferences"] == ["references/keeper/vehicle/thu
 assert units["RF_I06_P05"]["namedReferences"] == []
 assert "references/keeper/character/ella-venn.png" not in names
 assert not [n for n in names if n.startswith("references/keeper/vehicle/") and "thunderbreak" not in n]
-assert any(x["file"].endswith("a8939324-00ab-48a6-9671-b087fe026b23.png") for x in json.loads(r.stdout)["keeperNotShipped"])
+assert not any("a8939324" in n for n in names)
 
 # 8. Stardust Issue 4 recipes name SDS_* IDs; the Keeper lists @sds.* handles.
 r, m, _, _ = build("stardust-station::stardust-station-e04", ["SDS_S1E04_P01"])
