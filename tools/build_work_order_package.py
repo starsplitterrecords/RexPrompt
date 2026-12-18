@@ -23,6 +23,7 @@ Keeper references:
     package and is listed once under "Series references", as before.
   - An entry with `settings: [SETTING_ID, ...]` is a setting reference: it goes only to the
     units whose recipe `setting` is one of those IDs, listed on the unit as "Setting reference".
+    If no recipe of the series uses any of those IDs yet, it is a series reference until one does.
     (It is still used as a character sheet if its `characters` lists a unit's character.)
   - A recipe character ID (e.g. DT_Ostra9) whose characters.json `handle` (@dt.Ostra9) is in an
     entry's `characters` gets that entry as its character sheet.
@@ -132,11 +133,18 @@ def choose_size(requested, approved_drafts):
     return ("2:3" if counts["2:3"] > counts["5:8"] else "5:8"), counts
 
 
-def setting_reference_split(entries):
-    """Split Keeper entries into (series-wide, setting-linked). Setting-linked entries have a non-empty settings[]."""
-    series_wide = [e for e in entries if not e.get("settings")]
-    linked = [e for e in entries if e.get("settings")]
+def setting_reference_split(entries, in_use=None):
+    """Split Keeper entries into (series-wide, setting-linked). Setting-linked entries have a non-empty settings[]
+    naming a setting some unit of the series uses (`in_use`, when given); the rest stay series-wide."""
+    linked = [e for e in entries if e.get("settings") and (in_use is None or set(in_use) & set(e["settings"]))]
+    series_wide = [e for e in entries if e not in linked]
     return series_wide, linked
+
+
+def settings_in_use(series_issues):
+    """Every setting ID a unit of the series uses (assemble_recipes.cjs seriesCharacters output)."""
+    return {s for v in series_issues.values() if not v.get("error")
+            for ids in (v.get("settings") or {}).values() for s in ids}
 
 
 def setting_references_for(unit_settings, linked):
@@ -280,7 +288,9 @@ def main():
                 k["settings"] = r["settings"]
             k["_src"] = ROOT / r["image"]
             keeper_all.append(k)
-    series_refs, setting_linked = setting_reference_split(keeper_all)
+    series_refs, setting_linked = setting_reference_split(keeper_all, settings_in_use(series_issues))
+    for k in series_refs:  # a link no unit uses yet: listed as a series reference, without settings
+        k.pop("settings", None)
     keeper_used = set()
 
     def add_keeper(k):

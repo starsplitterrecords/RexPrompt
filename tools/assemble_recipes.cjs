@@ -6,7 +6,7 @@
 //
 // REQUEST: {"issues": {"<series>::<issue>": ["UNIT", ...]}, "seriesCharacters": ["<series>", ...]}
 // OUT:     {"issues": {key: {issueLabel, seriesName, order, units: {UNIT: {text, characters, settings} | {error}}}},
-//           "characters": {series: {"<series>::<issue>": {order: [...], units: {UNIT: [handles]}}}}}
+//           "characters": {series: {"<series>::<issue>": {order: [...], units: {UNIT: [handles]}, settings: {UNIT: [setting IDs]}}}}}
 // Runs the same code the browser runs (SHOW_MANIFEST .. safeFilePart), reading files from disk.
 const fs = require('node:fs');
 const vm = require('node:vm');
@@ -75,9 +75,9 @@ function settingIds(scene) {
     for (const issue of issues.filter(i => i.seriesId === sid)) {
       try {
         const store = await api.loadShow(issue);
-        const units = {};
-        for (const s of store.__scenes) units[s.id] = handles(s);
-        out.characters[sid][`${sid}::${issue.issueId}`] = { order: store.__scenes.map(s => s.id), units };
+        const units = {}, settings = {};
+        for (const s of store.__scenes) { units[s.id] = handles(s); settings[s.id] = settingIds(s); }
+        out.characters[sid][`${sid}::${issue.issueId}`] = { order: store.__scenes.map(s => s.id), units, settings };
       } catch (e) { out.characters[sid][`${sid}::${issue.issueId}`] = { error: e.message }; }
     }
   }
