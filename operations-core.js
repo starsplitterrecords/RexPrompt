@@ -131,5 +131,34 @@ function summary(ledger, roles) {
   };
 }
 
-return { STATUSES, OPEN, PRIORITIES, BLOCK_KINDS, EXECUTORS, now, resolve, validate, summary };
+// Dashboard views. `items` are resolved assignments (see resolve()).
+const VIEWS = ['open', 'publisher', 'agents', 'stuck'];
+const isFinished = a => a.status === 'done' || a.status === 'cancelled';
+const needsPublisher = a => !isFinished(a) && (a.role === 'publisher' || (a.rootWaitingOn || []).includes('publisher'));
+// Whether an item belongs to a view, ignoring status; inView adds "is open".
+function matchesView(a, view) {
+  if (view === 'publisher') return a.role === 'publisher' || (a.rootWaitingOn || []).includes('publisher');
+  if (view === 'agents') return a.role !== 'publisher' && a.executor?.platform !== 'image-system' && a.executor?.platform !== 'human';
+  if (view === 'stuck') return a.effectiveStatus === 'blocked' || a.executor?.platform === 'image-system' || (a.rootWaitingOn || []).includes('img');
+  return true;
+}
+const inView = (a, view) => !isFinished(a) && matchesView(a, view);
+// The ledger table: finished items only when asked for.
+const filterItems = (items, view, showFinished) => items.filter(a => (showFinished || !isFinished(a)) && matchesView(a, view));
+
+// The latest checkpoint note that starts with "NEXT: ", without the prefix.
+function nextStep(a) {
+  for (let i = (a.checkpoints || []).length - 1; i >= 0; i--) {
+    const m = /^NEXT: (.+)/s.exec(a.checkpoints[i].note || '');
+    if (m) return m[1].trim();
+  }
+  return null;
+}
+const ageDays = (iso, at = Date.now()) => Math.max(0, Math.floor((at - Date.parse(iso)) / 86400000));
+// Open items: publisher first, then priority, then least recently updated.
+const nextUp = (items, view = 'open') => items.filter(a => inView(a, view)).sort((a, b) =>
+  (needsPublisher(b) - needsPublisher(a)) || a.priority.localeCompare(b.priority) || Date.parse(a.updatedAt) - Date.parse(b.updatedAt) || a.id.localeCompare(b.id));
+const cosLine = a => `${a.id}: ${nextStep(a) || a.title} — go`;
+
+return { STATUSES, OPEN, PRIORITIES, BLOCK_KINDS, EXECUTORS, now, resolve, validate, summary, VIEWS, isFinished, needsPublisher, matchesView, inView, filterItems, nextStep, ageDays, nextUp, cosLine };
 });

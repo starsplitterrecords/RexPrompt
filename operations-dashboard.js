@@ -7,7 +7,13 @@ const LABEL = { queued: 'Queued', in_progress: 'In progress', blocked: 'Blocked'
 const chip = (text, cls) => el('span', text, 'chip ' + (cls || ''));
 const fmt = iso => iso ? new Date(iso).toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short' }) : '';
 
-let roles, byRole, items, selectedRole = '';
+let roles, byRole, items, selectedRole = '', view = 'open', nextAll = false;
+const VIEW_LABEL = { open: 'All open', publisher: 'Needs publisher', agents: 'Agents', stuck: 'Blocked or waiting on IMG' };
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) { /* no storage: state lasts for this visit */ } }
+};
+let showFinished = store.get('opsShowFinished') === '1';
 
 function roleName(id) {
   const r = byRole.get(id);
@@ -113,7 +119,8 @@ function fillSelect(id, values, label) {
 
 function table() {
   const role = $('fRole').value, status = $('fStatus').value, series = $('fSeries').value, q = $('fQuery').value.trim().toLowerCase();
-  const rows = items.filter(a =>
+  const base = VisionsOperations.filterItems(items, view, showFinished || VisionsOperations.isFinished({ status }));
+  const rows = base.filter(a =>
     (!role || a.role === role) && (!status || a.effectiveStatus === status) && (!series || a.series === series) &&
     (!q || [a.id, a.title, a.series, a.executor.context, ...(a.acceptance || [])].join(' ').toLowerCase().includes(q)));
   const body = $('rows'); body.replaceChildren();
@@ -137,10 +144,69 @@ function table() {
     td(d);
     body.append(tr);
   }
-  $('count').textContent = `${rows.length} of ${items.length} assignments`;
+  $('count').textContent = `${rows.length} of ${items.length} assignments` + (showFinished || status ? '' : ` · ${items.filter(VisionsOperations.isFinished).length} finished hidden`);
 }
 
-function render() { org(); table(); }
+async function copy(text, button) {
+  let ok = false;
+  try { await navigator.clipboard.writeText(text); ok = true; } catch (e) {
+    const t = el('textarea', text); t.style.position = 'fixed'; t.style.opacity = '0'; document.body.append(t); t.select();
+    try { ok = document.execCommand('copy'); } catch (e2) { ok = false; }
+    t.remove();
+  }
+  const label = button.textContent;
+  button.textContent = ok ? 'Copied' : 'Copy failed: ' + text;
+  setTimeout(() => { button.textContent = label; }, ok ? 1500 : 6000);
+}
+
+function copyButton(label, text) {
+  const b = el('button', label); b.type = 'button'; b.title = text;
+  b.addEventListener('click', () => copy(text, b));
+  return b;
+}
+
+function views() {
+  const box = $('views'); box.replaceChildren();
+  for (const v of VisionsOperations.VIEWS) {
+    const b = el('button', `${VIEW_LABEL[v]} (${items.filter(a => VisionsOperations.inView(a, v)).length})`);
+    b.type = 'button'; b.setAttribute('aria-pressed', String(view === v));
+    b.addEventListener('click', () => { view = v; nextAll = false; render(); });
+    box.append(b);
+  }
+  const finished = items.filter(VisionsOperations.isFinished).length;
+  $('showFinished').checked = showFinished;
+  $('showFinishedLabel').textContent = `Show finished (${finished})`;
+}
+
+function nextUp() {
+  const box = $('next'); box.replaceChildren();
+  const list = VisionsOperations.nextUp(items, view);
+  const LIMIT = 8;
+  for (const a of nextAll ? list : list.slice(0, LIMIT)) {
+    const pub = VisionsOperations.needsPublisher(a);
+    const c = el('div', null, 'card' + (pub ? ' pub' : ''));
+    const h = el('h3'); h.append(chip(a.priority, 'p-' + a.priority), document.createTextNode(` ${a.id} · ${a.title}`)); c.append(h);
+    const step = VisionsOperations.nextStep(a);
+    c.append(el('p', step ? 'Next: ' + step : 'Next step not set.', step ? '' : 'muted'));
+    const days = VisionsOperations.ageDays(a.updatedAt);
+    const meta = el('p', null, 'muted');
+    meta.append(chip(roleCode(a.role)), chip(LABEL[a.effectiveStatus], 's-' + a.effectiveStatus));
+    if (days >= 7) meta.append(chip('stale', 'stale'));
+    meta.append(document.createTextNode(` updated ${days === 0 ? 'today' : days === 1 ? '1 day ago' : days + ' days ago'}`));
+    c.append(meta);
+    const act = el('div', null, 'actions');
+    act.append(copyButton('Copy to COS', VisionsOperations.cosLine(a)));
+    if (pub) act.append(copyButton('Approve', `${a.id}: approve`), copyButton('Change…', `${a.id}: change: `));
+    c.append(act);
+    box.append(c);
+  }
+  if (!list.length) box.append(el('p', 'Nothing open in this view.', 'muted'));
+  const more = $('nextMore');
+  more.hidden = list.length <= LIMIT;
+  more.textContent = nextAll ? 'Show fewer' : `Show all ${list.length}`;
+}
+
+function render() { views(); nextUp(); org(); table(); }
 
 async function init() {
   try {
@@ -157,6 +223,8 @@ async function init() {
     fillSelect('fSeries', [...new Set(items.map(a => a.series).filter(Boolean))].sort().map(x => [x, x]), 'Series');
     ['fRole', 'fStatus', 'fSeries'].forEach(id => $(id).addEventListener('change', () => { if (id === 'fRole') selectedRole = $(id).value; render(); }));
     $('fQuery').addEventListener('input', table);
+    $('showFinished').addEventListener('change', e => { showFinished = e.target.checked; store.set('opsShowFinished', showFinished ? '1' : '0'); render(); });
+    $('nextMore').addEventListener('click', () => { nextAll = !nextAll; nextUp(); });
     render();
   } catch (e) {
     $('stamp').textContent = 'Could not load the operations ledger: ' + e.message;
