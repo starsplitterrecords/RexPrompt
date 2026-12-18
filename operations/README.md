@@ -16,7 +16,8 @@ This folder is the orchestrator's record of the Visions organization: who owns w
 Publisher: creative development, creative decisions, approvals, release authority
 └── COS: Chief of Staff, orchestrator and automation
     ├── PROD: production state, frontiers and handoffs
-    │   ├── WR: compiles the publisher's writing into RexPrompt recipes
+    │   ├── WR: creative writer and editor (drafts and edits writing for approval)
+    │   ├── DIR: direction and recipe hygiene (compiles approved writing; keeps recipes consistent)
     │   ├── IMG: image production (external image system)
     │   └── REF: Reference Keeper (external image system)
     ├── CAN: production data cleanup
