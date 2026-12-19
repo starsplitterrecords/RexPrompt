@@ -63,7 +63,7 @@ Six friends in their early thirties, in a city that works and does not need them
 - **Quips that answer quips** and change nothing. Reaction lines that only grade a joke: "You're impossible." "You're unbearable." "You ruin everything with facts."
 - **Speeches about society, technology or the generation.** No slogans and no "X. Not Y." lines. Nobody says what the District means.
 - **Nicole as explainer, chaperone or conscience.**
-- **Signs that nobody would write.** Runners paint places, warnings, insults and jokes ("SOFT FLOOR — DO NOT TRUST", "MATT'S CUT"). Developers printed promises ("MOVE WITHOUT LIMITS"). The city stenciled codes ("SECTOR 14 / TRANSIT LOOP C"). Nobody paints a duration, because the tide moves about fifty minutes a day and any painted time is wrong by tomorrow. Nobody out there says "hold." Runners mark against the tide itself, which is true every day (proposed for C02 P03: "UNDER AT HALF" replacing "TIDE HOLD 2H").
+- **Signs that nobody would write.** Runners paint places, warnings, insults and jokes ("SOFT FLOOR — DO NOT TRUST", "MATT'S CUT"). Developers printed promises ("MOVE WITHOUT LIMITS"). The city stenciled codes ("SECTOR 14 / TRANSIT LOOP C"). Nobody paints a duration, because the tide moves about fifty minutes a day and any painted time is wrong by tomorrow. Nobody out there says "hold." Runners mark against the tide itself, which is true every day (C02 P03: "UNDER AT HALF" replacing "TIDE HOLD 2H").
 - **Teenage regression, monsters, a hidden secret at the center.**
 
 *Approved by the publisher 2026-12-19.*
