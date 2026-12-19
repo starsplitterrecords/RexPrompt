@@ -35,6 +35,12 @@ The publisher, 2026-12-19: "the new azr voice is tending towards random numerica
 
 A count, a duration or an age makes a line look concrete without telling the reader anything. Concrete detail comes from things, habits, places and people: the man who returns a ham every Tuesday, the stain everyone calls "the lake," "I have a bucket." Use a number only when the story turns on it, such as a count the plot depends on or a deadline the scene runs against, and then only once. Never use one to show how long someone has done something, how many times, or how old they were. If a line still works with the number taken out, take it out.
 
+### Stock beats
+
+The publisher, 2026-12-19: "\"you've worked too late last night\" has shown up in every one also."
+
+Some beats show up in every series because they are the easy way to show that people care: someone worked too late, slept at the desk, was the last one out, hasn't eaten, is told to go home and get some sleep. Scenes drift to one in the morning or before dawn for the same reason. Don't use them. Show care with something only these two people would say or do, about their work, a habit, a thing in the room or someone else they both know. Set a scene at night only when the story needs night.
+
 Signs and wall text follow the same rule. Text on a wall must make sense to the people who wrote it and to the reader.
 
 ## Comps by series
