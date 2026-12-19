@@ -28,29 +28,29 @@ Six friends in their early thirties, in a city that works and does not need them
 ## Model exchanges
 
 **1. Quiet scene: Harbor Market roof, late, drying socks on a vent.** *Chris talks his way around the thing. Ryan picks up the one useful detail.*
-> **CHRIS:** Okay, full disclosure, the last person who taught me a knot was my dad. It was a tie, for my grandpa's funeral, and he had to stand behind me at the bathroom mirror because he couldn't do it facing me. Then I just loosened it and pulled it over my head for like a year so I'd never have to tie it again.
+> **CHRIS:** Okay, full disclosure, the last person who taught me a knot was my dad. It was a tie, for my grandpa's funeral, and he had to stand behind me at the bathroom mirror because he couldn't do it facing me. Then I just loosened it and pulled it over my head every time after, so I'd never have to tie it again.
 > **RYAN:** That's your problem, then. You learned it in a mirror. You're doing everything backwards. Turn it around and go over, then under.
 > *(Chris turns the strap around and tries it Ryan's way. It holds. He looks at it for a long time.)*
 > **CHRIS:** Huh.
 > **RYAN:** Do the other sock.
 
 **2. The threat, inland (the bar).** *Kevin tells a small story about being unneeded. Chris answers with his own, and Nicole moves it.*
-> **KEVIN:** So they stopped sending me the flood forecast to sign off on. Which, fine, I wasn't changing anything. The last time I changed a number was March, and it turned out I was wrong. But I'd still sit with it for an hour first, like it was mine. Now it just goes out. I found out from the bus app.
+> **KEVIN:** So they stopped sending me the flood forecast to sign off on. Which, fine, I wasn't changing anything. The last time I changed a number, it turned out I was wrong. But I'd still sit with it over my lunch first, like it was mine. Now it just goes out. I found out from the bus app.
 > **CHRIS:** The bus app knew before you. That's honestly the worst thing I've heard this year, and I freelance. A client sent my code back last week with a note that said "Thanks, we'll take it from here," and "here" was a program. They thanked me by name, though. Very warmly.
-> **NICOLE:** Low's at two on Friday. Really low. I looked at it like six times today.
+> **NICOLE:** Low's at two on Friday. Really low. I've got it on my lock screen.
 > *(Kevin turns his glass all the way around on the bar.)*
 > **KEVIN:** Yeah. I saw.
 
 **3. The edge (the Glass Rail, first look down).** *Nicole works out loud what she's feeling. Matt answers the wrong part.*
-> **NICOLE:** Okay, my heart's doing the thing. The thing it did when I was nine and my uncle let me ride in the back of the pickup on the logging road, and my mom found out and didn't talk to him till Christmas. I haven't felt that since. I didn't even know I missed it.
+> **NICOLE:** Okay, my heart's doing the thing. The thing it did when my uncle let me ride in the back of the pickup on the logging road, and my mom found out and didn't talk to him till Christmas. I haven't felt that since. I didn't even know I missed it.
 > **MATT:** If you want to go back, we go back. Nobody's going to say anything about it. I'll walk you myself.
 > **NICOLE:** Matt, I'm not asking to go back. I'm asking you to stop talking for a minute so I can stand here.
 > *(She leans out a little farther.)*
 
 **4. The walk (crossing the flats).** *A dumb argument with Justin's whole heart in it.*
 > **JUSTIN:** Worst thing you ever ate. Go.
-> **CHRIS:** Your mom's lasagna. And I'm not being a jerk, I've been eating at your mom's since I was ten, but she put raisins in it, man. In a lasagna. At my birthday. I ate two pieces so she wouldn't feel bad, and I thought about it the whole way home.
-> **JUSTIN:** They were craisins. And she made it that way for you because you said you liked sweet stuff in fifth grade, and she never forgot it. That's the kind of person she is. She still asks about you, by the way. Every time.
+> **CHRIS:** Your mom's lasagna. And I'm not being a jerk, I've had a chair at your mom's table my whole life, but she put raisins in it, man. In a lasagna. At my birthday. I had seconds so she wouldn't feel bad, and I thought about it the whole way home.
+> **JUSTIN:** They were craisins. And she made it that way for you because you said you liked sweet stuff when you were a kid, and she never forgot it. That's the kind of person she is. She still asks about you, by the way. Every time.
 > **KEVIN:** Left of the piling, guys. Left. The left one.
 > *(Nobody stops talking. Everybody goes left.)*
 > **CHRIS:** ...Tell her I said hi.
@@ -59,6 +59,8 @@ Six friends in their early thirties, in a city that works and does not need them
 
 - **Operations vocabulary in anyone's mouth:** records, windows, sequences, inspections, reviews, verify, authorize, hold(s), protocol, clearance, compliance, buffer, model, "tabletop". These words belong on inland screens, where they show how little the city needs our six. A character uses one only when the scene is about that thing (Kevin briefing a rescue worker in C06 P02). "Window" means glass only.
 - **Clock talk as dialogue:** one time call per page at most. The tide is the clock. Show it in water, light and Kevin's face.
+- **Numbers as texture.** The tide is the only clock that matters. Otherwise a count, a duration or an age looks concrete and tells the reader nothing: how many years they've had the booth, how old someone was, how many times they checked. Use the thing, the habit, the place or the person instead ("I've got it on my lock screen," the chart taped to Kevin's monitor). A number stays only when the story turns on it, and then once.
+- **Stock late-night beats.** Working late, "still here," not going home, "when did you last eat," "go home, get some sleep," "work in the morning." The night runs are the setting, and nobody needs to say what time it is or that they're tired. Give them something specific to the person and the place.
 - **Clipped volleys and question-and-answer scenes.** A page of one-sentence turns, or a scene that moves by question, answer and capper. Write the long turn and let the short one answer it.
 - **Quips that answer quips** and change nothing. Reaction lines that only grade a joke: "You're impossible." "You're unbearable." "You ruin everything with facts."
 - **Speeches about society, technology or the generation.** No slogans and no "X. Not Y." lines. Nobody says what the District means.
@@ -66,4 +68,4 @@ Six friends in their early thirties, in a city that works and does not need them
 - **Signs that nobody would write.** Runners paint places, warnings, insults and jokes ("SOFT FLOOR — DO NOT TRUST", "MATT'S CUT"). Developers printed promises ("MOVE WITHOUT LIMITS"). The city stenciled codes ("SECTOR 14 / TRANSIT LOOP C"). Nobody paints a duration, because the tide moves about fifty minutes a day and any painted time is wrong by tomorrow. Nobody out there says "hold." Runners mark against the tide itself, which is true every day (C02 P03: "UNDER AT HALF" replacing "TIDE HOLD 2H").
 - **Teenage regression, monsters, a hidden secret at the center.**
 
-*Approved by the publisher 2026-12-19.*
+*Approved by the publisher 2026-12-19; numbers and stock-beats fixes approved 2026-12-19.*
