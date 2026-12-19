@@ -29,6 +29,12 @@ Do all five steps before writing a line for a series.
 
 Records, windows, sequences, inspections, reviews, verify, authorize, holds, protocol, clearance, compliance. Use one only when a scene is genuinely about that thing and the word means something there. "Window" means glass only.
 
+### Numbers are not specificity
+
+The publisher, 2026-12-19: "the new azr voice is tending towards random numerical specificity (maybe other series are also. I've wanted to do this since 9, 12 minutes, where did 28 go, 6 months..."
+
+A count, a duration or an age makes a line look concrete without telling the reader anything. Concrete detail comes from things, habits, places and people: the man who returns a ham every Tuesday, the stain everyone calls "the lake," "I have a bucket." Use a number only when the story turns on it, such as a count the plot depends on or a deadline the scene runs against, and then only once. Never use one to show how long someone has done something, how many times, or how old they were. If a line still works with the number taken out, take it out.
+
 Signs and wall text follow the same rule. Text on a wall must make sense to the people who wrote it and to the reader.
 
 ## Comps by series
