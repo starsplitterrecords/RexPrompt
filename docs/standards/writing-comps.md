@@ -44,6 +44,7 @@ Signs and wall text follow the same rule. Text on a wall must make sense to the 
 | Low Tide | The Walking Dead (without the horror), Stand By Me, Point Break, Fight Club (its feelings, adjusted for society after AI; no violence) |
 | Azure Reach | Community (Dan Harmon), Superstore, Abbott Elementary, Mythic Quest |
 | Sunforge Outlaw | Firefly, Deadwood, Quantum Leap, Justified |
+| Backyard Rockets | Knight Rider, Leverage, The Martian, Erin Brockovich (trial set, 12-19); Mark Rober as the influence for how the crew builds, tests and explains |
 
 ### Low Tide, in the publisher's words (2026-12-19)
 
