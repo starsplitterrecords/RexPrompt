@@ -5,8 +5,8 @@
     "loadedConfigurations": 125,
     "distinctSeries": 26,
     "registeredRecipeUnitsAcrossConfigurations": 3526,
-    "matchedApprovedUnitsAcrossConfigurations": 580,
-    "approvedDraftRecords": 580,
+    "matchedApprovedUnitsAcrossConfigurations": 586,
+    "approvedDraftRecords": 586,
     "keeperReferenceRecords": 469,
     "releasedLinkRecords": 153,
     "completeBookInventories": 114
@@ -164,7 +164,7 @@
       "seriesId": "echoes-forgotten-war",
       "registeredConfigurations": 9,
       "registeredUnits": 310,
-      "approvedUnits": 29,
+      "approvedUnits": 31,
       "keeperReferences": 39,
       "releaseLinkRecords": 0,
       "hasVisualSource": true,
@@ -177,7 +177,7 @@
         {
           "showId": "echoes-forgotten-war-s1-e01",
           "registeredUnits": 24,
-          "approvedUnits": 22
+          "approvedUnits": 24
         },
         {
           "showId": "echoes-forgotten-war-s1-e02",
@@ -317,7 +317,7 @@
       "seriesId": "rex-fleet",
       "registeredConfigurations": 12,
       "registeredUnits": 314,
-      "approvedUnits": 116,
+      "approvedUnits": 119,
       "keeperReferences": 99,
       "releaseLinkRecords": 22,
       "hasVisualSource": true,
@@ -350,7 +350,7 @@
         {
           "showId": "rex-fleet-i06",
           "registeredUnits": 21,
-          "approvedUnits": 0
+          "approvedUnits": 3
         },
         {
           "showId": "rex-fleet-i07",
@@ -856,7 +856,7 @@
       "seriesId": "vikings-2026",
       "registeredConfigurations": 12,
       "registeredUnits": 292,
-      "approvedUnits": 88,
+      "approvedUnits": 89,
       "keeperReferences": 22,
       "releaseLinkRecords": 18,
       "hasVisualSource": true,
@@ -884,7 +884,7 @@
         {
           "showId": "vikings-2026-s1-e05",
           "registeredUnits": 24,
-          "approvedUnits": 0
+          "approvedUnits": 1
         },
         {
           "showId": "vikings-2026-s1-e06",
@@ -2407,8 +2407,8 @@
       "issueLabel": "Issue 6",
       "unitLabel": "PAGE",
       "registeredUnits": 21,
-      "approvedUnits": 0,
-      "notInApprovedDraftManifest": 21,
+      "approvedUnits": 3,
+      "notInApprovedDraftManifest": 18,
       "canonicalSource": "RexPrompt registered recipe",
       "draftAuthority": "RexPrompt approved-draft manifest",
       "recipeIds": [
@@ -2434,7 +2434,11 @@
         "RF_I06_EDITOR_ENDMATTER",
         "RF_I06_EDITOR_CLOSE"
       ],
-      "approvedRecipeIds": [],
+      "approvedRecipeIds": [
+        "RF_I06_COVER",
+        "RF_I06_P01",
+        "RF_I06_P07"
+      ],
       "unmatchedApprovedIds": [],
       "sourceFiles": [
         "data/shows/rex-fleet-s1/pages_base.json"
@@ -2472,14 +2476,14 @@
         }
       ],
       "examplesMissing": [
-        "RF_I06_COVER",
         "RF_I06_EDITOR_OPEN",
         "RF_I06_CAST",
-        "RF_I06_P01",
         "RF_I06_P02",
         "RF_I06_P03",
         "RF_I06_P04",
-        "RF_I06_P05"
+        "RF_I06_P05",
+        "RF_I06_P06",
+        "RF_I06_P08"
       ]
     },
     {
@@ -4718,8 +4722,8 @@
       "issueLabel": "Issue 5 — The Neighborhood",
       "unitLabel": "PAGE",
       "registeredUnits": 24,
-      "approvedUnits": 0,
-      "notInApprovedDraftManifest": 24,
+      "approvedUnits": 1,
+      "notInApprovedDraftManifest": 23,
       "canonicalSource": "RexPrompt registered recipe",
       "draftAuthority": "RexPrompt approved-draft manifest",
       "recipeIds": [
@@ -4748,7 +4752,9 @@
         "VIK_S1E05_P23",
         "VIK_S1E05_P24"
       ],
-      "approvedRecipeIds": [],
+      "approvedRecipeIds": [
+        "VIK_S1E05_P10"
+      ],
       "unmatchedApprovedIds": [],
       "sourceFiles": [
         "data/shows/vikings-2026-s1/covers.json",
@@ -9222,8 +9228,8 @@
       "issueLabel": "Issue 1 — The Weight of Dead Iron",
       "unitLabel": "PAGE",
       "registeredUnits": 24,
-      "approvedUnits": 22,
-      "notInApprovedDraftManifest": 2,
+      "approvedUnits": 24,
+      "notInApprovedDraftManifest": 0,
       "canonicalSource": "RexPrompt registered recipe",
       "draftAuthority": "RexPrompt approved-draft manifest",
       "recipeIds": [
@@ -9254,6 +9260,8 @@
       ],
       "approvedRecipeIds": [
         "EFW_S1E01_COVER",
+        "EFW_S1E01_EDITOR_OPEN",
+        "EFW_S1E01_S01",
         "EFW_S1E01_S02",
         "EFW_S1E01_S03",
         "EFW_S1E01_S04",
@@ -9282,10 +9290,7 @@
         "data/shows/echoes-forgotten-war-s1/scenes_e01.json"
       ],
       "sourceOverlays": [],
-      "examplesMissing": [
-        "EFW_S1E01_EDITOR_OPEN",
-        "EFW_S1E01_S01"
-      ]
+      "examplesMissing": []
     },
     {
       "showId": "echoes-forgotten-war-s1-e02",
@@ -10878,11 +10883,8 @@
     {
       "key": "echoes-forgotten-war::echoes-forgotten-war-s1-e01",
       "expectedUnits": 24,
-      "approvedUnits": 22,
-      "missingUnits": [
-        "EFW_S1E01_EDITOR_OPEN",
-        "EFW_S1E01_S01"
-      ]
+      "approvedUnits": 24,
+      "missingUnits": []
     },
     {
       "key": "echoes-forgotten-war::echoes-forgotten-war-s1-e02",
@@ -12228,18 +12230,15 @@
     {
       "key": "rex-fleet::rex-fleet-i06",
       "expectedUnits": 21,
-      "approvedUnits": 0,
+      "approvedUnits": 3,
       "missingUnits": [
-        "RF_I06_COVER",
         "RF_I06_EDITOR_OPEN",
         "RF_I06_CAST",
-        "RF_I06_P01",
         "RF_I06_P02",
         "RF_I06_P03",
         "RF_I06_P04",
         "RF_I06_P05",
         "RF_I06_P06",
-        "RF_I06_P07",
         "RF_I06_P08",
         "RF_I06_P09",
         "RF_I06_P10",
@@ -13272,7 +13271,7 @@
     {
       "key": "vikings-2026::vikings-2026-s1-e05",
       "expectedUnits": 24,
-      "approvedUnits": 0,
+      "approvedUnits": 1,
       "missingUnits": [
         "VIK_S1E05_P01",
         "VIK_S1E05_P02",
@@ -13283,7 +13282,6 @@
         "VIK_S1E05_P07",
         "VIK_S1E05_P08",
         "VIK_S1E05_P09",
-        "VIK_S1E05_P10",
         "VIK_S1E05_P11",
         "VIK_S1E05_P12",
         "VIK_S1E05_P13",
