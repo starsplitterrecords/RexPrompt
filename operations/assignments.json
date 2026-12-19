@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-18T19:16:11Z",
+  "updatedAt": "2026-12-19T12:33:11Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -999,7 +999,7 @@
       "role": "eng",
       "series": null,
       "priority": "P3",
-      "status": "in_progress",
+      "status": "blocked",
       "executor": {
         "platform": "claude-code",
         "context": "Claude Code session"
@@ -1013,7 +1013,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-12-18T19:16:10Z",
+      "updatedAt": "2026-12-19T12:32:13Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -1080,8 +1080,20 @@
           "by": "cos",
           "status": "in_progress",
           "note": "NEXT: ENG delivers the storage comparison plan (plan only) with a recommended destination for the publisher to choose."
+        },
+        {
+          "at": "2026-12-19T12:32:13Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on publisher: ENG's plan is merged (#840, 2f24972b: operations/storage-move-plan.md, plan only). NEXT: publisher decides whether to create the private RexPrompt-drafts-01 repository for the storage move; ENG builds only after that."
         }
-      ]
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "publisher-decision",
+        "detail": "ENG's plan is merged (#840, 2f24972b: operations/storage-move-plan.md, plan only). NEXT: publisher decides whether to create the private RexPrompt-drafts-01 repository for the storage move; ENG builds only after that.",
+        "since": "2026-12-19T12:32:13Z"
+      }
     },
     {
       "id": "OPS-0019",
@@ -2601,7 +2613,7 @@
       "role": "img",
       "series": "azure-reach",
       "priority": "P2",
-      "status": "blocked",
+      "status": "in_progress",
       "executor": {
         "platform": "image-system",
         "context": "Image production system"
@@ -2617,7 +2629,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T21:18:49Z",
-      "updatedAt": "2026-12-18T19:16:08Z",
+      "updatedAt": "2026-12-19T12:31:23Z",
       "checkpoints": [
         {
           "at": "2026-11-28T21:18:49Z",
@@ -2672,14 +2684,20 @@
           "by": "cos",
           "status": "blocked",
           "note": "NEXT: PROD sends AZR I1 redraw parts 1-3 (cover in part 3) when the AZR I2 relight (OPS-0166) returns."
+        },
+        {
+          "at": "2026-12-19T12:31:23Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Audit 12-19: the AZR I2 relight closed 12-18 (8 accepts, cf9f468b) and AZR I1 redraw parts 1-3 (cover in part 3) are in IMG 1-OUT, marked sent 12-18 (/home/user/IMG/INDEX.md, reported state). Dependency met."
+        },
+        {
+          "at": "2026-12-19T12:31:23Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "NEXT: IMG returns azure-reach-s1__2026-12-18-redraw parts 1-3; QA dispositions them; the publisher approves each page."
         }
-      ],
-      "blockedBy": {
-        "on": "OPS-0166",
-        "kind": "dependency",
-        "detail": "AZR I1 redraw parts 1-3 (cover now in part 3, publisher 12-18 \"redraw\") send when the AZR I2 relight (OPS-0166) returns.",
-        "since": "2026-12-18T19:16:08Z"
-      }
+      ]
     },
     {
       "id": "OPS-0048",
@@ -3555,7 +3573,7 @@
         "RexPrompt PR #509"
       ],
       "createdAt": "2026-11-30T18:07:04Z",
-      "updatedAt": "2026-12-18T17:55:53Z",
+      "updatedAt": "2026-12-19T12:31:34Z",
       "checkpoints": [
         {
           "at": "2026-11-30T18:07:04Z",
@@ -3604,6 +3622,12 @@
           "by": "cos",
           "status": "blocked",
           "note": "Blocked on img: NEXT: IMG returns RF I3 P09-P10 (12-18 package in 1-OUT); QA dispositions it and the publisher approves a P10 that replaces the RF_I03_P11 copy, which clears the last of the 7 duplicates."
+        },
+        {
+          "at": "2026-12-19T12:31:34Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Audit 12-19: RF_I03_P09 regenerated and stored in d2f7ac35. RF_I03_P10 rejected at QA 12-18; out as a text-only edit instruction 12-19 (OPS-0220). issue_readiness at 08446885 still reports RF_I03_P10 = RF_I03_P11 (byte-identical), the last of the 7 duplicates."
         }
       ],
       "blockedBy": {
@@ -8159,7 +8183,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-12T12:31:53Z",
-      "updatedAt": "2026-12-18T03:23:39Z",
+      "updatedAt": "2026-12-19T12:32:13Z",
       "checkpoints": [
         {
           "at": "2026-12-12T12:31:53Z",
@@ -8178,6 +8202,12 @@
           "by": "cos",
           "status": "queued",
           "note": "NEXT: IMG returns FOD_V01_S25 from the package sent 12-17; the publisher approves it before 2026-12-24."
+        },
+        {
+          "at": "2026-12-19T12:32:13Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Audit 12-19: FoD strips 18 (6524b4d) and 19 (a41f154) released on Visions; the schedule (24 strips) ends 12-24. FOD_V01_S25 is still not stored (V01 24/25 at 08446885); package forces-of-darkness-llc-v01__2026-12-14 sent 12-17 (reported). WEB extends the schedule after approval (OPS-0226)."
         }
       ]
     },
@@ -8689,7 +8719,7 @@
         "IMG/1-OUT azure-reach-s1-e02__2026-12-12-repair, QA PASS (P13 whole-page re-letter per 12-08 pass)"
       ],
       "createdAt": "2026-12-12T16:45:17Z",
-      "updatedAt": "2026-12-18T17:55:53Z",
+      "updatedAt": "2026-12-19T12:31:33Z",
       "checkpoints": [
         {
           "at": "2026-12-12T16:45:17Z",
@@ -8714,6 +8744,18 @@
           "by": "cos",
           "status": "in_progress",
           "note": "NEXT: the AZR I2 relight package went to 1-OUT 12-18; IMG returns P09 and the relit pages for publisher approval. RexPrompt #827 (merged 12-18, 3203fa26) points the AZR rendering canon at bright I2 P10 and P12-P22 in shows.json generationLines and AZR_PRODUCTION_CORE (144 AZR units changed)."
+        },
+        {
+          "at": "2026-12-19T12:31:33Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Audit 12-19: relight return closed 12-18; AZR_S1E02_P01-P06, P08, P11 stored as replacements in cf9f468b (P01 publisher-approved, seven COS-accepted after QA). P07 (Guest 2 hair) and P09 (chest logos) are out in azure-reach-s1-e02__2026-12-18-relight-fix (1-OUT, reported). P14 and P19 re-letters are open readiness items, not yet packaged."
+        },
+        {
+          "at": "2026-12-19T12:31:33Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "NEXT: IMG returns P07 and P09 from the relight-fix; PROD packages the P14 and P19 re-letters; then WEB rebuilds Visions #183 (OPS-0198)."
         }
       ]
     },
@@ -8742,7 +8784,7 @@
       ],
       "evidence": [],
       "createdAt": "2026-12-12T16:45:17Z",
-      "updatedAt": "2026-12-18T17:55:53Z",
+      "updatedAt": "2026-12-19T12:31:34Z",
       "checkpoints": [
         {
           "at": "2026-12-12T16:45:17Z",
@@ -8773,6 +8815,18 @@
           "by": "cos",
           "status": "in_progress",
           "note": "NEXT: Echoes I1 package sent to 1-OUT 12-18 (the 12-10 zip is voided); IMG returns it. Still owed after this package: S08, S15, S17, S20 and EDITOR_CLOSE."
+        },
+        {
+          "at": "2026-12-19T12:31:34Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Audit 12-19: Batch-01 partial return. Accepted and stored in d2f7ac35: EFW_S1E01_EDITOR_OPEN, S01 (first drafts), S06, S13, S14 (re-letter replacements); Echoes I1 now 24/24 by count. S12 rejected; the publisher received text-only edit instructions 12-19 (OPS-0220). Still out from this package: S10, S11, S16, S18. Still owed after it: S08, S15, S17, S20 re-letters and EDITOR_CLOSE redraw."
+        },
+        {
+          "at": "2026-12-19T12:31:34Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "NEXT: IMG returns S10, S11, S16, S18 and the S12 text-only edit; QA dispositions; the publisher approves."
         }
       ]
     },
@@ -9336,7 +9390,7 @@
       "role": "publisher",
       "series": "echoes-forgotten-war",
       "priority": "P2",
-      "status": "in_progress",
+      "status": "done",
       "executor": {
         "platform": "human",
         "context": null
@@ -9348,9 +9402,11 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "COS verified f83ef336 (+86df6a98 restoring swept .pyc files), 12-18: publisher-approved cleaned General Mero sheet stored as keeper/character/mero.png (key echoes-forgotten-war::character::mero, @ech.mero), old dark-armor mero.jpg removed; ruling recorded in the commit. The characters.json visualAnchor wording is a separate WR follow-up."
+      ],
       "createdAt": "2026-12-13T19:03:16Z",
-      "updatedAt": "2026-12-18T19:16:11Z",
+      "updatedAt": "2026-12-19T12:31:23Z",
       "checkpoints": [
         {
           "at": "2026-12-13T19:03:16Z",
@@ -9387,6 +9443,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "NEXT: PROD finishes the three-variant General Mero reference package for the image system; IMG returns it; the publisher picks."
+        },
+        {
+          "at": "2026-12-19T12:31:23Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
@@ -10192,7 +10254,7 @@
         "Visions #182 (Rex Fleet I4: 36 reader pages 23-58, PDF 36 pp) + RexPrompt #779; Visions #183 (Azure Reach I2: editor/teaser in reader+PDF, 24 reader pages 25-48, PDF cover+24) + RexPrompt #780; Visions #184 (Sunforge I1 series launch, Azure Reach layout, 24 reader pages 1-24, PDF cover+24; status/currentRelease/homepage unchanged) + RexPrompt #781. All unmerged, date 2099-12-31. npm ci/check/build, deep-release-audit --strict, Playwright clock 2100, PDF images byte-identical: pass. Blockers listed in each PR: RF I4 re-letter P01/P06/P08 + dialogue pass P05/P08/P12/P14/P18/P22/P25/P29/P30, I2/I3 gap renumbers I4, stale #164 collides; AZR I2 P01-P09/P11 superseded script (option A undelivered), P09 FIX-8 still at IMG, P14/P19 re-letter; SUN I1 OPS-0075 mostly open (P16-P20 slot mapping, FIX-3 P01 KAEL, FIX-4 P10), dialogue-pass re-letters, P08 992x1586 among 2400x3840, SUN-R9 copy. Publisher: merge N, dates, titles, current release, Sunforge status flip."
       ],
       "createdAt": "2026-12-14T21:11:27Z",
-      "updatedAt": "2026-12-18T19:16:11Z",
+      "updatedAt": "2026-12-19T12:32:13Z",
       "checkpoints": [
         {
           "at": "2026-12-14T21:11:27Z",
@@ -10241,6 +10303,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "NEXT: WEB updates Visions #183 with the title \"Issue 02: Retrieval Souvenirs\" and marks #182 (RF I4) held until RF I2 and I3 are out; WEB rebuilds #183 once the AZR I2 relight returns (OPS-0166) are approved. No release date before then."
+        },
+        {
+          "at": "2026-12-19T12:32:13Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Audit 12-19: the AZR I2 title 'Retrieval Souvenirs' is recorded in RexPrompt (data/shows/azure-reach-s1/season_one_plan.json, covers.json); Visions #183 head 02ccd6c2 (last updated 12-14) still titles it 'Issue 02'. AZR I2 relight: 8 of 10 stored (cf9f468b); P07/P09 fix and P14/P19 re-letters still owed (OPS-0166)."
         }
       ]
     },
@@ -10830,7 +10898,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-15T15:35:24Z",
-      "updatedAt": "2026-12-18T19:16:11Z",
+      "updatedAt": "2026-12-19T12:32:26Z",
       "checkpoints": [
         {
           "at": "2026-12-15T15:35:24Z",
@@ -10885,6 +10953,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "NEXT: WR writes back VIK I2 P04 (platform) and the RF I2-I12 cast recipes; COS confirms the exact VIK I2 P07 lines for Bjorn and Carrie with the publisher; QA dispositions the next returns."
+        },
+        {
+          "at": "2026-12-19T12:32:26Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Audit 12-19: the open VIK I2 P07 question (b) is now its own publisher item, OPS-0227."
         }
       ]
     },
@@ -10909,7 +10983,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-18T03:23:49Z",
-      "updatedAt": "2026-12-18T17:55:53Z",
+      "updatedAt": "2026-12-19T12:31:34Z",
       "checkpoints": [
         {
           "at": "2026-12-18T03:23:49Z",
@@ -10928,6 +11002,18 @@
           "by": "cos",
           "status": "in_progress",
           "note": "NEXT: 12-18 packages sent to 1-OUT: rex-fleet-i05 parts 1-3, shattering-i02 parts 1-3, stardust-station-e03 parts 1-3, rex-fleet-i06 part 1 and vikings-2026-e05 part 1. IMG returns them; QA dispositions each return. HELD: low-tide-c02 parts 1-3, sent automatically once the C02 state references return (OPS-0210)."
+        },
+        {
+          "at": "2026-12-19T12:31:34Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Audit 12-19: Batch-01 partial return. Stored in d2f7ac35: VIK_S1E05_P10, RF_I06_COVER, RF_I06_P01, RF_I06_P07. Rejected, out as text-only edit instructions 12-19 (OPS-0220): VIK E05 P02, P03, P04, P06, P07; RF I06 P05, P06, P08. Still out: VIK E05 P01, P05, P08, P09; RF I06 EDITOR_OPEN, P02, P03, P04; all of rex-fleet-i05, shattering-i02, stardust-station-e03. #845 (d80b6615) added the missing cast IDs on VIK E05 P02/P08 (Rafi) and RF I06 P06 (Trade, Fear)."
+        },
+        {
+          "at": "2026-12-19T12:31:34Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "NEXT: IMG returns the still-out units; QA dispositions each; the publisher approves. LT C02 parts 1-3 stay held for the C02 state references (OPS-0210)."
         }
       ]
     },
@@ -10999,7 +11085,7 @@
       "role": "eng",
       "series": "rex-fleet",
       "priority": "P3",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": "RexPrompt #824: RF spin-offs (Academy x6, Aegis Vigil, Crimson Warden, Full Performance, Ghostwind Arrow, Glass Horizon, Slip Knife, Stormwell Archive, Reach Resolve) have 0 Keeper entries; Full Performance uses @starsplit.* handles 100+ times; Stormwell and Anomalies use Selene Stormwell and Jia Morgan. The builder reads only the unit's own seriesId."
@@ -11012,15 +11098,23 @@
       ],
       "approvalBoundary": "Proposal first; the publisher decides whether spin-offs share Rex Fleet sheets.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "COS verified RexPrompt #842 (e45b4a34, ship plates) and #843 (27a9abdb, character sheets), merged 12-18/12-19 under publisher rulings \"we can put them in the keepers for the spinoffs\" and \"yes do the character sheets\": spin-off keepers carry byte-identical RF plates and sheets routed by name and cast; builder unchanged; CI (Security and production integrity, Validate page assembly) green on both merge commits."
+      ],
       "createdAt": "2026-12-18T17:56:10Z",
-      "updatedAt": "2026-12-18T17:56:10Z",
+      "updatedAt": "2026-12-19T12:31:23Z",
       "checkpoints": [
         {
           "at": "2026-12-18T17:56:10Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-19T12:31:23Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
@@ -11061,7 +11155,7 @@
       "role": "img",
       "series": "azure-reach",
       "priority": "P2",
-      "status": "in_progress",
+      "status": "done",
       "executor": {
         "platform": "image-system",
         "context": "All seven sheets are cut from the dark Issue 1; RexPrompt #827 moved rendering canon to I2 P10 and P12-P22. Publisher question 12-18; COS recommends one small reference package so the I1 redraw (OPS-0047) and I3 use the new sheets."
@@ -11074,9 +11168,11 @@
       ],
       "approvalBoundary": "Creative approval is the publisher's.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "COS verified dc05ed04 (12-18): the seven AZR Keeper sheets maya, sal, pip, julian, fleur, kyler, beatrice replaced in production/references/azure-reach/keeper/character/ (all 1536x1024 PNG, same keys and characters[] links), reference-keeper-manifest.json and characters-from-released.json updated together; commit records the publisher's 12-18 acceptance (\"azr sheets accept\")."
+      ],
       "createdAt": "2026-12-18T17:56:10Z",
-      "updatedAt": "2026-12-18T19:16:09Z",
+      "updatedAt": "2026-12-19T12:31:23Z",
       "checkpoints": [
         {
           "at": "2026-12-18T17:56:10Z",
@@ -11101,6 +11197,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "NEXT: PROD finishes the seven-sheet AZR reference package for the image system; IMG returns seven sheets; the publisher accepts them before they replace the Keeper entries."
+        },
+        {
+          "at": "2026-12-19T12:31:23Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
@@ -11158,6 +11260,415 @@
         "detail": "NEXT: publisher reads V03 and replies 'FoD V03: approve' or sends notes (12-18 questions sheet). Deadline: approved and drawn by 2027-01-19.",
         "since": "2026-12-18T17:56:23Z"
       }
+    },
+    {
+      "id": "OPS-0219",
+      "title": "Weekly production audit for 2026-12-19",
+      "role": "cos",
+      "series": null,
+      "priority": "P1",
+      "status": "review",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt 08446885 · StarSplitterVisions a41f154",
+      "acceptance": [
+        "operations/audits/2026-12-19.md saved",
+        "production/CONTROL_BOARD.md regenerated, or its staleness reported",
+        "Findings converted into ledger assignments"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [
+        "operations/audits/2026-12-19.md and ledger reconciliation on branch ops/weekly-audit-20261219; production/CONTROL_BOARD.md not regenerated (no generator exists; OPS-0229)"
+      ],
+      "createdAt": "2026-12-19T12:31:23Z",
+      "updatedAt": "2026-12-19T12:33:11Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-19T12:31:23Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-19T12:31:23Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Started"
+        },
+        {
+          "at": "2026-12-19T12:33:11Z",
+          "by": "cos",
+          "status": "review",
+          "note": "Submitted for review"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0220",
+      "title": "Batch-01 rejects as text-only edit instructions (12-19, new route): EFW I1 S12; VIK E05 P02, P03, P04, P06, P07; RF I06 P05, P06, P08; RF I03 P10",
+      "role": "img",
+      "series": null,
+      "priority": "P1",
+      "status": "in_progress",
+      "executor": {
+        "platform": "image-system",
+        "context": "IMG chats per series (via the publisher)"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt d2f7ac35",
+      "acceptance": [
+        "Each of the 10 units returned by the image system from the text-only edit instructions",
+        "QA dispositions each return; the publisher approves; accepted pages ingested with bytes locked",
+        "COS records whether the text-only route returned faster than a rebuilt package, for the publisher"
+      ],
+      "approvalBoundary": "No creative approval; the publisher approves every page. Edit instructions are the publisher's channel; no recipe change.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-19T12:31:40Z",
+      "updatedAt": "2026-12-19T12:31:40Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-19T12:31:40Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-19T12:31:40Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Reported by the coordinating COS session 12-19 (no repository record): QA rejected these 10 units from Batch-01 (d2f7ac35 lists them as not accepted); the fixes were sent to the publisher 12-19 as text-only edit instructions, a new faster revision route, for the image system. Readiness: EFW_S1E01_S12 (re-letter) and RF_I03_P10 (redraw, repair) already have open items in production/drafts/superseded.json; the VIK E05 and RF I06 units are first-package units with no approved draft, which the readiness check reports as missing. Adding 'new' items for first-package units is not the established method (no first-package unit has one), so none were added."
+        },
+        {
+          "at": "2026-12-19T12:31:40Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "NEXT: the image system returns the 10 edited units; QA dispositions them; the publisher approves."
+        }
+      ]
+    },
+    {
+      "id": "OPS-0221",
+      "title": "AZR characters.json: 10 visualAnchors still say \"Use the established released Issue 1 likeness\" (I1 withdrawn 12-17, Visions #187; sheets now drawn from I2, dc05ed04)",
+      "role": "dir",
+      "series": "azure-reach",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt 08446885",
+      "acceptance": [
+        "Proposal (PR) replacing the I1-likeness line in each affected visualAnchor in data/shows/azure-reach-s1/characters.json with a pointer to the accepted I2-based Keeper sheet, nothing else changed",
+        "Assembled-recipe diff lists every AZR unit whose text changes"
+      ],
+      "approvalBoundary": "Recipe data: merge needs the publisher. No change to approved art or to character looks beyond the reference pointer.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-19T12:31:58Z",
+      "updatedAt": "2026-12-19T12:31:58Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-19T12:31:58Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0222",
+      "title": "EFW_Mero visualAnchor: write back the publisher's \"dark command armor\" and reconcile it with the accepted keeper sheet mero.png (f83ef336)",
+      "role": "wr",
+      "series": "echoes-forgotten-war",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt 08446885",
+      "acceptance": [
+        "Proposed visualAnchor and continuity lines for EFW_Mero in data/shows/echoes-forgotten-war-s1/characters.json that state the publisher's ruling exactly",
+        "Any conflict with f83ef336 (which records 'field jacket on narrative pages, I05 gold armor cover only') is put to the publisher, not resolved by WR"
+      ],
+      "approvalBoundary": "Canon and look are the publisher's; WR drafts, the publisher approves; recipe merge needs the publisher.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-19T12:31:58Z",
+      "updatedAt": "2026-12-19T12:31:58Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-19T12:31:58Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0223",
+      "title": "Character IDs for uncast on-page characters: EFW Sena, Iva, Sena's father; VIK I7 librarian; DT organosynthetic",
+      "role": "wr",
+      "series": null,
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt 08446885",
+      "acceptance": [
+        "Proposed characters.json entries (ID, handle, name as the publisher named it) for EFW Sena, Iva and Sena's father, and the recipes that should cast them",
+        "VIK I7 librarian and DT organosynthetic proposed only after the publisher's calls (OPS-0224)"
+      ],
+      "approvalBoundary": "The publisher names all new characters (#710) and decides identity; WR proposes, publisher approves; recipe merge needs the publisher.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-19T12:31:58Z",
+      "updatedAt": "2026-12-19T12:31:58Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-19T12:31:58Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0224",
+      "title": "Publisher calls: is the VIK I7 librarian one person or two? Does the DT organosynthetic get its own character ID?",
+      "role": "publisher",
+      "series": null,
+      "priority": "P2",
+      "status": "blocked",
+      "executor": {
+        "platform": "human",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt 08446885",
+      "acceptance": [
+        "Both answers recorded in the ledger; WR proceeds on OPS-0223"
+      ],
+      "approvalBoundary": "Publisher decision.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-19T12:31:58Z",
+      "updatedAt": "2026-12-19T12:32:13Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-19T12:31:58Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-19T12:32:13Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on publisher: NEXT: publisher replies 'VIK I7 librarian: one' or 'two', and 'DT organosynthetic: ID yes' or 'no'."
+        }
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "publisher-decision",
+        "detail": "NEXT: publisher replies 'VIK I7 librarian: one' or 'two', and 'DT organosynthetic: ID yes' or 'no'.",
+        "since": "2026-12-19T12:32:13Z"
+      }
+    },
+    {
+      "id": "OPS-0225",
+      "title": "Stormwell Archive keeper: link the two ship plates (EV2, reference) to the settings they show via settings[] so they stop going to every unit",
+      "role": "dir",
+      "series": "rex-fleet-stormwell-archive",
+      "priority": "P3",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt 08446885",
+      "acceptance": [
+        "Proposal listing which rex-fleet-stormwell-archive settings.json IDs each plate should carry (CAN applies the data change)",
+        "test_setting_references and test_build_work_order_package pass"
+      ],
+      "approvalBoundary": "Reference data: merge needs the publisher. No image changes.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-19T12:31:58Z",
+      "updatedAt": "2026-12-19T12:31:58Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-19T12:31:58Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0226",
+      "title": "Extend the FoD daily schedule past strip 24 (12-24) once FOD_V01_S25 is approved and stored",
+      "role": "web",
+      "series": "forces-of-darkness-llc",
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt 08446885 · StarSplitterVisions a41f154",
+      "acceptance": [
+        "sites/visions/content/fod-release-schedule.json lists V01 S25 and the following V02 strips in reading order, from approved RexPrompt sources only, opened as a Visions PR before 12-24"
+      ],
+      "approvalBoundary": "Release state is the publisher's: the PR waits for the publisher's merge. No strip is scheduled without an approved draft.",
+      "dependsOn": [
+        "OPS-0154"
+      ],
+      "evidence": [],
+      "createdAt": "2026-12-19T12:32:13Z",
+      "updatedAt": "2026-12-19T12:32:13Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-19T12:32:13Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0227",
+      "title": "VIK I2 P07: the exact lines for Bjorn and Carrie (publisher wrote \"I will repay it\"; OPS-0211 b)",
+      "role": "publisher",
+      "series": "vikings-2026",
+      "priority": "P2",
+      "status": "blocked",
+      "executor": {
+        "platform": "human",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt 08446885 · StarSplitterVisions a41f154",
+      "acceptance": [
+        "Publisher's exact P07 lines recorded; WR writes them back; the unit joins the VIK I2 repair"
+      ],
+      "approvalBoundary": "Publisher decision (writing).",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-19T12:32:13Z",
+      "updatedAt": "2026-12-19T12:32:17Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-19T12:32:13Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-19T12:32:13Z",
+          "by": "publisher",
+          "status": "blocked",
+          "note": "Blocked on publisher: NEXT: publisher sends the exact VIK I2 P07 lines for Bjorn and Carrie."
+        },
+        {
+          "at": "2026-12-19T12:32:17Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Correction: the block above was recorded by COS on the publisher's open question, not by the publisher."
+        }
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "publisher-decision",
+        "detail": "NEXT: publisher sends the exact VIK I2 P07 lines for Bjorn and Carrie.",
+        "since": "2026-12-19T12:32:13Z"
+      }
+    },
+    {
+      "id": "OPS-0228",
+      "title": "Buffer: delete the 3 stale drafts from 12-07?",
+      "role": "publisher",
+      "series": null,
+      "priority": "P3",
+      "status": "blocked",
+      "executor": {
+        "platform": "human",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt 08446885 · StarSplitterVisions a41f154",
+      "acceptance": [
+        "Publisher answers yes or no; MKT/COS acts on it and records the Buffer post ids"
+      ],
+      "approvalBoundary": "Publisher decision; TikTok/Buffer stays on hold until 12-28 (OPS-0122).",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-19T12:32:13Z",
+      "updatedAt": "2026-12-19T12:32:13Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-19T12:32:13Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2026-12-19T12:32:13Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "Blocked on publisher: NEXT: publisher replies 'Buffer drafts: delete' or 'keep'."
+        }
+      ],
+      "blockedBy": {
+        "on": "publisher",
+        "kind": "publisher-decision",
+        "detail": "NEXT: publisher replies 'Buffer drafts: delete' or 'keep'.",
+        "since": "2026-12-19T12:32:13Z"
+      }
+    },
+    {
+      "id": "OPS-0229",
+      "title": "Proposal: a generator for production/CONTROL_BOARD.md (the board says 'regenerated, never hand-edited' but no tool writes it)",
+      "role": "eng",
+      "series": null,
+      "priority": "P3",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": "RexPrompt 08446885",
+      "acceptance": [
+        "Proposal for one script (or a flag on audit_all_series_production.cjs / issue_readiness.cjs) that writes the board from the manifests, readiness report and a StarSplitterVisions checkout, so the weekly audit stops rebuilding it by hand",
+        "No new validator or CI workflow"
+      ],
+      "approvalBoundary": "Code: proposal first; merge needs the publisher.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-19T12:32:26Z",
+      "updatedAt": "2026-12-19T12:32:26Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-19T12:32:26Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
     }
   ]
 }
