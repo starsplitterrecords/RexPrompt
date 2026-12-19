@@ -280,8 +280,9 @@ assert m, r.stderr
 refs = {**m["units"][0]["characterReferences"], **m["units"][0]["canonReferences"]}
 assert any(v and "/keeper/character/" in v for v in refs.values()), refs
 # 10. Spin-off ship plates (publisher, 12-18: RF plates no RF recipe names go in the spin-off keepers).
-# Between the Beacons P21 names the Verdant Tides: its own keeper's copy attaches there and nothing else
-# does; P20 gets no Keeper image; the Rex Fleet keeper keeps its plate.
+# Between the Beacons P21 names the Verdant Tides: its own keeper's copy attaches there and no other plate
+# does; P20 gets no plate; the only other Keeper image is Jia Morgan's sheet (both units cast her, see 11);
+# the Rex Fleet keeper keeps its plate.
 r, m, order, names = build("rex-fleet-academy-between-beacons::rex-fleet-academy-between-beacons-i01",
                            ["RFA_BB_I01_P20", "RFA_BB_I01_P21"])
 assert m, r.stderr
@@ -289,7 +290,9 @@ units = {u["unit"]: u for u in m["units"]}
 verdant = "references/keeper/vehicle/verdant-tides-encyclopedia-v2-plate.jpg"
 assert units["RFA_BB_I01_P21"]["namedReferences"] == [verdant], units["RFA_BB_I01_P21"]["namedReferences"]
 assert units["RFA_BB_I01_P20"]["namedReferences"] == []
-assert [n for n in names if n.startswith("references/")] == [verdant]
+jia = "references/keeper/character/jia-morgan-character-sheet.png"
+assert sorted(n for n in names if n.startswith("references/keeper/")) == sorted([verdant, jia])
+assert not [n for n in names if n.startswith("references/") and not n.startswith("references/keeper/")]
 assert keeper["rex-fleet-academy-between-beacons::vehicle::verdant-tides-encyclopedia-v2-plate"]["image"].startswith(
     "production/references/rex-fleet-academy-between-beacons/keeper/vehicle/")
 assert "rex-fleet::vehicle::verdant-tides-encyclopedia-v2-plate" in keeper
@@ -329,4 +332,19 @@ for f in [*p16["characterReferences"].values(), p16["previousApproved"]]:
 assert p16["previousApprovedUnit"] not in {"DT_E001_P15", "DT_E001_P14", "DT_E001_P13", "DT_E001_P12"}, p16["previousApprovedUnit"]
 assert any(x["unit"] == "DT_E001_P16" and x["skipped"][0].startswith("DT_E001_P15 (superseded: redraw")
            for x in json.loads(r.stdout)["previousPageIneligible"])
+# 12. Spin-off character sheets (publisher, 12-18: "yes do the character sheets"). Full Performance and
+# Between the Beacons cast Rex Fleet characters: each unit gets exactly its cast's sheets, from its own keeper.
+for issue, unit, series, cast in [
+        ("rex-fleet-full-performance::rex-fleet-full-performance-i02", "RFFP_I02_P016", "rex-fleet-full-performance",
+         {"@starsplit.jex.marrin", "@starsplit.halev", "@starsplit.naomi.sol", "@starsplit.paul.secundo"}),
+        ("rex-fleet-academy-between-beacons::rex-fleet-academy-between-beacons-i01", "RFA_BB_I01_P02",
+         "rex-fleet-academy-between-beacons", {"C_jia_morgan"})]:
+    r, m, order, names = build(issue, [unit])
+    assert m, r.stderr
+    handles = wop.character_handles(series)
+    own = [e for e in keeper.values() if e["seriesId"] == series and {*cast, *map(handles.get, cast)} & set(e.get("characters", []))]
+    assert len(own) == len(cast), (unit, [e["id"] for e in own])
+    want = {f"references/keeper/character/{Path(e['image']).name}" for e in own}
+    assert {n for n in names if n.startswith("references/keeper/")} == want, (unit, sorted(names))
+    assert {k["file"] for k in m["keeper"]} == want
 print("Work-order package setting references and previous-page skip: ok")
