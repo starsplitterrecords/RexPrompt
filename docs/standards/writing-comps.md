@@ -42,6 +42,8 @@ Signs and wall text follow the same rule. Text on a wall must make sense to the 
 | Division Threshold | The Wire, X-Men (X2 and X-Men '97), Ghost in the Shell: Stand Alone Complex, Children of Men |
 | Shattering of the Corridors | Chernobyl (HBO), Apollo 13, Station Eleven, For All Mankind |
 | Low Tide | The Walking Dead (without the horror), Stand By Me, Point Break, Fight Club (its feelings, adjusted for society after AI; no violence) |
+| Azure Reach | Community (Dan Harmon), Superstore, Abbott Elementary, Mythic Quest |
+| Sunforge Outlaw | Firefly, Deadwood, Quantum Leap, Justified |
 
 ### Low Tide, in the publisher's words (2026-12-19)
 
