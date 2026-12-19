@@ -63,3 +63,5 @@ WR, 2026-12-19. This is a proposal only. Nothing has been compiled or committed.
 **Write-back for DIR (once approved).** Change each line in `dialogueInline` and in that panel's lettering cue, the same way as #852.
 
 **To approve.** Reply with one line, for example: **"DT I2 numbers: approve N1–N23"**, **"approve all except N17"** or **"approve all, plus the options for P12 and P16"**.
+
+- COS, 12-19 (publisher: "Approve all of that"): the last two flagged options applied too, P18 "Thousands of cases… and every clerk they've got" and P26 "most of the limits"; N1 "came round" → "came around" (American English).
