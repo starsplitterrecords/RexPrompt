@@ -1,13 +1,12 @@
 # Shattering of the Corridors: voice brief
 
-WR, 2026-12-19. Comps: Chernobyl, Apollo 13, Station Eleven, For All Mankind .
+WR, 2026-12-19. Comps: Chernobyl, Apollo 13, Station Eleven, For All Mankind.
 
 ## What our dialogue does
 
 People are watching something they trust come apart, and every line comes from what that costs them personally: a job, a promise, a sister on a convoy, their idea of themselves. Technical talk stays, because these are engineers and officials, but only when the reader can feel what the number means and who pays for it. A timing error is a ship that might not be where the board says it is. Denial gets good reasons, because Lochran is protecting real food routes. The biggest moments get the plainest words. Before the Break, people talk the way institutions taught them; after it, they talk about heat, air, names, and who came back. Every exchange has to change something between people, reveal something, or cost someone something.
 
 ## How an exchange sounds
-
 
 - **One person carries the exchange.** Their turn is a thought worked out loud, usually three to six sentences: what they're telling you, where it came from, a specific detail or a small story, and a last sentence where they react to what they just said or end up somewhere they didn't start.
 - **Opinions and asides ride inside the turn.** People say what they think of the thing on the way to the point.
