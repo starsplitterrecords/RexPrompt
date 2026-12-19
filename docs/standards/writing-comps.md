@@ -1,0 +1,65 @@
+# Writing from comps
+
+**Publisher direction, 2026-12-19.** This applies to every series. WR uses it before writing or revising dialogue.
+
+## Why this exists
+
+The publisher on Division Threshold, Shattering and Echoes:
+
+> The writing on division threshold, shattering, and echoes is severely lacking. It's in an incomplete state. Compare it to Rex fleet's dialogue in density of information. I don't just want more words, I want them to mean more. They are still very procedural. Comparing records, assigning "windows", sequences, inspections, reviews. Very much (unintentionally?) like what we are doing here. [...] There are so many exchanges that don't really say anything. And/or just don't make sense. The pages look great! The writing is not good.
+
+Rex Fleet and Stardust worked because their writers first put themselves in the right context: they studied comparable shows, then wrote our scenes.
+
+## The method
+
+Do all four steps before writing a line for a series.
+
+1. **Characterize the comps.** For each comp, describe how its dialogue and storytelling work. What do people want in a scene? How do they talk around it? How much does one line carry? How does a scene turn and end?
+2. **Study representative scenes.** For each comp, take one of its best-known scenes and break it down beat by beat: who wants what, what is said, what is meant, and what changes. Review several scenes per comp. Quote only the key lines, a sentence or two each, not full transcripts.
+3. **Write the series voice brief.** Keep it to one page:
+   - what our dialogue does;
+   - a short note on each principal character's voice;
+   - three or four model exchanges in our own characters' voices;
+   - an avoid-list.
+4. **Write the scenes from the brief.** Every exchange must change something between people, reveal something, or cost something. If it does none of these, cut it or rewrite it.
+
+### The avoid-list always includes our operations vocabulary
+
+Records, windows, sequences, inspections, reviews, verify, authorize, holds, protocol, clearance, compliance. Use one only when a scene is genuinely about that thing and the word means something there. "Window" means glass only.
+
+Signs and wall text follow the same rule. Text on a wall must make sense to the people who wrote it and to the reader.
+
+## Comps by series
+
+| Series | Comps |
+|---|---|
+| Rex Fleet | The Expanse, Andor, Battlestar Galactica, Deep Space Nine |
+| Stardust Station | Futurama, The Office |
+| Vikings | What We Do in the Shadows, Parks and Recreation, Brooklyn Nine-Nine |
+| Echoes of a Forgotten War | Percy Jackson, Eternals, The Old Guard, The Mummy (1999) |
+| Division Threshold | The Wire, X-Men (X2 and X-Men '97), Ghost in the Shell: Stand Alone Complex, Children of Men |
+| Shattering of the Corridors | Chernobyl (HBO), Apollo 13, Station Eleven, For All Mankind |
+| Low Tide | The Walking Dead (without the horror), Stand By Me, Point Break, Fight Club (its feelings, adjusted for society after AI; no violence) |
+
+### Low Tide, in the publisher's words (2026-12-19)
+
+> I am thinking of the walking dead without the horror. Replacing the zombies instead the complacency, feelings of uselessness, and discomfort with the modernization of the technological world. This is what they need to survive from. In Twd there were quiet scenes where they just experienced life together. And that was in fact the act of rebuilding the world. In lt, they are "escaping" the world to experience "fear" really exhilaration of the unknown and the sense of belonging. And it is in those quiet moments around this that they find themselves and their place in society. It's quite deep.
+
+> Definitely the feelings from fight club, but adjusted for society post ai
+
+Low Tide's Chapter 1 recipes stay byte-identical (OPS-0210). This guide applies to Low Tide from Chapter 2 on.
+
+## Scope for existing pages
+
+- **New pages:** written from the series voice brief.
+- **Drawn but unreleased pages:**
+  - WR proposes light revisions, only where a line says nothing, reads as procedure, or makes no sense.
+  - Each proposal keeps the same speaker and panel and about the same length, so it fits the drawn balloon.
+  - Proposals are listed as the current line beside the proposed line. The publisher approves each one.
+  - Approved lines go out as text-only re-letters.
+- **Released pages:** not changed.
+- **Publisher-written lines:** never rewritten.
+
+## Where voice briefs live
+
+Each brief is saved as `data/shows/<series>/voice_brief.md` once the publisher approves it.
