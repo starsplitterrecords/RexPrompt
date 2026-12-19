@@ -12,16 +12,18 @@ Rex Fleet and Stardust worked because their writers first put themselves in the 
 
 ## The method
 
-Do all four steps before writing a line for a series.
+Do all five steps before writing a line for a series.
 
 1. **Characterize the comps.** For each comp, describe how its dialogue and storytelling work. What do people want in a scene? How do they talk around it? How much does one line carry? How does a scene turn and end?
-2. **Study representative scenes.** For each comp, take one of its best-known scenes and break it down beat by beat: who wants what, what is said, what is meant, and what changes. Review several scenes per comp. Quote only the key lines, a sentence or two each, not full transcripts.
-3. **Write the series voice brief.** Keep it to one page:
+2. **Study real scenes for the form of talk.** For each comp, take one ordinary scene of two to four people talking (not the famous speech or catchphrase) and quote whole turns, a short excerpt, marking lines you're unsure of "(approx.)". Measure the form: how long a turn runs, how a turn is built, how the next speaker picks it up, how often a turn is really a question. Then compare with our pages. The publisher (2026-12-19): "They still don't sound like real people talking the way real people talk." And: "I'm talking about form. What does one exchange of a conversation sound like. It's not the short 5 to 6 line sentences you are proposing and it certainly isn't just question and answer." In practice one person usually carries an exchange with a turn of several sentences (a thought worked out loud, with a reason and a concrete detail or small story), and the reply takes up one part of it and moves it somewhere.
+3. **Study representative scenes.** For each comp, take one of its best-known scenes and break it down beat by beat: who wants what, what is said, what is meant, and what changes. Review several scenes per comp. Quote only the key lines, a sentence or two each, not full transcripts.
+4. **Write the series voice brief.** Keep it to one page:
    - what our dialogue does;
    - a short note on each principal character's voice;
-   - three or four model exchanges in our own characters' voices;
+   - how an exchange sounds in this series (from step 2);
+   - three or four model exchanges in our own characters' voices, in that form;
    - an avoid-list.
-4. **Write the scenes from the brief.** Every exchange must change something between people, reveal something, or cost something. If it does none of these, cut it or rewrite it.
+5. **Write the scenes from the brief.** Every exchange must change something between people, reveal something, or cost something. If it does none of these, cut it or rewrite it.
 
 ### The avoid-list always includes our operations vocabulary
 
