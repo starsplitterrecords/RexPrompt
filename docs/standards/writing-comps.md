@@ -43,6 +43,14 @@ The publisher, 2026-12-19: "\"you've worked too late last night\" has shown up i
 
 Some beats show up in every series because they are the easy way to show that people care: someone worked too late, slept at the desk, was the last one out, hasn't eaten, is told to go home and get some sleep. Scenes drift to one in the morning or before dawn for the same reason. Don't use them. Show care with something only these two people would say or do, about their work, a habit, a thing in the room or someone else they both know. Set a scene at night only when the story needs night.
 
+### Phrasing people don't use
+
+The publisher, 2026-12-21, after the one-page form test:
+
+- "their own" for equipment. "Their own controller is holding the limit" is not how anyone talks about a machine. Say what it is: "the purifier's controller."
+- "Hold" for something staying the same ("something wrong that holds still," "it'll hold"). Say what it does: it stays, it doesn't move, it works.
+- Commentary on the words themselves ("I asked for nicer words," "as long as nobody calls it a part"). This was already banned. Characters talk about things, not about the vocabulary for things.
+
 ## Comps by series
 
 | Series | Comps |
