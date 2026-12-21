@@ -517,6 +517,8 @@ These are the guide's recommendations. The decision sheet's EFW-1 to EFW-5 entri
 
 ## Production notes
 
+**Opening and closing pages (publisher, 2026-12-21).** All lettering on Echoes title and editorial pages is neutral white, never gold. The publisher's name does not appear on them. The Issue 1 opener is a title page: the title, the issue title, one location label beside Theo and one beside Rae, and the imprint. It carries no editorial copy.
+
 **Page counts.** Eight issues: 133 story pages, plus 8 opening editorials, 8 closing editorials and 8 covers, for 157 units. Interior counts per issue: 23, 18, 17, 18, 18, 17, 18, 20.
 
 **Approved art.**
