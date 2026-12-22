@@ -38,6 +38,12 @@ These rules ship as `RULES.md` in every work-order package. They are the only st
 - Bodies are in motion, doing a physical task, with expressions specific to the moment. Vary the camera angle and shot size, with at most one head-and-shoulders talking panel per page. People handle props and each other, listeners react, and background people are busy with their own lives.
 - **Keep these to a minimum** unless the recipe says the story needs one: hanging banners, holographic or glowing displays and screens, paper records and legal documents, and signs with readable text or symbols.
 
+## Color and signs
+
+- **No AI beige.** Never wash a page in beige, tan, cream, sepia, brown, gold or amber. Keep true, varied color on paint, clothes, goods and sky, and clean white gutters and caption boxes. Use the series' established palette, or a warm scene only where the recipe asks for one.
+- **No environmental text.** Walls, doors, equipment, clothing, papers and screens carry no readable words, numbers or symbols unless the recipe quotes the exact text.
+- If a reference image has a color cast, take the layout and design from it and the color from the recipe.
+
 ## Lettering
 
 - Letter exactly the recipe's lines, in its order, each balloon's tail on its speaker.
