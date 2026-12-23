@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-23T17:14:02Z",
+  "updatedAt": "2026-12-23T17:47:59Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -1695,7 +1695,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T20:06:08Z",
-      "updatedAt": "2026-12-18T03:23:39Z",
+      "updatedAt": "2026-12-23T17:47:59Z",
       "checkpoints": [
         {
           "at": "2026-11-28T20:06:08Z",
@@ -1708,6 +1708,12 @@
           "by": "cos",
           "status": "queued",
           "note": "NEXT: Image system states the source colour space for the untagged 2400x3840 pages (20 SUN I1, 4 VIK I1, still untagged at e6696223) before Sunforge I1 mastering."
+        },
+        {
+          "at": "2026-12-23T17:47:59Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "NEXT: Craig says which color space the 23 untagged 2400x3840 pages were made in (19 Sunforge I1, 4 Vikings I1). COS checked 12-23: nothing in the files, their history or the QA records shows it."
         }
       ]
     },
@@ -2414,7 +2420,7 @@
       ],
       "evidence": [],
       "createdAt": "2026-11-28T21:15:05Z",
-      "updatedAt": "2026-12-18T03:23:39Z",
+      "updatedAt": "2026-12-23T17:47:59Z",
       "checkpoints": [
         {
           "at": "2026-11-28T21:15:05Z",
@@ -2455,6 +2461,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "NEXT: IMG returns the DT I1 12-17 fix (INTRO, P11, P13, P22); then PROD rebuilds and sends the held 12-15 parts 1 and 2."
+        },
+        {
+          "at": "2026-12-23T17:47:59Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "NEXT: Craig returns the P22 redraw (out 12-23). The size record and the replaced reference picture are in RexPrompt #881, waiting for the publisher's merge. Everything else in the issue is stored."
         }
       ]
     },
@@ -3495,7 +3507,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-30T17:59:16Z",
-      "updatedAt": "2026-12-18T19:16:11Z",
+      "updatedAt": "2026-12-23T17:47:59Z",
       "checkpoints": [
         {
           "at": "2026-11-30T17:59:16Z",
@@ -3556,6 +3568,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "NEXT: WR adds the Vikings I2 CR-02 unit (footer PAGE CR-02, checkboxes as drafted, inset = P22's last panel); IMG then produces it. Credits pages for other series start at each series' next unreleased issue; WEB plans the single FoD site-level credits strip."
+        },
+        {
+          "at": "2026-12-23T17:47:59Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "NEXT: RexPrompt #881 adds the Vikings I2 credits page and waits for the publisher's merge; then Craig draws it after 12-26."
         }
       ]
     },
@@ -8540,7 +8558,7 @@
       "role": "can",
       "series": "low-tide",
       "priority": "P2",
-      "status": "in_progress",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": "Routing: operations/handoffs/2026-12-12-wr-drafts.md; LT C06 renumber mapping is OPS-0169 (PROD)"
@@ -8555,9 +8573,11 @@
       ],
       "approvalBoundary": "No creative approval. Minor and one-off roles get role labels and no sheet (operations/writing-standards.md). The publisher approves any new look; data changes go by PR for the publisher to merge.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "Main 3e32effa, assembled text read by COS 12-23: C03_P15, C05_P10 and C05_P21 carry the roof kid's look; #831 retired the five mall settings and renamed South Teeth with its two states; the row-house street and seawall are in the C07 day settings used by P13 and P17 (#807); C02_P16 and C04_P01 done in #878"
+      ],
       "createdAt": "2026-12-12T16:44:27Z",
-      "updatedAt": "2026-12-23T17:14:02Z",
+      "updatedAt": "2026-12-23T17:47:59Z",
       "checkpoints": [
         {
           "at": "2026-12-12T16:44:27Z",
@@ -8588,6 +8608,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "NEXT: C02 P16 and C04 P01 done in #878. Left: a way to attach the South Teeth tower to pages already set elsewhere, and a recheck of the roof kid's look on C03 P15 and C05 P21."
+        },
+        {
+          "at": "2026-12-23T17:47:59Z",
+          "by": "cos",
+          "status": "done",
+          "note": "South Teeth pages name the tower in their text and keep their own setting; no approved look changes. S_lt_mall_detail_sequence stays, unused."
         }
       ]
     },
@@ -10093,7 +10119,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-14T14:11:46Z",
-      "updatedAt": "2026-12-18T03:23:39Z",
+      "updatedAt": "2026-12-23T17:47:59Z",
       "checkpoints": [
         {
           "at": "2026-12-14T14:11:46Z",
@@ -10112,6 +10138,12 @@
           "by": "cos",
           "status": "queued",
           "note": "NEXT: WEB fixes the BR page-001 letter spacing and unreferenced issue-01 pages at the BR I1/I2 re-release (OPS-0199)."
+        },
+        {
+          "at": "2026-12-23T17:47:59Z",
+          "by": "web",
+          "status": "queued",
+          "note": "NEXT: publisher merges Visions #194 (page 1 re-set to match the PDF; one unused file removed). The other 20 issue-01 files are used by RexPrompt's page builder, so they stay."
         }
       ]
     },
@@ -10333,7 +10365,7 @@
       "role": "web",
       "series": null,
       "priority": "P1",
-      "status": "in_progress",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": "WEB (Claude Code), publisher request 2026-12-14"
@@ -10348,10 +10380,11 @@
       "approvalBoundary": "No merge: the publisher merges with 'merge N'. No creative, title or date decisions.",
       "dependsOn": [],
       "evidence": [
-        "Visions #182 (Rex Fleet I4: 36 reader pages 23-58, PDF 36 pp) + RexPrompt #779; Visions #183 (Azure Reach I2: editor/teaser in reader+PDF, 24 reader pages 25-48, PDF cover+24) + RexPrompt #780; Visions #184 (Sunforge I1 series launch, Azure Reach layout, 24 reader pages 1-24, PDF cover+24; status/currentRelease/homepage unchanged) + RexPrompt #781. All unmerged, date 2099-12-31. npm ci/check/build, deep-release-audit --strict, Playwright clock 2100, PDF images byte-identical: pass. Blockers listed in each PR: RF I4 re-letter P01/P06/P08 + dialogue pass P05/P08/P12/P14/P18/P22/P25/P29/P30, I2/I3 gap renumbers I4, stale #164 collides; AZR I2 P01-P09/P11 superseded script (option A undelivered), P09 FIX-8 still at IMG, P14/P19 re-letter; SUN I1 OPS-0075 mostly open (P16-P20 slot mapping, FIX-3 P01 KAEL, FIX-4 P10), dialogue-pass re-letters, P08 992x1586 among 2400x3840, SUN-R9 copy. Publisher: merge N, dates, titles, current release, Sunforge status flip."
+        "Visions #182 (Rex Fleet I4: 36 reader pages 23-58, PDF 36 pp) + RexPrompt #779; Visions #183 (Azure Reach I2: editor/teaser in reader+PDF, 24 reader pages 25-48, PDF cover+24) + RexPrompt #780; Visions #184 (Sunforge I1 series launch, Azure Reach layout, 24 reader pages 1-24, PDF cover+24; status/currentRelease/homepage unchanged) + RexPrompt #781. All unmerged, date 2099-12-31. npm ci/check/build, deep-release-audit --strict, Playwright clock 2100, PDF images byte-identical: pass. Blockers listed in each PR: RF I4 re-letter P01/P06/P08 + dialogue pass P05/P08/P12/P14/P18/P22/P25/P29/P30, I2/I3 gap renumbers I4, stale #164 collides; AZR I2 P01-P09/P11 superseded script (option A undelivered), P09 FIX-8 still at IMG, P14/P19 re-letter; SUN I1 OPS-0075 mostly open (P16-P20 slot mapping, FIX-3 P01 KAEL, FIX-4 P10), dialogue-pass re-letters, P08 992x1586 among 2400x3840, SUN-R9 copy. Publisher: merge N, dates, titles, current release, Sunforge status flip.",
+        "Visions #182, #183, #184 with RexPrompt #779, #780, #781, all open and unmerged. #183 rebuilt 12-23 (48487efc) from today's approved Azure Reach I2 pages with the title 'Issue 02: Retrieval Souvenirs': check, build, strict audit, 2100-clock browser test and 25 of 25 PDF images pass"
       ],
       "createdAt": "2026-12-14T21:11:27Z",
-      "updatedAt": "2026-12-19T12:32:13Z",
+      "updatedAt": "2026-12-23T17:47:59Z",
       "checkpoints": [
         {
           "at": "2026-12-14T21:11:27Z",
@@ -10406,6 +10439,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "Audit 12-19: the AZR I2 title 'Retrieval Souvenirs' is recorded in RexPrompt (data/shows/azure-reach-s1/season_one_plan.json, covers.json); Visions #183 head 02ccd6c2 (last updated 12-14) still titles it 'Issue 02'. AZR I2 relight: 8 of 10 stored (cf9f468b); P07/P09 fix and P14/P19 re-letters still owed (OPS-0166)."
+        },
+        {
+          "at": "2026-12-23T17:47:59Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Blockers are listed in each PR. #183: P14 and P19 re-letters (OPS-0126) and the publisher's choice of releasing Issue 2 before the redrawn Issue 1. #182: held by the publisher until Rex Fleet I2 and I3 are out. #184: rebuild after the Sunforge I1 repairs (OPS-0075)."
         }
       ]
     },
