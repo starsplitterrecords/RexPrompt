@@ -304,9 +304,29 @@ assert m["units"][0]["namedReferences"] == [], m["units"][0]["namedReferences"]
 assert "references/keeper/character/opening-clerk.png" not in names
 assert "references/keeper/setting/hearing-media-corridor.png" not in names
 
-# 11. Ostra-9's approved-page reference is never a cover or a superseded draft. With every DT Issue 1 page
-# that shows her being redrawn, only the cover is left: nothing is attached from it, the Keeper sheet
-# carries her look, and the build report names what was skipped.
+# 11. A cover or a superseded draft is never a character reference or a previous page. The rule itself, on fixed
+# examples, so it does not depend on which pages are being redrawn today.
+page = {"issueId": "i1"}
+assert wop.reference_ineligible("X_COVER", page, {}) == "cover"
+assert wop.reference_ineligible("X_P01", page, {}) is None
+for kind in ("redraw", "repair", "new"):
+    assert wop.reference_ineligible("X_P01", page, {("i1", "X_P01"): {kind}}) == f"superseded: {kind}"
+    assert wop.reference_ineligible("X_P01", page, {("i2", "X_P01"): {kind}}) is None, "another issue's page"
+assert wop.reference_ineligible("X_P01", page, {("i1", "X_P01"): {"re-letter"}}) is None, "re-letter art is fine"
+
+
+def eligible(refs, series, issue):
+    """Every approved page among refs may be used; returns the names of those pages."""
+    mine = {(d["issueId"], d["recipeId"]): d for d in drafts.values() if d["seriesId"] == series}
+    sup = wop.superseded_drafts(series, mine)
+    pages = [Path(f).stem for f in refs if f and "/approved/" in f]
+    for n in pages:
+        d = mine.get((issue, n)) or next(d for (_, u), d in mine.items() if u == n)
+        assert wop.reference_ineligible(n, d, sup) is None, n
+    return pages
+
+
+# On current data: Ostra-9 always has a look, from the Keeper sheet or an eligible page outside the order.
 ostra_units = ["DT_E001_INTRO", "DT_E001_P01", "DT_E001_P02", "DT_E001_P03", "DT_E001_P04", "DT_E001_P05", "DT_E001_P08",
                "DT_E001_P09", "DT_E001_P14", "DT_E001_P15", "DT_E001_P19", "DT_E001_P22", "DT_E001_TEASER"]
 r, m, order, names = build("division-threshold::division-threshold-s1-e01", ostra_units, "--regenerate")
@@ -314,24 +334,30 @@ assert m, r.stderr
 assert not any("COVER" in n for n in names), "no cover as a character reference"
 for u in m["units"]:
     ref = u["characterReferences"].get("DT_Ostra9")
-    assert ref is None or "/approved/" not in ref or "COVER" not in ref, (u["unit"], ref)
-    assert ref == "references/keeper/character/ostra-9.png", (u["unit"], ref)
-skips = json.loads(r.stdout)["characterPageIneligible"]
-assert any(s["character"] == "DT_Ostra9" and "DT_E001_COVER (cover)" in s["skipped"] for s in skips)
-# Superseded drafts (production/drafts/superseded.json) are never a character's approved page either.
-r, m, order, names = build("division-threshold::division-threshold-s1-e01", ["DT_E001_P16"], "--regenerate")
-sup = wop.superseded_drafts("division-threshold", {(d["issueId"], d["recipeId"]): d for d in drafts.values()
-                                                   if d["seriesId"] == "division-threshold"})
-assert sup, "DT Issue 1 has superseded drafts"
-dt_drafts = {d["recipeId"]: d for d in drafts.values() if d["issueId"] == "division-threshold-s1-e01"}
-p16 = m["units"][0]
-for f in [*p16["characterReferences"].values(), p16["previousApproved"]]:
-    if f and "/approved/" in f:
-        assert wop.reference_ineligible(Path(f).stem, dt_drafts[Path(f).stem], sup) is None, f
-# P15 to P10 are redraws or repairs: the previous page passes over them to the nearest eligible page.
-assert p16["previousApprovedUnit"] not in {"DT_E001_P15", "DT_E001_P14", "DT_E001_P13", "DT_E001_P12"}, p16["previousApprovedUnit"]
-assert any(x["unit"] == "DT_E001_P16" and x["skipped"][0].startswith("DT_E001_P15 (superseded: redraw")
-           for x in json.loads(r.stdout)["previousPageIneligible"])
+    assert ref, (u["unit"], "no Ostra-9 reference")
+    assert ref == "references/keeper/character/ostra-9.png" or eligible([ref], "division-threshold", "division-threshold-s1-e01")
+    assert Path(ref).stem not in ostra_units, (u["unit"], ref, "a page being replaced")
+# A page right after a superseded one passes over it to the nearest eligible page, and the report says so.
+checked = 0
+for issue_key, book in books.items():
+    series, issue = issue_key.split("::")
+    mine = {(d["issueId"], d["recipeId"]): d for d in drafts.values() if d["seriesId"] == series}
+    sup = wop.superseded_drafts(series, mine)
+    pair = next(((a, b) for a, b in zip(book["units"], book["units"][1:])
+                 if (issue, a) in sup and (issue, b) in mine and "COVER" not in a
+                 and wop.reference_ineligible(a, mine[(issue, a)], sup)), None)
+    if not pair:
+        continue
+    before, unit = pair
+    r, m, order, names = build(issue_key, [unit], "--regenerate")
+    assert m, r.stderr
+    u = m["units"][0]
+    assert u["previousApprovedUnit"] != before, (unit, before)
+    eligible([*u["characterReferences"].values(), u["previousApproved"]], series, issue)
+    skipped = [x["skipped"] for x in json.loads(r.stdout)["previousPageIneligible"] if x["unit"] == unit]
+    assert skipped and skipped[0][0].startswith(f"{before} (superseded: "), (unit, skipped)
+    checked += 1
+print(f"Superseded previous page passed over in {checked} issues")
 # 12. Spin-off character sheets (publisher, 12-18: "yes do the character sheets"). Full Performance and
 # Between the Beacons cast Rex Fleet characters: each unit gets exactly its cast's sheets, from its own keeper.
 for issue, unit, series, cast in [
