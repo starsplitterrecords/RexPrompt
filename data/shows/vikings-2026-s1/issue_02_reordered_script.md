@@ -549,6 +549,49 @@ Panel 4: Wide interior: Astrid and the Kin settle. Gunnar remains at the window 
 Panel 5: Exterior hallway: Carrie's phone displays a DTI notice as she heads for the stairs: FIRE-ESCAPE INCIDENT ATTACHED TO PLACEMENT FILE — FOLLOW-UP REQUIRED.
 DISPLAY: "FIRE-ESCAPE INCIDENT ATTACHED TO PLACEMENT FILE — FOLLOW-UP REQUIRED."
 
+## VIK_S1E02_CR02 — Landfall Bushwick — Case Record
+
+The placement case stays open after the household's first night in 5B: housing is now placed and the mark is witnessed, but the fire-escape follow-up is still pending; the closing record points to Issue 3.
+
+Setting: Flat cream closing municipal document page in the established DTI-CR-26 case-record design from Vikings 2026 Issue 1 (page CR-01): navy header block, pale blue form rules and field headers, monospaced/typewriter text and red stamp language. A bordered inset at upper right reproduces the last panel of page VIK_S1E02_P22 from Issue 2 and is labeled FILED EVIDENCE / CLOSING SCENE.
+
+Panel 1: Single-page case record. Header and case/disposition fields at top; creative record at upper left; FILED EVIDENCE / CLOSING SCENE inset at upper right reproducing the last panel of page VIK_S1E02_P22 from Issue 2 unchanged; final-status review checkboxes midpage with the first two items checked in red and the last two empty; administrative note and reader-correspondence boxes below; tilted red CASE CONTINUES stamp; rights/footer copy at bottom; DEPARTMENT COPY line bottom left and PAGE CR-02 bottom right.
+SYSTEM: "CITY OF NEW YORK"
+SYSTEM: "DEPARTMENT OF TEMPORAL INTEGRATION"
+SYSTEM: "CASE RECORD AND CREATIVE DISPOSITION"
+SYSTEM: "CLOSING FILE / ISSUE TWO"
+SYSTEM: "FORM DTI-CR-26"
+SYSTEM: "REV. 2026"
+SYSTEM: "CASE / PUBLICATION"
+SYSTEM: "VIKINGS 2026 - ISSUE #2"
+SYSTEM: "DISPOSITION"
+SYSTEM: "TEMPORARILY CLOSED / CONTINUING"
+SYSTEM: "CREATIVE RECORD"
+SYSTEM: "ORIGINAL CONCEPTION, WRITING, PLANNING,
+LAYOUT, ART DIRECTION, LETTERING AND EXECUTION"
+SYSTEM: "J. HINES"
+SYSTEM: "STAR SPLITTER VISIONS"
+SYSTEM: "Various tools were used in the development of this work, including large language models and generative art, coordinated through in-house software developed by Star Splitter Visions."
+SYSTEM: "HUMAN DIRECTED. AI ASSISTED.
+MADE WITH INTENTION AND CARE."
+SYSTEM: "FILED EVIDENCE / CLOSING SCENE"
+SYSTEM: "FINAL STATUS REVIEW"
+SYSTEM: "☑ HOUSING PLACEMENT COMPLETED"
+SYSTEM: "☑ PLACEMENT MARK WITNESSED"
+SYSTEM: "☐ FIRE-ESCAPE FOLLOW-UP CLOSED"
+SYSTEM: "☐ STORY CONCLUDED"
+SYSTEM: "ADMINISTRATIVE NOTE"
+SYSTEM: "LOOK FOR ISSUE #3.
+THE FILE REMAINS ACTIVE."
+SYSTEM: "READER CORRESPONDENCE"
+SYSTEM: "STARSPLITTERRECORDS@
+OUTLOOK.COM"
+SYSTEM: "CASE CONTINUES"
+SYSTEM: "ALL RIGHTS RESERVED (C) 2026 STAR SPLITTER VISIONS
+THIS IS AN INDEPENDENT COMIC. ANY SIMILARITY TO REAL PERSONS, LIVING OR DEAD, OR TO ACTUAL EVENTS, IS PURELY COINCIDENTAL."
+SYSTEM: "DEPARTMENT COPY / RETAIN WITH CASE FILE"
+SYSTEM: "PAGE CR-02"
+
 ## VIK_S1E02_P23 — Next: Territory
 
 Editorial closing splash: 5B is secure for one night, but the household has already learned that modern records preserve both their mistakes and the room's defects; above them, the roof remains an obvious unknown.
