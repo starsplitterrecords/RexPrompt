@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-23T16:49:58Z",
+  "updatedAt": "2026-12-23T17:14:02Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -8557,7 +8557,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-12T16:44:27Z",
-      "updatedAt": "2026-12-18T17:55:53Z",
+      "updatedAt": "2026-12-23T17:14:02Z",
       "checkpoints": [
         {
           "at": "2026-12-12T16:44:27Z",
@@ -8582,6 +8582,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "RexPrompt #831 merged 12-18 (29d81f59): five mall settings retired; South Teeth added under LT_LMK_ServiceTower with standing-in-water and base-dry states; deep-reach rows already covered by #807 states (no change). All 201 Low Tide units byte-identical. Remaining, NEXT: (1) C02_P16 leasing display text waits on the publisher's G1 question; (2) C04_P01 still needs promptSettingMode label; (3) WR tags the South Teeth pages (C04_P01 scene and the C05 base-dry pages) from approved text; (4) S_lt_mall_detail_sequence is now unreferenced (C02_P14 moved to FHC-2 in #807) but WR open question 3 said it stays: COS or publisher call on retiring it."
+        },
+        {
+          "at": "2026-12-23T17:14:02Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "NEXT: C02 P16 and C04 P01 done in #878. Left: a way to attach the South Teeth tower to pages already set elsewhere, and a recheck of the roof kid's look on C03 P15 and C05 P21."
         }
       ]
     },
@@ -9533,7 +9539,7 @@
       "role": "can",
       "series": "echoes-forgotten-war",
       "priority": "P2",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -9545,9 +9551,11 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "RexPrompt #878 merged 12-23 (e4d748a4): EFW_DesertMarkerSettlement added, tagged on Issue 2 S02-S14 and Issue 5 S02-S03; checks pass"
+      ],
       "createdAt": "2026-12-13T19:03:16Z",
-      "updatedAt": "2026-12-18T17:55:53Z",
+      "updatedAt": "2026-12-23T17:14:02Z",
       "checkpoints": [
         {
           "at": "2026-12-13T19:03:16Z",
@@ -9566,6 +9574,12 @@
           "by": "cos",
           "status": "queued",
           "note": "RexPrompt #832 merged 12-18 (5fc2caec): EFW_Vark.visualAnchor now reads short gray curly hair and a short gray beard, matching accepted sheet keeper/character/vark.png; all 159 Echoes units byte-identical. Vark half done. Remaining, NEXT: Desert Marker Settlement has no settings.json ID and its I2 and I5 scenes carry free settingText. WR tags the I2 and I5 scenes from approved text with a setting ID for publisher merge, then CAN links settings[] on echoes-forgotten-war::setting::desert-marker-settlement."
+        },
+        {
+          "at": "2026-12-23T17:14:02Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Vark half done in #832."
         }
       ]
     },
@@ -10003,7 +10017,7 @@
       "role": "eng",
       "series": null,
       "priority": "P2",
-      "status": "in_progress",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -10015,9 +10029,11 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "RexPrompt #877 merged 12-23 (d8e0233c): the Vikings I1 reference describes the released 18 pages; FoD and pageCount part in #828"
+      ],
       "createdAt": "2026-12-14T14:11:46Z",
-      "updatedAt": "2026-12-18T17:55:53Z",
+      "updatedAt": "2026-12-23T17:14:02Z",
       "checkpoints": [
         {
           "at": "2026-12-14T14:11:46Z",
@@ -10048,6 +10064,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "RexPrompt #828 merged 12-18 (2eee36f2): 17 FoD released-links records FOD_V01_S01 to S17 (blob-matched to Visions main 9b5e5d3) and Vikings issue_01_released_reference pageCount 26 to 18 (COS confirmed 18 on main 693cfcb4). NEXT: DIR proposes new descriptive text for data/shows/vikings-2026-s1/issue_01_released_reference.json, which still describes a 26-page structure (Pages 1, 2 and 26 as collateral; payload pages_e01_p25_p26), against the released 18-page Visions I1; the publisher approves before merge."
+        },
+        {
+          "at": "2026-12-23T17:14:02Z",
+          "by": "cos",
+          "status": "done",
+          "note": "All parts done."
         }
       ]
     },
@@ -10699,7 +10721,7 @@
       "role": "prod",
       "series": null,
       "priority": "P2",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -10711,9 +10733,11 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "RexPrompt #878 merged 12-23 (e4d748a4): every open unit note has a package, hold, plan or ledger link (0 unlinked on main)"
+      ],
       "createdAt": "2026-12-14T22:54:26Z",
-      "updatedAt": "2026-12-18T17:55:54Z",
+      "updatedAt": "2026-12-23T17:14:02Z",
       "checkpoints": [
         {
           "at": "2026-12-14T22:54:26Z",
@@ -10732,6 +10756,12 @@
           "by": "cos",
           "status": "queued",
           "note": "NEXT, coverage proposed 12-18: RF I3 remaining units go as parts A, B and C after P09-P10 closes (OPS-0066); BR I3 COVER folds into the BR I3 redraw rebuild; RF I4 gets a re-letter package. PROD links each in superseded.json."
+        },
+        {
+          "at": "2026-12-23T17:14:02Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Also restored 18 notes the 12-22 page resize cleared by mistake."
         }
       ]
     },
@@ -11134,7 +11164,7 @@
       "role": "wr",
       "series": "sunforge-outlaw",
       "priority": "P2",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": "Found in RexPrompt #833 (OPS-0184): I10 P05 panel 1 reads 'a woman's shoulder frame, a wooden yoke worn smooth by years of use'; the accepted sheet keeper/character/tova.png (publisher 12-13, as drawn) and C_sun_tova show a leather shoulder guard on each shoulder and no yoke."
@@ -11147,15 +11177,23 @@
       ],
       "approvalBoundary": "Recipe text change only to match the accepted sheet; the publisher merges.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "RexPrompt #877 merged 12-23 (d8e0233c); all checks pass on main"
+      ],
       "createdAt": "2026-12-18T17:56:10Z",
-      "updatedAt": "2026-12-18T17:56:10Z",
+      "updatedAt": "2026-12-23T17:14:01Z",
       "checkpoints": [
         {
           "at": "2026-12-18T17:56:10Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-23T17:14:01Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Tova's birds perch on leather shoulder guards. The only yoke left in Sunforge belongs to a different character in Issue 4."
         }
       ]
     },
@@ -11165,7 +11203,7 @@
       "role": "dir",
       "series": null,
       "priority": "P3",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": "RexPrompt #824 follow-up 3b0e0bd8: AZR_AquaticBotany, MangroveWalk, TropicalFishRotunda, TroutStream, VIPArrivalCourt, CoralNursery, FreshwaterRivers, OtterHabitat, PiranhaGallery, RainforestFishHall, SeaLionCove; RF_Auric_Hub, RF_Thunderbreak_Memorial_Deck. They ship series-wide until a unit uses the ID."
@@ -11178,9 +11216,11 @@
       ],
       "approvalBoundary": "Proposes only; the publisher decides.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "operations/proposals/2026-12-23-unused-setting-sheets.md; RexPrompt #878 merged 12-23 (e4d748a4) tags AZR_S1E05_P16 as Mangrove Walk"
+      ],
       "createdAt": "2026-12-18T17:56:10Z",
-      "updatedAt": "2026-12-23T16:44:28Z",
+      "updatedAt": "2026-12-23T17:14:02Z",
       "checkpoints": [
         {
           "at": "2026-12-18T17:56:10Z",
@@ -11193,6 +11233,12 @@
           "by": "cos",
           "status": "queued",
           "note": "NEXT: proposal in operations/proposals/2026-12-23-unused-setting-sheets.md: 12 sheets stay unused, and Mangrove Walk is tagged on AZR I5 P16 in a PR that waits for the publisher's merge."
+        },
+        {
+          "at": "2026-12-23T17:14:02Z",
+          "by": "cos",
+          "status": "done",
+          "note": "The other 12 sheets stay registered and unused."
         }
       ]
     },
@@ -11241,7 +11287,7 @@
       "role": "eng",
       "series": "rex-fleet",
       "priority": "P3",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": "Reported in RexPrompt #824 (blob d1c5be51)."
@@ -11254,15 +11300,23 @@
       ],
       "approvalBoundary": "Keeper data cleanup only; no image edits; the publisher merges.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "RexPrompt #877 merged 12-23 (d8e0233c): duplicate image and record removed; test_setting_references and test_build_work_order_package pass"
+      ],
       "createdAt": "2026-12-18T17:56:10Z",
-      "updatedAt": "2026-12-18T17:56:10Z",
+      "updatedAt": "2026-12-23T17:14:02Z",
       "checkpoints": [
         {
           "at": "2026-12-18T17:56:10Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-23T17:14:02Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Old work-order notes point at thunderbreak-bridge.png."
         }
       ]
     },
@@ -11510,13 +11564,19 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-19T12:31:58Z",
-      "updatedAt": "2026-12-19T12:31:58Z",
+      "updatedAt": "2026-12-23T17:14:02Z",
       "checkpoints": [
         {
           "at": "2026-12-19T12:31:58Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-23T17:14:02Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "NEXT: six of the ten looks point to accepted sheets (#877). Dora, Elliot, Nia and Raf wait for their sheets from Craig (OPS-0204)."
         }
       ]
     },
@@ -11526,7 +11586,7 @@
       "role": "wr",
       "series": "echoes-forgotten-war",
       "priority": "P2",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -11539,15 +11599,23 @@
       ],
       "approvalBoundary": "Canon and look are the publisher's; WR drafts, the publisher approves; recipe merge needs the publisher.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "RexPrompt #878 merged 12-23 (e4d748a4): EFW_Mero follows the sheet the publisher approved 12-18 (f83ef336) and the approved Issue 2 pages; armor on the Issue 5 cover only"
+      ],
       "createdAt": "2026-12-19T12:31:58Z",
-      "updatedAt": "2026-12-19T12:31:58Z",
+      "updatedAt": "2026-12-23T17:14:02Z",
       "checkpoints": [
         {
           "at": "2026-12-19T12:31:58Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-23T17:14:02Z",
+          "by": "cos",
+          "status": "done",
+          "note": "No conflict left for the publisher: the later approval settles it."
         }
       ]
     },
@@ -11557,7 +11625,7 @@
       "role": "wr",
       "series": null,
       "priority": "P2",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -11570,15 +11638,23 @@
       ],
       "approvalBoundary": "The publisher names all new characters (#710) and decides identity; WR proposes, publisher approves; recipe merge needs the publisher.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "RexPrompt #877 merged 12-23 (d8e0233c) adds EFW_Sena, EFW_Iva, EFW_SenaFather; RexPrompt #878 merged 12-23 (e4d748a4) adds the two Vikings I7 librarians and casts them"
+      ],
       "createdAt": "2026-12-19T12:31:58Z",
-      "updatedAt": "2026-12-19T12:31:58Z",
+      "updatedAt": "2026-12-23T17:14:02Z",
       "checkpoints": [
         {
           "at": "2026-12-19T12:31:58Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-23T17:14:02Z",
+          "by": "cos",
+          "status": "done",
+          "note": "No Division Threshold ID needed (OPS-0224)."
         }
       ]
     },
@@ -11638,7 +11714,7 @@
       "role": "dir",
       "series": "rex-fleet-stormwell-archive",
       "priority": "P3",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -11651,15 +11727,23 @@
       ],
       "approvalBoundary": "Reference data: merge needs the publisher. No image changes.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "Both plates show the ship's exterior; the reference plate also shows rooms with no setting ID, so neither can be linked. test_build_work_order_package on main lists them as shipped to no unit"
+      ],
       "createdAt": "2026-12-19T12:31:58Z",
-      "updatedAt": "2026-12-19T12:31:58Z",
+      "updatedAt": "2026-12-23T17:14:02Z",
       "checkpoints": [
         {
           "at": "2026-12-19T12:31:58Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-23T17:14:02Z",
+          "by": "cos",
+          "status": "done",
+          "note": "The problem the item describes is gone since #841; no data change needed."
         }
       ]
     },
