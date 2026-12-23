@@ -244,11 +244,11 @@ print(f"Keeper sheets that reach no unit ({len(unreachable)}):")
 for series, name, why in unreachable:
     print(f"  {series}: {name} — {why}")
 
-# A sheet linked to a setting no unit uses ships nowhere and is reported (Azure Reach Mangrove Walk).
-mangrove = "references/keeper/setting/mangrove-walk.png"
+# A sheet linked to a setting no unit uses ships nowhere and is reported (Azure Reach Trout Stream).
+unused = "references/keeper/setting/trout-stream.png"
 r, m, order, names = build("azure-reach::azure-reach-s1-e02", ["AZR_S1E02_P01"])
-assert mangrove not in names and mangrove not in order
-assert any(x["file"] == mangrove for x in json.loads(r.stdout)["keeperNotShipped"])
+assert unused not in names and unused not in order
+assert any(x["file"] == unused for x in json.loads(r.stdout)["keeperNotShipped"])
 
 # Sunforge Nico (unlinked on purpose, #835) never ships by name; the Last Drop sheets do.
 r, m, order, names = build("sunforge-outlaw::sunforge-outlaw-s1-e02", ["SUN_S1E02_P01"])
