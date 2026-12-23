@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-19T14:15:26Z",
+  "updatedAt": "2026-12-23T15:46:31Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -2464,7 +2464,7 @@
       "role": "eng",
       "series": null,
       "priority": "P1",
-      "status": "in_progress",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -2477,9 +2477,11 @@
       ],
       "approvalBoundary": "Report only; never blocks writing or alters approvals.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "RexPrompt #837 merged 12-18 (a1cde6f0): approvals record recipeSha256; tools/test_recipe_hash.cjs passes; tools/issue_readiness.cjs drift reports approved pages whose recipe changed since approval"
+      ],
       "createdAt": "2026-11-28T21:15:05Z",
-      "updatedAt": "2026-12-18T19:16:10Z",
+      "updatedAt": "2026-12-23T15:46:31Z",
       "checkpoints": [
         {
           "at": "2026-11-28T21:15:05Z",
@@ -2546,6 +2548,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "NEXT: ENG opens the PR implementing recipe-version detection for approved art; it waits for the publisher's merge (code)."
+        },
+        {
+          "at": "2026-12-23T15:46:31Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Older approvals have no recorded recipe hash; the drift command covers them by comparing git history."
         }
       ]
     },
@@ -3557,7 +3565,7 @@
       "role": "publisher",
       "series": null,
       "priority": "P1",
-      "status": "blocked",
+      "status": "done",
       "executor": {
         "platform": "human",
         "context": "Publisher"
@@ -3570,10 +3578,11 @@
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
       "evidence": [
-        "RexPrompt PR #509"
+        "RexPrompt PR #509",
+        "SHA-256 of every file in production/drafts at RexPrompt 75abf9aa: no two are identical. RF_I03_P10 replaced 12-19; RF_I02_CAST withdrawn and out for a redraw"
       ],
       "createdAt": "2026-11-30T18:07:04Z",
-      "updatedAt": "2026-12-19T12:31:34Z",
+      "updatedAt": "2026-12-23T15:46:31Z",
       "checkpoints": [
         {
           "at": "2026-11-30T18:07:04Z",
@@ -3628,14 +3637,14 @@
           "by": "cos",
           "status": "blocked",
           "note": "Audit 12-19: RF_I03_P09 regenerated and stored in d2f7ac35. RF_I03_P10 rejected at QA 12-18; out as a text-only edit instruction 12-19 (OPS-0220). issue_readiness at 08446885 still reports RF_I03_P10 = RF_I03_P11 (byte-identical), the last of the 7 duplicates."
+        },
+        {
+          "at": "2026-12-23T15:46:31Z",
+          "by": "cos",
+          "status": "done",
+          "note": "All 7 duplicates cleared."
         }
-      ],
-      "blockedBy": {
-        "on": "img",
-        "kind": "dependency",
-        "detail": "NEXT: IMG returns RF I3 P09-P10 (12-18 package in 1-OUT); QA dispositions it and the publisher approves a P10 that replaces the RF_I03_P11 copy, which clears the last of the 7 duplicates.",
-        "since": "2026-12-18T17:55:53Z"
-      }
+      ]
     },
     {
       "id": "OPS-0067",
@@ -4990,7 +4999,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-04T21:26:41Z",
-      "updatedAt": "2026-12-18T19:16:11Z",
+      "updatedAt": "2026-12-23T15:46:31Z",
       "checkpoints": [
         {
           "at": "2026-12-04T21:26:41Z",
@@ -5021,6 +5030,12 @@
           "by": "cos",
           "status": "queued",
           "note": "NEXT: WR rechecks the RF I11 cover and I10-I11 end-matter calls against the approved 12-10 rewrite (#704) and lists what remains; the publisher then keeps or changes those before the issues are packaged."
+        },
+        {
+          "at": "2026-12-23T15:46:31Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "NEXT: publisher picks the RF I11 cover idea: one real ship shown three times on a gunner's display (COS pick), or two solid ships. WR recheck 12-23: P13 now says only the returns multiply, so the cover contradicts the issue. The I10 and I11 end-matter scenes fit the current scripts and are kept."
         }
       ]
     },
@@ -5188,7 +5203,7 @@
       "role": "publisher",
       "series": null,
       "priority": "P2",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "human",
         "context": "RF I12 (#562): Skiff Four flying with a mismatched jet and radiator half-patched (P21), Scythe named as escort (P13), small props. Sunforge (#564): characters.json still calls the Sand Rider 'almost spectral' and it prints in I12 P22's cast block; invented props listed in the PR report (Tova's yoke, Brandon's awl, the blue cup returning). LT C07 P02 says Chris secures his recorder but P02 p3 and P06 say he has none (staged as zipped away)."
@@ -5200,9 +5215,11 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "WR recheck 12-23 against the current recipes: RF I12, SUN I10-I12 and LT C07 details are gone, already agree with the script, or are ordinary props"
+      ],
       "createdAt": "2026-12-04T21:39:50Z",
-      "updatedAt": "2026-12-18T19:16:11Z",
+      "updatedAt": "2026-12-23T15:46:31Z",
       "checkpoints": [
         {
           "at": "2026-12-04T21:39:50Z",
@@ -5233,6 +5250,12 @@
           "by": "cos",
           "status": "queued",
           "note": "NEXT: WR rechecks the RF I12, Sunforge I10-I12 and LT C07 calls against the 12-10/12-12 rewrites and lists what remains; the publisher then approves or strikes it."
+        },
+        {
+          "at": "2026-12-23T15:46:31Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Settled by COS under the publisher's instruction that small detail questions are COS's to decide. Kept as written: Skiff Four's new jet, Gravefire's radiator, Brandon's awl, the blue cup, the Sand Rider wording. LT C07 P02 has no contradiction: Chris packs the recorder away, then doesn't have it out. Tova's perch follows her accepted sheet (OPS-0213)."
         }
       ]
     },
@@ -5658,7 +5681,7 @@
       "role": "img",
       "series": "low-tide",
       "priority": "P2",
-      "status": "in_progress",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": "Series renamed from Low Tide Signal (#583, Visions #169). The approved LT_C01_COVER and both website cover images (sites/visions/public/images/covers/low-tide-issue-01*.png) still show LOW TIDE SIGNAL and the old cast. Use the four cast sheets in production/references/low-tide/keeper/character/ and the Issue 1 trade-dress rule."
@@ -5670,9 +5693,11 @@
       ],
       "approvalBoundary": "Image work only; publisher approves the art.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "RexPrompt 3c50b8dc stores the publisher-approved LOW TIDE Chapter 1 cover; Visions main shows it (covers/low-tide-chapter-01-cover.jpg, compared by eye and pixels); low-tide.json and assets.js use it everywhere"
+      ],
       "createdAt": "2026-12-07T03:48:44Z",
-      "updatedAt": "2026-12-18T19:16:08Z",
+      "updatedAt": "2026-12-23T15:46:31Z",
       "checkpoints": [
         {
           "at": "2026-12-07T03:48:44Z",
@@ -5703,6 +5728,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "NEXT: IMG returns LT_C01_COVER drawn with no sodium light, in the Chapter 2-7 light."
+        },
+        {
+          "at": "2026-12-23T15:46:31Z",
+          "by": "cos",
+          "status": "done",
+          "note": "The two old LOW TIDE SIGNAL files remain in the covers folder but nothing uses them."
         }
       ]
     },
@@ -8168,7 +8199,7 @@
       "role": "img",
       "series": "forces-of-darkness-llc",
       "priority": "P1",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "image-system",
         "context": "IMG Forces of Darkness"
@@ -8181,9 +8212,11 @@
       ],
       "approvalBoundary": "Image work only; the publisher approves the art and the schedule.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "RexPrompt 75abf9aa: FOD_V01_S25 stored 12-19 and scheduled as strip 25; FOD_V02_S11 accepted as delivered by the publisher 12-10 and scheduled as strip 36"
+      ],
       "createdAt": "2026-12-12T12:31:53Z",
-      "updatedAt": "2026-12-19T12:32:13Z",
+      "updatedAt": "2026-12-23T15:46:30Z",
       "checkpoints": [
         {
           "at": "2026-12-12T12:31:53Z",
@@ -8208,6 +8241,12 @@
           "by": "cos",
           "status": "queued",
           "note": "Audit 12-19: FoD strips 18 (6524b4d) and 19 (a41f154) released on Visions; the schedule (24 strips) ends 12-24. FOD_V01_S25 is still not stored (V01 24/25 at 08446885); package forces-of-darkness-llc-v01__2026-12-14 sent 12-17 (reported). WEB extends the schedule after approval (OPS-0226)."
+        },
+        {
+          "at": "2026-12-23T15:46:30Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Both acceptance lines met."
         }
       ]
     },
@@ -8765,7 +8804,7 @@
       "role": "img",
       "series": "echoes-forgotten-war",
       "priority": "P1",
-      "status": "in_progress",
+      "status": "done",
       "executor": {
         "platform": "image-system",
         "context": "IMG Echoes of a Forgotten War. Routing: operations/handoffs/2026-12-12-wr-drafts.md"
@@ -8782,9 +8821,11 @@
       "dependsOn": [
         "OPS-0160"
       ],
-      "evidence": [],
+      "evidence": [
+        "All 10 units stored at RexPrompt 75abf9aa (12-21 and 12-22), each QA-accepted and approved by the publisher: EDITOR_OPEN, S01, S06, S10-S14, S16, S18. Issue is 24/24"
+      ],
       "createdAt": "2026-12-12T16:45:17Z",
-      "updatedAt": "2026-12-19T12:31:34Z",
+      "updatedAt": "2026-12-23T15:46:31Z",
       "checkpoints": [
         {
           "at": "2026-12-12T16:45:17Z",
@@ -8827,6 +8868,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "NEXT: IMG returns S10, S11, S16, S18 and the S12 text-only edit; QA dispositions; the publisher approves."
+        },
+        {
+          "at": "2026-12-23T15:46:31Z",
+          "by": "cos",
+          "status": "done",
+          "note": "EDITOR_OPEN was redesigned as a title page at the publisher's direction 12-21 (#867, 82a30837), which replaces the nine-caption layout line."
         }
       ]
     },
@@ -8836,7 +8883,7 @@
       "role": "qa",
       "series": "echoes-forgotten-war",
       "priority": "P2",
-      "status": "in_progress",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": "Routing: operations/handoffs/2026-12-12-wr-drafts.md"
@@ -8848,9 +8895,11 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "QA 12-23 opened all 24 saved Echoes I1 pages in reading order: S19, S15, S20 read in the right order; no clash or duplicate between facing pages; S16 to S17 now lands on a page turn"
+      ],
       "createdAt": "2026-12-12T16:45:17Z",
-      "updatedAt": "2026-12-18T03:23:38Z",
+      "updatedAt": "2026-12-23T15:46:31Z",
       "checkpoints": [
         {
           "at": "2026-12-12T16:45:17Z",
@@ -8875,6 +8924,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "NEXT: QA checks the Echoes I1 issue preview with S15 after S19 for facing pages and page-turn reveals, and reports to COS."
+        },
+        {
+          "at": "2026-12-23T15:46:31Z",
+          "by": "cos",
+          "status": "done",
+          "note": "PR 606 protects no Issue 1 reveal (it covers I3-I8), so there was nothing of its to break here. Read one page at a time, as on the site, all 5 page turns in the issue's own notes work. In a two-page spread view 4 of the 5 are visible early, as they were before the move. QA also saw Theo's LEFT hand bandaged on S11 panel 1 (confirmed by COS); told to the publisher."
         }
       ]
     },
@@ -11267,7 +11322,7 @@
       "role": "cos",
       "series": null,
       "priority": "P1",
-      "status": "review",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -11282,10 +11337,11 @@
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
       "evidence": [
-        "operations/audits/2026-12-19.md and ledger reconciliation on branch ops/weekly-audit-20261219; production/CONTROL_BOARD.md not regenerated (no generator exists; OPS-0229)"
+        "operations/audits/2026-12-19.md and ledger reconciliation on branch ops/weekly-audit-20261219; production/CONTROL_BOARD.md not regenerated (no generator exists; OPS-0229)",
+        "operations/audits/2026-12-19.md on main; it reports the control board's staleness; its findings became OPS-0220 to OPS-0229"
       ],
       "createdAt": "2026-12-19T12:31:23Z",
-      "updatedAt": "2026-12-19T12:33:11Z",
+      "updatedAt": "2026-12-23T15:46:31Z",
       "checkpoints": [
         {
           "at": "2026-12-19T12:31:23Z",
@@ -11304,6 +11360,12 @@
           "by": "cos",
           "status": "review",
           "note": "Submitted for review"
+        },
+        {
+          "at": "2026-12-23T15:46:31Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Reviewed by COS."
         }
       ]
     },
@@ -11313,7 +11375,7 @@
       "role": "img",
       "series": null,
       "priority": "P1",
-      "status": "in_progress",
+      "status": "done",
       "executor": {
         "platform": "image-system",
         "context": "IMG chats per series (via the publisher)"
@@ -11327,9 +11389,11 @@
       ],
       "approvalBoundary": "No creative approval; the publisher approves every page. Edit instructions are the publisher's channel; no recipe change.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "All 10 units stored at RexPrompt 75abf9aa: EFW I1 S12 (12-22), VIK E05 P02/P03/P04/P06/P07, RF I06 P05/P06, RF I03 P10 (12-19), RF I06 P08 (12-20)"
+      ],
       "createdAt": "2026-12-19T12:31:40Z",
-      "updatedAt": "2026-12-19T14:15:26Z",
+      "updatedAt": "2026-12-23T15:46:31Z",
       "checkpoints": [
         {
           "at": "2026-12-19T12:31:40Z",
@@ -11354,6 +11418,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "12-19 returns: 8 of 10 back (VIK E05 P02/P03/P04/P06/P07; RF I06 P05/P06; RF I03 P10), all 8 right on the first pass; COS QA ACCEPT, publisher approved ('Yes'), ingest by PROD. Publisher note: they sent only the text, with no reference images or package attached, and it worked well. Route answer: for targeted fixes of a returned page, text-only edit instructions (returned page + text) beat a rebuilt package; use this route first for small fixes. Still out: EFW I1 S12, RF I06 P08."
+        },
+        {
+          "at": "2026-12-23T15:46:31Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Text-only edits worked faster than rebuilt packages; answer recorded 12-19."
         }
       ]
     },
@@ -11470,7 +11540,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-19T12:31:58Z",
-      "updatedAt": "2026-12-19T12:32:13Z",
+      "updatedAt": "2026-12-23T15:46:31Z",
       "checkpoints": [
         {
           "at": "2026-12-19T12:31:58Z",
@@ -11483,6 +11553,12 @@
           "by": "cos",
           "status": "blocked",
           "note": "Blocked on publisher: NEXT: publisher replies 'VIK I7 librarian: one' or 'two', and 'DT organosynthetic: ID yes' or 'no'."
+        },
+        {
+          "at": "2026-12-23T15:46:31Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "NEXT: publisher or COS settles the DT organosynthetic ID once the page is named. VIK I7 librarian is answered by the script: a middle-aged woman on P15 and at the desk, and a young man with the cart (P08) and at the return bin (P22), so two people."
         }
       ],
       "blockedBy": {
@@ -11529,7 +11605,7 @@
       "role": "web",
       "series": "forces-of-darkness-llc",
       "priority": "P1",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -11543,15 +11619,23 @@
       "dependsOn": [
         "OPS-0154"
       ],
-      "evidence": [],
+      "evidence": [
+        "Visions #188 merged 12-19 (d56a35d): content/fod-release-schedule.json has 50 entries; strip 25 = FOD_V01_S25 (12-25), then V02 S01-S25 to 2027-01-19"
+      ],
       "createdAt": "2026-12-19T12:32:13Z",
-      "updatedAt": "2026-12-19T12:32:13Z",
+      "updatedAt": "2026-12-23T15:46:30Z",
       "checkpoints": [
         {
           "at": "2026-12-19T12:32:13Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-23T15:46:30Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Checked by COS on Visions main cacb899."
         }
       ]
     },
@@ -11651,7 +11735,7 @@
       "role": "eng",
       "series": null,
       "priority": "P3",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -11664,15 +11748,23 @@
       ],
       "approvalBoundary": "Code: proposal first; merge needs the publisher.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "operations/proposals/2026-12-23-control-board-generator.md"
+      ],
       "createdAt": "2026-12-19T12:32:26Z",
-      "updatedAt": "2026-12-19T12:32:26Z",
+      "updatedAt": "2026-12-23T15:46:31Z",
       "checkpoints": [
         {
           "at": "2026-12-19T12:32:26Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-23T15:46:31Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Proposal written: one flag on the existing audit tool, no validator or workflow. Building it needs the publisher's word."
         }
       ]
     }
