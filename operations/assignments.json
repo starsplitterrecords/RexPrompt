@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-23T15:46:31Z",
+  "updatedAt": "2026-12-23T16:49:58Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -3740,7 +3740,7 @@
       "role": "publisher",
       "series": null,
       "priority": "P1",
-      "status": "in_progress",
+      "status": "done",
       "executor": {
         "platform": "human",
         "context": "Publisher"
@@ -3753,10 +3753,11 @@
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
       "evidence": [
-        "branch wr/rf-p01-cast-template (in progress)"
+        "branch wr/rf-p01-cast-template (in progress)",
+        "All five calls settled: write-backs compiled in #485; publisher 12-02 kept RF_I04_P01 as drawn. COS compared the stored AZR_S1E02_P15 and VIK_S1E03_P13 with their recipes 12-23 and opened FOD_V01_S07 and S11"
       ],
       "createdAt": "2026-11-30T19:49:51Z",
-      "updatedAt": "2026-12-18T19:16:11Z",
+      "updatedAt": "2026-12-23T16:44:28Z",
       "checkpoints": [
         {
           "at": "2026-11-30T19:49:51Z",
@@ -3805,6 +3806,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "NEXT: WR finishes the RF I2-I12 cast recipe update; then RF_I04_CAST is packaged. SUN_S1E02_COVER remains the other open readiness item."
+        },
+        {
+          "at": "2026-12-23T16:44:28Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Two redraws carried this item number in the readiness list: SUN_S1E02_COVER is out with Craig (later-covers-5x8__2026-12-22), and RF_I04_CAST goes with RF_I03_CAST in OPS-0112."
         }
       ]
     },
@@ -5919,7 +5926,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-07T05:43:17Z",
-      "updatedAt": "2026-12-18T19:16:11Z",
+      "updatedAt": "2026-12-23T16:44:28Z",
       "checkpoints": [
         {
           "at": "2026-12-07T05:43:17Z",
@@ -5980,6 +5987,12 @@
           "by": "cos",
           "status": "queued",
           "note": "NEXT: IMG returns low-tide-c01__2026-12-17 (LT P01-P04); PROD packages RF_I03_CAST once WR's RF cast recipe update lands, and EFW EDITOR_CLOSE after OPS-0167."
+        },
+        {
+          "at": "2026-12-23T16:44:28Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "NEXT: Craig's cooldown ends 12-26. RF_I03_CAST and RF_I04_CAST (moved here from OPS-0069) can be packaged from the 12-18 cast recipes (#839) when the current queue drops to three."
         }
       ]
     },
@@ -8739,7 +8752,7 @@
       "role": "img",
       "series": "azure-reach",
       "priority": "P2",
-      "status": "in_progress",
+      "status": "done",
       "executor": {
         "platform": "image-system",
         "context": "IMG Azure Reach. Routing: operations/handoffs/2026-12-12-wr-drafts.md"
@@ -8755,10 +8768,11 @@
       "approvalBoundary": "Recipes unchanged (FIX-8). Issue is 25/25 at 2:3, so it finishes at 2:3. One active package for AZR I2. The publisher approves each page.",
       "dependsOn": [],
       "evidence": [
-        "IMG/1-OUT azure-reach-s1-e02__2026-12-12-repair, QA PASS (P13 whole-page re-letter per 12-08 pass)"
+        "IMG/1-OUT azure-reach-s1-e02__2026-12-12-repair, QA PASS (P13 whole-page re-letter per 12-08 pass)",
+        "RexPrompt a028e437: AZR_S1E02_P09 (food counter, only the listed cast), P10 (reef gallery, no Kyler or Elliot, Fleur's jacket not on anyone else) and P13 (panel 4 is Nia) stored; COS opened all three 12-23"
       ],
       "createdAt": "2026-12-12T16:45:17Z",
-      "updatedAt": "2026-12-19T12:31:33Z",
+      "updatedAt": "2026-12-23T16:44:28Z",
       "checkpoints": [
         {
           "at": "2026-12-12T16:45:17Z",
@@ -8795,6 +8809,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "NEXT: IMG returns P07 and P09 from the relight-fix; PROD packages the P14 and P19 re-letters; then WEB rebuilds Visions #183 (OPS-0198)."
+        },
+        {
+          "at": "2026-12-23T16:44:28Z",
+          "by": "cos",
+          "status": "done",
+          "note": "The P14 and P19 re-letters are separate readiness items under OPS-0126; the site version stays with OPS-0198."
         }
       ]
     },
@@ -10537,7 +10557,7 @@
       "role": "qa",
       "series": null,
       "priority": "P2",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -10549,9 +10569,11 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "QA 12-23 hashed all 24 images in the five resent Batch-02 zips: 4 already in the Keeper; 17 replaced by sheets the publisher accepted 12-18 (3dda3cca); 3 rejected and opened by COS: AZR_TidepoolBackstage 045b77402b4f, AZR_TidepoolGallery c1a200aa334d (both show Pip), BR_Tethergrid_Mobile_Command_Platform b1eb5eba1358 (shows Cyrus)"
+      ],
       "createdAt": "2026-12-14T22:42:55Z",
-      "updatedAt": "2026-12-18T03:23:39Z",
+      "updatedAt": "2026-12-23T16:49:58Z",
       "checkpoints": [
         {
           "at": "2026-12-14T22:42:55Z",
@@ -10570,6 +10592,12 @@
           "by": "cos",
           "status": "queued",
           "note": "NEXT: QA dispositions the 12-17 resent uploads (Batch-02 01-04 and 10-of-10) against the 12-14 prompts; all missing parts are now received."
+        },
+        {
+          "at": "2026-12-23T16:49:58Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Correction to the 12-18 note: Sunforge 12-12 parts 06-08 were never received; the publisher said 12-15 that no missing parts exist (OPS-0207), so they are confirmed absent. The 8 old-look BR I3 pages were rejected by the publisher 12-15. The 3 rejected settings are still owed under OPS-0204; ConservationHub and ConservationGarden are not, they are in the Keeper."
         }
       ]
     },
@@ -10713,7 +10741,7 @@
       "role": "cos",
       "series": null,
       "priority": "P2",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -10725,9 +10753,11 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "RexPrompt #795 merged 12-15 (Jex and Erin); SDS I1 editor and teaser stored; BR I3 redraw package built and sent 12-18; DT I1 P14 and P15 regenerated and stored 12-22 with the whole issue"
+      ],
       "createdAt": "2026-12-15T00:06:16Z",
-      "updatedAt": "2026-12-18T03:23:39Z",
+      "updatedAt": "2026-12-23T16:44:28Z",
       "checkpoints": [
         {
           "at": "2026-12-15T00:06:16Z",
@@ -10770,6 +10800,12 @@
           "by": "cos",
           "status": "queued",
           "note": "NEXT: IMG returns the BR I3 and DT I1 12-17 fixes; then PROD rebuilds the held BR I3 12-15 redraw and DT I1 12-15 parts from main and sends them."
+        },
+        {
+          "at": "2026-12-23T16:44:28Z",
+          "by": "cos",
+          "status": "done",
+          "note": "All five publisher decisions carried out. BR I3 art itself stays with OPS-0152 and waits on that issue's new writing."
         }
       ]
     },
@@ -10887,7 +10923,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-15T13:59:55Z",
-      "updatedAt": "2026-12-18T03:23:39Z",
+      "updatedAt": "2026-12-23T16:44:29Z",
       "checkpoints": [
         {
           "at": "2026-12-15T13:59:55Z",
@@ -10930,6 +10966,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "NEXT: IMG returns the LT state-reference parts 2-3 and part1-fix; the publisher judges the pilot (FL-4, HM-1, FW-3, DD-2); then PROD sends the held LT C02 package."
+        },
+        {
+          "at": "2026-12-23T16:44:29Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "NEXT: Low Tide C02 is fully drawn and stored (29 of 29, 12-20/21) from the new direction. Left: QA confirms the state references that were returned, or the publisher drops the rest."
         }
       ]
     },
@@ -10939,7 +10981,7 @@
       "role": "qa",
       "series": null,
       "priority": "P2",
-      "status": "in_progress",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -10951,9 +10993,11 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "Every page has a disposition (19 stored 12-15 in 0e4e044b, 5 AZR references in 55470fa6); fixes packaged 12-17 (SUN I2 P11-P20, VIK I2, SDS I2) and RF I3 P09/P10 stored 12-19; RexPrompt #839 merged 12-18 wrote back VIK I2 P04 'iron platform' and the RF I2-I12 cast pages"
+      ],
       "createdAt": "2026-12-15T15:35:24Z",
-      "updatedAt": "2026-12-19T12:32:26Z",
+      "updatedAt": "2026-12-23T16:44:28Z",
       "checkpoints": [
         {
           "at": "2026-12-15T15:35:24Z",
@@ -11014,6 +11058,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "Audit 12-19: the open VIK I2 P07 question (b) is now its own publisher item, OPS-0227."
+        },
+        {
+          "at": "2026-12-23T16:44:28Z",
+          "by": "cos",
+          "status": "done",
+          "note": "The one open publisher question, VIK I2 P07, is its own item (OPS-0227). Returned art is tracked by OPS-0041 and OPS-0197."
         }
       ]
     },
@@ -11038,7 +11088,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-18T03:23:49Z",
-      "updatedAt": "2026-12-19T12:31:34Z",
+      "updatedAt": "2026-12-23T16:44:29Z",
       "checkpoints": [
         {
           "at": "2026-12-18T03:23:49Z",
@@ -11069,6 +11119,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "NEXT: IMG returns the still-out units; QA dispositions each; the publisher approves. LT C02 parts 1-3 stay held for the C02 state references (OPS-0210)."
+        },
+        {
+          "at": "2026-12-23T16:44:29Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "NEXT: Rex Fleet I5, Stardust I3 and Low Tide C02 first packages are stored. Shattering I2 is on hold for new writing and is all that is left."
         }
       ]
     },
@@ -11124,13 +11180,19 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-18T17:56:10Z",
-      "updatedAt": "2026-12-18T17:56:10Z",
+      "updatedAt": "2026-12-23T16:44:28Z",
       "checkpoints": [
         {
           "at": "2026-12-18T17:56:10Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2026-12-23T16:44:28Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "NEXT: proposal in operations/proposals/2026-12-23-unused-setting-sheets.md: 12 sheets stay unused, and Mangrove Walk is tagged on AZR I5 P16 in a PR that waits for the publisher's merge."
         }
       ]
     },
@@ -11526,7 +11588,7 @@
       "role": "publisher",
       "series": null,
       "priority": "P2",
-      "status": "blocked",
+      "status": "done",
       "executor": {
         "platform": "human",
         "context": null
@@ -11538,9 +11600,11 @@
       ],
       "approvalBoundary": "Publisher decision.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "Scripts on main a028e437: VIK I7 P15 has a middle-aged woman, P08 and P22 a young man, so two librarians. All 8 Division Threshold issues were searched: no unnamed Organosynthetic person appears on any page after the 12-19 rewrite, so no ID is needed"
+      ],
       "createdAt": "2026-12-19T12:31:58Z",
-      "updatedAt": "2026-12-23T15:46:31Z",
+      "updatedAt": "2026-12-23T16:44:28Z",
       "checkpoints": [
         {
           "at": "2026-12-19T12:31:58Z",
@@ -11559,14 +11623,14 @@
           "by": "cos",
           "status": "blocked",
           "note": "NEXT: publisher or COS settles the DT organosynthetic ID once the page is named. VIK I7 librarian is answered by the script: a middle-aged woman on P15 and at the desk, and a young man with the cart (P08) and at the return bin (P22), so two people."
+        },
+        {
+          "at": "2026-12-23T16:44:28Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Answered by the scripts; settled by COS under the publisher's instruction that small detail questions are COS's to decide, and reported to the publisher."
         }
-      ],
-      "blockedBy": {
-        "on": "publisher",
-        "kind": "publisher-decision",
-        "detail": "NEXT: publisher replies 'VIK I7 librarian: one' or 'two', and 'DT organosynthetic: ID yes' or 'no'.",
-        "since": "2026-12-19T12:32:13Z"
-      }
+      ]
     },
     {
       "id": "OPS-0225",
