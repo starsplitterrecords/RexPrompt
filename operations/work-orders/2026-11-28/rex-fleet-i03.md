@@ -12,7 +12,6 @@ Prepared 2026-11-28 by PROD (Lane D). Sources: RexPrompt `main` at `231283a` and
 ## Reference set for every unit in this file
 
 **Keeper references** (`production/references/reference-keeper-manifest.json`). Inspect each one and use it wherever its subject appears:
-- character: unnamed character sheet (the Keeper record gives no name; inspect it to see who it shows) — `production/references/rex-fleet/keeper/character/a8939324-00ab-48a6-9671-b087fe026b23.png`
 - setting: Thunderbreak bridge — `production/references/rex-fleet/keeper/setting/thunderbreak-bridge.png`
 - setting: Auric bazaar — `production/references/rex-fleet/keeper/setting/auric-bazaar.png`
 - character: Jex Marrin — Acting and Pose Study — `production/references/rex-fleet/keeper/character/jex-marrin-acting-and-pose-study.png`

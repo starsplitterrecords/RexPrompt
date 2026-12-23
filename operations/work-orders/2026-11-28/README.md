@@ -39,7 +39,7 @@ No unit is blocked by a missing recipe. Every unit assembled. The open items are
 4. **`FOD_V01_S24`** was revised on 2026-11-16 and has never had an approved draft. Generate it only from the recipe in these orders.
 5. **Cover trade-dress gate:** before generating `AZR_S1E02_COVER`, the image system must pixel-read `production/references/azure-reach/covers/issue-01-cover.jpg` (see `production/references/azure-reach/cover-production-normalization.json`).
 6. **Forces of Darkness publication hold (OPS-0011)** remains in place. Generated strips are for internal production only.
-7. **Keeper record `rex-fleet::character::a8939324-…`** has no name. The image system has to open it to see who it shows.
+7. **Keeper record `rex-fleet::character::a8939324-…`** had no name. Removed on 2026-12-23 (OPS-0216): the image was a byte-identical copy of `rex-fleet::setting::thunderbreak-bridge`, so use that record.
 
 Suggested routing (not entered in the ledger; that is for COS): the board question in item 1 goes to COS, item 3 to the publisher for identity review once the drafts exist, and the work orders themselves to the image system as `img` assignments.
 
