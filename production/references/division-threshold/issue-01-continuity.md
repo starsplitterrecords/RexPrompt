@@ -18,7 +18,7 @@ This is a production-control aid derived from the current effective RexPrompt re
 - **John ref** — `john-mercer-approved-reference`
 - **Nathan ref** — `nathan-price-approved-reference`
 - **Kellen ref** — `kellen-cartwright-approved-reference`
-- **Checkpoint page ref** — `dt-checkpoint9-production-example`, approved for page language, Stack atmosphere, Checkpoint 9, palette, lighting, lettering, and Ostra in-world presentation
+- **Checkpoint page ref** — `dt-checkpoint9-production-example`, now the approved `DT_E001_P05`, for page language, Stack atmosphere, palette, lighting, lettering, and Ostra in-world presentation. For the Checkpoint 9 place itself, use the approved `DT_E001_P01`.
 
 ## Page continuity
 
