@@ -4,7 +4,8 @@
 
 - **Raised:** 2026-11-30, by WEB, from the publisher's call that Issue 2 needs a credits and rights page like Issue 1's.
 - **Release candidate:** StarSplitterVisions PR #165 (`release/vikings-2026-issue-02-candidate`, draft). The PR description has the same note.
-- **Status:** open. Needs a publisher-approved page. WEB will not make or invent this art.
+- **Status:** the recipe is in; the page still has to be drawn and approved. WEB will not make or invent this art.
+- **Recipe:** `VIK_S1E02_CR02` in `data/shows/vikings-2026-s1/pages_i02.json`, added 2026-12-23. The publisher decided on 2026-12-18: footer "PAGE CR-02", the checkboxes as drafted in `operations/credits-pages/proposal.md`, the inset is the last panel of P22, and the page goes before the P23 teaser. The recipe replaces the draft text and the open questions below, which are kept as history.
 
 ### How Issue 1 does it
 
