@@ -30,7 +30,7 @@ One brand account, **Star Splitter Visions**, on every platform. There are no pe
 |---|---|---|
 | TikTok (photo mode and video) | Current channel: daily FoD strip carousel, issue promos, panel carousels, full-issue read-through videos. | Panel carousels use dark 4:5 slides (section 4a). Videos are vertical 1080×1920. Never crop into the art to fill the frame. |
 | YouTube (planned) | Second channel once the publisher connects it in Buffer. Shorts: vertical promos and carousel-style clips (a carousel becomes a slideshow video of the same unaltered panels). Long-form: the full-issue read-through videos. | Vertical 1080×1920. Read-throughs run 7+ minutes, too long for Shorts, so they go up as regular videos. Buffer's YouTube support is built for Shorts, so the publisher uploads long-form directly in YouTube Studio; MKT drafts title, description and credits. |
-| Instagram | Not set up. Not used. | — |
+| Instagram | Approved 2026-12-25. Posts run December 28 to January 14 (see the decisions at the end). | Panel carousels on dark 4:5 slides, at most five slides a post. |
 
 Source aspects:
 
@@ -59,7 +59,7 @@ All of the following must come from the **live public site** (star-splitter-visi
 
 ## 4b. Channels and timing (publisher decisions, 2026-12-07)
 
-- **Channel:** TikTok for now (Buffer channel "starsplittevisions"; the publisher has fixed the handle on TikTok). Instagram is not set up. YouTube is planned as the second channel (section 3); no YouTube post is drafted until the publisher connects it in Buffer.
+- **Channel (Instagram added 2026-12-25; see the end):** TikTok for now (Buffer channel "starsplittevisions"; the publisher has fixed the handle on TikTok). Instagram is not set up. YouTube is planned as the second channel (section 3); no YouTube post is drafted until the publisher connects it in Buffer.
 - **Music videos:** full-issue read-throughs set to label tracks. Vikings 2026!: "South-North-South-West". Rex Fleet: Phase Redux, "Sail West". Azure Reach: Jeff Hines, "Sail West". Each video is previewed by the publisher before any draft is made.
 - **Vikings 2026! Issue 01** was re-released as 18 pages (formerly 26). Only pages 1–18 are used; anything made from the 26-page edition is void.
 - **Time:** posts go out at 8:00 pm Eastern.
@@ -122,3 +122,13 @@ Check-in 2026-12-07 (operations/checkins/2026-12-07.md, Q40–Q48), all as recom
 Label tracks are not registered with a content-ID service (publisher, 2026-12-07).
 
 On hold (publisher, 2026-12-07): no TikTok posting or drafting until the publisher resumes it, probably the weekend of December 12-13.
+
+## Publisher decisions (2026-12-25)
+
+These replace anything above that disagrees with them.
+
+- **Instagram:** Craig sets up the account and posts from a browser, starting December 28. The publisher handles the email, phone, password, codes and terms.
+- **Carousels:** no more than four or five slides, so about one comic page a post.
+- **First run, December 28 to January 14:** one page of Rex Fleet Issue 01 at 12:00 pm Eastern, and that day's Forces of Darkness strip at 8:00 pm Eastern. The slides, captions and schedule are in the IMG exchange, `out/social-instagram__2026-12-28.md`.
+- **Forces of Darkness:** each strip still posts only after it is live on the site.
+- **TikTok:** still on hold (OPS-0122).
