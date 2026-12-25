@@ -121,7 +121,7 @@ Check-in 2026-12-07 (operations/checkins/2026-12-07.md, Q40–Q48), all as recom
 
 Label tracks are not registered with a content-ID service (publisher, 2026-12-07).
 
-On hold (publisher, 2026-12-07): no TikTok posting or drafting until the publisher resumes it, probably the weekend of December 12-13.
+Ended 2026-12-25 (see below). On hold (publisher, 2026-12-07): no TikTok posting or drafting until the publisher resumes it, probably the weekend of December 12-13.
 
 ## Publisher decisions (2026-12-25)
 
@@ -129,6 +129,6 @@ These replace anything above that disagrees with them.
 
 - **Instagram:** Craig sets up the account and posts from a browser, starting December 28. The publisher handles the email, phone, password, codes and terms.
 - **Carousels:** no more than four or five slides, so about one comic page a post.
-- **First run, December 28 to January 14:** one page of Rex Fleet Issue 01 at 12:00 pm Eastern, and that day's Forces of Darkness strip at 8:00 pm Eastern. The slides, captions and schedule are in the IMG exchange, `out/social-instagram__2026-12-28.md`.
+- **First run on both sites, December 28 to January 14:** one page of Rex Fleet Issue 01 at 12:00 pm Eastern, and that day's Forces of Darkness strip at 8:00 pm Eastern. The slides, captions and schedule are in the IMG exchange, `out/social-instagram__2026-12-28.md`.
 - **Forces of Darkness:** each strip still posts only after it is live on the site.
-- **TikTok:** still on hold (OPS-0122).
+- **TikTok:** the hold is over (OPS-0122). Craig posts the same schedule there from December 28, in the browser. Buffer isn't used for this run, so nothing posts twice.
