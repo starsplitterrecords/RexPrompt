@@ -132,3 +132,9 @@ These replace anything above that disagrees with them.
 - **First run on both sites, December 28 to January 14:** one page of Rex Fleet Issue 01 at 12:00 pm Eastern, and that day's Forces of Darkness strip at 8:00 pm Eastern. The slides, captions and schedule are in the IMG exchange, `out/social-instagram__2026-12-28.md`.
 - **Forces of Darkness:** each strip still posts only after it is live on the site.
 - **TikTok:** the hold is over (OPS-0122). Craig posts the same schedule there from December 28, in the browser. Buffer isn't used for this run, so nothing posts twice.
+
+## Publisher decisions (2026-12-26)
+
+- **Release calendar:** the publisher asked for one color-coded calendar of every series, kept up by an agent. MKT keeps it current. The data, the page and the steps are in `operations/marketing/release-calendar/`.
+- **Marks:** filled means the unit is finished; outlined means it isn't ready yet.
+- Dates after January 14 are proposals until the publisher approves them.

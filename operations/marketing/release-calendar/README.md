@@ -1,0 +1,26 @@
+# Release calendar
+
+The publisher's color-coded calendar of site releases and social posts. **MKT keeps it current** (publisher, 2026-12-26). COS checks MKT's edit, republishes the page and merges the change.
+
+- Page: https://claude.ai/artifact/9iBeEWvNM5th8xdnW7mWXP (private to the publisher)
+- Artifact slug: `46892984-e23b-4812-9379-437d90945c96`
+- `calendar.json` holds every date and status. `index.html` only draws it. A routine update changes `calendar.json` alone.
+
+## What the marks mean
+
+- **Filled (`"ready": true`)**: the pages are finished. `node tools/issue_readiness.cjs report` shows every page approved and no page waiting on a fix.
+- **Outlined (`"ready": false`)**: anything else.
+- `"status": "set"` only when the publisher has approved that date. Everything else is `"proposed"`. An agent never changes a date to set on its own. `setThrough` is the last day up to which everything is set.
+
+## The daily check
+
+It runs after the morning Forces of Darkness release.
+
+1. COS gives MKT the current readiness report, the site's released issues, the strip schedule, Craig's posting log and any new publisher decisions.
+2. MKT compares them with `calendar.json` and corrects `ready`, `needs`, `undated`, `gaps`, page counts and dates that were missed or moved. If a proposed issue won't be ready, MKT proposes a new date and says why.
+3. If a noon run moves, the runs after it move too, so no two issues share the noon slot and no day is skipped.
+4. MKT changes `updated` only when something else changed. Nothing new means no edit, no republish and no message.
+5. COS reviews the diff, checks that the JSON parses and the page draws, republishes both files to the same artifact, and merges.
+6. COS tells the publisher only about a moved date, a missed post or a gap coming up in the next two weeks.
+
+The calendar is a plan. A date on it doesn't approve a release or a post; the publisher still approves each one. The page names unreleased issues, so it isn't shared outside.
