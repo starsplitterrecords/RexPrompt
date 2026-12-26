@@ -18,7 +18,7 @@ It runs after the morning Forces of Darkness release.
 
 1. COS gives MKT the current readiness report, the site's released issues, the strip schedule, Craig's posting log and any new publisher decisions.
 2. MKT compares them with `calendar.json` and corrects `ready`, `needs`, `undated`, `gaps`, page counts and dates that were missed or moved. If a planned issue won't be ready, MKT proposes a new date and says why, and COS tells the publisher.
-3. If a noon run moves, the runs after it move too, so no two issues share the noon slot and no day is skipped.
+3. The noon posts rotate through the series, one short scene a day. `every` is the number of days between one series' posts. No two series share a day and no day is skipped. Only issues already on the site can join.
 4. MKT changes `updated` only when something else changed. Nothing new means no edit, no republish and no message.
 5. COS reviews the diff, checks that the JSON parses and the page draws, republishes both files to the same artifact, and merges.
 6. COS tells the publisher only about a moved date, a missed post or a gap coming up in the next two weeks.

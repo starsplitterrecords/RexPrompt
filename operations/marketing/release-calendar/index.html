@@ -47,7 +47,7 @@ button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px soli
 <h1>Visions release calendar</h1>
 <p class="soft" id="up">Loading the calendar</p>
 <div class="keys" id="keys"></div>
-<div class="how"><span><i></i>Filled: the pages are finished</span><span><i class="p"></i>Outlined: not ready yet</span><span><b>Bar:</b> on Instagram and TikTok, one page a day</span><span><b>Circle or large label:</b> a new issue comes out on the site</span></div>
+<div class="how"><span><i></i>Filled: the pages are finished</span><span><i class="p"></i>Outlined: not ready yet</span><span><b>Bar:</b> on Instagram and TikTok. The noon posts take turns, one series a day</span><span><b>Circle or large label:</b> a new issue comes out on the site</span></div>
 <div class="time" id="time"></div>
 <div id="months"></div>
 <div id="info" role="status" hidden></div>
@@ -67,10 +67,10 @@ const run=d=>{
  $('up').textContent=`Updated ${fmt(D(d.updated),{month:'long',day:'numeric',year:'numeric'})}. Dates through ${day(D(d.setThrough))} are set. Later dates are the working plan, and each release still needs a final yes. Times are Eastern. Tap a series to focus on it, or a day for details.`;
  const ev={},add=(n,e)=>(ev[n]=ev[n]||[]).push(e);
  d.issues.forEach(i=>add(D(i.date),{...i,where:'issue',txt:`${S[i.series].name} ${i.unit} comes out on the site`}));
- ['site','noon','evening'].forEach(w=>d.runs.filter(r=>r.where===w).forEach(r=>{for(let k=r.first;k<=r.last;k++)add(D(r.start)+k-r.first,{...r,n:k,txt:w==='site'?`${S[r.series].name} strip ${k} goes up on the site`:`${w==='noon'?'Noon':'8 pm'} social post: ${S[r.series].name} ${r.kind==='page'?r.unit+', page '+k:'strip '+k}`})}));
+ ['site','noon','evening'].forEach(w=>d.runs.filter(r=>r.where===w).forEach(r=>{for(let k=r.first;k<=r.last;k++)add(D(r.start)+(k-r.first)*(r.every||1),{...r,n:k,txt:w==='site'?`${S[r.series].name} strip ${k} goes up on the site`:`${w==='noon'?'Noon':'8 pm'} social post: ${S[r.series].name} ${r.kind==='scene'?r.unit+', scene '+k:r.kind==='page'?r.unit+', page '+k:'strip '+k}`})}));
  const chip=e=>{const o=pick&&pick!==e.series?' dim':'';
   if(e.where==='issue')return`<span class="chip new${pr(e)}${o}" style="${c(e.series)}">${esc(e.series)} ${esc(e.unit)}<small class="l">New issue</small></span>`;
-  const lab=e.kind==='page'?`<span class="l">${esc(e.series)} ${esc(e.unit)} · p${e.n}</span><span class="s">${esc(e.series)}</span>`:`<span class="l">FoD ${e.n}</span><span class="s">FoD</span>`;
+  const lab=e.kind!=='strip'?`<span class="l">${esc(e.series)} ${esc(e.unit)}${e.kind==='page'?' · p'+e.n:''}</span><span class="s">${esc(e.series)}</span>`:`<span class="l">FoD ${e.n}</span><span class="s">FoD</span>`;
   return`<span class="chip${pr(e)}${o}" style="${c(e.series)}">${lab}</span>`};
  const draw=()=>{
   document.body.classList.toggle('pick',!!pick);
@@ -79,10 +79,10 @@ const run=d=>{
   for(let y=+d.from.slice(0,4),m=+d.from.slice(5);y*12+m<=ey*12+em;m++){if(m>12){m=1;y++}ms.push([y,m]);h+=`<span style="left:${pct(D(y+'-'+m))}%">${fmt(D(y+'-'+m),{month:'short'})}</span>`}
   h+='</div>';
   d.series.forEach(s=>{
-   const R=d.runs.filter(r=>r.series===s.id&&(r.where!=='site')),I=d.issues.filter(i=>i.series===s.id),G=(d.gaps||[]).filter(g=>g.series===s.id),W=d.runs.filter(r=>r.series===s.id&&r.where==='site');
+   const R=d.runs.filter(r=>r.series===s.id&&(r.where!=='site')),I=d.issues.filter(i=>i.series===s.id),G=(d.gaps||[]).filter(g=>g.series===s.id&&g.row!=='none'),W=d.runs.filter(r=>r.series===s.id&&r.where==='site');
    if(!(R.length+I.length+G.length+W.length))return;
    const o=pick&&pick!==s.id?' class="dim"':'';
-   const bar=(r,x)=>{const b=D(r.start);return`<span class="bar${pr(r)}" title="${esc(x)}" style="${c(s.id)};left:${pct(b)}%;width:${(r.last-r.first+1)/(z-a)*100}%"><span class="l">${esc(x)}</span><span class="s">${esc(s.id==='FOD'?'Daily':'')}</span></span>`};
+   const bar=(r,x)=>{const b=D(r.start);return`<span class="bar${pr(r)}" title="${esc(x)}" style="${c(s.id)};left:${pct(b)}%;width:${((r.last-r.first)*(r.every||1)+1)/(z-a)*100}%"><span class="l">${(r.last-r.first)*(r.every||1)>14?esc(x):''}</span><span class="s">${esc(s.id==='FOD'?'Daily':'')}</span></span>`};
    h+=`<div${o}><div class="nm" style="height:100%">${esc(s.name)}</div></div><div class="tr${o?' dim':''}">`+(s.id==='FOD'?W.map(r=>bar(r,'Daily strip')):R.map(r=>bar(r,`Issue ${r.unit} on social`))).join('')+G.map(g=>`<span class="gap" title="${esc(g.note)}" style="left:${pct(D(g.start))}%;right:0">Needs new strips</span>`).join('')+I.map(i=>`<span class="bar iss${pr(i)}" title="${esc(S[i.series].name+' '+i.unit+', '+day(D(i.date)))}" style="${c(s.id)};left:${pct(D(i.date)+.5)}%">${esc(i.unit)}</span>`).join('')+(today>=a&&today<z?`<i class="today" style="left:${pct(today+.5)}%"></i>`:'')+'</div>'});
   $('time').innerHTML=h;
   $('months').innerHTML=ms.map(([y,m])=>{const f=D(y+'-'+m),l=Date.UTC(y,m,1)/864e5,w=new Date(f*864e5).getUTCDay();
@@ -92,7 +92,7 @@ const run=d=>{
  const info=()=>{const E=open===null?[]:ev[open]||[];$('info').hidden=open===null;if(open===null)return;
   $('info').innerHTML=`<button data-x>Close</button><strong>${fmt(open,{weekday:'long',month:'long',day:'numeric'})}</strong>`+(E.length?`<ul>${E.map(e=>`<li>${esc(e.txt)} (${e.status==='set'?'set':'planned'}, ${e.ready?'finished':'not ready yet'})</li>`).join('')}</ul>`:'<p>Nothing scheduled.</p>')};
  $('iss').innerHTML=d.issues.slice().sort((x,y)=>x.date<y.date?-1:1).map(i=>`<div class="row" style="${c(i.series)}"><b class="${pr(i)}">${day(D(i.date)).replace(' ','<br>')}</b><div><strong>${esc(S[i.series].name)} ${esc(i.unit)}${i.ready?' (finished)':' (not ready yet)'}</strong>${esc(i.needs)}</div></div>`).join('');
- $('und').innerHTML=(d.gaps||[]).map(g=>({series:g.series,text:g.note})).concat(d.undated).map(u=>`<div class="row" style="${c(u.series)}"><b>${esc(u.series==='FOD'?'FoD':u.series)}</b><div><strong>${esc(S[u.series].name)}</strong>${esc(u.text)}</div></div>`).join('');
+ $('und').innerHTML=(d.gaps||[]).map(g=>({series:g.series,text:g.note,title:g.title})).concat(d.undated).map(u=>`<div class="row" style="${u.title?'--c:var(--ink);--f:var(--bg)':c(u.series)}"><b>${esc(u.title?'Noon':u.series==='FOD'?'FoD':u.series)}</b><div><strong>${esc(u.title||S[u.series].name)}</strong>${esc(u.text)}</div></div>`).join('');
  document.addEventListener('click',e=>{const k=e.target.closest('[data-k]'),n=e.target.closest('[data-n]');
   if(k){pick=pick===k.dataset.k?'':k.dataset.k;draw();document.querySelector(`[data-k="${k.dataset.k}"]`).focus()}
   else if(n){open=open===+n.dataset.n?null:+n.dataset.n;draw();info();document.querySelector(`[data-n="${n.dataset.n}"]`).focus({preventScroll:true})}
