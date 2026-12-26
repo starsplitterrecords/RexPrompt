@@ -137,4 +137,4 @@ These replace anything above that disagrees with them.
 
 - **Release calendar:** the publisher asked for one color-coded calendar of every series, kept up by an agent. MKT keeps it current. The data, the page and the steps are in `operations/marketing/release-calendar/`.
 - **Marks:** filled means the unit is finished; outlined means it isn't ready yet.
-- Dates after January 14 are proposals until the publisher approves them.
+- **Working plan:** the publisher approved the calendar's dates after January 14 as the plan. Stardust Station 1 takes the noon slot on January 15. Each release and each new round of posts still needs its own approval.

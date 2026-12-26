@@ -10,14 +10,14 @@ The publisher's color-coded calendar of site releases and social posts. **MKT ke
 
 - **Filled (`"ready": true`)**: the pages are finished. `node tools/issue_readiness.cjs report` shows every page approved and no page waiting on a fix.
 - **Outlined (`"ready": false`)**: anything else.
-- `"status": "set"` only when the publisher has approved that date. Everything else is `"proposed"`. An agent never changes a date to set on its own. `setThrough` is the last day up to which everything is set.
+- `"status": "set"` only when the publisher has approved that release or round of posts. `"planned"` is a date in the working plan. The publisher approved the plan through April 14 on 2026-12-26 and still approves each release. An agent never changes a date to set on its own. `setThrough` is the last day up to which everything is set.
 
 ## The daily check
 
 It runs after the morning Forces of Darkness release.
 
 1. COS gives MKT the current readiness report, the site's released issues, the strip schedule, Craig's posting log and any new publisher decisions.
-2. MKT compares them with `calendar.json` and corrects `ready`, `needs`, `undated`, `gaps`, page counts and dates that were missed or moved. If a proposed issue won't be ready, MKT proposes a new date and says why.
+2. MKT compares them with `calendar.json` and corrects `ready`, `needs`, `undated`, `gaps`, page counts and dates that were missed or moved. If a planned issue won't be ready, MKT proposes a new date and says why, and COS tells the publisher.
 3. If a noon run moves, the runs after it move too, so no two issues share the noon slot and no day is skipped.
 4. MKT changes `updated` only when something else changed. Nothing new means no edit, no republish and no message.
 5. COS reviews the diff, checks that the JSON parses and the page draws, republishes both files to the same artifact, and merges.
