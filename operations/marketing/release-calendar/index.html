@@ -64,7 +64,7 @@ const run=d=>{
  const S=Object.fromEntries(d.series.map(s=>[s.id,s])),c=id=>`--c:${esc(S[id].bg)};--f:${esc(S[id].fg)}`,pr=x=>x.ready?'':' p';
  let pick='',open=null;
  const[ey,em]=d.to.split('-').map(Number),a=D(d.from),z=Date.UTC(ey,em,1)/864e5,pct=n=>(n-a)/(z-a)*100;
- $('up').textContent=`Updated ${fmt(D(d.updated),{month:'long',day:'numeric',year:'numeric'})}. Dates through ${day(D(d.setThrough))} are set, and everything after that is proposed. Times are Eastern. Tap a series to focus on it, or a day for details.`;
+ $('up').textContent=`Updated ${fmt(D(d.updated),{month:'long',day:'numeric',year:'numeric'})}. Dates through ${day(D(d.setThrough))} are set. Later dates are the working plan, and each release still needs a final yes. Times are Eastern. Tap a series to focus on it, or a day for details.`;
  const ev={},add=(n,e)=>(ev[n]=ev[n]||[]).push(e);
  d.issues.forEach(i=>add(D(i.date),{...i,where:'issue',txt:`${S[i.series].name} ${i.unit} comes out on the site`}));
  ['site','noon','evening'].forEach(w=>d.runs.filter(r=>r.where===w).forEach(r=>{for(let k=r.first;k<=r.last;k++)add(D(r.start)+k-r.first,{...r,n:k,txt:w==='site'?`${S[r.series].name} strip ${k} goes up on the site`:`${w==='noon'?'Noon':'8 pm'} social post: ${S[r.series].name} ${r.kind==='page'?r.unit+', page '+k:'strip '+k}`})}));
@@ -90,7 +90,7 @@ const run=d=>{
    for(let n=f;n<l;n++){let E=ev[n]||[];if(E.some(e=>e.where==='evening'))E=E.filter(e=>e.where!=='site');g+=`<button class="day${n===today?' now':''}" data-n="${n}" aria-pressed="${open===n}" aria-label="${esc(fmt(n,{month:'long',day:'numeric'})+': '+((ev[n]||[]).map(e=>e.txt).join('; ')||'nothing scheduled'))}"><b>${n-f+1}</b>${E.map(chip).join('')}</button>`}
    return`<h2>${fmt(f,{month:'long',year:'numeric'})}</h2><div class="wk">${['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].map(x=>`<span>${x}</span>`).join('')}</div><div class="grid">${g}</div>`}).join('')};
  const info=()=>{const E=open===null?[]:ev[open]||[];$('info').hidden=open===null;if(open===null)return;
-  $('info').innerHTML=`<button data-x>Close</button><strong>${fmt(open,{weekday:'long',month:'long',day:'numeric'})}</strong>`+(E.length?`<ul>${E.map(e=>`<li>${esc(e.txt)} (${e.status==='set'?'set':'proposed'}, ${e.ready?'finished':'not ready yet'})</li>`).join('')}</ul>`:'<p>Nothing scheduled.</p>')};
+  $('info').innerHTML=`<button data-x>Close</button><strong>${fmt(open,{weekday:'long',month:'long',day:'numeric'})}</strong>`+(E.length?`<ul>${E.map(e=>`<li>${esc(e.txt)} (${e.status==='set'?'set':'planned'}, ${e.ready?'finished':'not ready yet'})</li>`).join('')}</ul>`:'<p>Nothing scheduled.</p>')};
  $('iss').innerHTML=d.issues.slice().sort((x,y)=>x.date<y.date?-1:1).map(i=>`<div class="row" style="${c(i.series)}"><b class="${pr(i)}">${day(D(i.date)).replace(' ','<br>')}</b><div><strong>${esc(S[i.series].name)} ${esc(i.unit)}${i.ready?' (finished)':' (not ready yet)'}</strong>${esc(i.needs)}</div></div>`).join('');
  $('und').innerHTML=(d.gaps||[]).map(g=>({series:g.series,text:g.note})).concat(d.undated).map(u=>`<div class="row" style="${c(u.series)}"><b>${esc(u.series==='FOD'?'FoD':u.series)}</b><div><strong>${esc(S[u.series].name)}</strong>${esc(u.text)}</div></div>`).join('');
  document.addEventListener('click',e=>{const k=e.target.closest('[data-k]'),n=e.target.closest('[data-n]');
