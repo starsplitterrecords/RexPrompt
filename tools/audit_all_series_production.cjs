@@ -3,6 +3,10 @@
 // All-series production inventory from current RexPrompt configuration.
 // Read-only. "Missing approved draft" is NOT proof artwork never existed in IMG,
 // StarSplitterVisions, or other source-of-truth storage.
+//   --out FILE      write the full inventory as JSON
+//   --board FILE    write the production control board (production/CONTROL_BOARD.md)
+//   --visions DIR   StarSplitterVisions checkout, for the board's "Released" column;
+//                   without it that column says "not checked"
 const fs=require('node:fs'),path=require('node:path'),zlib=require('node:zlib'),assert=require('node:assert/strict');
 const root=path.resolve(__dirname,'..');
 const read=p=>fs.readFileSync(path.join(root,p),'utf8');
@@ -192,6 +196,114 @@ if(reportPath){
  fs.mkdirSync(path.dirname(reportPath),{recursive:true});
  fs.writeFileSync(reportPath,JSON.stringify(report,null,2)+'\n');
 }
+// The production control board. It uses the counts above and tools/issue_readiness.cjs, and
+// dates itself by commit, so the same two commits always give the same file.
+const SITE_SLUG={shattering:'shattering-of-the-corridors','echoes-forgotten-war':'echoes-of-a-forgotten-war'};
+const plural=(n,word)=>n+' '+word+(n===1?'':'s');
+const issueNo=id=>Number((String(id).match(/-(?:e|i|c|v)(\d+)$/)||[])[1]||1);
+const issueTag=id=>(/-v\d+$/.test(id)?'V':/-c\d+$/.test(id)?'C':'I')+issueNo(id);
+function gitAt(dir,format){
+ return require('node:child_process').execFileSync('git',['-C',dir,'log','-1','--format='+format],{encoding:'utf8'}).trim();
+}
+function siteReleases(dir){
+ const site=path.join(dir,'sites/visions'),out={};
+ const load=p=>JSON.parse(fs.readFileSync(path.join(site,p),'utf8'));
+ for(const file of fs.readdirSync(path.join(site,'src/content/series')).filter(f=>f.endsWith('.json')).sort()){
+  const d=load('src/content/series/'+file),lines=[],issues=new Set();
+  const releases=(d.releases||[]).filter(r=>r.issueNumber&&r.releaseType!=='Preview').sort((a,b)=>a.issueNumber-b.issueNumber);
+  for(const r of releases){
+   issues.add(r.issueNumber);
+   const pages=path.join(site,'public/images/pages',d.slug,'issue-'+String(r.issueNumber).padStart(2,'0'));
+   const count=fs.existsSync(pages)?fs.readdirSync(pages).filter(f=>/^page-\d+\.\w+$/.test(f)).length:0;
+   lines.push(r.title+' ('+plural(count,'reader page')+(r.externalLink?' + PDF':'')+')');
+  }
+  if(d.slug==='forces-of-darkness-llc'){
+   const strips=(d.dailyPages||[]).map(p=>p.pageNumber),plan=load('content/fod-release-schedule.json').strips.at(-1);
+   if(strips.length)lines.push('Strips '+Math.min(...strips)+'–'+Math.max(...strips)+'. Scheduled through strip '+plan.number+' ('+plan.releaseDate+')');
+  }
+  out[d.slug]={issues,text:lines.length?lines.join('. ')+'.':d.status==='coming-soon'?'Coming-soon entry only.':'Nothing released.'};
+ }
+ return out;
+}
+function controlBoard(visions){
+ const readiness=require('./issue_readiness.cjs'),ctx=readiness.context(root),data=readiness.load(root)||{open:[],driftReviewed:[],resolved:[]};
+ const bad=readiness.validate(data,ctx).errors;
+ if(bad.length)throw Error('Readiness data is malformed: '+bad.join('; '));
+ const approvedOf=k=>{const d=drafts[k];return !!(d&&d.status==='approved-production-draft'&&d.image&&exists(d.image))};
+ const named=readiness.ledgerNamedUnits(ctx),site=visions?siteReleases(visions):null;
+ const nameOf={},issuesOf=new Map(),seen=new Set();
+ for(const show of shows)if(!nameOf[seriesId(show)])nameOf[seriesId(show)]=String(show.name).split(/ — (?:Draft )?(?:Issue|Season|Chapter)\b/)[0];
+ for(const row of rows){
+  const key=row.seriesId+'::'+row.issueId;
+  // A whole-season entry is not an issue; its issues are registered separately.
+  if(seen.has(key)||(!books[key]&&!row.approvedUnits))continue;
+  seen.add(key);
+  const r=readiness.issueReadiness(key,books[key]?.units||row.recipeIds,{ctx,data,approvedOf,named});
+  if(!issuesOf.has(row.seriesId))issuesOf.set(row.seriesId,[]);
+  issuesOf.get(row.seriesId).push({...r,sid:row.seriesId,no:issueNo(row.issueId),tag:issueTag(row.issueId),
+   ready:r.verdict==='READY'&&!r.issueItems,released:!!site?.[SITE_SLUG[row.seriesId]||row.seriesId]?.issues.has(issueNo(row.issueId))});
+ }
+ const all=[...issuesOf.values()].flat(),started=all.filter(i=>i.approved),full=started.filter(i=>!i.missing.length);
+ const label=i=>nameOf[i.sid]+' '+i.tag;
+ const list=a=>a.length?a.map(label).join(', ')+'.':'None.';
+ const board=[],quiet=[];
+ for(const sid of [...series.keys()].sort((a,b)=>nameOf[a].replace(/^The /,'').localeCompare(nameOf[b].replace(/^The /,'')))){
+  const issues=(issuesOf.get(sid)||[]).sort((a,b)=>a.no-b.no),live=issues.filter(i=>i.approved),slug=SITE_SLUG[sid]||sid;
+  if(!live.length&&!site?.[slug]){quiet.push(nameOf[sid]);continue}
+  const gaps=live.filter(i=>i.missing.length).map(i=>i.tag+': `'+i.firstMissing+'`, '+i.missing.length+' missing'+(i.approvedAfterGap.length?', '+i.approvedAfterGap.length+' approved after it':'')+'.');
+  const next=issues.find(i=>!i.approved);
+  if(next)gaps.push('Next to start: '+next.tag+'.');
+  board.push('| **'+nameOf[sid]+'** | '+(site?site[slug]?.text||'Not on Visions.':'Not checked.')+' | '+(live.map(i=>i.tag+': '+i.approved+'/'+i.units+'.').join(' ')||'None.')+' | '+(gaps.join(' ')||'None.')+' |');
+ }
+ const bySha=new Map();
+ for(const k of Object.keys(drafts).sort()){const sha=ctx.currentSha(k);if(sha)bySha.set(sha,[...(bySha.get(sha)||[]),k.split('::')[2]])}
+ const twins=[...bySha.values()].filter(u=>u.length>1),missingFiles=Object.values(drafts).filter(d=>!d.image||!exists(d.image)).length;
+ const masters=Object.keys(json('production/masters/manifest.json').masters).length,c=report.counts;
+ const numbered=a=>a.map((x,i)=>(i+1)+'. '+x);
+ return ['# Visions Production Control Board','',
+  'Snapshot: '+gitAt(root,'%cs'),'',
+  'This file is an operational snapshot, not a new creative authority. The weekly production audit writes it with `node tools/audit_all_series_production.cjs --board production/CONTROL_BOARD.md --visions <StarSplitterVisions checkout>`. Do not edit it by hand. Live state is on the production dashboard, and current work is in `operations/assignments.json`.','',
+  '**Generated from:** RexPrompt `'+gitAt(root,'%H').slice(0,8)+'`'+(site?' and StarSplitterVisions `'+gitAt(visions,'%H').slice(0,8)+'`':'. StarSplitterVisions was not checked')+'.','',
+  '**Boundary:** Approved-draft counts come from the manifest only. They are not a measure of IMG artwork that exists elsewhere, visual continuity, lettering quality, mastering or print readiness. The file bytes are compared only to find duplicates.','',
+  '## Authority','',
+  '- **Released canon:** `starsplitterrecords/StarSplitterVisions` `main`',
+  '- **Current production recipes and writing packages:** `starsplitterrecords/RexPrompt` `main`',
+  '- **Approved unpublished production images:** `production/drafts/manifest.json`',
+  '- **Curated visual references:** `production/references/` and `production/visual-sources.json`','',
+  'State terms:','',
+  '- **Released** means canonical material exists in StarSplitterVisions.',
+  '- **Compiled** means RexPrompt can load the material as a current production package.',
+  '- **Approved draft** means an unpublished image is durably registered in `production/drafts/manifest.json`.',
+  '- **Fully covered** means every unit in the issue has an approved draft. It does not mean ready, mastered or released.',
+  '- **Ready** means fully covered with no open fix, redraw or decision in `production/drafts/superseded.json`. Lettering changed after approval is not checked here; `node tools/issue_readiness.cjs report --drift` checks it.',
+  '- **Mastered** means recorded in `production/masters/manifest.json`.','',
+  '## Portfolio totals','',
+  '- **Approved-draft records:** '+c.approvedDraftRecords+'. '+(missingFiles?plural(missingFiles,'referenced file')+' missing.':'Every referenced file exists.'),
+  '- **Byte duplicates:** '+(twins.length?twins.map(u=>u.map(x=>'`'+x+'`').join(' = ')).join('; ')+'.':'none.'),
+  '- **Registered:** '+c.registeredConfigurations+' show entries across '+c.distinctSeries+' series, '+c.registeredRecipeUnitsAcrossConfigurations+' recipe units.',
+  '- **Keeper references:** '+plural(c.keeperReferenceRecords,'record')+'.',
+  '- **Released-link records:** '+c.releasedLinkRecords+'.',
+  '- **Audit errors:** '+(errors.length?errors.join('; '):'none')+'. **Warnings:** '+warnings.length+'.',
+  '- **Mastered:** '+masters+'.','',
+  '## Series board','',
+  '| Series | Released on Visions `main` | Approved drafts | First missing page / gaps |','|---|---|---|---|',
+  ...board,...(quiet.length?['','No approved drafts and not on Visions ('+quiet.length+'): '+quiet.join('; ')+'.']:[]),'',
+  '## Cross-project findings','',
+  ...numbered([
+   '**Ready ('+full.filter(i=>i.ready).length+'):** '+list(full.filter(i=>i.ready)),
+   '**Fully covered but not ready ('+full.filter(i=>!i.ready).length+'):** '+(full.filter(i=>!i.ready).map(i=>label(i)+' ('+[i.notReadyUnits&&plural(i.notReadyUnits,'page'),i.issueItems&&plural(i.issueItems,'issue-level item')].filter(Boolean).join(', ')+')').join(', ')||'None')+'.',
+   ...(site?['**Fully covered and unreleased ('+full.filter(i=>i.sid!=='forces-of-darkness-llc'&&!i.released).length+'):** '+list(full.filter(i=>i.sid!=='forces-of-darkness-llc'&&!i.released))]:[]),
+   '**One unit short ('+started.filter(i=>i.missing.length===1).length+'):** '+(started.filter(i=>i.missing.length===1).map(i=>label(i)+' (`'+i.firstMissing+'`)').join(', ')||'None')+'.',
+   '**Approved pages after a gap ('+started.filter(i=>i.approvedAfterGap.length).length+'):** '+list(started.filter(i=>i.approvedAfterGap.length))+' An approved later page does not move the frontier past an earlier gap.'
+  ]),'',
+  '## Production-frontier rule','',
+  'Do not infer progress from old chats or generated images alone.','',
+  'For each series, production should advance from:','',
+  '**released Visions canon + approved RexPrompt drafts + current compiled recipe order**','',
+  'A generated image that is not released or registered as an approved draft does not advance the durable production checkpoint.',''].join('\n');
+}
+const option=name=>process.argv.includes(name)?process.argv[process.argv.indexOf(name)+1]:null;
+if(option('--board'))fs.writeFileSync(option('--board'),controlBoard(option('--visions')));
 if(process.argv.includes('--emit-base64')){
  const raw=Buffer.from(JSON.stringify(report)).toString('base64');
  for(let i=0;i<raw.length;i+=4096)console.log('PORTFOLIO_JSON_CHUNK:'+String(i/4096).padStart(4,'0')+':'+raw.slice(i,i+4096));
