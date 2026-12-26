@@ -129,7 +129,7 @@ These replace anything above that disagrees with them.
 
 - **Instagram:** Craig sets up the account and posts from a browser, starting December 28. The publisher handles the email, phone, password, codes and terms.
 - **Carousels:** no more than four or five slides, so about one comic page a post.
-- **First run on both sites, December 28 to January 14:** one page of Rex Fleet Issue 01 at 12:00 pm Eastern, and that day's Forces of Darkness strip at 8:00 pm Eastern. The slides, captions and schedule are in the IMG exchange, `out/social-instagram__2026-12-28.md`.
+- **First run on both sites, December 28 to January 14:** at 12:00 pm Eastern, one short scene, rotating daily through Rex Fleet 1, Vikings 2026! 1 and Stardust Station 1. At 8:00 pm Eastern, that day's Forces of Darkness strip. Each noon scene has to make sense to someone who has never seen the series (publisher, 2026-12-26). The slides, captions and schedule are in the IMG exchange, `out/social-rotation__2026-12-28.md`. Around January 18, compare saves, shares and follows by series and set the next round.
 - **Forces of Darkness:** each strip still posts only after it is live on the site.
 - **TikTok:** the hold is over (OPS-0122). Craig posts the same schedule there from December 28, in the browser. Buffer isn't used for this run, so nothing posts twice.
 
@@ -137,4 +137,4 @@ These replace anything above that disagrees with them.
 
 - **Release calendar:** the publisher asked for one color-coded calendar of every series, kept up by an agent. MKT keeps it current. The data, the page and the steps are in `operations/marketing/release-calendar/`.
 - **Marks:** filled means the unit is finished; outlined means it isn't ready yet.
-- **Working plan:** the publisher approved the calendar's dates after January 14 as the plan. Stardust Station 1 takes the noon slot on January 15. Each release and each new round of posts still needs its own approval.
+- **Working plan:** the publisher approved the calendar's dates after January 14 as the plan. The noon rotation replaced the one-story-at-a-time plan the same day; Division Threshold 1 joins it on January 26. Each release and each new round of posts still needs its own approval.
