@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-26T13:56:08Z",
+  "updatedAt": "2026-12-26T17:15:00Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -2109,7 +2109,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T21:03:23Z",
-      "updatedAt": "2026-12-26T13:56:08Z",
+      "updatedAt": "2026-12-26T17:14:48Z",
       "checkpoints": [
         {
           "at": "2026-11-28T21:03:23Z",
@@ -2152,6 +2152,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "RF I2 package sent 12-26 (rex-fleet-i02__2026-12-26-fixes): CAST, P01, P02, P04, P05, P12, P15. EDITOR_OPEN captions reset by COS, waiting on the publisher. NEXT: Craig returns the package; COS sets the new 5:8 Issue 3 cover into the end matter when it arrives."
+        },
+        {
+          "at": "2026-12-26T17:14:48Z",
+          "by": "COS",
+          "status": "in_progress",
+          "note": "Lines approved by the publisher 2026-12-26, in the recipes with RexPrompt PR 897. Fixes package resent with the final words. The end matter waits for the Issue 3 cover."
         }
       ]
     },
@@ -2273,7 +2279,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T21:05:02Z",
-      "updatedAt": "2026-12-26T13:56:08Z",
+      "updatedAt": "2026-12-26T17:14:48Z",
       "checkpoints": [
         {
           "at": "2026-11-28T21:05:02Z",
@@ -2310,6 +2316,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "Vikings I2 packages sent 12-26 (parts 1 and 2): P04, P09, P10, P22, P23 edits and P11-P21 redraws. P06 and P07 wait for the publisher's lines (OPS-0227). NEXT: Craig returns them; QA checks."
+        },
+        {
+          "at": "2026-12-26T17:14:48Z",
+          "by": "COS",
+          "status": "in_progress",
+          "note": "Lines approved by the publisher 2026-12-26, in the recipes with RexPrompt PR 897. Packages resent with the final words, now with P06 and P07."
         }
       ]
     },
@@ -2685,7 +2697,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-11-28T21:18:49Z",
-      "updatedAt": "2026-12-19T12:31:23Z",
+      "updatedAt": "2026-12-26T17:14:48Z",
       "checkpoints": [
         {
           "at": "2026-11-28T21:18:49Z",
@@ -2752,6 +2764,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "NEXT: IMG returns azure-reach-s1__2026-12-18-redraw parts 1-3; QA dispositions them; the publisher approves each page."
+        },
+        {
+          "at": "2026-12-26T17:14:48Z",
+          "by": "COS",
+          "status": "in_progress",
+          "note": "Lines approved by the publisher 2026-12-26, in the recipes with RexPrompt PR 897. The 24 pages other than the cover are with Craig (azure-reach-s1-e01__2026-12-26 parts 1-3)."
         }
       ]
     },
@@ -3529,7 +3547,7 @@
       "role": "publisher",
       "series": "vikings-2026",
       "priority": "P3",
-      "status": "in_progress",
+      "status": "done",
       "executor": {
         "platform": "human",
         "context": "Publisher"
@@ -3541,9 +3559,11 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "RexPrompt 67afbe2e"
+      ],
       "createdAt": "2026-11-30T17:59:16Z",
-      "updatedAt": "2026-12-26T13:56:08Z",
+      "updatedAt": "2026-12-26T17:15:00Z",
       "checkpoints": [
         {
           "at": "2026-11-30T17:59:16Z",
@@ -3622,6 +3642,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "COS built VIK_S1E02_CR02 from the Issue 1 form on 12-26; no Craig work needed. NEXT: publisher approves it, then COS saves it."
+        },
+        {
+          "at": "2026-12-26T17:15:00Z",
+          "by": "COS",
+          "status": "done",
+          "note": "Credits page approved by the publisher and saved."
         }
       ]
     },
@@ -6703,7 +6729,7 @@
       "role": "wr",
       "series": null,
       "priority": "P2",
-      "status": "blocked",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -6716,10 +6742,11 @@
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
       "evidence": [
-        "Proposal operations/proposals/2026-12-07-azure-reach-i01-dialogue-pass.md (#630): 95 entries (40 meta-jokes, 46 unclear, 9 inconsistent); released P18 duplicates P15"
+        "Proposal operations/proposals/2026-12-07-azure-reach-i01-dialogue-pass.md (#630): 95 entries (40 meta-jokes, 46 unclear, 9 inconsistent); released P18 duplicates P15",
+        "RexPrompt PR 897, merge e4eeb58a"
       ],
       "createdAt": "2026-12-07T18:56:35Z",
-      "updatedAt": "2026-12-18T03:23:38Z",
+      "updatedAt": "2026-12-26T17:15:00Z",
       "checkpoints": [
         {
           "at": "2026-12-07T18:56:35Z",
@@ -6768,14 +6795,20 @@
           "by": "cos",
           "status": "blocked",
           "note": "NEXT: PROD carries the 22 AZR I1 re-letter items into the I1 redraw package (OPS-0047)."
+        },
+        {
+          "at": "2026-12-26T17:14:48Z",
+          "by": "COS",
+          "status": "in_progress",
+          "note": "Lines approved by the publisher 2026-12-26, in the recipes with RexPrompt PR 897."
+        },
+        {
+          "at": "2026-12-26T17:15:00Z",
+          "by": "COS",
+          "status": "done",
+          "note": "Lines approved by the publisher 2026-12-26 and in the recipes. All 24 units."
         }
-      ],
-      "blockedBy": {
-        "on": "OPS-0047",
-        "kind": "dependency",
-        "detail": "WR part done: proposal #630 approved, compiled in #637 (33cb9fff). Released I1 was taken down 12-18 (Visions #187), so the re-letters go into the I1 redraw.",
-        "since": "2026-12-18T03:23:38Z"
-      }
+      ]
     },
     {
       "id": "OPS-0125",
@@ -6889,7 +6922,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-07T23:39:26Z",
-      "updatedAt": "2026-12-26T12:27:56Z",
+      "updatedAt": "2026-12-26T17:14:48Z",
       "checkpoints": [
         {
           "at": "2026-12-07T23:39:26Z",
@@ -6974,6 +7007,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "Weekly audit 12-26: the live Vikings 1 pages 11 and 15 and its PDF were corrected 12-24 (Visions #195). NEXT: Craig returns LT1 P07 P08, BR1 P15, VIK3 P06 panel 1 and SUN2 P09 P12; Backyard Rockets reader pages still carry the old lettering until its re-release (OPS-0199)."
+        },
+        {
+          "at": "2026-12-26T17:14:48Z",
+          "by": "COS",
+          "status": "in_progress",
+          "note": "Vikings 2, Rex Fleet 2, Division Threshold 3 and Azure Reach 1 are approved and in the recipes. The other issues still wait for the publisher."
         }
       ]
     },
@@ -11956,7 +11995,7 @@
       "role": "publisher",
       "series": "vikings-2026",
       "priority": "P2",
-      "status": "blocked",
+      "status": "done",
       "executor": {
         "platform": "human",
         "context": null
@@ -11968,9 +12007,11 @@
       ],
       "approvalBoundary": "Publisher decision (writing).",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "RexPrompt PR 897, merge e4eeb58a"
+      ],
       "createdAt": "2026-12-19T12:32:13Z",
-      "updatedAt": "2026-12-19T12:32:17Z",
+      "updatedAt": "2026-12-26T17:15:00Z",
       "checkpoints": [
         {
           "at": "2026-12-19T12:32:13Z",
@@ -11989,14 +12030,20 @@
           "by": "cos",
           "status": "blocked",
           "note": "Correction: the block above was recorded by COS on the publisher's open question, not by the publisher."
+        },
+        {
+          "at": "2026-12-26T17:14:48Z",
+          "by": "COS",
+          "status": "in_progress",
+          "note": "Lines approved by the publisher 2026-12-26, in the recipes with RexPrompt PR 897."
+        },
+        {
+          "at": "2026-12-26T17:15:00Z",
+          "by": "COS",
+          "status": "done",
+          "note": "Lines approved by the publisher 2026-12-26 and in the recipes. P07 is with Craig."
         }
-      ],
-      "blockedBy": {
-        "on": "publisher",
-        "kind": "publisher-decision",
-        "detail": "NEXT: publisher sends the exact VIK I2 P07 lines for Bjorn and Carrie.",
-        "since": "2026-12-19T12:32:13Z"
-      }
+      ]
     },
     {
       "id": "OPS-0228",
