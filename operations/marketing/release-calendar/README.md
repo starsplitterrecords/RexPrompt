@@ -16,6 +16,8 @@ The publisher's color-coded calendar of site releases and social posts. **MKT ke
 
 - Each series releases one whole issue a month on its own day. New series join over the year, and there are never more than two new issues in a week.
 - Division Threshold, Echoes, Low Tide and Sunforge must look the same all the way through, so each season is drawn in one run. If a better image model arrives before a season's run starts, its early issues are redrawn to match.
+- Backyard Rockets and Azure Reach follow Division Threshold, because their first two issues were drawn early (publisher, 2026-12-26). Backyard Rockets 1 and 2 come back as updated editions.
+- The chart lists the series by the date of their first release on it. The page sorts them itself.
 - The other series can improve as they go. Draw each issue about a month before it comes out, not earlier.
 - Give an entry `needs` only when it is close. The page lists those under "What the next issues need".
 
