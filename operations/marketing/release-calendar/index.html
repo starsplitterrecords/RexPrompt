@@ -61,6 +61,8 @@ const D=s=>{const[a,b,c]=s.split('-').map(Number);return Date.UTC(a,b-1,c||1)/86
 const fmt=(n,o)=>new Date(n*864e5).toLocaleDateString('en-US',{timeZone:'UTC',...o}),day=n=>fmt(n,{month:'short',day:'numeric'});
 const t=new Date(),today=D([t.getFullYear(),t.getMonth()+1,t.getDate()].join('-'));
 const run=d=>{
+ const first=s=>[...d.issues.filter(i=>i.series===s.id).map(i=>i.date),...d.runs.filter(r=>r.series===s.id&&r.where==='site').map(r=>r.start)].sort()[0]||'9';
+ d.series.sort((x,y)=>first(x)<first(y)?-1:first(x)>first(y)?1:0);
  const S=Object.fromEntries(d.series.map(s=>[s.id,s])),c=id=>`--c:${esc(S[id].bg)};--f:${esc(S[id].fg)}`,pr=x=>x.ready?'':' p';
  let pick='',open=null,more=false;
  const[ey,em]=d.to.split('-').map(Number),a=D(d.from),z=Date.UTC(ey,em,1)/864e5,pct=n=>(n-a)/(z-a)*100;
