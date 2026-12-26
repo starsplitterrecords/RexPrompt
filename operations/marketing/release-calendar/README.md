@@ -10,7 +10,14 @@ The publisher's color-coded calendar of site releases and social posts. **MKT ke
 
 - **Filled (`"ready": true`)**: the pages are finished. `node tools/issue_readiness.cjs report` shows every page approved and no page waiting on a fix.
 - **Outlined (`"ready": false`)**: anything else.
-- `"status": "set"` only when the publisher has approved that release or round of posts. `"planned"` is a date in the working plan. The publisher approved the plan through April 14 on 2026-12-26 and still approves each release. An agent never changes a date to set on its own. `setThrough` is the last day up to which everything is set.
+- `"status": "set"` only when the publisher has approved that release or round of posts. `"planned"` is a date in the working plan. The publisher set the monthly plan on 2026-12-26 and still approves each release. An agent never changes a date to set on its own. `setThrough` is the last day up to which everything is set.
+
+## The monthly plan (publisher, 2026-12-26)
+
+- Each series releases one whole issue a month on its own day. New series join over the year, and there are never more than two new issues in a week.
+- Division Threshold, Echoes, Low Tide and Sunforge must look the same all the way through, so each season is drawn in one run. If a better image model arrives before a season's run starts, its early issues are redrawn to match.
+- The other series can improve as they go. Draw each issue about a month before it comes out, not earlier.
+- Give an entry `needs` only when it is close. The page lists those under "What the next issues need".
 
 ## The daily check
 

@@ -137,4 +137,4 @@ These replace anything above that disagrees with them.
 
 - **Release calendar:** the publisher asked for one color-coded calendar of every series, kept up by an agent. MKT keeps it current. The data, the page and the steps are in `operations/marketing/release-calendar/`.
 - **Marks:** filled means the unit is finished; outlined means it isn't ready yet.
-- **Working plan:** the publisher approved the calendar's dates after January 14 as the plan. The noon rotation replaced the one-story-at-a-time plan the same day; Division Threshold 1 joins it on January 26. Each release and each new round of posts still needs its own approval.
+- **Working plan:** the website is the main release platform, and issues come out whole. Each series releases one issue a month: Division Threshold from January, Stardust Station, Vikings and Rex Fleet from February, Echoes from March, and the rest after that. Issue 1s can also go on Itch and similar sites. The noon rotation replaced the one-story-at-a-time plan the same day; Division Threshold 1 joins it on January 26. Each release and each new round of posts still needs its own approval.
