@@ -14,7 +14,7 @@ An issue is **READY** only when all three are true:
 
 - `node tools/audit_portfolio_books.cjs` prints `readiness` on each `AUDIT_ISSUE` line, an `AUDIT_READINESS` line for each issue that has any approved drafts, and a `READINESS_SUMMARY`. The summary includes `fullyCoveredButNotReady`.
 - `node tools/issue_readiness.cjs report` prints each issue as READY or NOT READY, with its counts and unit lists. Use `--issue SERIES::ISSUE` to limit it, `--json` for JSON output, and `--all` to include issues with no approved drafts.
-- `production/CONTROL_BOARD.md` takes its "ready" wording from these outputs. The weekly audit must not present "Fully covered" as ready. Instead, it lists READY and NOT READY issues from the report.
+- `production/CONTROL_BOARD.md` takes its "ready" wording from these outputs. `node tools/audit_all_series_production.cjs --board production/CONTROL_BOARD.md --visions <StarSplitterVisions checkout>` writes the file. The weekly audit must not present "Fully covered" as ready. Instead, it lists READY and NOT READY issues from the report.
 
 ## The data file
 
