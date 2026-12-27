@@ -1,7 +1,7 @@
 [
   {
     "id": "SDS_S1E09_P01",
-    "summary": "Morning in operations. Pixa tells Astra that Central has set a weekly material target, and that meeting it moves the bracket request up the list. Astra's hand goes still on the desk.",
+    "summary": "Central's target has a number now, and meeting it moves the bracket request up the list. Astra's hand goes still on the desk.",
     "setting": "SDS_Admin_Hub",
     "characters": [
       "SDS_Astra",
@@ -9,13 +9,13 @@
     ],
     "panelPlan": [
       {
-        "text": "PANEL 1 — WIDE, eye level across the hub. Ordinary morning work: a coworker wheeling a parts cart past, the printer feeding, Glorp's chipped blue-striped mug steaming on the next desk, the long viewport on the planet's bright day side. Astra at her terminal with coffee; Pixa drifts in at her shoulder."
+        "text": "PANEL 1 — WIDE, eye level across the hub. Ordinary morning work: a coworker wheeling a parts cart past, the printer feeding, Glorp's chipped blue-striped mug steaming on the next desk, the long viewport on the planet's bright day side. On the hub wall a new round target ring is lit, a thin violet circle with only a sliver of it filled. Pixa, at left, stands beside Astra's chair and points it out; Astra, coffee in hand, has turned to look."
       },
       {
         "text": "PANEL 2 — MEDIUM. Astra sets her coffee down hard enough to slosh, eyes on Pixa, not the screen."
       },
       {
-        "text": "PANEL 3 — MEDIUM TWO-SHOT. Pixa, careful, delivering the part Astra will care about."
+        "text": "PANEL 3 — MEDIUM TWO-SHOT. Pixa, hands folded, careful, tells her the part she'll care about. Astra's head comes up."
       },
       {
         "text": "PANEL 4 — CLOSE on Astra's hand on the desk, going still; beyond it, out of focus through the hub door, the yellow TEMPORARY tag in the maintenance bay."
@@ -45,11 +45,53 @@
     "promptSuppress": [
       "summary"
     ],
-    "promptCharacterMode": "cast"
+    "promptCharacterMode": "cast",
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "IMAGE: a lit violet target ring on the wall of an ordinary working room, almost empty, with Astra and Pixa looking up at it. The number has moved in.",
+      "readingFlow": "The hub fills the upper left, large, the ring high in it. Two talking panels stack down the right. Astra's still hand is a wide, quiet strip that stops short of the right edge at the bottom.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Upper left, about two thirds of the width and more than half the height: the working hub, the lit ring."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right: coffee slopping, Astra to Pixa."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Middle right, reaching lower than panel 1: Pixa and Astra."
+        },
+        {
+          "panel": 4,
+          "role": "quiet",
+          "scale": "medium",
+          "placement": "Bottom left, wide and shallow: the still hand, the yellow tag far beyond."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "hub ceiling above Pixa in panel 1",
+          "purpose": "her opening line"
+        }
+      ],
+      "lettering": {
+        "strategy": "The ring has no readable numbers. Panel 4 carries no lettering; TEMPORARY may read on the small tag."
+      }
+    },
+    "page": 1
   },
   {
     "id": "SDS_S1E09_P02",
-    "summary": "Mira works out where the number came from: the thirty-four grams she put in her own report from the galley repair during Ellis's visit, multiplied by seven. One afternoon does not make a week. Astra says they are not chasing it.",
+    "summary": "Mira works out where the number came from: one galley sample, times seven. Nothing she's measured works like that. Astra says they aren't chasing it.",
     "setting": "SDS_Admin_Hub",
     "characters": [
       "SDS_Mira",
@@ -105,11 +147,59 @@
     ],
     "promptCharacterMode": "cast",
     "continuityFrom": "SDS_S1E09_P01",
-    "promptSettingMode": "label"
+    "promptSettingMode": "label",
+    "pageLayout": {
+      "composition": "montage",
+      "visualPriority": "IMAGE: the back of a work order with a small 34, a times-seven and an angry circle around the answer. One afternoon has been turned into every day.",
+      "readingFlow": "Mira's pencil starts top left. The paper itself is the big tilted panel in the center, the others arranged around its edges: Jax upper right, Mira's serious face lower left, Astra's folded paper lower right.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top left, about half the width: Mira bent over the desk with her pencil."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Center, tilted a few degrees, the largest picture: the sum on the back of the work order."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right, beside panel 1: Jax on the desk corner."
+        },
+        {
+          "panel": 4,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Lower left, over the corner of panel 2: Mira, not joking."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right: Astra folding the paper away."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "desk top around the paper in panel 2",
+          "purpose": "kept clear, no balloon"
+        }
+      ],
+      "lettering": {
+        "strategy": "34, x 7 and 238 on the paper are the only lettered marks. One balloon in each of the other panels."
+      }
+    },
+    "page": 2
   },
   {
     "id": "SDS_S1E09_P03",
-    "summary": "In the maintenance bay, Zib checks the still-temporary brace. The hand-corrected part tag now says fourteen days, and Astra tells him the bracket has been tied to the target. He wants the part, and he hates how it is being offered.",
+    "summary": "Zib checks the temporary brace. The bracket has been tied to the target: a dirty trick, and also a part he wants. Astra hasn't just said no.",
     "setting": "SDS_Maintenance_Bay",
     "characters": [
       "SDS_Zib",
@@ -123,7 +213,7 @@
         "text": "PANEL 2 — MEDIUM, from behind Zib. Astra in the bay doorway; Zib looking back at her over his shoulder, one eyebrow climbing."
       },
       {
-        "text": "PANEL 3 — MEDIUM TWO-SHOT. Zib lays a flat palm on the brace, grudging."
+        "text": "PANEL 3 — MEDIUM TWO-SHOT. Astra has come in to stand beside him. Zib lays a flat palm on the brace, grudging; both of them look at it."
       }
     ],
     "dialogueInline": [
@@ -156,85 +246,47 @@
     "promptSuppress": [
       "summary"
     ],
-    "promptCharacterMode": "cast"
-  },
-  {
-    "id": "SDS_S1E09_P04",
-    "summary": "That evening at Dock Two, Jax walks the lane with Nell Varo, who runs the night crew. Tomorrow's shuttle brings the clean table linen for the station banquet. Her crew has worked late three nights running, and she has promised them, and their families, that tomorrow they go home on time.",
-    "setting": "SDS_Cargo_Bay",
-    "characters": [
-      "SDS_Jax",
-      "SDS_Nell"
-    ],
-    "panelPlan": [
-      {
-        "text": "PANEL 1 — EXTREME WIDE, borderless, Dock Two in the evening. The long conveyor lane running into the great dock doors; a few night-crew workers in orange vests restacking empty crates, one yawning hugely. Jax and Nell walking the lane side by side, Jax with his route slate."
-      },
-      {
-        "text": "PANEL 2 — MEDIUM TWO-SHOT. Nell counts on her gloved fingers; Jax grins."
-      },
-      {
-        "text": "PANEL 3 — MEDIUM. Nell nods toward the yawning worker without looking at him."
-      },
-      {
-        "text": "PANEL 4 — CLOSE on Nell. Plain, firm, tired: a promise she means."
-      },
-      {
-        "text": "PANEL 5 — MEDIUM TWO-SHOT. Jax taps the conveyor rail twice for luck; Nell gives him a look."
+    "promptCharacterMode": "cast",
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "IMAGE: Zib on his stool at the open wall, tail hooked around its leg, between a yellow TEMPORARY tag and a paper tag with two numbers crossed out. He's still waiting.",
+      "readingFlow": "Zib and the wall unit stand full height at the left. Astra in the doorway and Zib's hand on the brace stack at the right, the lower one wider and lapping over the edge of the tall panel.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Left half, full height: Zib on the stool, the two tags."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right: Astra in the doorway, Zib over his shoulder."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, wider: Zib's palm on the brace, Astra beside him now."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "bay wall above the open housing in panel 1",
+          "purpose": "Zib's opening line"
+        }
+      ],
+      "lettering": {
+        "strategy": "TEMPORARY, and 19 and 18 crossed out with 14 written in, are the only readable marks."
       }
-    ],
-    "dialogueInline": [
-      {
-        "speaker": "CAPTION",
-        "text": "THAT EVENING",
-        "subtext": "Panel 1"
-      },
-      {
-        "handle": "@sds.Jax",
-        "speaker": "Jax Orien",
-        "text": "Linen for the banquet. Forty crates, tomorrow at six.",
-        "subtext": "Panel 1"
-      },
-      {
-        "handle": "@sds.Nell",
-        "speaker": "Nell Varo",
-        "text": "Forty crates of tablecloths. My crew could do that asleep.",
-        "subtext": "Panel 2"
-      },
-      {
-        "handle": "@sds.Jax",
-        "speaker": "Jax Orien",
-        "text": "Some of them are practicing.",
-        "subtext": "Panel 3"
-      },
-      {
-        "handle": "@sds.Nell",
-        "speaker": "Nell Varo",
-        "text": "Three late nights this week. I told them tomorrow they're home by eight. I told their families too.",
-        "subtext": "Panel 4"
-      },
-      {
-        "handle": "@sds.Jax",
-        "speaker": "Jax Orien",
-        "text": "So tomorrow nothing breaks.",
-        "subtext": "Panel 5"
-      },
-      {
-        "handle": "@sds.Nell",
-        "speaker": "Nell Varo",
-        "text": "Say that to the conveyor.",
-        "subtext": "Panel 5"
-      }
-    ],
-    "dialogueSource": "scene-dialogue overlay",
-    "promptSuppress": [
-      "summary"
-    ],
-    "promptCharacterMode": "cast"
+    },
+    "page": 3
   },
   {
     "id": "SDS_S1E09_P05",
-    "summary": "Back at her desk, Astra sees that the fan check is due tomorrow and thinks of doing it today. Mira says out loud what that is for. Astra answers with what she cares about, which is Zib. Pixa says nothing else needs him today, and Mira tells Astra to ask him.",
+    "summary": "Astra thinks of doing tomorrow's fan check today. Mira says what that's really for. Astra wants Zib off that stool. Ask him, says Mira.",
     "setting": "SDS_Admin_Hub",
     "characters": [
       "SDS_Astra",
@@ -252,7 +304,7 @@
         "text": "PANEL 3 — CLOSE on Astra, finger at her lips, looking across the hub toward the bay."
       },
       {
-        "text": "PANEL 4 — SMALL. Pixa, helpful."
+        "text": "PANEL 4 — SMALL. Pixa, at the next desk, looks up and helps in exactly the wrong way."
       },
       {
         "text": "PANEL 5 — MEDIUM TWO-SHOT. Mira pushes off the divider; Astra doesn't quite meet her eyes."
@@ -294,11 +346,59 @@
     "promptSuppress": [
       "summary"
     ],
-    "promptCharacterMode": "cast"
+    "promptCharacterMode": "cast",
+    "pageLayout": {
+      "composition": "freeform",
+      "visualPriority": "IMAGE: Mira's narrowed eyes across a desk divider. She knows what Astra is really asking for, and she's going to say so.",
+      "readingFlow": "Astra and the tablet start small at top left. Mira's face is the big panel at the right, leaning into the page. Astra's reply sits under the first panel, Pixa tiny beside it, and the two of them close the page at the lower right.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top left: Astra at her desk, the idea arriving."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Right side, the top three fifths, its left edge slanted: Mira over the divider."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Middle left: Astra looking toward the bay."
+        },
+        {
+          "panel": 4,
+          "role": "detail",
+          "scale": "micro",
+          "placement": "Lower left, small: Pixa, helpful."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom right, about three fifths of the width: Mira going, Astra not meeting her eyes."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "divider and wall beside Mira's head in panel 2",
+          "purpose": "her two sentences"
+        }
+      ],
+      "lettering": {
+        "strategy": "Tablet unreadable. One balloon per panel."
+      }
+    },
+    "page": 4
   },
   {
     "id": "SDS_S1E09_P06",
-    "summary": "Astra calls Zib over and asks whether the fan check could be done today instead of tomorrow. Physically it can. Kreeb, folding down beside them, asks the question Astra hoped to avoid. She admits the answer, then takes the decision on herself.",
+    "summary": "Zib had planned to sit down today. Kreeb asks whether they'd be moving the job at all if there weren't a target. Probably not, says Astra, and puts it down as her idea.",
     "setting": "SDS_Admin_Hub",
     "characters": [
       "SDS_Astra",
@@ -366,11 +466,59 @@
     ],
     "promptCharacterMode": "cast",
     "continuityFrom": "SDS_S1E09_P05",
-    "promptSettingMode": "label"
+    "promptSettingMode": "label",
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "IMAGE: Kreeb's big kind yellow eyes bending down over Astra's chair with the one question she hoped nobody would ask.",
+      "readingFlow": "Three quick panels climb down the left side in a staircase: the favor, the rag, the coffee. Kreeb leans over the right side of the page, tall. Astra's answer sits at the bottom left, under his gaze.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top left, the widest step: Astra waving Zib over."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Left, second: Zib with his rag."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Left, third, a little wider: Kreeb with two coffees."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Right side, tall, from a little below the top to the bottom edge: Kreeb bending over Astra."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom left: Astra's wince and nod."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "hub ceiling beside Kreeb's antennae in panel 4",
+          "purpose": "his question"
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 5 has two short balloons, one below the other."
+      }
+    },
+    "page": 5
   },
   {
     "id": "SDS_S1E09_P07",
-    "summary": "The early fan check goes cleanly. Zib takes his time anyway, the fan is fine, and a faint violet crust has formed on the housing's lip. Mira collects a modest sample. Astra is pleased, and Mira notices.",
+    "summary": "The early fan check goes cleanly, and Zib won't be hurried through it. There's a little residue on the lip. Astra is smiling, and Mira doesn't love that.",
     "setting": "SDS_Maintenance_Bay",
     "characters": [
       "SDS_Zib",
@@ -381,19 +529,19 @@
     ],
     "panelPlan": [
       {
-        "text": "PANEL 1 — WIDE, the bay in clean morning light. Zib half inside the open fan housing, one hand raised without looking; Jax beside him with the route slate under his arm, a red access tag dangling from his metal fingers."
+        "text": "PANEL 1 — WIDE, the bay in clear midday light. Zib, at left, half inside the open fan housing, one hand raised to stop anybody talking; Jax beside him with the route slate under his arm, a red access tag dangling from his metal fingers."
       },
       {
         "text": "PANEL 2 — CLOSE. Zib's hand steady on the wrench, unhurried, tail curled easy around the stool leg."
       },
       {
-        "text": "PANEL 3 — MEDIUM. Zib's wrench making a last firm turn; Pixa hovering at the housing with a steady glow."
+        "text": "PANEL 3 — MEDIUM. Zib gives the wrench a last firm turn. Pixa stands at the housing with her palm resting flat on it, feeling the fan run."
       },
       {
         "text": "PANEL 4 — LARGE, MEDIUM CLOSE, low across the bench. A faint shimmer of violet residue on the fan housing's lip, catching the viewport light. Mira bends close and lifts a small flake into a vial. Astra stands back with her hands in her blazer pockets."
       },
       {
-        "text": "PANEL 5 — CLOSE on Mira, looking up at Astra."
+        "text": "PANEL 5 — CLOSE TWO-SHOT. Mira, corking the vial, looks up at Astra. Astra is leaning in to see it, and she is smiling."
       }
     ],
     "dialogueInline": [
@@ -438,11 +586,59 @@
     "promptSuppress": [
       "summary"
     ],
-    "promptCharacterMode": "cast"
+    "promptCharacterMode": "cast",
+    "pageLayout": {
+      "composition": "open",
+      "visualPriority": "IMAGE: Mira bent close over a fan housing lifting one violet flake into a vial, while Astra stands back trying not to look pleased.",
+      "readingFlow": "Zib and Jax open the page at the top left. The steady hand and Pixa's palm are two small panels stepping down the right. The violet flake spreads borderless through the lower half, and Astra's smile is set at its lower right.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top left, about three fifths of the width: Zib in the housing, Jax with the red tag."
+        },
+        {
+          "panel": 2,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Top right: Zib's unhurried hand."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Middle right, a step lower: Pixa's palm on the housing."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower half, borderless, reaching up at the left under panel 1: Mira, the flake, Astra behind."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom right, overlapping the corner of panel 4: Mira catching Astra's smile."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "bay wall above the housing in panel 1",
+          "purpose": "Zib's line, then Jax's"
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 2 carries no lettering. Access tag unreadable."
+      }
+    },
+    "page": 6
   },
   {
     "id": "SDS_S1E09_P08",
-    "summary": "The bracket request moves up the list. Astra is relieved, and before Mira has said anything, Astra is already looking at next week's calendar. Mira catches her at it.",
+    "summary": "One sample, and the bracket has moved up the list. Astra is already looking at next week's calendar, and Mira catches her at it.",
     "setting": "SDS_Admin_Hub",
     "characters": [
       "SDS_Astra",
@@ -459,7 +655,7 @@
         "text": "PANEL 3 — CLOSE on Astra, caught, then defensive."
       },
       {
-        "text": "PANEL 4 — WIDE, wide gutters. Through the hub door, small and clear, the yellow tag in the bay. Astra and Mira in the foreground, the hub quiet behind them."
+        "text": "PANEL 4 — WIDE. Mira, in the foreground at left, has said it quietly and is looking at Astra. Astra, at right, looks down at the tablet and not at her. Between them, through the hub door, small and clear, the yellow tag in the dark bay. The hub is quiet; the viewport has gone violet."
       }
     ],
     "dialogueInline": [
@@ -492,11 +688,157 @@
     "promptSuppress": [
       "summary"
     ],
-    "promptCharacterMode": "cast"
+    "promptCharacterMode": "cast",
+    "pageLayout": {
+      "composition": "quiet",
+      "visualPriority": "IMAGE: two friends on either side of a desk with a small yellow tag glowing far off in the doorway between them. One of them has noticed the other changing.",
+      "readingFlow": "Wide gutters. Astra's relief sits at upper left, Mira on the desk edge beside it and a little lower. Astra caught is a small panel tucked under the first. The wide view fills the bottom half.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left: Astra reading the good news."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right, set lower: Mira with the vial, the calendar on the tablet."
+        },
+        {
+          "panel": 3,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Middle left: Astra, caught."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Bottom half: the two of them, the yellow tag between."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "dim hub ceiling above Mira in panel 4",
+          "purpose": "her line"
+        }
+      ],
+      "lettering": {
+        "strategy": "Tablet unreadable. One small balloon per panel."
+      }
+    },
+    "page": 7
+  },
+  {
+    "id": "SDS_S1E09_P21",
+    "summary": "Late afternoon at the work board. Astra moves next week's jobs onto this week, four of them. For the reason, she tells Glorp to put 'efficiency.' He's never had to before.",
+    "setting": "SDS_Admin_Hub",
+    "characters": [
+      "SDS_Glorp",
+      "SDS_Astra"
+    ],
+    "panelPlan": [
+      {
+        "text": "PANEL 1 — LARGE, MEDIUM WIDE at the work board. Glorp, at left, has stopped behind Astra with his chipped blue-striped mug. Astra, at right, her back half to him, has unhooked one yellow tag from the far column of the board and is hanging it in the near one. The other columns are neat and even."
+      },
+      {
+        "text": "PANEL 2 — CLOSE on Astra's hand, three more tags fanned in it like cards. Glorp's yellow eyes, over her arm, count them."
+      },
+      {
+        "text": "PANEL 3 — MEDIUM WIDE. Glorp sits at his desk with his hands over the keys and one empty line waiting on his screen. Astra, already walking off with her tablet, answers over her shoulder. Glorp doesn't type. He is looking at her back, puzzled and a little hurt."
+      }
+    ],
+    "dialogueInline": [
+      {
+        "handle": "@sds.Glorp",
+        "speaker": "Glorp",
+        "text": "That's next week's filter change. Why is it on this week?",
+        "subtext": "Panel 1"
+      },
+      {
+        "handle": "@sds.Astra",
+        "speaker": "Astra Vega",
+        "text": "There's room.",
+        "subtext": "Panel 2"
+      },
+      {
+        "handle": "@sds.Glorp",
+        "speaker": "Glorp",
+        "text": "There's room for four of them?",
+        "subtext": "Panel 2"
+      },
+      {
+        "handle": "@sds.Glorp",
+        "speaker": "Glorp",
+        "text": "What do I put for the reason?",
+        "subtext": "Panel 3"
+      },
+      {
+        "handle": "@sds.Astra",
+        "speaker": "Astra Vega",
+        "text": "Put 'efficiency.'",
+        "subtext": "Panel 3"
+      },
+      {
+        "handle": "@sds.Glorp",
+        "speaker": "Glorp",
+        "text": "You've never made me put that.",
+        "subtext": "Panel 3"
+      }
+    ],
+    "dialogueSource": "scene-dialogue overlay",
+    "promptSuppress": [
+      "summary"
+    ],
+    "promptCharacterMode": "cast",
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "IMAGE: Astra hanging next week's tag in this week's column while Glorp stands behind her with his mug. It's a small move, and he knows it's wrong.",
+      "readingFlow": "The board takes the top half and leans to the right side. The three tags are a small square cut into its lower left. Glorp at his desk runs along the bottom, deep, with Astra leaving at the right edge.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Top, about 55 percent of the page: the board, Astra with the tag, Glorp behind."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "small",
+          "insetOf": 1,
+          "placement": "Set into the lower left corner of panel 1: three more tags in her hand."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Bottom: Glorp at his desk, Astra walking off."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "hub wall above Glorp in panel 1",
+          "purpose": "his line"
+        },
+        {
+          "where": "hub wall between Glorp and Astra in panel 3",
+          "purpose": "three balloons, Glorp, Astra, Glorp"
+        }
+      ],
+      "lettering": {
+        "strategy": "Tags and screen are unreadable."
+      }
+    },
+    "page": 8
   },
   {
     "id": "SDS_S1E09_P09",
-    "summary": "Astra asks to move the conveyor service, due in six days, to tomorrow afternoon. Zib says it means taking the cargo lane apart. Kreeb says what it would be for, and reminds her that Nell's banquet linen comes in tomorrow evening. Astra says they will be done in time.",
+    "summary": "Astra asks to move the conveyor service up to tomorrow afternoon. It's a big job. Kreeb says it's for the number, and Nell's linen comes in at six. Astra says they'll be done by five.",
     "setting": "SDS_Admin_Hub",
     "characters": [
       "SDS_Astra",
@@ -505,7 +847,7 @@
     ],
     "panelPlan": [
       {
-        "text": "PANEL 1 — TALL, CLOSE, from above. Astra's finger resting on one line of her tablet, the amber dusk of the long viewport reflected in the glass."
+        "text": "PANEL 1 — TALL, CLOSE, from above. Astra's finger resting on one line of her tablet, the violet dusk of the long viewport reflected in the glass."
       },
       {
         "text": "PANEL 2 — MEDIUM TWO-SHOT. Zib spreads his hands wide to show the size of the job, a reluctant frown."
@@ -514,7 +856,7 @@
         "text": "PANEL 3 — MEDIUM, low on Kreeb, standing tall, antennae still, voice level."
       },
       {
-        "text": "PANEL 4 — MEDIUM, from behind Astra. She taps the line once and sets the tablet down."
+        "text": "PANEL 4 — MEDIUM, from behind Astra toward Zib and Kreeb. She taps the line once and sets the tablet down, finished with the subject. Zib and Kreeb look at each other."
       }
     ],
     "dialogueInline": [
@@ -553,11 +895,175 @@
     "promptSuppress": [
       "summary"
     ],
-    "promptCharacterMode": "cast"
+    "promptCharacterMode": "cast",
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "IMAGE: Kreeb standing at his full height, antennae still, telling a friend plainly that she's doing it for the number.",
+      "readingFlow": "Astra's finger is a slim tall panel at the left. Zib's spread hands sit at the top center. Kreeb stands tall down the right side. Astra's back closes the page low, under Zib.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "detail",
+          "scale": "medium",
+          "placement": "Left edge, tall and slim: Astra's finger on the line, violet dusk in the glass."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top center: Zib showing the size of the job."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Right side, tall, nearly full height: Kreeb."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom center, under panel 2: Astra setting down the tablet, Zib and Kreeb trading a look."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "hub wall on both sides of Kreeb's head in panel 3",
+          "purpose": "his two lines, one high, one lower"
+        }
+      ],
+      "lettering": {
+        "strategy": "Tablet unreadable."
+      }
+    },
+    "page": 9
+  },
+  {
+    "id": "SDS_S1E09_P04",
+    "summary": "That evening at Dock Two, Nell Varo tells Jax her night crew has worked late three nights this week. She promised them, and their families, that tomorrow they're home by eight.",
+    "setting": "SDS_Cargo_Bay",
+    "characters": [
+      "SDS_Jax",
+      "SDS_Nell"
+    ],
+    "panelPlan": [
+      {
+        "text": "PANEL 1 — EXTREME WIDE, borderless, Dock Two in the evening, cool white work lamps over the long conveyor lane running to the great dock doors. A few night-crew workers in orange vests restack empty crates; one of them, the NIGHT-CREW LOADER, a lanky man in his late twenties with medium-brown skin, short black curls and an open, gap-toothed face, orange vest over a teal sweatshirt, is yawning hugely. Jax, at left with his route slate, and Nell, at right, walk down the lane side by side toward us."
+      },
+      {
+        "text": "PANEL 2 — MEDIUM TWO-SHOT. Nell counts on her gloved fingers; Jax grins."
+      },
+      {
+        "text": "PANEL 3 — MEDIUM THREE-SHOT. The yawning loader behind them has fallen asleep on his feet against a crate. Nell tips her head at him without looking around. Jax does look."
+      },
+      {
+        "text": "PANEL 4 — CLOSE on Nell. Plain, firm, tired: a promise she means."
+      },
+      {
+        "text": "PANEL 5 — MEDIUM TWO-SHOT. Jax taps the conveyor rail twice for luck; Nell gives him a look."
+      }
+    ],
+    "dialogueInline": [
+      {
+        "speaker": "CAPTION",
+        "text": "THAT EVENING",
+        "subtext": "Panel 1"
+      },
+      {
+        "handle": "@sds.Jax",
+        "speaker": "Jax Orien",
+        "text": "Linen for the banquet. Forty crates, tomorrow at six.",
+        "subtext": "Panel 1"
+      },
+      {
+        "handle": "@sds.Nell",
+        "speaker": "Nell Varo",
+        "text": "Forty crates of tablecloths. My crew could do that asleep.",
+        "subtext": "Panel 2"
+      },
+      {
+        "handle": "@sds.Jax",
+        "speaker": "Jax Orien",
+        "text": "Some of them are practicing.",
+        "subtext": "Panel 3"
+      },
+      {
+        "handle": "@sds.Nell",
+        "speaker": "Nell Varo",
+        "text": "Three late nights this week. I told them tomorrow they're home by eight. I told their families too.",
+        "subtext": "Panel 4"
+      },
+      {
+        "handle": "@sds.Jax",
+        "speaker": "Jax Orien",
+        "text": "So tomorrow nothing breaks.",
+        "subtext": "Panel 5"
+      },
+      {
+        "handle": "@sds.Nell",
+        "speaker": "Nell Varo",
+        "text": "Say that to the conveyor.",
+        "subtext": "Panel 5"
+      }
+    ],
+    "dialogueSource": "scene-dialogue overlay",
+    "promptSuppress": [
+      "summary"
+    ],
+    "promptCharacterMode": "cast",
+    "pageLayout": {
+      "composition": "open",
+      "visualPriority": "IMAGE: two people walking down a long lane between empty crates at the end of the day while a tired young crew packs up around them. This is who gets hurt tomorrow.",
+      "readingFlow": "The dock spreads borderless over the top half. Under it, two lighter panels of joking run at the left, one above the other. Nell's promise is the square close-up in the lower middle, and the rail and the look close the page in a tall panel at the lower right.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Top half, borderless: the lane, Jax and Nell, the crew."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower left, upper: Nell counting on her fingers."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower left, lower: the loader asleep on his feet."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower center: Nell, close, meaning it."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, narrow and tall: Jax tapping the rail, Nell's look."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "dark dock ceiling in panel 1",
+          "purpose": "the caption at top left, then Jax's line"
+        }
+      ],
+      "lettering": {
+        "strategy": "Crates carry no readable words."
+      }
+    },
+    "page": 10
   },
   {
     "id": "SDS_S1E09_P10",
-    "summary": "In the lab, a big sample crumbles under the press while a small one holds. More mass does not mean better material. Astra wants the part anyway and puts Mira off until after the conveyor.",
+    "summary": "Under the press the big sample crumbles and the little one holds, and Central wants it by weight. Astra will read about it after the conveyor.",
     "setting": "SDS_Lab_Work_Area",
     "characters": [
       "SDS_Mira",
@@ -612,11 +1118,53 @@
     "promptSuppress": [
       "summary"
     ],
-    "promptCharacterMode": "cast"
+    "promptCharacterMode": "cast",
+    "pageLayout": {
+      "composition": "grid",
+      "visualPriority": "IMAGE: two samples side by side under the same press, the big one falling to crumbs and the little one whole. Central is asking for the wrong one.",
+      "readingFlow": "Mira and her row of samples open the page small at top left with white space beside them. The two samples stand in one big square panel across the center. The talk closes the page in two uneven panels.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top left, about three fifths of the width: Mira at the fixture."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Center, the whole width and nearly half the height: the big sample crumbling at left, the little one holding at right."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom left, about three fifths of the width: Mira holding up the small sample, Astra in the doorway."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Bottom right: Astra half turned to go."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "dark space above the two samples in panel 2",
+          "purpose": "Mira's four short sentences"
+        }
+      ],
+      "lettering": {
+        "strategy": "The caption sits at the top left of panel 1. Panel 1 has no balloon."
+      }
+    },
+    "page": 11
   },
   {
     "id": "SDS_S1E09_P11",
-    "summary": "Next morning, the early sample has put the station ahead of the target. Jax, back from walking the lane, tells Astra that Nell's crew is in at six and the conveyor comes apart at two, and that shuttles run early. Astra keeps the plan.",
+    "summary": "A day ahead of the target. Jax has walked the lane: the crew's in at six, the conveyor comes apart at two, and shuttles run early. Ask Nell, he says. Astra doesn't.",
     "setting": "SDS_Admin_Hub",
     "characters": [
       "SDS_Pixa",
@@ -628,16 +1176,16 @@
         "text": "PANEL 1 — MEDIUM. Pixa at Astra's shoulder, pleased; Astra with her coffee."
       },
       {
-        "text": "PANEL 2 — MEDIUM. Astra, allowing herself a small smile."
+        "text": "PANEL 2 — MEDIUM. Astra, allowing herself a small smile, looks past Pixa at the violet ring on the wall, a little fuller now."
       },
       {
-        "text": "PANEL 3 — MEDIUM WIDE. Jax passing with his route slate under his metal arm, stopping this time."
+        "text": "PANEL 3 — MEDIUM WIDE. Jax passing with his route slate under his metal arm, stopping this time at Astra's desk. She answers with her eyes on her tablet."
       },
       {
         "text": "PANEL 4 — CLOSE on Jax, flat."
       },
       {
-        "text": "PANEL 5 — LARGE, WIDE, from across the hub. Jax's back going out the far door; Astra alone at her desk with her hand on the tablet, not calling anyone. Kreeb's yellow chair empty at the next desk."
+        "text": "PANEL 5 — LARGE, WIDE, from across the hub. Jax's back is going out the far door. Astra sits alone at her desk with her hand flat on her handset, not calling anyone. Kreeb's yellow chair is empty at the next desk."
       }
     ],
     "dialogueInline": [
@@ -676,11 +1224,59 @@
     "promptSuppress": [
       "summary"
     ],
-    "promptCharacterMode": "cast"
+    "promptCharacterMode": "cast",
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "IMAGE: Astra alone at her desk across a wide room with her hand on a handset she isn't picking up. One call would have done it.",
+      "readingFlow": "Pixa and Astra's smile sit side by side at the top, uneven. Jax stops in a tall panel at the left with his flat face small beside it. The empty hub takes the lower half, to the right.",
+      "primaryPanel": 5,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top left, about three fifths of the width: Pixa with the good news."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Top right: Astra's small smile."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Left side, tall, middle to bottom: Jax stopping with his slate, Astra answering."
+        },
+        {
+          "panel": 4,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Middle right: Jax, flat."
+        },
+        {
+          "panel": 5,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower right, about two thirds of the width and the largest picture: Astra alone, Jax leaving."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "hub wall above Jax and Astra in panel 3",
+          "purpose": "his line, then hers"
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 5 carries no lettering."
+      }
+    },
+    "page": 12
   },
   {
     "id": "SDS_S1E09_P12",
-    "summary": "Midafternoon at Dock Two. Zib is ready to take the conveyor apart. He gives Astra one more chance to stop, and she tells him to go ahead.",
+    "summary": "Dock Two, midafternoon. Zib gives Astra one more chance to change her mind about the conveyor. She tells him to go ahead.",
     "setting": "SDS_Cargo_Bay",
     "characters": [
       "SDS_Astra",
@@ -739,27 +1335,78 @@
     "promptSuppress": [
       "summary"
     ],
-    "promptCharacterMode": "cast"
+    "promptCharacterMode": "cast",
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "IMAGE: from high above, two tiny people at the end of an enormous conveyor lane running to a pair of shut doors. The job is bigger than they are.",
+      "readingFlow": "The great dock fills the upper two thirds. Zib's hand and Astra's certain face are set into its lower edge at different heights. Zib's folded arms and the nod close the page below, the last one wider.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Upper two thirds, off three edges: the bay from above, Astra and Zib small."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "small",
+          "insetOf": 1,
+          "placement": "Over the lower left of panel 1: Zib at the bolts."
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "small",
+          "insetOf": 1,
+          "placement": "Over the lower right of panel 1, a step lower: Astra."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Bottom left: Zib, arms folded."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom right, about three fifths of the width: the nod, the toolbox opening."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "empty floor beside the two figures in panel 1",
+          "purpose": "Astra's question"
+        }
+      ],
+      "lettering": {
+        "strategy": "Crates carry no readable words."
+      }
+    },
+    "page": 13
   },
   {
     "id": "SDS_S1E09_P13",
-    "summary": "The conveyor is in pieces across the lane when Jax sees the linen shuttle's lights forty minutes early. Zib says the lane goes back together properly or not at all. Nell walks in at the head of her crew with empty carts and stops.",
+    "summary": "The linen shuttle is forty minutes early and the lane is in pieces. Nell walks in at the head of her crew and asks Jax why her conveyor is on the floor.",
     "setting": "SDS_Cargo_Bay",
     "characters": [
       "SDS_Jax",
+      "SDS_Astra",
       "SDS_Zib",
       "SDS_Mira",
       "SDS_Nell"
     ],
     "panelPlan": [
       {
-        "text": "PANEL 1 — LARGE, WIDE down the loading lane. Belt sections lifted, panels propped open, tools laid along the lane; through the dock's glass, a stubby shuttle's approach lights against the stars. Jax at the dock console, turning."
+        "text": "PANEL 1 — LARGE, WIDE down the loading lane. Belt sections lifted, panels propped open, tools laid along the lane; through the glass ports in the great dock doors, a stubby shuttle's approach lights against the stars. At left, Jax at the dock console has turned to Astra beside him; she is staring at the lights."
       },
       {
         "text": "PANEL 2 — MEDIUM. Zib, head and arms inside the motor housing, not coming out."
       },
       {
-        "text": "PANEL 3 — MEDIUM. Mira, logging the interlock readings, looks up from her reader."
+        "text": "PANEL 3 — MEDIUM. Mira, crouched by the lane, has stopped writing down readings. She looks from Zib's legs to the shuttle's lights to Astra."
       },
       {
         "text": "PANEL 4 — WIDE. The dock's side door opens and Nell's night crew comes in with empty hand carts, Nell first; she stops at the edge of the lane and takes in the wreck of it."
@@ -789,11 +1436,57 @@
     "promptSuppress": [
       "summary"
     ],
-    "promptCharacterMode": "cast"
+    "promptCharacterMode": "cast",
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "IMAGE: a conveyor lane in pieces from one end to the other, tools everywhere, and a shuttle's lights already showing at the doors.",
+      "readingFlow": "The wrecked lane drops down the left side, tall and deep, the shuttle's lights at its far end. Zib and Mira stack small at the right. Nell's crew comes in along the bottom, crossing under the tall panel.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Left, about three fifths of the width and two thirds of the height: the lane in pieces, Jax and Astra at the console."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right: Zib inside the motor housing."
+        },
+        {
+          "panel": 3,
+          "role": "quiet",
+          "scale": "small",
+          "placement": "Middle right: Mira looking from one to the other."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Bottom third: Nell in the side door, her crew and their empty carts behind her."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "dark ceiling above the console in panel 1",
+          "purpose": "Jax's line"
+        },
+        {
+          "where": "dock wall beside Nell in panel 4",
+          "purpose": "her question"
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 3 carries no lettering."
+      }
+    },
+    "page": 14
   },
   {
     "id": "SDS_S1E09_P14",
-    "summary": "Astra answers for it in front of Nell's crew: she moved the service up to today. Nell tells her what that costs. While Astra stands there taking it, Mira sees the violet crust on the warm motor housing thicken beside Zib's hand.",
+    "summary": "Astra tells Nell it's her fault, in front of the whole crew. Nell had told them they'd be home by eight. On the motor housing, the violet crust gets thicker.",
     "setting": "SDS_Cargo_Bay",
     "characters": [
       "SDS_Astra",
@@ -812,13 +1505,13 @@
         "text": "PANEL 3 — CLOSE on Nell. Quiet, which is worse."
       },
       {
-        "text": "PANEL 4 — WIDE. Nell's crew behind her, silent, carts stopped; one worker checks the time on his wrist."
+        "text": "PANEL 4 — WIDE. Nell's crew behind her, silent, carts stopped; the young gap-toothed loader checks the time on his wrist."
       },
       {
         "text": "PANEL 5 — EXTREME CLOSE on the motor housing beside Zib's orange hand: the violet crust visibly thicker than a minute ago, glinting."
       },
       {
-        "text": "PANEL 6 — SMALL. Mira, looking at it; Zib, not looking up."
+        "text": "PANEL 6 — SMALL. Mira, whispering, points at it; Zib, not looking up, keeps his wrench turning."
       }
     ],
     "dialogueInline": [
@@ -865,11 +1558,65 @@
     ],
     "promptCharacterMode": "cast",
     "continuityFrom": "SDS_S1E09_P13",
-    "promptSettingMode": "label"
+    "promptSettingMode": "label",
+    "pageLayout": {
+      "composition": "montage",
+      "visualPriority": "IMAGE: Nell's tired crew standing silent behind her with their carts stopped, all of them looking at Astra. Nobody shouts.",
+      "readingFlow": "Astra steps forward at top left, Nell and Astra face each other beside her. Nell's quiet face is a small panel laid over the top edge of the wide silent crew, which holds the middle of the page. The crust and Mira's whisper are small at the bottom right with white to their left.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top left: Astra stepping forward."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top right, a little taller: Nell and Astra face to face."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Center left, over the top edge of panel 4: Nell, very quiet."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Middle, wide and deep: the silent crew."
+        },
+        {
+          "panel": 5,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Bottom center: the violet crust by Zib's hand."
+        },
+        {
+          "panel": 6,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Bottom right: Mira's whisper, Zib busy."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "dock wall above their heads in panel 2",
+          "purpose": "Nell's line, then Astra's"
+        }
+      ],
+      "lettering": {
+        "strategy": "Panels 4 and 5 carry no lettering."
+      }
+    },
+    "page": 15
   },
   {
     "id": "SDS_S1E09_P15",
-    "summary": "Nell asks whether her crew can carry the linen off by hand along the wall. Zib says nobody unloads beside an open lane. Nell tells the pilot to hold and her crew to sit down. Astra says she will help once there is something to carry, and Nell puts her at the far end.",
+    "summary": "Nobody unloads beside an open lane, so the shuttle holds and Nell's crew sits down to wait. Astra will carry too. Nell puts her at the far end.",
     "setting": "SDS_Cargo_Bay",
     "characters": [
       "SDS_Nell",
@@ -935,11 +1682,53 @@
     ],
     "promptCharacterMode": "cast",
     "continuityFrom": "SDS_S1E09_P14",
-    "promptSettingMode": "label"
+    "promptSettingMode": "label",
+    "pageLayout": {
+      "composition": "freeform",
+      "visualPriority": "IMAGE: a row of people sitting down on their empty carts along a wall because there's nothing else they can do, while Jax drags a barrier into line in front of them.",
+      "readingFlow": "Nell's pointing arm at top left sends the eye to Zib's tape at top right. The seated crew takes the wide middle on a slight slant, following the line of the tape. Astra and Nell close the page at the lower right with white at the left.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top left: Nell pointing along the wall, Zib's legs in the housing."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top right, lower edge cut on the slant of the tape: Zib slapping the tape down."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Middle, wide and deep, top edge slanted: Jax and the barrier, Nell on her radio, the crew sitting down."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom right, about two thirds of the width: Astra's blazer on the crate, Nell's long look."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "dock wall above the seated crew in panel 3",
+          "purpose": "Nell's two lines, the first by her radio, the second over the crew"
+        }
+      ],
+      "lettering": {
+        "strategy": "No readable words on carts or crates."
+      }
+    },
+    "page": 16
   },
   {
     "id": "SDS_S1E09_P16",
-    "summary": "The shuttle holds beyond the dock doors while Nell's crew waits on their carts and Zib closes the lane. Kreeb turns up to help because they are the banquet tablecloths. A young worker reminds Nell what time it is. Zib restarts the conveyor, and forty crates of clean table linen come down it, with Astra and Kreeb stacking at the far end.",
+    "summary": "The crew waits. Kreeb turns up to stack tablecloths. It's nearly eight. At last the lane closes, and the last of forty crates comes off at ten past nine.",
     "setting": "SDS_Cargo_Bay",
     "characters": [
       "SDS_Nell",
@@ -950,16 +1739,16 @@
     ],
     "panelPlan": [
       {
-        "text": "PANEL 1 — EXTREME WIDE, borderless. The linen shuttle holding beyond the shut Dock Two doors under amber hold lights; a line of people in orange vests sitting on empty carts along the wall, the open lane taped off beside them, Zib's legs sticking out of the motor housing. Astra in shirtsleeves at the far end, waiting with nothing in her hands."
+        "text": "PANEL 1 — EXTREME WIDE, borderless. The linen shuttle holds beyond the shut Dock Two doors, its small red hold lights showing through the glass ports; a line of people in orange vests sits on empty carts along the wall, the open lane taped off beside them, Zib's legs sticking out of the motor housing. Astra in shirtsleeves at the far end, waiting with nothing in her hands. Cool white dock light."
       },
       {
         "text": "PANEL 2 — MEDIUM. Kreeb arrives at a lope, long arms already reaching for work."
       },
       {
-        "text": "PANEL 3 — MEDIUM. The NIGHT-CREW LOADER, young, on his cart, glances at Nell; Nell doesn't look up."
+        "text": "PANEL 3 — MEDIUM. The NIGHT-CREW LOADER, lanky, medium-brown skin, short black curls, orange vest over a teal sweatshirt, leans forward on his cart and says it as softly as he can. Nell, on the next cart, doesn't look up."
       },
       {
-        "text": "PANEL 4 — MEDIUM. Zib drops the last belt section home and checks the interlock, thumbs up to Jax."
+        "text": "PANEL 4 — MEDIUM. Zib, grease to the elbows, drops the last belt section home and checks the interlock, thumb up toward Jax."
       },
       {
         "text": "PANEL 5 — WIDE. The doors open and the belt runs: pale crates coming down the lane, the crew lifting them off, Astra and Kreeb stacking at the far end. In the foreground Jax at the stack by the door, counting crates with a fingertip."
@@ -1002,11 +1791,59 @@
     ],
     "promptCharacterMode": "cast",
     "continuityFrom": "SDS_S1E09_P15",
-    "promptSettingMode": "label"
+    "promptSettingMode": "label",
+    "pageLayout": {
+      "composition": "open",
+      "visualPriority": "IMAGE: forty pale crates finally running down the lane past tired people who should have been home an hour ago, with Astra lifting at the far end.",
+      "readingFlow": "The waiting line runs borderless and shallow across the top. Three small panels step down the left side, Kreeb, the loader, Zib. The running belt fills the lower right, deep, coming toward the reader.",
+      "primaryPanel": 5,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top, borderless and shallow: the waiting crew, the held shuttle."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Left, second row: Kreeb loping in."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Left, third row: the loader and Nell."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Left, bottom: Zib's thumb up."
+        },
+        {
+          "panel": 5,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower right, about two thirds of the width, from the second row to the bottom: the belt running, Astra and Kreeb far down it, Jax near."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "dock ceiling above the belt in panel 5",
+          "purpose": "Jax's line"
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1 carries no lettering. Crates unlettered."
+      }
+    },
+    "page": 17
   },
   {
     "id": "SDS_S1E09_P17",
-    "summary": "The crew finishes an hour and ten minutes late. One worker runs for the door hoping to get home before his kids are asleep. Astra starts to apologize to Nell; Nell is too tired to hear it tonight.",
+    "summary": "One of the crew runs, hoping to catch his kids before they're asleep. Astra tries to apologize. Not tonight, says Nell. Talk to me tomorrow.",
     "setting": "SDS_Cargo_Bay",
     "characters": [
       "SDS_Nell",
@@ -1014,7 +1851,7 @@
     ],
     "panelPlan": [
       {
-        "text": "PANEL 1 — WIDE. The dock emptying, coats going on. The NIGHT-CREW LOADER sprints for the side door, vest half off."
+        "text": "PANEL 1 — WIDE. The dock emptying, coats going on. The NIGHT-CREW LOADER, lanky, short black curls, vest half off over his teal sweatshirt, sprints for the side door, grinning and worried at once."
       },
       {
         "text": "PANEL 2 — MEDIUM. Nell sits down on an empty pallet and pulls off her gloves one finger at a time."
@@ -1026,7 +1863,7 @@
         "text": "PANEL 4 — CLOSE on Nell, not unkind."
       },
       {
-        "text": "PANEL 5 — LARGE, WIDE. Nell walks out; Astra alone in the big dock beside the stacked linen, the conveyor running empty behind her."
+        "text": "PANEL 5 — LARGE, WIDE. Nell is a small figure going out by the side door. Astra stands alone in the big dock beside the stacked linen, looking after her, the lane still and empty behind her."
       }
     ],
     "dialogueInline": [
@@ -1060,28 +1897,77 @@
     ],
     "promptCharacterMode": "cast",
     "continuityFrom": "SDS_S1E09_P16",
-    "promptSettingMode": "label"
+    "promptSettingMode": "label",
+    "pageLayout": {
+      "composition": "quiet",
+      "visualPriority": "IMAGE: Astra alone in an enormous dock beside a wall of clean linen, watching the door Nell went out by. Every job got done.",
+      "readingFlow": "The runner crosses the top left. Nell pulling off her gloves is small at the top right. The unfinished apology and Nell's answer sit close together in the middle with wide white around them. The empty dock takes the bottom half.",
+      "primaryPanel": 5,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top left, about two thirds of the width: the loader sprinting."
+        },
+        {
+          "panel": 2,
+          "role": "quiet",
+          "scale": "small",
+          "placement": "Top right: Nell on the pallet, one glove off."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Middle left: Astra stopping near her."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Middle right, a little wider: Nell's face."
+        },
+        {
+          "panel": 5,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Bottom half: Astra alone in the dock."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "dock wall beside Nell's face in panel 4",
+          "purpose": "her two lines"
+        }
+      ],
+      "lettering": {
+        "strategy": "Panels 2 and 5 carry no lettering."
+      }
+    },
+    "page": 18
   },
   {
     "id": "SDS_S1E09_P18",
-    "summary": "Back in the nearly empty hub, Pixa observes that the output number still looks good. Astra puts every moved job back where it belonged.",
+    "summary": "The number still looks good. Nell's crew went home late to improve it. Glorp asks whether to put 'efficiency' again. No. Put both, and put every job back.",
     "setting": "SDS_Admin_Hub",
     "characters": [
       "SDS_Astra",
-      "SDS_Pixa"
+      "SDS_Pixa",
+      "SDS_Glorp"
     ],
     "panelPlan": [
       {
-        "text": "PANEL 1 — LARGE, WIDE, the hub in late-evening amber, nearly empty. Astra small at her desk, still in shirtsleeves, linen lint on her trousers; Pixa beside her."
+        "text": "PANEL 1 — LARGE, WIDE. The hub late at night, nearly empty, two desk lamps on, the planet's night side in the long viewport and the violet target ring lit on the wall. Pixa, at left, stands by Astra's desk. Astra sits, still in shirtsleeves, linen lint on her trousers. At the next desk Glorp has stayed, his chipped blue-striped mug beside him."
       },
       {
-        "text": "PANEL 2 — CLOSE on Astra, tired and certain."
+        "text": "PANEL 2 — CLOSE on Astra, tired and certain, looking at the ring and not at Pixa."
       },
       {
-        "text": "PANEL 3 — MEDIUM TWO-SHOT. Pixa, gently."
+        "text": "PANEL 3 — MEDIUM TWO-SHOT. Glorp, hands over his keys, asks her gently, no edge in it. Astra shakes her head."
       },
       {
-        "text": "PANEL 4 — MEDIUM. Astra sits back and closes her eyes for one breath."
+        "text": "PANEL 4 — MEDIUM. Astra has crossed to the work board. She unhooks the first of four yellow tags from this week's column with her eyes shut for one breath. Glorp, behind her, is typing."
       }
     ],
     "dialogueInline": [
@@ -1098,8 +1984,8 @@
         "subtext": "Panel 2"
       },
       {
-        "handle": "@sds.Pixa",
-        "speaker": "Pixa",
+        "handle": "@sds.Glorp",
+        "speaker": "Glorp",
         "text": "Do I put 'efficiency' again?",
         "subtext": "Panel 3"
       },
@@ -1120,28 +2006,75 @@
     "promptSuppress": [
       "summary"
     ],
-    "promptCharacterMode": "cast"
+    "promptCharacterMode": "cast",
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "IMAGE: a nearly dark hub with two lamps on and a violet ring glowing on the wall. The number looks good, and the three people under it don't.",
+      "readingFlow": "The night hub takes the top half and bends down the right edge. Astra's face is a small panel cut into its lower left. Glorp's question runs below, wide, and the work board closes the page at the lower right.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Top half: the late hub, the ring, two lamps."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "small",
+          "insetOf": 1,
+          "placement": "Set into the lower left corner of panel 1: Astra's face."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom left, about three fifths of the width: Glorp asking, Astra answering."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom right, taller: Astra at the work board."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "dark ceiling above Pixa in panel 1",
+          "purpose": "her line"
+        },
+        {
+          "where": "hub wall above Glorp and Astra in panel 3",
+          "purpose": "his question, then her answer"
+        }
+      ],
+      "lettering": {
+        "strategy": "Ring, tags and screens unreadable."
+      }
+    },
+    "page": 19
   },
   {
     "id": "SDS_S1E09_P19",
-    "summary": "Walking out, Noola falls in beside Astra and says what she wanted. Astra still wants it. Noola tells her what she got wrong, and keeps walking.",
-    "setting": "SDS_Admin_Hub",
+    "summary": "Noola falls in beside Astra on the way out. Wanting the bracket was fine. She just didn't ask anybody who'd be standing on that dock.",
+    "setting": "SDS_West_Corridor",
     "characters": [
       "SDS_Astra",
       "SDS_Noola"
     ],
     "panelPlan": [
       {
-        "text": "PANEL 1 — MEDIUM TWO-SHOT, walking. Noola rolling alongside in her water-dome rig; Astra with her hands in her pockets."
+        "text": "PANEL 1 — MEDIUM TWO-SHOT, walking toward us in the corridor at night. Noola, at left in her water-dome rig, has fallen into step with Astra, who has her hands in her pockets and her blazer over her arm."
       },
       {
-        "text": "PANEL 2 — CLOSE on Astra; behind her, through the bay door, the yellow TEMPORARY tag."
+        "text": "PANEL 2 — CLOSE on Astra, still walking; behind her, through an open doorway, the yellow TEMPORARY tag small in the dark bay."
       },
       {
-        "text": "PANEL 3 — MEDIUM. Noola, not slowing."
+        "text": "PANEL 3 — MEDIUM on Noola, not slowing, turning her dome to look straight at Astra."
       },
       {
-        "text": "PANEL 4 — LARGE, WIDE down the corridor. Noola rolling on ahead, the dome catching dusk from a small viewport; Astra stopped, alone."
+        "text": "PANEL 4 — LARGE, WIDE down the corridor. Noola walks on ahead, her dome catching blue planet light from a small viewport. Astra has stopped, alone, and says it after her."
       }
     ],
     "dialogueInline": [
@@ -1175,12 +2108,52 @@
       "summary"
     ],
     "promptCharacterMode": "cast",
-    "continuityFrom": "SDS_S1E09_P18",
-    "promptSettingMode": "label"
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "IMAGE: a long blue corridor with Noola walking away down it and Astra stopped behind her. It was said kindly, and it was true.",
+      "readingFlow": "Three panels go down the left side at walking pace, each the same width but deeper than the last. The corridor runs the full height of the right side, Astra near and Noola small at its far end.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Left side, top: the two of them walking."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Left side, middle: Astra, the yellow tag behind."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Left side, bottom, the deepest: Noola."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Right side, full height: the corridor, Noola going on, Astra stopped."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "corridor ceiling above Astra in panel 4",
+          "purpose": "her line"
+        }
+      ],
+      "lettering": {
+        "strategy": "TEMPORARY on the small tag may read."
+      }
+    },
+    "page": 20
   },
   {
     "id": "SDS_S1E09_P20",
-    "summary": "Mira's honest forecast misses the target by a lot. Then she holds up the biggest piece of the week: it grew on the conveyor housing while Nell's crew stood there, angry, hearing whose fault it was. Astra asks her not to write that down as a method. Mira will write it down as a warning.",
+    "summary": "Without the early jobs they miss the target by a lot. The biggest piece of the week grew while Nell's crew stood there angry. Mira files it under 'things we don't do again.'",
     "setting": "SDS_Admin_Hub",
     "characters": [
       "SDS_Mira",
@@ -1192,13 +2165,13 @@
         "text": "PANEL 1 — MEDIUM, under a desk lamp, night. Mira with her reader and a mug; her face calm."
       },
       {
-        "text": "PANEL 2 — SMALL. Pixa at the lamp's edge."
+        "text": "PANEL 2 — SMALL. Pixa, at the edge of the lamplight, one hand to her chest, making a solemn admission."
       },
       {
-        "text": "PANEL 3 — LARGE, CLOSE. Mira holds up a vial with the thickest violet crust of the season in it, turning it in the lamplight. Astra's face beyond it."
+        "text": "PANEL 3 — LARGE, CLOSE. Mira holds up a vial with the thickest violet crust of the season in it, turning it in the lamplight. Astra's face, beyond it, seen partly through the glass. She doesn't want to look at it."
       },
       {
-        "text": "PANEL 4 — MEDIUM TWO-SHOT. Astra, quietly; Mira, already writing."
+        "text": "PANEL 4 — MEDIUM THREE-SHOT. Astra, at left, says it quietly. Mira, in the middle, finishes writing very small. Pixa's pale hand has come in from the right to take the page from under her pen, Glorp's page already in the other."
       }
     ],
     "dialogueInline": [
@@ -1243,75 +2216,57 @@
     "promptSuppress": [
       "summary"
     ],
-    "promptCharacterMode": "cast"
-  },
-  {
-    "id": "SDS_S1E09_P21",
-    "summary": "At Glorp's desk, Astra tells him what she did and what it cost. Glorp writes the repair and the hour side by side. Pixa sends it the way Glorp wrote it.",
-    "setting": "SDS_Admin_Hub",
-    "characters": [
-      "SDS_Astra",
-      "SDS_Glorp",
-      "SDS_Pixa"
-    ],
-    "panelPlan": [
-      {
-        "text": "PANEL 1 — LARGE, MEDIUM WIDE. Astra standing at Glorp's desk, one hand on its edge, no notes; Glorp at his terminal, his chipped blue-striped mug at his elbow. Behind them, the work board with Zib's yellow Berth 3 card still clipped among the closed tags."
-      },
-      {
-        "text": "PANEL 2 — CLOSE. Glorp typing, careful, both entries on the screen too small to read."
-      },
-      {
-        "text": "PANEL 3 — MEDIUM. Pixa takes the report from Glorp's screen onto her palm; Astra watching, nodding."
+    "promptCharacterMode": "cast",
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "IMAGE: a vial turning in the lamplight with the thickest violet crust anyone has seen, and Astra's face behind it. The best sample they have came from the worst hour of the week.",
+      "readingFlow": "The vial fills the middle of the page from edge to edge. Mira's calm forecast sits above it at the left, Pixa's tiny panel beside that with white space over it. The three of them close the page below, off to the right.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top left, about three fifths of the width: Mira under the lamp."
+        },
+        {
+          "panel": 2,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Top right, small, set low: Pixa."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Middle, half the page, off both side edges: the vial, Astra beyond."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom right, about three quarters of the width: Astra, Mira writing, Pixa's hand on the page."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "dark hub behind the vial at upper left of panel 3",
+          "purpose": "Mira's line"
+        },
+        {
+          "where": "dark wall above the three of them in panel 4",
+          "purpose": "three balloons, Astra, Mira, Pixa"
+        }
+      ],
+      "lettering": {
+        "strategy": "The pages are unreadable."
       }
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@sds.Glorp",
-        "speaker": "Glorp",
-        "text": "That's next week's filter change. Why is it on this week?",
-        "subtext": "Panel 1"
-      },
-      {
-        "handle": "@sds.Astra",
-        "speaker": "Astra Vega",
-        "text": "There's room.",
-        "subtext": "Panel 2"
-      },
-      {
-        "handle": "@sds.Glorp",
-        "speaker": "Glorp",
-        "text": "There's room for four of them?",
-        "subtext": "Panel 2"
-      },
-      {
-        "handle": "@sds.Glorp",
-        "speaker": "Glorp",
-        "text": "What do I put for the reason?",
-        "subtext": "Panel 3"
-      },
-      {
-        "handle": "@sds.Astra",
-        "speaker": "Astra Vega",
-        "text": "Put 'efficiency.'",
-        "subtext": "Panel 3"
-      },
-      {
-        "handle": "@sds.Glorp",
-        "speaker": "Glorp",
-        "text": "You've never made me put that.",
-        "subtext": "Panel 3"
-      }
-    ],
-    "dialogueSource": "scene-dialogue overlay",
-    "promptSuppress": [
-      "summary"
-    ],
-    "promptCharacterMode": "cast"
+    },
+    "page": 21
   },
   {
     "id": "SDS_S1E09_P22",
-    "summary": "Early next morning, Pixa brings Central's answer: the target was missed, and the station must either meet it next week or send a different plan for what Stardust is. Mira asks Astra if she still hopes for the bracket. Astra goes to the work board and starts writing down what the station actually does.",
+    "summary": "Central's answer: meet the target, or send a different plan for the station. Astra goes to the work board and starts with the galley sink.",
     "setting": "SDS_Admin_Hub",
     "characters": [
       "SDS_Astra",
@@ -1323,10 +2278,10 @@
         "text": "PANEL 1 — MEDIUM. Early morning, the hub nearly empty. Pixa meets Astra and Mira at the door as they come in with coffee."
       },
       {
-        "text": "PANEL 2 — MEDIUM TWO-SHOT. Mira, mug in hand, half a smile."
+        "text": "PANEL 2 — MEDIUM TWO-SHOT. Mira, mug in hand, half a smile, watches Astra. Astra has looked, without meaning to, at the empty hook by the maintenance-bay door."
       },
       {
-        "text": "PANEL 3 — LARGE, WIDE. Astra standing at the work board with a tablet, writing, as an orbital sunrise breaks over the planet's rim in the long viewport and a line of gold light slides across the closed tags."
+        "text": "PANEL 3 — LARGE, WIDE. Astra stands at the work board, sleeves pushed up, one hand on the closed tags and a pen in the other, already writing on a clean sheet. Pixa and Mira have come up on either side of her. Beyond them in the long viewport the sun breaks over the planet's rim, one hard white point on a thin bright blue line, and the closed tags show all their colors."
       }
     ],
     "dialogueInline": [
@@ -1364,6 +2319,42 @@
     "promptSuppress": [
       "summary"
     ],
-    "promptCharacterMode": "cast"
+    "promptCharacterMode": "cast",
+    "pageLayout": {
+      "composition": "open",
+      "visualPriority": "IMAGE: Astra at a board full of finished jobs as the sun comes up over the planet, starting to write down what this place does all day.",
+      "readingFlow": "The door scene and the joke sit side by side at the top, the first wider. The board and the sunrise open borderless across the lower 60 percent and run off the bottom of the page.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top left, about three fifths of the width: Pixa meeting them at the door."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top right: Mira's half smile, Astra looking at the empty hook."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower 60 percent, borderless: Astra at the work board, the sunrise."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "dark sky above the planet's rim in panel 3",
+          "purpose": "Astra's line"
+        }
+      ],
+      "lettering": {
+        "strategy": "The caption sits at the top left of panel 1. Tags and sheet unreadable."
+      }
+    },
+    "page": 22
   }
 ]
