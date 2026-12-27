@@ -27,7 +27,7 @@ Every town has been talking about something long before the rig pulls in: a vote
 ## How each town should sound
 
 Each town has its own way of talking. One or two people per town carry the long, ornate sentences, and the room either lets them or laughs at them.
-- **The Last Drop (I1, I6):** loud and public. People talk to be overheard, correct each other's versions ("You're thinking of Rusk"), and improve the story as they pass it on. Marcus is plain and threatening and gets louder when attention leaves him.
+- **The Last Drop (I1, I6):** loud and public. People talk to be overheard, correct each other's versions ("You were on the floor"), and improve the story as they pass it on. Marcus is plain and threatening and gets louder when attention leaves him.
 - **Cinder Basin (I2):** a traveling family. People speak slowly and formally when they invoke custom or the General, then fall straight back into kitchen argument. Memory is used as evidence, and a vote is something to argue about.
 - **The Mirage (I3):** low voices and no names. People talk around identity with nicknames, job titles and "you." It's hospitable and indirect, and Isabella's sentences grow longer only when anger outruns her control.
 - **Bellweather and Rowan Hold (I5, I7):** families. Everyone speaks with the confidence of long acquaintance, and affection is a kind of pressure ("reasonable even while overreaching").
