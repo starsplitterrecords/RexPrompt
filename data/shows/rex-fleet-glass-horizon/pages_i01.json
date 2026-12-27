@@ -98,22 +98,22 @@
       "C_gh_anik_rell",
       "C_gh_pia_oris"
     ],
-    "summary": "Glass Horizon finds an unnaturally calm opening through the Aurin Rift. Six probe returns agree, but Rhea refuses to let early consistency become premature certainty.",
+    "summary": "Glass Horizon has found a strangely quiet gap through the Aurin Rift. Six probes agree about it. Rhea won't let anybody call it a route yet.",
     "panelPlan": [
       {
-        "text": "Panel 1 — WIDE EXTERIOR. Glass Horizon holds position among crystalline Aurin debris; far ahead, a narrow dark gap looks almost too clean compared with the fractured region around it."
+        "text": "Panel 1 — Exterior. Glass Horizon, a long white-and-navy survey ship with tall sensor masts like sails and a deep keel, waits among huge broken crystals that throw back blue, green and rose light. In the middle of all that glitter stands one narrow, perfectly calm black gap."
       },
       {
-        "text": "Panel 2 — MEDIUM on Mira at navigation with six matching probe tracks layered over one another."
+        "text": "Panel 2 — Mira Tann, black hair cut at the jaw, at the bridge rail, clicks six identical steel beads along a wire one by one, eyes on the gap."
       },
       {
-        "text": "Panel 3 — TWO-SHOT Olan and Anik studying the low-noise trace from independent instruments."
+        "text": "Panel 3 — Olan, at left, long hands spread, gray-streaked beard, delighted. Anik, big, shaved head, square glasses, arms folded, isn't."
       },
       {
-        "text": "Panel 4 — MEDIUM on Pia at the route table, one finger hovering over the control that would convert the candidate line into a formal map object."
+        "text": "Panel 4 — Pia, sandy braid, violet gloves, bends over a paper chart on the route table with her pencil hovering just off the paper."
       },
       {
-        "text": "Panel 5 — CLOSE on Rhea, calm rather than dramatic, stopping the language before she stops the work."
+        "text": "Panel 5 — Rhea has laid one flat ruler across the chart between Pia's pencil and the paper. She isn't sharp about it. Pia looks up at her."
       }
     ],
     "dialogueInline": [
@@ -157,7 +157,52 @@
     "direction": [
       "glass-horizon-story",
       "quiet-route-physics"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "The black, clean gap in all that glittering wreckage. It should look like the one restful place in the sky.",
+      "readingFlow": "The gap and the ship in the big picture, then the crew along the foot from left to right, ending on Rhea.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Full page. The gap is an upright slot of black at the upper right; Glass Horizon sits small at the left."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Lower row, first inset from the left.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Lower row, second inset, wider.",
+          "insetOf": 1
+        },
+        {
+          "panel": 4,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Lower row, third inset.",
+          "insetOf": 1
+        },
+        {
+          "panel": 5,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Lower right corner, the largest inset, breaking up out of the row.",
+          "insetOf": 1
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 3 carries the most lettering (2 balloons, Olan Crewe then Anik Rell); leave calm space above the heads for it. Panel 1 stays silent. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "GH_I01_P02",
@@ -173,41 +218,41 @@
       "C_gh_anik_rell",
       "C_gh_olan_crewe"
     ],
-    "summary": "The team prepares a heavier instrumented probe and Lantern Two. Anik defines the difference between proving a corridor exists and proving it can support real use.",
+    "summary": "Anik sends in something he'd hate to lose: a probe that took him two months to build. Kess wants to know where that puts her.",
     "panelPlan": [
       {
-        "text": "Panel 1 — WIDE in the survey hangar. Lantern Two sits beside racks of disposable probes and folded temporary beacons."
+        "text": "Panel 1 — The survey hangar, white light, navy walls, yellow floor lines. Lantern Two, a scarred white two-seat cutter with a violet stripe, stands beside racks of cheap little silver probes. Kess, at left, tall, one temple shaved, hangs upside down out of the cockpit, checking a lever and talking to the floor. Mira, underneath, straps a plain orange box behind the seats."
       },
       {
-        "text": "Panel 2 — MEDIUM Kess checking the cutter's physical controls while Mira clips in an independent inertial recorder."
+        "text": "Panel 2 — Anik rolls a cheap probe aside with his boot and drops to his knees by a much bigger one."
       },
       {
-        "text": "Panel 3 — CLOSE Anik swapping a cheap probe package for a heavier instrument pallet."
+        "text": "Panel 3 — Olan, at left, crouches beside him, chin on his fist, really asking."
       },
       {
-        "text": "Panel 4 — TWO-SHOT Olan and Kess beside the cutter canopy."
+        "text": "Panel 4 — Close on Anik's scarred hands closing the big probe's copper-colored lid and giving it a wipe with his sleeve. He's fond of it."
       },
       {
-        "text": "Panel 5 — INSERT on the heavy probe rolling toward launch, visibly more substantial than the earlier disposable units."
+        "text": "Panel 5 — The heavy probe, big as a rowboat, all copper, blue cable and polished lenses, trundles toward the launch door on its cart with Anik walking beside it, one hand on it. Kess, at left, right way up now, leans on Lantern Two's nose with her arms folded and watches it get the royal treatment."
       }
     ],
     "dialogueInline": [
       {
         "speaker": "Kess Darrow",
         "text": "You said it was safe in there.",
-        "subtext": "Panel 2",
+        "subtext": "Panel 1",
         "handle": "@rexfleet.glass.kess"
       },
       {
         "speaker": "Anik Rell",
         "text": "I said six cheap things survived it.",
-        "subtext": "Panel 3",
+        "subtext": "Panel 2",
         "handle": "@rexfleet.glass.anik"
       },
       {
         "speaker": "Dr. Olan Crewe",
         "text": "What's the difference?",
-        "subtext": "Panel 4",
+        "subtext": "Panel 3",
         "handle": "@rexfleet.glass.olan"
       },
       {
@@ -219,7 +264,7 @@
       {
         "speaker": "Kess Darrow",
         "text": "So where am I in the budget?",
-        "subtext": "Panel 4",
+        "subtext": "Panel 5",
         "handle": "@rexfleet.glass.kess"
       }
     ],
@@ -227,7 +272,48 @@
       "glass-horizon-story",
       "quiet-route-physics"
     ],
-    "continuityFrom": "GH_I01_P01"
+    "continuityFrom": "GH_I01_P01",
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "Kess leaning on her little ship, asking what she's worth.",
+      "readingFlow": "The hangar on the left, then down the three small panels at right, then the heavy probe rolling across the foot.",
+      "primaryPanel": 5,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Left 60 percent of the page, the top half."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Right, second."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Right, third, and reaching across under panel 1."
+        },
+        {
+          "panel": 5,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Bottom 35 percent of the page, bleeding off both sides and the foot."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 4 carries the most lettering (1 balloon, Anik Rell); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "GH_I01_P03",
@@ -242,47 +328,44 @@
       "C_gh_anik_rell",
       "C_gh_mira_tann"
     ],
-    "summary": "The heavy probe returns clean, but the team notices that the candidate corridor contains less background variation than a truly empty reference volume should.",
+    "summary": "Anik's big probe comes back clean, too clean. Even empty space hisses a little, and this gap doesn't. It's quieter than empty.",
     "panelPlan": [
       {
-        "text": "Panel 1 — WIDE lab view with the heavy probe's trace over three independent reference traces."
+        "text": "Panel 1 — The survey lab, white benches, coils of blue and yellow wire. Olan, at left, throws both arms wide at a long paper strip running off a drum. The pen has drawn one line, straight as a ruler."
       },
       {
-        "text": "Panel 2 — CLOSE on a flat, nearly featureless noise spectrum."
+        "text": "Panel 2 — Close on the paper drum: four pens side by side. Three of them draw a fine, furry, trembling line. The fourth line is dead smooth. Anik's thick finger taps the furry one next to it."
       },
       {
-        "text": "Panel 3 — MEDIUM Olan leaning in, pleased for half a second."
+        "text": "Panel 3 — Mira turns a small round speaker toward them with one hand and lifts one finger for quiet. The faintest hiss: nothing drawn but the three of them leaning in to hear it."
       },
       {
-        "text": "Panel 4 — CLOSE Anik pointing to the reference baseline beneath the candidate trace."
-      },
-      {
-        "text": "Panel 5 — THREE-SHOT as the excitement turns into a new question."
+        "text": "Panel 4 — Olan has pulled the plug on that speaker and put his ear to a second one. His arms have come down. Anik watches him get it."
       }
     ],
     "dialogueInline": [
       {
         "speaker": "Dr. Olan Crewe",
         "text": "No bumps, no lag. There's nothing there at all.",
-        "subtext": "Panel 2",
+        "subtext": "Panel 1",
         "handle": "@rexfleet.glass.olan"
       },
       {
         "speaker": "Anik Rell",
         "text": "It's less than nothing, Olan. That's what's bothering me.",
-        "subtext": "Panel 4",
+        "subtext": "Panel 2",
         "handle": "@rexfleet.glass.anik"
       },
       {
         "speaker": "Mira Tann",
         "text": "Empty space hisses a little. It always does.",
-        "subtext": "Panel 5",
+        "subtext": "Panel 3",
         "handle": "@rexfleet.glass.mira"
       },
       {
         "speaker": "Dr. Olan Crewe",
         "text": "And this doesn't. It's quieter than empty.",
-        "subtext": "Panel 5",
+        "subtext": "Panel 4",
         "handle": "@rexfleet.glass.olan"
       }
     ],
@@ -290,7 +373,42 @@
       "glass-horizon-story",
       "quiet-route-physics"
     ],
-    "continuityFrom": "GH_I01_P02"
+    "continuityFrom": "GH_I01_P02",
+    "pageLayout": {
+      "composition": "grid",
+      "visualPriority": "Four pens on paper, one of them drawing a line that's far too straight.",
+      "readingFlow": "Two rows of two, plain and quick.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, half the width."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Upper right, half the width, taller, reaching past the middle of the page."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, half the width."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, under panel 2."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1 carries the most lettering (1 balloon, Olan Crewe); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "GH_I01_P04",
@@ -305,22 +423,16 @@
       "C_gh_pia_oris",
       "C_gh_mira_tann"
     ],
-    "summary": "Pia records the candidate without certifying it. The route exists on the internal survey map as a qualified observation, while its public beacon status remains non-green.",
+    "summary": "Pia puts the find on the ship's own map and nowhere else. Other ships can see Glass Horizon is out here looking. They can't see a road. The lamp stays red.",
     "panelPlan": [
       {
-        "text": "Panel 1 — OVERHEAD on the route table: established green lanes skirt the Aurin debris; the candidate appears only as a thin violet dotted observation line."
+        "text": "Panel 1 — The route table in the cartography bay. A huge paper map, deep blue on white, with thick GREEN roads curving all the way around a speckled field of crystals. Across the empty middle, Pia, at left, has pricked out a line of small violet dots. Her gloved hand lies flat beside it, like a guard."
       },
       {
-        "text": "Panel 2 — MEDIUM Pia locking the public route layer while preserving the raw survey layer."
+        "text": "Panel 2 — Mira, at left, sits on a stool, chin on the table edge, eye level with the dots. Pia lays a sheet of clear film with only the green roads over the top, and the violet line is gone."
       },
       {
-        "text": "Panel 3 — TWO-SHOT Mira and Rhea reviewing the distinction."
-      },
-      {
-        "text": "Panel 4 — INSERT on a public-beacon control still firmly red/non-certified."
-      },
-      {
-        "text": "Panel 5 — WIDE through the cartography bay window toward the dark candidate opening outside."
+        "text": "Panel 3 — Rhea at the bay's tall window, in profile, looking out. On the nearest beacon outside, one round RED lamp. Behind it, the black gap."
       }
     ],
     "dialogueInline": [
@@ -345,7 +457,7 @@
       {
         "speaker": "Captain Rhea Solenne",
         "text": "The lamp stays red until I would send my own family through.",
-        "subtext": "Panel 4",
+        "subtext": "Panel 3",
         "handle": "@rexfleet.glass.rhea"
       }
     ],
@@ -353,7 +465,36 @@
       "glass-horizon-story",
       "quiet-route-physics"
     ],
-    "continuityFrom": "GH_I01_P03"
+    "continuityFrom": "GH_I01_P03",
+    "pageLayout": {
+      "composition": "open",
+      "visualPriority": "A big paper map with bright green roads, and one thin dotted line that isn't allowed to be one.",
+      "readingFlow": "The map fills the top; then the two at its edge; then the lamp and Rhea.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Upper 55 percent of the page, seen from above, no border, the paper map running off the page on three sides."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, 60 percent of the width."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, 40 percent of the width, taller."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 2 carries the most lettering (2 balloons, Mira Tann then Pia Oris); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "GH_I01_P05",
@@ -368,35 +509,32 @@
       "C_gh_kess_darrow",
       "C_gh_mira_tann"
     ],
-    "summary": "Glass Horizon deploys temporary survey beacons along the candidate corridor, keeping their public channel non-certified while creating a repeatable instrument baseline.",
+    "summary": "Kess and Mira set six beacons along the gap from outside, with drones to carry the inner ones. Every beacon has its own clock, and every one shows red to passersby.",
     "panelPlan": [
       {
-        "text": "Panel 1 — EXTERIOR WIDE. Rugged survey beacons unfold from launch canisters around the corridor entry, diagnostic violet against the dark."
+        "text": "Panel 1 — Lantern Two's cockpit from the front. Mira, at left, leans over to sight along her outstretched arm. Kess, beside her, slides the cutter sideways with two fingers, chewing something."
       },
       {
-        "text": "Panel 2 — INSIDE LANTERN TWO. Kess flies the outer spacing pattern while Mira calls distance."
+        "text": "Panel 2 — Exterior. The chain of six rugged survey beacons, white struts, small violet work lights, each with a round RED face, shrinks away into the black gap. Lantern Two hovers at the mouth beside the third, no farther. Small drones, like silver beetles, carry the last three on in without her."
       },
       {
-        "text": "Panel 3 — CLOSE on Anik's remote systems display as all six clocks synchronize."
+        "text": "Panel 3 — Close: the nearest beacon's open side, a little brass-and-glass clock ticking in a rubber cradle. The door swings shut over it, RED lamp above."
       },
       {
-        "text": "Panel 4 — EXTERIOR DETAIL on one beacon: survey diagnostics active, public navigation face still red/non-certified."
-      },
-      {
-        "text": "Panel 5 — WIDE showing the complete six-beacon chain disappearing into the calm opening."
+        "text": "Panel 4 — Anik alone at a hangar bench with a handset, at left, six small clocks lined up in front of him, all in step. Kess's voice comes from the handset. He turns one clock to face the wall and turns it back."
       }
     ],
     "dialogueInline": [
       {
         "speaker": "Mira Tann",
         "text": "The third beacon goes two hundred meters to your right.",
-        "subtext": "Panel 2",
+        "subtext": "Panel 1",
         "handle": "@rexfleet.glass.mira"
       },
       {
         "speaker": "Kess Darrow",
         "text": "I see it.",
-        "subtext": "Panel 2",
+        "subtext": "Panel 1",
         "handle": "@rexfleet.glass.kess"
       },
       {
@@ -408,13 +546,13 @@
       {
         "speaker": "Kess Darrow",
         "text": "You really don't trust this place.",
-        "subtext": "Panel 3",
+        "subtext": "Panel 4",
         "handle": "@rexfleet.glass.kess"
       },
       {
         "speaker": "Anik Rell",
         "text": "I've been in nice quiet places before.",
-        "subtext": "Panel 3",
+        "subtext": "Panel 4",
         "handle": "@rexfleet.glass.anik"
       }
     ],
@@ -422,7 +560,42 @@
       "glass-horizon-story",
       "quiet-route-physics"
     ],
-    "continuityFrom": "GH_I01_P04"
+    "continuityFrom": "GH_I01_P04",
+    "pageLayout": {
+      "composition": "freeform",
+      "visualPriority": "Six beacons strung out into the black like lamps along a pier.",
+      "readingFlow": "The cockpit at top left, out along the line of beacons, then the clock and Anik along the foot.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, 45 percent of the width."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The big picture: it fills the upper right beside panel 1 and then the whole middle of the page, bleeding off both sides."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower left, 35 percent of the width, overlapping the foot of panel 2."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, 65 percent of the width."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1 carries the most lettering (2 balloons, Mira Tann then Kess Darrow); leave calm space above the heads for it. Panel 2 stays silent. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Anik Rell (panel 3), Kess Darrow (panel 4)."
+      }
+    }
   },
   {
     "id": "GH_I01_P06",
@@ -438,22 +611,19 @@
       "C_gh_olan_crewe",
       "C_gh_anik_rell"
     ],
-    "summary": "A beaconed probe returns three milliseconds earlier than the synchronized inertial model predicts. The discrepancy is tiny, repeatable and shared by no other clock aboard ship.",
+    "summary": "A probe comes back three milliseconds early by every clock aboard. Anik was hoping it was the clocks. Rhea sends another.",
     "panelPlan": [
       {
-        "text": "Panel 1 — MEDIUM on Mira freezing a transit trace."
+        "text": "Panel 1 — The bridge. Mira, at left, has stopped a big brass stopwatch and is frowning at it, headset pushed back."
       },
       {
-        "text": "Panel 2 — INSERT: two aligned timing bars ending three milliseconds apart."
+        "text": "Panel 2 — Close on two paper strips laid edge to edge on the rail by Mira's fingers. Two ink marks nearly meet. Between them, a sliver of white paper."
       },
       {
-        "text": "Panel 3 — TWO-SHOT Olan and Anik checking independent references rather than arguing from one display."
+        "text": "Panel 3 — Olan, at left, bends to the strips with a hand lens. Mira, between them, has lined up six stopwatches on the rail, every hand in the same place. Anik has opened the back of one, looked, and shut it again. He'd have liked it to be the watch."
       },
       {
-        "text": "Panel 4 — CLOSE Rhea listening."
-      },
-      {
-        "text": "Panel 5 — WIDE bridge as a second heavy probe is already moved toward launch outside."
+        "text": "Panel 4 — Rhea, still, hands behind her. Past her, out the window, another heavy probe is already sliding down its rail."
       }
     ],
     "dialogueInline": [
@@ -492,7 +662,41 @@
       "glass-horizon-story",
       "quiet-route-physics"
     ],
-    "continuityFrom": "GH_I01_P05"
+    "pageLayout": {
+      "composition": "quiet",
+      "visualPriority": "A tiny gap, and four careful people getting still around it.",
+      "readingFlow": "Across the pair at the top, then down to the one wide picture, and end on Rhea.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, half the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right, half the width."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The middle 40 percent of the page, bleeding off both sides."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, 60 percent of the width."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 3 carries the most lettering (3 balloons, Olan Crewe then Mira Tann then Anik Rell); leave calm space above the heads for it. Panel 2 stays silent. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "GH_I01_P07",
@@ -508,22 +712,19 @@
       "C_gh_mira_tann",
       "C_gh_pia_oris"
     ],
-    "summary": "Repeated passes make the corridor appear progressively cleaner. The result looks like improving stability until Pia notices that the improvement begins only after the temporary beacon chain was activated.",
+    "summary": "Each trip through the gap looks smoother than the last. Pia covers the later strips and shows them where it started: the day they turned the beacons on.",
     "panelPlan": [
       {
-        "text": "Panel 1 — WIDE lab plot showing transit one through transit five, each visibly less noisy."
+        "text": "Panel 1 — The lab. Five long paper strips hang from a rail like washing. The first is jagged black ink, the next softer, and so on to the fifth, which is nearly a straight line. Olan, at left, small against them, walks along with one hand trailing on the paper, grinning like a father."
       },
       {
-        "text": "Panel 2 — CLOSE Olan, openly excited by the pattern."
+        "text": "Panel 2 — Anik, sitting on the bench eating noodles out of a red carton, points his chopsticks at it. He isn't sold."
       },
       {
-        "text": "Panel 3 — Pia reaches across and hides the post-beacon runs, leaving the earlier data visible."
+        "text": "Panel 3 — Pia steps between them, unrolls a long gray cloth over the last three strips and pins it there. Two jagged strips are left."
       },
       {
-        "text": "Panel 4 — INSERT on the timeline: beacon activation sits exactly at the change point."
-      },
-      {
-        "text": "Panel 5 — FOUR-SHOT as everyone understands that the instrument setup may have changed the thing under study."
+        "text": "Panel 4 — Pia, at left, taps the bare rail just at the edge of the cloth, where rough turns to smooth. Mira's hand has gone to her mouth. Behind them Olan has stopped grinning."
       }
     ],
     "dialogueInline": [
@@ -562,7 +763,41 @@
       "glass-horizon-story",
       "quiet-route-physics"
     ],
-    "continuityFrom": "GH_I01_P06"
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "Five long strips of paper hung side by side, each smoother than the last, and Pia's sleeve across them.",
+      "readingFlow": "The strips on the left, then down the three panels at the right.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Tall panel, the left half of the page, full height."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Right, middle."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 4 carries the most lettering (2 balloons, Pia Oris then Mira Tann); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "GH_I01_P08",
@@ -577,22 +812,19 @@
       "C_gh_anik_rell",
       "C_gh_rhea_solenne"
     ],
-    "summary": "Olan and Anik develop the central hypothesis: synchronized beacons may be damping local corridor variation. Rhea accepts the hypothesis only as something to test.",
+    "summary": "The beacons are what's making the gap so quiet. If so, it's only quiet because they're holding it down. Anik needs somebody in there with eyes, and Rhea agrees to send a crew, briefly.",
     "panelPlan": [
       {
-        "text": "Panel 1 — MEDIUM Olan overlays beacon phase with corridor noise."
+        "text": "Panel 1 — The lab. Olan, at left, has two paper strips held up to a lamp, one over the other. Everywhere the top one has a tick, the bottom one goes flat. He's nearly dancing."
       },
       {
-        "text": "Panel 2 — CLOSE Anik highlighting an inverse relationship between correction pulses and measured variation."
+        "text": "Panel 2 — Anik has filled a glass dish with water on the bench. He holds a wooden ruler across it with his big scarred hands: under the ruler the water is flat as glass, and at either side it's jumping, because he's thumping the bench with his knee. He looks at Olan over the top of it."
       },
       {
-        "text": "Panel 3 — TWO-SHOT; Olan sees the engineering possibility, Anik sees the contamination problem."
+        "text": "Panel 3 — Close on a small silver probe in Anik's palm. He covers its lens eye with his thumb."
       },
       {
-        "text": "Panel 4 — MEDIUM Rhea arrives at the lab rail."
-      },
-      {
-        "text": "Panel 5 — CLOSE on the trace as another correction pulse flattens a spike."
+        "text": "Panel 4 — Rhea, at left, has come to the lab doorway and heard the end of it. She speaks to Anik. Then she looks at Olan, with real affection."
       }
     ],
     "dialogueInline": [
@@ -637,7 +869,42 @@
       "glass-horizon-story",
       "quiet-route-physics"
     ],
-    "continuityFrom": "GH_I01_P07"
+    "continuityFrom": "GH_I01_P07",
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "Olan and Anik, the same idea landing on two very different faces.",
+      "readingFlow": "Olan at the top, the pair in the middle, then down to Rhea in the doorway.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, 45 percent of the width."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Upper right, 55 percent of the width and 60 percent of the height, dropping lower than panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower left, 35 percent of the width, starting higher than panel 4 because panel 1 is shorter."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, 65 percent of the width, under the foot of panel 2."
+        }
+      ],
+      "lettering": {
+        "strategy": "Olan's line bursts out at the top of panel 1. Anik's two in panel 2 go one above and one below the glass dish, never over it. Rhea's order comes first in panel 4, then her aside to Olan, low and smaller."
+      }
+    }
   },
   {
     "id": "GH_I01_P09",
@@ -652,22 +919,22 @@
       "C_gh_mira_tann",
       "C_gh_rhea_solenne"
     ],
-    "summary": "Kess and Mira take Lantern Two into the candidate corridor under strict abort limits while Glass Horizon watches from outside.",
+    "summary": "Kess and Mira take Lantern Two into the gap. Mira has a box aboard that trusts nothing outside. Rhea's rule is one bad reading, and they come home.",
     "panelPlan": [
       {
-        "text": "Panel 1 — WIDE hangar launch: Lantern Two drops cleanly from Glass Horizon toward the beacon chain."
+        "text": "Panel 1 — Exterior, looking up. Lantern Two, white with a violet stripe, falls away from the open hangar door in Glass Horizon's deep keel."
       },
       {
-        "text": "Panel 2 — TWO-SHOT cockpit, Kess at pilot and Mira at navigation, both physically tethered into their seats."
+        "text": "Panel 2 — The cockpit from the front. Kess, at left, loose and easy, one hand on the stick, tips her head back at the orange box behind them. Mira pats it. Both are strapped in tight."
       },
       {
-        "text": "Panel 3 — COMMS inset with Rhea on the cutter display."
+        "text": "Panel 3 — Rhea on her bridge, upright, handset in both hands. Every word is meant."
       },
       {
-        "text": "Panel 4 — EXTERIOR as Lantern Two crosses the first beacon into the unusually calm dark."
+        "text": "Panel 4 — Kess, at left, rolls her eyes at Mira, fondly. Mira's lips are saying it along with her. Rhea's reply comes from the speaker."
       },
       {
-        "text": "Panel 5 — COCKPIT view; the stars ahead look almost ordinary."
+        "text": "Panel 5 — Exterior. Lantern Two passes the first beacon with its RED face and goes into the gap. Behind her, crystal glitter in blue and rose. Ahead of her, nothing but black and a few very steady stars."
       }
     ],
     "dialogueInline": [
@@ -692,13 +959,13 @@
       {
         "speaker": "Kess Darrow",
         "text": "No heroics. You say it every time.",
-        "subtext": "Panel 3",
+        "subtext": "Panel 4",
         "handle": "@rexfleet.glass.kess"
       },
       {
         "speaker": "Captain Rhea Solenne",
         "text": "You fly every time.",
-        "subtext": "Panel 3",
+        "subtext": "Panel 4",
         "handle": "@rexfleet.glass.rhea"
       }
     ],
@@ -706,7 +973,48 @@
       "glass-horizon-story",
       "quiet-route-physics"
     ],
-    "continuityFrom": "GH_I01_P08"
+    "continuityFrom": "GH_I01_P08",
+    "pageLayout": {
+      "composition": "montage",
+      "visualPriority": "The cutter dropping out of the bright ship toward the dark.",
+      "readingFlow": "The drop at the top left, the cockpit, then across to Rhea and back, and out into the black at the foot.",
+      "primaryPanel": 5,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, 40 percent of the width, tall."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right, 60 percent of the width."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Middle left, overlapping the foot of panel 1."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Middle right."
+        },
+        {
+          "panel": 5,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower 45 percent of the page, bleeding off three sides."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 2 carries the most lettering (2 balloons, Kess Darrow then Mira Tann); leave calm space above the heads for it. Panels 1 and 5 stay silent. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "GH_I01_P10",
@@ -720,29 +1028,26 @@
       "C_gh_kess_darrow",
       "C_gh_mira_tann"
     ],
-    "summary": "Inside the corridor, optical and active ranging agree with each other but disagree with Lantern Two's inertial displacement. Mira refuses to collapse the contradiction into one convenient answer.",
+    "summary": "Inside the gap, the beacon says one distance and Mira's box says another. Mira writes them both down and tells Kess not to steer at it yet.",
     "panelPlan": [
       {
-        "text": "Panel 1 — WIDE through the cutter canopy: Beacon Four appears close against an otherwise sparse star field."
+        "text": "Panel 1 — Through the cutter's front glass, over both their shoulders: a beacon with its RED face hangs dead ahead, crisp and close, in empty black. Kess, at left, points at a round dial on her panel."
       },
       {
-        "text": "Panel 2 — INSERT on range display: optical/active range and inertial displacement differ materially."
+        "text": "Panel 2 — Mira twisted around in her straps, one hand on the orange box, reading the little drum counter in its top. Its figures are unreadable."
       },
       {
-        "text": "Panel 3 — MEDIUM Mira checks the isolated inertial recorder physically rather than trusting the shared bus."
+        "text": "Panel 3 — Kess, at left, looks at the dial, then the beacon, then the box. Mira has a pencil in her teeth and a pad strapped to her knee. She pulls a line down the middle of the page."
       },
       {
-        "text": "Panel 4 — CLOSE Kess looking from instruments to the apparent beacon."
-      },
-      {
-        "text": "Panel 5 — TWO-SHOT as Kess flies the inertial instruction instead of the visible line."
+        "text": "Panel 4 — From outside, close to the nose. Both faces behind the glass, a small round RED reflection on each of them. Kess has her hand off the stick. Mira's flat palm hovers above it, just in case."
       }
     ],
     "dialogueInline": [
       {
         "speaker": "Kess Darrow",
         "text": "The beacon says it's twelve kilometers away.",
-        "subtext": "Panel 2",
+        "subtext": "Panel 1",
         "handle": "@rexfleet.glass.kess"
       },
       {
@@ -754,13 +1059,13 @@
       {
         "speaker": "Kess Darrow",
         "text": "Which one do I believe?",
-        "subtext": "Panel 4",
+        "subtext": "Panel 3",
         "handle": "@rexfleet.glass.kess"
       },
       {
         "speaker": "Mira Tann",
         "text": "Write them both down.",
-        "subtext": "Panel 4",
+        "subtext": "Panel 3",
         "handle": "@rexfleet.glass.mira"
       },
       {
@@ -774,7 +1079,48 @@
       "glass-horizon-story",
       "quiet-route-physics"
     ],
-    "continuityFrom": "GH_I01_P09"
+    "continuityFrom": "GH_I01_P09",
+    "pageLayout": {
+      "composition": "grid",
+      "visualPriority": "The same beacon being in two places at once, told by a dial and a box.",
+      "readingFlow": "Read the four in order, two by two; the tall last one is the decision.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, 60 percent of the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower right, taller than the rest, 55 percent of the width."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "black space round the beacon in panel 1",
+          "purpose": "emptiness, so there is nothing to judge distance by"
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 3 carries the most lettering (2 balloons, Kess Darrow then Mira Tann); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "GH_I01_P11",
@@ -786,25 +1132,24 @@
     "region": "lattice-fringe",
     "characters": [
       "C_gh_kess_darrow",
-      "C_gh_mira_tann",
-      "C_gh_olan_crewe"
+      "C_gh_mira_tann"
     ],
-    "summary": "Visual perspective makes the next beacon appear to drift toward Lantern Two while signal time says it is receding. Mira holds the cutter to inertial history.",
+    "summary": "The next beacon seems to rush at them while the signal says it's moving off. Mira makes Kess look at the box instead. Rhea calls them home.",
     "panelPlan": [
       {
-        "text": "Panel 1 — COCKPIT POV: Beacon Five appears larger and visually nearer without the cutter accelerating."
+        "text": "Panel 1 — Kess's view through the front glass. The next beacon has grown until it nearly fills the window, RED face huge, struts reaching past the edges of the frame. Kess's two hands are held up, empty, in front of it."
       },
       {
-        "text": "Panel 2 — INSERT: signal time-of-flight lengthens despite the apparent approach."
+        "text": "Panel 2 — Mira, headphones clamped with one hand, eyes shut, listening to clicks that are getting farther apart."
       },
       {
-        "text": "Panel 3 — CLOSE Kess instinctively beginning to correct toward what she sees."
+        "text": "Panel 3 — Kess's hand has crept back to the stick on its own and begun to pull."
       },
       {
-        "text": "Panel 4 — Mira's hand stops the correction at the control rail, not dramatically, just immediately."
+        "text": "Panel 4 — Mira's hand is flat on top of Kess's, holding it still. With the other she turns Kess's chin away from the window toward the orange box."
       },
       {
-        "text": "Panel 5 — WIDE external showing Lantern Two maintaining a clean vector while the apparent geometry shifts around it."
+        "text": "Panel 5 — Exterior. Lantern Two, tiny, already swinging around for home, neat as a dancer. The beacon behind her is small and far away and always was. Rhea's voice, then Kess's."
       }
     ],
     "dialogueInline": [
@@ -833,10 +1178,10 @@
         "handle": "@rexfleet.glass.mira"
       },
       {
-        "speaker": "Dr. Olan Crewe",
+        "speaker": "Captain Rhea Solenne",
         "text": "That is your one reading, Lantern Two. Come home.",
         "subtext": "Panel 5",
-        "handle": "@rexfleet.glass.olan"
+        "handle": "@rexfleet.glass.rhea"
       },
       {
         "speaker": "Kess Darrow",
@@ -849,7 +1194,48 @@
       "glass-horizon-story",
       "quiet-route-physics"
     ],
-    "continuityFrom": "GH_I01_P10"
+    "continuityFrom": "GH_I01_P10",
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "The beacon swelling up in the glass while the ship sits still.",
+      "readingFlow": "The three shrinking views down the left, then the hand, then out to the wide turn at the foot.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Upper left, 65 percent of the width and half the height."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Right, under panel 2."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, 45 percent of the width."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, 55 percent of the width, bleeding off the foot."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 5 carries the most lettering (2 balloons, Rhea Solenne then Kess Darrow); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Rhea Solenne (panel 5)."
+      }
+    }
   },
   {
     "id": "GH_I01_P12",
@@ -864,29 +1250,29 @@
       "C_gh_olan_crewe",
       "C_gh_rhea_solenne"
     ],
-    "summary": "While Lantern Two crosses the corridor, Anik discovers that every beacon is consuming more correction power even though Glass Horizon has not increased its command output.",
+    "summary": "Every time something goes through the gap, the beacons work harder, and nobody has asked them to. Rhea wants to know why, and she wants to be told when her crew's aboard.",
     "panelPlan": [
       {
-        "text": "Panel 1 — CLOSE on six beacon load traces climbing in sequence as the cutter passes them."
+        "text": "Panel 1 — Exterior. The six beacons in a line, receding. Each one's white struts are strained and humming, each violet work light burns brighter than the one before, and frost has cracked off the nearest in plates."
       },
       {
-        "text": "Panel 2 — MEDIUM Anik opens the raw hardware telemetry."
+        "text": "Panel 2 — The lab. Anik, at left, holds his palm over a row of six fat copper fuses on the wall and snatches it back: hot."
       },
       {
-        "text": "Panel 3 — Olan compares the rising load to the still-flattening corridor noise."
+        "text": "Panel 3 — Olan, at left, shows him the master switch, tied down with a bit of string at its lowest mark. They haven't touched it. Anik looks at the string and then out the window."
       },
       {
-        "text": "Panel 4 — Rhea looks toward the bridge feed showing Lantern Two mid-route."
+        "text": "Panel 4 — Rhea at Olan's shoulder. Out of the window behind her, Lantern Two, a small white spark, is on its way home, well clear of the gap."
       },
       {
-        "text": "Panel 5 — INSERT on Beacon Four taking a sharp step upward."
+        "text": "Panel 5 — Anik, at left, wraps a rag around his hand to get back to work. Rhea is already at the door, one hand on the frame, looking toward the hangar."
       }
     ],
     "dialogueInline": [
       {
         "speaker": "Anik Rell",
         "text": "Every time something goes through there, the beacons work harder. They've never worked this hard.",
-        "subtext": "Panel 1",
+        "subtext": "Panel 2",
         "handle": "@rexfleet.glass.anik"
       },
       {
@@ -924,7 +1310,48 @@
       "glass-horizon-story",
       "quiet-route-physics"
     ],
-    "continuityFrom": "GH_I01_P11"
+    "continuityFrom": "GH_I01_P11",
+    "pageLayout": {
+      "composition": "freeform",
+      "visualPriority": "Six beacons sweating to hold something still.",
+      "readingFlow": "Down the row of six beacons, then right across the talk, and end on Rhea.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "A tall slanted strip down the left 40 percent of the page, full height."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Right, middle."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Right, lower middle."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, wider, overlapping the foot of panel 1."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 5 carries the most lettering (2 balloons, Anik Rell then Rhea Solenne); leave calm space above the heads for it. Panel 1 stays silent. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "GH_I01_P13",
@@ -940,22 +1367,22 @@
       "C_gh_pia_oris",
       "C_gh_rhea_solenne"
     ],
-    "summary": "The team switches one beacon off. Local noise immediately returns around its segment, supporting the phase-coupling hypothesis and making an engineered route seem briefly possible.",
+    "summary": "With Lantern Two safe, Anik switches one beacon off, and the noise comes back just there. The quiet is their own doing. Olan wants to make a road. Rhea wants to see it work first.",
     "panelPlan": [
       {
-        "text": "Panel 1 — EXTERIOR: Beacon Two goes dark while the others remain diagnostically violet."
+        "text": "Panel 1 — Exterior. The chain of six. The second one's lights are out. Around that one only, the stars tremble and double and the crystal glitter jumps about. Beside its lit neighbors everything is perfectly still."
       },
       {
-        "text": "Panel 2 — LAB TRACE: corridor variation rises only around the dark segment."
+        "text": "Panel 2 — Anik at the wall of the lab with one copper fuse in his hand, out of its socket. Behind him, through the glass, Kess and Mira, helmets off, are climbing out of Lantern Two."
       },
       {
-        "text": "Panel 3 — Olan cannot hide a small smile at the clean experiment."
+        "text": "Panel 3 — Olan, both fists up, laughing, looking ten years younger."
       },
       {
-        "text": "Panel 4 — Pia is already thinking about what a maintained beacon chain would mean."
+        "text": "Panel 4 — Pia, pencil in her hand, isn't laughing. She's looking at the wall map: a string of small gray dots with names nobody could read, all on the wrong side of the Rift."
       },
       {
-        "text": "Panel 5 — Rhea keeps the result inside test language."
+        "text": "Panel 5 — Rhea, at left, takes the fuse out of Anik's fingers and sets it on the bench in front of Olan. He stops with his fists still in the air."
       }
     ],
     "dialogueInline": [
@@ -994,7 +1421,47 @@
       "glass-horizon-story",
       "quiet-route-physics"
     ],
-    "continuityFrom": "GH_I01_P12"
+    "pageLayout": {
+      "composition": "grid",
+      "visualPriority": "One beacon gone dark, with the space around it shivering like a pond in rain.",
+      "readingFlow": "The outside view first, then the three hopeful faces, then Rhea.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Upper half of the page, 70 percent of the width, set to the left."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right, 30 percent of the width, the same height."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower left."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower middle."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 5 carries the most lettering (2 balloons, Rhea Solenne); leave calm space above the heads for it. Panel 1 stays silent. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "GH_I01_P14",
@@ -1007,24 +1474,22 @@
     "characters": [
       "C_gh_pia_oris",
       "C_gh_rhea_solenne",
-      "C_gh_olan_crewe"
+      "C_gh_olan_crewe",
+      "C_gh_anik_rell"
     ],
-    "summary": "The apparent success creates pressure to imagine the route's value. Pia and Rhea deliberately keep public certification locked while authorizing one controlled full-chain transit.",
+    "summary": "The road would save eleven hours, and miners would be in it the hour Pia turned it green. Anik still doesn't know why the beacons are working so hard. Rhea will ask for one more trip. Green is a promise.",
     "panelPlan": [
       {
-        "text": "Panel 1 — ROUTE TABLE showing how much distance the candidate could save between existing lanes."
+        "text": "Panel 1 — The cartography bay. Olan, at left, lays a piece of red yarn across the paper map straight over the Rift, then holds the same piece against the long green road around it. It doesn't reach a third of the way."
       },
       {
-        "text": "Panel 2 — MEDIUM Olan indicating the projected logistics benefit without overselling it."
+        "text": "Panel 2 — Close on a brass switch under a glass cover, RED lamp above it. Pia's violet-gloved finger rests on the cover, holding it shut."
       },
       {
-        "text": "Panel 3 — CLOSE Pia's hand above the green-certification control, then moving away from it."
+        "text": "Panel 3 — Four of them around the route table under white lamps. Anik, at left, forearms on the map, burned hand wrapped in a rag, says the thing nobody wants to hear. Rhea stands across from him with her fingertips on the violet dots. Olan is looking at Anik with sudden hope. Pia has stopped rolling up the yarn."
       },
       {
-        "text": "Panel 4 — TWO-SHOT Rhea and Pia."
-      },
-      {
-        "text": "Panel 5 — WIDE as the map remains violet/provisional."
+        "text": "Panel 4 — Pia, at left, hand still on the glass cover, and Rhea, side by side at the table's edge, the others gone. Rhea has picked the red yarn up off the map and is winding it into a small ball."
       }
     ],
     "dialogueInline": [
@@ -1044,36 +1509,36 @@
         "speaker": "Anik Rell",
         "handle": "@rexfleet.glass.anik",
         "text": "I still don't know why those beacons are working so hard.",
-        "subtext": "Panel 4"
+        "subtext": "Panel 3"
       },
       {
         "speaker": "Captain Rhea Solenne",
         "text": "Would one more trip tell you?",
-        "subtext": "Panel 4",
+        "subtext": "Panel 3",
         "handle": "@rexfleet.glass.rhea"
       },
       {
-        "speaker": "Pia Oris",
+        "speaker": "Anik Rell",
         "text": "Probably. With all six lit, the whole way through.",
-        "subtext": "Panel 4",
-        "handle": "@rexfleet.glass.pia"
+        "subtext": "Panel 3",
+        "handle": "@rexfleet.glass.anik"
       },
       {
         "speaker": "Captain Rhea Solenne",
         "text": "One more. I will ask Kess and Mira myself.",
-        "subtext": "Panel 4",
+        "subtext": "Panel 3",
         "handle": "@rexfleet.glass.rhea"
       },
       {
         "speaker": "Pia Oris",
         "handle": "@rexfleet.glass.pia",
         "text": "And my lamp?",
-        "subtext": "Panel 5"
+        "subtext": "Panel 4"
       },
       {
         "speaker": "Captain Rhea Solenne",
         "text": "Green is a promise. We have not earned it.",
-        "subtext": "Panel 5",
+        "subtext": "Panel 4",
         "handle": "@rexfleet.glass.rhea"
       }
     ],
@@ -1081,7 +1546,42 @@
       "glass-horizon-story",
       "quiet-route-physics"
     ],
-    "continuityFrom": "GH_I01_P13"
+    "continuityFrom": "GH_I01_P13",
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "Pia's gloved finger beside the lamp switch, not touching it.",
+      "readingFlow": "The map at the top, the hand, then the big talk across the table, and the quiet end.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, 60 percent of the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The middle 45 percent of the page, bleeding off both sides."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, 65 percent of the width."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 3 carries four balloons: Anik, Rhea, Anik, Rhea, stepping down from left to right above the table. Panel 4 has Pia's question and Rhea's two-sentence answer, the answer lowest and with room around it."
+      }
+    }
   },
   {
     "id": "GH_I01_P15",
@@ -1097,22 +1597,19 @@
       "C_gh_anik_rell",
       "C_gh_olan_crewe"
     ],
-    "summary": "With all six beacons synchronized, Lantern Two begins a complete transit. For several minutes the route performs almost perfectly while the hidden correction load continues climbing.",
+    "summary": "With all six beacons lit, the gap turns smooth as glass and everything agrees. Olan sees a road for passenger ships. Anik sees beacons that are never going to stop working harder.",
     "panelPlan": [
       {
-        "text": "Panel 1 — SPECTACULAR WIDE. All six survey beacons define a clean path into the quiet corridor; none are green."
+        "text": "Panel 1 — Exterior. All six beacons are lit, violet work lights and RED faces, three on each side, and between them space has gone smooth as black glass. Every star is doubled in it, upside down, as if in still water. Lantern Two slides down the middle, white, with her own reflection under her."
       },
       {
-        "text": "Panel 2 — COCKPIT: Kess and Mira see matching inertial and range data for the first time."
+        "text": "Panel 2 — The cockpit. Kess, at left, has lifted both hands to show Mira: no bumps. The dial and the orange box agree. Starlight on both their faces. Mira has nearly smiled."
       },
       {
-        "text": "Panel 3 — LAB: Olan watches noise collapse toward a stable band."
+        "text": "Panel 3 — Olan in the lab, chin on his crossed arms on the window sill, gazing out."
       },
       {
-        "text": "Panel 4 — SYSTEMS: Anik watches correction load climb above the previous pass."
-      },
-      {
-        "text": "Panel 5 — SPLIT FEEL without literal infographic: the beauty of the stable path contrasted with Anik's worried hardware trace."
+        "text": "Panel 4 — Anik, at left, in front of the six copper fuses, which are glowing dull red now. Sweat runs down his neck. He's talking over his shoulder to Olan, who still hasn't turned around."
       }
     ],
     "dialogueInline": [
@@ -1151,7 +1648,44 @@
       "glass-horizon-story",
       "quiet-route-physics"
     ],
-    "continuityFrom": "GH_I01_P14"
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "The most beautiful thing in the book, and it's about to go wrong.",
+      "readingFlow": "Down the shining road in the big picture to the cutter, then the insets, left to right.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Full page. The road runs from the bottom edge up to a point of light at the upper middle."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Inset at the lower left.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Inset at the lower middle.",
+          "insetOf": 1
+        },
+        {
+          "panel": 4,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Inset at the lower right.",
+          "insetOf": 1
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 4 carries the most lettering (3 balloons, Anik Rell then Olan Crewe); leave calm space above the heads for it. Panel 1 stays silent. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "GH_I01_P16",
@@ -1167,22 +1701,19 @@
       "C_gh_kess_darrow",
       "C_gh_mira_tann"
     ],
-    "summary": "Beacon Four resonance-locks into the corridor and stops obeying shutdown commands. Inside, Lantern Two's mapped exit shifts even though the cutter has not changed course.",
+    "summary": "The fourth beacon won't shut off, even with its switch thrown. Inside, the way out jumps sideways, though Lantern Two hasn't moved. Rhea calls them home.",
     "panelPlan": [
       {
-        "text": "Panel 1 — CLOSE Beacon Four's physical struts vibrating under a contained violet-white resonance, not exploding."
+        "text": "Panel 1 — Close, exterior. The fourth beacon shudders on its struts, violet light blazing, bolts dancing in their holes."
       },
       {
-        "text": "Panel 2 — SYSTEMS: shutdown command returns as accepted, but power draw stays high."
+        "text": "Panel 2 — The lab. Anik, at left, has thrown the fourth switch; its handle is down and its small lamp is out. On the wall above it the fourth copper fuse still glows red. Rhea, behind him, sees that too."
       },
       {
-        "text": "Panel 3 — MEDIUM Anik looks up sharply from the hardware telemetry."
+        "text": "Panel 3 — From behind Kess and Mira in the cockpit. The round, starry way out ahead of them, with the last beacon beside it, has jumped a whole window's width to the right and left a smear behind it. Neither of them has moved. Mira's finger points at where it used to be."
       },
       {
-        "text": "Panel 4 — COCKPIT POV: the apparent exit and Beacon Six slide sideways relative to the inertial vector."
-      },
-      {
-        "text": "Panel 5 — CLOSE Rhea already issuing the abort."
+        "text": "Panel 4 — Rhea with the handset, on her feet, leaning on the lab window with her other hand spread on the glass. The hand is the only part of her that shows it."
       }
     ],
     "dialogueInline": [
@@ -1201,25 +1732,25 @@
       {
         "speaker": "Anik Rell",
         "text": "No.",
-        "subtext": "Panel 3",
+        "subtext": "Panel 2",
         "handle": "@rexfleet.glass.anik"
       },
       {
         "speaker": "Mira Tann",
         "text": "The way out just moved.",
-        "subtext": "Panel 4",
+        "subtext": "Panel 3",
         "handle": "@rexfleet.glass.mira"
       },
       {
         "speaker": "Kess Darrow",
         "text": "We didn't.",
-        "subtext": "Panel 4",
+        "subtext": "Panel 3",
         "handle": "@rexfleet.glass.kess"
       },
       {
         "speaker": "Captain Rhea Solenne",
         "text": "Lantern Two, stop where you are. Come home now.",
-        "subtext": "Panel 5",
+        "subtext": "Panel 4",
         "handle": "@rexfleet.glass.rhea"
       }
     ],
@@ -1227,7 +1758,42 @@
       "glass-horizon-story",
       "quiet-route-physics"
     ],
-    "continuityFrom": "GH_I01_P15"
+    "continuityFrom": "GH_I01_P15",
+    "pageLayout": {
+      "composition": "freeform",
+      "visualPriority": "The way out sliding sideways while the ship stays put.",
+      "readingFlow": "Tight at the top, then the lurch across the middle, and down to Rhea.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper left."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right, 65 percent of the width."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The middle 45 percent of the page, cut on a slant, bleeding off both sides."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, 55 percent of the width."
+        }
+      ],
+      "lettering": {
+        "strategy": "Three short lines in panel 2, Anik, Rhea, Anik, quick and close together. In panel 3 Mira's balloon hangs over the empty spot she's pointing at, Kess's over herself. Rhea's order is alone in panel 4."
+      }
+    }
   },
   {
     "id": "GH_I01_P17",
@@ -1239,25 +1805,24 @@
     "region": "lattice-fringe",
     "characters": [
       "C_gh_kess_darrow",
-      "C_gh_mira_tann",
-      "C_gh_rhea_solenne"
+      "C_gh_mira_tann"
     ],
-    "summary": "Lantern Two can see Glass Horizon, but flying toward the apparent ship increases measured separation. Mira stops Kess from chasing the visual exit and rebuilds the route from inertial history.",
+    "summary": "Kess can see the ship so clearly she can see the galley lights. It's only a picture. Mira's box remembers how they came in, and Rhea tells them to trust it.",
     "panelPlan": [
       {
-        "text": "Panel 1 — COCKPIT POV: Glass Horizon appears clearly ahead, framed by the corridor opening."
+        "text": "Panel 1 — The front glass, over Kess's shoulder at left. Glass Horizon hangs dead ahead, huge, every window lit yellow. Through one of them, tiny and exact, a cook in a white apron is hanging up a pan. It's only a hair too sharp, and there are no shadows on the hull."
       },
       {
-        "text": "Panel 2 — INSERT: distance increases while the ship appears larger."
+        "text": "Panel 2 — Mira, holding the little drum counter on the orange box with one fingertip, feeling it tick upward."
       },
       {
-        "text": "Panel 3 — Kess begins a correction toward the image."
+        "text": "Panel 3 — Kess's face, wet-eyed, lit yellow. She's pushing the stick forward."
       },
       {
-        "text": "Panel 4 — Mira firmly calls the hold and brings up the untouched inertial breadcrumb trace."
+        "text": "Panel 4 — Mira has reached across and put her whole forearm between Kess and the glass. With her other hand she's cranking a strip of punched paper back through the orange box, hole by hole."
       },
       {
-        "text": "Panel 5 — EXTERIOR: Lantern Two turns away from the visible Glass Horizon, an unnerving but controlled choice."
+        "text": "Panel 5 — Exterior. Lantern Two, small, turns her tail on the great glowing picture of the ship and points herself at plain black. Rhea's voice comes from the cutter."
       }
     ],
     "dialogueInline": [
@@ -1302,7 +1867,48 @@
       "glass-horizon-story",
       "quiet-route-physics"
     ],
-    "continuityFrom": "GH_I01_P16"
+    "continuityFrom": "GH_I01_P16",
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "Home, warm and close and lit, straight ahead, and it isn't there.",
+      "readingFlow": "The lovely false ship first, then down the right side, and out to the cutter turning its back on it.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Upper left, 65 percent of the width and 55 percent of the height."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Right, under panel 2."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, 45 percent of the width."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, 55 percent of the width, bleeding off the foot."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 4 carries the most lettering (2 balloons, Mira Tann); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Rhea Solenne (panel 5)."
+      }
+    }
   },
   {
     "id": "GH_I01_P18",
@@ -1317,22 +1923,22 @@
       "C_gh_olan_crewe",
       "C_gh_rhea_solenne"
     ],
-    "summary": "Anik realizes the beacon chain is feeding the resonance in sequence. A simultaneous shutdown would leave Beacon Four latched; the crew must collapse their own artificial stabilization in the reverse order it propagated.",
+    "summary": "The beacons are feeding each other, and the quiet was a spring winding up. Anik means to turn them off from the far end. It's going to get rough. Rhea says she'll tell Kess and Mira.",
     "panelPlan": [
       {
-        "text": "Panel 1 — WIDE lab/system view with correction spikes stepping beacon to beacon."
+        "text": "Panel 1 — The lab. The six copper fuses in a row on the wall glow one after another, a pulse running along them and back. Anik, at left, moves his wrapped hand along just above them, following it."
       },
       {
-        "text": "Panel 2 — Anik draws a simple physical sequence across six hardware indicators with his finger."
+        "text": "Panel 2 — Olan has twisted a length of violet ribbon between his two hands without noticing. It's wound so tight it has buckled into a knot. He's looking at it."
       },
       {
-        "text": "Panel 3 — Olan sees that the growing stability was stored coupling, not free safety."
+        "text": "Panel 3 — Rhea, at left, square to Anik, hands at her sides, giving him all of her attention. Anik, hand already on the sixth fuse, counts backward along the wall with the other. Olan, behind them, lets go of the ribbon and it whips around and around in the air."
       },
       {
-        "text": "Panel 4 — Rhea asks for the operational instruction."
+        "text": "Panel 4 — Close on Anik's hand jerking the sixth fuse out. A blue spark."
       },
       {
-        "text": "Panel 5 — Anik sends the first shutdown to Beacon Six."
+        "text": "Panel 5 — Rhea, handset up, facing the window and the dark gap. She shuts her eyes for a second before she speaks."
       }
     ],
     "dialogueInline": [
@@ -1345,25 +1951,25 @@
       {
         "speaker": "Dr. Olan Crewe",
         "text": "I thought we'd calmed it.",
-        "subtext": "Panel 3",
+        "subtext": "Panel 2",
         "handle": "@rexfleet.glass.olan"
       },
       {
         "speaker": "Dr. Olan Crewe",
         "text": "We've been winding it up like a spring.",
-        "subtext": "Panel 3",
+        "subtext": "Panel 2",
         "handle": "@rexfleet.glass.olan"
       },
       {
         "speaker": "Captain Rhea Solenne",
         "text": "What do you need from me?",
-        "subtext": "Panel 4",
+        "subtext": "Panel 3",
         "handle": "@rexfleet.glass.rhea"
       },
       {
         "speaker": "Anik Rell",
         "text": "Let me turn them off from the far end, Six first, then Five. Four's only awake because the others are feeding it. It's going to get rough in there.",
-        "subtext": "Panel 4",
+        "subtext": "Panel 3",
         "handle": "@rexfleet.glass.anik"
       },
       {
@@ -1377,7 +1983,48 @@
       "glass-horizon-story",
       "quiet-route-physics"
     ],
-    "continuityFrom": "GH_I01_P17"
+    "continuityFrom": "GH_I01_P17",
+    "pageLayout": {
+      "composition": "grid",
+      "visualPriority": "Anik running his burned hand down the row of six fuses, and seeing it.",
+      "readingFlow": "Left to right, top row, middle, bottom, quicker as it goes.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, 60 percent of the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right, 40 percent of the width."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The middle 40 percent of the page, stopping short of the left edge."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower left."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, 65 percent of the width."
+        }
+      ],
+      "lettering": {
+        "strategy": "Olan's two balloons in panel 2 go one each side of the ribbon. Panel 3 has Rhea's question, small, then Anik's long answer across the top right. Rhea's last line is alone in panel 5; panel 4 is silent but for the spark."
+      }
+    }
   },
   {
     "id": "GH_I01_P19",
@@ -1392,22 +2039,22 @@
       "C_gh_mira_tann",
       "C_gh_anik_rell"
     ],
-    "summary": "As the beacons go dark in sequence, the corridor becomes noisy and visually unstable again. That ugliness restores agreement between independent measurements and gives Lantern Two a trustworthy way out.",
+    "summary": "The beacons go dark one by one, and the ride turns terrible. But the dials finally agree with each other. Mira has never been so glad to be shaken to bits.",
     "panelPlan": [
       {
-        "text": "Panel 1 — EXTERIOR/ABSTRACTED PHYSICAL VIEW. Beacon Six goes dark; subtle distortion relaxes rather than detonates."
+        "text": "Panel 1 — Exterior. The last beacon goes dark, then the one before it. The glassy black breaks up into choppy water: stars jump, crystals of blue and rose come tumbling back into view. Lantern Two bucks in the middle of it."
       },
       {
-        "text": "Panel 2 — COCKPIT instruments flicker with noisier but mutually consistent ranges."
+        "text": "Panel 2 — Kess, teeth rattling, both hands on the stick, hair in her eyes."
       },
       {
-        "text": "Panel 3 — Mira smiles for the first time because the disagreement is shrinking even as the ride worsens."
+        "text": "Panel 3 — The cockpit. Mira, at left, one hand braced on the roof, slaps the dial, then the orange box: both needles are jumping, and they're jumping together. She has a huge, astonished grin. Kess, beside her, fights the stick and starts to grin back. Pencil, pad and a glove fly around them."
       },
       {
-        "text": "Panel 4 — Kess hand-flies the inertial breadcrumb path through a rougher corridor."
+        "text": "Panel 4 — Close on Kess's boots stamping the pedals, the paper strip from the box streaming past her knees."
       },
       {
-        "text": "Panel 5 — COMMS from Anik as Beacon Four finally drops out of resonance."
+        "text": "Panel 5 — Anik in the lab, at the wall of dead gray fuses, shouting into the handset with his bandaged fist in the air."
       }
     ],
     "dialogueInline": [
@@ -1446,7 +2093,48 @@
       "glass-horizon-story",
       "quiet-route-physics"
     ],
-    "continuityFrom": "GH_I01_P18"
+    "continuityFrom": "GH_I01_P18",
+    "pageLayout": {
+      "composition": "montage",
+      "visualPriority": "Two women being shaken to pieces and starting to laugh about it.",
+      "readingFlow": "Jolting panels, tilted left and right, all leading down to the big cockpit picture.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, tilted."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right, tilted the other way."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The middle and lower left, 65 percent of the width, half the page high, tilted a little."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower right, upper."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower right corner."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 3 carries the most lettering (2 balloons, Mira Tann); leave calm space above the heads for it. Panel 1 stays silent. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "GH_I01_P20",
@@ -1459,25 +2147,24 @@
     "characters": [
       "C_gh_kess_darrow",
       "C_gh_mira_tann",
-      "C_gh_rhea_solenne",
-      "C_gh_anik_rell"
+      "C_gh_rhea_solenne"
     ],
-    "summary": "With the artificial field gone, Lantern Two follows its inertial history through the last unstable segment and re-emerges beside Glass Horizon.",
+    "summary": "They follow the box home and come out a long way from where anybody was looking. Kess says next time they should send the expensive probe. Rhea says she was the expensive probe.",
     "panelPlan": [
       {
-        "text": "Panel 1 — COCKPIT: physical vibration, imperfect stars, and a clean inertial home vector."
+        "text": "Panel 1 — The cockpit, shaking less. Mira, at left, hand on the orange box, holds the end of the paper strip: one last hole. Kess flies with her eyes on that and not on the window."
       },
       {
-        "text": "Panel 2 — WIDE exterior as Lantern Two emerges off-axis from the dark gap, much farther from the apparent exit than the crew had seen."
+        "text": "Panel 2 — Exterior. Lantern Two bursts from a rough patch of black, scorched and smoking, way off at the right. Glass Horizon, white and navy, tall masts lit, is far to the left, bows pointing the wrong way. Rhea's voice from the ship."
       },
       {
-        "text": "Panel 3 — Glass Horizon launches a tether drone that locks onto the cutter after emergence."
+        "text": "Panel 3 — A tether drone clamps on to the cutter's nose with a yellow line. Anik's voice comes from its little speaker."
       },
       {
-        "text": "Panel 4 — CLOSE Kess finally allowing herself to breathe."
+        "text": "Panel 4 — Kess has let go of the stick and laid her forehead on it. Mira has her by the back of the collar."
       },
       {
-        "text": "Panel 5 — BRIDGE/LAB reaction: no cheering spectacle, just quiet relief and immediate data capture."
+        "text": "Panel 5 — Rhea at the bridge window, handset against her collarbone, back to her crew so they won't see her face. We can see it."
       }
     ],
     "dialogueInline": [
@@ -1522,7 +2209,48 @@
       "glass-horizon-story",
       "quiet-route-physics"
     ],
-    "continuityFrom": "GH_I01_P19"
+    "continuityFrom": "GH_I01_P19",
+    "pageLayout": {
+      "composition": "open",
+      "visualPriority": "The real ship, off to one side and a long way away, and the little cutter popping out of nowhere.",
+      "readingFlow": "The cockpit at the top, out into the wide open space, the line catching, then the two women who care most.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, 55 percent of the width."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The middle half of the page, no border, crystal glitter fading out to white at the edges."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower left."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower middle."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1 carries the most lettering (2 balloons, Mira Tann then Kess Darrow); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Rhea Solenne (panel 2), Anik Rell (panel 3)."
+      }
+    }
   },
   {
     "id": "GH_I01_P21",
@@ -1530,7 +2258,7 @@
     "issue": 1,
     "page": 22,
     "title": "What the Data Permits",
-    "setting": "glass-horizon-survey-lab",
+    "setting": "glass-horizon-cartography",
     "region": "aurin-rift",
     "characters": [
       "C_gh_rhea_solenne",
@@ -1540,67 +2268,98 @@
       "C_gh_mira_tann",
       "C_gh_kess_darrow"
     ],
-    "summary": "The full team reconstructs the failure. The candidate can be made temporarily calm for light use, but repeated traffic increases beacon correction until the stabilization itself changes the route.",
+    "summary": "One ship could cross the gap and never know. Each one after winds it tighter, until it lets go with somebody inside. Anik can't make it safe with anything he knows how to build.",
     "panelPlan": [
       {
-        "text": "Panel 1 — WIDE debrief around the physical route table, cutter crew still in flight gear."
+        "text": "Panel 1 — The route table, turned into a supper table: bread, oranges, a dish of red peppers, mugs. Olan, at left, has stretched a toy spring between two forks to show them. Anik puts one finger on it and winds it around, once, twice. Kess and Mira, hair stuck down with sweat, blankets on, chew and watch it. Pia has pulled her map clear of the crumbs."
       },
       {
-        "text": "Panel 2 — Olan overlays transit count against correction load and shows the rising curve."
+        "text": "Panel 2 — The spring lets go. The forks fly. Mira hasn't jumped; she's looking at the place on the table where they were."
       },
       {
-        "text": "Panel 3 — Anik points to the latch point where the system stops being passive support."
+        "text": "Panel 3 — Pia, both violet gloves flat on her map."
       },
       {
-        "text": "Panel 4 — Pia translates the physics into certification language."
-      },
-      {
-        "text": "Panel 5 — Rhea asks the only question that matters for the map."
+        "text": "Panel 4 — Rhea, at left, asks it quietly across the empty table. Anik has the bent spring in his burned hand. He'd give a lot to have a different answer."
       }
     ],
     "dialogueInline": [
       {
         "speaker": "Dr. Olan Crewe",
         "text": "One ship could cross it and never know.",
-        "subtext": "Panel 2",
+        "subtext": "Panel 1",
         "handle": "@rexfleet.glass.olan"
       },
       {
         "speaker": "Anik Rell",
         "text": "The next one winds it a little tighter. And the next. And then it lets go, with somebody in there.",
-        "subtext": "Panel 2",
+        "subtext": "Panel 1",
         "handle": "@rexfleet.glass.anik"
       },
       {
         "speaker": "Mira Tann",
         "text": "And it'd show them the way home, too. It was a very good picture.",
-        "subtext": "Panel 3",
+        "subtext": "Panel 2",
         "handle": "@rexfleet.glass.mira"
       },
       {
         "speaker": "Pia Oris",
         "text": "I cannot draw people a road that is only safe once.",
-        "subtext": "Panel 4",
+        "subtext": "Panel 3",
         "handle": "@rexfleet.glass.pia"
       },
       {
         "speaker": "Captain Rhea Solenne",
         "text": "Can you make it safe, Anik?",
-        "subtext": "Panel 5",
+        "subtext": "Panel 4",
         "handle": "@rexfleet.glass.rhea"
       },
       {
-        "speaker": "Pia Oris",
+        "speaker": "Anik Rell",
         "text": "Not with anything I know how to build.",
-        "subtext": "Panel 5",
-        "handle": "@rexfleet.glass.pia"
+        "subtext": "Panel 4",
+        "handle": "@rexfleet.glass.anik"
       }
     ],
     "direction": [
       "glass-horizon-story",
       "quiet-route-physics"
     ],
-    "continuityFrom": "GH_I01_P20"
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "Kess and Mira still in their flight suits, eating, while everyone works out how close it was.",
+      "readingFlow": "The whole table first, then the three small panels across, then Rhea and Anik at the foot.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Upper half of the page, bleeding off the top and both sides."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Under it, left third."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Under it, middle third."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, two thirds of the width, reaching the foot of the page."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1 carries the most lettering (2 balloons, Olan Crewe then Anik Rell); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "GH_I01_P22",
@@ -1615,22 +2374,19 @@
       "C_gh_pia_oris",
       "C_gh_olan_crewe"
     ],
-    "summary": "Pia archives the complete observation while removing the candidate from the public-route layer. Glass Horizon leaves the Aurin Rift with more knowledge and one intentionally blank space on the map.",
+    "summary": "Pia keeps everything they measured and takes the line off the map. People will ask what's in the empty space. Rhea tells her to leave it blank.",
     "panelPlan": [
       {
-        "text": "Panel 1 — CLOSE Pia saving the full raw survey package into archive storage."
+        "text": "Panel 1 — Pia, at left, ties a fat bundle of paper strips with blue tape and slides it into a deep drawer. The orange box goes in on top of it."
       },
       {
-        "text": "Panel 2 — ROUTE TABLE: the violet candidate line disappears from the public layer; nearby certified green lanes remain."
+        "text": "Panel 2 — Olan, at left, sits on a stool and watches Pia pick the violet dots off the map one at a time with tweezers. She says it without looking up."
       },
       {
-        "text": "Panel 3 — TWO-SHOT Olan watching the line vanish, disappointed but not defeated."
+        "text": "Panel 3 — From above. The great map, thick GREEN roads curving around the edges, and in the middle nothing at all, just white paper with a row of tiny pinholes. Pia, at left, and Rhea, small at the edge of it, looking in."
       },
       {
-        "text": "Panel 4 — Rhea beside Pia at the map, the blank region between established routes visible."
-      },
-      {
-        "text": "Panel 5 — FINAL WIDE EXTERIOR. Glass Horizon turns away from the dark opening toward another unresolved part of the Aurin Belt; no beacon inside the candidate corridor is green."
+        "text": "Panel 4 — Exterior. Glass Horizon, masts tall, swings away from the black gap. One dark beacon with a RED lamp has been left at its mouth, on guard. Rhea's voice from the ship."
       }
     ],
     "dialogueInline": [
@@ -1643,31 +2399,31 @@
       {
         "speaker": "Dr. Olan Crewe",
         "text": "It was such a beautiful road.",
-        "subtext": "Panel 3",
+        "subtext": "Panel 2",
         "handle": "@rexfleet.glass.olan"
       },
       {
         "speaker": "Pia Oris",
         "text": "It nearly kept two of us.",
-        "subtext": "Panel 3",
+        "subtext": "Panel 2",
         "handle": "@rexfleet.glass.pia"
       },
       {
         "speaker": "Pia Oris",
         "text": "People do not like an empty space on a map, Captain. They will ask what is in it.",
-        "subtext": "Panel 4",
+        "subtext": "Panel 3",
         "handle": "@rexfleet.glass.pia"
       },
       {
         "speaker": "Captain Rhea Solenne",
         "text": "You will have an answer for them. You kept all of it.",
-        "subtext": "Panel 4",
+        "subtext": "Panel 3",
         "handle": "@rexfleet.glass.rhea"
       },
       {
         "speaker": "Captain Rhea Solenne",
         "text": "Leave it blank.",
-        "subtext": "Panel 5",
+        "subtext": "Panel 4",
         "handle": "@rexfleet.glass.rhea"
       }
     ],
@@ -1675,7 +2431,47 @@
       "glass-horizon-story",
       "quiet-route-physics"
     ],
-    "continuityFrom": "GH_I01_P21"
+    "pageLayout": {
+      "composition": "quiet",
+      "visualPriority": "White paper where the line used to be.",
+      "readingFlow": "Pia's hands, the two of them, then the big blank, and out to the ship leaving.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, 45 percent of the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right, 55 percent of the width."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The middle 40 percent of the page, bleeding off both sides, mostly white."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, 70 percent of the width, with white page at its left."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the blank middle of the map in panel 3",
+          "purpose": "plain white paper; the two balloons sit at its edges, never in the middle"
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 3 carries the most lettering (2 balloons, Pia Oris then Rhea Solenne); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Rhea Solenne (panel 4)."
+      }
+    }
   },
   {
     "id": "GH_I01_TEASER",

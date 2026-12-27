@@ -10,27 +10,28 @@
     "characters": [
       "C_ansel_korr"
     ],
-    "summary": "A Stormwell recovery team extracts one sealed recorder capsule from the shattered civilian survey cutter Far Lantern. The scene establishes that the investigation begins with the physical object, not with the story anyone wants it to tell.",
+    "summary": "Ansel recovers a recorder from the wreck of the survey cutter Far Lantern. It's in one piece, and its small lamp is still blinking.",
     "panelPlan": [
       {
-        "text": "Wide exterior: Far Lantern broken across the frame at the edge of the Harrow Fold, salvage lamps tiny against the dark. Keep the damage legible and physical."
+        "text": "Panel 1 — Exterior. The survey cutter Far Lantern, white with a green stripe, lies snapped in two. Bent sensor booms, a drifting blue chair, ice like broken glass. The stars behind her lean slightly out of line. Two salvage crew with lamps look like fireflies. In a torn-off length of frame near the bottom, one tiny white light blinks."
       },
       {
-        "text": "Closer: Ansel, tethered in a field suit, photographs the recorder capsule still lodged in a detached equipment spine before touching it."
+        "text": "Panel 2 — Ansel, tethered, in a dark-blue field suit, gray beard behind his visor, holds a camera at arm's length and photographs a black box the size of a loaf, still bolted in place. The little white lamp on it lights his face. He hasn't touched it yet."
       },
       {
-        "text": "Ansel applies a numbered tamper seal to the clean recovery canister and locks the recorder inside while another camera records the handoff."
+        "text": "Panel 3 — His gloves lower the box into a padded blue case. The lamp is still blinking as the lid comes down."
       }
     ],
     "dialogueInline": [
       {
         "speaker": "CAPTION",
-        "text": "HARROW FOLD, WHERE THE SURVEY CUTTER FAR LANTERN WAS LOST"
+        "text": "HARROW FOLD, WHERE THE SURVEY CUTTER FAR LANTERN WAS LOST",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.ansel.korr",
         "text": "I've got it photographed right where we found it. The box is in one piece. I can't say that for anything else out here.",
-        "subtext": "Panel 3"
+        "subtext": "Panel 2"
       }
     ],
     "direction": [
@@ -45,7 +46,38 @@
         "text": "No bodies, memorial tableau, or dramatic hero pose. The page should feel like evidence recovery under hazardous field conditions."
       }
     ],
-    "promptIncludeFactions": true
+    "promptIncludeFactions": true,
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "One small white lamp still blinking in the middle of a broken ship.",
+      "readingFlow": "The wreck first, then down to Ansel and the lamp, then the lid closing.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Full page. The two halves of the wreck make a V with its point at the bottom, where the insets sit."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Inset at the lower left, 55 percent of the width.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Inset at the lower right.",
+          "insetOf": 1
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 2 carries the most lettering (1 balloon, Ansel Korr); leave calm space above the heads for it. Panel 3 stays silent. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "STORM_I01_P02",
@@ -60,16 +92,16 @@
       "C_archivist_selene_stormwell",
       "C_velma_guest"
     ],
-    "summary": "The recorder enters Stormwell Archive through the evidence lock. Velma Guest arrives with the Civil Survey custody packet and learns that Selene will not yet ask what the recording means.",
+    "summary": "Velma's crew died on the Far Lantern. She planned the trip and stayed home. The recorder ran on for twelve minutes after the ship broke up, and she needs to know if they were alive for them.",
     "panelPlan": [
       {
-        "text": "Ansel sets the sealed canister on the intake table beneath fixed cameras. Velma stands on the visitor side of the marked floor boundary; Selene watches the seal number being entered."
+        "text": "Panel 1 — The evidence lock, bright white and dark blue, a broad red line painted across the floor. On the far side, Ansel sets the blue case on a steel table under two fixed cameras. On the near side, small, with her toes right on the line, Velma, in a patched green jacket, hugs a battered case."
       },
       {
-        "text": "Close on Velma offering a battered survey slate containing the field chain, recovery coordinates, and Far Lantern's last synchronized clock report."
+        "text": "Panel 2 — Velma, close, dark curls to her jaw, a yellow bruise on one cheek, looking past us at the box, talking fast because if she stops she won't start again. Its white blink is in both her eyes."
       },
       {
-        "text": "Selene looks at the physical recorder rather than the playback screen as she explains the order of operations."
+        "text": "Panel 3 — Selene, silver braid, has walked around the table and stepped over the red line to Velma's side. She stands shoulder to shoulder with her, looking where Velma's looking. She doesn't touch her."
       }
     ],
     "dialogueInline": [
@@ -90,7 +122,36 @@
     "factions": [
       "stormwell-service",
       "civil-survey"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "Velma on the wrong side of a painted line from the last thing her crew touched.",
+      "readingFlow": "The room and the line, then Velma, then Selene coming to stand near her.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper 32 percent of the page, stopping short of the left edge."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower left, 60 percent of the width, tall, reaching the foot of the page."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, 40 percent of the width."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 2 carries the most lettering (1 balloon, Velma Guest); leave calm space above the heads for it. Panel 1 stays silent. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "STORM_I01_P03",
@@ -106,28 +167,31 @@
       "C_captain_arden",
       "C_velma_guest"
     ],
-    "summary": "Keo lays out the apparent impossibility: three independent channels inside the recovered file continue coherently for twelve minutes after Far Lantern's structural-loss timestamp. Arden needs to know whether Harrow Fold should be closed.",
+    "summary": "Three instruments all kept writing for twelve minutes after the Far Lantern was gone. Arden has closed the Fold with forty ships waiting. Velma thinks her engineer could have kept them running by hand.",
     "panelPlan": [
       {
-        "text": "Large analysis display: three clean telemetry traces continue beyond a single vertical structural-loss marker. Keep labels sparse and graphic rather than text-heavy."
+        "text": "Panel 1 — A long white table. Three strips of recorder paper, blue, red and black ink, are unrolled side by side down the whole length of it. Across all three lies a steel ruler. Beyond the ruler, where there should be nothing, all three lines keep going. Keo, young, short dark hair, at left, walks beside them with his arms spread, not touching."
       },
       {
-        "text": "Keo isolates the three sources: navigation inertial set, external gravimeter, and hull strain network. All three appear to continue."
+        "text": "Panel 2 — Arden, tall, short iron-gray hair, at left, stands in the door with her cap in her hand, asking Selene. She has come down from the bridge herself."
       },
       {
-        "text": "Arden faces Selene across the display, asking for an operational answer while Velma watches."
+        "text": "Panel 3 — Selene, both hands on the table edge, gives the short true answer and doesn't dress it up."
+      },
+      {
+        "text": "Panel 4 — Velma has come right up to the red line. One finger rests on the paper just past the ruler. She isn't asking anybody. She can see the engineer doing it."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@starsplit.keo.martin",
         "text": "Three instruments, and none of them talk to each other. They all run on past the end. The same twelve minutes.",
-        "subtext": "Panel 2"
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.lysa.arden",
         "text": "I've closed the Fold. There are forty ships sitting out there, asking me for how long. What do I tell them?",
-        "subtext": "Panel 3"
+        "subtext": "Panel 2"
       },
       {
         "handle": "@starsplit.selene.stormwell",
@@ -137,7 +201,7 @@
       {
         "handle": "@starsplit.velma.guest",
         "text": "Somebody could have kept those running by hand. My engineer would have.",
-        "subtext": "Panel 3"
+        "subtext": "Panel 4"
       }
     ],
     "direction": [
@@ -146,7 +210,42 @@
     "factions": [
       "fleet",
       "stormwell-service"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "grid",
+      "visualPriority": "Four people and three ribbons of paper that go on too long.",
+      "readingFlow": "Left to right, top row then bottom row.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Upper left, 60 percent of the width and half the height."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right, 40 percent of the width, the same height."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower left, 40 percent of the width."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, 60 percent of the width."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1 carries the most lettering (1 balloon, Keo Martin); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "STORM_I01_P04",
@@ -161,23 +260,23 @@
       "C_ansel_korr",
       "C_archivist_selene_stormwell"
     ],
-    "summary": "Imani and Ansel verify the recorder's cryptographic signatures, storage geometry, seal chain, and physical wear. The file is genuinely from Far Lantern and has not been altered since recovery—but that only authenticates the record.",
+    "summary": "Imani finds that the box is genuine and nobody has touched it. Ansel slept next to it. Selene says it's honest, and it may still be mistaken.",
     "panelPlan": [
       {
-        "text": "Imani examines the recorder housing under a magnifying lamp while Ansel compares tool marks and seal photographs."
+        "text": "Panel 1 — The lab bench. Imani Rusk, cropped hair, square glasses, sleeves rolled, at left, bends under a round magnifying lamp and matches a photograph to a long scratch on the box. The white lamp blinks away. Ansel stands across from her, arms folded, daring her to find something."
       },
       {
-        "text": "A modern analyzer confirms the recorder's internal signature chain without opening a flashy holographic interface."
+        "text": "Panel 2 — Close on Ansel, tired eyes, a crease down one cheek the exact shape of the corner of a case."
       },
       {
-        "text": "Selene reads the result and deliberately separates authenticity from interpretation."
+        "text": "Panel 3 — From low behind the box, big and black in the foreground with its one lamp. Selene, at left, has bent down until her face is level with it, hands behind her back, polite as if it were a witness. Imani and Ansel look at each other over her head."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@starsplit.imani.rusk",
         "text": "It's the right box. It's got the scars to match, and nobody's written on it since it was pulled out.",
-        "subtext": "Panel 2"
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.ansel.korr",
@@ -195,7 +294,36 @@
     ],
     "factions": [
       "stormwell-service"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "quiet",
+      "visualPriority": "A dented black box under a lamp, and three people who trust their hands.",
+      "readingFlow": "The two at the bench, then the close look, then Selene.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, 55 percent of the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right, 45 percent of the width, a little lower."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower half of the page, bleeding off both sides."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1 carries the most lettering (1 balloon, Imani Rusk); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "STORM_I01_P05",
@@ -209,16 +337,16 @@
       "C_imani_rusk",
       "C_keo_martin"
     ],
-    "summary": "The modern Fleet decoder renders the old recorder cleanly, but Imani notices that it is translating a legacy survey format through an undocumented compatibility layer.",
+    "summary": "The modern machine reads the old box perfectly. Imani finds a homemade adapter inside it, translating, and stops Keo from copying anything until she knows what it's leaving out.",
     "panelPlan": [
       {
-        "text": "Keo scrolls the decoded event sequence on a restrained screen; everything looks reassuringly orderly."
+        "text": "Panel 1 — The lab. A tall smooth white reading machine with one blue light. Clean paper slides out of its slot into Keo's hands. He's pleased with it. Imani, at right, isn't looking at the paper; she's listening to the machine with her head on one side."
       },
       {
-        "text": "Imani opens the decoder's hardware interface panel and finds the tiny compatibility module bridging the old survey bus to the modern reader."
+        "text": "Panel 2 — Imani has the machine's back panel off and is in among red and yellow cables to the armpit, cheek squashed against the casing. In her fingertips, lit by a penlight in her teeth a moment ago and now tucked in her collar, a homemade brown circuit block wound with old tape."
       },
       {
-        "text": "She stops Keo from exporting the rendered dataset."
+        "text": "Panel 3 — Close. Keo's thumb is on the copy key. Imani's hand is flat over his."
       }
     ],
     "dialogueInline": [
@@ -240,7 +368,36 @@
     ],
     "direction": [
       "stormwell-story"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "Imani's arm in the machine up to the shoulder, and the small cheap thing she finds.",
+      "readingFlow": "Down the left, then the tall panel.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, half the width, the same height as panel 2."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Tall panel, right half of the page, from the top edge to three quarters down."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom quarter of the page, 70 percent of the width, set to the left."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 2 carries the most lettering (1 balloon, Imani Rusk); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "STORM_I01_P06",
@@ -254,16 +411,16 @@
       "C_imani_rusk",
       "C_keo_martin"
     ],
-    "summary": "Imani pulls the original survey-era clock and bus hardware from Stormwell's reference vault. The archive's obsolete machines exist so investigators can reproduce the assumptions under which old records were created.",
+    "summary": "Imani takes Keo down to the vault, where the old machines are kept running, and finds one from the Far Lantern's time. There are two clocks in it.",
     "panelPlan": [
       {
-        "text": "Imani and Keo move through dense hardware aisles, passing tagged processors and sensor interfaces rather than museum displays."
+        "text": "Panel 1 — The vault. Narrow aisles of steel shelving twice as tall as a person, packed with old machines in red, sea-blue, cream and black, round dials, brass switches, tiny colored lamps. A few of them are running, humming to themselves. Keo, at left, small, turns all the way around with his mouth open. Imani, ahead, trails her fingers along a shelf as if it were a hedge."
       },
       {
-        "text": "Imani finds a preserved Far Lantern-era packet controller and clock module in foam-lined drawers."
+        "text": "Panel 2 — Imani, at left, has pulled out a wide drawer lined with foam and lifts out a green-painted metal unit in both hands. She's smiling at something a long way back."
       },
       {
-        "text": "Close on Keo realizing the old controller has two physically separate time inputs."
+        "text": "Panel 3 — Keo has his nose almost in it. Under the green lid, side by side, two small brass clocks tick, and they aren't in step."
       }
     ],
     "dialogueInline": [
@@ -285,7 +442,36 @@
     ],
     "direction": [
       "stormwell-story"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "open",
+      "visualPriority": "A forest of old machines, every one of them kept alive by somebody.",
+      "readingFlow": "Down the long aisle, then the drawer, then the two clocks.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The upper 60 percent of the page, no border, shelves running off the top and both sides."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, 55 percent of the width."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower right, 45 percent of the width."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 2 carries the most lettering (1 balloon, Imani Rusk); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "STORM_I01_P07",
@@ -300,23 +486,23 @@
       "C_keo_martin",
       "C_archivist_selene_stormwell"
     ],
-    "summary": "The reconstructed legacy reader reveals that Far Lantern packets carried both sensor acquisition time and recorder ingestion time. The modern compatibility layer discarded acquisition time and displayed ingestion time as if it were the observation timestamp.",
+    "summary": "The old machine has two clocks, one for the instruments and one for the box. The instruments stopped when the ship did. The box was only catching up. Selene wants Velma told just like that.",
     "panelPlan": [
       {
-        "text": "Legacy controller wired beside the recovered recorder and a modern analyzer, with physical cables showing the translation chain."
+        "text": "Panel 1 — The lab bench, close. The old green unit, lid off, is wired with red and blue cables to the Far Lantern's black box. Keo, at left, chin on the bench, watches the two brass clocks. He puts one finger on the first, and one on the second."
       },
       {
-        "text": "Keo compares two timestamp columns now visible in the raw packets; one ends before breakup, the other continues."
+        "text": "Panel 2 — Imani has set out a row of teacups along the bench and a pitcher. She pours down the row; Keo holds an empty hand up like a stop sign over the pitcher, and the last cups are still filling from the ones before. She points at the last cup, still running after the pitcher's empty. That's all it was."
       },
       {
-        "text": "Selene has Imani repeat the result in ordinary language before anyone updates the operational finding."
+        "text": "Panel 3 — Selene stands in the doorway, one hand on the frame. She's heard all of it. She looks at the cups, and there's relief in it, and she wants it carried down the hall right now."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@starsplit.keo.martin",
         "text": "One clock's for the instruments. The other one's for the box.",
-        "subtext": "Panel 2"
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.imani.rusk",
@@ -334,7 +520,36 @@
     ],
     "factions": [
       "stormwell-service"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "Two clocks: one that stopped, one that was only catching up.",
+      "readingFlow": "The bench first, the two of them with the clocks, then Selene at the door.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, 60 percent of the width."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Middle and lower left, 65 percent of the width, half the page high."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Right column, 35 percent of the width, the full height of panel 2."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 2 carries the most lettering (1 balloon, Imani Rusk); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "STORM_I01_P08",
@@ -350,28 +565,31 @@
       "C_velma_guest",
       "C_keo_martin"
     ],
-    "summary": "Selene rules out the sensational interpretation. The record does not show Far Lantern sensing after destruction. Arden can reject a temporal-anomaly alert—but Harrow Fold is not cleared yet.",
+    "summary": "The instruments stopped when the ship did, so nobody was out there keeping them going. Velma asks if it was quick. It was. Then Arden asks what tore the ship apart, and Keo shows her.",
     "panelPlan": [
       {
-        "text": "Before/after comparison on the analysis wall: modern-decoder timeline versus reconstructed acquisition-time timeline."
+        "text": "Panel 1 — The gallery, long and white and nearly empty. Velma sits on a bench under the three strips of paper with her back to the wall and one teacup in her hands. She lets out a breath."
       },
       {
-        "text": "Velma exhales in relief, thinking the incident is solved."
+        "text": "Panel 2 — Selene, at left, sits down on the same bench, not too near."
       },
       {
-        "text": "Selene keeps one unexplained trace highlighted: a pre-breakup shear spike that the published survey map does not contain."
+        "text": "Panel 3 — Close on the two of them, side by side. Velma, at left, looks into the cup. Selene looks at her, and doesn't look away while she answers. They've both said it now."
+      },
+      {
+        "text": "Panel 4 — Arden, at left, cap under her arm, has waited till now. Keo holds the black-ink strip up to the lamp for her. Close to the end, one line leaps up like a spike, nearly off the paper. Velma has turned to see it."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@starsplit.velma.guest",
         "text": "My engineer wasn't out there keeping them going.",
-        "subtext": "Panel 2"
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.selene.stormwell",
         "text": "No. The ship and the instruments stopped together.",
-        "subtext": "Panel 3"
+        "subtext": "Panel 2"
       },
       {
         "handle": "@starsplit.velma.guest",
@@ -386,17 +604,58 @@
       {
         "handle": "@starsplit.lysa.arden",
         "text": "What tore that ship apart?",
-        "subtext": "Panel 3"
+        "subtext": "Panel 4"
       },
       {
         "handle": "@starsplit.keo.martin",
         "text": "This did, just before the end. It's shear, enough of it to pull a hull in two. And it isn't on the map they were flying by.",
-        "subtext": "Panel 3"
+        "subtext": "Panel 4"
       }
     ],
     "direction": [
       "stormwell-story"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "quiet",
+      "visualPriority": "Velma's shoulders, and Selene telling her the truth.",
+      "readingFlow": "Four small steps down the page, getting closer, then the wall and the jagged line.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, half the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right, half the width."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The middle 38 percent of the page, set in from both sides, white all around."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower part of the page, 75 percent of the width, set to the right."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "white page on both sides of panel 3",
+          "purpose": "quiet around the two hardest lines in the book"
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 4 carries the most lettering (2 balloons, Lysa Arden then Keo Martin); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "STORM_I01_P09",
@@ -411,16 +670,16 @@
       "C_velma_guest",
       "C_archivist_selene_stormwell"
     ],
-    "summary": "Keo overlays Far Lantern's raw gravimeter samples against the published Harrow Fold map. The dangerous spike exists in the raw observation but is absent from the navigational product survey crews actually used.",
+    "summary": "The Far Lantern's instruments say the place was a storm. The map they flew by says flat calm. Velma sends in what her crews measure, and a program draws the map. She has never changed a thing.",
     "panelPlan": [
       {
-        "text": "Raw gravimeter trace with one sharp excursion next to the smooth published route profile. Make the mismatch visually obvious with minimal labels."
+        "text": "Panel 1 — Keo, at left, on tiptoe, pins a long strip of raw black ink to the wall above a printed blue-and-white chart of the same stretch. Above: a wild spike. Directly below it on the chart: smooth, even, pretty blue lines. He has stretched a red thread straight down from the one to the other. Velma, small, looks up at it."
       },
       {
-        "text": "Velma points out that her team uploaded raw packets and never edited that segment manually."
+        "text": "Panel 2 — Velma, angry and scared, a hand flat on her own chest. She has printed that chart a hundred times."
       },
       {
-        "text": "Selene asks for the map's provenance rather than accusing the survey crew."
+        "text": "Panel 3 — Selene has taken a clean sheet of paper and a pencil and holds both out to Velma, handle first."
       }
     ],
     "dialogueInline": [
@@ -447,7 +706,38 @@
       "stormwell-service",
       "civil-survey"
     ],
-    "promptIncludeFactions": true
+    "promptIncludeFactions": true,
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "The same place, drawn twice: a storm on one sheet, flat calm on the other.",
+      "readingFlow": "Keo and the two drawings, then Velma, then Selene.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Upper 58 percent of the page, bleeding off the top and both sides."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Inset at the lower left, 50 percent of the width, overlapping the foot of panel 1.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Inset at the lower right, lower than panel 2.",
+          "insetOf": 1
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 2 carries the most lettering (1 balloon, Velma Guest); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "STORM_I01_P10",
@@ -462,16 +752,16 @@
       "C_keo_martin",
       "C_velma_guest"
     ],
-    "summary": "The team builds a record genealogy from raw Far Lantern packets through regional processing, model revisions, route publication, and later mirrors. The current map is several generations removed from the observation.",
+    "summary": "Every map of the region goes back to one old program. They all agree because they're all copies. Velma learned on it, and so did everybody she ever hired.",
     "panelPlan": [
       {
-        "text": "Full-width provenance graph: one raw survey branch splits through processing nodes into several regional map descendants. Keep node names short; the visual logic matters more than text."
+        "text": "Panel 1 — The gallery wall and floor. They've laid out every chart of the region, dozens of them, blue, green, white and pink, joined by red thread, all the threads running down to one small worn chart on the floor. Selene, at left, stands in the middle of it in her gray stockings, shoes set neatly aside so she won't mark the maps, holding the end of the last thread."
       },
       {
-        "text": "Keo identifies a missing processing package in the lineage: Regional Model 4.3, preserved only as outputs."
+        "text": "Panel 2 — Keo, on his knees, holds two of the charts together against a lamp. They're the same, right down to a tiny kink in one line."
       },
       {
-        "text": "Velma recognizes the version as an old model inherited from before her survey office standardized."
+        "text": "Panel 3 — Velma has sat down on the floor by the small worn chart. She touches a corner that's been thumbed soft. She knows it."
       }
     ],
     "dialogueInline": [
@@ -493,7 +783,36 @@
     ],
     "direction": [
       "stormwell-story"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "freeform",
+      "visualPriority": "One root and a great many branches, made out of paper maps and red thread.",
+      "readingFlow": "Up from the one old map at the bottom to all its children, then the two faces at the foot.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Upper two thirds of the page, bleeding off three sides, shaped like a spreading tree."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, half the width."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, half the width."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 2 carries the most lettering (1 balloon, Keo Martin); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "STORM_I01_P11",
@@ -507,23 +826,23 @@
       "C_velma_guest",
       "C_archivist_selene_stormwell"
     ],
-    "summary": "Remote staff at the Civil Survey Service confirm that Model 4.3's executable survives but its source code and original build notes do not. Selene refuses the easy conclusion that the executable itself is corrupt.",
+    "summary": "Velma's old colleague says it's the same program they've always had, and nobody has touched it. Selene says it may have been wrong since before he was born, and asks for a copy.",
     "panelPlan": [
       {
-        "text": "Intercut-style page: Velma and Selene in Stormwell's analysis room facing a live link to an ordinary Verge cartography office."
+        "text": "Panel 1 — The Civil Survey office on a Verge station: crooked desks, a green plant in a boot, rolled charts in umbrella stands, rain-blue light from a skylight. A stocky technician in his forties with a blond mustache and an orange cardigan, at left, holds a handset with his shoulder and lifts an old gray program case out of a drawer with both hands. Its label is worn blank. There's a photo of a young survey crew stuck to his lamp."
       },
       {
-        "text": "Survey staff display the surviving model package and decades of derivative maps, all with matching signatures."
+        "text": "Panel 2 — Velma, at left, at Selene's desk with a handset to her ear, blanket on her shoulders, chin up, defending it. She's exhausted."
       },
       {
-        "text": "Selene writes three separate hypotheses on a small slate: bad input, bad model, or valid model applied outside its assumptions."
+        "text": "Panel 3 — Selene, at left, has leaned in to share the handset, her silver braid against Velma's dark curls. She's extremely polite. Velma's eyes have slid sideways to her."
       }
     ],
     "dialogueInline": [
       {
         "speaker": "TECHNICIAN",
         "text": "Velma. You should be in bed. It's the same program we've always had, and nobody's touched it. Nobody left here knows what's in it, either.",
-        "subtext": "Panel 2"
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.velma.guest",
@@ -542,7 +861,36 @@
     "factions": [
       "stormwell-service",
       "civil-survey"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "An ordinary shabby office full of maps, and an old friend who's worried about her.",
+      "readingFlow": "The office, then the two of them, then the handset going across.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Upper 52 percent of the page, bleeding off the top and right."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, 45 percent of the width."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, 55 percent of the width."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1 carries the most lettering (1 balloon, TECHNICIAN); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "STORM_I01_P12",
@@ -555,25 +903,26 @@
     "characters": [
       "C_imani_rusk",
       "C_keo_martin",
-      "C_archivist_selene_stormwell"
+      "C_archivist_selene_stormwell",
+      "C_velma_guest"
     ],
-    "summary": "Imani creates an isolated legacy environment and feeds Model 4.3 the recovered raw packets. The model reproduces the published safe map exactly, proving the transformation is deterministic.",
+    "summary": "Imani feeds the crew's own readings to the old program, four times. Each time it wipes the spike off. Somebody taught it to.",
     "panelPlan": [
       {
-        "text": "Air-gapped legacy emulation rig runs beside a modern monitor; physical indicator lamps and cables make the isolation visible."
+        "text": "Panel 1 — The lab. A squat old blue-enameled machine with a paper feed on the left and another on the right. Imani, at left, feeds in the strip with the wild black spike. On the right the same strip slides out into Keo's hands, and the line runs smooth and calm. Three more smooth strips already lie in a row at his feet. Velma stands behind Imani, watching her crew's reading go in."
       },
       {
-        "text": "Keo feeds the recovered raw packet set into Model 4.3. The sharp shear spike becomes the smooth nominal route profile."
+        "text": "Panel 2 — Keo licks his thumb and rubs it across a pencil mark on the bench. It's gone. He shows Velma the thumb."
       },
       {
-        "text": "Selene asks them to vary one assumption at a time rather than search blindly."
+        "text": "Panel 3 — Selene has put her finger in the feed slot, very gently, as if she could feel who's in there. She isn't cross with whoever it was."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@starsplit.imani.rusk",
         "text": "I've fed it your crew's own readings, four times now. Watch the spike.",
-        "subtext": "Panel 2"
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.keo.martin",
@@ -588,7 +937,36 @@
     ],
     "direction": [
       "stormwell-story"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "grid",
+      "visualPriority": "The spike going in at one end of the machine and flat calm coming out of the other.",
+      "readingFlow": "Straight across the machine from left to right, then down to the faces.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Upper 48 percent of the page, one long picture bleeding off both sides."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, 45 percent of the width."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, 55 percent of the width."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1 carries the most lettering (1 balloon, Imani Rusk); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "STORM_I01_P13",
@@ -602,28 +980,28 @@
       "C_keo_martin",
       "C_imani_rusk"
     ],
-    "summary": "Keo discovers that Model 4.3 expects a calibration table keyed to an older gravimeter family. Modern Civil Survey instruments use a new reference curve but still export a compatibility identifier that the model accepts.",
+    "summary": "The survey's instruments were replaced years ago, but they still give the old name, so the program goes on cleaning up after the old ones. The new ones don't need it. The spike was real.",
     "panelPlan": [
       {
-        "text": "Keo compares two physical calibration modules and their reference curves, old and current."
+        "text": "Panel 1 — Two gravity instruments stand side by side on the bench like two people at a party: one old, round-shouldered, dull green, dented; one new, slim, white, blue-lensed. Tied around the neck of each is the same old brown paper tag, the writing on both unreadable. Keo, at left, chin on his fists between them, looks from tag to tag."
       },
       {
-        "text": "A sparse table shows the same compatibility identifier attached to different calibration eras."
+        "text": "Panel 2 — Imani, at left, gives the old green one a flick with her fingernail and it shivers and hums, on and on. She raises an eyebrow at Keo."
       },
       {
-        "text": "Imani realizes the model is not broken; it is confidently correcting modern measurements as if they came from older sensors."
+        "text": "Panel 3 — Keo flicks the new white one. Nothing. He looks at his finger, and then across at the strip with the spike pinned to the wall, and he's stopped enjoying himself."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@starsplit.keo.martin",
         "text": "The instruments were all replaced years ago. But when the program asks the new ones who they are, they still give the old name.",
-        "subtext": "Panel 2"
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.imani.rusk",
         "text": "And it's been cleaning up after the old ones ever since. What were they doing that needed it?",
-        "subtext": "Panel 3"
+        "subtext": "Panel 2"
       },
       {
         "handle": "@starsplit.keo.martin",
@@ -633,7 +1011,36 @@
     ],
     "direction": [
       "stormwell-story"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "An old instrument and a new one, wearing the same name tag.",
+      "readingFlow": "The tall pair of instruments, then down the two faces.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Tall panel, left 55 percent of the page, full height."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1 carries the most lettering (1 balloon, Keo Martin); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "STORM_I01_P14",
@@ -648,28 +1055,28 @@
       "C_archivist_selene_stormwell",
       "C_keo_martin"
     ],
-    "summary": "The team finds a preserved engineering note on a physical maintenance cartridge explaining why Model 4.3 suppressed exactly this signature: early gravimeters produced false shear spikes near high-energy beacons.",
+    "summary": "A note in the vault explains it. The old instruments rang like a bell near big beacons, so somebody had the spike taken out. It was a good fix, then. Nobody came back to say the instruments had changed.",
     "panelPlan": [
       {
-        "text": "Imani retrieves a small maintenance cartridge from the reference vault, its label mundane and worn."
+        "text": "Panel 1 — The vault. Imani, up a ladder among the red and sea-blue machines, at left, blows dust off a small tin box and tips a folded paper out into her palm. Keo steadies the ladder."
       },
       {
-        "text": "On a simple reader, a short engineering note appears beside an old gravimeter test trace matching Far Lantern's spike shape."
+        "text": "Panel 2 — Keo holds the note open under a shelf lamp. Close, unreadable blue ink, and next to it a quick, lively little drawing of a bell with wavy lines coming off it."
       },
       {
-        "text": "Selene compares that legacy artifact trace with the modern Far Lantern measurement."
+        "text": "Panel 3 — The three of them sit on the vault floor around the tin box, knees up, backs to the shelves, one small white lamp. Selene, at left, has folded the note again along its old creases and holds it in both hands. The old machines hum around them in the dark."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@starsplit.imani.rusk",
         "text": "Here. Whoever wrote it left a note. The old ones used to ring like a bell near a big beacon. It looked just like that spike, so he had it taken out.",
-        "subtext": "Panel 2"
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.keo.martin",
         "text": "That was a good fix.",
-        "subtext": "Panel 3"
+        "subtext": "Panel 2"
       },
       {
         "handle": "@starsplit.selene.stormwell",
@@ -679,7 +1086,36 @@
     ],
     "direction": [
       "stormwell-story"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "quiet",
+      "visualPriority": "A handwritten note, folded small, from someone who had done a good job.",
+      "readingFlow": "The shelf, the note, then the three of them.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, 55 percent of the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right, 45 percent of the width."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower 52 percent of the page, bleeding off both sides and the foot."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1 carries the most lettering (1 balloon, Imani Rusk); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "STORM_I01_P15",
@@ -692,31 +1128,33 @@
     "characters": [
       "C_archivist_selene_stormwell",
       "C_captain_arden",
-      "C_keo_martin",
       "C_velma_guest"
     ],
-    "summary": "The provenance graph now explains the failure: a valid old correction rule propagated through authentic descendant maps after the sensors it was designed for disappeared. Harrow Fold's published route may be masking a real shear event.",
+    "summary": "Arden wants to open the Fold tomorrow. Selene says every map has the danger wiped off. Is the thing that killed Velma's crew still out there? Somebody would have to go and look.",
     "panelPlan": [
       {
-        "text": "Provenance graph annotated with the instrument-generation change occurring downstream of Model 4.3's creation but upstream of the current published map."
+        "text": "Panel 1 — The gallery, the tree of charts still all over the floor. Arden, at left, has picked her way to the middle of it on tiptoe, and holds one chart out to Selene, hopeful. Out of the long window behind her, small and far off, a crowd of ships' lamps, waiting."
       },
       {
-        "text": "Arden asks whether Harrow Fold should close now."
+        "text": "Panel 2 — Selene takes the chart from Arden's hand and puts her thumb over one smooth blue place on it."
       },
       {
-        "text": "Selene gives a bounded operational answer rather than a grand conclusion."
+        "text": "Panel 3 — Velma in the doorway, full figure, the blanket off her shoulders and trailing from one hand. She hasn't slept. She's quite calm."
+      },
+      {
+        "text": "Panel 4 — Selene and Velma, close, at either side of the panel, with the dark window and the leaning stars between them. Velma has already decided."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@starsplit.lysa.arden",
         "text": "Forty captains want to know when it opens. I'd like to tell them tomorrow.",
-        "subtext": "Panel 2"
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.selene.stormwell",
         "text": "Please don't. Every map you could hand them has that spot wiped clean.",
-        "subtext": "Panel 3"
+        "subtext": "Panel 2"
       },
       {
         "handle": "@starsplit.velma.guest",
@@ -726,12 +1164,47 @@
       {
         "handle": "@starsplit.selene.stormwell",
         "text": "I can't tell you that from in here. Somebody would have to go and look.",
-        "subtext": "Panel 3"
+        "subtext": "Panel 4"
       }
     ],
     "direction": [
       "stormwell-story"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "Velma asking the only question left, in the doorway.",
+      "readingFlow": "Arden and Selene at the top, then Velma's tall panel, then the answer at the foot.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, 60 percent of the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Left, under panel 1, 60 percent of the width."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Tall panel, right 40 percent of the page, from the top to three quarters of the height."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom quarter of the page, 70 percent of the width, set to the right."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 4 carries the most lettering (1 balloon, Selene Stormwell); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "STORM_I01_P16",
@@ -746,16 +1219,19 @@
       "C_keo_martin",
       "C_velma_guest"
     ],
-    "summary": "Ansel prepares a calibrated reference gravimeter and a sealed field package for a Stormwell probe run. Velma volunteers to fly the survey because she knows the route geometry.",
+    "summary": "Ansel packs and seals an instrument for the flight back into the Fold. Keo says Velma doesn't have to be the one. She drew the way. Ansel tells her to bring the case back herself.",
     "panelPlan": [
       {
-        "text": "Ansel lays out a reference gravimeter, calibration standard, clock module, and seals on the evidence table."
+        "text": "Panel 1 — The evidence lock. Ansel, at left, presses a wax seal on a blue case with his thumb. Inside, through the last gap of the lid, the new white instrument in its foam. He nods up at the camera in the corner."
       },
       {
-        "text": "Keo signs the calibration chain while Velma studies the planned probe path."
+        "text": "Panel 2 — Keo, at left, stands in front of Velma with her helmet held against his chest. He doesn't want to give it to her."
       },
       {
-        "text": "Ansel closes the field case and hands it directly to Velma across the marked custody line."
+        "text": "Panel 3 — Velma holds out both hands for the helmet. She's in a white-and-blue flight suit with her old green jacket on over the top."
+      },
+      {
+        "text": "Panel 4 — The red line on the floor, and the blue case held out over it by its handle: Ansel's broad hand on one side, Velma's smaller one on the other. For a moment neither lets go. He's looking at her and not at the case."
       }
     ],
     "dialogueInline": [
@@ -772,17 +1248,52 @@
       {
         "handle": "@starsplit.velma.guest",
         "text": "I know the way. I drew it.",
-        "subtext": "Panel 2"
+        "subtext": "Panel 3"
       },
       {
         "handle": "@starsplit.ansel.korr",
         "text": "Bring that case back to me yourself.",
-        "subtext": "Panel 3"
+        "subtext": "Panel 4"
       }
     ],
     "direction": [
       "stormwell-story"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "grid",
+      "visualPriority": "A blue case held out across a red line.",
+      "readingFlow": "Two small panels, two middle ones, then the case going across.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, 55 percent of the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right, 45 percent of the width."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower left, 40 percent of the width, from the middle of the page to the foot."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower right, 60 percent of the width, from the middle of the page to the foot."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1 carries the most lettering (1 balloon, Ansel Korr); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "STORM_I01_P17",
@@ -793,19 +1304,18 @@
     "setting": "lattice-harrow-fold",
     "region": "lattice-margin",
     "characters": [
-      "C_velma_guest",
-      "C_keo_martin"
+      "C_velma_guest"
     ],
-    "summary": "A small Stormwell survey shuttle enters the edge of Harrow Fold with the sealed reference instrument. The team repeats Far Lantern's geometry under controlled conditions.",
+    "summary": "Velma flies back into the Fold with a sealed instrument and flies her crew's own line. The needle jumps to exactly the number they sent.",
     "panelPlan": [
       {
-        "text": "Small Fleet survey shuttle against Harrow Fold's subtle star shear; no giant combat ship composition."
+        "text": "Panel 1 — Exterior. A small white-and-blue Fleet shuttle flies toward the Harrow Fold. The stars ahead of it are bent out of their places, a little at first and then more, like lights seen through old glass. To one side drift pieces of white hull with a green stripe."
       },
       {
-        "text": "Inside, Velma opens the sealed reference case on camera while Keo watches calibration values from Stormwell by link."
+        "text": "Panel 2 — The shuttle's cockpit. Velma, at left, with the open blue case on her knees, holds the broken wax seal up to a small camera on the roof. Beside her a round-faced young Fleet pilot with a silver ear stud flies and doesn't talk. Keo's voice comes from the speaker."
       },
       {
-        "text": "The gravimeter trace rises toward the same sharp shear excursion Far Lantern recorded."
+        "text": "Panel 3 — Close on the white instrument in Velma's hands. Its one thin needle has jumped to the top and trembles there. Her thumb has gone white on the case."
       }
     ],
     "dialogueInline": [
@@ -836,7 +1346,38 @@
       {
         "text": "The anomaly remains subtle and instrument-led. Avoid supernatural distortion or huge spectacle."
       }
-    ]
+    ],
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "A very small ship going back to the place where it happened.",
+      "readingFlow": "The shuttle and the leaning stars, then the cockpit, then the needle.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Full page, mostly deep blue-black. The shuttle is tiny at the lower middle; the stars lean more the farther up the page they are."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Inset at the lower left, 55 percent of the width.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Inset at the lower right.",
+          "insetOf": 1
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 2 carries the most lettering (2 balloons, Velma Guest then Keo Martin); leave calm space above the heads for it. Panel 1 stays silent. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Keo Martin (panel 2)."
+      }
+    }
   },
   {
     "id": "STORM_I01_P18",
@@ -848,26 +1389,25 @@
     "region": "lattice-margin",
     "characters": [
       "C_velma_guest",
-      "C_keo_martin",
       "C_captain_arden"
     ],
-    "summary": "The controlled measurement confirms a real shear event at the phase predicted by Far Lantern's raw data. Arden orders traffic rerouted while the shuttle exits without attempting to explain the underlying Lattice mechanism.",
+    "summary": "Two instruments agree, so the thing is real. Velma's crew felt it and stayed on their line. Arden keeps the Fold closed and tells every ship why.",
     "panelPlan": [
       {
-        "text": "Trace peaks; the starfield ahead shifts slightly as the shuttle crosses the instrument threshold."
+        "text": "Panel 1 — Exterior, close. The white shuttle is hauled sideways, one side dragged down and the other up, paint flaking off its back. Every star behind it has slid a little out of place, all the same way. A scrap of green-striped hull goes by the window. Keo's voice."
       },
       {
-        "text": "Velma turns away along the preplanned abort vector while Keo confirms the second independent instrument agrees."
+        "text": "Panel 2 — The cockpit, shaking. Velma, at left, both arms around the blue case, has turned to look out of the side glass at the green-striped scrap going past. Beside her a round-faced young Fleet pilot with a silver ear stud hauls the shuttle around for home with her whole weight."
       },
       {
-        "text": "Arden on Stormwell bridge issues a concise route closure and reroute."
+        "text": "Panel 3 — Stormwell Archive's bridge, blue and white. Arden, on her feet, cap back on, handset to her mouth. Beyond her, out the window, the long line of waiting ships' lamps."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@starsplit.keo.martin",
         "text": "Both instruments have it. It's real. Velma, turn around.",
-        "subtext": "Panel 2"
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.velma.guest",
@@ -887,7 +1427,36 @@
       "fleet",
       "stormwell-service"
     ],
-    "promptIncludeFactions": true
+    "promptIncludeFactions": true,
+    "pageLayout": {
+      "composition": "freeform",
+      "visualPriority": "The shuttle caught sideways, and Velma looking back instead of ahead.",
+      "readingFlow": "The twist at the top, Velma's face, then down to Arden standing.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Upper 58 percent of the page, slanted, bleeding off the top and both sides."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, 55 percent of the width, slanted to match."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, 45 percent of the width, square and level."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 3 carries the most lettering (1 balloon, Lysa Arden); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Keo Martin (panel 1)."
+      }
+    }
   },
   {
     "id": "STORM_I01_P19",
@@ -903,23 +1472,26 @@
       "C_keo_martin",
       "C_imani_rusk"
     ],
-    "summary": "Selene drafts the finding as layered claims with confidence levels: recorder authentic; apparent post-destruction timeline caused by timestamp translation; map failure caused by inherited calibration assumptions; shear independently confirmed; underlying Lattice mechanism unresolved.",
+    "summary": "Selene has written that the crew got it right. Keo offers Velma the pen, so her name can go on it with theirs. She has somewhere to put her crew's names instead.",
     "panelPlan": [
       {
-        "text": "Analysis wall divided into five short findings with confidence markers rather than a single dramatic conclusion."
+        "text": "Panel 1 — The gallery, swept clear, one clean white table. Velma, at left, still in her flight suit, reads a single sheet of paper. Her lips move on one line of it, twice. Selene sits across from her with her hands folded."
       },
       {
-        "text": "Velma reads the finding that explicitly clears Far Lantern's survey crew of manually altering the route map."
+        "text": "Panel 2 — Selene, close, giving it to her straight."
       },
       {
-        "text": "Keo wants to name the Lattice phenomenon; Selene leaves that field blank."
+        "text": "Panel 3 — Keo, at left, holds a pen out across the table to Velma. Imani, beside him, has slid the sheet around to face her. At the foot of the sheet there are three short scrawls and a space. The writing is unreadable."
+      },
+      {
+        "text": "Panel 4 — Velma puts Keo's fingers closed around the pen and pats them. In her other hand she has her own pencil stub, and a small photo of three people laughing in front of a white ship with a green stripe."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@starsplit.velma.guest",
         "text": "You wrote here that they got it right.",
-        "subtext": "Panel 2"
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.selene.stormwell",
@@ -932,14 +1504,49 @@
         "subtext": "Panel 3"
       },
       {
-        "handle": "@starsplit.selene.stormwell",
+        "handle": "@starsplit.velma.guest",
         "text": "No. I've got somewhere to put theirs.",
-        "subtext": "Panel 3"
+        "subtext": "Panel 4"
       }
     ],
     "direction": [
       "stormwell-story"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "quiet",
+      "visualPriority": "A pen held out, and not taken.",
+      "readingFlow": "The two of them reading, then the pen, then her answer.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, 60 percent of the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right, 40 percent of the width."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The middle 40 percent of the page, bleeding off both sides."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, 55 percent of the width."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 3 carries the most lettering (1 balloon, Keo Martin); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "STORM_I01_P20",
@@ -953,16 +1560,16 @@
       "C_velma_guest",
       "C_archivist_selene_stormwell"
     ],
-    "summary": "Civil Survey replaces the Harrow Fold map with a corrected product that links back to raw observations, instrument generation, model version, and calibration assumptions so future users can see what the route depends on.",
+    "summary": "Velma draws the first true map of the Fold. It's ugly, like the place. The crew's readings stay with it, and their names go along the bottom.",
     "panelPlan": [
       {
-        "text": "Verge cartography office staff publish the corrected route product; avoid walls of readable text, show the change graphically."
+        "text": "Panel 1 — The Survey office, green plant, crooked desks, rain-blue skylight. The stocky technician with the blond mustache and orange cardigan, at left, leans over Velma's shoulder with his glasses pushed up and makes a face. On the desk is the new chart: a scribbled black and red knot right across the middle of all the pretty blue lines, crossings-out, arrows, a smear."
       },
       {
-        "text": "A clear provenance icon chain accompanies the route revision: observation, instrument, model, publication."
+        "text": "Panel 2 — Close from above on Velma's inky hand, writing along the bottom border of the chart. The photo of the three laughing people is propped against the ink bottle. What she's writing is hidden by her hand."
       },
       {
-        "text": "Velma sends Selene the revision for certification, not approval of the route's policy."
+        "text": "Panel 3 — Selene, at left, in her dark uniform and with rain on her braid, has come to the office herself. She holds the chart up at arm's length, and her whole calm face has gone soft. Velma wipes her hands on her green jacket and watches her read it."
       }
     ],
     "dialogueInline": [
@@ -988,7 +1595,36 @@
     "factions": [
       "civil-survey",
       "stormwell-service"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "Velma at her own old desk with ink on her hands, drawing the worst-looking map she's ever made.",
+      "readingFlow": "Down over the shoulder to the map, across to her hand, then the two women.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Left 62 percent of the page, from the top to two thirds of the height."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Right 38 percent of the page, the same height, tall and narrow."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom third of the page, 75 percent of the width, set to the right."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 2 holds Velma's long balloon; put it in the top half of the narrow panel in two joined parts, above her hand. No name on the chart can be read, in the art or the lettering."
+      }
+    }
   },
   {
     "id": "STORM_I01_P21",
@@ -1005,16 +1641,16 @@
       "C_imani_rusk",
       "C_keo_martin"
     ],
-    "summary": "Stormwell certifies the reconstruction and the new route warning. Arden notes that the ship has prevented further losses without claiming to have solved Harrow Fold itself.",
+    "summary": "The ships are all going the long way around and complaining about it. Selene asks Arden to keep the complaints. Ansel puts the box away and leaves its lamp on, because Velma asked him to.",
     "panelPlan": [
       {
-        "text": "Small working debrief on the bridge side workspace, not a ceremony. The team stands around one shared display."
+        "text": "Panel 1 — The bridge, blue and white. Arden, at left, drops an armful of complaint slips on the side table, where they slide everywhere. Imani and Keo, eating pears, catch some of them. Out of the window, the long line of ships' lamps is curving off the other way, past a RED beacon."
       },
       {
-        "text": "Arden signs the operational receipt; Selene signs the evidentiary certification separately."
+        "text": "Panel 2 — Selene, at left, squares the slips up into a neat pile and gives them back to Arden. Arden stops with her mouth open and closes it."
       },
       {
-        "text": "Ansel carries the recovered recorder back toward long-term controlled storage while the others return to work."
+        "text": "Panel 3 — A long quiet corridor of shelves, dark blue. Ansel, seen from the front, walks toward us with the black box held against his chest in both arms. Its little white lamp shines up under his beard. Behind him, tiny in the bright doorway, the others go back to work."
       }
     ],
     "dialogueInline": [
@@ -1040,7 +1676,36 @@
     "factions": [
       "fleet",
       "stormwell-service"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "grid",
+      "visualPriority": "The black box going home to its shelf with its lamp still on.",
+      "readingFlow": "The bridge, the two women, then after Ansel down the corridor.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, 60 percent of the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right, 40 percent of the width."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower 58 percent of the page, bleeding off three sides."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 3 carries the most lettering (1 balloon, Ansel Korr); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "STORM_I01_P22",
@@ -1054,16 +1719,16 @@
       "C_archivist_selene_stormwell",
       "C_imani_rusk"
     ],
-    "summary": "After the case closes, Imani shelves the old packet controller beside the newer calibration module. Selene receives a new intake notice: two independently authenticated copies of the same agreement contain different Article Seven text. The next problem is not corruption but divergence.",
+    "summary": "Imani puts the old machine back, still running. Then a treaty comes in: two copies, both genuine, and they don't say the same thing.",
     "panelPlan": [
       {
-        "text": "Quiet hardware-vault image: old and new devices stored side by side with their provenance tags, emphasizing that preserved context made the reconstruction possible."
+        "text": "Panel 1 — The vault. Imani, at left, on her knees, slides the old green unit back onto its shelf beside the slim white one, both plugged in, their small lamps lit, red and blue. Further down, the black box with its white one. Selene, on the ladder's bottom step, is taking her shoes off."
       },
       {
-        "text": "Selene's slate receives a simple intake summary with two document hashes both authenticated to different post-Shattering branches. Keep screen text minimal."
+        "text": "Panel 2 — Selene, one shoe in her hand, opens a flat red folder somebody has left on the step. Inside, side by side, two old sheets of heavy paper, each with a gold seal and a blue ribbon. Their writing is unreadable."
       },
       {
-        "text": "Final close on Selene reading the two divergent clauses, interested rather than alarmed."
+        "text": "Panel 3 — Selene and Imani, heads together, close, seen past the edges of the two sheets that Selene is holding up. Imani, at left, looks from one to the other for the trick in it. Selene is wide awake, and very interested."
       }
     ],
     "dialogueInline": [
@@ -1108,6 +1773,35 @@
       {
         "text": "The closing hook introduces record divergence without turning it into a conspiracy reveal or a sacred-document tableau."
       }
-    ]
+    ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "Two sheets of paper that ought to be the same.",
+      "readingFlow": "The easy talk at the top, the two envelopes, then the last close look.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Upper 40 percent of the page, bleeding off the top and both sides."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, 40 percent of the width."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower right, 60 percent of the width, bleeding off the foot."
+        }
+      ],
+      "lettering": {
+        "strategy": "Two balloons in panel 1, Imani's then Selene's. Imani asks and Selene answers in one word in panel 3. The closing caption sits by itself in a white box at the lower right corner."
+      }
+    }
   }
 ]

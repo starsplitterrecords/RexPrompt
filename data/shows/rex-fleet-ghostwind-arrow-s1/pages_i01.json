@@ -5,7 +5,7 @@
     "issue": 1,
     "page": 1,
     "title": "The Difference",
-    "summary": "Ghostwind Arrow watches an automated probe complete a clean crossing of a red, unverified corridor. Everyone sees a successful pass until Mina notices that the probe's reference baseline moved between departure and return even though its onboard clock reported no fault.",
+    "summary": "Ghostwind Arrow's probe comes home from a closed road without a scratch. Everybody's relieved but Mina, who sees that its way out and its way back don't match.",
     "setting": "GWA_Command",
     "region": "GWA_Corridor",
     "factions": [
@@ -19,42 +19,48 @@
     ],
     "panelPlan": [
       {
-        "text": "WIDE ESTABLISHING. Ghostwind Arrow hangs small beside red-status beacon infrastructure while a compact survey probe enters the corridor. Keep the beacon visibly red and the scale of the scout modest."
+        "text": "Panel 1 — Exterior. Ghostwind Arrow, a long narrow white-and-graphite dart of a ship, waits beside a tall old beacon tower with a RED lamp. Out of the plain black gap beyond it comes a small silver probe, one blue spark at its tail."
       },
       {
-        "text": "COMMAND DECK. Owen calls the passage clean while Samira watches the route geometry. Mina has departure and return reference traces open side by side rather than joining the relief."
+        "text": "Panel 2 — The command deck, small and close, navy walls, white work light. Owen, lean and dark-haired, at left, swings around in his seat with both arms up. Samira, in the center chair, lets her shoulders drop. At the right edge Mina, braids tied back, hasn't turned around at all."
       },
       {
-        "text": "DETAIL. The two supposedly identical baselines fail to overlay by a small but visible offset. Do not require readable numbers; the visual fact is disagreement."
+        "text": "Panel 3 — Close on the chart glass, a waist-high upright sheet of clear glass between Owen's station and Mina's, where a road shows as a glowing violet thread. Two fine violet threads ought to lie one on top of the other. They don't: there's a finger's width of clear glass between them, and Mina's finger is in it."
       },
       {
-        "text": "END BEAT. Mina looks up from the comparison, focused rather than frightened. The problem begins as evidence."
+        "text": "Panel 4 — Mina at left looks up from the glass at Owen, puzzled, finger still on the spot. Owen's arms come down."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@starsplit.owen.ibarra",
-        "text": "The probe's home. No alarms, and its clock's dead on."
+        "text": "The probe's home. No alarms, and its clock's dead on.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@starsplit.samira.holt",
-        "text": "Let the convoy know."
+        "text": "Let the convoy know.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@starsplit.owen.ibarra",
-        "text": "With pleasure."
+        "text": "With pleasure.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@starsplit.mina.okafor",
-        "text": "Don't tell them yet."
+        "text": "Don't tell them yet.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@starsplit.owen.ibarra",
-        "text": "Mina, it came back without a scratch."
+        "text": "Mina, it came back without a scratch.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@starsplit.mina.okafor",
-        "text": "It flew straight out and straight back. So why are these two lines in different places?"
+        "text": "It flew straight out and straight back. So why are these two lines in different places?",
+        "subtext": "Panel 4"
       }
     ],
     "direction": [
@@ -62,7 +68,45 @@
       "GWA_lattice-physical",
       "GWA_ship-continuity"
     ],
-    "promptIncludeFactions": true
+    "promptIncludeFactions": true,
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "One tiny probe coming home out of a very big dark mouth, past a red lamp. The ship is small and the road is not to be trusted.",
+      "readingFlow": "The probe and the red lamp in the big picture, then the inset of relief on the bridge, then the glass, then Mina's face last.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Full page. The corridor mouth and its RED lamp fill the upper two thirds; Ghostwind Arrow is a thin pale dart at the left edge."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Inset at the lower left, half the page width.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Small inset at the lower middle, overlapping the edge of panel 2.",
+          "insetOf": 1
+        },
+        {
+          "panel": 4,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Inset at the lower right.",
+          "insetOf": 1
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 4 carries the most lettering (3 balloons, Mina Okafor then Owen Ibarra); leave calm space above the heads for it. Panels 1 and 3 stay silent. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "GWA_I01_P02",
@@ -70,7 +114,7 @@
     "issue": 1,
     "page": 2,
     "title": "Red Means Red",
-    "summary": "The waiting Verge relief convoy asks whether the clean probe pass means the route can reopen. Samira refuses to convert one successful transit into certification and gives the crew one objective: determine whether the discrepancy belongs to the probe, the ship, or the corridor.",
+    "summary": "Pell has food aboard, and medicine packed in melting ice for a clinic that has run out. One good crossing isn't enough for Samira. She wants a road that's done surprising her.",
     "setting": "GWA_Command",
     "region": "GWA_VergeApproach",
     "factions": [
@@ -86,46 +130,53 @@
     ],
     "panelPlan": [
       {
-        "text": "Command display includes three waiting Verge relief freighters outside the red route. Cargo modules and support craft make the civilian stakes tangible."
+        "text": "Panel 1 — Exterior. Three worn relief freighters, patched dull green and white with red cargo pods, wait nose to tail outside the RED lamp. Small tugs fuss around them. Pell's voice."
       },
       {
-        "text": "Niko Pell appears on comm from a worn civilian cockpit. He is asking what the successful probe means, not demanding recklessness."
+        "text": "Panel 2 — Pell's cockpit. Niko Pell, gray stubble, green knitted cap, patched flight jacket, has twisted around in his seat with the handset at his mouth to look at a big white ice chest strapped behind him. Water drips from its corner into a red bucket. Taped over the glass is a faded paper photo of a clinic's front step."
       },
       {
-        "text": "Samira keeps the route red and gives Mina and Owen a bounded diagnostic problem: ship, probe, or corridor."
+        "text": "Panel 3 — Samira in her command chair, one knee drawn up, handset loose in her fingers. Past her, through the glass, the RED lamp. She doesn't tell him it will be fine."
       },
       {
-        "text": "END BEAT. The red beacon remains red as the crew turns from conversation to work."
+        "text": "Panel 4 — Samira, at left, has turned her chair to Mina and Owen. Owen is already pulling his sleeves up. Mina holds the edge of the chart glass, ready."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@starsplit.niko.pell",
-        "text": "We saw your probe come through. Is that a yes?"
+        "text": "We saw your probe come through. Is that a yes?",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.samira.holt",
-        "text": "It's one good crossing."
+        "text": "It's one good crossing.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.niko.pell",
-        "text": "I've got food back here, and medicine for a clinic that's already run out. It's packed in ice, and I can hear the ice dripping."
+        "text": "I've got food back here, and medicine for a clinic that's already run out. It's packed in ice, and I can hear the ice dripping.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@starsplit.samira.holt",
-        "text": "I know what you're carrying."
+        "text": "I know what you're carrying.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@starsplit.niko.pell",
-        "text": "What would make it a yes?"
+        "text": "What would make it a yes?",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@starsplit.samira.holt",
-        "text": "A road that's done surprising me."
+        "text": "A road that's done surprising me.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@starsplit.samira.holt",
-        "text": "Mina, Owen. Either our gear's wrong, or the probe is, or that road is. Find out which."
+        "text": "Mina, Owen. Either our gear's wrong, or the probe is, or that road is. Find out which.",
+        "subtext": "Panel 4"
       }
     ],
     "direction": [
@@ -133,7 +184,42 @@
       "GWA_ship-continuity"
     ],
     "continuityFrom": "GWA_I01_P01",
-    "promptIncludeFactions": true
+    "promptIncludeFactions": true,
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "Niko Pell's cockpit with water dripping off a crate of medicine. He's the reason the wait hurts.",
+      "readingFlow": "The three freighters at the top, then Pell's big panel, then across to Samira and down to the two at work.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, 60 percent of the width and a fifth of the height."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Left 60 percent of the page, under panel 1, tall, bleeding off the left side."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right, 40 percent of the width, reaching down beside panels 1 and 2."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, under panel 3, reaching the foot of the page."
+        }
+      ],
+      "lettering": {
+        "strategy": "Pell's long balloon about the ice goes high in panel 2, above the chest; Samira's short answers come from his handset. In panel 3 her one line hangs alone beside the RED lamp. Panel 4 has her orders. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Niko Pell (panel 1), Samira Holt (panels 1 and 2)."
+      }
+    }
   },
   {
     "id": "GWA_I01_P03",
@@ -141,7 +227,7 @@
     "issue": 1,
     "page": 3,
     "title": "Paired",
-    "summary": "Mina and Owen send two matched probes through the same route solution seconds apart. One records the expected centerline; the second records live shear at the same coordinate, proving the contradiction is reproducible across separate hardware.",
+    "summary": "Mina, Owen and Nessa send out twin probes seconds apart. One flies straight through. The other is hit by shear at the very same spot.",
     "setting": "GWA_Command",
     "region": "GWA_Corridor",
     "factions": [
@@ -155,53 +241,101 @@
     ],
     "panelPlan": [
       {
-        "text": "Nessa seats two matched probes in adjacent launch cradles while Mina checks independent timing and Owen loads the same route file into both."
+        "text": "Panel 1 — The probe bay, white walls, navy lockers. Nessa, short light-brown hair, at left, slaps two identical silver probes into side-by-side cradles like a pair of loaves. Owen feeds the same strip of route tape into each. Mina stands by with a stopwatch in each hand."
       },
       {
-        "text": "EXTERIOR SEQUENCE. Probe A and Probe B enter the same corridor line seconds apart."
+        "text": "Panel 2 — Exterior. The two probes go past the RED lamp, one a few lengths behind the other."
       },
       {
-        "text": "On command, the two tracks initially overlap and then separate: one follows the stored centerline, the other bends around a live shear region."
+        "text": "Panel 3 — Exterior. The leading probe runs straight and steady along the middle of the gap. The second, at the very same place, is wrenched sideways and rolled, its tail spark bent into a hook. The stars behind are perfectly calm. Owen's voice, then Mina's."
       },
       {
-        "text": "Mina points to the divergence while Nessa confirms the probes are physically matched."
+        "text": "Panel 4 — Mina, at right, clicks off the second stopwatch and holds both up. Nessa, at left, stares at them, then out the glass, and doesn't like it. Owen looks from one watch to the other."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@starsplit.nessa.reed",
-        "text": "Twins. Same weight, same fuel, same everything."
+        "text": "Twins. Same weight, same fuel, same everything.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.owen.ibarra",
-        "text": "And the same road to fly."
+        "text": "And the same road to fly.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.mina.okafor",
-        "text": "Send them both. If they disagree, it isn't the probes."
+        "text": "Send them both. If they disagree, it isn't the probes.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.owen.ibarra",
-        "text": "First one says it's clear, straight down the middle."
+        "text": "First one says it's clear, straight down the middle.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@starsplit.mina.okafor",
-        "text": "The second one hit shear. That's the rough stuff, the kind that pulls a hull two ways at once."
+        "text": "The second one hit shear. That's the rough stuff, the kind that pulls a hull two ways at once.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@starsplit.nessa.reed",
-        "text": "At the same spot?"
+        "text": "At the same spot?",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@starsplit.mina.okafor",
-        "text": "The same spot, a few seconds later."
+        "text": "The same spot, a few seconds later.",
+        "subtext": "Panel 4"
       }
     ],
     "direction": [
       "GWA_recon-story",
       "GWA_lattice-physical"
     ],
-    "continuityFrom": "GWA_I01_P02"
+    "continuityFrom": "GWA_I01_P02",
+    "pageLayout": {
+      "composition": "montage",
+      "visualPriority": "Two silver twins flying the same line, until one gets thrown.",
+      "readingFlow": "Hands loading at the top, then follow the two probes down through the middle, then the three faces at the bottom.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, 60 percent of the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "A long slanted panel through the middle of the page, bleeding off both sides."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, 60 percent of the width."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "lower left, beside panel 4",
+          "purpose": "plain white page, so the second probe seems to have been flung off it"
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 3 carries the most lettering (2 balloons, Owen Ibarra then Mina Okafor); leave calm space above the heads for it. Panel 2 stays silent. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Owen Ibarra (panel 3)."
+      }
+    }
   },
   {
     "id": "GWA_I01_P04",
@@ -209,7 +343,7 @@
     "issue": 1,
     "page": 4,
     "title": "Make the Ship Innocent",
-    "summary": "Tomas swaps timing and receiver hardware between Mina's sensor chain and a spare rack. The discrepancy remains tied to the corridor volume rather than following any ship-side component.",
+    "summary": "Tomas and Mina swap out every part that could be lying. The mismatch stays. The ship's gear is fine, so it's something outside.",
     "setting": "GWA_SensorBay",
     "region": "GWA_LatticeEdge",
     "factions": [
@@ -222,52 +356,94 @@
     ],
     "panelPlan": [
       {
-        "text": "Mina and Tomas physically remove a receiver/timing module from one rack and replace it with an independent spare. Show connectors, labels and reference marks clearly enough to read as a real test."
+        "text": "Panel 1 — The sensor bay, narrow, white and navy, crammed with racks. Tomas, broad, gray crop, sleeves rolled, at left, sets down a dented yellow-painted rack held together with straps, proud of it. Mina sits cross-legged on the floor among red, blue and white cables with a wrench behind her ear."
       },
       {
-        "text": "They rerun the stored probe returns through the swapped chains while keeping the same external data."
+        "text": "Panel 2 — Close on four hands: Tomas pulls a metal box out of one rack, Mina slides a different one in. Each box has its own small ticking clock face, no numbers."
       },
       {
-        "text": "The disagreement appears on the opposite hardware path, showing that the error did not follow the component."
+        "text": "Panel 3 — Tomas, at left, and Mina, heads side by side, watch one needle on the ugly yellow rack swing over and stop, off center."
       },
       {
-        "text": "Tomas reseats the original module with quiet satisfaction while Mina marks the ship-side cause eliminated."
+        "text": "Panel 4 — Tomas, at right, wipes his hands and pats the good box back into its slot. Mina, at left, isn't looking at the machines any more. She is looking through the little round port at the RED lamp."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@starsplit.tomas.varga",
-        "text": "You wanted the ugly rack."
+        "text": "You wanted the ugly rack.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.mina.okafor",
-        "text": "I wanted something that's never talked to the rest of the ship."
+        "text": "I wanted something that's never talked to the rest of the ship.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.tomas.varga",
-        "text": "You got two clocks, two receivers, and my afternoon."
+        "text": "You got two clocks, two receivers, and my afternoon.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@starsplit.mina.okafor",
-        "text": "Run it."
+        "text": "Run it.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@starsplit.tomas.varga",
-        "text": "It's still there."
+        "text": "It's still there.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@starsplit.mina.okafor",
-        "text": "Our gear's fine, Tomas. It's something out there."
+        "text": "Our gear's fine, Tomas. It's something out there.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@starsplit.tomas.varga",
-        "text": "All right. That was worth an afternoon."
+        "text": "All right. That was worth an afternoon.",
+        "subtext": "Panel 4"
       }
     ],
     "direction": [
       "GWA_recon-story"
     ],
-    "continuityFrom": "GWA_I01_P03"
+    "continuityFrom": "GWA_I01_P03",
+    "pageLayout": {
+      "composition": "grid",
+      "visualPriority": "Two people on the floor with a machine in pieces, enjoying each other's company.",
+      "readingFlow": "Two rows of two, read straight across, with the wide friendly panel first.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Upper left, 60 percent of the width and half the height."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower left, 40 percent of the width."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, 60 percent of the width."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1 has two balloons over the cluttered racks, Tomas's first. Panel 2 is hands only, so put its two balloons along the top edge. Mina's finding in panel 4 comes before Tomas's grumble, which ends the page low at the right."
+      }
+    }
   },
   {
     "id": "GWA_I01_P05",
@@ -275,7 +451,7 @@
     "issue": 1,
     "page": 5,
     "title": "The Stars Do Not Move",
-    "summary": "Nessa and Mina compare direct optical references with active survey returns. Outside the corridor the star reference agrees; through the corridor the apparent route geometry shifts while the distant stars themselves remain stable.",
+    "summary": "Nessa's star stays exactly where it should be. The road doesn't. It has slid sideways, and it's still going. This one never used to do that.",
     "setting": "GWA_Command",
     "region": "GWA_Corridor",
     "factions": [
@@ -289,34 +465,38 @@
     ],
     "panelPlan": [
       {
-        "text": "Nessa suppresses nonessential overlays and establishes a clean optical sightline past the beacon structure. Keep the view practical rather than romantic."
+        "text": "Panel 1 — Nessa, at left, leans right up against the forward glass and shuts one eye, thumb held out at arm's length, lining up one bright white star with the top of the beacon tower."
       },
       {
-        "text": "Mina pins two distant stars as independent references while Owen projects the active route geometry between them."
+        "text": "Panel 2 — Seen from behind the chart glass, with real stars showing through it. One white star sits exactly where a small cross has been drawn in grease pencil. Beside it the glowing violet thread of the road has slid sideways and left a faint smear of where it was. Owen's hand has followed it halfway across the glass."
       },
       {
-        "text": "The stars remain fixed while the active route solution visibly slides relative to those references."
+        "text": "Panel 3 — Mina, arms folded, nose nearly on the glass, offended by it."
       },
       {
-        "text": "END BEAT. Three crew members see the same physical disagreement through different systems."
+        "text": "Panel 4 — Nessa, at left, turns around from her star. Owen, at right, says nothing. He is rubbing the side of his thumb, where a pen would sit."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@starsplit.nessa.reed",
-        "text": "There's my star. It hasn't moved."
+        "text": "There's my star. It hasn't moved.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.owen.ibarra",
-        "text": "The road has. It's slid over, and it's still going."
+        "text": "The road has. It's slid over, and it's still going.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@starsplit.mina.okafor",
-        "text": "Roads don't do that."
+        "text": "Roads don't do that.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@starsplit.nessa.reed",
-        "text": "This one never used to. Pell says he's flown it half asleep."
+        "text": "This one never used to. Pell says he's flown it half asleep.",
+        "subtext": "Panel 4"
       }
     ],
     "direction": [
@@ -324,7 +504,42 @@
       "GWA_lattice-physical",
       "GWA_ship-continuity"
     ],
-    "continuityFrom": "GWA_I01_P04"
+    "continuityFrom": "GWA_I01_P04",
+    "pageLayout": {
+      "composition": "open",
+      "visualPriority": "One white star that stays put, and a violet thread sliding away from it.",
+      "readingFlow": "Nessa's star at the top, then down the wide open middle, then the two faces at the bottom, left to right.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, half the width."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The middle half of the page, no borders, bleeding off both sides into black."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower left, 40 percent of the width."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, 60 percent of the width."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 4 carries the most lettering (1 balloon, Nessa Reed); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "GWA_I01_P06",
@@ -332,7 +547,7 @@
     "issue": 1,
     "page": 6,
     "title": "Edge In",
-    "summary": "Samira orders Ghostwind Arrow to the verified edge of the low-tension volume without entering the disputed centerline. The crew begins local ranging from inside the field instead of trusting the remote solution.",
+    "summary": "Samira has Nessa bring the ship up to the last lamp by hand, and no farther. From there Mina can listen for the road itself.",
     "setting": "GWA_Command",
     "region": "GWA_Corridor",
     "factions": [
@@ -347,42 +562,48 @@
     ],
     "panelPlan": [
       {
-        "text": "EXTERIOR. Ghostwind Arrow leaves the safe holding point and approaches the red beacon line at low speed, tiny against the transit infrastructure."
+        "text": "Panel 1 — Exterior. The beacon towers climb the panel, each with a RED lamp, up toward a plain black gap at the top. Ghostwind Arrow, thin as a needle, has crept level with the last one. A little steam-white puff from her nose stops her there."
       },
       {
-        "text": "COMMAND. Owen calls verified local margins; Nessa flies manual reference checks; Mina watches live shear instead of the stored route."
+        "text": "Panel 2 — Samira stands behind Nessa's seat, at left, a hand on its back. Nessa flips a guard over one switch, cracks her knuckles and takes the stick in both hands."
       },
       {
-        "text": "Samira stops the ship before the disputed centerline and holds it there."
+        "text": "Panel 3 — Owen with his palm flat on the hull wall, feeling for a tremble. There isn't one. He keeps the hand there."
       },
       {
-        "text": "END BEAT. A local ranging pulse leaves Ghostwind Arrow from inside the edge volume."
+        "text": "Panel 4 — Mina at her station, at left, headphones on, eyes shut, finger over a big worn key. Samira bends down beside her. Outside the glass, one soft white ring of light spreads from the ship's nose into the gap."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@starsplit.samira.holt",
-        "text": "Take us up to the last lamp, Nessa. No farther."
+        "text": "Take us up to the last lamp, Nessa. No farther.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@starsplit.nessa.reed",
-        "text": "By hand, or do I let the map steer?"
+        "text": "By hand, or do I let the map steer?",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@starsplit.samira.holt",
-        "text": "By hand."
+        "text": "By hand.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@starsplit.owen.ibarra",
-        "text": "It's calm here. For now."
+        "text": "It's calm here. For now.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@starsplit.mina.okafor",
-        "text": "I'm ready to listen."
+        "text": "I'm ready to listen.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@starsplit.samira.holt",
-        "text": "Go ahead, Mina. Show me where the road is."
+        "text": "Go ahead, Mina. Show me where the road is.",
+        "subtext": "Panel 4"
       }
     ],
     "direction": [
@@ -390,7 +611,42 @@
       "GWA_lattice-physical",
       "GWA_ship-continuity"
     ],
-    "continuityFrom": "GWA_I01_P05"
+    "continuityFrom": "GWA_I01_P05",
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "The thin white ship creeping up to the last red lamp and stopping dead.",
+      "readingFlow": "The tall picture on the left, then down the right column.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Tall panel, the left 45 percent of the page, full height."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Right, middle."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 2 carries the most lettering (3 balloons, Samira Holt then Nessa Reed); leave calm space above the heads for it. Panel 1 stays silent. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "GWA_I01_P07",
@@ -398,7 +654,7 @@
     "issue": 1,
     "page": 7,
     "title": "Two Tracks",
-    "summary": "The local ranging pulse returns with a second, weaker track that describes the old centerline at the same time the live track bends away from it. The crew has its first direct evidence that two route solutions are being observed in the same volume.",
+    "summary": "The road answers with two lines: a strong one that bends away, and a faint one going straight on. Mina won't promise there's a road under both.",
     "setting": "GWA_Command",
     "region": "GWA_Corridor",
     "factions": [
@@ -412,49 +668,90 @@
     ],
     "panelPlan": [
       {
-        "text": "Mina's local ranging return draws one strong live track and one weaker track. Make confidence/strength visibly different rather than showing identical ghost copies."
+        "text": "Panel 1 — Seen through the chart glass from the far side, so the crew look out at us past it but have eyes only for the lines. One thick, bright violet thread bends off to the right. A second, thin as a hair and nearly gone, runs straight on. Owen, at left, traces the bright one; Samira leans in between him and Mina."
       },
       {
-        "text": "Owen checks the weak track against the stored historic centerline and finds the shapes match."
+        "text": "Panel 2 — Mina holds one finger on each line, spread, careful."
       },
       {
-        "text": "Samira asks whether the weak track is another usable path or merely another answer being returned by the volume."
+        "text": "Panel 3 — Samira, at left, isn't looking at the glass now. She nods toward the side port, where Pell's green-and-white freighter waits. Mina follows her eyes."
       },
       {
-        "text": "Mina refuses to decide before another test."
+        "text": "Panel 4 — Samira straightens up and lets go of the glass. She has left a handprint on it."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@starsplit.owen.ibarra",
-        "text": "I've got a road. It bends off to the right. And there's another one, very faint, going straight on."
+        "text": "I've got a road. It bends off to the right. And there's another one, very faint, going straight on.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.samira.holt",
-        "text": "Two roads?"
+        "text": "Two roads?",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.mina.okafor",
-        "text": "Two lines. I can't promise you there's a road under both of them."
+        "text": "Two lines. I can't promise you there's a road under both of them.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@starsplit.samira.holt",
-        "text": "What's the difference, to Pell?"
+        "text": "What's the difference, to Pell?",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@starsplit.mina.okafor",
-        "text": "On one of them he gets through. The other one just looks like he would."
+        "text": "On one of them he gets through. The other one just looks like he would.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@starsplit.samira.holt",
-        "text": "Find out which is which."
+        "text": "Find out which is which.",
+        "subtext": "Panel 4"
       }
     ],
     "direction": [
       "GWA_recon-story",
       "GWA_lattice-physical"
     ],
-    "continuityFrom": "GWA_I01_P06"
+    "continuityFrom": "GWA_I01_P06",
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "Two threads on the glass, one strong and one faint, and three people who each want something different from them.",
+      "readingFlow": "The big glass first, then left to right through the faces, and down.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Upper 50 percent of the page, bleeding off the top and right."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower left."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower middle."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower right."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1 carries the most lettering (2 balloons, Owen Ibarra then Samira Holt); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "GWA_I01_P08",
@@ -462,7 +759,7 @@
     "issue": 1,
     "page": 8,
     "title": "The Old Solution",
-    "summary": "The crew retrieves the corridor's previous survey record and discovers that the weak present-day track matches a route certified during an earlier stable interval before the corridor was closed for drift.",
+    "summary": "Owen knows the faint line. It's the old road, and he drew it. It was the first map he ever signed. Samira asks if he'd sign it today, and he can't answer.",
     "setting": "GWA_Command",
     "region": "GWA_LatticeEdge",
     "factions": [
@@ -476,41 +773,80 @@
     ],
     "panelPlan": [
       {
-        "text": "Owen opens the prior survey geometry as a simple reference overlay while Mina keeps the current local return beside it."
+        "text": "Panel 1 — Owen, at left, has stopped with his hand halfway to the faint thread on the chart glass. Mina looks at his face instead of the glass."
       },
       {
-        "text": "The weak present-day track and archived route align closely enough to be unmistakable."
+        "text": "Panel 2 — Owen kneels at a flat drawer under his station and pulls out a big, soft, much-folded paper chart, blue lines on white."
       },
       {
-        "text": "A concise archive marker establishes that the route was later closed for drift. Avoid long readable history text."
+        "text": "Panel 3 — The chart held up against the chart glass, lit from behind. Its hand-drawn blue line lies exactly along the faint violet thread. In the worn corner, under Owen's thumb, is a scrawl of ink, too rubbed to read."
       },
       {
-        "text": "Samira looks from the old route to the live route, understanding that a previously safe answer is physically contaminating the present measurement."
+        "text": "Panel 4 — Samira, at left, watches him across the glass, kindly and without letting him off. Owen looks at the chart in his hands and doesn't say anything. Mina, between them, looks from one to the other."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@starsplit.owen.ibarra",
-        "text": "I know that faint one. That's the old road, from before they closed it."
+        "text": "I know that faint one. That's the old road, from before they closed it.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.mina.okafor",
-        "text": "You're sure?"
+        "text": "You're sure?",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.owen.ibarra",
-        "text": "I drew it. It was the first one they ever let me sign. Then it started to wander, and they shut it, and I never came back to look."
+        "text": "I drew it. It was the first one they ever let me sign. Then it started to wander, and they shut it, and I never came back to look.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@starsplit.samira.holt",
-        "text": "Would you sign it today, Owen?"
+        "text": "Would you sign it today, Owen?",
+        "subtext": "Panel 4"
       }
     ],
     "direction": [
       "GWA_recon-story",
       "GWA_lattice-physical"
     ],
-    "continuityFrom": "GWA_I01_P07"
+    "continuityFrom": "GWA_I01_P07",
+    "pageLayout": {
+      "composition": "quiet",
+      "visualPriority": "The worn corner of an old chart, with Owen's own mark on it from when he was young.",
+      "readingFlow": "Three small panels down and across, ending on the one still, wide picture where nobody answers.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, half the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right, half the width."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Middle, 80 percent of the width, set to the left."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower 35 percent of the page, bleeding off both sides."
+        }
+      ],
+      "lettering": {
+        "strategy": "Owen's long balloon sits in the white beside and above the chart in panel 3, in two joined halves. Samira's question is alone in panel 4 with plenty of dark around it, and nobody answers."
+      }
+    }
   },
   {
     "id": "GWA_I01_P09",
@@ -518,7 +854,7 @@
     "issue": 1,
     "page": 9,
     "title": "Not a Playback",
-    "summary": "Tomas rules out a data-cache or beacon playback. The weak route appears in raw local ranging before the signal reaches any archive or traffic system, meaning the duplicate solution is a property of the volume itself.",
+    "summary": "Tomas unhooks the computer that holds Owen's old map and asks the road again. The faint line comes back anyway. The road kept it.",
     "setting": "GWA_SensorBay",
     "region": "GWA_LatticeEdge",
     "factions": [
@@ -531,49 +867,90 @@
     ],
     "panelPlan": [
       {
-        "text": "Tomas disconnects the local ranging path from external traffic, archive and beacon-data feeds while Mina watches raw acquisition directly at the receiver."
+        "text": "Panel 1 — The sensor bay. Tomas, at left, holds up the end of a thick gray cable he has just yanked from the wall, very pleased with himself. The old yellow rack stands alone in the middle of the floor. Mina crouches in front of it."
       },
       {
-        "text": "They send a fresh pulse with the network path physically isolated."
+        "text": "Panel 2 — Mina presses a big worn key with her thumb. A white ring of light goes out past the round port."
       },
       {
-        "text": "The weak historic-shaped return appears again in raw local acquisition."
+        "text": "Panel 3 — Close on the yellow rack: a pen on a paper drum draws one strong curve and, beside it, one faint straight line. Tomas's thumb is at one edge of the paper, Mina's at the other."
       },
       {
-        "text": "Tomas points to the visibly disconnected external feed as the decisive negative result."
+        "text": "Panel 4 — Tomas, at left, looks at the unplugged cable in his fist, then at the paper. The joke has gone out of him. Mina stands with the strip of paper running through her fingers to the floor and looks up at the hull, as if she could see through it to the road outside."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@starsplit.tomas.varga",
-        "text": "Owen's old map is in our computer, so I've unhooked the computer. This machine's never heard of him."
+        "text": "Owen's old map is in our computer, so I've unhooked the computer. This machine's never heard of him.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.mina.okafor",
-        "text": "Ask it again."
+        "text": "Ask it again.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@starsplit.tomas.varga",
-        "text": "There."
+        "text": "There.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@starsplit.mina.okafor",
-        "text": "The same faint line."
+        "text": "The same faint line.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@starsplit.tomas.varga",
-        "text": "Well, it didn't get that off our computer."
+        "text": "Well, it didn't get that off our computer.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@starsplit.mina.okafor",
-        "text": "No. The road kept it."
+        "text": "No. The road kept it.",
+        "subtext": "Panel 4"
       }
     ],
     "direction": [
       "GWA_recon-story",
       "GWA_lattice-physical"
     ],
-    "continuityFrom": "GWA_I01_P08"
+    "continuityFrom": "GWA_I01_P08",
+    "pageLayout": {
+      "composition": "grid",
+      "visualPriority": "A fat gray cable hanging loose from Tomas's fist while the needle moves anyway.",
+      "readingFlow": "Three small panels down the left, against the tall one at right.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, 55 percent of the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Middle left."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower left."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Tall panel, right 45 percent of the page, full height."
+        }
+      ],
+      "lettering": {
+        "strategy": "Tomas's opening line is the longest; give it the upper wall of panel 1. Panel 3 has two tiny balloons, Tomas then Mina. Mina's last line falls low in panel 4, by itself."
+      }
+    }
   },
   {
     "id": "GWA_I01_P10",
@@ -581,7 +958,7 @@
     "issue": 1,
     "page": 10,
     "title": "Three Pulses",
-    "summary": "Mina designs a coded ranging test with an uneven three-pulse interval. The live return preserves the new pattern; the weak historic track does not, separating current geometry from a persistent field echo.",
+    "summary": "Mina makes up a knock nobody has used here: short, long, short. The strong line knocks back. Owen's doesn't. It's an echo, with nothing there to fly on.",
     "setting": "GWA_Command",
     "region": "GWA_Corridor",
     "factions": [
@@ -595,49 +972,92 @@
     ],
     "panelPlan": [
       {
-        "text": "Mina manually sets a visibly uneven three-pulse sequence rather than a standard repeating ping."
+        "text": "Panel 1 — Mina, at left, taps the big worn key with one finger: her hand is shown three times in a soft blur, quick, held, quick. Owen leans on the console beside her, chin on his fists."
       },
       {
-        "text": "EXTERIOR. Three ranging pulses enter the corridor at the odd cadence."
+        "text": "Panel 2 — Exterior. Ghostwind Arrow, thin and white at the lower left, beside the last RED lamp. From her nose three rings of soft white light travel out into the gap in a row: small, large, small."
       },
       {
-        "text": "The strong live return repeats the odd cadence. The weak route response persists with its own older structure instead of encoding Mina's new signature."
+        "text": "Panel 3 — The chart glass. On the thick bright thread, three beads of light have come back: small, large, small. The faint straight thread beside it is bare. Owen's finger is on the bare one."
       },
       {
-        "text": "Owen identifies persistent echo behavior while Samira asks only what the result changes operationally."
+        "text": "Panel 4 — Samira, at left, has asked him with just his name. Owen takes his finger off the glass. This is his answer to the question from before, and it costs him something."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@starsplit.mina.okafor",
-        "text": "Short, long, short. It's a knock nobody's ever used out here."
+        "text": "Short, long, short. It's a knock nobody's ever used out here.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.owen.ibarra",
-        "text": "And if they both knock back, there are two roads."
+        "text": "And if they both knock back, there are two roads.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.mina.okafor",
-        "text": "And if only one does, there's a road and an echo."
+        "text": "And if only one does, there's a road and an echo.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.owen.ibarra",
-        "text": "The strong one knocked back. Mine didn't."
+        "text": "The strong one knocked back. Mine didn't.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@starsplit.samira.holt",
-        "text": "Owen?"
+        "text": "Owen?",
+        "subtext": "Panel 4"
       },
       {
-        "handle": "@starsplit.mina.okafor",
-        "text": "It's an echo. There's nothing there to fly on."
+        "handle": "@starsplit.owen.ibarra",
+        "text": "It's an echo. There's nothing there to fly on.",
+        "subtext": "Panel 4"
       }
     ],
     "direction": [
       "GWA_recon-story",
       "GWA_lattice-physical"
     ],
-    "continuityFrom": "GWA_I01_P09"
+    "continuityFrom": "GWA_I01_P09",
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "Three rings of light going out into the dark: a small one, a big one, a small one. The reader will need to know this knock again.",
+      "readingFlow": "Mina's hand at the top left, out along the three rings, then down to the insets for the answer.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, half the width."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Full page behind everything, mostly black. The rings run from the ship at lower left toward the upper right."
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Inset at the lower middle.",
+          "insetOf": 2
+        },
+        {
+          "panel": 4,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Inset at the lower right.",
+          "insetOf": 2
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1 carries the most lettering (3 balloons, Mina Okafor then Owen Ibarra); leave calm space above the heads for it. Panel 2 stays silent. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "GWA_I01_P11",
@@ -645,7 +1065,7 @@
     "issue": 1,
     "page": 11,
     "title": "What We Know",
-    "summary": "The crew states a bounded conclusion: the corridor re-expresses part of an older route geometry strongly enough to contaminate ordinary survey interpretation, while a separate live low-tension path still exists. The mechanism remains unknown.",
+    "summary": "The real road is narrow and off to the side, but every map out here still shows the old one, Pell's too. They don't know why, and Samira means to tell him so.",
     "setting": "GWA_Command",
     "region": "GWA_Corridor",
     "factions": [
@@ -660,42 +1080,48 @@
     ],
     "panelPlan": [
       {
-        "text": "Command-deck working huddle. Keep the old weak path and live strong path visible as simple spatial curves rather than walls of text."
+        "text": "Panel 1 — The back of the command deck, a tiny fold-down table with four mugs, red, white, blue and chipped green. Mina, at left, has laid a bent spoon beside a straight pencil to show the two roads. Owen, chin on his chest, turns the pencil with one finger. Tomas sits on a toolbox. Samira stands, back against the wall, listening."
       },
       {
-        "text": "Mina states the observation; Owen states the navigation implication; Tomas states what has been eliminated."
+        "text": "Panel 2 — Close on Owen, looking over his shoulder through the side port at Pell's freighter."
       },
       {
-        "text": "Samira separates mechanism from decision by asking whether they understand why the volume retains the old path."
+        "text": "Panel 3 — Samira, at left, asks. Mina lifts both hands off the table, empty."
       },
       {
-        "text": "Mina answers no without embarrassment. Samira explicitly prevents speculation from entering the report."
+        "text": "Panel 4 — Samira picks up the pencil and puts it in her pocket. She's already on her way to the radio."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@starsplit.mina.okafor",
-        "text": "The real one's off to the side, and it's narrow. But every map on every ship out here still shows the old one."
+        "text": "The real one's off to the side, and it's narrow. But every map on every ship out here still shows the old one.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.tomas.varga",
-        "text": "Pell's too."
+        "text": "Pell's too.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.owen.ibarra",
-        "text": "It'll look like home to him. It'll look like home on everything he's got."
+        "text": "It'll look like home to him. It'll look like home on everything he's got.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@starsplit.samira.holt",
-        "text": "Do we know why it's doing this?"
+        "text": "Do we know why it's doing this?",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@starsplit.mina.okafor",
-        "text": "No."
+        "text": "No.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@starsplit.samira.holt",
-        "text": "I'll tell him that, too."
+        "text": "I'll tell him that, too.",
+        "subtext": "Panel 4"
       }
     ],
     "direction": [
@@ -703,7 +1129,42 @@
       "GWA_lattice-physical",
       "GWA_ship-continuity"
     ],
-    "continuityFrom": "GWA_I01_P10"
+    "continuityFrom": "GWA_I01_P10",
+    "pageLayout": {
+      "composition": "quiet",
+      "visualPriority": "Four people around a small table, tired, with mugs, working out how to tell a man bad news.",
+      "readingFlow": "Read across the wide table picture, then left to right through the row, and end on Samira alone.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Upper half of the page, bleeding off the top and both sides."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower left."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower middle."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower right."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1 carries the most lettering (2 balloons, Mina Okafor then Tomas Varga); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "GWA_I01_P12",
@@ -711,7 +1172,7 @@
     "issue": 1,
     "page": 12,
     "title": "The Cost of Waiting",
-    "summary": "Niko Pell reports that the relief convoy can hold, but every delay consumes margin at the destination. Samira tells him the route remains red while Ghostwind Arrow determines whether supervised transit is possible without public certification.",
+    "summary": "The ice might last till tonight. Pell has flown that road since before it had lamps, and he wants to go. Samira tells him what he's looking at is an echo, and asks him to wait till the ice goes.",
     "setting": "GWA_Command",
     "region": "GWA_VergeApproach",
     "factions": [
@@ -721,46 +1182,53 @@
     "characters": [
       "GWA_SamiraHolt",
       "GWA_NikoPell",
+      "GWA_OwenIbarra",
       "GWA_MinaOkafor"
     ],
     "panelPlan": [
       {
-        "text": "Pell's comm view includes cargo handlers checking refrigeration and power status aboard a Verge freighter, making time pressure material."
+        "text": "Panel 1 — Pell's cockpit. He has the lid of the white ice chest open a hand's width and his bare fingers on what's left of the ice, slush around small blue-capped bottles. The red bucket is half full. He speaks into the handset without shouting, which is worse. Out of his front glass: the RED lamp."
       },
       {
-        "text": "Samira distinguishes reopening the route from escorting a supervised transit."
+        "text": "Panel 2 — Samira in her chair, at left, handset up. Owen stands beside her, close, where he can hear every word, looking at the floor."
       },
       {
-        "text": "Pell accepts the distinction but asks for the earliest usable answer."
+        "text": "Panel 3 — Pell closes the lid very gently and looks straight ahead at the black gap past the RED lamp, one hand on his throttle."
       },
       {
-        "text": "Mina hears the exchange while preparing new local probes, linking technical work to the people waiting."
+        "text": "Panel 4 — Samira, profile, facing him across the white gutter. Behind her, out of focus, Mina is already pulling a rack of small probes off the wall."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@starsplit.niko.pell",
-        "text": "The ice might last till tonight. After that, the medicine's no good to anybody. Captain, I've flown that road since before it had lamps on it. Let me go."
+        "text": "The ice might last till tonight. After that, the medicine's no good to anybody. Captain, I've flown that road since before it had lamps on it. Let me go.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.samira.holt",
-        "text": "That road isn't there anymore, Niko."
+        "text": "That road isn't there anymore, Niko.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@starsplit.niko.pell",
-        "text": "I'm looking right at it."
+        "text": "I'm looking right at it.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@starsplit.samira.holt",
-        "text": "That's an echo you're looking at. The man who drew that road is standing next to me, and he won't fly it."
+        "text": "That's an echo you're looking at. The man who drew that road is standing next to me, and he won't fly it.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@starsplit.niko.pell",
-        "text": "Find me one that is there. Or I'll take my chances with this one."
+        "text": "Find me one that is there. Or I'll take my chances with this one.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@starsplit.samira.holt",
-        "text": "Give me till the ice goes."
+        "text": "Give me till the ice goes.",
+        "subtext": "Panel 4"
       }
     ],
     "direction": [
@@ -768,7 +1236,42 @@
       "GWA_ship-continuity"
     ],
     "continuityFrom": "GWA_I01_P11",
-    "promptIncludeFactions": true
+    "promptIncludeFactions": true,
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "Pell with his hand on the ice chest, asking to be let go.",
+      "readingFlow": "Pell at the upper left, across to Samira and Owen, then down to the pair at the foot that face each other across the gutter.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Upper left, 60 percent of the width and 55 percent of the height."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right, 40 percent of the width, the same height."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right."
+        }
+      ],
+      "lettering": {
+        "strategy": "Pell's first balloon is long; split it in two joined parts, upper left and right of his head. In panel 2 Samira, Pell from her handset, Samira: keep them stacked on her side and leave Owen's face clear. Panels 3 and 4 hold one balloon each, facing. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Niko Pell (panel 2)."
+      }
+    }
   },
   {
     "id": "GWA_I01_P13",
@@ -776,7 +1279,7 @@
     "issue": 1,
     "page": 13,
     "title": "Local Only",
-    "summary": "Mina and Owen stop using the historic centerline entirely and build a local live map from independent probes positioned across the corridor mouth. The resulting safe volume is offset and narrower than the old route.",
+    "summary": "They throw out the old line and feel for the real one with small probes. The road they find is half as wide as Owen's was.",
     "setting": "GWA_Command",
     "region": "GWA_Corridor",
     "factions": [
@@ -790,49 +1293,90 @@
     ],
     "panelPlan": [
       {
-        "text": "Nessa deploys several small reference probes around the corridor mouth instead of sending them all down the center."
+        "text": "Panel 1 — The chart glass, close. Owen, at left, looks away while Mina's sleeve wipes the faint straight thread off the glass. The bright one stays."
       },
       {
-        "text": "Owen connects only strong live returns, constructing a new local corridor shape that visibly bends away from the weak historic path."
+        "text": "Panel 2 — Exterior. Six little silver probes with white lamps hang spread across the mouth of the gap. One floats steady; another is being thrown about like a cork. The steady ones mark out a crooked, narrow lane bending off to the right, and Ghostwind Arrow waits at its foot. Nessa's voice, then Owen's, come from the ship."
       },
       {
-        "text": "Mina checks each segment against independent probe timing so no single source owns the solution."
+        "text": "Panel 3 — Mina calls out from headphones; Nessa, at left beside her, eases a small lever to the right with two fingers."
       },
       {
-        "text": "END BEAT. The new safe volume is narrower and offset, with the old echo still visible but visually subordinate."
+        "text": "Panel 4 — Owen holds his finger and thumb apart against the glass, measuring the new lane, then holds the same gap up to his eye. It's very small."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@starsplit.owen.ibarra",
-        "text": "Take my old line off there. I don't want to look at it."
+        "text": "Take my old line off there. I don't want to look at it.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.mina.okafor",
-        "text": "It's gone."
+        "text": "It's gone.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.nessa.reed",
-        "text": "The second probe says it's calm over here."
+        "text": "The second probe says it's calm over here.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@starsplit.owen.ibarra",
-        "text": "The third one's getting tossed around. Move it right a little."
+        "text": "The third one's getting tossed around. Move it right a little.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@starsplit.mina.okafor",
-        "text": "There. They all agree."
+        "text": "There. They all agree.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@starsplit.owen.ibarra",
-        "text": "It's half as wide as mine was. He's going to hate it."
+        "text": "It's half as wide as mine was. He's going to hate it.",
+        "subtext": "Panel 4"
       }
     ],
     "direction": [
       "GWA_recon-story",
       "GWA_lattice-physical"
     ],
-    "continuityFrom": "GWA_I01_P12"
+    "continuityFrom": "GWA_I01_P12",
+    "pageLayout": {
+      "composition": "freeform",
+      "visualPriority": "A handful of tiny probes hung across the dark like lanterns, with a crooked road taking shape between them.",
+      "readingFlow": "Owen rubs out his line, the probes scatter outward, and the new road runs down the page to his face.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, 45 percent of the width."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The middle of the page, no border, bleeding off the right side and running down behind the other panels."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, overlapping the edge of panel 2."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, 45 percent of the width."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 2 carries the most lettering (2 balloons, Nessa Reed then Owen Ibarra); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Nessa Reed (panel 2)."
+      }
+    }
   },
   {
     "id": "GWA_I01_P14",
@@ -840,7 +1384,7 @@
     "issue": 1,
     "page": 14,
     "title": "It Moves",
-    "summary": "Before the crew can declare a supervised path, the live low-tension curve shifts again. The motion appears periodic rather than random, leading Owen to compare it with local Lattice-tide timing.",
+    "summary": "Now the good road is moving. Owen thinks a tide drags it over and lets it go. Samira tells him to call the next one before it comes, while Pell's ice melts.",
     "setting": "GWA_Command",
     "region": "GWA_Corridor",
     "factions": [
@@ -854,61 +1398,123 @@
     ],
     "panelPlan": [
       {
-        "text": "The newly mapped live curve visibly drifts across fixed local probes while the probes themselves hold position."
+        "text": "Panel 1 — Mina jumps back from the chart glass with her hands up as if it were hot. Across it the bright thread is sliding."
       },
       {
-        "text": "Mina calls the shift; Owen compares it against a simple local tide-phase reference."
+        "text": "Panel 2 — Exterior. The six white-lamped probes hold still, and the space between them ripples: the stars seen through it lean over to the right, all together. Owen's voice, one word; Mina's, two."
       },
       {
-        "text": "The next movement lands near the predicted phase, turning 'unstable' into a testable periodic hypothesis."
+        "text": "Panel 3 — Owen, at left, rocks a flat blue tray on his knees; the water in it climbs one side and drags a floating pencil across. Samira watches the pencil. On the glass behind them the bright thread has done the same."
       },
       {
-        "text": "Samira prevents a premature rule and orders one more complete cycle."
+        "text": "Panel 4 — Mina's face, close, across the tray from Owen. She isn't being unkind. His hand has gone still on the rim."
+      },
+      {
+        "text": "Panel 5 — Samira pulls down the jump seat beside Owen's station and sits. She's staying."
+      },
+      {
+        "text": "Panel 6 — Mina, at left, looks out of the side port at the green-and-white freighter. Samira, at right, has looked already. She keeps her eyes on the water in the tray."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@starsplit.mina.okafor",
-        "text": "It's moving! The good one's moving!"
+        "text": "It's moving! The good one's moving!",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.owen.ibarra",
-        "text": "Wait."
+        "text": "Wait.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@starsplit.mina.okafor",
-        "text": "For what?"
+        "text": "For what?",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@starsplit.owen.ibarra",
-        "text": "There's a tide out here. It comes through and drags the road over with it, and then it lets go."
+        "text": "There's a tide out here. It comes through and drags the road over with it, and then it lets go.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@starsplit.mina.okafor",
-        "text": "You'd bet Pell's medicine on that?"
+        "text": "You'd bet Pell's medicine on that?",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@starsplit.owen.ibarra",
-        "text": "It moved right when the tide did. That's all I can swear to."
+        "text": "It moved right when the tide did. That's all I can swear to.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@starsplit.samira.holt",
-        "text": "Call the next one before it comes, Owen. We sit here and find out if you're right."
+        "text": "Call the next one before it comes, Owen. We sit here and find out if you're right.",
+        "subtext": "Panel 5"
       },
       {
         "handle": "@starsplit.mina.okafor",
-        "text": "That's his ice melting, Captain."
+        "text": "That's his ice melting, Captain.",
+        "subtext": "Panel 6"
       },
       {
         "handle": "@starsplit.samira.holt",
-        "text": "I know it is."
+        "text": "I know it is.",
+        "subtext": "Panel 6"
       }
     ],
     "direction": [
       "GWA_recon-story",
       "GWA_lattice-physical"
     ],
-    "continuityFrom": "GWA_I01_P13"
+    "continuityFrom": "GWA_I01_P13",
+    "pageLayout": {
+      "composition": "grid",
+      "visualPriority": "Owen being asked to bet, with somebody else's medicine on the table.",
+      "readingFlow": "Six quick panels, three rows of two; the last row slows down.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Top left, narrow."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top right, wide."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "medium",
+          "placement": "Middle left, wide."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Middle right, narrow."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom left, half the width."
+        },
+        {
+          "panel": 6,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom right, half the width."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 4 carries the most lettering (2 balloons, Mina Okafor then Owen Ibarra); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Owen Ibarra (panel 2)."
+      }
+    }
   },
   {
     "id": "GWA_I01_P15",
@@ -916,8 +1522,8 @@
     "issue": 1,
     "page": 15,
     "title": "Observed Twice",
-    "summary": "A second full tide cycle repeats the corridor's lateral movement within usable tolerance. The crew now has a reproducible operating period without claiming to understand the echo mechanism.",
-    "setting": "GWA_Command",
+    "summary": "Pell has moved all the ice to the medicine, so the food is going. The tide comes again, and this time Owen calls it before it moves. Nessa can fly that. They'll go first.",
+    "setting": "GWA_VergerouteStaging",
     "region": "GWA_Corridor",
     "factions": [
       "GWA_FleetRecon",
@@ -927,50 +1533,58 @@
       "GWA_SamiraHolt",
       "GWA_MinaOkafor",
       "GWA_OwenIbarra",
-      "GWA_NessaReed"
+      "GWA_NessaReed",
+      "GWA_NikoPell"
     ],
     "panelPlan": [
       {
-        "text": "Quiet time-sequence across fixed probes, stars and beacon structure while the live corridor curve shifts and returns through the same phase."
+        "text": "Panel 1 — Pell's freighter hold. Pell, sleeves wet, at left, packs a last scoop of ice around the white chest. Beside him two of his crew stand by crates of lettuce and fish gone limp and gray, handkerchiefs at their noses. He speaks into the handset on his shoulder."
       },
       {
-        "text": "Mina marks the second matching position; Owen compares the two live cycles."
+        "text": "Panel 2 — Exterior, the same view three times: the RED lamp, the six white-lamped probes, the stars. In the first slice the lane bends right; in the second it has swung farther over; in the third it's back. Reflected faintly in the glass of the last slice, Owen has raised one finger, a moment early. Mina's voice, then his."
       },
       {
-        "text": "Nessa converts the moving curve into a pilotable entry and exit timing with visible margins."
+        "text": "Panel 3 — Nessa, at left, has followed the whole swing with her flat hand, tilting it like a wing. She's sure. Owen looks at that hand."
       },
       {
-        "text": "Samira asks whether the crew is ready to risk Ghostwind Arrow before any civilian ship."
+        "text": "Panel 4 — Samira, at left, one eyebrow up, asks it from the jump seat. Nessa is already doing up her straps and nods toward the freighters."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@starsplit.niko.pell",
-        "text": "We've put all the ice on the medicine. The food's going. I just want you to know what you're spending."
+        "text": "We've put all the ice on the medicine. The food's going. I just want you to know what you're spending.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.mina.okafor",
-        "text": "There it goes. The same way as before, right on the tide."
+        "text": "There it goes. The same way as before, right on the tide.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@starsplit.owen.ibarra",
-        "text": "No surprises, Captain. I called it."
+        "text": "No surprises, Captain. I called it.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@starsplit.nessa.reed",
-        "text": "I can fly that."
+        "text": "I can fly that.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@starsplit.samira.holt",
-        "text": "With nobody ahead of you?"
+        "text": "With nobody ahead of you?",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@starsplit.nessa.reed",
-        "text": "Better me than a man with a load of medicine."
+        "text": "Better me than a man with a load of medicine.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@starsplit.samira.holt",
-        "text": "Tell him we're going in."
+        "text": "Tell him we're going in.",
+        "subtext": "Panel 4"
       }
     ],
     "direction": [
@@ -978,7 +1592,41 @@
       "GWA_lattice-physical",
       "GWA_ship-continuity"
     ],
-    "continuityFrom": "GWA_I01_P14"
+    "pageLayout": {
+      "composition": "montage",
+      "visualPriority": "The same strip of space, three times, with the road swinging over and back like a slow door.",
+      "readingFlow": "Pell's panel, then left to right across the three slices of time, then down to the people, and out.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, half the width."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The middle 40 percent of the page: one wide view cut into three upright slices by thin white gutters, bleeding off both sides."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, half the width."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, half the width."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 4 carries the most lettering (3 balloons, Samira Holt then Nessa Reed); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Mina Okafor (panel 2)."
+      }
+    }
   },
   {
     "id": "GWA_I01_P16",
@@ -986,7 +1634,7 @@
     "issue": 1,
     "page": 16,
     "title": "First Through",
-    "summary": "Ghostwind Arrow enters the live path at the predicted tide phase. The weak historic route remains measurable, but the crew explicitly ignores it and flies only local strong returns.",
+    "summary": "Ghostwind Arrow goes in on the tide. Owen's old road shows dead ahead, wide and easy. They leave it alone and fly the narrow one.",
     "setting": "GWA_Command",
     "region": "GWA_Corridor",
     "factions": [
@@ -1002,42 +1650,48 @@
     ],
     "panelPlan": [
       {
-        "text": "LARGE EXTERIOR. The small scout enters the corridor while red-status infrastructure remains behind. The live pilotable volume bends slightly away from the old beacon-centered line."
+        "text": "Panel 1 — Exterior. A straight row of dark towers with RED lamps leads into the gap. Ghostwind Arrow ignores it and slides in at the right, where the six small white probe lamps mark a narrow crooked lane. The stars on either side of her are smeared, very slightly, like wet paint."
       },
       {
-        "text": "Inside, Owen has two route traces: strong live and weak historic. He suppresses the weak route from active guidance rather than deleting the record."
+        "text": "Panel 2 — Owen, at left, reaches over and folds his old paper chart shut on Nessa's console. Nessa pulls her straps down hard."
       },
       {
-        "text": "Nessa flies by live local references; Mina calls shear changes; Tomas watches field and power loads."
+        "text": "Panel 3 — Split by a slant: Mina at her glass, at left, one hand on her headphones, the other pushing gently right; Tomas in the shaking engine room, wedged between two blue pipes with a hand on each."
       },
       {
-        "text": "END MID-TRANSIT. The weak historic route briefly aligns with the ship's forward vector, visually tempting but deliberately ignored."
+        "text": "Panel 4 — From behind Nessa, at left: straight ahead in her front glass lies a wide, calm, starry, perfectly inviting way out. Her arms are holding the ship to the right of it. Owen, beside her, can't take his eyes off it. Samira leans in behind them, hand on Nessa's seat, and shakes her head."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@starsplit.owen.ibarra",
-        "text": "You'll see them both. Fly Mina's."
+        "text": "You'll see them both. Fly Mina's.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@starsplit.nessa.reed",
-        "text": "In we go."
+        "text": "In we go.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@starsplit.mina.okafor",
-        "text": "It's getting rough on the left. Come right a hair."
+        "text": "It's getting rough on the left. Come right a hair.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@starsplit.tomas.varga",
-        "text": "Everything back here's still bolted down."
+        "text": "Everything back here's still bolted down.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@starsplit.nessa.reed",
-        "text": "Owen, I can see yours. It's dead ahead, and it looks so easy."
+        "text": "Owen, I can see yours. It's dead ahead, and it looks so easy.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@starsplit.samira.holt",
-        "text": "Leave it. Stay on Mina's."
+        "text": "Leave it. Stay on Mina's.",
+        "subtext": "Panel 4"
       }
     ],
     "direction": [
@@ -1045,7 +1699,45 @@
       "GWA_lattice-physical",
       "GWA_ship-continuity"
     ],
-    "continuityFrom": "GWA_I01_P15"
+    "continuityFrom": "GWA_I01_P15",
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "The needle-thin ship going in, off to one side of where every old lamp says the road is.",
+      "readingFlow": "In with the ship at the top, down the left insets, then right to the tempting view at the bottom.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Full page. The old RED lamps march straight up the middle; the ship slips in well to the right of them."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Inset at the middle left.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Inset at the lower left.",
+          "insetOf": 1
+        },
+        {
+          "panel": 4,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Inset at the lower right.",
+          "insetOf": 1
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 4 carries the most lettering (2 balloons, Nessa Reed then Samira Holt); leave calm space above the heads for it. Panel 1 stays silent. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "GWA_I01_P17",
@@ -1053,7 +1745,7 @@
     "issue": 1,
     "page": 17,
     "title": "Duplicate",
-    "summary": "Mid-crossing, Ghostwind Arrow's own track briefly appears twice in the survey return: one current, one lagging along the old route. Mina uses the coded local pulse to distinguish the live ship from the echo before guidance can drift.",
+    "summary": "Halfway through, the ship shows up twice, once on each road. Mina knocks, and only one of them knocks back. That one's them.",
     "setting": "GWA_Command",
     "region": "GWA_Corridor",
     "factions": [
@@ -1068,46 +1760,56 @@
     ],
     "panelPlan": [
       {
-        "text": "Navigation shows two Ghostwind Arrow track returns, but do not depict a literal duplicate ship outside. This is sensor/field geometry, not a supernatural twin."
+        "text": "Panel 1 — Close on the chart glass: two small bright darts, exactly alike, side by side on two threads. Owen's face is behind them, a dart over each eye."
       },
       {
-        "text": "Owen hesitates for one beat because both returns carry the ship identifier."
+        "text": "Panel 2 — Nessa, eyes wide, both hands locked, sweat on her lip."
       },
       {
-        "text": "Mina triggers the uneven three-pulse signature; only the live track answers the fresh cadence."
+        "text": "Panel 3 — Mina hammers the worn key: quick, held, quick. Outside the shaking glass, three rings go out, small, large, small."
       },
       {
-        "text": "Owen locks guidance back to the live track and Nessa corrects smoothly, making the earlier test operationally consequential."
+        "text": "Panel 4 — Owen, at left, half standing, finger jammed on the chart glass where three beads of light have come back along the right-hand thread. Mina beside him, headphones knocked crooked, laughing with fright. Loose mugs and Mina's spoon hang in the air."
+      },
+      {
+        "text": "Panel 5 — Nessa eases the stick over with two fingertips. Samira's hand has come down on her shoulder, very light."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@starsplit.owen.ibarra",
-        "text": "I've got two of us on here."
+        "text": "I've got two of us on here.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.nessa.reed",
-        "text": "Which one am I?"
+        "text": "Which one am I?",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@starsplit.mina.okafor",
-        "text": "Hang on. I'm knocking."
+        "text": "Hang on. I'm knocking.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@starsplit.owen.ibarra",
-        "text": "The right-hand one knocked back."
+        "text": "The right-hand one knocked back.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@starsplit.mina.okafor",
-        "text": "That's us!"
+        "text": "That's us!",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@starsplit.nessa.reed",
-        "text": "Get me back over there."
+        "text": "Get me back over there.",
+        "subtext": "Panel 5"
       },
       {
         "handle": "@starsplit.samira.holt",
-        "text": "Gently, Nessa."
+        "text": "Gently, Nessa.",
+        "subtext": "Panel 5"
       }
     ],
     "direction": [
@@ -1115,7 +1817,48 @@
       "GWA_lattice-physical",
       "GWA_ship-continuity"
     ],
-    "continuityFrom": "GWA_I01_P16"
+    "continuityFrom": "GWA_I01_P16",
+    "pageLayout": {
+      "composition": "freeform",
+      "visualPriority": "Nessa with her hands frozen on the stick, not knowing which ship is hers.",
+      "readingFlow": "Fast, top to bottom, the panels jolting left and right like the ship.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper left, tilted."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right, tilted the other way."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Middle left, 40 percent of the width."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Middle right, 60 percent of the width and 45 percent of the height, the biggest panel."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, 70 percent of the width, the bottom quarter of the page."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 4 carries the most lettering (2 balloons, Owen Ibarra then Mina Okafor); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "GWA_I01_P18",
@@ -1123,7 +1866,7 @@
     "issue": 1,
     "page": 18,
     "title": "Far Side",
-    "summary": "Ghostwind Arrow emerges intact into the far-side exit volume and verifies the crossing against independent local references. The corridor behind them has already begun moving out of the flown position, confirming that the safe route is a recurring opening rather than a fixed centerline.",
+    "summary": "They're across. The road is already sliding off behind them. It'll be back with the next tide, and they'll have to go through again for Pell, who's flying something a lot fatter.",
     "setting": "GWA_ExitVolume",
     "region": "GWA_Corridor",
     "factions": [
@@ -1138,49 +1881,90 @@
     ],
     "panelPlan": [
       {
-        "text": "EXTERIOR. Ghostwind Arrow clears the far-side exit with no damage while independent exit markers establish an unambiguous successful crossing."
+        "text": "Panel 1 — Exterior. Ghostwind Arrow glides out of the gap, scuffed along one side, past two plain white marker towers. Every star is sharp. Nessa's voice from off the panel."
       },
       {
-        "text": "Inside, Nessa relaxes only slightly; Mina verifies local clocks and references; Owen looks back at the mapped path."
+        "text": "Panel 2 — Mina, at left, forehead against the round port, checks the stars one by one with her finger on the glass. Nessa has let go of the stick and is shaking the feeling back into her hands."
       },
       {
-        "text": "The live path begins shifting away from the route they just flew while the old weak echo persists elsewhere."
+        "text": "Panel 3 — Owen looking back out of the rear port. Behind them the lane of bent stars is folding away to one side like a curtain."
       },
       {
-        "text": "Samira asks for the next predicted opening and whether a civilian freighter can physically fit its margins."
+        "text": "Panel 4 — Samira, at left, stands between Owen and Nessa. She has a mug in her hand, and she's holding it wide apart from her other hand, showing him: fat."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@starsplit.nessa.reed",
-        "text": "We're out."
+        "text": "We're out.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.mina.okafor",
-        "text": "Every star's where it ought to be. We're really across."
+        "text": "Every star's where it ought to be. We're really across.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@starsplit.owen.ibarra",
-        "text": "And the road's already sliding off behind us."
+        "text": "And the road's already sliding off behind us.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@starsplit.samira.holt",
-        "text": "When does it come back?"
+        "text": "When does it come back?",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@starsplit.owen.ibarra",
-        "text": "With the next tide. We'll have to go back through for him."
+        "text": "With the next tide. We'll have to go back through for him.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@starsplit.samira.holt",
-        "text": "Work it out for something a lot fatter than we are."
+        "text": "Work it out for something a lot fatter than we are.",
+        "subtext": "Panel 4"
       }
     ],
     "direction": [
       "GWA_recon-story",
       "GWA_lattice-physical"
     ],
-    "continuityFrom": "GWA_I01_P17"
+    "continuityFrom": "GWA_I01_P17",
+    "pageLayout": {
+      "composition": "open",
+      "visualPriority": "Clean, still stars. A long breath out.",
+      "readingFlow": "The wide calm at the top, the four of them, then the look back, then the question.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Upper half of the page, no border, white stars on black running off the top and both sides."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, 40 percent of the width."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower middle."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 4 carries the most lettering (3 balloons, Samira Holt then Owen Ibarra); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Nessa Reed (panel 1)."
+      }
+    }
   },
   {
     "id": "GWA_I01_P19",
@@ -1188,7 +1972,7 @@
     "issue": 1,
     "page": 19,
     "title": "Not Certified",
-    "summary": "The crew concludes that a supervised convoy transit is supportable during the recurring opening, but the route does not meet public certification standards because its live geometry moves and historic echoes can contaminate ordinary guidance.",
+    "summary": "The road will take one freighter on each tide, right behind the scout. Pell has never had to follow anybody. The medicine goes on the first ship, and the lamp stays red.",
     "setting": "GWA_Command",
     "region": "GWA_LatticeEdge",
     "factions": [
@@ -1205,42 +1989,48 @@
     ],
     "panelPlan": [
       {
-        "text": "Command-deck report formation: no podium, just crew at working stations translating test results into an operational decision."
+        "text": "Panel 1 — Owen, at left, on the radio, walks a white mug slowly along the console edge behind a bent spoon: one ship, one guide. Mina leans in past him to speak into the same handset. Nessa eats a red apple, feet up, listening."
       },
       {
-        "text": "Owen shows a freighter-safe part of the moving opening; Mina marks the condition that invalidates unattended stored-route guidance."
+        "text": "Panel 2 — Pell in his cockpit, cap off, gray hair flattened. The photo of the clinic step is in his fingers. He's looking at the dark mouth of the road, and he's making himself nod."
       },
       {
-        "text": "Pell returns on comm and hears the distinction directly."
+        "text": "Panel 3 — Samira, at left, has taken the handset. Owen listens beside her, spoon still in his hand."
       },
       {
-        "text": "Samira states that the beacon stays red even if Ghostwind Arrow escorts the convoy."
+        "text": "Panel 4 — Exterior. The RED lamp big in front, shining on Pell's patched green-and-white hull behind it. His voice from the ship, then hers."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@starsplit.owen.ibarra",
-        "text": "It'll take them one at a time, on the tide."
+        "text": "It'll take them one at a time, on the tide.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.mina.okafor",
-        "text": "And only right behind us. If they trust their own maps, they'll go straight off the side."
+        "text": "And only right behind us. If they trust their own maps, they'll go straight off the side.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.niko.pell",
-        "text": "I've never had to follow anybody down that road. All right."
+        "text": "I've never had to follow anybody down that road. All right.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@starsplit.samira.holt",
-        "text": "One ship on each tide, and we come back for the next. Put all the medicine on the first one."
+        "text": "One ship on each tide, and we come back for the next. Put all the medicine on the first one.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@starsplit.niko.pell",
-        "text": "And then you'll turn that lamp green?"
+        "text": "And then you'll turn that lamp green?",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@starsplit.samira.holt",
-        "text": "No. It stays red. I don't want anybody trying this on their own."
+        "text": "No. It stays red. I don't want anybody trying this on their own.",
+        "subtext": "Panel 4"
       }
     ],
     "direction": [
@@ -1248,7 +2038,42 @@
       "GWA_ship-continuity"
     ],
     "continuityFrom": "GWA_I01_P18",
-    "promptIncludeFactions": true
+    "promptIncludeFactions": true,
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "Pell having to take in that the road he knows isn't his any more.",
+      "readingFlow": "The crew at top left, across to Pell in the tall panel, then along the foot from Samira to the lamp.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, 60 percent of the width and 55 percent of the height."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Tall narrow panel, right 40 percent of the page, the same height as panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, 45 percent of the width."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, 55 percent of the width, bleeding off the foot."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1 carries the most lettering (2 balloons, Owen Ibarra then Mina Okafor); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Samira Holt (panel 4)."
+      }
+    }
   },
   {
     "id": "GWA_I01_P20",
@@ -1256,7 +2081,7 @@
     "issue": 1,
     "page": 20,
     "title": "Follow the Arrow",
-    "summary": "At the next verified tide phase, Ghostwind Arrow leads the first Verge relief freighter through the moving live path while the remaining convoy waits outside the red route. The crossing succeeds because the scout continuously updates local geometry rather than relying on the historic centerline.",
+    "summary": "Pell follows the scout in. The old road is right there in front of him. Owen, who drew it, talks him off it, and the first ship comes out safe with the medicine.",
     "setting": "GWA_CorridorInterior",
     "region": "GWA_Corridor",
     "factions": [
@@ -1273,53 +2098,107 @@
     ],
     "panelPlan": [
       {
-        "text": "LARGE EXTERIOR. Ghostwind Arrow leads, small and close to the live path; one work-worn Verge freighter follows at disciplined separation. The red beacon remains visible behind them."
+        "text": "Panel 1 — Exterior, inside the road. Ghostwind Arrow leads, tiny, her tail light bright blue. Close behind lumbers Pell's freighter, green and white with red cargo pods, five times her size, both leaning hard to the right. To the left lies the old straight way, broad and calm, with the stars very clear in it."
       },
       {
-        "text": "Inside Ghostwind Arrow, Mina updates local shear and Owen sends only current vector corrections to Pell."
+        "text": "Panel 2 — Nessa, at left, both hands on the stick, eases it over as the lane opens. Samira stands at her shoulder with the handset to her mouth."
       },
       {
-        "text": "Cut briefly to Pell flying the civilian freighter, focused on the scout's current guidance rather than the obsolete route line."
+        "text": "Panel 3 — Pell's cockpit from the front. He's crying a little and doesn't know it. His eyes are on the calm way at the left, and his big hands are pulling the wheel to the right."
       },
       {
-        "text": "EXIT. First freighter clears safely. Keep the beat careful and workmanlike rather than triumphal."
+        "text": "Panel 4 — Owen, at left, eyes shut, handset against his lips, talking low. Mina, beside him, watches the glass and draws the ship over with her crooked finger."
+      },
+      {
+        "text": "Panel 5 — Pell, wrung out, twisted around in his seat. Behind his freighter there's nothing at all where his road was: one RED lamp and the dark."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@starsplit.nessa.reed",
-        "text": "Here's the tide. The road's open."
+        "text": "Here's the tide. The road's open.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@starsplit.samira.holt",
-        "text": "Niko, get on my tail and stay there. If your map argues with you, let it."
+        "text": "Niko, get on my tail and stay there. If your map argues with you, let it.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@starsplit.niko.pell",
-        "text": "The old road's right here in front of me. It's right there."
-      },
-      {
-        "handle": "@starsplit.mina.okafor",
-        "text": "It's the best road I ever drew, and it's gone. Come right, Niko. Come right with us."
+        "text": "The old road's right here in front of me. It's right there.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@starsplit.owen.ibarra",
-        "text": "A little more. That's it. Stay there."
+        "text": "It's the best road I ever drew, and it's gone. Come right, Niko. Come right with us.",
+        "subtext": "Panel 4"
+      },
+      {
+        "handle": "@starsplit.mina.okafor",
+        "text": "A little more. That's it. Stay there.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@starsplit.niko.pell",
-        "text": "This feels all wrong."
+        "text": "This feels all wrong.",
+        "subtext": "Panel 5"
       },
       {
         "handle": "@starsplit.nessa.reed",
-        "text": "You're out, Niko. Look behind you."
+        "text": "You're out, Niko. Look behind you.",
+        "subtext": "Panel 5"
       }
     ],
     "direction": [
       "GWA_recon-story",
       "GWA_lattice-physical"
     ],
-    "continuityFrom": "GWA_I01_P19"
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "A fat, patched freighter trusting a tiny white dart in front of it.",
+      "readingFlow": "The two ships in the big picture, then the insets down the left side and along the foot, ending on Pell looking back.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Full page. The two ships go from the lower left up toward the upper right; the row of old RED lamps runs straight off to the left of them."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Inset at the upper left.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Inset at the middle left.",
+          "insetOf": 1
+        },
+        {
+          "panel": 4,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Inset at the lower left.",
+          "insetOf": 1
+        },
+        {
+          "panel": 5,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Inset at the lower right.",
+          "insetOf": 1
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 3 has Pell's line close by his face. In panel 4 Owen's is the heart of the page: two joined balloons with dark around them, then Mina's small one. In panel 5, Pell first, then Nessa's voice from his handset. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Nessa Reed (panel 5)."
+      }
+    }
   },
   {
     "id": "GWA_I01_P21",
@@ -1327,7 +2206,7 @@
     "issue": 1,
     "page": 21,
     "title": "The Report",
-    "summary": "With the convoy moving through under escort, Samira and Mina write the operational conclusion: persistent historic-route echo observed; live path periodic within the tested interval; supervised transit possible; public route remains uncertified.",
+    "summary": "The last ship is out. The medicine was still cold. Most of the food had to be thrown away. Mina writes down that they don't know why, and the lamp stays red.",
     "setting": "GWA_Command",
     "region": "GWA_LatticeEdge",
     "factions": [
@@ -1343,49 +2222,80 @@
     ],
     "panelPlan": [
       {
-        "text": "The final convoy freighter clears in the background while Mina composes the concise report at her station."
+        "text": "Panel 1 — Mina, at left, sits on the floor with a pad on her knees, pencil stopped in midair. Owen, on the deck beside her with his back to the wall and the old paper chart folded in his lap, tells her what to put."
       },
       {
-        "text": "Samira reads only the conclusion lines; Owen adds tested conditions rather than a speculative mechanism."
+        "text": "Panel 2 — Samira drops into her chair and looks out at the RED lamp as the last of the three freighters goes by it, very small."
       },
       {
-        "text": "Pell sends a short thanks that acknowledges the practical result rather than declaring the route solved."
-      },
-      {
-        "text": "Samira leaves the red status unchanged as the report transmits."
+        "text": "Panel 3 — A busy cargo dock in cold white light. Pell, at left, sits on an upturned red bucket with a handset, too tired to stand. Behind him two clinic workers in blue run with the white ice chest between them. On the other side, a mound of black lettuce and gray fish on a tarp, and a dock hand with a shovel, waiting for him to say so."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@starsplit.mina.okafor",
-        "text": "What do I put down for why it happens?"
+        "text": "What do I put down for why it happens?",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.owen.ibarra",
-        "text": "Put that we don't know. And put that the old road's still showing, and not to believe it."
+        "text": "Put that we don't know. And put that the old road's still showing, and not to believe it.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.samira.holt",
-        "text": "And the lamp stays red."
+        "text": "And the lamp stays red.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@starsplit.niko.pell",
-        "text": "Last ship's out. The medicine was still cold when they opened it. I had to throw out most of the food."
+        "text": "Last ship's out. The medicine was still cold when they opened it. I had to throw out most of the food.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@starsplit.samira.holt",
-        "text": "I'm sorry about the food."
+        "text": "I'm sorry about the food.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@starsplit.niko.pell",
-        "text": "So am I. Tell your navigator it was a good road, when it was one."
+        "text": "So am I. Tell your navigator it was a good road, when it was one.",
+        "subtext": "Panel 3"
       }
     ],
     "direction": [
       "GWA_recon-story",
       "GWA_ship-continuity"
     ],
-    "continuityFrom": "GWA_I01_P20"
+    "pageLayout": {
+      "composition": "quiet",
+      "visualPriority": "Pell on a dock at last, with an empty ice chest and a pile of spoiled food.",
+      "readingFlow": "Two small panels of paperwork at the top, the lamp at the side, then Pell's big panel.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, half the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The lower 60 percent of the page, bleeding off both sides and the foot."
+        }
+      ],
+      "lettering": {
+        "strategy": "Pell's three-part exchange sits in the white light above the dock: his long balloon at the left, Samira's from the handset, his last one low at the right by the shovel. Leave the food uncovered. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Samira Holt (panel 3)."
+      }
+    }
   },
   {
     "id": "GWA_I01_P22",
@@ -1393,7 +2303,7 @@
     "issue": 1,
     "page": 22,
     "title": "Once",
-    "summary": "As Ghostwind Arrow prepares to leave, Mina notices a new single anomalous return beyond the verified corridor volume. Samira refuses to name it after one observation and turns the ship toward the new discrepancy, defining the series' continuing mission.",
+    "summary": "Something far out has knocked back with Mina's own knock, from a place where nobody knocked. Samira asks if it's Owen's old road again. It isn't. She turns the ship to go and look.",
     "setting": "GWA_Command",
     "region": "GWA_LatticeEdge",
     "factions": [
@@ -1403,50 +2313,57 @@
     "characters": [
       "GWA_SamiraHolt",
       "GWA_MinaOkafor",
-      "GWA_NessaReed"
+      "GWA_OwenIbarra"
     ],
     "panelPlan": [
       {
-        "text": "Quiet command deck after the convoy crossing. Work has returned to normal; no victory pose."
+        "text": "Panel 1 — The command deck with the lamps turned low, blue and white. Owen is asleep in his seat under a red blanket. Mina, headphones on, puts up a hand without looking around."
       },
       {
-        "text": "Mina catches one faint return outside the just-mapped volume. Make it visibly distinct from the historic-route echo but do not explain it."
+        "text": "Panel 2 — Samira, at left, crouches by Mina's chair. Mina taps it out on the arm with one finger: quick, held, quick."
       },
       {
-        "text": "Samira comes to Mina's station and asks how many times it has appeared."
+        "text": "Panel 3 — Close on the two of them. Samira tips her head at Owen, asleep. Mina shakes hers. Her eyes are very bright."
       },
       {
-        "text": "FINAL EXTERIOR. Ghostwind Arrow turns away from the convoy route toward open survey space, small against the Lattice edge."
+        "text": "Panel 4 — Exterior. Ghostwind Arrow, thin and white and very small, swings her nose away from the RED lamp and the friendly lights of the freighters, toward open black. Far out there, almost too faint to see, three rings of light: small, large, small. Nessa's voice from the ship, then Samira's."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@starsplit.mina.okafor",
-        "text": "Captain."
+        "text": "Captain.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@starsplit.samira.holt",
-        "text": "What have you got?"
+        "text": "What have you got?",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@starsplit.mina.okafor",
-        "text": "Something knocked back. Short, long, short. From way out there, where we never knocked."
+        "text": "Something knocked back. Short, long, short. From way out there, where we never knocked.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@starsplit.samira.holt",
-        "text": "Is it Owen's old road again?"
+        "text": "Is it Owen's old road again?",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@starsplit.mina.okafor",
-        "text": "No. His never knocked back."
+        "text": "No. His never knocked back.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@starsplit.nessa.reed",
-        "text": "I had us pointed at home, Captain."
+        "text": "I had us pointed at home, Captain.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@starsplit.samira.holt",
-        "text": "Point us that way. It surprised me."
+        "text": "Point us that way. It surprised me.",
+        "subtext": "Panel 4"
       }
     ],
     "direction": [
@@ -1454,6 +2371,40 @@
       "GWA_lattice-physical",
       "GWA_ship-continuity"
     ],
-    "continuityFrom": "GWA_I01_P21"
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "The little ship turning away from home toward one small sound.",
+      "readingFlow": "Quiet small panels down the left, then the big turn outward at the right and the foot.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper left."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Left, second."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Left, third."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Right 55 percent of the page, full height, and running under panel 3 to the foot."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 2 carries the most lettering (2 balloons, Samira Holt then Mina Okafor); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Nessa Reed (panel 4)."
+      }
+    }
   }
 ]

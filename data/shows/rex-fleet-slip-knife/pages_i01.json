@@ -14,31 +14,55 @@
     ],
     "characters": [],
     "panelPlan": [
-      "Single full-page cinematic image: Slip Knife cuts laterally through the immense gold-dusted debris field outside Auric Gate, small enough to feel vulnerable but fast enough to look purposeful. The ship is a lean asymmetrical runner in worn charcoal metal with subtle cyan route-striping, patched plates and informal flank marks; do not make it a pristine Fleet cruiser.",
-      "Reserve clean negative space for the exact title lettering. No other readable environmental text, registry numbers, signage or logos."
+      "Panel 1 — A single full-page picture. Slip Knife, a narrow dagger of a ship, dark patched hull, one streak of cyan paint down her side, three little chevrons scratched by the hatch, shoots past the drifting ribs of a dead cruiser. The sun is behind the wreck and catches a thin veil of gold dust along its edge; everything else is cold blue-black space and gray iron. Red scraps of old armor turn over in the ship's wake. The upper quarter is clear dark sky for the title. No other lettering anywhere."
     ],
     "dialogueInline": [
       {
         "speaker": "CAPTION",
-        "text": "REX FLEET: SLIP KNIFE"
+        "text": "REX FLEET: SLIP KNIFE",
+        "subtext": "Panel 1"
       },
       {
         "speaker": "CAPTION",
-        "text": "ISSUE ONE — FIRST CUT"
+        "text": "ISSUE ONE — FIRST CUT",
+        "subtext": "Panel 1"
       }
     ],
     "directionInline": [
       "Treat the two CAPTION entries as exact integrated title typography, not narration boxes. This is an interior title splash, not a cover.",
       "Verge Campaign era, before the Flanking Rule is codified. Informal runner marks may be visible as shapes, but do not add readable slogans or labels."
     ],
-    "promptIncludeFactions": true
+    "promptIncludeFactions": true,
+    "pageLayout": {
+      "composition": "splash",
+      "visualPriority": "A small, sharp, patched ship going very fast past very large dead things.",
+      "readingFlow": "The title in the clear dark at the top, then the ship, then along its path into the wreckage.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Full page, one picture to all four edges. The ship cuts from the lower left toward the upper right."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the clear blue-black sky across the upper quarter",
+          "purpose": "the two title lines"
+        }
+      ],
+      "lettering": {
+        "strategy": "Two lines of title lettering only, set as one designed block in the clear dark at the top: the series name large, the issue line smaller beneath it. They aren't caption boxes."
+      }
+    }
   },
   {
     "id": "RFSK_I01_P02",
     "unit": "PAGE",
     "issue": 1,
     "page": 2,
-    "summary": "At Luminara, the last grain pallets for Auric Freeport are loaded while Jonas Pell learns that the runner has already been stripped to make room.",
+    "summary": "At Luminara, the last of the grain goes aboard Slip Knife. Jonas Pell notices the armor has been taken off to make room for it.",
     "setting": "SK_Luminara_Loading",
     "region": "Verge",
     "factions": [
@@ -51,45 +75,84 @@
       "C_sk_rhea_kell"
     ],
     "panelPlan": [
-      "Wide establishing panel: working Luminara loading ring with greenhouse cylinders beyond the viewports and Slip Knife berthed among civilian freight traffic. Workers move sealed grain pallets toward the small runner.",
-      "Medium on Bram studying a mass slate while Jonas checks cooperative cargo seals. A removed armor panel rests on a service cart beside them.",
-      "Jonas looks from the armor panel to the grain. Bram keeps counting.",
-      "Rhea arrives at the ramp as the final pallet crosses onto Slip Knife."
+      "Panel 1 — Luminara's loading ring. Through tall greenhouse glass, rows of wet green leaves and red tomatoes under white lamps. Workers in green jackets push pallets of sealed gray sacks toward a small, dark, sharp-nosed ship squeezed in among fat yellow and blue freighters.",
+      "Panel 2 — Jonas, sandy-haired, in a spotless green jacket and soft pale gloves, at left, stops beside a service cart with a man-sized slab of scorched black armor on it. The bare patch on the ship behind has the same shape. Bram, broad, bald, short gray beard, doesn't look up from the pallet he's counting.",
+      "Panel 3 — Jonas, at left, points from the armor to the sacks. Bram slaps the nearest sack, twice, the way you'd pat a horse.",
+      "Panel 4 — Rhea Kell stands at the top of the ramp, one hand on the seal lever, jaw-length dark hair, a small knife at her belt. The last pallet bumps up past her knees."
     ],
     "dialogueInline": [
       {
         "handle": "@rex.slip.jonas",
-        "text": "That panel came off your ship."
+        "text": "That panel came off your ship.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@rex.slip.bram",
-        "text": "Good eye."
+        "text": "Good eye.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@rex.slip.jonas",
-        "text": "For the grain?"
+        "text": "For the grain?",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@rex.slip.bram",
-        "text": "For six hundred kilos of it."
+        "text": "For six hundred kilos of it.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@rex.slip.rhea",
-        "text": "Seal the ramp when the last pallet clears."
+        "text": "Seal the ramp when the last pallet clears.",
+        "subtext": "Panel 4"
       }
     ],
     "directionInline": [
       "The humor is dry and incidental. Bram is not reckless or careless; the removed protection is a deliberate mass trade made by people who understand the risk."
     ],
-    "continuityFrom": "RFSK_I01_P01",
-    "promptIncludeFactions": true
+    "promptIncludeFactions": true,
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "Sacks of grain going into a ship that has had its own armor taken off to make room.",
+      "readingFlow": "The loading ring first, then left to right through the talk, then up the ramp with the last pallet.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Upper 42 percent of the page, bleeding off the top and both sides."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower left, 60 percent of the width."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Right column, upper."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Right column, lower, reaching the foot of the page."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 3 carries the most lettering (2 balloons, Jonas Pell then Bram Ellis); leave calm space above the heads for it. Panel 1 stays silent. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "RFSK_I01_P03",
     "unit": "PAGE",
     "issue": 1,
     "page": 3,
-    "summary": "Rhea accepts the delivery oath in practical Verge fashion: no speech, just an exact destination and an exact promise.",
+    "summary": "Nothing has got through to Auric Freeport since last harvest. Jonas hands Rhea the grain's tag, and she gives him her word that it'll go to the south bins.",
     "setting": "SK_CargoDeck",
     "region": "Verge",
     "factions": [
@@ -103,44 +166,84 @@
       "C_sk_emi_varn"
     ],
     "panelPlan": [
-      "Cargo-deck wide: pallets fill most available volume while Emi closes a manifest case and Bram checks restraints.",
-      "Jonas offers the cooperative seal tag to Rhea. She checks the destination line first.",
-      "Tight two-shot as Jonas states what Auric Freeport is waiting on.",
-      "Rhea clips the tag inside her jacket and gives the promise plainly."
+      "Panel 1 — The cargo deck, low and packed, gray sacks to the ceiling between dark ribs. Emi, copper curls tied up, sits on top of a pallet, snapping a case shut. Jonas, at left, holds out a small green tag to Rhea. Bram tugs at a strap behind them.",
+      "Panel 2 — Close on Rhea's scarred glove turning the tag over to look at the other side first.",
+      "Panel 3 — Jonas, at left, and Rhea, face to face across the tag, a wall of sacks behind them. She has looked up at him properly for the first time. He's thinking of people he knows.",
+      "Panel 4 — Rhea buttons the tag inside her jacket, over the ribs, and has already turned to go. Bram, at the edge of the panel, touches the sack nearest him."
     ],
     "dialogueInline": [
       {
         "handle": "@rex.slip.jonas",
-        "text": "Auric Freeport. South receiving bins. Some warlord's parked his ships in the Gate, and nothing's got through since last harvest."
+        "text": "Auric Freeport. South receiving bins. Some warlord's parked his ships in the Gate, and nothing's got through since last harvest.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@rex.slip.rhea",
-        "text": "How many are waiting on this load?"
+        "text": "How many are waiting on this load?",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@rex.slip.jonas",
-        "text": "Enough that they stopped publishing the count."
+        "text": "Enough that they stopped publishing the count.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@rex.slip.rhea",
-        "text": "All right."
+        "text": "All right.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@rex.slip.rhea",
-        "text": "We take it to the south bins."
+        "text": "We take it to the south bins.",
+        "subtext": "Panel 4"
       }
     ],
     "directionInline": [
       "Do not turn the oath into religious pageantry. Its weight comes from the absence of flourish and the crew's immediate behavior afterward."
     ],
-    "continuityFrom": "RFSK_I01_P02"
+    "continuityFrom": "RFSK_I01_P02",
+    "pageLayout": {
+      "composition": "quiet",
+      "visualPriority": "Rhea's thumb on a green tag. It's a promise, made without any fuss.",
+      "readingFlow": "Two small panels, then the two of them close, then the tag going into her jacket.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, 55 percent of the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The middle 42 percent of the page, set in from both sides with white around it."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, half the width."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1 carries the most lettering (1 balloon, Jonas Pell); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "RFSK_I01_P04",
     "unit": "PAGE",
     "issue": 1,
     "page": 4,
-    "summary": "Jonas gets his first look at how little of Slip Knife is actually comfortable, while Emi explains the rule he is expected to follow aboard.",
+    "summary": "Jonas finds out how little room there is aboard, and gets the only two rules: when Bram says move, move, and when Nadi says stop, stop.",
     "setting": "SK_CargoDeck",
     "region": "Verge",
     "factions": [
@@ -152,40 +255,79 @@
       "C_sk_nadi_korr"
     ],
     "panelPlan": [
-      "Jonas squeezes sideways along the narrow catwalk between cargo and hull structure, holding his soft gloves out of the machinery.",
-      "Emi passes him in the opposite direction without slowing, carrying route chits and sealed manifests.",
-      "A floor plate lifts ahead of Jonas; Nadi rises from the machinery underneath with a tool in her teeth, forcing him to stop.",
-      "Nadi closes the plate and looks at his clean cargo tags while Emi delivers the only orientation he gets."
+      "Panel 1 — Jonas edges sideways along the catwalk between the sacks and the hull ribs, elbows in, clean gloves held up by his ears. Emi, at left, squeezes past him the other way with an armful of papers and a red pepper held in her teeth, never slowing.",
+      "Panel 2 — Jonas calls after her over his shoulder. A floor plate by his boot has lifted a finger's width, and he hasn't seen it.",
+      "Panel 3 — The floor plate bangs open. Nadi rises out of the works to the waist, stocky, cropped black hair, grease to the elbows, a wrench across her shoulder like a bat, nose to nose with Jonas's shiny green tags. Hot blue-white light comes up from under her. He has stopped dead on one foot.",
+      "Panel 4 — From behind Nadi's head: Jonas still frozen, one foot in the air. Emi, at left in the distance, leans back around the corner to see it, delighted."
     ],
     "dialogueInline": [
       {
         "handle": "@rex.slip.emi",
-        "text": "If Bram says move, move. If Nadi says stop, stop."
+        "text": "If Bram says move, move. If Nadi says stop, stop.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@rex.slip.jonas",
-        "text": "And the captain?"
+        "text": "And the captain?",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@rex.slip.nadi",
-        "text": "Try not to make her repeat herself."
+        "text": "Try not to make her repeat herself.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@rex.slip.emi",
-        "text": "See? You're trained."
+        "text": "See? You're trained.",
+        "subtext": "Panel 4"
       }
     ],
     "directionInline": [
       "Let the ship's cramped geography do most of the worldbuilding. No tour-guide exposition."
     ],
-    "continuityFrom": "RFSK_I01_P03"
+    "continuityFrom": "RFSK_I01_P03",
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "A clean young man in a very narrow place, with a mechanic coming up out of the floor at him.",
+      "readingFlow": "Down the two small panels on the left, across to the tall one on the right, then the low panel at the foot.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, half the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Middle left."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Tall panel, right half of the page, from the top edge down through 70 percent of the height; panels 1 and 2 end level with its foot."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom 30 percent of the page, one low wide panel."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1 carries the most lettering (1 balloon, Emi Varn); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "RFSK_I01_P05",
     "unit": "PAGE",
     "issue": 1,
     "page": 5,
-    "summary": "On the bridge, Tomas identifies the blockade pattern at Auric Gate: not an impenetrable wall, but three ships making a repeatable human mistake.",
+    "summary": "Days later, outside the Auric Gate. Three patrol ships circle it, and they always stop to search ships on their way out. That leaves a gap of eleven seconds.",
     "setting": "SK_Bridge",
     "region": "Corridors",
     "factions": [
@@ -199,53 +341,94 @@
       "C_sk_jonas_pell"
     ],
     "panelPlan": [
-      "Bridge establishing panel: Tomas works a layered route display while Rhea stands at the rail; Jonas takes the only spare fold-down seat.",
-      "Close on Tomas's plot: three hostile patrol arcs overlap around the Gate, but the overlap shifts when one hull turns to inspect outbound traffic.",
-      "Emi watches a comms status light and a handwritten watch-cycle note.",
-      "Rhea asks the only question that matters."
+      "Panel 1 — Slip Knife's bridge, cramped, mismatched seats, scratched toggles, blue light through narrow armored slits. Outside, far off, a dark wall of rock with one bright notch in it. Rhea at the rail; Tomas, graying curls, inky fingers, hunched at a small table; Emi with one earphone on; Jonas folded into a drop-down seat.",
+      "Panel 2 — From above. On Tomas's scarred tabletop, three red coat buttons go around a drawn circle under his inky fingertips. Emi, across from him at the right, flicks a fourth button, a white one, toward the way out. One red button turns to follow it.",
+      "Panel 3 — Close on the two red buttons left. There's a gap between them the width of Rhea's fingernail, and she has put her fingernail in it. Tomas's hand hovers beside hers.",
+      "Panel 4 — Jonas, at left, leaning in from his little seat, gripping his knees. Tomas, not looking around, sets the white button back at the start."
     ],
     "dialogueInline": [
       {
         "speaker": "CAPTION",
-        "text": "DAYS LATER, OUTSIDE THE AURIC GATE"
+        "text": "DAYS LATER, OUTSIDE THE AURIC GATE",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@rex.slip.tomas",
-        "text": "Three hulls. Same rotation for four watches."
+        "text": "Three hulls. Same rotation for four watches.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@rex.slip.emi",
-        "text": "They search outbound first. Better resale."
+        "text": "They search outbound first. Better resale.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@rex.slip.rhea",
-        "text": "Gap?"
+        "text": "Gap?",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@rex.slip.tomas",
-        "text": "Eleven seconds if they behave."
+        "text": "Eleven seconds if they behave.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@rex.slip.jonas",
-        "text": "And if they don't?"
+        "text": "And if they don't?",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@rex.slip.tomas",
-        "text": "We wait for the next one."
+        "text": "We wait for the next one.",
+        "subtext": "Panel 4"
       }
     ],
     "directionInline": [
-      "The display should communicate geometry visually without requiring readable interface text. Tomas is reading behavior, not performing magical prediction."
+      "Tomas is reading how these captains behave, not performing magic. The buttons show it; no screen is needed."
     ],
-    "continuityFrom": "RFSK_I01_P04",
-    "promptIncludeFactions": true
+    "promptIncludeFactions": true,
+    "pageLayout": {
+      "composition": "grid",
+      "visualPriority": "Three red buttons on a table, and six people's lives in the space between them.",
+      "readingFlow": "The wide bridge, then across the pair, then the pair below; quick short talk.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper 30 percent of the page, stopping short of the right edge."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Middle left, 60 percent of the width and 40 percent of the height."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Middle right, tall."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, 65 percent of the width."
+        }
+      ],
+      "lettering": {
+        "strategy": "The place caption goes in a white box at the upper left of panel 1, which has no balloons. The rest is short: two balloons in each of panels 2, 3 and 4, tight to the speakers and off the buttons."
+      }
+    }
   },
   {
     "id": "RFSK_I01_P06",
     "unit": "PAGE",
     "issue": 1,
     "page": 6,
-    "summary": "Slip Knife departs with civilian traffic and receives the blockade order to hold outside the Gate.",
+    "summary": "Slip Knife waits in line with the other freighters. The blockade tells everyone to hold. Tomas watches the first patrol ship turn away.",
     "setting": "SK_Bridge",
     "region": "Corridors",
     "factions": [
@@ -255,44 +438,75 @@
     "characters": [
       "C_sk_rhea_kell",
       "C_sk_tomas_reeve",
-      "C_sk_emi_varn",
-      "C_sk_jonas_pell"
+      "C_sk_emi_varn"
     ],
     "panelPlan": [
-      "Exterior panel: Slip Knife leaves the Luminara traffic stream and enters the gold haze with several ordinary freighters farther ahead.",
-      "Bridge panel as a harsh incoming transmission light activates; Emi listens on one ear while watching the patrol arcs.",
-      "Rhea stays focused on Tomas rather than arguing over the channel.",
-      "Tomas raises two fingers as the first patrol begins its expected turn."
+      "Panel 1 — Exterior. Fat freighters in yellow, blue and rust-red wait in line before the Gate, a notch blasted through black rock, with dead gun towers on either side and a thin glitter of gold dust in it. Slip Knife waits among them, small, dark, cyan-striped. A patrol ship of black salvage iron, one red lamp on its nose, goes along the line.",
+      "Panel 2 — The bridge. A red lamp blinks over the radio. Emi, at left, one earphone pressed on, pulls a face at it. Rhea, beside her, has eyes only for the slit in front of Tomas.",
+      "Panel 3 — Tomas, close, face lit blue from the armored slit, two inky fingers up. Out there the patrol ship has begun to turn its back."
     ],
     "dialogueInline": [
       {
         "speaker": "BLOCKADE TRANSMISSION",
-        "text": "Inbound traffic, hold outside Gate control."
+        "text": "Inbound traffic, hold outside Gate control.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@rex.slip.emi",
-        "text": "They sound rested."
+        "text": "They sound rested.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@rex.slip.rhea",
-        "text": "That'll pass."
+        "text": "That'll pass.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@rex.slip.tomas",
-        "text": "First turn. Now."
+        "text": "First turn. Now.",
+        "subtext": "Panel 3"
       }
     ],
     "directionInline": [
       "The blockade voice is functional, not villainous. Do not add taunts or ideological speeches."
     ],
-    "continuityFrom": "RFSK_I01_P05"
+    "continuityFrom": "RFSK_I01_P05",
+    "pageLayout": {
+      "composition": "freeform",
+      "visualPriority": "One dark little ship sitting in a line of big honest ones, about to do something else.",
+      "readingFlow": "The queue at the top, then in to the bridge, and end on two raised fingers.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Upper half of the page, bleeding off the top and both sides, slanted along its lower edge."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, half the width, its top following the slant."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, half the width."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 2 carries the most lettering (2 balloons, Emi Varn then Rhea Kell); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Receiving Foreman (panel 1)."
+      }
+    }
   },
   {
     "id": "RFSK_I01_P07",
     "unit": "PAGE",
     "issue": 1,
     "page": 7,
-    "summary": "Instead of challenging the blockade, Slip Knife drops beneath the visible approach lane and enters old siege debris where larger patrol ships cannot maneuver cleanly.",
+    "summary": "Slip Knife drops out of the lane into old wreckage, where the big patrol ships can't follow. They saw her go. They're looking where she was.",
     "setting": "SK_Auric_Gate",
     "region": "Corridors",
     "factions": [
@@ -305,40 +519,79 @@
       "C_sk_jonas_pell"
     ],
     "panelPlan": [
-      "Exterior wide: Slip Knife rolls out of the clean approach lane and descends into a dark field of broken plating and rock below the Gate.",
-      "Bridge two-shot: Jonas watches the patrol icons remain above them while Tomas works without looking up.",
-      "Narrow armored viewport panel: a half-melted turret and shattered hull section slide close past the ship.",
-      "Close on Rhea's hand braced against the rail as the ship vibrates."
+      "Panel 1 — Exterior. Slip Knife rolls on her side and drops out of the line of freighters like a coin through a grating, down into a dark field of broken plating, snapped girders and rock. Above her, the lit lane and the patrol's red lamp. Below, cold blue shadow.",
+      "Panel 2 — Jonas, at left, strapped in, neck craned up at the roof slit. Tomas, beside him, works the levers and doesn't look.",
+      "Panel 3 — Close, through an armored slit: a half-melted gun barrel, rust-red and huge, slides past almost near enough to touch.",
+      "Panel 4 — Rhea, one gloved hand braced on the rail, riding the bumps with her knees. Behind her, Jonas has turned to look at her."
     ],
     "dialogueInline": [
       {
         "handle": "@rex.slip.jonas",
-        "text": "They can see us leave the lane."
+        "text": "They can see us leave the lane.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@rex.slip.tomas",
-        "text": "Yes."
+        "text": "Yes.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@rex.slip.jonas",
-        "text": "Is that good?"
+        "text": "Is that good?",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@rex.slip.rhea",
-        "text": "It means they're looking where we were."
+        "text": "It means they're looking where we were.",
+        "subtext": "Panel 4"
       }
     ],
     "directionInline": [
       "Keep the maneuver intelligible: hiding in clutter reduces clean sensor tracking but increases collision risk."
     ],
-    "continuityFrom": "RFSK_I01_P06"
+    "continuityFrom": "RFSK_I01_P06",
+    "pageLayout": {
+      "composition": "montage",
+      "visualPriority": "The ship falling sideways out of the clean lane into the black junk below.",
+      "readingFlow": "The drop on the slant, then the two men, then the wreck sliding by the glass, then her hand.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Upper left to middle right, a wide slanted panel covering half the page, bleeding off the left side."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right, above the slant."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower left, small."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, 60 percent of the width."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 2 carries the most lettering (3 balloons, Jonas Pell then Tomas Reeve); leave calm space above the heads for it. Panels 1 and 3 stay silent. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "RFSK_I01_P08",
     "unit": "PAGE",
     "issue": 1,
     "page": 8,
-    "summary": "Tomas threads the first sensor overlap by using the shadow of a dead cruiser, treating the wreck as terrain rather than memorial.",
+    "summary": "Tomas hides the ship in the shadow of a dead cruiser until the patrol has gone by. Jonas sees that somebody never left it.",
     "setting": "SK_Auric_Gate",
     "region": "Corridors",
     "factions": [
@@ -351,32 +604,72 @@
       "C_sk_jonas_pell"
     ],
     "panelPlan": [
-      "Large exterior panel: Slip Knife hugs the broken spine of an enormous dead cruiser, nearly disappearing against its blackened hull.",
-      "Bridge close on Tomas timing the rotation with his fingers against the console edge.",
-      "Jonas sees frozen debris and one suited human figure far outside, tiny and non-graphic against the wreck.",
-      "Rhea notices Jonas noticing it, but neither comments; Tomas calls the exit from shadow."
+      "Panel 1 — Exterior. A dead cruiser hangs nose down, its back broken, black and blue-gray, ribs open to the stars. Tight in its shadow creeps Slip Knife, lamps off, only the cyan streak showing. Beyond the wreck, in thin bright gold dust, a patrol ship goes by with its red lamp sweeping.",
+      "Panel 2 — Tomas's inky hand on the edge of the console, three fingers down, one still up. He's counting.",
+      "Panel 3 — Jonas at a slit. A long way out, tiny, among the drifting scraps, a person in an old white suit, arms out, turning slowly.",
+      "Panel 4 — Rhea has seen what he's looking at. She puts a hand on his shoulder and turns back to the front. Tomas's last finger drops."
     ],
     "dialogueInline": [
       {
         "handle": "@rex.slip.tomas",
-        "text": "Three... two... hold."
+        "text": "Three... two... hold.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@rex.slip.tomas",
-        "text": "Go."
+        "text": "Go.",
+        "subtext": "Panel 4"
       }
     ],
     "directionInline": [
       "The dead at the Gate are part of the environment, not horror spectacle. One distant suited body is enough; no gore."
     ],
-    "continuityFrom": "RFSK_I01_P07"
+    "continuityFrom": "RFSK_I01_P07",
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "The size of the dead ship, and the size of the one hiding against it.",
+      "readingFlow": "Along the dead cruiser from top to bottom, then the three small insets down the right side.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Full page. The dead cruiser runs from the top edge to the bottom edge; Slip Knife is no longer than a finger against it."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Upper right inset.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Middle right inset.",
+          "insetOf": 1
+        },
+        {
+          "panel": 4,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Lower right inset.",
+          "insetOf": 1
+        }
+      ],
+      "lettering": {
+        "strategy": "Two balloons on the whole page. The count goes beside Tomas's hand in panel 2, the last word beside his dropped finger in panel 4. Panel 3 stays silent. The big picture stays silent too."
+      }
+    }
   },
   {
     "id": "RFSK_I01_P09",
     "unit": "PAGE",
     "issue": 1,
     "page": 9,
-    "summary": "The drive vibration rises as Slip Knife accelerates inside the debris field, and Nadi tells the bridge the engine mount will not tolerate the planned full burn.",
+    "summary": "The engine is shaking a bolt to pieces. Nadi gives Rhea eighty-four percent and not a hair more.",
     "setting": "SK_EngineBay",
     "region": "Corridors",
     "factions": [
@@ -387,44 +680,84 @@
       "C_sk_bram_ellis"
     ],
     "panelPlan": [
-      "Engine-bay wide: the machinery shudders hard enough to make clipped tools tremble against the wall.",
-      "Nadi braces herself between two service frames and watches a vibrating mount under load.",
-      "Bram appears at the hatch from cargo, listening to the same vibration through the deck.",
-      "Nadi keys the bridge intercom without taking her eyes off the mount."
+      "Panel 1 — The engine bay, tight and hot. Blue and copper pipes blur with shaking. A row of wrenches on the wall dances on its hooks; one has jumped off.",
+      "Panel 2 — Nadi, feet against one frame and back against the other, bare arms shining with sweat, holds a steel bar with its end pressed to a thick engine bolt and her ear pressed to the bar. The bolt has a bright new crack of clean metal around its neck. She talks to the pipe mike at her chin.",
+      "Panel 3 — Bram's bald head and heavy shoulders in the hatchway, hand flat on the deck, feeling it through his palm.",
+      "Panel 4 — Close on Nadi, a wrench floating off its hook past her nose. She catches it without taking her eyes from the bolt, and smiles sweetly."
     ],
     "dialogueInline": [
       {
         "handle": "@rex.slip.nadi",
-        "text": "Rhea, you get eighty-four percent."
+        "text": "Rhea, you get eighty-four percent.",
+        "subtext": "Panel 2"
       },
       {
         "speaker": "RHEA — COMMS",
-        "text": "We planned ninety-two."
+        "text": "We planned ninety-two.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@rex.slip.nadi",
-        "text": "Plan for eighty-four."
+        "text": "Plan for eighty-four.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@rex.slip.bram",
-        "text": "Is that noise new?"
+        "text": "Is that noise new?",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@rex.slip.nadi",
-        "text": "That noise is why I'm being polite."
+        "text": "That noise is why I'm being polite.",
+        "subtext": "Panel 4"
       }
     ],
     "directionInline": [
       "Mechanical limits are real and should constrain the later solution. Do not show impossible sparks everywhere; the threat is vibration fatigue and an overworked mount."
     ],
-    "continuityFrom": "RFSK_I01_P08"
+    "continuityFrom": "RFSK_I01_P08",
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "Nadi wedged in between two iron frames, holding an engine still by dirty looks alone.",
+      "readingFlow": "The noise at top left, the tall Nadi at right, then Bram in the hatch, then her face.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, half the width, ending level with panel 2."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Tall panel, right half of the page, from the top to two thirds down."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, half the width, the bottom third of the page."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom right, half the width."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 2 carries the most lettering (3 balloons, Nadi Korr then RHEA — COMMS); leave calm space above the heads for it. Panel 1 stays silent. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Receiving Foreman (panel 2)."
+      }
+    }
   },
   {
     "id": "RFSK_I01_P10",
     "unit": "PAGE",
     "issue": 1,
     "page": 10,
-    "summary": "At the lower burn limit, Slip Knife will miss the eleven-second gap, so Emi proposes using an empty inspection pod as a false damaged freighter return.",
+    "summary": "At eighty-four percent they'll miss the gap by six seconds. Emi has an old ship's signal disk and an empty pod. It only has to be a ship for twelve seconds.",
     "setting": "SK_Bridge",
     "region": "Corridors",
     "factions": [
@@ -437,44 +770,84 @@
       "C_sk_jonas_pell"
     ],
     "panelPlan": [
-      "Bridge: Tomas updates the timing after Nadi's limit and the clean gap visibly closes on the display.",
-      "Rhea looks to Emi, who is already pulling an old transponder puck from a drawer.",
-      "Jonas watches Emi connect the puck to a small maintenance control board.",
-      "Tomas recalculates while Emi explains exactly what she needs from the patrol."
+      "Panel 1 — The bridge. Tomas, at left, pushes the white button along the table toward the two red ones. They've closed up before it gets there. Rhea has already turned her head toward Emi.",
+      "Panel 2 — Emi, half inside a drawer, tosses junk over her shoulder: a glove, a spoon, a red scarf. Her hand comes up with a dented metal disk the size of a cookie.",
+      "Panel 3 — Jonas, at left, puzzled, holds a wire where Emi has put it. He looks at the disk, then out of a slit at the size of a real freighter.",
+      "Panel 4 — Emi, close, all teeth, holds the disk up by her ear and turns a screw. A little blue light wakes up in it. Behind her, Tomas has started pushing the white button again, slower, and Rhea is nearly smiling."
     ],
     "dialogueInline": [
       {
         "handle": "@rex.slip.tomas",
-        "text": "At eighty-four we arrive six seconds late."
+        "text": "At eighty-four we arrive six seconds late.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@rex.slip.rhea",
-        "text": "Emi?"
+        "text": "Emi?",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@rex.slip.emi",
-        "text": "We still have the inspection pod."
+        "text": "We still have the inspection pod.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@rex.slip.jonas",
-        "text": "That's not a ship."
+        "text": "That's not a ship.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@rex.slip.emi",
-        "text": "It only has to be one for twelve seconds."
+        "text": "It only has to be one for twelve seconds.",
+        "subtext": "Panel 4"
       }
     ],
     "directionInline": [
       "The decoy is a plausible sensor/transponder deception using existing hardware, not hacking omnipotently into enemy systems."
     ],
-    "continuityFrom": "RFSK_I01_P09"
+    "continuityFrom": "RFSK_I01_P09",
+    "pageLayout": {
+      "composition": "grid",
+      "visualPriority": "A battered little trick held up between two fingers.",
+      "readingFlow": "Left to right, top row then bottom row.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, 55 percent of the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, 40 percent of the width."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower right, 60 percent of the width and the tallest panel."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1 carries the most lettering (2 balloons, Tomas Reeve then Rhea Kell); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "RFSK_I01_P11",
     "unit": "PAGE",
     "issue": 1,
     "page": 11,
-    "summary": "Emi and Bram eject the empty pod with a distressed transponder profile, pulling one patrol ship outward just long enough to reopen Tomas's route.",
+    "summary": "Emi, Bram and Jonas throw the pod overboard with the disk shouting for help. One patrol ship takes the bait.",
     "setting": "SK_CargoDeck",
     "region": "Corridors",
     "factions": [
@@ -486,44 +859,77 @@
       "C_sk_jonas_pell"
     ],
     "panelPlan": [
-      "Cargo-deck exterior hatch area: Emi clamps the transponder puck onto a battered inspection pod while Bram checks that no cargo shares the release rail.",
-      "Jonas helps physically latch the cover after Emi gives him a tool rather than a speech.",
-      "Exterior panel: the small pod tumbles away from Slip Knife toward open space, broadcasting as it spins.",
-      "Bridge-feed inset or final exterior: one distant blockade ship begins turning toward the false contact."
+      "Panel 1 — The cargo deck by the outer hatch. Emi, at left, lies across a dented blue pod, strapping the disk to it. Jonas has both arms around a lid that keeps springing open in his face.",
+      "Panel 2 — Bram, one hand on a big lever, checks that every sack behind him is tied down, then throws it.",
+      "Panel 3 — Exterior. The blue pod tumbles away from the little dark ship, its disk flashing white, white, white. Far off past the wreckage a patrol ship, red lamp first, has begun to swing around after it. The bright notch of the Gate stands open behind."
     ],
     "dialogueInline": [
       {
         "handle": "@rex.slip.emi",
-        "text": "Hold that."
+        "text": "Hold that.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@rex.slip.jonas",
-        "text": "Which part?"
+        "text": "Which part?",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@rex.slip.emi",
-        "text": "The part trying to leave."
+        "text": "The part trying to leave.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@rex.slip.bram",
-        "text": "Pod clear."
+        "text": "Pod clear.",
+        "subtext": "Panel 2"
       },
       {
         "speaker": "TOMAS — COMMS",
-        "text": "They're taking it."
+        "text": "They're taking it.",
+        "subtext": "Panel 3"
       }
     ],
     "directionInline": [
       "Keep action tactile and understandable. The decoy wins attention, not total invisibility."
     ],
-    "continuityFrom": "RFSK_I01_P10"
+    "continuityFrom": "RFSK_I01_P10",
+    "pageLayout": {
+      "composition": "freeform",
+      "visualPriority": "A tin pod no bigger than a closet, tumbling off into the dark, telling everybody it's a freighter in trouble.",
+      "readingFlow": "Hands at the top, then follow the pod down and away to the red lamp turning.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, 60 percent of the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower two thirds of the page, bleeding off three sides, mostly dark."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1 carries the most lettering (3 balloons, Emi Varn then Jonas Pell); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Receiving Foreman (panel 3)."
+      }
+    }
   },
   {
     "id": "RFSK_I01_P12",
     "unit": "PAGE",
     "issue": 1,
     "page": 12,
-    "summary": "Slip Knife makes the reopened crossing, but a second patrol notices the runner as it leaves the wreck shadow and fires a warning burst across its bow.",
+    "summary": "The gap opens and they run for it. A second patrol ship sees them and fires across their bow. Tomas is already turning.",
     "setting": "SK_Auric_Gate",
     "region": "Corridors",
     "factions": [
@@ -536,36 +942,67 @@
       "C_sk_emi_varn"
     ],
     "panelPlan": [
-      "Exterior wide: Slip Knife accelerates across a short exposed interval between wreck shadows.",
-      "A red-marked patrol ship swings its nose toward the runner; a warning burst flashes ahead, not a direct kill shot.",
-      "Bridge panel: Rhea does not flinch; Tomas pulls the route tighter around a rotating slab of armor.",
-      "Emi braces against the console as the blockade transmission returns."
+      "Panel 1 — Exterior. Slip Knife, engine white-blue, sprints across a bright gap between two black hulks. From the upper right a second patrol ship noses out, red lamp blazing, and a string of red shots goes by just in front of her bow.",
+      "Panel 2 — Rhea, at left, hasn't blinked. Red light crosses her face from the slit. Tomas, beside her, already has the wheel hard over.",
+      "Panel 3 — Exterior, close. The ship whips behind a slab of armor plate as big as a barn, turning slowly. Emi's face is in one slit, flat against the glass."
     ],
     "dialogueInline": [
       {
         "speaker": "BLOCKADE TRANSMISSION",
-        "text": "Runner, cut drive and prepare for inspection."
+        "text": "Runner, cut drive and prepare for inspection.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@rex.slip.rhea",
-        "text": "Tomas."
+        "text": "Tomas.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@rex.slip.tomas",
-        "text": "Already moving it."
+        "text": "Already moving it.",
+        "subtext": "Panel 2"
       }
     ],
     "directionInline": [
       "The patrol initially attempts seizure, not annihilation. This is a cargo-control action that escalates because Slip Knife refuses to stop."
     ],
-    "continuityFrom": "RFSK_I01_P11"
+    "continuityFrom": "RFSK_I01_P11",
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "The dash across open space, with a line of red fire drawn across the front of it.",
+      "readingFlow": "Left to right with the ship, across the shot, then in to the two at the front.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Upper 55 percent of the page, bleeding off the top and both sides."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, 40 percent of the width."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, 60 percent of the width."
+        }
+      ],
+      "lettering": {
+        "strategy": "The blockade's order is a jagged radio balloon at the upper left of panel 1. Rhea says one word in panel 2 and Tomas answers below it. Panel 3 is silent. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Receiving Foreman (panel 1)."
+      }
+    }
   },
   {
     "id": "RFSK_I01_P13",
     "unit": "PAGE",
     "issue": 1,
     "page": 13,
-    "summary": "The next burst clips Slip Knife, sending a shock through the hull and breaking one cargo restraint on the packed grain deck.",
+    "summary": "A shot clips the ship and one stack of grain breaks loose. Bram points Jonas at the red chain.",
     "setting": "SK_CargoDeck",
     "region": "Corridors",
     "factions": [
@@ -577,36 +1014,67 @@
       "C_sk_jonas_pell"
     ],
     "panelPlan": [
-      "Exterior narrow panel: a burst grazes Slip Knife's aft quarter, kicking fragments from already patched plating.",
-      "Cargo deck jolts violently; one restraint hook tears free and a grain pallet shifts half a meter.",
-      "Bram is knocked to one knee but immediately points Jonas to the manual chain winch.",
-      "Jonas reaches the winch as the pallet creeps toward the narrow catwalk."
+      "Panel 1 — Exterior. A red shot rakes the ship's back quarter. Patches of old plate spin off, showing blue sparks.",
+      "Panel 2 — The cargo deck, thrown sideways. A strap hook flies loose. A stack of gray sacks taller than a man lurches off its feet and slides. A red pepper and Emi's papers are in the air.",
+      "Panel 3 — Bram, at left, down on one knee, blood on his knuckles, flings out an arm toward a red chain winch on the wall. Jonas has thrown himself at it and hangs from the handle with both feet off the deck. The great stack leans over them both. His soft gloves are already black."
     ],
     "dialogueInline": [
       {
         "handle": "@rex.slip.bram",
-        "text": "Red chain. Pull it."
+        "text": "Red chain. Pull it.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@rex.slip.jonas",
-        "text": "It's jammed."
+        "text": "It's jammed.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@rex.slip.bram",
-        "text": "Put your weight on it."
+        "text": "Put your weight on it.",
+        "subtext": "Panel 3"
       }
     ],
     "directionInline": [
       "Cargo has real inertia. Do not turn the pallet into a weightless object or action-movie projectile."
     ],
-    "continuityFrom": "RFSK_I01_P12"
+    "continuityFrom": "RFSK_I01_P12",
+    "pageLayout": {
+      "composition": "freeform",
+      "visualPriority": "Half a ton of grain on the move, and a young man in soft gloves in front of it.",
+      "readingFlow": "The hit, the jump, then down the tilted deck to the chain.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper left, a tall thin slice."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right, tilted, 70 percent of the width."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The lower 60 percent of the page, tilted the other way, bleeding off three sides."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 3 carries the most lettering (3 balloons, Bram Ellis then Jonas Pell); leave calm space above the heads for it. Panels 1 and 2 stay silent. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "RFSK_I01_P14",
     "unit": "PAGE",
     "issue": 1,
     "page": 14,
-    "summary": "Jonas and Bram re-secure the shifted grain while Nadi reports that the hit damaged cooling around the already-limited drive.",
+    "summary": "They get the grain tied down again. The shot has hurt the engine's cooling. Jonas asks if they should dump some, and Bram says no.",
     "setting": "SK_CargoDeck",
     "region": "Corridors",
     "factions": [
@@ -614,48 +1082,87 @@
     ],
     "characters": [
       "C_sk_bram_ellis",
-      "C_sk_jonas_pell",
-      "C_sk_nadi_korr"
+      "C_sk_jonas_pell"
     ],
     "panelPlan": [
-      "Jonas leans his full weight into the manual winch while Bram guides the pallet back onto its restraint feet.",
-      "The chain seats with a heavy mechanical snap; both men stay braced rather than celebrating.",
-      "Nadi appears on a small wall comm panel, face lit by engine-bay practical light.",
-      "Bram checks the seals on the grain before checking his own bleeding knuckle."
+      "Panel 1 — Close: the red chain snaps tight in its notch. Dust jumps.",
+      "Panel 2 — A little speaker on the wall, dented, with a blue lamp. Bram, at the edge of the panel, has his cheek against the sacks and one eye on it.",
+      "Panel 3 — Jonas, at left, and Bram, side by side with their backs against the stack, boots braced, breathing hard. The sacks have stopped a hand's width from the catwalk. Jonas asks because somebody ought to. Bram just looks at him.",
+      "Panel 4 — Bram's bleeding hand going carefully over the sacks, one after another, looking for a tear. He leaves a small red mark on one."
     ],
     "dialogueInline": [
       {
         "speaker": "NADI — COMMS",
-        "text": "Cooling loop took the hit."
+        "text": "Cooling loop took the hit.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@rex.slip.bram",
-        "text": "Drive?"
+        "text": "Drive?",
+        "subtext": "Panel 2"
       },
       {
         "speaker": "NADI — COMMS",
-        "text": "Still ours. For now."
+        "text": "Still ours. For now.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@rex.slip.jonas",
-        "text": "Do we dump any?"
+        "text": "Do we dump any?",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@rex.slip.bram",
-        "text": "No."
+        "text": "No.",
+        "subtext": "Panel 3"
       }
     ],
     "directionInline": [
       "Bram's 'No' is immediate because dumping food is the last option, not because the crew is irrational about survival."
     ],
-    "continuityFrom": "RFSK_I01_P13"
+    "continuityFrom": "RFSK_I01_P13",
+    "pageLayout": {
+      "composition": "quiet",
+      "visualPriority": "Two men leaning on a stack of grain, not letting go yet.",
+      "readingFlow": "The chain seats at the top, the voice on the wall, then the two of them, then his hand.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper left, half the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right, half the width."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The middle 45 percent of the page, bleeding off both sides."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower right, 40 percent of the width, with white page beside it."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 2 carries the most lettering (3 balloons, NADI — COMMS then Bram Ellis); leave calm space above the heads for it. Panels 1 and 4 stay silent. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Receiving Foreman (panel 2)."
+      }
+    }
   },
   {
     "id": "RFSK_I01_P15",
     "unit": "PAGE",
     "issue": 1,
     "page": 15,
-    "summary": "The planned debris seam closes when an old gun platform rotates into the route, leaving Slip Knife too wide to pass without changing the ship itself.",
+    "summary": "An old gun tower rolls into the gap Tomas was counting on. There's no other way before the patrol catches them, and Slip Knife is too wide.",
     "setting": "SK_Bridge",
     "region": "Corridors",
     "factions": [
@@ -667,40 +1174,79 @@
       "C_sk_emi_varn"
     ],
     "panelPlan": [
-      "Bridge display and narrow forward view align: a dead gun platform slowly tumbles into the seam Tomas intended to use.",
-      "Tomas measures the shrinking clearance with one hand while Rhea watches the geometry.",
-      "Emi looks back toward the aft status board as pursuit closes.",
-      "Close on Tomas, calm but unequivocal."
+      "Panel 1 — Through the front slit and past it: a canyon of black rock and wreckage, and at its far end a strip of stars. Into that strip an enormous dead gun tower is turning, end over end, gray and rust-red, barrel like a felled tree. There's still a gap. It's getting thinner.",
+      "Panel 2 — Tomas, at left, holds a pair of brass dividers up against the slit, measuring the gap, then lays the same points against the white button. The button's wider. Rhea is at his shoulder.",
+      "Panel 3 — Emi looks back through the rear slit. The patrol's red lamp is in it, bigger than before.",
+      "Panel 4 — Tomas and Rhea and Emi, heads together over the table, one worried lamp above them."
     ],
     "dialogueInline": [
       {
         "handle": "@rex.slip.tomas",
-        "text": "We don't fit anymore."
+        "text": "We don't fit anymore.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@rex.slip.rhea",
-        "text": "Other route?"
+        "text": "Other route?",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@rex.slip.tomas",
-        "text": "Not before they catch us."
+        "text": "Not before they catch us.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@rex.slip.emi",
-        "text": "Caught or stuck. I'd love a third one."
+        "text": "Caught or stuck. I'd love a third one.",
+        "subtext": "Panel 4"
       }
     ],
     "directionInline": [
       "Make the physical obstruction clear enough that the reader understands why speed alone cannot solve it."
     ],
-    "continuityFrom": "RFSK_I01_P14"
+    "continuityFrom": "RFSK_I01_P14",
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "A dead gun tower rolling slowly across the only way out.",
+      "readingFlow": "The tall view ahead, then down the three faces.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Tall panel, the left 55 percent of the page, full height."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Middle right."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right."
+        }
+      ],
+      "lettering": {
+        "strategy": "Three short lines in panel 2: Tomas, Rhea, Tomas. Emi's joke is by itself in panel 4. Panels 1 and 3 are silent; let the tower and the red lamp do the talking."
+      }
+    }
   },
   {
     "id": "RFSK_I01_P16",
     "unit": "PAGE",
     "issue": 1,
     "page": 16,
-    "summary": "Nadi finds the only workable answer: jettison the port service blister and its damaged cooling hardware, making Slip Knife narrow enough for Tomas's seam but leaving the drive without redundancy.",
+    "summary": "Nadi can drop the port blister to make the ship a meter narrower. They'd lose the spare cooling with it. Rhea tells her to drop it.",
     "setting": "SK_EngineBay",
     "region": "Corridors",
     "factions": [
@@ -711,48 +1257,89 @@
       "C_sk_rhea_kell"
     ],
     "panelPlan": [
-      "Engine bay: Nadi traces the damaged cooling line to a removable exterior service blister on a simple schematic plate.",
-      "She opens a manual release panel and sees that the blister also carries backup coolant capacity.",
-      "Split composition between Nadi on comms and Rhea on the bridge.",
-      "Nadi waits for the order with one hand already on the guarded release."
+      "Panel 1 — The engine bay. Nadi, at left, one boot on a wet, split blue pipe, thumps the curved hull beside her with her fist: outside it's the big port blister. Rhea's voice comes from the pipe mike at her chin.",
+      "Panel 2 — Close: Nadi lifts a panel. Behind it, a fat blue tank with frost on it, the spare coolant. She lays her palm on it, sorry to see it go.",
+      "Panel 3 — At left, Nadi, lit blue, head back against the pipes, talking up at the ceiling. At right, Rhea on the bridge, talking down at the floor, with the dead tower turning in the slit behind her. They're looking at each other, near enough.",
+      "Panel 4 — Nadi's burn-scarred fist flips up a wire guard and closes around a red handle."
     ],
     "dialogueInline": [
       {
         "speaker": "RHEA — COMMS",
-        "text": "Nadi, we're a meter too wide."
+        "text": "Nadi, we're a meter too wide.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@rex.slip.nadi",
-        "text": "I can drop the port blister. It only sticks out anyway."
+        "text": "I can drop the port blister. It only sticks out anyway.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@rex.slip.nadi",
-        "text": "We lose the backup cooling with it."
+        "text": "We lose the backup cooling with it.",
+        "subtext": "Panel 2"
       },
       {
         "speaker": "RHEA — COMMS",
-        "text": "Will the drive hold to the Gate?"
+        "text": "Will the drive hold to the Gate?",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@rex.slip.nadi",
-        "text": "Ask me after the Gate."
+        "text": "Ask me after the Gate.",
+        "subtext": "Panel 3"
       },
       {
         "speaker": "RHEA — COMMS",
-        "text": "Drop it."
+        "text": "Drop it.",
+        "subtext": "Panel 4"
       }
     ],
     "directionInline": [
       "The decision trades survivability after the maneuver for immediate physical clearance. Do not portray it as free weight loss."
     ],
-    "continuityFrom": "RFSK_I01_P15"
+    "continuityFrom": "RFSK_I01_P15",
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "Nadi's hand around a red handle under a wire guard, waiting to be told.",
+      "readingFlow": "Nadi at the top, then the two of them on either side of the split, then the hand.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, 60 percent of the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The middle 45 percent of the page, one wide picture split by a jagged white gutter, bleeding off both sides."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower right, half the width."
+        }
+      ],
+      "lettering": {
+        "strategy": "Rhea is a radio voice in panels 1 and 4 and is seen in panel 3. In panel 3 her question goes on her own side of the jagged gutter and Nadi's answer on hers. The last two words hang alone over the red handle. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Receiving Foreman (panels 1 and 3 and 4)."
+      }
+    }
   },
   {
     "id": "RFSK_I01_P17",
     "unit": "PAGE",
     "issue": 1,
     "page": 17,
-    "summary": "The service blister tears away and the slimmer Slip Knife commits to the seam with the pursuing patrol too close to turn back.",
+    "summary": "The blister goes, and Tomas takes the ship at the gap with nobody to correct him but himself.",
     "setting": "SK_Auric_Gate",
     "region": "Corridors",
     "factions": [
@@ -765,36 +1352,69 @@
       "C_sk_nadi_korr"
     ],
     "panelPlan": [
-      "Exterior: explosive bolts release the battered port service blister; it spins away trailing a small cloud of vented coolant, not a huge explosion.",
-      "The pursuing patrol is visible farther back, too large to follow the same line cleanly.",
-      "Bridge close: Tomas centers the ship on a gap barely wider than the remaining hull.",
-      "Engine-bay close: Nadi watches temperature climb on a simple gauge while bracing against the drive casing."
+      "Panel 1 — Exterior. A big round pod of patched blue plate bursts off the ship's left side in a ring of white vapor and spins toward us. What's left of her is lopsided and lean. Ahead, between a black rock wall and the turning gun tower, is a slit of stars hardly wider than she is. Behind her, too fat to follow, the patrol ship.",
+      "Panel 2 — Tomas, at left, both hands light on the wheel, eyes on the slit. Rhea takes her hands off the rail and holds them up, empty, where he can see them.",
+      "Panel 3 — Nadi, arms wrapped around the engine casing as if she could cover its ears. A round dial behind her, the needle climbing toward a painted red mark."
     ],
     "dialogueInline": [
       {
         "handle": "@rex.slip.tomas",
-        "text": "Don't correct unless I call it."
+        "text": "Don't correct unless I call it.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@rex.slip.rhea",
-        "text": "Your ship."
+        "text": "Your ship.",
+        "subtext": "Panel 2"
       },
       {
         "speaker": "NADI — COMMS",
-        "text": "Please don't say that where it can hear you."
+        "text": "Please don't say that where it can hear you.",
+        "subtext": "Panel 3"
       }
     ],
     "directionInline": [
       "The small joke releases pressure without undercutting the danger. Keep the gap visually narrow and the runner's profile asymmetrical after the jettison."
     ],
-    "continuityFrom": "RFSK_I01_P16"
+    "continuityFrom": "RFSK_I01_P16",
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "The ship shrugging off a piece of herself and turning toward a crack.",
+      "readingFlow": "The blister flying off, along the ship to the gap, then the insets at the foot.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Full page. Slip Knife crosses from the lower left to the center; the thin bright gap stands at the upper right."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Inset at the lower left.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Inset at the lower right.",
+          "insetOf": 1
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 2 carries the most lettering (2 balloons, Tomas Reeve then Rhea Kell); leave calm space above the heads for it. Panel 1 stays silent. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Receiving Foreman (panel 3)."
+      }
+    }
   },
   {
     "id": "RFSK_I01_P18",
     "unit": "PAGE",
     "issue": 1,
     "page": 18,
-    "summary": "Slip Knife scrapes through the gun-platform seam, shedding paint and plating while the larger pursuer is forced to break away.",
+    "summary": "Slip Knife scrapes through with nothing to spare, and the patrol ship has to turn away.",
     "setting": "SK_Auric_Gate",
     "region": "Corridors",
     "factions": [
@@ -807,36 +1427,76 @@
       "C_sk_jonas_pell"
     ],
     "panelPlan": [
-      "Large exterior panel: Slip Knife enters the seam between asteroid rock and the rotating gun platform, hull nearly touching both sides.",
-      "Interior bridge: metal screams through the structure; Rhea keeps her hands off Tomas's controls.",
-      "Cargo-deck insert: Jonas looks up as dust and paint flakes shake from the overhead seam, one hand still on the red restraint chain.",
-      "Exterior final: Slip Knife exits the far side with a long fresh scrape along its flank; the larger patrol yaws away from the impossible gap."
+      "Panel 1 — Exterior from above. Slip Knife is in the gap up to her tail, tilted on edge, a long shower of cyan paint flakes and orange sparks coming off her side. There's no room for a hand on either side.",
+      "Panel 2 — The bridge, everything a blur but Tomas's hands. Rhea has hers locked behind her back.",
+      "Panel 3 — The cargo deck. Jonas, both arms around the red chain, eyes on the ceiling, where dust and paint are sifting down on him. Bram's voice from behind the sacks.",
+      "Panel 4 — Exterior. She shoots out into open stars with one long bright scar down her flank. Behind, the patrol ship sheers off, red lamp swinging away from the rock. Tomas's voice."
     ],
     "dialogueInline": [
       {
         "handle": "@rex.slip.jonas",
-        "text": "Was that the hull?"
+        "text": "Was that the hull?",
+        "subtext": "Panel 3"
       },
       {
         "speaker": "BRAM — OFF PANEL",
-        "text": "Most of it."
+        "text": "Most of it.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@rex.slip.tomas",
-        "text": "Clear."
+        "text": "Clear.",
+        "subtext": "Panel 4"
       }
     ],
     "directionInline": [
       "The scrape is costly but survivable. Do not make the ship emerge pristine."
     ],
-    "continuityFrom": "RFSK_I01_P17"
+    "continuityFrom": "RFSK_I01_P17",
+    "pageLayout": {
+      "composition": "freeform",
+      "visualPriority": "The squeeze. Rock on one side, iron on the other, and paint coming off both.",
+      "readingFlow": "Drop down the narrow gap with the ship; the insets hang on the rock at either side; out at the bottom.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "A tall crack of a picture down the center of the page, top edge to three quarters down, its ragged sides made of black rock at the left and rusted iron at the right."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Inset on the rock at the middle left.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Inset on the iron at the middle right.",
+          "insetOf": 1
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom quarter of the page, bleeding off both sides and the foot."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 3 carries the most lettering (2 balloons, Jonas Pell then BRAM — OFF PANEL); leave calm space above the heads for it. Panels 1 and 2 stay silent. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Receiving Foreman (panel 3), Tomas Reeve (panel 4)."
+      }
+    }
   },
   {
     "id": "RFSK_I01_P19",
     "unit": "PAGE",
     "issue": 1,
     "page": 19,
-    "summary": "Past the debris seam, the Gate opens ahead; the final hostile shots fall behind as Slip Knife crosses into the Freeport approach on a drive Nadi no longer trusts.",
+    "summary": "They're through the Gate, on an engine nobody trusts. Rhea tells Tomas to be boring, and he can't wait.",
     "setting": "SK_Bridge",
     "region": "Corridors",
     "factions": [
@@ -850,48 +1510,89 @@
       "C_sk_nadi_korr"
     ],
     "panelPlan": [
-      "Exterior wide: Slip Knife breaks from the debris into the Gate passage, scarred and missing its port blister, with the Freeport approach lights far beyond.",
-      "A final burst flashes from behind but falls short as debris and geometry block the pursuer.",
-      "Bridge: Emi starts to smile, then an engine warning tone cuts it off.",
-      "Rhea keys the engine room while Tomas keeps the damaged ship on a conservative line."
+      "Panel 1 — Exterior. The ship, scraped, lopsided, trailing a thread of white vapor, coasts out of the great notch in the rock into clean black space. One last red shot bursts harmlessly against the rock behind. Far ahead, a cluster of small lamps, one of them GREEN.",
+      "Panel 2 — The bridge. Emi, at left, arms halfway up, mouth open for a whoop, stopped by the voice from the speaker. Rhea, hand on her shoulder, leans across her to talk to it. Behind them, Tomas slides down in his seat until only his curls show.",
+      "Panel 3 — Close on Nadi in the engine bay, wet through, wrapped around the bolt with both arms and one leg, chin on the pipe mike.",
+      "Panel 4 — Rhea, at left, and Tomas. He has one finger on the wheel and his boots up. He's looking forward to it."
     ],
     "dialogueInline": [
       {
         "handle": "@rex.slip.emi",
-        "text": "That's the Gate."
+        "text": "That's the Gate.",
+        "subtext": "Panel 2"
       },
       {
         "speaker": "NADI — COMMS",
-        "text": "Do not celebrate on my drive."
+        "text": "Do not celebrate on my drive.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@rex.slip.rhea",
-        "text": "How long?"
+        "text": "How long?",
+        "subtext": "Panel 2"
       },
       {
         "speaker": "NADI — COMMS",
-        "text": "Long enough if nobody gets ambitious."
+        "text": "Long enough if nobody gets ambitious.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@rex.slip.rhea",
-        "text": "Tomas, be boring."
+        "text": "Tomas, be boring.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@rex.slip.tomas",
-        "text": "Finally."
+        "text": "Finally.",
+        "subtext": "Panel 4"
       }
     ],
     "directionInline": [
       "The climax resolves by passage, not destruction of the blockade force. Slip Knife wins because it gets through."
     ],
-    "continuityFrom": "RFSK_I01_P18"
+    "continuityFrom": "RFSK_I01_P18",
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "Emi starting to cheer, and not getting to.",
+      "readingFlow": "The Gate behind them, then the faces across, then down to the long easy run home.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Upper 38 percent of the page, bleeding off the top and both sides."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower left, 60 percent of the width and 38 percent of the height."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Right column, beside panel 2."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lowest band of the page, 70 percent of the width, set to the right."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 2 carries the most lettering (3 balloons, Emi Varn then NADI — COMMS then Rhea Kell); leave calm space above the heads for it. Panel 1 stays silent. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Receiving Foreman (panels 2 and 3)."
+      }
+    }
   },
   {
     "id": "RFSK_I01_P20",
     "unit": "PAGE",
     "issue": 1,
     "page": 20,
-    "summary": "Slip Knife limps into Auric Freeport, where the receiving crew asks for the only number that matters: how much cargo survived.",
+    "summary": "Slip Knife limps into Auric Freeport. The foreman asks how much they lost. None.",
     "setting": "SK_Auric_Freeport",
     "region": "Verge",
     "factions": [
@@ -901,45 +1602,82 @@
     "characters": [
       "C_sk_rhea_kell",
       "C_sk_bram_ellis",
-      "C_sk_jonas_pell",
-      "C_sk_emi_varn"
+      "C_sk_jonas_pell"
     ],
     "panelPlan": [
-      "Exterior docking panel: the damaged runner settles into a crowded receiving berth while dock crews converge with cargo equipment instead of cheering.",
-      "Ramp opens onto workers waiting with grain carts and empty bin hoppers.",
-      "A receiving foreman, kept generic and unnamed, calls up toward Bram as he checks the first pallet seal.",
-      "Bram looks over the packed deck once before answering."
+      "Panel 1 — Exterior. The scarred little ship settles into a berth at Auric Freeport, a crowded dock welded together from old red, blue and green hulls. Dock crews are running at her with carts. Violet market cloth flaps on a rail.",
+      "Panel 2 — The receiving foreman, a small square woman in a yellow slicker with a gray braid, at left, hands cupped, calls up as the ramp comes down. Behind her, a row of tall empty bins.",
+      "Panel 3 — From the foot of the ramp. Bram stands at the top, bandaged hand, blackened face, and behind him, floor to ceiling, every sack. Jonas is beside him, and Rhea sits on the ramp's edge with her elbows on her knees. The foreman, seen from behind at left, has let her clipboard drop to her side.",
+      "Panel 4 — Bram, at left, tips the first sack himself with his bandaged hand. Pale gold grain pours in a thick rope into an empty bin. Dock crew stand still for one second to hear it. Jonas has his eyes shut."
     ],
     "dialogueInline": [
       {
         "speaker": "RECEIVING FOREMAN",
-        "text": "How much did you lose?"
+        "text": "How much did you lose?",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@rex.slip.bram",
-        "text": "None."
+        "text": "None.",
+        "subtext": "Panel 3"
       },
       {
         "speaker": "RECEIVING FOREMAN",
-        "text": "None?"
+        "text": "None?",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@rex.slip.bram",
-        "text": "Open the bins."
+        "text": "Open the bins.",
+        "subtext": "Panel 4"
       }
     ],
     "directionInline": [
       "Avoid triumphal crowd staging. Freeport has work to do; the relief is visible in speed and attention."
     ],
-    "continuityFrom": "RFSK_I01_P19",
-    "promptIncludeFactions": true
+    "promptIncludeFactions": true,
+    "pageLayout": {
+      "composition": "grid",
+      "visualPriority": "Bram at the top of the ramp with a wall of grain behind him.",
+      "readingFlow": "The dock, the question, then up the ramp to Bram, and the bins opening.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, 60 percent of the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower left, 55 percent of the width, tall."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, 45 percent of the width, the same height."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 3 carries the most lettering (2 balloons, Bram Ellis then RECEIVING FOREMAN); leave calm space above the heads for it. Panel 1 stays silent. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "RFSK_I01_P21",
     "unit": "PAGE",
     "issue": 1,
     "page": 21,
-    "summary": "During unloading, one torn grain sack spills kernels across the dock and Jonas sees workers recover every handful before the next pallet moves.",
+    "summary": "One sack tears on the ramp. The dock workers go down on their knees for every grain, and Jonas goes down with them.",
     "setting": "SK_Auric_Freeport",
     "region": "Verge",
     "factions": [
@@ -952,32 +1690,69 @@
       "C_sk_rhea_kell"
     ],
     "panelPlan": [
-      "Medium on a pallet corner catching the ramp edge; one outer grain sack tears and spills a small fan of kernels onto the metal deck.",
-      "Before Jonas can react, two dock workers kneel with scoops and a shallow bin, gathering the spill efficiently without drama.",
-      "Jonas joins them, now using his once-clean soft gloves to push grain into the bin.",
-      "From farther up the ramp, Bram sees him working and simply sends the next pallet around the spill. Rhea watches the receiving line continue."
+      "Panel 1 — The corner of a sack catches on the ramp's iron edge and rips. A little fan of yellow grain skitters out across the wet blue deck.",
+      "Panel 2 — Two dock workers, an old man in a red cap and a girl of ten or so, are on their knees with a scoop and a tin before the last kernel has stopped rolling.",
+      "Panel 3 — Low, close. Jonas is on his knees with them. His pale soft gloves are black and split now; he uses the side of his hand to sweep grain out of a seam in the deck. The girl holds the tin for him and points at one he's missed.",
+      "Panel 4 — From farther up the ramp: Bram, at left, sees him, and tips his head at the next cart to go around them. Rhea leans in the hatchway behind, watching the bins fill."
     ],
     "dialogueInline": [
       {
         "handle": "@rex.slip.jonas",
-        "text": "I'll get it."
+        "text": "I'll get it.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@rex.slip.bram",
-        "text": "You've ruined your gloves. Keep the line moving."
+        "text": "You've ruined your gloves. Keep the line moving.",
+        "subtext": "Panel 4"
       }
     ],
     "directionInline": [
       "This is famine memory expressed through behavior, not sentimental dialogue. Keep the spill small and the recovery practical."
     ],
-    "continuityFrom": "RFSK_I01_P20"
+    "continuityFrom": "RFSK_I01_P20",
+    "pageLayout": {
+      "composition": "quiet",
+      "visualPriority": "A soft glove, ruined, pushing a small heap of grain into a tin.",
+      "readingFlow": "Small to large: the tear, the two who kneel, then the hands, then up the ramp to Bram.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper left, half the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right, half the width."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The middle half of the page, set in from both sides with white around it."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, 65 percent of the width."
+        }
+      ],
+      "lettering": {
+        "strategy": "Two short balloons on the page: Jonas's beside his bent head in panel 3, Bram's over the ramp in panel 4. The first two panels are silent."
+      }
+    }
   },
   {
     "id": "RFSK_I01_P22",
     "unit": "PAGE",
     "issue": 1,
     "page": 22,
-    "summary": "That night at the Ember Cantina, a singer is already turning the Gate run into legend while the exhausted crew knows how improvised it really was.",
+    "summary": "That night a singer is already turning the run into a legend. The crew knows better. Then a boy puts a new tag on the table.",
     "setting": "SK_Ember_Cantina",
     "region": "Verge",
     "factions": [
@@ -992,41 +1767,80 @@
       "C_sk_jonas_pell"
     ],
     "panelPlan": [
-      "Wide cantina panel: dock workers and runner crews crowd around rough tables while a musician on a low platform pounds out a loud new song. Slip Knife's crew occupy one table with food, tools and bandaged knuckles rather than heroic poses.",
-      "Tomas listens as the singer pantomimes an enormous impossible maneuver with one arm.",
-      "Emi leans toward him, amused; Nadi eats with both hands while still wearing a tool harness.",
-      "Close on Bram drawing his small utility knife and cutting one fresh chevron into the worn handle.",
-      "Final quiet panel: Rhea finishes her food as a dock messenger sets a new sealed cargo chit on the table. She looks at it; the others follow her eyes."
+      "Panel 1 — The Ember Cantina, low-ceilinged, red lamps and blue smoke, walls of old engine plate. A big woman with a hammered harp and a drum strapped to her knee stands on a table, one arm swooping like a ship. Dock workers roar. In a corner sit six tired people around a heap of flatbread, grilled peppers and fish.",
+      "Panel 2 — The corner table. Tomas, at left, offended, holds up an inky finger. Emi leans on him, laughing. Nadi eats with both hands, tool harness still on, and speaks with her mouth full. Jonas, his hands bare and scratched, looks around at all of them.",
+      "Panel 3 — Bram's bandaged hand cuts one small fresh chevron into the worn wooden handle of his knife, beside a row of old ones.",
+      "Panel 4 — A boy has put a new tag down by Rhea's plate, a blue one. She's wiping her fingers. One by one the others stop and look at it. She has already picked it up."
     ],
     "dialogueInline": [
       {
         "handle": "@rex.slip.tomas",
-        "text": "There was no plasma storm."
+        "text": "There was no plasma storm.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@rex.slip.emi",
-        "text": "There will be by the second verse."
+        "text": "There will be by the second verse.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@rex.slip.nadi",
-        "text": "If my drive explodes in the chorus, I'm leaving."
+        "text": "If my drive explodes in the chorus, I'm leaving.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@rex.slip.jonas",
-        "text": "Do they always do this?"
+        "text": "Do they always do this?",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@rex.slip.bram",
-        "text": "Only when we come back."
+        "text": "Only when we come back.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@rex.slip.rhea",
-        "text": "What's the next load?"
+        "text": "What's the next load?",
+        "subtext": "Panel 4"
       }
     ],
     "directionInline": [
       "End on work continuing, not on a slogan. The fresh chevron is a lived record of the run and should be small, tactile and personal. No readable song lyrics or environmental signage."
     ],
-    "continuityFrom": "RFSK_I01_P21"
+    "pageLayout": {
+      "composition": "open",
+      "visualPriority": "A loud, happy room, and one small table that has stopped listening to it.",
+      "readingFlow": "The singer first, down to the table, along the faces, the knife, and stop on the green tag.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Upper 38 percent of the page, no lower border, the crowd running down into the panels."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The middle 35 percent of the page, bleeding off both sides."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower left third."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right two thirds."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1 has no lettering: no lyrics, no signs. Panel 2 takes four short balloons in the order Tomas, Emi, Nadi, Jonas, left to right. Bram's is in panel 3 above the knife. Rhea's question ends the book, low at the right."
+      }
+    }
   }
 ]
