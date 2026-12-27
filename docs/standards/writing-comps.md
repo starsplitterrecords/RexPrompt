@@ -55,7 +55,8 @@ The publisher, 2026-12-21, after the one-page form test:
 
 - **No soup.** Claude reaches for soup whenever a scene needs a joke or a homely detail. Stardust Station Issues 1 and 2 keep theirs. Nothing new gets soup, broth or stew, in the dialogue or in the pictures. Don't replace it everywhere with one other food.
 - **Don't open a reply with "Then..."** as a comeback ("Then give me five minutes..."). Say the line without it. It's fine in a caption that tells events in order, or as a real answer to "what if?"
-- **A reply has to answer what was just said.** If a quip would work after any line, it doesn't belong after this one.
+- **A reply has to come from what was just said.** That doesn't mean it answers the question. If a quip would work after any line, it doesn't belong after this one.
+- **Don't fix that by turning a scene into question and answer.** The publisher: "Sometimes avoiding the question is interesting, if the asker doesn't let it go." When somebody dodges, the asker notices and comes back to it, on this page or later. A dodge nobody notices reads as a mistake.
 
 ## Comps by series
 
