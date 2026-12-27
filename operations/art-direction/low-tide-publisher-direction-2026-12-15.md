@@ -128,6 +128,8 @@ The younger runner Matt previously directed east is the human cost of the disast
 
 Your December decision is recorded in our project history as the kid dying, although the production guide still contains the earlier proposed survival outcome. I'm using the death as the intended direction here.
 
+**Overruled by the publisher on 2026-12-27: he lives. The approved scripts and recipes for Issues 5 to 7 follow that.**
+
 The disaster spreads through footage and public discussion.
 
 Justin rejects the demand for more content. Chris confronts what he has helped create. Nicole struggles with her continued attachment to the place. Ryan has to live with what happened on the water.
