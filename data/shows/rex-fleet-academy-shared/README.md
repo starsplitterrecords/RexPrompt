@@ -13,7 +13,9 @@ Rex Fleet Academy is an **umbrella line of self-contained course comics**, not o
 - Every Issue 1 must be a valid entry point to both the subject and the Academy line.
 - Legacy six/eight/ten-item plans are topic inventories, not promised issue runs.
 
-Each course keeps its own RexPrompt series ID/package, and may use its own instructor, cadets, settings, recurring props, and visual language. A shared Academy cast is not required.
+Each course keeps its own RexPrompt series ID/package, and has its own instructor, settings, recurring props, and visual language. The same two students, Desmond Creel and Camille Dupree, run through all seven courses, with one teacher per course.
+
+Reading order: The Core Worlds, Doctrine of Many Crowns, Physics of the Lattice, Anomalies of Broken Space, Between the Beacons, Reach and Resolve, Navigating the Mirrorfold.
 
 When a course enters image production, prefer a dedicated IMG/reference project for that course. Shared Academy branding and explicit parent references may cross projects; uncontrolled visual state should not.
 

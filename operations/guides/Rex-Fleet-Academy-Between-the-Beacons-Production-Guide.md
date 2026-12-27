@@ -1,5 +1,7 @@
 # Rex Fleet Academy: Between the Beacons
 
+> **Cast change, December 27, 2026.** The publisher approved a rewritten script for this book. The same two students, Desmond Creel and Camille Dupree, run through all seven Academy courses, with one teacher per course. Where this guide names other students or teachers, or quotes old lines, the recipe is right.
+
 Academy course   /   Issue 1   /   Between the Beacons
 
 > A teacher shows her students the roads between worlds. Their first mistake is believing the map belongs to Fleet. Their second is believing it shows every road.

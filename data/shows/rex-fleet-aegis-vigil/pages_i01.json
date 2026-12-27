@@ -17,22 +17,19 @@
       "C_rfav_tomas_greer",
       "C_rfav_jonah_tern"
     ],
-    "summary": "Aegis Vigil escorts eight civilian ships through a public Verge corridor, deliberately holding the exposed rear quarter while smaller vessels cluster near the verified green beacon line. The series opens on protection as geometry and work rather than combat.",
+    "summary": "Aegis Vigil escorts eight civilian ships through a public Verge corridor, holding the exposed rear while the smaller ships keep to the line of green beacons. The series opens on protection as a job of work.",
     "panelPlan": [
       {
-        "text": "Panel 1 — LARGE WIDE exterior. Eight mismatched civilian ships travel inside the broad safe volume centered on a line of GREEN BHA beacons. RFV Aegis Vigil occupies the exposed rear quarter of the formation, visibly larger than every ship it protects but not blocking the route."
+        "text": "Panel 1 — Exterior. Eight mismatched civilian ships fly in a loose, untidy line along a chain of tall white beacons with GREEN lamps: a round-bellied farm carrier, a squat clinic barge with a red-and-white hull, a yellow tug-nosed hauler, a rust-orange box freighter. No two match. RFV Aegis Vigil, a huge blue-and-white cruiser with worn gold trim, holds the outside rear, between them and the dark."
       },
       {
-        "text": "Panel 2 — Closer exterior. A small unpowered debris slab drifts toward the convoy edge. Aegis Vigil changes position and uses restrained point-defense fire to break only the pieces on collision vectors; civilian ships continue without scattering."
+        "text": "Panel 2 — Close exterior. A slab of dead hull plating tumbles toward the last little freighter. A short, neat burst from Aegis Vigil breaks it into pieces that drift clear; the freighter never changes course."
       },
       {
-        "text": "Panel 3 — Bridge insert. Captain Imani Kade watches the convoy plot rather than the weapons display. Commander Tomas Greer has cargo temperatures and ship-status columns open beside the route."
+        "text": "Panel 3 — Aegis Vigil bridge, in clean white light on deep-blue consoles. Greer at left, slate under his arm, looks out at the untidy line of ships and nearly smiles. Kade beside him keeps her eyes on the lamps."
       },
       {
-        "text": "Panel 4 — Jonah Tern at navigation marks the next green beacon and the safe-volume boundary. The convoy is orderly but visibly composed of old ships with unequal acceleration."
-      },
-      {
-        "text": "Panel 5 — Exterior from behind Aegis Vigil: the heavy cruiser settles back into place after the debris correction, again forming the outer edge of the moving group."
+        "text": "Panel 4 — Tern at left at the helm, one finger running along the green lamps outside the forward glass. Kade leans on the back of his chair, easy, answering him."
       }
     ],
     "dialogueInline": [
@@ -45,19 +42,19 @@
       {
         "handle": "@aegis.kade",
         "speaker": "Kade",
-        "text": "Are they inside the line?",
+        "text": "Are they all inside the lights?",
         "subtext": "Panel 3"
       },
       {
         "handle": "@aegis.tern",
         "speaker": "Tern",
-        "text": "All eight.",
+        "text": "All eight, right down the middle of the green.",
         "subtext": "Panel 4"
       },
       {
         "handle": "@aegis.kade",
         "speaker": "Kade",
-        "text": "Inside the line is formation enough.",
+        "text": "Then they can fly in any shape they like. It's only out past the lights that a ship gets pulled apart.",
         "subtext": "Panel 4"
       }
     ],
@@ -68,7 +65,51 @@
       "aegisVigilIdentity",
       "combatRestraint"
     ],
-    "promptIncludeFactions": true
+    "promptIncludeFactions": true,
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "The tiny mixed convoy inside its string of green lamps, with the one big ship on the dark side of it. A new reader should see in one look who is being protected and from which side.",
+      "readingFlow": "Down the convoy from the far lamp to Aegis Vigil in the big picture, then the two inset faces at lower left, then the last inset at lower right.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Full-page picture to all four edges. The lamps curve from the upper right down to the lower left; Aegis Vigil sits large across the middle right."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Small inset cut into the right edge, a third of the way down, beside the cruiser it belongs to.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Lower left corner inset, about half the page width.",
+          "insetOf": 1
+        },
+        {
+          "panel": 4,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Lower right corner inset, level with panel 3 and slightly taller.",
+          "insetOf": 1
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the dark space at upper left, above the convoy",
+          "purpose": "a quiet opening with no lettering in it"
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 4 carries the most lettering (2 balloons, Tern then Kade); leave calm space above the heads for it. Panels 1 and 2 stay silent. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "RF_AV_I01_P02",
@@ -89,54 +130,54 @@
       "C_rfav_jonah_tern",
       "C_rfav_mira_dace"
     ],
-    "summary": "The bridge tracks the convoy as lives and material obligations, not anonymous contacts. Convoy master Mira Dace checks in from Wayfarer Nine and reminds Kade that the cargo has deadlines of its own.",
+    "summary": "Convoy master Mira Dace checks in from Wayfarer Nine. Kade knows these ships by what they carry and who's waiting for it. Mira asks for one thing: don't let us stop.",
     "panelPlan": [
       {
-        "text": "Panel 1 — Wide bridge view. The shared display identifies eight civilian ships by role: passenger carrier, two agricultural haulers, water-system transport, machine-parts freighter, clinic barge and two mixed cargo vessels. Keep labels concise and legible."
+        "text": "Panel 1 — Aegis Vigil bridge, deep blue and white and lived-in. Kade stands at the rail with a mug; Greer sorts a stack of cargo lists beside her; Tern flies. Through the forward glass the eight ships string out along the green lamps. Mira's voice comes from the speaker at Kade's elbow."
       },
       {
-        "text": "Panel 2 — Greer scrolls a manifest view showing passenger counts, refrigeration loads, propulsion margins and medical priority cargo. It reads like operations, not an infographic."
+        "text": "Panel 2 — Close on Kade turning toward the speaker, dry and friendly, one hand on the call key."
       },
       {
-        "text": "Panel 3 — Mira Dace appears on a practical comm window from Wayfarer Nine. Her civilian bridge is worn and busy behind her."
+        "text": "Panel 3 — Mira Dace on her own bridge aboard Wayfarer Nine: patched red seats, green-painted levers, a string of dried peppers over the console. She has one boot up and the palm of her hand flat on a shuddering old compressor pipe, talking into a handset as if to a neighbor over a fence."
       },
       {
-        "text": "Panel 4 — Kade and Mira speak as peers responsible for different things. No saluting, no ceremonial framing."
+        "text": "Panel 4 — Greer at left looks up from the cargo lists toward Kade, a pencil behind his ear. She holds back a smile."
       },
       {
-        "text": "Panel 5 — Exterior: the convoy passes another green beacon, each ship crossing at its own slightly different spacing."
+        "text": "Panel 5 — Wayfarer Nine again, from behind Mira: she has sat down to fly, her free hand still resting on the compressor pipe. Out of the scratched glass the clinic barge keeps pace alongside."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@aegis.dace",
         "speaker": "Mira",
-        "text": "Wayfarer Nine. Convoy still yours to shepherd?",
-        "subtext": "Panel 3"
+        "text": "Wayfarer Nine here. Are you still minding us, Captain?",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@aegis.kade",
         "speaker": "Kade",
         "text": "Until you tell me otherwise.",
-        "subtext": "Panel 4"
+        "subtext": "Panel 2"
       },
       {
         "handle": "@aegis.dace",
         "speaker": "Mira",
-        "text": "Good. My cold holds are not impressed by Fleet tradition.",
-        "subtext": "Panel 4"
+        "text": "Here's all I ask. My holds are full of food, and it's only cold because of one old compressor I'm afraid to turn off. Please don't let us stop for anything.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@aegis.greer",
         "speaker": "Greer",
-        "text": "Neither are the clinic cultures.",
+        "text": "The clinic barge says the same about its vaccines.",
         "subtext": "Panel 4"
       },
       {
         "handle": "@aegis.dace",
         "speaker": "Mira",
-        "text": "Good. Everyone here answers to the schedule.",
-        "subtext": "Panel 4"
+        "text": "That's two of us nagging you.",
+        "subtext": "Panel 5"
       }
     ],
     "continuityFrom": "RF_AV_I01_P01",
@@ -146,7 +187,48 @@
       "civilianScale",
       "aegisVigilIdentity",
       "combatRestraint"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "Mira's worn, crowded bridge in the tall right-hand panel. She owns this page; the Fleet's tidy bridge is the smaller world.",
+      "readingFlow": "The wide bridge picture at top left, down the left column, then the tall picture of Mira on the right, then the closing pair along the bottom.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, about 60 percent of the page width and a quarter of its height."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Left column, under panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Tall panel, right 40 percent of the page, from the top down through 70 percent of its height, level with the foot of panel 2."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Bottom row, left 40 percent of the width."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom row, right 60 percent of the width."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 3 carries the most lettering (1 balloon, Mira); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Mira Dace (panel 1)."
+      }
+    }
   },
   {
     "id": "RF_AV_I01_P03",
@@ -166,53 +248,44 @@
       "C_rfav_jonah_tern",
       "C_rfav_mira_dace"
     ],
-    "summary": "A BHA route update predicts the downstream verification will lapse as a Lattice tide raises corridor tension. Beacon Seven is green now; if its sensors can no longer verify the low-tension volume, it will go red. The convoy has forty-one minutes to clear.",
+    "summary": "A Lattice surge is coming, and Beacon Seven will go red in forty-one minutes. The slowest ship gets past it in thirty-two. That slowest ship is Fieldglass, rattling along at the back.",
     "panelPlan": [
       {
-        "text": "Panel 1 — Tern receives a route-state update. The current beacon chain remains GREEN, but a simple time bar beside Beacon Seven shows the forecast verification margin shrinking."
+        "text": "Panel 1 — Tern at the helm turns in his seat with one earpiece pressed to his head. Ahead of him, small through the glass, one GREEN beacon stands apart from the others, far down the line."
       },
       {
-        "text": "Panel 2 — He expands the route plot: the convoy is inside the verified cylinder around the beacon line; the safe route ahead narrows modestly as the modeled Lattice tide arrives."
+        "text": "Panel 2 — Greer counts it off on his fingers in front of him, quick and practical, while Kade listens at his shoulder with her arms folded."
       },
       {
-        "text": "Panel 3 — Close on Kade reading the update. Avoid alarm theatrics; this is a familiar operational constraint."
+        "text": "Panel 3 — Exterior, looking forward along the whole line of ships: Fieldglass, the last and oldest, a long bulging farm carrier in patched green and white, drags along behind the rest with one engine coughing blue-white."
       },
       {
-        "text": "Panel 4 — Mira receives the same update aboard Wayfarer Nine and immediately checks the slowest ship in the convoy."
-      },
-      {
-        "text": "Panel 5 — Shared display: FORTY-ONE MINUTES TO BEACON 7 VERIFICATION LAPSE. Green remains green; do not invent yellow beacon state."
+        "text": "Panel 4 — Mira on Wayfarer Nine's bridge, twisted around in her red seat to look back through the side glass, thumb pointed over her shoulder at Fieldglass, one eyebrow up."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@aegis.tern",
         "speaker": "Tern",
-        "text": "BHA moved the forecast. Beacon Seven loses verification in forty-one minutes.",
+        "text": "New forecast. There's a surge coming, and Beacon Seven goes red in forty-one minutes. Anybody still on this side of it then has no safe way out.",
         "subtext": "Panel 1"
       },
       {
         "handle": "@aegis.greer",
         "speaker": "Greer",
-        "text": "Our slowest clears in thirty-two.",
-        "subtext": "Panel 3"
-      },
-      {
-        "handle": "@aegis.kade",
-        "speaker": "Kade",
-        "text": "Margin?",
-        "subtext": "Panel 3"
+        "text": "Our slowest ship gets past it in thirty-two.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@aegis.greer",
         "speaker": "Greer",
-        "text": "Nine minutes if nobody develops a personality.",
-        "subtext": "Panel 3"
+        "text": "That leaves nine to spare, if nobody develops a personality.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@aegis.dace",
         "speaker": "Mira",
-        "text": "They are civilian ships, Captain. Personality is structural.",
+        "text": "Captain, have you met Fieldglass? She's the one rattling along at the back.",
         "subtext": "Panel 4"
       }
     ],
@@ -223,7 +296,42 @@
       "civilianScale",
       "aegisVigilIdentity",
       "combatRestraint"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "grid",
+      "visualPriority": "Four faces hearing the same bad news. The number is spoken, so no screen has to show it.",
+      "readingFlow": "Across the top pair, then across the bottom pair, a plain two-by-two page that lets the talk move fast.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left quarter, a little wider than its neighbor."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right quarter."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower left, wider and taller than the panels above it."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower right, narrow and tall."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1 carries the most lettering (1 balloon, Tern); leave calm space above the heads for it. Panel 3 stays silent. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "RF_AV_I01_P04",
@@ -242,57 +350,53 @@
       "C_rfav_imani_kade",
       "C_rfav_tomas_greer",
       "C_rfav_jonah_tern",
-      "C_rfav_mira_dace",
       "C_rfav_eli_varek"
     ],
-    "summary": "A weak distress signal appears behind the convoy and outside its formation. The freighter Good Measure has lost main drive, has twenty-seven people aboard, and is drifting toward the edge of the verified safe volume.",
+    "summary": "A distress call comes from behind the convoy. Good Measure has lost her engine, with twenty-seven people aboard, and she's drifting out past the lights. Going back will take seventeen minutes, and they have nine to spare.",
     "panelPlan": [
       {
-        "text": "Panel 1 — A faint contact flashes behind the convoy plot, offset from the green beacon line. Communications resolves a broken civilian distress carrier."
+        "text": "Panel 1 — Good Measure's bridge, tilted. Eli Varek, temple bruised purple, strapped into a cracked seat, shouts into a handset held in both hands. Blue emergency light; a loose boot and a child's red mitten float past him."
       },
       {
-        "text": "Panel 2 — Eli Varek appears through static from Good Measure, bruised and strapped into a failing bridge seat."
+        "text": "Panel 2 — Exterior. Good Measure, a stubby freighter with a faded green hull, turns slowly with no engine light, already level with the last GREEN lamp and sliding outward. Her far end hangs in the dark past it. Tern's voice comes from off the panel."
       },
       {
-        "text": "Panel 3 — Tern plots Good Measure's drift vector toward the outer boundary of the verified low-tension volume."
+        "text": "Panel 3 — Aegis Vigil bridge. Greer at left draws a loop on the chart table with his fingertip, out and back; Tern watches the finger."
       },
       {
-        "text": "Panel 4 — Greer overlays the rescue turn on the convoy clock. The remaining margin nearly disappears."
-      },
-      {
-        "text": "Panel 5 — Kade looks from the eight ships ahead to the single contact behind. Both remain visible on the same display."
+        "text": "Panel 4 — Kade at left and Greer face each other across the chart table. Behind Kade the forward glass shows the eight ships going on ahead. Neither of them looks away first."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@aegis.varek",
         "speaker": "Eli",
-        "text": "Good Measure to any ship on Seven Line. Main drive is dead. Twenty-seven aboard.",
-        "subtext": "Panel 2"
+        "text": "Good Measure to any ship that can hear me. My engine's dead. There are twenty-seven of us.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@aegis.tern",
         "speaker": "Tern",
-        "text": "They're drifting outboard. Fifteen minutes to the verified edge.",
-        "subtext": "Panel 3"
+        "text": "They're drifting out past the lights. Twenty minutes, and the shear has them.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@aegis.greer",
         "speaker": "Greer",
-        "text": "Turn back, recover, rejoin — best case seventeen minutes.",
-        "subtext": "Panel 4"
+        "text": "Turn around, get them off, catch up again. Seventeen minutes, if it all goes right.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@aegis.kade",
         "speaker": "Kade",
         "text": "We have nine.",
-        "subtext": "Panel 5"
+        "subtext": "Panel 4"
       },
       {
         "handle": "@aegis.greer",
         "speaker": "Greer",
         "text": "We had nine.",
-        "subtext": "Panel 5"
+        "subtext": "Panel 4"
       }
     ],
     "continuityFrom": "RF_AV_I01_P03",
@@ -302,7 +406,42 @@
       "civilianScale",
       "aegisVigilIdentity",
       "combatRestraint"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "Eli, bruised and strapped into a dying ship, in one tall slash down the page. The bridge crew's arithmetic happens around him.",
+      "readingFlow": "Eli first, down the left; then top to bottom through the three panels on the right.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Tall panel down the whole left side, about 45 percent of the page width, its right edge slanted like a listing deck."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right, a third of the page high."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Middle right."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, slightly taller than the one above it."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1 carries the most lettering (1 balloon, Eli); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Jonah Tern (panel 2)."
+      }
+    }
   },
   {
     "id": "RF_AV_I01_P05",
@@ -323,59 +462,59 @@
       "C_rfav_jonah_tern",
       "C_rfav_mira_dace"
     ],
-    "summary": "The command team reduces the decision to actual consequences. A rescue cutter alone cannot evacuate Good Measure before it drifts out of the safe volume; Aegis Vigil must fall back close enough to support the transfer. Kade decides the convoy will continue under Mira Dace while Vigil turns.",
+    "summary": "One small boat can't bring back twenty-seven people in time. Kade asks Mira to take the convoy on without her, and turns the cruiser around.",
     "panelPlan": [
       {
-        "text": "Panel 1 — Greer and Tern work the route board. A rescue cutter's limited transfer cycle is shown against Good Measure's drift; it cannot make enough trips in time."
+        "text": "Panel 1 — Kade at left asks Greer across the chart table, one finger on a small white boat model parked there. Tern looks around from the helm."
       },
       {
-        "text": "Panel 2 — Kade asks for alternatives. Greer identifies the real choice rather than decorating it: abandon the distress call or detach the heavy cruiser from the convoy."
+        "text": "Panel 2 — Close on Greer shaking his head slowly, his hand open flat over the little boat."
       },
       {
-        "text": "Panel 3 — Kade opens comms to Mira. The civilian convoy remains ahead on the main display."
+        "text": "Panel 3 — Kade in profile at the comm rail, looking right, handset close. She says it quietly."
       },
       {
-        "text": "Panel 4 — Mira absorbs the order without gratitude. She begins moving her ships into a tighter self-led formation."
+        "text": "Panel 4 — Mira in profile on her own bridge, looking left, so the two women seem to face each other across the gap between their ships. She is angry, and she is already reaching for her green throttle levers."
       },
       {
-        "text": "Panel 5 — Kade gives the turn. The bridge crew move immediately; no speech or ceremonial Aegis invocation."
+        "text": "Panel 5 — Aegis Vigil's bridge from low behind Kade. She straightens and gives the word. Tern hauls the helm over; Greer grabs a rail; a loose pencil rolls off the table. In the wide forward glass the stars and the line of green lamps swing hard sideways."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@aegis.kade",
         "speaker": "Kade",
-        "text": "Can the cutter do it without us?",
+        "text": "Can we send a boat and keep going?",
         "subtext": "Panel 1"
       },
       {
         "handle": "@aegis.greer",
         "speaker": "Greer",
-        "text": "Not twenty-seven before they cross the edge.",
+        "text": "One boat can't bring back twenty-seven. We'd have to be right there beside them.",
         "subtext": "Panel 2"
       },
       {
         "handle": "@aegis.kade",
         "speaker": "Kade",
-        "text": "Mira. Take the line. Keep your speed.",
+        "text": "Mira, take them on without me. Keep your speed up.",
         "subtext": "Panel 3"
       },
       {
         "handle": "@aegis.dace",
         "speaker": "Mira",
-        "text": "You are leaving the convoy.",
+        "text": "You're leaving eight ships to go back for one.",
         "subtext": "Panel 4"
       },
       {
         "handle": "@aegis.kade",
         "speaker": "Kade",
-        "text": "I'm going back for a ship.",
+        "text": "I'm going back for twenty-seven people. I'll catch you before Seven.",
         "subtext": "Panel 4"
       },
       {
         "handle": "@aegis.dace",
         "speaker": "Mira",
-        "text": "Twenty-seven people. Go.",
+        "text": "What are you talking to me for? Go.",
         "subtext": "Panel 4"
       },
       {
@@ -393,7 +532,48 @@
       "aegisVigilIdentity",
       "combatRestraint"
     ],
-    "promptIncludeFactions": true
+    "promptIncludeFactions": true,
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "Kade giving the order at the bottom of the page, with the whole bridge already leaning into the turn.",
+      "readingFlow": "Zigzag: the wide panel at top left, the small one at top right, the two facing women across the middle, then down into the big last panel.",
+      "primaryPanel": 5,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, 60 percent of the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right corner."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Middle left half, its right edge meeting panel 4 in one shared slanted gutter."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Middle right half, across that slanted gutter from panel 3."
+        },
+        {
+          "panel": 5,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Bottom 45 percent of the page, bleeding off both sides and the foot."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 4 carries the most lettering (3 balloons, Mira then Kade); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Imani Kade (panel 4)."
+      }
+    }
   },
   {
     "id": "RF_AV_I01_P06",
@@ -410,57 +590,44 @@
     ],
     "characters": [
       "C_rfav_mira_dace",
-      "C_rfav_imani_kade",
-      "C_rfav_tomas_greer"
+      "C_rfav_imani_kade"
     ],
-    "summary": "From the civilian side, Aegis Vigil's turn looks like the escort abandoning the formation. Mira assumes convoy command, refuses panic, and makes clear that civilian captains will keep moving even if the Fleet does not catch up.",
+    "summary": "From the convoy's side, the Fleet is leaving. Mira takes charge, tells everyone to stay in line, and lets Kade know nobody will be waiting for her.",
     "panelPlan": [
       {
-        "text": "Panel 1 — Wayfarer Nine bridge. Mira pulls Aegis Vigil's marker out of the convoy formation and redraws the civilian spacing herself."
+        "text": "Panel 1 — Wayfarer Nine's bridge from behind Mira's shoulder, green levers and patched red seats close up. She talks into her handset. Through the wide scratched side glass, Aegis Vigil, enormous, is swinging away behind them, engines flaring blue-white, while two small freighters pass the other way, each finding its own place in line."
       },
       {
-        "text": "Panel 2 — Through her forward window, the other seven civilian ships continue toward the next green beacon while the heavy cruiser visibly turns away behind them."
+        "text": "Panel 2 — Close on Mira, jaw set, speaking into the handset and deliberately not looking around."
       },
       {
-        "text": "Panel 3 — Mira issues terse civilian instructions over convoy comms; old ships adjust one by one rather than in perfect military unison."
-      },
-      {
-        "text": "Panel 4 — Split visual between Mira and Kade's comm window. Neither asks the other to approve the choice already made."
-      },
-      {
-        "text": "Panel 5 — Exterior: convoy ahead, Aegis Vigil receding behind. The physical separation becomes real."
+        "text": "Panel 3 — Kade on her own bridge, seen from the side with the tilt of the turn in her stance, one hand on the rail. One word, no smile. Mira's last words come from the speaker beside her."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@aegis.dace",
         "speaker": "Mira",
-        "text": "Wayfarer to convoy. I have route lead. Hold your order and tell me before you slow.",
+        "text": "Wayfarer to everybody. The Fleet's gone back for somebody, so you've got me. Stay in line, and if you have to slow down, tell me before you do it.",
         "subtext": "Panel 1"
       },
       {
         "handle": "@aegis.dace",
         "speaker": "Mira",
-        "text": "Kade, I will not waste the crossing watching for you behind us.",
-        "subtext": "Panel 4"
+        "text": "Kade, I won't be looking over my shoulder for you.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@aegis.kade",
         "speaker": "Kade",
-        "text": "You shouldn't.",
-        "subtext": "Panel 4"
+        "text": "Don't.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@aegis.dace",
         "speaker": "Mira",
         "text": "Catch us.",
-        "subtext": "Panel 4"
-      },
-      {
-        "handle": "@aegis.greer",
-        "speaker": "Greer",
-        "text": "That was almost encouraging.",
-        "subtext": "Panel 4"
+        "subtext": "Panel 3"
       }
     ],
     "continuityFrom": "RF_AV_I01_P05",
@@ -470,7 +637,38 @@
       "civilianScale",
       "aegisVigilIdentity",
       "combatRestraint"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "The gap opening between Mira's little ship and the cruiser that was supposed to guard it.",
+      "readingFlow": "Mira's voice at the top, down through the huge empty space to the cruiser turning away, then the two insets at the bottom, left then right.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Full page, all four edges. Mira and her window fill the left third; the view through the glass opens across the rest."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Inset at lower left, about a third of the page width.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Inset at lower right, same height as panel 2 but narrower.",
+          "insetOf": 1
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1 carries the most lettering (1 balloon, Mira); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "RF_AV_I01_P07",
@@ -489,35 +687,35 @@
       "C_rfav_jonah_tern",
       "C_rfav_rhea_calder"
     ],
-    "summary": "Aegis Vigil executes the rescue turn while Rhea Calder launches a rescue cutter. Tern must bring the heavy cruiser close enough to support the evacuation without chasing Good Measure outside the verified route.",
+    "summary": "Aegis Vigil turns back, and Rhea Calder's boat launches. Tern can put the big ship four hundred meters off and no closer. Kade makes Rhea promise to come home when the wreck reaches the last light.",
     "panelPlan": [
       {
-        "text": "Panel 1 — LARGE exterior. Aegis Vigil rolls through a controlled turn inside the safe volume while the civilian convoy continues away in the distance."
+        "text": "Panel 1 — Exterior. Aegis Vigil comes around inside the GREEN lamps, thrusters firing along one flank, the convoy already tiny behind her."
       },
       {
-        "text": "Panel 2 — The hangar opens and a compact rescue cutter launches, carrying Rhea Calder's team and folded transfer gear."
+        "text": "Panel 2 — The open boat deck, bright white inside against black space. Rescue Two, a blunt white cutter with a blue stripe and grab rails all over it, drops out past the camera. Coils of line and folded stretchers are strapped along its sides."
       },
       {
-        "text": "Panel 3 — Bridge. Tern draws a hard limit at the safe-volume boundary and plots the closest support position he can certify."
+        "text": "Panel 3 — Bridge. Tern at left holds a ruler edge against the glass over the last lamp and won't move it. Kade nods beside him."
       },
       {
-        "text": "Panel 4 — Rhea in the rescue cutter watches Good Measure grow larger ahead: scarred, yawing slowly, one docking side visibly damaged."
+        "text": "Panel 4 — In Rescue Two's cockpit, Rhea Calder pulls on heavy gloves with her teeth, eyes ahead, where Good Measure rolls slowly in the front glass."
       },
       {
-        "text": "Panel 5 — Kade watches the cutter separate while the bridge countdown continues to run."
+        "text": "Panel 5 — Kade alone at the bridge glass, watching the cutter's small white light go. Rhea's answer comes back over the speaker by her hand."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@aegis.tern",
         "speaker": "Tern",
-        "text": "I can give Calder four hundred meters. Closer puts our stern outside verified volume.",
+        "text": "I can put us four hundred meters from them. Any closer, and our stern's out past the lights.",
         "subtext": "Panel 3"
       },
       {
         "handle": "@aegis.kade",
         "speaker": "Kade",
-        "text": "Four hundred.",
+        "text": "Four hundred, then.",
         "subtext": "Panel 3"
       },
       {
@@ -529,13 +727,13 @@
       {
         "handle": "@aegis.kade",
         "speaker": "Kade",
-        "text": "You have until they reach the edge. I'll be asking how fast you can work.",
+        "text": "Rhea, when they reach the last light, you come home with whoever you've got.",
         "subtext": "Panel 5"
       },
       {
         "handle": "@aegis.calder",
         "speaker": "Rhea",
-        "text": "Ask now. As fast as it's safe.",
+        "text": "I'd better have everybody.",
         "subtext": "Panel 5"
       }
     ],
@@ -546,7 +744,48 @@
       "civilianScale",
       "aegisVigilIdentity",
       "combatRestraint"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "montage",
+      "visualPriority": "The launch: a small white boat dropping out of a very large ship.",
+      "readingFlow": "Diagonally: the turning cruiser at top left, the launch cutting down through the middle, then the row of three small working panels along the bottom.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, 55 percent of the width, its lower edge cut on a slant."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Large slanted panel through the middle of the page, from the upper right edge to the lower left, overlapping the corner of panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Bottom row, left third."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Bottom row, middle third."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Bottom row, right third."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 3 carries the most lettering (2 balloons, Tern then Kade); leave calm space above the heads for it. Panels 1 and 2 stay silent. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "RF_AV_I01_P08",
@@ -562,50 +801,46 @@
     ],
     "characters": [
       "C_rfav_rhea_calder",
-      "C_rfav_eli_varek",
-      "C_rfav_imani_kade"
+      "C_rfav_eli_varek"
     ],
-    "summary": "Rhea reaches Good Measure and discovers that its damaged docking collar cannot make a pressure seal. The rescue becomes an exterior suit-and-tether transfer instead of a fast docked evacuation.",
+    "summary": "Good Measure's docking collar is wrecked, so nobody can walk across. Rhea strings two lines between the ships and brings them over in suits, two at a time.",
     "panelPlan": [
       {
-        "text": "Panel 1 — Rescue Two matches Good Measure's slow tumble. The freighter's near docking collar is visibly twisted and vent-stained."
+        "text": "Panel 1 — Exterior, close. Rescue Two matches the freighter's slow roll. The docking collar on the freighter's side is crushed like a stepped-on can, white frost blown out around it."
       },
       {
-        "text": "Panel 2 — Rhea examines the collar through the cutter viewport while a crew member extends a diagnostic arm; the surfaces cannot align."
+        "text": "Panel 2 — Rhea at Rescue Two's side glass, pulling a harness tight, judging the ruined collar. She has already decided."
       },
       {
-        "text": "Panel 3 — Eli appears at Good Measure's inner lock in a pressure layer, one side of his face bruised."
+        "text": "Panel 3 — Inside Good Measure's lock, Eli, bruised, in a silver-gray pressure suit with the helmet open, talks into the wall handset. Behind him, a woman zips an old man into a suit. Rhea's voice comes from the handset."
       },
       {
-        "text": "Panel 4 — Rhea's team deploys two physical transfer tethers between the cutter and the freighter rather than attempting a false seal."
-      },
-      {
-        "text": "Panel 5 — Wide exterior. The tiny tether lines connect the two moving vessels while Aegis Vigil holds farther inboard."
+        "text": "Panel 4 — Exterior, looking straight down the drop. Two bright orange lines run from the white cutter at the top to the dented green freighter at the bottom. Rhea, in a white-and-blue rescue suit, goes down the nearer line hand over hand with a bundle of red harnesses on her back. Far off to one side, Aegis Vigil waits behind a GREEN lamp."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@aegis.calder",
         "speaker": "Rhea",
-        "text": "Your collar is gone. We do this suited.",
+        "text": "Your docking collar's shot. Everybody's coming across on a line, in suits.",
         "subtext": "Panel 2"
       },
       {
         "handle": "@aegis.varek",
         "speaker": "Eli",
-        "text": "Twenty-seven people through that lock?",
+        "text": "Twenty-seven people? On a rope?",
         "subtext": "Panel 3"
       },
       {
         "handle": "@aegis.calder",
         "speaker": "Rhea",
-        "text": "Twenty-seven people through that lock.",
+        "text": "Two at a time, with one of mine beside every pair. Who can't clip their own line?",
         "subtext": "Panel 3"
       },
       {
         "handle": "@aegis.varek",
         "speaker": "Eli",
-        "text": "I have two who cannot cross under their own power.",
+        "text": "There are two who can't even stand.",
         "subtext": "Panel 3"
       },
       {
@@ -622,7 +857,42 @@
       "civilianScale",
       "aegisVigilIdentity",
       "combatRestraint"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "The rope: two bright lines across black space with people about to hang from them.",
+      "readingFlow": "Down the left column, then the tall picture on the right from top to bottom.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, half the page width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Left column, second."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Left column, third."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Tall panel, the whole right half of the page, full height."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 3 carries the most lettering (3 balloons, Eli then Rhea); leave calm space above the heads for it. Panel 1 stays silent. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Rhea Calder (panel 3)."
+      }
+    }
   },
   {
     "id": "RF_AV_I01_P09",
@@ -642,54 +912,51 @@
       "C_rfav_eli_varek",
       "C_rfav_jae_torren"
     ],
-    "summary": "Inside Good Measure, the distressed ship is revealed as a competent working vessel failing faster than its crew can repair it. Jae Torren is holding a coolant bypass together while Eli organizes passengers at the lock.",
+    "summary": "Inside Good Measure everyone is suited and ready but one. Jae Torren is holding a coolant pipe together by hand, and if he lets go they all lose their air.",
     "panelPlan": [
       {
-        "text": "Panel 1 — Rhea enters Good Measure through the cycling lock. The corridor beyond is patched, cold, crowded and organized: passengers already wear pressure layers and hold numbered tether clips."
+        "text": "Panel 1 — Good Measure's narrow corridor, patched green walls furred with frost. Eli at left, mitten in one hand, counts people off on his fingers as Rhea climbs in through the lock. Suited families line one wall, each holding a numbered clip; two people lie strapped on stretchers."
       },
       {
-        "text": "Panel 2 — Eli points Rhea toward the two immobile passengers while continuing to count people himself."
+        "text": "Panel 2 — Rhea's face, helmet up, turning sharply toward a hammering noise down the corridor."
       },
       {
-        "text": "Panel 3 — In a machinery recess, Jae Torren kneels beside a vibrating temporary coolant bypass, knee brace locked and gloved hands on an improvised clamp."
+        "text": "Panel 3 — The pipe space. Jae Torren kneels in the cramped machinery with his braced knee locked straight, both gloved hands and one shoulder clamped on a shuddering coolant pipe wrapped in rags and wire. Copper, blue and red pipework crowds around him; frost creeps along a white cold-storage duct at his back. He talks without looking up."
       },
       {
-        "text": "Panel 4 — Frost crawls along an agricultural cold-storage trunk behind him as power fluctuates."
-      },
-      {
-        "text": "Panel 5 — Rhea recognizes that Jae is not merely trying to save the ship; he is keeping the pressure and cold systems stable long enough for everyone else to leave."
+        "text": "Panel 4 — Rhea crouches to his level, at left, and lays one hand on the pipe to feel it kick. Jae finally looks at her."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@aegis.varek",
         "speaker": "Eli",
-        "text": "Everyone is suited. Two stretchers. Jae is aft.",
-        "subtext": "Panel 2"
+        "text": "Everybody's suited. Two on stretchers. That's all of us but Jae.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@aegis.calder",
         "speaker": "Rhea",
-        "text": "Why is Jae aft?",
-        "subtext": "Panel 2"
+        "text": "Who's Jae?",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@aegis.torren",
         "speaker": "Jae",
-        "text": "Because the bypass does not care that you arrived.",
+        "text": "The one holding this pipe together. If I let go, you all lose your air.",
         "subtext": "Panel 3"
       },
       {
         "handle": "@aegis.calder",
         "speaker": "Rhea",
         "text": "Can it run without you?",
-        "subtext": "Panel 5"
+        "subtext": "Panel 4"
       },
       {
         "handle": "@aegis.torren",
         "speaker": "Jae",
         "text": "Not yet.",
-        "subtext": "Panel 5"
+        "subtext": "Panel 4"
       }
     ],
     "continuityFrom": "RF_AV_I01_P08",
@@ -700,7 +967,43 @@
       "aegisVigilIdentity",
       "combatRestraint"
     ],
-    "promptIncludeFactions": true
+    "promptIncludeFactions": true,
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "Jae's hands on the shaking pipe. The biggest panel is the man nobody had mentioned.",
+      "readingFlow": "Across the top from left to right, then down into the large panel, ending on the small one tucked in its corner.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, 60 percent of the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The lower 60 percent of the page, bleeding off the left side and the foot."
+        },
+        {
+          "panel": 4,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Inset in the lower right corner of panel 3.",
+          "insetOf": 3
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1 carries the most lettering (2 balloons, Eli then Rhea); leave calm space above the heads for it. Panel 2 stays silent. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "RF_AV_I01_P10",
@@ -708,7 +1011,7 @@
     "issue": 1,
     "page": 10,
     "title": "Triage",
-    "setting": "aegisVigilMedical",
+    "setting": "goodMeasureInterior",
     "region": "vergeConvoyRoutes",
     "factions": [
       "rexFleet",
@@ -720,70 +1023,119 @@
       "C_rfav_eli_varek",
       "C_rfav_imani_kade"
     ],
-    "summary": "Menon coordinates the evacuation from Aegis Vigil's medical complex while the first evacuees arrive by cutter. One injured passenger cannot tolerate repeated acceleration, forcing the transfer team to change tempo rather than simply hurry.",
+    "summary": "A second boat ferries the first people home. One badly hurt man can't be rushed across. It will cost four minutes they don't have, and Kade gives them.",
     "panelPlan": [
       {
-        "text": "Panel 1 — Aegis Vigil medical intake receives the first Good Measure evacuees. Staff move them through marked lanes without turning the bay into chaos."
+        "text": "Panel 1 — Aegis Vigil's medical bay, white and blue. Menon, at left, a stethoscope around her neck, speaks into a clip-on mike while she helps a shivering boy out of his suit."
       },
       {
-        "text": "Panel 2 — Menon studies the remote vital signs of an injured passenger still aboard Good Measure while speaking to Rhea through comms."
+        "text": "Panel 2 — Exterior. A second, smaller boat carries the first people home toward Aegis Vigil. Rescue Two stays put, tied by its orange lines to the freighter."
       },
       {
-        "text": "Panel 3 — Rhea and Eli secure a rigid transfer cocoon around the passenger rather than dragging them into a standard harness."
+        "text": "Panel 3 — Good Measure's lock. Rhea, sweat on her lip, answers over her shoulder as she lifts one end of a stretcher."
       },
       {
-        "text": "Panel 4 — Menon signals the cutter pilot to reduce acceleration for the next crossing, visibly adding time to the operation."
+        "text": "Panel 4 — Rhea and Eli, one at each end, slide an injured gray-haired man into a hard white shell with yellow straps. They move as if it were full to the brim. Behind Eli, the line of suited people waits, a mother holding a child against her chest. Menon's voice comes from the radio on Rhea's collar."
       },
       {
-        "text": "Panel 5 — Kade receives the revised rescue time on the bridge: the remaining convoy margin drops again."
+        "text": "Panel 5 — Menon in the medical bay, both hands flat on an empty bed made up for him, looking straight at the wall speaker. She has done the sum and won't apologize for it."
+      },
+      {
+        "text": "Panel 6 — Kade on the bridge, head bent to the speaker. She doesn't look at the clock over the door."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@aegis.menon",
         "speaker": "Menon",
-        "text": "Do not rush that stretcher.",
-        "subtext": "Panel 2"
+        "text": "Rhea, don't rush that stretcher.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@aegis.calder",
         "speaker": "Rhea",
-        "text": "We are out of slow options.",
+        "text": "We're running out of slow.",
         "subtext": "Panel 3"
       },
       {
         "handle": "@aegis.menon",
         "speaker": "Menon",
-        "text": "Make one. Their pressure is falling when you accelerate.",
-        "subtext": "Panel 3"
+        "text": "Find me some. Every time that ship rolls, his blood pressure goes through the floor. Carry him like a full glass of water.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@aegis.varek",
         "speaker": "Eli",
-        "text": "How much time?",
-        "subtext": "Panel 3"
+        "text": "There's a whole line of people waiting behind him.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@aegis.menon",
         "speaker": "Menon",
-        "text": "More than the clock allows. Exactly what they need.",
-        "subtext": "Panel 4"
+        "text": "Four minutes, for one man.",
+        "subtext": "Panel 5"
       },
       {
         "handle": "@aegis.kade",
         "speaker": "Kade",
-        "text": "Use what they need.",
-        "subtext": "Panel 5"
+        "text": "Take the four.",
+        "subtext": "Panel 6"
       }
     ],
-    "continuityFrom": "RF_AV_I01_P09",
     "direction": [
       "aegisStory",
       "rescueProcedural",
       "civilianScale",
       "aegisVigilIdentity",
       "combatRestraint"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "grid",
+      "visualPriority": "The stretcher and the careful hands on it, held in the middle of a page where everybody else wants to hurry.",
+      "readingFlow": "Three across the top, the wide middle panel, then the pair at the bottom, left to right.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Top row, left third."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Top row, middle third."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Top row, right third."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Middle band of the page, 45 percent of its height, stopping short of the right edge so panel 5 can climb beside it."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, 60 percent of the width."
+        },
+        {
+          "panel": 6,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower right, tall and narrow, rising past the end of panel 4."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 4 carries the most lettering (2 balloons, Menon then Eli); leave calm space above the heads for it. Panel 2 stays silent. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Safiya Menon (panel 4)."
+      }
+    }
   },
   {
     "id": "RF_AV_I01_P11",
@@ -804,54 +1156,51 @@
       "C_rfav_devika_arlen",
       "C_rfav_imani_kade"
     ],
-    "summary": "Rhea learns why Jae is fighting to preserve the cold-storage circuit: Good Measure carries seed cultures and agricultural starters already allocated to two Verge settlements. Kade refuses to trade passenger lives for cargo, but Arlen looks for a way to preserve both without slowing the evacuation.",
+    "summary": "Jae's cargo is seed: two towns plant from it, this season and next. Kade won't trade anyone's place on the line for freight. Arlen says she doesn't need a place, only a cable.",
     "panelPlan": [
       {
-        "text": "Panel 1 — Rhea follows Jae's coolant line to a cold-storage compartment filled with compact agricultural culture racks and seed modules, each physically secured for freight."
+        "text": "Panel 1 — A narrow cold room aboard Good Measure. Racks of glass tubes hold green shoots, red beans, gold kernels and black seed, hundreds of small colors in blue-white light, every rack bolted to a frosted plate. Jae stands in the doorway at left with one hand still on his pipe. Rhea, at right, stops dead looking in."
       },
       {
-        "text": "Panel 2 — Jae shows her the temperature rise on a local gauge while still working the bypass."
+        "text": "Panel 2 — Rhea at left, gentle and firm, a hand out toward the way off the ship. Jae turns on her, grieved, and jabs a thumb at the bolts under the nearest rack."
       },
       {
-        "text": "Panel 3 — Rhea relays the situation. On Aegis Vigil, Arlen joins Kade at an engineering display and immediately traces the freighter's emergency-power interface."
+        "text": "Panel 3 — Aegis Vigil's bridge. Kade speaks into the comm, flat and certain."
       },
       {
-        "text": "Panel 4 — Kade draws a hard boundary: evacuation sequence does not change."
-      },
-      {
-        "text": "Panel 5 — Arlen identifies a rescue-cutter power umbilical as a temporary cold-storage feed that can be connected during the same transfer operation."
+        "text": "Panel 4 — Aegis Vigil engineering, orange-painted cable drums and tools. Arlen, sleeves up, protective glasses pushed into her hair, already has a thick yellow cable over her shoulder and is grinning at the problem."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@aegis.torren",
         "speaker": "Jae",
-        "text": "That hold is two planting seasons for two Verge settlements.",
-        "subtext": "Panel 2"
+        "text": "That's seed in there. Two towns plant from it, this season and next, and they don't have any more.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@aegis.calder",
         "speaker": "Rhea",
-        "text": "People first.",
+        "text": "People go first, Jae.",
         "subtext": "Panel 2"
       },
       {
         "handle": "@aegis.torren",
         "speaker": "Jae",
-        "text": "They are why I care about the seeds.",
+        "text": "Who do you think eats it? And I can't hand it out to you. Every rack's bolted to the cold plate. Lift one off, and it's dead before you reach the door.",
         "subtext": "Panel 2"
       },
       {
         "handle": "@aegis.kade",
         "speaker": "Kade",
-        "text": "Nobody loses a place in the transfer for freight.",
-        "subtext": "Panel 4"
+        "text": "Nobody gives up a place on that line for freight.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@aegis.arlen",
         "speaker": "Arlen",
-        "text": "I do not need a place. I need their service socket and one cutter cable.",
-        "subtext": "Panel 5"
+        "text": "I don't want a place. I want one cable off that boat, and somewhere to plug it in.",
+        "subtext": "Panel 4"
       }
     ],
     "continuityFrom": "RF_AV_I01_P10",
@@ -861,7 +1210,43 @@
       "civilianScale",
       "aegisVigilIdentity",
       "combatRestraint"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "open",
+      "visualPriority": "The cold room full of seed, blue-white and beautiful, with Jae standing guard over it.",
+      "readingFlow": "The glowing room first, then the two figures in front of it, then the strip of three cuts back to the cruiser at the bottom.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The upper 60 percent of the page, no border, its frost fading into the white of the page at the edges."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Inset overlapping the lower right corner of panel 1.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower left third of the page."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right two thirds."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 2 carries the most lettering (2 balloons, Rhea then Jae); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "RF_AV_I01_P12",
@@ -881,54 +1266,51 @@
       "C_rfav_jae_torren",
       "C_rfav_tomas_greer"
     ],
-    "summary": "Arlen and Jae improvise a temporary external power feed from Rescue Two to Good Measure's cold-storage circuit. It saves the agricultural cargo for now without interrupting passenger transfer, but locks the cutter physically to the failing freighter until the last person is off.",
+    "summary": "Arlen and Jae run a power cable from the rescue boat to the seed room. It keeps the seed cold. It also ties the boat to the wreck until the last person is off.",
     "panelPlan": [
       {
-        "text": "Panel 1 — Exterior. A rescue technician crawls along the secured tether carrying a heavy power umbilical from the cutter toward Good Measure's service socket."
+        "text": "Panel 1 — Exterior. A rescue technician in a white-and-blue suit crawls along the orange line, dragging a thick yellow power cable from Rescue Two toward a socket in Good Measure's dented green side. Beside her, two suited people hang from the second line with a crew member between them. The last GREEN lamp is close."
       },
       {
-        "text": "Panel 2 — Arlen guides the connection remotely from Aegis Vigil engineering while Jae opens the correct local isolation path."
+        "text": "Panel 2 — Arlen in Aegis Vigil's engine room, at left, talks into a headset with her eyes shut, picturing the valves. Across the slanted split, Jae in the pipe space has a hand on each of two old valves and is enjoying the argument."
       },
       {
-        "text": "Panel 3 — The cable locks in. Inside Good Measure, the cold-storage gauge stabilizes just above its safe threshold."
+        "text": "Panel 3 — Rhea in the lock, one bare palm against the white cold duct, breath smoking. She waves the next pair on."
       },
       {
-        "text": "Panel 4 — Rhea watches another pair of evacuees cross the separate personnel tethers while the power cable remains taut below them."
-      },
-      {
-        "text": "Panel 5 — Greer updates the bridge: because Rescue Two is now feeding the freighter, it cannot depart early with partial loads."
+        "text": "Panel 4 — Greer on the bridge, pinching the bridge of his nose, looking out at the little boat tied fast by its yellow cable."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@aegis.arlen",
         "speaker": "Arlen",
-        "text": "Jae, isolate bus three. If bus two follows it, stop.",
+        "text": "Jae, shut off number three. If number two goes with it, stop.",
         "subtext": "Panel 2"
       },
       {
         "handle": "@aegis.torren",
         "speaker": "Jae",
-        "text": "Bus two has been threatening to quit since before you were born.",
+        "text": "Two's been threatening to quit since before you were born.",
         "subtext": "Panel 2"
       },
       {
         "handle": "@aegis.arlen",
         "speaker": "Arlen",
-        "text": "Good. It's had practice.",
+        "text": "Fine by me. It can quit tomorrow.",
         "subtext": "Panel 2"
       },
       {
         "handle": "@aegis.calder",
         "speaker": "Rhea",
-        "text": "Cold hold is stable. People keep moving.",
-        "subtext": "Panel 4"
+        "text": "It's cold again in there. Keep them coming.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@aegis.greer",
         "speaker": "Greer",
-        "text": "And the cutter stays attached until the end.",
-        "subtext": "Panel 5"
+        "text": "Wonderful. Our rescue boat's an extension cord now. It can't leave till everybody's off.",
+        "subtext": "Panel 4"
       }
     ],
     "continuityFrom": "RF_AV_I01_P11",
@@ -938,7 +1320,45 @@
       "civilianScale",
       "aegisVigilIdentity",
       "combatRestraint"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "The yellow cable slung through open space under the people crossing: one more thing holding the two ships together.",
+      "readingFlow": "Start at the technician at the top of the big picture, follow the cable down, then read the insets left to right along the foot.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Full page. The cable makes one long curve from the upper right to the lower left."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Inset at the left edge, a little below the middle, split by a slanted gutter: Arlen in the left half, Jae in the right.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Lower middle inset.",
+          "insetOf": 1
+        },
+        {
+          "panel": 4,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Lower right corner inset.",
+          "insetOf": 1
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 2 carries the most lettering (3 balloons, Arlen then Jae); leave calm space above the heads for it. Panel 1 stays silent. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "RF_AV_I01_P13",
@@ -956,56 +1376,54 @@
       "C_rfav_rhea_calder",
       "C_rfav_safiya_menon",
       "C_rfav_eli_varek",
-      "C_rfav_imani_kade"
+      "C_rfav_imani_kade",
+      "C_rfav_jonah_tern"
     ],
-    "summary": "The immobile passenger crosses the gap in a rigid rescue cocoon while Good Measure nears the verified boundary. The transfer is slow, physical, and vulnerable; Kade resists pressure to move Aegis Vigil outside the safe volume just to shorten the gap.",
+    "summary": "The badly hurt man crosses in a hard shell, very slowly. Tern offers to bring the cruiser closer by putting her tail out past the lights. Kade says no: if they break down too, nobody's coming back for anyone.",
     "panelPlan": [
       {
-        "text": "Panel 1 — Wide exterior. The rigid cocoon begins crossing the twin personnel tethers between Good Measure and Rescue Two. Aegis Vigil holds four hundred meters inboard."
+        "text": "Panel 1 — Exterior. The hard white shell with its yellow straps hangs midway on the twin orange lines. Rhea goes beside it hand over hand, steadying it with her knees. Eli pays out line from the freighter's lock. Good Measure has drifted level with the last GREEN lamp."
       },
       {
-        "text": "Panel 2 — Rhea moves hand-over-hand beside the cocoon, keeping it from rotating while Eli feeds the line from the freighter lock."
+        "text": "Panel 2 — Aegis Vigil's bridge. Tern, at left, half out of his seat, hand hovering over the throttle, wanting to help. Kade stands behind him, looking past the last lamp at plain black."
       },
       {
-        "text": "Panel 3 — Tern's bridge display shows Good Measure approaching the safe-volume boundary. A tempting closer support position would put part of Aegis Vigil beyond verified space."
+        "text": "Panel 3 — Close on Kade. She has pictured it, and she isn't moving the ship."
       },
       {
-        "text": "Panel 4 — Kade looks at the geometry, then refuses to move the heavy cruiser past Tern's certified limit."
-      },
-      {
-        "text": "Panel 5 — The cocoon reaches Rescue Two. Menon receives stable vitals. No cheering; the next evacuee is already clipping in."
+        "text": "Panel 4 — Inside Rescue Two, crowded and bright. Menon's gloved fingers rest on the gray-haired man's neck; his eyes are open. Behind her, at the hatch, the next suited woman is already reaching for the rail."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@aegis.tern",
         "speaker": "Tern",
-        "text": "I can cut the transfer distance if you let me cross the verified edge.",
-        "subtext": "Panel 3"
+        "text": "I could cut that distance in half, if you let me put our tail out past the lights.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@aegis.kade",
         "speaker": "Kade",
-        "text": "Can you certify what is outside it?",
-        "subtext": "Panel 4"
+        "text": "What's it like out there?",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@aegis.tern",
         "speaker": "Tern",
-        "text": "No.",
-        "subtext": "Panel 4"
+        "text": "I don't know. Nobody does.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@aegis.kade",
         "speaker": "Kade",
-        "text": "We hold here. I will not lose the rescue ship too.",
-        "subtext": "Panel 4"
+        "text": "We stay put. If we break down too, nobody's coming back for any of us.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@aegis.menon",
         "speaker": "Menon",
-        "text": "Cocoon is stable. Next.",
-        "subtext": "Panel 5"
+        "text": "He's aboard, and he's holding on. Who's next?",
+        "subtext": "Panel 4"
       }
     ],
     "continuityFrom": "RF_AV_I01_P12",
@@ -1015,7 +1433,48 @@
       "civilianScale",
       "aegisVigilIdentity",
       "combatRestraint"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "open",
+      "visualPriority": "The white shell halfway across, tiny, with a hand on it.",
+      "readingFlow": "The great dark picture first, then the two faces on the bridge, then the hands at the bottom.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Upper 60 percent of the page, bleeding off the top and both sides, mostly black space."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, 40 percent of the width."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower middle, narrow."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the black space beyond the last lamp",
+          "purpose": "the danger itself, left empty"
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 2 carries the most lettering (3 balloons, Tern then Kade); leave calm space above the heads for it. Panel 1 stays silent. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "RF_AV_I01_P14",
@@ -1034,54 +1493,59 @@
       "C_rfav_eli_varek",
       "C_rfav_jae_torren"
     ],
-    "summary": "The passenger count reaches twenty-six. Eli is ready to leave, but Jae remains aft because the temporary bypass will fail violently if simply abandoned under load. Rhea goes back instead of ordering him to solve it alone.",
+    "summary": "Twenty-five people are across. That leaves Eli and Jae, and Jae can't let go of the pipe without shutting it down properly. Rhea goes back to help him. Eli won't leave without them.",
     "panelPlan": [
       {
-        "text": "Panel 1 — At Good Measure's lock, Eli checks the physical count board: twenty-six evacuees transferred. One name remains."
+        "text": "Panel 1 — Good Measure's corridor, deserted now: dropped gloves, one red mitten, frost shaking off the green walls. At the near end, Eli stands in the lock with one empty clip in his hand and one on his own belt. At the far end, a small square of light, and Jae's bent back."
       },
       {
-        "text": "Panel 2 — He and Rhea look down the empty corridor toward engineering. A warning vibration shakes frost from the wall."
+        "text": "Panel 2 — Rhea at Eli's shoulder, looking down the corridor, already unclipping from the line."
       },
       {
-        "text": "Panel 3 — Jae is still at the bypass, now preparing to isolate the failing loop before he leaves."
+        "text": "Panel 3 — The pipe space. Jae, streaming with sweat in the cold, talks through his teeth, arms shaking on the pipe."
       },
       {
-        "text": "Panel 4 — Rhea returns to him and kneels at the second valve. She does not argue about whether the shutdown is necessary; she asks how to do it safely."
+        "text": "Panel 4 — Rhea, at left, slides down beside him on her knees and holds up both hands, ready. Jae tips his head at a red handle, then at a small iron wheel."
       },
       {
-        "text": "Panel 5 — Eli waits at the lock despite the clock, refusing to become the twenty-seventh until Jae and Rhea return."
+        "text": "Panel 5 — The lock again. A young rescue technician, freckled, in a white-and-blue suit, holds Eli's line out to him. Eli plants a hand on each side of the hatch and stays."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@aegis.varek",
         "speaker": "Eli",
-        "text": "Twenty-six.",
+        "text": "Twenty-five across. That leaves me and Jae.",
         "subtext": "Panel 1"
       },
       {
         "handle": "@aegis.calder",
         "speaker": "Rhea",
-        "text": "Where is twenty-seven?",
+        "text": "Is he still on that pipe?",
         "subtext": "Panel 2"
       },
       {
         "handle": "@aegis.torren",
         "speaker": "Jae",
-        "text": "If I walk now, the bypass tears itself open.",
+        "text": "If I walk away now, this tears itself open and takes the lock with it.",
         "subtext": "Panel 3"
       },
       {
         "handle": "@aegis.calder",
         "speaker": "Rhea",
-        "text": "Tell me which valve.",
+        "text": "Show me what to turn.",
         "subtext": "Panel 4"
       },
       {
         "handle": "@aegis.torren",
         "speaker": "Jae",
-        "text": "Red handle, then the wheel. Not together.",
+        "text": "The red handle first. Then the wheel, and go easy. She's old.",
         "subtext": "Panel 4"
+      },
+      {
+        "speaker": "RESCUE TECH",
+        "text": "Captain, you're next. Come on.",
+        "subtext": "Panel 5"
       },
       {
         "handle": "@aegis.varek",
@@ -1097,7 +1561,48 @@
       "civilianScale",
       "aegisVigilIdentity",
       "combatRestraint"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "The long empty corridor between the way out and the man still working at the far end.",
+      "readingFlow": "Down the tall corridor picture on the left, then the right column from top to bottom.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Tall panel down the left 45 percent of the page, full height, seen from the lock end so the corridor falls away."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Right column, second."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Right column, third."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 4 carries the most lettering (2 balloons, Rhea then Jae); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "RF_AV_I01_P15",
@@ -1114,57 +1619,47 @@
     "characters": [
       "C_rfav_rhea_calder",
       "C_rfav_eli_varek",
-      "C_rfav_jae_torren",
-      "C_rfav_devika_arlen"
+      "C_rfav_jae_torren"
     ],
-    "summary": "Jae and Rhea complete the shutdown, but the freighter's internal power collapses as they reach the lock. The cold-storage feed cannot remain attached when Rescue Two departs. Everyone survives; Good Measure and much of what it carried must be left behind.",
+    "summary": "The pipe is shut down and the last three cross. Pulling the cable means losing the seed. Everyone is alive, and Jae asks for a minute about the rest.",
     "panelPlan": [
       {
-        "text": "Panel 1 — Rhea and Jae close the isolation sequence together. The temporary bypass stops hammering; half the freighter's lights go dark."
+        "text": "Panel 1 — Four hands: Jae's on the iron wheel, Rhea's on the red handle, turning together. The pipe stops shaking."
       },
       {
-        "text": "Panel 2 — The three remaining people — Rhea, Jae and Eli — cross the tethers in quick succession while Good Measure's exterior lights flicker."
+        "text": "Panel 2 — Exterior. Rhea, Eli and Jae cross the last line close together, Jae in the middle looking back. Half the freighter's windows are already dark."
       },
       {
-        "text": "Panel 3 — Exterior close. A technician disconnects the temporary power umbilical from Good Measure. The cold-storage indicator on Rhea's wrist immediately begins falling."
+        "text": "Panel 3 — Exterior, close. Rhea's gloved hand grips the yellow plug in Good Measure's socket. She has stopped before pulling it. Arlen's voice is in her helmet."
       },
       {
-        "text": "Panel 4 — Rescue Two reels in the last tether. Good Measure continues drifting, now empty, with a red emergency hazard beacon attached by the rescue crew."
-      },
-      {
-        "text": "Panel 5 — Jae watches his ship recede through the cutter window. Rhea sits beside him, equally exhausted, without offering a slogan."
+        "text": "Panel 4 — Inside Rescue Two. Jae at left, helmet in his lap, forehead almost on the round glass. Outside, small and dark, Good Measure drifts off past the last lamp with one red marker light blinking on her side. Eli sits across from him, leaning in, elbows on his knees. Rhea, beside Eli, holds her own hands to stop them shaking."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@aegis.arlen",
         "speaker": "Arlen",
-        "text": "Calder, if you disconnect, the cold hold has minutes.",
-        "subtext": "Panel 3"
-      },
-      {
-        "handle": "@aegis.calder",
-        "speaker": "Rhea",
-        "text": "I know.",
+        "text": "Rhea, if you pull that cable, the cold's gone in minutes.",
         "subtext": "Panel 3"
       },
       {
         "handle": "@aegis.torren",
         "speaker": "Jae",
         "text": "Two seasons.",
-        "subtext": "Panel 5"
+        "subtext": "Panel 4"
       },
       {
         "handle": "@aegis.varek",
         "speaker": "Eli",
-        "text": "Jae—",
-        "subtext": "Panel 5"
+        "text": "Everybody's out, Jae. All of them.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@aegis.torren",
         "speaker": "Jae",
-        "text": "I know what we saved.",
-        "subtext": "Panel 5"
+        "text": "And I'm glad of it. I'd like a minute about the rest.",
+        "subtext": "Panel 4"
       }
     ],
     "continuityFrom": "RF_AV_I01_P14",
@@ -1174,7 +1669,48 @@
       "civilianScale",
       "aegisVigilIdentity",
       "combatRestraint"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "quiet",
+      "visualPriority": "Jae's face, and the ship growing small behind the glass.",
+      "readingFlow": "Two quick panels across the top, the cable coming away in the middle, then a long still picture at the bottom.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper left, just under half the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right, a little larger."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Middle of the page, narrow and shallow, set in from the right edge with white space beside it."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower half of the page, bleeding off the foot."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the glass beside Jae",
+          "purpose": "the ship getting smaller, with no lettering over it"
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 4 carries the most lettering (3 balloons, Jae then Eli); leave calm space above the heads for it. Panels 1 and 2 stay silent. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Devika Arlen (panel 3)."
+      }
+    }
   },
   {
     "id": "RF_AV_I01_P16",
@@ -1189,60 +1725,59 @@
       "civilianConvoys"
     ],
     "characters": [
-      "C_rfav_imani_kade",
       "C_rfav_tomas_greer",
       "C_rfav_jonah_tern",
       "C_rfav_devika_arlen",
       "C_rfav_mira_dace"
     ],
-    "summary": "With all twenty-seven aboard, Aegis Vigil accelerates after the convoy. The rescue consumed nineteen minutes, leaving almost no margin before Beacon Seven's forecast verification lapse.",
+    "summary": "All twenty-seven are aboard, and it took nineteen minutes. Aegis Vigil runs flat out to catch the convoy before Seven goes red. Arlen can give them twelve minutes of this speed.",
     "panelPlan": [
       {
-        "text": "Panel 1 — Rescue Two locks into Aegis Vigil's hangar while the heavy cruiser is already rotating back toward the route."
+        "text": "Panel 1 — Aegis Vigil's boat deck. Rescue Two slams into its cradle and wet, tired people are helped down in blue blankets. The deck is already tilting with the turn. Greer, at left, counts them past with a hand on each shoulder and calls it in on his collar mike."
       },
       {
-        "text": "Panel 2 — Bridge. Tern recomputes intercept with the convoy; the old nine-minute cushion is gone."
+        "text": "Panel 2 — Tern at the helm, both hands full, eyes on the lamps going by."
       },
       {
-        "text": "Panel 3 — Engineering insert. Arlen watches propulsion temperatures rise as the cruiser accelerates hard but keeps them inside rated limits."
+        "text": "Panel 3 — Engineering. Arlen, at left, braces one boot on a rail and shouts into the wall phone. Her crew play cooling hoses on a drive casing throwing off white vapor; red warning lamps, blue pipes, orange gloves."
       },
       {
-        "text": "Panel 4 — Mira appears on comms. The convoy is several beacons ahead, stretched but intact."
+        "text": "Panel 4 — Exterior, low and close. Aegis Vigil thunders past overhead, long blue engine fire behind her, GREEN lamps whipping by one after another. The convoy is a sprinkle of lights far ahead."
       },
       {
-        "text": "Panel 5 — Exterior. Aegis Vigil drives down the green beacon line after the distant civilian formation."
+        "text": "Panel 5 — Mira on Wayfarer Nine, facing firmly forward, talking out of the side of her mouth, very nearly pleased. Kade's reply comes from her speaker."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@aegis.greer",
         "speaker": "Greer",
-        "text": "Twenty-seven aboard. Rescue time: nineteen minutes.",
-        "subtext": "Panel 2"
+        "text": "Twenty-seven aboard. That took us nineteen minutes.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@aegis.tern",
         "speaker": "Tern",
-        "text": "We can catch the rear before Seven. Barely.",
+        "text": "We can catch the last of them before Seven. Barely.",
         "subtext": "Panel 2"
       },
       {
         "handle": "@aegis.arlen",
         "speaker": "Arlen",
-        "text": "You can have this acceleration for twelve minutes. Not thirteen.",
+        "text": "I can give you this speed for twelve minutes. Ask me for thirteen, and we'll be the ones calling for help.",
         "subtext": "Panel 3"
       },
       {
         "handle": "@aegis.dace",
         "speaker": "Mira",
-        "text": "We are still moving.",
-        "subtext": "Panel 4"
+        "text": "I'm not looking over my shoulder. But if I were, I'd say you were late.",
+        "subtext": "Panel 5"
       },
       {
         "handle": "@aegis.kade",
         "speaker": "Kade",
-        "text": "So are we.",
-        "subtext": "Panel 4"
+        "text": "We're coming.",
+        "subtext": "Panel 5"
       }
     ],
     "continuityFrom": "RF_AV_I01_P15",
@@ -1252,7 +1787,49 @@
       "civilianScale",
       "aegisVigilIdentity",
       "combatRestraint"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "montage",
+      "visualPriority": "Speed. A very big ship running flat out down a line of green lamps.",
+      "readingFlow": "Top left to top right, across the engine room, then along the length of the cruiser to the last small panel at its nose.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, 55 percent of the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "A slanted panel across the middle left, 60 percent of the width."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Large slanted panel through the lower half, bleeding off the right side and the foot."
+        },
+        {
+          "panel": 5,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Inset at the lower left of panel 4.",
+          "insetOf": 4
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 3 carries the most lettering (1 balloon, Arlen); leave calm space above the heads for it. Panel 4 stays silent. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "RF_AV_I01_P17",
@@ -1273,53 +1850,53 @@
       "C_rfav_tomas_greer",
       "C_rfav_jonah_tern"
     ],
-    "summary": "Before Aegis Vigil can rejoin, Mira reports that Fieldglass, the oldest agricultural carrier, is overheating and falling off the back of the convoy. The rescue did not create one problem; it consumed the margin that normally absorbs the next problem.",
+    "summary": "Fieldglass is overheating and falling back, and Mira has slowed the whole convoy to stay with her. Greer says seven ships could make it. Mira won't leave the eighth. Kade asks what Fieldglass can lose.",
     "panelPlan": [
       {
-        "text": "Panel 1 — Wayfarer Nine's route board shows Fieldglass slipping behind the other seven civilian ships."
+        "text": "Panel 1 — Wayfarer Nine's bridge. Mira hauls back two green levers with her whole weight, looking over her shoulder after all."
       },
       {
-        "text": "Panel 2 — Mira listens to its engineering report while checking the shrinking time to Beacon Seven."
+        "text": "Panel 2 — Exterior from ahead. Fieldglass, long and green-and-white, wallows at the back with one engine dull red and flickering. The seven ships in front have bunched up and slowed to stay with her, close as ducks."
       },
       {
-        "text": "Panel 3 — On Aegis Vigil, Greer adds Fieldglass to the intercept. The line now shows Aegis Vigil catching the failing carrier before it catches the convoy."
+        "text": "Panel 3 — Greer at left on Aegis Vigil's bridge, hand open, making the hard case because somebody has to. Mira's answer comes from the speaker between him and Kade."
       },
       {
-        "text": "Panel 4 — Tern marks Beacon Seven ahead, still GREEN but much closer to its forecast lapse."
+        "text": "Panel 4 — Tern's profile against the forward glass. Beacon Seven's lamp, still GREEN, is a bright speck beside his nose."
       },
       {
-        "text": "Panel 5 — Kade looks at Fieldglass on the plot, then at the rest of the convoy. The same dilemma has returned with less time."
+        "text": "Panel 5 — Kade leans on both fists over the chart table, looking up from under her brows. She has stopped asking whether and started asking how."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@aegis.dace",
         "speaker": "Mira",
-        "text": "Fieldglass is losing drive temperature margin.",
-        "subtext": "Panel 2"
+        "text": "Fieldglass is running hot, and she's dropping back. I've slowed everybody down to stay with her.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@aegis.greer",
         "speaker": "Greer",
-        "text": "How much speed?",
+        "text": "You've got seven good ships that could make it.",
         "subtext": "Panel 3"
       },
       {
         "handle": "@aegis.dace",
         "speaker": "Mira",
-        "text": "Enough to become your problem first.",
+        "text": "And one that can't. I'm not leaving her back there by herself.",
         "subtext": "Panel 3"
       },
       {
         "handle": "@aegis.tern",
         "speaker": "Tern",
-        "text": "Beacon Seven still green. Forecast lapse in eleven.",
+        "text": "Seven's still green. Eleven minutes.",
         "subtext": "Panel 4"
       },
       {
         "handle": "@aegis.kade",
         "speaker": "Kade",
-        "text": "What is Fieldglass carrying that it can lose?",
+        "text": "What is Fieldglass carrying that she can lose?",
         "subtext": "Panel 5"
       }
     ],
@@ -1330,7 +1907,48 @@
       "civilianScale",
       "aegisVigilIdentity",
       "combatRestraint"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "grid",
+      "visualPriority": "Mira's choice, shown as a ship held back on purpose.",
+      "readingFlow": "Left to right along each of the two rows; the wide panel at lower left is the pause before Kade speaks.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, half the width."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Upper right, half the width and taller than its neighbor, reaching past the middle of the page."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, starting higher than panel 4 because panel 1 is shorter."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower middle."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 3 carries the most lettering (2 balloons, Greer then Mira); leave calm space above the heads for it. Panel 2 stays silent. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "RF_AV_I01_P18",
@@ -1349,63 +1967,65 @@
       "C_rfav_imani_kade",
       "C_rfav_tomas_greer",
       "C_rfav_mira_dace",
-      "C_rfav_devika_arlen",
-      "C_rfav_jonah_tern"
+      "C_rfav_devika_arlen"
     ],
-    "summary": "Kade refuses both easy extremes: she will not abandon Fieldglass and will not stop the whole convoy without first reducing the carrier's load. Mira and Greer identify expendable freight; Arlen calculates how much mass must go for Fieldglass to regain acceleration.",
+    "summary": "They work out what Fieldglass can throw away. Mira won't lose the water parts or the food. The iron casings for the mills weigh enough, and she gives the order herself.",
     "panelPlan": [
       {
-        "text": "Panel 1 — Aegis Vigil catches Fieldglass from behind. The agricultural carrier's engines are visibly uneven but still functioning."
+        "text": "Panel 1 — Exterior. Aegis Vigil slides up beside Fieldglass, close enough to light her patched flank. The old carrier's cargo doors run the length of her belly."
       },
       {
-        "text": "Panel 2 — Bridge conference across working displays: Kade, Greer, Arlen and Mira compare Fieldglass's cargo manifest with required acceleration."
+        "text": "Panel 2 — Mira on Wayfarer Nine, at left, ticking cargo off on her fingers into the handset."
       },
       {
-        "text": "Panel 3 — Greer highlights three categories: water-system parts, produce modules, and dense replacement machine housings."
+        "text": "Panel 3 — Aegis Vigil's bridge. Kade speaks to the wall phone; Greer, beside her, is already running a pencil down the cargo list."
       },
       {
-        "text": "Panel 4 — Arlen writes a mass target beside the machine housings and several lower-priority freight pallets."
+        "text": "Panel 4 — Arlen in the engine room, phone under her chin, writing a sum on her forearm with a grease pencil. The writing is unreadable."
       },
       {
-        "text": "Panel 5 — Mira makes the civilian call to dump the selected cargo. Kade does not take that authority from her."
+        "text": "Panel 5 — Greer, at left, taps two lines on the paper list and looks up, surprised that it works. Mira's voice is coming hard out of the speaker, and Kade tilts her head at it, approving."
+      },
+      {
+        "text": "Panel 6 — Mira on her feet at Wayfarer Nine's console, handset in her fist, looking out of the side glass straight at Fieldglass. It's her call, and it costs her."
       }
     ],
     "dialogueInline": [
       {
-        "handle": "@aegis.greer",
-        "speaker": "Greer",
-        "text": "If we stop everybody, Seven goes red before the rear clears.",
+        "handle": "@aegis.dace",
+        "speaker": "Mira",
+        "text": "Parts for a water plant. Food. And iron casings for the mills, the heaviest things she's got.",
         "subtext": "Panel 2"
       },
       {
         "handle": "@aegis.kade",
         "speaker": "Kade",
-        "text": "Nobody stops. Fieldglass gets lighter.",
-        "subtext": "Panel 2"
+        "text": "Devika, how much of that has to go?",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@aegis.arlen",
         "speaker": "Arlen",
-        "text": "Twenty-eight tons gets their acceleration back inside margin.",
+        "text": "Twenty-eight tons, and she can keep up.",
         "subtext": "Panel 4"
       },
       {
         "handle": "@aegis.dace",
         "speaker": "Mira",
-        "text": "Not the water parts. Not the food.",
+        "text": "You're not touching the water parts. And I'm not throwing away food for anybody.",
         "subtext": "Panel 5"
       },
       {
         "handle": "@aegis.greer",
         "speaker": "Greer",
-        "text": "Machine housings and deadweight pallets make thirty-one.",
+        "text": "The casings and a few odd pallets come to thirty-one.",
         "subtext": "Panel 5"
       },
       {
         "handle": "@aegis.dace",
         "speaker": "Mira",
-        "text": "Fieldglass, dump thirty-one. My authority.",
-        "subtext": "Panel 5"
+        "text": "Fieldglass, it's Mira. Throw the casings out, all of them. If anybody asks, I told you to.",
+        "subtext": "Panel 6"
       }
     ],
     "continuityFrom": "RF_AV_I01_P17",
@@ -1415,7 +2035,54 @@
       "civilianScale",
       "aegisVigilIdentity",
       "combatRestraint"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "montage",
+      "visualPriority": "Five people solving it out loud, with Mira's order as the last and largest beat.",
+      "readingFlow": "The ship at the top, across the middle row of three faces, then down to Mira.",
+      "primaryPanel": 6,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper 30 percent of the page, bleeding off the top, its lower edge slanting down to the right."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Middle row, left."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Middle row, center, wider."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Middle row, right."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, 40 percent of the width."
+        },
+        {
+          "panel": 6,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower right, 60 percent of the width and the tallest panel on the page."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 6 is Mira alone with her order. In panel 5 Mira is only a voice: tail her balloon to the speaker on the console, then Greer answers. No balloon covers a face or a hand at work. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Mira Dace (panel 5)."
+      }
+    }
   },
   {
     "id": "RF_AV_I01_P19",
@@ -1435,60 +2102,57 @@
       "C_rfav_devika_arlen",
       "C_rfav_imani_kade"
     ],
-    "summary": "Fieldglass crews physically jettison valuable machine housings and selected freight while Aegis Vigil matches speed beside them. The solution works because people accept a real material loss; protection does not mean preserving everything.",
+    "summary": "Fieldglass's crew roll the iron casings out into space, thirty-one tons of them. Mira knows the man who's waiting for them. Kade offers to take the blame, and Mira won't let her have all of it.",
     "panelPlan": [
       {
-        "text": "Panel 1 — Fieldglass cargo crew unlock heavy replacement housings from floor restraints and move them toward a freight ejector. Show labor, forklifts and caution, not explosive spectacle."
+        "text": "Panel 1 — Fieldglass's cargo deck. Six crew in orange and green work suits, safety lines on, lean their backs into a gray iron mill casing as tall as they are and roll it over the sill. Others already tumble slowly away outside, each with a small red marker lamp, well clear of the GREEN lamps. Stacked crates of lettuce and red tomatoes stand strapped against the wall, staying."
       },
       {
-        "text": "Panel 2 — Exterior. Pallets leave Fieldglass on controlled low-speed trajectories away from the beacon line, tagged as hazards rather than sprayed randomly."
+        "text": "Panel 2 — Arlen in the engine room with one hand on a drive housing, feeling it, nodding at the phone."
       },
       {
-        "text": "Panel 3 — Arlen watches Fieldglass's mass and propulsion temperatures change on Aegis Vigil's engineering display."
+        "text": "Panel 3 — Mira at Wayfarer Nine's side glass, at left, watching the casings go by one at a time. Her hand rests on a small photo tucked in the window frame: a man standing beside a big hole in a wooden floor."
       },
       {
-        "text": "Panel 4 — The carrier's acceleration begins climbing. Aegis Vigil holds position on its exposed side while the rest of the convoy remains ahead."
-      },
-      {
-        "text": "Panel 5 — Mira sees the numbers improve but also sees the lost freight value accumulating on her manifest."
+        "text": "Panel 4 — Kade on her own bridge, watching the same casings pass, handset at her mouth."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@aegis.arlen",
         "speaker": "Arlen",
-        "text": "Twenty-two tons. Keep going.",
-        "subtext": "Panel 3"
+        "text": "That's twenty-two tons gone. Keep going.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@aegis.dace",
         "speaker": "Mira",
-        "text": "Those housings were six months late already.",
-        "subtext": "Panel 5"
+        "text": "Those casings were six months late already.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@aegis.kade",
         "speaker": "Kade",
         "text": "I know.",
-        "subtext": "Panel 5"
+        "subtext": "Panel 3"
       },
       {
         "handle": "@aegis.dace",
         "speaker": "Mira",
-        "text": "No, you know the number. I know who ordered them.",
-        "subtext": "Panel 5"
+        "text": "You know what they weigh. I know the man who ordered them. He tore up half his mill floor to fit them, and he keeps sending me pictures of the hole.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@aegis.kade",
         "speaker": "Kade",
-        "text": "Put their names in the loss report.",
-        "subtext": "Panel 5"
+        "text": "Tell him it was me.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@aegis.dace",
         "speaker": "Mira",
-        "text": "I will.",
-        "subtext": "Panel 5"
+        "text": "I'll tell him it was both of us.",
+        "subtext": "Panel 4"
       }
     ],
     "continuityFrom": "RF_AV_I01_P18",
@@ -1498,7 +2162,42 @@
       "civilianScale",
       "aegisVigilIdentity",
       "combatRestraint"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "Big iron wheels rolling out into space, one after another, and the people who had to push them.",
+      "readingFlow": "The push at the left, out through the open door with the casings, then down the right-hand column to Mira, then Kade at the foot.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Left 62 percent of the page, from the top edge down through three quarters of the height, bleeding off the top and left. The open cargo door is the bright rectangle in it; the casings curve out and away toward the lower right."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Right column, top quarter."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Right column, under panel 2, tall, ending level with panel 1."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom quarter of the page, 70 percent of the width, set to the right."
+        }
+      ],
+      "lettering": {
+        "strategy": "Mira's long balloon in panel 3 sits over the dark window beside her, with Kade's two-word balloon tailed to the speaker before it. Panel 4 holds Kade's offer first and Mira's reply from the speaker second. The big picture stays silent. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Imani Kade (panel 3), Mira Dace (panel 4)."
+      }
+    }
   },
   {
     "id": "RF_AV_I01_P20",
@@ -1518,54 +2217,51 @@
       "C_rfav_jonah_tern",
       "C_rfav_mira_dace"
     ],
-    "summary": "Fieldglass regains enough acceleration to re-form at the rear. The entire convoy drives toward Beacon Seven while its verification margin counts down. Aegis Vigil does not surge ahead; it takes the final position behind the slowest ship.",
+    "summary": "Three minutes to go. Greer points out the cruiser could dash through alone. Kade stays behind Fieldglass, the slowest ship.",
     "panelPlan": [
       {
-        "text": "Panel 1 — LARGE exterior. The eight civilian ships converge toward Beacon Seven, glowing GREEN ahead. Fieldglass is last among them; Aegis Vigil is last of all."
+        "text": "Panel 1 — Exterior. Beacon Seven, a white tower with a brilliant GREEN lamp, fills the upper right. Eight mismatched ships stream toward it, their colors catching its light: red, yellow, rust-orange, white. Fieldglass, patched green and white, is eighth. Aegis Vigil, blue and huge, sits right on her tail."
       },
       {
-        "text": "Panel 2 — Bridge. Tern calls distance and verification time. Keep the data simple and legible."
+        "text": "Panel 2 — Tern, back straight, eyes on the lamp, calling it."
       },
       {
-        "text": "Panel 3 — Wayfarer Nine bridge. Mira watches the same green beacon and refuses to increase spacing beyond what Fieldglass can hold."
+        "text": "Panel 3 — Greer at left leans in to say it privately. Kade shakes her head, her eyes on Fieldglass's one bad engine right in front of the glass."
       },
       {
-        "text": "Panel 4 — Greer suggests Aegis Vigil could clear early at full acceleration. Kade stays behind Fieldglass."
-      },
-      {
-        "text": "Panel 5 — Exterior close: Fieldglass passes beneath/alongside the green beacon marker with Aegis Vigil still just behind it."
+        "text": "Panel 4 — Mira, at left, catches the cruiser's lights in her cracked side mirror. Across the split, Kade on her bridge, the corner of her mouth going up."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@aegis.tern",
         "speaker": "Tern",
-        "text": "Seven remains green. Three minutes to forecast lapse.",
+        "text": "Seven's still green. Three minutes.",
         "subtext": "Panel 2"
       },
       {
         "handle": "@aegis.greer",
         "speaker": "Greer",
-        "text": "We can clear in ninety seconds if we pass them.",
-        "subtext": "Panel 4"
+        "text": "We could be through in ninety seconds, if we went around her.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@aegis.kade",
         "speaker": "Kade",
-        "text": "Fieldglass clears first.",
-        "subtext": "Panel 4"
+        "text": "Fieldglass goes first.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@aegis.dace",
         "speaker": "Mira",
-        "text": "Convoy lead to rear. We see you.",
-        "subtext": "Panel 5"
+        "text": "I can see you back there, Kade.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@aegis.kade",
         "speaker": "Kade",
-        "text": "Keep looking forward.",
-        "subtext": "Panel 5"
+        "text": "Eyes front, Mira.",
+        "subtext": "Panel 4"
       }
     ],
     "continuityFrom": "RF_AV_I01_P19",
@@ -1576,7 +2272,45 @@
       "aegisVigilIdentity",
       "combatRestraint"
     ],
-    "promptIncludeFactions": true
+    "promptIncludeFactions": true,
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "The green lamp ahead with everybody running for it, and the biggest ship last of all.",
+      "readingFlow": "From the small insets at the top left, down the line of ships to the lamp, ending on the pair of insets at the bottom.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Full page. Beacon Seven stands tall at the upper right; the convoy runs up to it in a long diagonal from the lower left."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Inset at the upper left.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Inset at the lower left.",
+          "insetOf": 1
+        },
+        {
+          "panel": 4,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Inset at the lower right, a slanted split: Mira left, Kade right.",
+          "insetOf": 1
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 3 carries the most lettering (2 balloons, Greer then Kade); leave calm space above the heads for it. Panel 1 stays silent. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "RF_AV_I01_P21",
@@ -1595,59 +2329,59 @@
       "C_rfav_tomas_greer",
       "C_rfav_jonah_tern"
     ],
-    "summary": "Fieldglass clears Beacon Seven, followed by Aegis Vigil. Only after the entire formation is through does the beacon behind them turn red as its sensors can no longer verify the route state.",
+    "summary": "Fieldglass gets through Beacon Seven, and Aegis Vigil after her. Then the lamp behind them goes red. Nobody cheers. They look for the next one.",
     "panelPlan": [
       {
-        "text": "Panel 1 — Fieldglass crosses the Beacon Seven reference plane. The beacon remains GREEN."
+        "text": "Panel 1 — Exterior. Fieldglass's battered green stern slides past the white tower of Beacon Seven, lamp GREEN. Tern's voice from off the panel."
       },
       {
-        "text": "Panel 2 — Aegis Vigil follows, the last ship in the formation. Tern watches the safe-volume trace rather than the clock."
+        "text": "Panel 2 — Aegis Vigil's bridge. Greer, at left, lets go of the rail he has been gripping and looks at his hand. GREEN light passes across the ceiling and away."
       },
       {
-        "text": "Panel 3 — Bridge. The display marks all eight civilian ships and Aegis Vigil beyond the beacon reference."
+        "text": "Panel 3 — Exterior, looking back. Beacon Seven alone in black space, its lamp now RED, one lamp in the whole dark. Nothing else is in the picture. Tern's voice from off the panel."
       },
       {
-        "text": "Panel 4 — Exterior looking back. Beacon Seven changes from GREEN to RED behind the convoy after the last ship has cleared. Do not show yellow."
+        "text": "Panel 4 — The bridge. Kade, at left, sits down for the first time in the book. Tern is already leaning toward the next lamp."
       },
       {
-        "text": "Panel 5 — No celebration shot. Kade sits back once, Greer closes the emergency intercept layer, and Tern starts checking the next beacon."
+        "text": "Panel 5 — Through the forward glass over Kade's shoulder: a clean chain of GREEN lamps, and the convoy going on without them."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@aegis.tern",
         "speaker": "Tern",
-        "text": "Fieldglass clear.",
+        "text": "Fieldglass is through.",
         "subtext": "Panel 1"
       },
       {
         "handle": "@aegis.greer",
         "speaker": "Greer",
-        "text": "Vigil clear.",
-        "subtext": "Panel 3"
+        "text": "So are we.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@aegis.tern",
         "speaker": "Tern",
         "text": "Seven just went red.",
+        "subtext": "Panel 3"
+      },
+      {
+        "handle": "@aegis.kade",
+        "speaker": "Kade",
+        "text": "What's ahead?",
+        "subtext": "Panel 4"
+      },
+      {
+        "handle": "@aegis.tern",
+        "speaker": "Tern",
+        "text": "Green, as far as I can see.",
         "subtext": "Panel 4"
       },
       {
         "handle": "@aegis.kade",
         "speaker": "Kade",
-        "text": "Ahead state?",
-        "subtext": "Panel 5"
-      },
-      {
-        "handle": "@aegis.tern",
-        "speaker": "Tern",
-        "text": "Green.",
-        "subtext": "Panel 5"
-      },
-      {
-        "handle": "@aegis.kade",
-        "speaker": "Kade",
-        "text": "Keep the line.",
+        "text": "Let's not keep Mira waiting.",
         "subtext": "Panel 5"
       }
     ],
@@ -1658,7 +2392,48 @@
       "civilianScale",
       "aegisVigilIdentity",
       "combatRestraint"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "quiet",
+      "visualPriority": "The lamp behind them going from green to red, with nobody near it.",
+      "readingFlow": "Two panels side by side, the still red picture through the middle, then the tired bridge at the foot.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, half the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right, half the width."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Middle of the page, 40 percent of its height, bleeding off both sides."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, 60 percent of the width."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower right."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 4 carries the most lettering (2 balloons, Kade then Tern); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Jonah Tern (panels 1 and 3)."
+      }
+    }
   },
   {
     "id": "RF_AV_I01_P22",
@@ -1678,70 +2453,110 @@
       "C_rfav_imani_kade",
       "C_rfav_tomas_greer"
     ],
-    "summary": "After the immediate danger passes, Mira makes Kade account for the material consequences: lost cargo, consumed fuel, spoiled produce margin and a delayed arrival slot. Kade does not convert survival into a claim that the cost no longer matters.",
+    "summary": "Mira gives Kade the bill: the casings, the food going soft, their place at the dock, and two towns with no seed. Kade says she'll write to the towns herself. The top line of the list is twenty-seven people.",
     "panelPlan": [
       {
-        "text": "Panel 1 — Wayfarer Nine bridge. Mira's screen lists the practical consequences: dumped freight, additional drive fuel, reduced cold-hold margin, shifted berth arrival."
+        "text": "Panel 1 — Wayfarer Nine's bridge. Mira stands with one arm along the now silent compressor pipe. A crate of tomatoes beside her has started to go soft, one split and running red down the slats. She is too tired to shout, so she says it plainly."
       },
       {
-        "text": "Panel 2 — Kade appears on her comm window from Aegis Vigil. Greer stands nearby with the same cost list."
+        "text": "Panel 2 — Aegis Vigil's bridge. Kade takes it standing up, handset in her hand, no excuse in her face."
       },
       {
-        "text": "Panel 3 — Mira points to the lost machine housings and late cold cargo rather than offering thanks."
+        "text": "Panel 3 — Mira, closer now, chin up, ready for a fight she isn't going to get."
       },
       {
-        "text": "Panel 4 — Kade accepts the report without defending the decision or calling the losses trivial."
+        "text": "Panel 4 — Kade, closer, the smallest nod."
       },
       {
-        "text": "Panel 5 — Mira sends the damage-and-delay file. Greer receives it on Aegis Vigil."
+        "text": "Panel 5 — Greer, at left, holds a long curl of printed list that reaches his belt, with Kade beside him. Mira's voice comes from the speaker, and it stops him: he looks at the top of the page instead of the bottom. The print is unreadable."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@aegis.dace",
         "speaker": "Mira",
-        "text": "Thirty-one tons gone. Cold margin down six hours. We miss our original berth.",
+        "text": "Thirty-one tons over the side. My food's going soft, and we've lost our place at the dock. And there are two towns out there that think their seed is coming.",
+        "subtext": "Panel 1"
+      },
+      {
+        "handle": "@aegis.kade",
+        "speaker": "Kade",
+        "text": "Send me the list. I'll write to the towns myself.",
+        "subtext": "Panel 2"
+      },
+      {
+        "handle": "@aegis.dace",
+        "speaker": "Mira",
+        "text": "I'm allowed to be angry about this.",
         "subtext": "Panel 3"
       },
       {
         "handle": "@aegis.kade",
         "speaker": "Kade",
-        "text": "Send the loss report. Put my order on it.",
-        "subtext": "Panel 4"
-      },
-      {
-        "handle": "@aegis.dace",
-        "speaker": "Mira",
-        "text": "I am not asking permission to be angry about this.",
-        "subtext": "Panel 4"
-      },
-      {
-        "handle": "@aegis.kade",
-        "speaker": "Kade",
-        "text": "I did not hear a request.",
+        "text": "Yes, you are.",
         "subtext": "Panel 4"
       },
       {
         "handle": "@aegis.greer",
         "speaker": "Greer",
-        "text": "File received.",
+        "text": "I've got the list. It's long.",
         "subtext": "Panel 5"
       },
       {
         "handle": "@aegis.dace",
         "speaker": "Mira",
-        "text": "Good. Now keep us on time from here.",
+        "text": "Read the top line first, Commander. It says twenty-seven. Now get us there.",
         "subtext": "Panel 5"
       }
     ],
-    "continuityFrom": "RF_AV_I01_P21",
     "direction": [
       "aegisStory",
       "rescueProcedural",
       "civilianScale",
       "aegisVigilIdentity",
       "combatRestraint"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "grid",
+      "visualPriority": "Two tired women, each on her own ship, being straight with each other.",
+      "readingFlow": "Mira's tall picture first, then across to Kade and back, down to the sheet of paper in Greer's hands.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Tall panel at the upper left, 55 percent of the width and 55 percent of the height."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right, the same height as the top half of panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Middle right, under panel 2."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower left, 40 percent of the width."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, 60 percent of the width."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1 carries the most lettering (1 balloon, Mira); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Mira Dace (panel 5)."
+      }
+    }
   },
   {
     "id": "RF_AV_I01_P23",
@@ -1762,47 +2577,44 @@
       "C_rfav_eli_varek",
       "C_rfav_safiya_menon"
     ],
-    "summary": "The rescued Good Measure crew eat in Aegis Vigil's mess while Menon checks injuries. Jae grieves the freighter and its cargo without being told that a ship is replaceable. Rhea acknowledges what was lost and what the old vessel accomplished.",
+    "summary": "In the mess, Good Measure's people eat with the crew. Jae had thirty-four years in that ship. Rhea doesn't tell him it was only metal.",
     "panelPlan": [
       {
-        "text": "Panel 1 — Aegis Vigil mess deck. Good Measure survivors sit among off-duty Fleet crew with borrowed blankets, food trays and medical tags. The room is busy but ordinary."
+        "text": "Panel 1 — Aegis Vigil's mess, crowded and bright: blue walls, red trays, steaming dumplings, green oranges, mismatched mugs. Good Measure's people sit in among the off-duty crew. The child has both red mittens on. At a near table on the left, Menon holds Eli's chin and shines a penlight in his eye while he writes on a form without looking."
       },
       {
-        "text": "Panel 2 — Menon checks Eli's bruised head while he tries to complete a loss report on a borrowed slate."
+        "text": "Panel 2 — Close: the form in front of Eli, three identical scrawls on one line, unreadable, and his own guilty face above it. Menon taps it."
       },
       {
-        "text": "Panel 3 — Jae sits with his old tool harness on the bench beside him, staring at a small schematic of Good Measure rather than eating."
+        "text": "Panel 3 — The quiet end of a table. Jae sits in thick gray socks with his boots beside him and his old tool harness on the bench where a person would sit. His plate is untouched. He is looking at his feet on the deck."
       },
       {
-        "text": "Panel 4 — Rhea sits opposite him with two mugs. She does not say the ship was only metal."
-      },
-      {
-        "text": "Panel 5 — Jae finally takes the mug. Around them, survivors begin sorting where they will berth for the rest of the voyage."
+        "text": "Panel 4 — Rhea, at left, has sat down across from him and slid a mug over. She doesn't look away. Jae's hand closes around it at last."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@aegis.menon",
         "speaker": "Menon",
-        "text": "Eli, stop doing paperwork while I am checking your pupils.",
-        "subtext": "Panel 2"
+        "text": "Eli, stop doing paperwork while I'm looking in your eyes.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@aegis.varek",
         "speaker": "Eli",
         "text": "I can do both.",
-        "subtext": "Panel 2"
+        "subtext": "Panel 1"
       },
       {
         "handle": "@aegis.menon",
         "speaker": "Menon",
-        "text": "You are currently proving otherwise.",
+        "text": "You've signed your name three times.",
         "subtext": "Panel 2"
       },
       {
         "handle": "@aegis.torren",
         "speaker": "Jae",
-        "text": "Thirty-four years in that hull.",
+        "text": "Thirty-four years in that hull. I could tell what was wrong with her by how the floor felt through my socks.",
         "subtext": "Panel 3"
       },
       {
@@ -1814,24 +2626,59 @@
       {
         "handle": "@aegis.torren",
         "speaker": "Jae",
-        "text": "She deserved better than drifting red.",
+        "text": "She deserved better than getting left out there.",
         "subtext": "Panel 4"
       },
       {
         "handle": "@aegis.calder",
         "speaker": "Rhea",
-        "text": "She got twenty-seven people to the lock.",
+        "text": "She got twenty-seven people to the door first.",
         "subtext": "Panel 4"
       }
     ],
-    "continuityFrom": "RF_AV_I01_P22",
     "direction": [
       "aegisStory",
       "rescueProcedural",
       "civilianScale",
       "aegisVigilIdentity",
       "combatRestraint"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "open",
+      "visualPriority": "Jae and the empty space on the bench where his ship used to be, with a warm, loud room going on around him.",
+      "readingFlow": "The busy room first, the comic pair at upper right, then down to the two people at the end of the table.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Upper 55 percent of the page, no border at its lower edge, the tables running down out of it into the panels below."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Inset at the right edge of panel 1.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, half the width."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, half the width."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 4 carries the most lettering (3 balloons, Rhea then Jae); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "RF_AV_I01_P24",
@@ -1850,71 +2697,90 @@
       "C_rfav_imani_kade",
       "C_rfav_tomas_greer",
       "C_rfav_rhea_calder",
-      "C_rfav_devika_arlen"
+      "C_rfav_jae_torren"
     ],
-    "summary": "After arrival, the crew reloads rescue equipment instead of posing for recognition. Greer brings Kade the next convoy manifest. She immediately asks which ship is slowest and places it where Aegis Vigil can reach it, establishing the continuing series engine.",
+    "summary": "The crew gets the boat ready to go out again. The next convoy is thirteen ships, and Jae's aboard one with enough seed for one season. Kade asks which is slowest and puts it where they can reach it.",
     "panelPlan": [
       {
-        "text": "Panel 1 — Wide hangar after docking. Crew replace used tether cartridges, inspect Rescue Two, reload medical modules and coil new power umbilicals. The work of the previous issue is visibly being reset."
+        "text": "Panel 1 — Aegis Vigil's boat deck in white work light. Crew in blue coil new orange line, swap Rescue Two's scorched yellow plug and hang washed red harnesses to dry. Rhea holds up a frayed one and drops it in a bin. In the foreground Jae, boots on, checks the straps on two small crates of green seedlings as if they were eggs."
       },
       {
-        "text": "Panel 2 — Rhea signs off a damaged harness; Arlen's technicians replace the overheated cable connector used on Good Measure."
+        "text": "Panel 2 — Greer at left walks with Kade through the work, flipping a page on his slate, tipping his head toward Jae."
       },
       {
-        "text": "Panel 3 — Greer walks beside Kade through the active deck carrying a fresh convoy manifest rather than an award or debrief plaque."
+        "text": "Panel 3 — Kade, at left, stops walking. It's the only question she has. Greer answers without looking at his slate."
       },
       {
-        "text": "Panel 4 — Insert on the manifest: thirteen civilian ships, with propulsion margins and special loads. No need for extensive readable prose."
-      },
-      {
-        "text": "Panel 5 — Final wide. Kade and Greer walk toward Aegis Vigil's open internal corridor while work continues around them. The ship is readying to leave again."
+        "text": "Panel 4 — From behind them, big. Kade and Greer stand at the open door of the deck. Outside in the blue-black, thirteen small ships of every color wait by a GREEN lamp. The last one is crooked, old and yellow. Kade is already pointing at it."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@aegis.greer",
         "speaker": "Greer",
-        "text": "Next one is thirteen ships. Two old drives and a medical barge.",
-        "subtext": "Panel 3"
+        "text": "Next one's thirteen ships. Two old engines, a medical barge, and Jae, with all the seed he could beg. It's enough for one season.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@aegis.kade",
         "speaker": "Kade",
-        "text": "Which is slowest?",
-        "subtext": "Panel 4"
+        "text": "Which one's slowest?",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@aegis.greer",
         "speaker": "Greer",
         "text": "Hearthline Six.",
-        "subtext": "Panel 4"
+        "subtext": "Panel 3"
       },
       {
         "handle": "@aegis.kade",
         "speaker": "Kade",
         "text": "Put it where we can reach it.",
-        "subtext": "Panel 5"
-      },
-      {
-        "handle": "@aegis.greer",
-        "speaker": "Greer",
-        "text": "Departure is 0600.",
-        "subtext": "Panel 5"
-      },
-      {
-        "handle": "@aegis.kade",
-        "speaker": "Kade",
-        "text": "Start loading tonight.",
-        "subtext": "Panel 5"
+        "subtext": "Panel 4"
       }
     ],
-    "continuityFrom": "RF_AV_I01_P23",
     "direction": [
       "aegisStory",
       "rescueProcedural",
       "civilianScale",
       "aegisVigilIdentity",
       "combatRestraint"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "The deck getting ready to go again, with Jae and his seed crates already in the middle of it.",
+      "readingFlow": "The wide deck, then left to right across the pair in the middle, then out through the big door with Kade and Greer.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Upper 40 percent of the page, bleeding off the top and both sides."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Middle left, 60 percent of the width."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Middle right."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower 40 percent of the page, bleeding off the foot, its top edge stepping up at the right."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 2 carries the most lettering (1 balloon, Greer); leave calm space above the heads for it. Panel 1 stays silent. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   }
 ]

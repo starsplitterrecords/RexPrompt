@@ -1,1550 +1,2837 @@
 [
   {
     "id": "RFA_DMC_I01_P01",
-    "summary": "Under the five equal Crown crests, Professor Corven opens the course with one question: five settlements lose the corridors on the same day; which one survives?",
-    "setting": "RFA_Crown_Gallery",
-    "region": "Core",
-    "factions": [
-      "F_Fleet_Academy"
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 1,
+    "title": "Nothing Leaves",
+    "summary": "In the first winter after the roads broke, Iona Muir stops hungry people from emptying the storehouse until she knows what is in it.",
+    "setting": "RFA_Hist_Storehouse",
+    "region": "After_Shattering",
+    "characters": [
+      "C_iona_muir"
     ],
-    "charactersInline": [
+    "promptPanelMode": "clean",
+    "panelPlan": [
       {
-        "name": "Professor Lysa Corven",
-        "handle": "@starsplit.academy.lysa.corven"
+        "panel": 1,
+        "action": "Morning. The storehouse seen from high in the rafters, looking down the center aisle to the big open doors, where a crowd in bright wool waits in the snow. In the aisle, Iona, with her gray-brown braid and slate-blue quilted coat, stands on the left with one hand flat on the lid of a red crate. On the right the Resident, a broad man with a black beard, a patched green coat and a yellow scarf, has both hands under the same lid, trying to lift it. A small girl in a blue hat holds the back of his coat.",
+        "dialogueIndices": [
+          0,
+          1,
+          2
+        ]
       },
       {
-        "name": "Cadet Kez Ardin",
-        "handle": "@starsplit.academy.kez.ardin"
+        "panel": 2,
+        "action": "Close on Iona, looking down at the crate. Her ink-dark fingertip rests on a faded label that somebody has pasted over an older one. The writing is unreadable.",
+        "dialogueIndices": [
+          3
+        ]
       },
       {
-        "name": "Cadet Tali Ren",
-        "handle": "@starsplit.academy.tali.ren"
+        "panel": 3,
+        "action": "The Resident has let go of the lid. His hand is on the girl's blue hat and he looks straight at Iona. The crowd in the doorway is behind him, breath showing.",
+        "dialogueIndices": [
+          4
+        ]
       },
       {
-        "name": "Cadet Emil Soren",
-        "handle": "@starsplit.academy.emil.soren"
-      },
-      {
-        "name": "Cadet Bex Orra",
-        "handle": "@starsplit.academy.bex.orra"
-      },
-      {
-        "name": "Cadet Nara Vos",
-        "handle": "@starsplit.academy.nara.vos"
+        "panel": 4,
+        "action": "Iona has turned to the long shelves of crates with an open ledger on her arm and a pencil in her hand, already counting. She looks back over her shoulder at the Resident. Behind her the shelves run off into the dark.",
+        "dialogueIndices": [
+          5
+        ]
       }
     ],
-    "panelPlan": [
-      "Tall opening view of cadets crossing the Crown Gallery beneath five equal crests and the larger Fleet constellation.",
-      "Corven waits beside the gallery threshold while traffic and cadets continue around her.",
-      "The five students slow as a historical corridor map appears on the wall display.",
-      "Close on the map breaking into five isolated points."
-    ],
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "One crate lid with a hand on top of it and two hands under it, in the middle of a huge cold room.",
+      "readingFlow": "Enter at the caption, drop down the aisle to the crate, then take the three small panels stepping down across the foot of the page from left to right.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Fills the whole page to the edges. The open doors and snow light are high in the center, and Iona and the Resident are just above the middle of the page."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Lower left, a small upright panel sitting over the crates.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Bottom center, a little lower than panel 2 and the same size.",
+          "insetOf": 1
+        },
+        {
+          "panel": 4,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Lower right, lower again and the widest of the three, touching the bottom corner of the page.",
+          "insetOf": 1
+        }
+      ],
+      "lettering": {
+        "strategy": "White caption box at the very top left. In the big panel, Iona's balloon is above and left of her and the Resident's is above and right of him.",
+        "reservedZone": "The dark rafters on both sides of the doors."
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "CAPTION",
         "speaker": "CAPTION",
-        "text": "REX FLEET ACADEMY: DOCTRINE OF MANY CROWNS"
+        "text": "The Shattering broke the roads between worlds. This is the first winter after. No ship is coming."
       },
       {
-        "handle": "CAPTION",
-        "speaker": "CAPTION",
-        "text": "ISSUE 1 — FIVE ANSWERS"
+        "handle": "@starsplit.iona.muir",
+        "text": "Nothing leaves until we know what's here."
       },
       {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "Five settlements lose the corridors on the same day."
+        "speaker": "RESIDENT",
+        "text": "We know what's here. Food."
       },
       {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "No relief. No messages. No certainty that anyone else still exists."
+        "handle": "@starsplit.iona.muir",
+        "text": "We know what the boxes say."
       },
       {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "Which one survives?"
+        "speaker": "RESIDENT",
+        "text": "People are hungry now."
+      },
+      {
+        "handle": "@starsplit.iona.muir",
+        "text": "I know they are. Give me until dark."
       }
     ],
     "directionInline": [
-      "The opening should feel like ordinary Academy life passing through monumental history. The five crests are equal in scale and subordinate to the shared Fleet visual grammar; do not stage them as five rival school houses."
-    ],
-    "promptIncludeFactions": true
+      {
+        "text": "Stage this as a real place happening now, with its own real light and weather and solid people."
+      }
+    ]
   },
   {
     "id": "RFA_DMC_I01_P02",
-    "summary": "In seminar, Corven gives the five settlements identical starting conditions; the cadets immediately choose different priorities and expose different assumptions.",
-    "setting": "RFA_Doctrine_Seminar",
-    "region": "Core",
-    "factions": [
-      "F_Fleet_Academy"
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 2,
+    "title": "Next Year's Crop",
+    "summary": "That night the count turns up a mislabeled crate of seed, and Iona shows the angry resident what he would have eaten.",
+    "setting": "RFA_Hist_Storehouse",
+    "region": "After_Shattering",
+    "characters": [
+      "C_iona_muir"
     ],
-    "charactersInline": [
+    "promptPanelMode": "clean",
+    "panelPlan": [
       {
-        "name": "Professor Lysa Corven",
-        "handle": "@starsplit.academy.lysa.corven"
+        "panel": 1,
+        "action": "Night, snow falling past the open doors, a white work lamp on a barrel. The Clerk, a thin young man with red hair and an orange knitted cap, kneels by a pried-open blue crate and holds up a small cloth bag that has split at the seam. He looks up at someone beyond the right edge of the panel.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "name": "Cadet Kez Ardin",
-        "handle": "@starsplit.academy.kez.ardin"
+        "panel": 2,
+        "action": "Very large and close: Iona's open hand, fingertips black with ink, holding a heap of pale wheat seed under the lamp. Her tired face is above it, out of the brightest light, looking down at the seed.",
+        "dialogueIndices": [
+          1
+        ]
       },
       {
-        "name": "Cadet Tali Ren",
-        "handle": "@starsplit.academy.tali.ren"
+        "panel": 3,
+        "action": "The Resident, black beard, green coat and yellow scarf, stands in the doorway with snow on his shoulders, angry.",
+        "dialogueIndices": [
+          2
+        ]
       },
       {
-        "name": "Cadet Emil Soren",
-        "handle": "@starsplit.academy.emil.soren"
+        "panel": 4,
+        "action": "Iona, on the left, tips the seed into the Resident's palm on the right and closes his fingers over it with her own inky hand. She looks him in the eye. He's looking down at his fist.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
       },
       {
-        "name": "Cadet Bex Orra",
-        "handle": "@starsplit.academy.bex.orra"
-      },
-      {
-        "name": "Cadet Nara Vos",
-        "handle": "@starsplit.academy.nara.vos"
+        "panel": 5,
+        "action": "Later the same night. The Clerk hands sacks and tins out through the doors to people in bright wool. Behind him, alone on the floor in the lamplight, the blue seed crate has been nailed shut again.",
+        "dialogueIndices": []
       }
     ],
-    "panelPlan": [
-      "Five identical settlement models hover over the central table.",
-      "Bex checks supply figures while Tali expands the communications layer.",
-      "Kez points toward an approaching threat marker.",
-      "Emil studies the blank authority chart.",
-      "Corven watches rather than correcting them."
-    ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "The seed in the inky hand is the biggest thing on the page.",
+      "readingFlow": "Start at the tall panel on the left, go across to the big hand, drop back left to the doorway, across to the closed fist, and finish at the bottom.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, a tall narrow panel about a third of the page wide and nearly half the page high."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Upper right, two-thirds of the page wide and the same height as panel 1, running off the top and right edges."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Middle left, a small square directly under panel 1."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Middle right, beside panel 3 and twice its width."
+        },
+        {
+          "panel": 5,
+          "role": "quiet",
+          "scale": "small",
+          "placement": "A low wide panel along the bottom, pulled in from the right margin so white space is left beside it."
+        }
+      ],
+      "lettering": {
+        "strategy": "One balloon in each of the first three panels. The two balloons in panel 4 are stacked at its upper left, over Iona.",
+        "reservedZone": "The dark air above the seed in panel 2."
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "Same population. Same stores. Same damage. Same bad information."
+        "speaker": "CLERK",
+        "text": "This was marked meal stock."
       },
       {
-        "handle": "@starsplit.academy.bex.orra",
-        "speaker": "Bex",
-        "text": "Food first. Count it before anyone does anything clever."
+        "handle": "@starsplit.iona.muir",
+        "text": "It's next year's crop."
       },
       {
-        "handle": "@starsplit.academy.tali.ren",
-        "speaker": "Tali",
-        "text": "No. Rebuild signal first. You cannot allocate what you cannot see."
+        "speaker": "RESIDENT",
+        "text": "You made us wait for labels?"
       },
       {
-        "handle": "@starsplit.academy.kez.ardin",
-        "speaker": "Kez",
-        "text": "If that contact is hostile, you can count the food after they take it."
+        "handle": "@starsplit.iona.muir",
+        "text": "I made you wait because the labels were wrong."
       },
       {
-        "handle": "@starsplit.academy.emil.soren",
-        "speaker": "Emil",
-        "text": "Who is authorized to decide any of this?"
-      },
-      {
-        "handle": "@starsplit.academy.nara.vos",
-        "speaker": "Nara",
-        "text": "You gave us identical settlements and five different emergencies."
-      },
-      {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "I gave you one emergency."
+        "handle": "@starsplit.iona.muir",
+        "text": "Eat the seed tonight and there's no crop next year."
       }
     ],
     "directionInline": [
-      "The five settlement models must look materially identical at first. The difference comes from what each cadet chooses to foreground, not from pre-labeled Crown symbolism."
+      {
+        "text": "Stage this as a real place happening now, with its own real light and weather and solid people."
+      }
     ]
   },
   {
     "id": "RFA_DMC_I01_P03",
-    "summary": "Corven reframes the exercise: the question is not which ideology wins, but what each student would save first when everything cannot be saved at once.",
-    "setting": "RFA_Doctrine_Seminar",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 3,
+    "title": "Five Crowns, One Fleet",
+    "summary": "Under the five equal crests, Desmond wants to know which Crown was right and Professor Corbin declines to tell him.",
+    "setting": "RFA_Crown_Gallery",
     "region": "Core",
-    "factions": [
-      "F_Fleet_Academy"
+    "characters": [
+      "C_desmond_creel",
+      "C_camille_dupree",
+      "C_ruth_corbin"
     ],
-    "charactersInline": [
+    "promptPanelMode": "clean",
+    "panelPlan": [
       {
-        "name": "Professor Lysa Corven",
-        "handle": "@starsplit.academy.lysa.corven"
+        "panel": 1,
+        "action": "The whole length of the gallery, seen from the public entrance at floor height. The five crests hang in a line down the left wall, all at the same height. White sunlight comes through the glass on the right, with docks and ships beyond it. In the middle distance the two students head away from us toward the classroom door at the far end. Desmond, on the left, close-cropped curls and an open flight jacket, is walking backward, so he faces us, arms out, face turned up to the crests. Camille, on the right, jaw-length dark curls, walks straight ahead beside him, seen from behind with her head half turned. A dock worker steers a cart past them. Corbin is a tiny figure at the far door.",
+        "dialogueIndices": [
+          0,
+          1,
+          2
+        ]
       },
       {
-        "name": "Cadet Kez Ardin",
-        "handle": "@starsplit.academy.kez.ardin"
+        "panel": 2,
+        "action": "Camille, walking, hasn't slowed down. She points up at the crests with her pen and looks sideways at Desmond.",
+        "dialogueIndices": [
+          3
+        ]
       },
       {
-        "name": "Cadet Tali Ren",
-        "handle": "@starsplit.academy.tali.ren"
+        "panel": 3,
+        "action": "Corbin, tall and spare in her navy coat, silver-threaded hair swept back, waits at the open classroom door with a set of old keys in her hand. She looks at the two of them coming.",
+        "dialogueIndices": [
+          4
+        ]
       },
       {
-        "name": "Cadet Emil Soren",
-        "handle": "@starsplit.academy.emil.soren"
-      },
-      {
-        "name": "Cadet Bex Orra",
-        "handle": "@starsplit.academy.bex.orra"
-      },
-      {
-        "name": "Cadet Nara Vos",
-        "handle": "@starsplit.academy.nara.vos"
+        "panel": 4,
+        "action": "At the door. Desmond, on the left, has stopped with one hand on the frame, grinning at Corbin. Corbin, on the right, is already turning to go in and answers him over her shoulder. Camille slips past behind them into the bright classroom.",
+        "dialogueIndices": [
+          5,
+          6
+        ]
       }
     ],
-    "panelPlan": [
-      "Corven collapses the five models into one damaged settlement.",
-      "A ring of icons appears: records, beacon, authority seal, defense craft, convoy shield.",
-      "The students' hands hover over different icons.",
-      "Corven leaves all five icons lit."
-    ],
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "The tall hall with five crests at one height and two small people walking under them.",
+      "readingFlow": "Read the tall panel from top to bottom, then go down the right-hand column.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "The full height of the page on the left, a little more than half its width, running off the top, left and bottom edges."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Top of the right-hand column, a small square."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Middle of the right-hand column, a tall upright panel with room for a long balloon."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Bottom of the right-hand column, a square."
+        }
+      ],
+      "lettering": {
+        "strategy": "The two caption boxes are white, stacked at the top of panel 1, with the second smaller. Desmond's balloon is low in panel 1 over the blue floor so it doesn't cover a crest.",
+        "reservedZone": "The vault at the top of panel 1 and the wall above Corbin in panel 3."
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "You're all answering a different question."
+        "speaker": "CAPTION",
+        "text": "REX FLEET ACADEMY: DOCTRINE OF MANY CROWNS"
       },
       {
-        "handle": "@starsplit.academy.kez.ardin",
-        "speaker": "Kez",
-        "text": "You asked which one survives."
+        "speaker": "CAPTION",
+        "text": "ISSUE 1 — FIVE ANSWERS"
       },
       {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "And you heard: which one fights best."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Five Crowns, one Fleet. I've been saying that since I was six, and I still can't get anyone to tell me which one's right."
       },
       {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "Tali heard: which one coordinates. Bex heard: which one preserves resources. Emil heard: who can act. Nara heard: who pays."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "They're all hung at the same height, Desmond. I'd call that a hint."
       },
       {
-        "handle": "@starsplit.academy.nara.vos",
-        "speaker": "Nara",
-        "text": "What did you mean?"
+        "handle": "@starsplit.ruth.corbin",
+        "text": "Every officer in the Fleet serves under one of them. Each one goes back to people like that woman in the storehouse you read about. The roads broke, and they had to get through it. You'll meet five of them today."
       },
       {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "What do you save first when you cannot save everything at once?"
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "And at the end you'll tell us who got it right."
+      },
+      {
+        "handle": "@starsplit.ruth.corbin",
+        "text": "At the end you'll tell me."
       }
     ],
     "directionInline": [
-      "Do not map each cadet permanently to a Crown. This page exposes habits of attention, not house membership or personality sorting."
+      {
+        "text": "Desmond wears his flight jacket open over his cadet uniform. Camille is in her neat cadet uniform with no coat."
+      }
     ]
   },
   {
     "id": "RFA_DMC_I01_P04",
-    "summary": "The class enters the archive theater; Corven warns that the coming people are reconstructed from records and testimony, not literal Crown founders or saints.",
-    "setting": "RFA_Archive_Theater",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 4,
+    "title": "Forty Days",
+    "summary": "Corbin sets out one model town with no ships coming. Camille wants to count the food and Desmond wants to guard it.",
+    "setting": "RFA_Doctrine_Seminar",
     "region": "Core",
-    "factions": [
-      "F_Fleet_Academy"
+    "characters": [
+      "C_ruth_corbin",
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
-    "charactersInline": [
+    "promptPanelMode": "clean",
+    "panelPlan": [
       {
-        "name": "Professor Lysa Corven",
-        "handle": "@starsplit.academy.lysa.corven"
+        "panel": 1,
+        "action": "Seen from straight above: a beautifully made model town on the big central table, with painted roofs, a town wall, a tiny landing field and one large storehouse. Corbin's navy sleeve comes in from the left and her hand lifts the only toy ship off the landing field. Two cadets' hands rest on the opposite edge of the table.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "name": "Cadet Kez Ardin",
-        "handle": "@starsplit.academy.kez.ardin"
+        "panel": 2,
+        "action": "Eye level with the little roofs. Camille, on the left, has lifted the roof off the storehouse and peers down into it, her face huge behind the town wall. Desmond, on the right, reaches in from the other side and stands a small painted guard at the storehouse door, right in front of her.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
       },
       {
-        "name": "Cadet Tali Ren",
-        "handle": "@starsplit.academy.tali.ren"
+        "panel": 3,
+        "action": "Close on Camille, the storehouse roof still in her hand, looking across the table at Desmond.",
+        "dialogueIndices": [
+          3
+        ]
       },
       {
-        "name": "Cadet Emil Soren",
-        "handle": "@starsplit.academy.emil.soren"
+        "panel": 4,
+        "action": "Close on Desmond, chin on his folded arms at the table's edge, one finger on the guard's head, looking back at her.",
+        "dialogueIndices": [
+          4
+        ]
       },
       {
-        "name": "Cadet Bex Orra",
-        "handle": "@starsplit.academy.bex.orra"
-      },
-      {
-        "name": "Cadet Nara Vos",
-        "handle": "@starsplit.academy.nara.vos"
+        "panel": 5,
+        "action": "Corbin stands beside the table with the toy ship in her hand. She isn't looking at the town, she's looking at the two of them. Both have turned to her and stopped arguing.",
+        "dialogueIndices": [
+          5
+        ]
       }
     ],
-    "panelPlan": [
-      "Physical archive drawers open beside the projection table.",
-      "Corven places five worn source markers around the table.",
-      "Historical images bloom as incomplete layers, with visible gaps and conflicting annotations.",
-      "The room darkens until the first reconstruction surrounds the class."
-    ],
+    "pageLayout": {
+      "composition": "open",
+      "visualPriority": "Two huge faces over one tiny storehouse, with a toy guard between them.",
+      "readingFlow": "Look down on the town, meet the two giants, let the two close-ups answer each other, and stop at Corbin.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top of the page, borderless, the round town and the hands floating on white, set left of center."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The middle of the page, edge to edge, close to half the page high."
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Overlaps the lower left corner of panel 2, tilted slightly toward panel 4.",
+          "insetOf": 2
+        },
+        {
+          "panel": 4,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Overlaps the lower right corner of panel 2, facing panel 3.",
+          "insetOf": 2
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom center, half the page wide, with white on both sides."
+        }
+      ],
+      "lettering": {
+        "strategy": "Corbin's first balloon is in the white to the right of the town. Camille's balloon is above her on the left of panel 2 and Desmond's is above him on the right.",
+        "reservedZone": "The white page to the right of panel 1."
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "One rule before we begin."
+        "handle": "@starsplit.ruth.corbin",
+        "text": "Here's a town. No ships are coming, the radio's dead, and there's food for forty days. What do you do first?"
       },
       {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "These are reconstructions: manifests, logs, testimony, later commentary."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Count the food. Forty days is only what somebody told you."
       },
       {
-        "handle": "@starsplit.academy.emil.soren",
-        "speaker": "Emil",
-        "text": "Not the founders?"
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Put a guard on it. By the time you're done counting, half of it's gone."
       },
       {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "There were no Crowns yet."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "And why would the guard listen to you?"
       },
       {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "If a lesson needs saints, it is probably hiding something."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Why would anyone let you count it, Camille?"
+      },
+      {
+        "handle": "@starsplit.ruth.corbin",
+        "text": "All five of those groups had this same argument, with hungry children in the room."
       }
     ],
     "directionInline": [
-      "Make source uncertainty visible in the archive interface. Historical sequences are evidence-based dramatizations, not objective omniscient flashbacks."
+      {
+        "text": "Desmond wears his flight jacket open over his cadet uniform. Camille is in her neat cadet uniform with no coat."
+      }
     ]
   },
   {
     "id": "RFA_DMC_I01_P05",
-    "summary": "In the first reconstruction, archive keeper Iona Pell chooses to inventory and duplicate records while a damaged settlement demands immediate distribution.",
-    "settingText": "HISTORICAL RECONSTRUCTION — ISOLATED SETTLEMENT STOREHOUSE — FIRST WINTER AFTER THE SHATTERING",
-    "regionText": "Post-Shattering isolation — reconstructed case",
-    "factions": [
-      "F_Aurelian_Crown"
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 5,
+    "title": "Five Boxes",
+    "summary": "In the archive theater Corbin shows them the five boxes of records. Camille asks about the last one and then wants to start with the first.",
+    "setting": "RFA_Archive_Theater",
+    "region": "Core",
+    "characters": [
+      "C_desmond_creel",
+      "C_camille_dupree",
+      "C_ruth_corbin"
     ],
-    "charactersInline": [
+    "promptPanelMode": "clean",
+    "panelPlan": [
       {
-        "name": "Iona Pell",
-        "handle": "@starsplit.history.iona.pell"
+        "panel": 1,
+        "action": "The round theater seen from high up at the back. Five worn boxes sit along the rim of the round white table. Desmond comes down the last step on the left, looking at the boxes. Corbin stands at the table in the middle with her keys. Camille has gone around to the right-hand end, by the fifth box.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "The five boxes in a row on the table's edge, each different: oak with iron straps, blue metal, black lacquer with a brass lock, scuffed white, and plain gray tin. Camille stands small behind the gray one. Corbin's hand rests on the oak one at the other end.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Small panel. In front, Camille's hand is held an inch from the gray tin box, not touching it. Behind it, a little out of focus, Desmond looks at the hand.",
+        "dialogueIndices": [
+          4
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Corbin has lifted the oak lid and is taking out an old ledger with a worn red cover. Camille has moved to her side, away from the gray box, and looks only at the ledger. Desmond is behind them, still looking at Camille. The first cold snow light is rising on the dark glass behind him.",
+        "dialogueIndices": [
+          5
+        ]
       }
     ],
-    "panelPlan": [
-      "A damaged storehouse crowded with ration crates, paper ledgers and anxious residents.",
-      "Iona seals one ledger in a fireproof box while another clerk copies it by hand.",
-      "People outside pound on a distribution gate.",
-      "Iona discovers three crates whose labels no longer match the surviving manifest."
-    ],
+    "pageLayout": {
+      "composition": "quiet",
+      "visualPriority": "Five old boxes in a white room, and a hand that stops short of the last one.",
+      "readingFlow": "Down the steps into the room, along the row of boxes from left to right, a pause at the hand, then the open lid.",
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "The top half of the page, edge to edge, looking down into the round room so the table reads as a white circle."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Below it on the left, a wide panel two-thirds of the page across."
+        },
+        {
+          "panel": 3,
+          "role": "detail",
+          "scale": "micro",
+          "placement": "Alone at the right, level with the lower half of panel 2, with white space all around it."
+        },
+        {
+          "panel": 4,
+          "role": "quiet",
+          "scale": "medium",
+          "placement": "Bottom right, a square starting under panel 3 and reaching the bottom margin. The bottom left of the page stays white."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "around panel 3 and at the bottom left of the page",
+          "purpose": "a pause"
+        }
+      ],
+      "lettering": {
+        "strategy": "Balloons sit in the empty floor and wall areas. Desmond's three words in panel 3 are in a small balloon above the hand.",
+        "reservedZone": "The white floor in panel 1 and the wall above the boxes in panel 2."
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.history.iona.pell",
-        "speaker": "Iona",
-        "text": "Nothing leaves until we know what is here."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "These are the people who founded the Crowns?"
       },
       {
-        "handle": "RESIDENT",
-        "speaker": "Resident",
-        "text": "We know what is here. Food."
+        "handle": "@starsplit.ruth.corbin",
+        "text": "They'd never heard the word. They were trying to get to spring. This is what they left behind. Ledgers, logs, letters. There are holes in it."
       },
       {
-        "handle": "@starsplit.history.iona.pell",
-        "speaker": "Iona",
-        "text": "We know what the boxes say."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "What's the last box?"
       },
       {
-        "handle": "RESIDENT",
-        "speaker": "Resident",
-        "text": "People are hungry now."
+        "handle": "@starsplit.ruth.corbin",
+        "text": "A convoy, in the eighth year. Most of what we have is the radio."
       },
       {
-        "handle": "@starsplit.history.iona.pell",
-        "speaker": "Iona",
-        "text": "And hungrier tomorrow if we count wrong."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "You all right?"
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Start with the storehouse."
       }
     ],
     "directionInline": [
-      "No mature Aurelian symbols. The proto-Aurelian idea must emerge from behavior: record, continuity and guardianship under material pressure."
+      {
+        "text": "Desmond wears his flight jacket open over his cadet uniform. Camille is in her neat cadet uniform with no coat."
+      }
     ]
   },
   {
     "id": "RFA_DMC_I01_P06",
-    "summary": "Iona's insistence on records looks cruel until the audit reveals seed grain and medical reserves that would have been consumed as ordinary rations.",
-    "settingText": "HISTORICAL RECONSTRUCTION — STOREHOUSE AUDIT FLOOR — LATER",
-    "regionText": "Post-Shattering isolation — reconstructed case",
-    "factions": [
-      "F_Aurelian_Crown"
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 6,
+    "title": "Twenty-Three People",
+    "summary": "Iona's town plants its crop all around the students. Desmond finds the names of the people who had already gone.",
+    "setting": "RFA_Archive_Theater",
+    "region": "Core",
+    "characters": [
+      "C_camille_dupree",
+      "C_desmond_creel",
+      "C_ruth_corbin",
+      "C_iona_muir"
     ],
-    "charactersInline": [
+    "promptPanelMode": "clean",
+    "panelPlan": [
       {
-        "name": "Iona Pell",
-        "handle": "@starsplit.history.iona.pell"
+        "panel": 1,
+        "action": "The theater has become a plowed field in bright, cold spring sun, with the last snow in the furrows and a pale blue sky. Projected farm people in bright wool push seed into the dark earth, and Iona kneels among them, coat tied around her waist, inky hand in the soil. A page of her ledger, big as a carpet, is projected flat across the ground through the middle of it all, covered in unreadable handwriting. For real in the room, Camille stands at the left over the long column of names, and Desmond crouches at the near right end of the page with his finger by the last line. The white table and the open oak box stand behind them.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Camille has turned from the names to Corbin, who stands at the table with the old red ledger open in her hands. Corbin looks up from it.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Desmond's boot and Camille's shoe on either side of the last projected line of writing. Below it the page is blank.",
+        "dialogueIndices": [
+          4
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Desmond is on his feet again, brushing off his hands from habit though there's no soil on them. He looks over at Iona, still planting. Camille, beside him, looks at the blank end of the page.",
+        "dialogueIndices": [
+          5
+        ]
       }
     ],
-    "panelPlan": [
-      "Crates opened across the floor under portable lamps.",
-      "A clerk holds up sealed seed packets from a mislabeled ration crate.",
-      "Iona compares two conflicting manifests.",
-      "An angry resident sees medical cold packs in another wrongly marked box.",
-      "The distribution gate finally opens with corrected categories."
-    ],
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "A dark spring field under open sky, filling a room, with a list of names lying across it.",
+      "readingFlow": "Follow the giant ledger page from Camille at the upper left down to Desmond, then read the three insets down the right side and along the bottom.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Fills the whole page. The ledger page runs on a diagonal from the upper left to the lower center, and the planting rows run behind it to a high horizon."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Right-hand side, a little below the middle.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "micro",
+          "placement": "Directly under panel 2, small and square.",
+          "insetOf": 1
+        },
+        {
+          "panel": 4,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "The bottom right corner, wider than panel 2, running off the bottom edge.",
+          "insetOf": 1
+        }
+      ],
+      "lettering": {
+        "strategy": "Camille's first balloon and Desmond's long one are in the open sky at the top, hers on the left and his lower on the right, with tails reaching down to each of them. The balloon in panel 3 comes from Camille, just off the top of the panel.",
+        "reservedZone": "The pale sky across the top quarter of the page."
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "CLERK",
-        "speaker": "Clerk",
-        "text": "This was marked meal stock."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Iona counted, and they had a crop to plant in the spring. She was right."
       },
       {
-        "handle": "@starsplit.history.iona.pell",
-        "speaker": "Iona",
-        "text": "It is next year's crop."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Look down at the bottom. Twenty-three people left before the snow was gone. They'd had enough of her counting."
       },
       {
-        "handle": "RESIDENT",
-        "speaker": "Resident",
-        "text": "You made us wait for labels?"
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Where did they go?"
       },
       {
-        "handle": "@starsplit.history.iona.pell",
-        "speaker": "Iona",
-        "text": "I made you wait because labels were wrong."
+        "handle": "@starsplit.ruth.corbin",
+        "text": "It isn't in the ledger."
       },
       {
-        "handle": "@starsplit.history.iona.pell",
-        "speaker": "Iona",
-        "text": "Eat the seed tonight and there is no crop next year."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "She wrote down every box in that building."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I'm still putting her first. She's the only one we've met."
       }
     ],
     "directionInline": [
-      "The scene must not vindicate bureaucracy in the abstract. The records matter because they reveal concrete food, seed and medicine that human memory under crisis misclassified."
-    ]
+      {
+        "text": "Desmond wears his flight jacket open over his cadet uniform. Camille is in her neat cadet uniform with no coat."
+      },
+      {
+        "text": "Projected into the room: the field, the farm people, Iona and the giant ledger page. They're life-size and solid enough to act, with a slight cool blue edge, and they never notice the people in the room."
+      },
+      {
+        "text": "In the room for real: Camille, Desmond, Corbin, the table and the boxes. They have no blue edge and stand in plain white light."
+      },
+      {
+        "text": "The oak box is open. The other four are shut."
+      }
+    ],
+    "continuityFrom": "RFA_DMC_I01_P05"
   },
   {
     "id": "RFA_DMC_I01_P07",
-    "summary": "The settlement reaches spring with seed and kinship records intact, but the class sees the price of preservation: delays, resentment and people who left rather than wait.",
-    "setting": "RFA_Archive_Theater",
-    "region": "Core",
-    "factions": [
-      "F_Fleet_Academy",
-      "F_Aurelian_Crown"
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 7,
+    "title": "One Board",
+    "summary": "A string of space docks can't hear each other. Warren Fitch can hear all of them, and starts putting every ship on one board.",
+    "setting": "RFA_Hist_Signal_Tower",
+    "region": "After_Shattering",
+    "characters": [
+      "C_warren_fitch"
     ],
-    "charactersInline": [
+    "promptPanelMode": "clean",
+    "panelPlan": [
       {
-        "name": "Professor Lysa Corven",
-        "handle": "@starsplit.academy.lysa.corven"
+        "panel": 1,
+        "action": "Outside, in black space and hard white sunlight: seven small docks strung on a long diagonal, each a different faded color, each alone with its own few lights, none facing another. The teal and white signal cabin on the nearest dock has a crooked homemade mast. One stubby yellow tug is out in the empty space between two docks, on its way in to a rust-red dock at the far upper end.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "name": "Cadet Kez Ardin",
-        "handle": "@starsplit.academy.kez.ardin"
+        "panel": 2,
+        "action": "Inside. The Technician, a stocky young woman with freckles, cropped blond hair and a purple vest, holds a handset against her chest and calls across the cabin.",
+        "dialogueIndices": [
+          1
+        ]
       },
       {
-        "name": "Cadet Bex Orra",
-        "handle": "@starsplit.academy.bex.orra"
+        "panel": 3,
+        "action": "Warren, lean, with round lenses pushed up on his forehead and yellow cable over the shoulder of his teal coveralls, has a different handset at each ear. He looks at the one in his left hand.",
+        "dialogueIndices": [
+          2
+        ]
       },
       {
-        "name": "Cadet Nara Vos",
-        "handle": "@starsplit.academy.nara.vos"
+        "panel": 4,
+        "action": "The Technician looks from her handset to the pair in his hands, just working it out.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 5,
+        "action": "Warren has pulled the coats and spare cables off the steel wall and is hanging the first metal ship tag on a hook beside a small lit lamp. More tags are in his teeth and his fist. The Technician crouches at his feet, wiring a second lamp.",
+        "dialogueIndices": [
+          4
+        ]
       }
     ],
-    "panelPlan": [
-      "Projection shows spring planting beside preserved family and medical records.",
-      "A second layer shows names of residents who departed during the winter.",
-      "Kez gestures at the departure list.",
-      "Bex touches the seed inventory.",
-      "Corven keeps both layers visible."
-    ],
+    "pageLayout": {
+      "composition": "freeform",
+      "visualPriority": "Seven docks apart from each other outside, and one board inside that has them all.",
+      "readingFlow": "Follow the docks down the diagonal, then cross three narrow panels like three separate cabins, and come out at the board.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The top half of the page, off the top and both sides, with the docks strung from the upper right down to the signal cabin at the lower left."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Below on the left, a very narrow upright panel, its top overlapping panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Next to it, the same narrow width, starting lower than panel 2."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Next again, the same narrow width, lower still, with wide white gutters on both sides."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "The lower right, as wide as the three narrow panels together and taller than any of them, down to the bottom corner."
+        }
+      ],
+      "lettering": {
+        "strategy": "White caption box at the top left, in empty space. One balloon at the top of each narrow panel.",
+        "reservedZone": "The black space at the upper left of panel 1."
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.academy.kez.ardin",
-        "speaker": "Kez",
-        "text": "So the lesson is paperwork wins?"
+        "speaker": "CAPTION",
+        "text": "The second year. A string of docks that can't hear each other."
       },
       {
-        "handle": "@starsplit.academy.bex.orra",
-        "speaker": "Bex",
-        "text": "The seed wins."
+        "speaker": "TECHNICIAN",
+        "text": "North Dock's keeping the tug."
       },
       {
-        "handle": "@starsplit.academy.nara.vos",
-        "speaker": "Nara",
-        "text": "And twenty-three people left before spring."
-      },
-      {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "Guardianship preserved what panic could spend in a week."
-      },
-      {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "It also taught later Aurelian institutions how easily preservation can become a veto."
-      }
-    ],
-    "directionInline": [
-      "Keep the success and cost on screen together. Do not let the page visually declare Aurelian correct or foolish."
-    ],
-    "promptIncludeFactions": true
-  },
-  {
-    "id": "RFA_DMC_I01_P08",
-    "summary": "The second reconstruction follows signal coordinator Cal Rhyse building a beacon-and-routing network because isolated docks cannot share scarce ships or warnings.",
-    "settingText": "HISTORICAL RECONSTRUCTION — PATCHED SIGNAL TOWER AND DOCK NETWORK — SECOND YEAR AFTER THE SHATTERING",
-    "regionText": "Post-Shattering isolation — reconstructed case",
-    "factions": [
-      "F_Cerulean_Crown"
-    ],
-    "charactersInline": [
-      {
-        "name": "Cal Rhyse",
-        "handle": "@starsplit.history.cal.rhyse"
-      }
-    ],
-    "panelPlan": [
-      "Several disconnected dock feeds flicker across Cal's improvised signal station.",
-      "Technicians raise a crude beacon mast outside.",
-      "Cal draws one shared route board connecting food, fuel and medical requests.",
-      "The first coordinated convoy icons begin moving."
-    ],
-    "dialogueInline": [
-      {
-        "handle": "TECH",
-        "speaker": "Technician",
-        "text": "North Dock wants the tug back."
-      },
-      {
-        "handle": "@starsplit.history.cal.rhyse",
-        "speaker": "Cal",
+        "handle": "@starsplit.warren.fitch",
         "text": "South Dock has oxygen for six hours."
       },
       {
-        "handle": "TECH",
-        "speaker": "Technician",
-        "text": "They cannot see each other."
+        "speaker": "TECHNICIAN",
+        "text": "They don't even know about each other."
       },
       {
-        "handle": "@starsplit.history.cal.rhyse",
-        "speaker": "Cal",
-        "text": "We can see both."
-      },
-      {
-        "handle": "@starsplit.history.cal.rhyse",
-        "speaker": "Cal",
-        "text": "One board. One clock. Every ship reports."
+        "handle": "@starsplit.warren.fitch",
+        "text": "We do. Put everybody on one board. Every ship tells us where it is."
       }
     ],
     "directionInline": [
-      "No mature Cerulean uniforms. The proto-Cerulean idea is a shared operational picture built out of desperate local systems."
+      {
+        "text": "Stage this as a real place happening now, with its own real light and weather and solid people."
+      }
     ]
   },
   {
-    "id": "RFA_DMC_I01_P09",
-    "summary": "Coordination becomes authority when Cal refuses a local dock's demand to keep its tug, because the network needs it elsewhere.",
-    "settingText": "HISTORICAL RECONSTRUCTION — SIGNAL CONTROL — CONTINUOUS",
-    "regionText": "Post-Shattering isolation — reconstructed case",
-    "factions": [
-      "F_Cerulean_Crown"
+    "id": "RFA_DMC_I01_P08",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 8,
+    "title": "Somebody Has to Look After the Rest",
+    "summary": "North Dock's supervisor fights to keep his tug, Warren sends it to South Dock, and the students are standing right there.",
+    "setting": "RFA_Archive_Theater",
+    "region": "Core",
+    "characters": [
+      "C_warren_fitch",
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
-    "charactersInline": [
+    "promptPanelMode": "clean",
+    "panelPlan": [
       {
-        "name": "Cal Rhyse",
-        "handle": "@starsplit.history.cal.rhyse"
+        "panel": 1,
+        "action": "A cracked old call screen on the signal cabin's teal wall, filled by North Dock's supervisor, a heavy man of about fifty with a gray mustache and an orange work cap. He's leaning in, furious, with frost on the pipes behind him and a child in a blanket at his elbow.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Warren at his steel board, in teal coveralls with lenses on his forehead, looking off to the left at the screen. His hand covers one metal tug tag hanging beside a lit lamp.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Close on the board: Warren's fingers on the tug tag. The balloon comes from the screen beyond the left edge.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "The same spot a moment later. The hook beside the first lamp is empty, and Warren's hand is hanging the tag by another lamp at the far end of the board. He's looking back at the screen.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 5,
+        "action": "Pulled all the way back. The teal signal cabin stands open like a stage set inside the round white archive theater. At the left Desmond, in his flight jacket, stands close beside the cracked screen with the supervisor on it, one hand on the frame, looking at Camille. At the right Camille stands by the steel board, near Warren's shoulder, pointing to the lamp where the tug now hangs. Warren, between them, has eyes only for his board. The white table with its five boxes shows at the back.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
       }
     ],
-    "panelPlan": [
-      "North Dock supervisor fills one cracked screen, furious.",
-      "Cal's board shows the tug as the only craft able to reach South Dock in time.",
-      "A local crowd watches the argument from behind Cal.",
-      "Cal moves the tug marker despite the supervisor's objection."
-    ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "The moment the wall of the cabin opens and the two students turn out to be inside it, on opposite sides.",
+      "readingFlow": "The angry face and the tired one answer each other across the top, two small views of the tag tick by, and then the page opens wide.",
+      "primaryPanel": 5,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, its right side cut on a slant."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right, its left side cut on the same slant, so the two men face each other."
+        },
+        {
+          "panel": 3,
+          "role": "detail",
+          "scale": "micro",
+          "placement": "A small square under the middle of the slant."
+        },
+        {
+          "panel": 4,
+          "role": "detail",
+          "scale": "micro",
+          "placement": "A second small square immediately to the right of panel 3."
+        },
+        {
+          "panel": 5,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The lower half and more of the page, off both sides and the bottom, its top edge running just under the two small squares."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1's balloon has a jagged radio edge, and so does panel 3's. In panel 5, Desmond's balloon is high on the left and Camille's is high on the right.",
+        "reservedZone": "The dark glass wall across the top of panel 5."
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "NORTH DOCK",
-        "speaker": "North Dock",
-        "text": "That tug is ours."
+        "speaker": "NORTH DOCK",
+        "text": "That tug is ours. We lose heat if it leaves."
       },
       {
-        "handle": "@starsplit.history.cal.rhyse",
-        "speaker": "Cal",
-        "text": "It was yours yesterday."
-      },
-      {
-        "handle": "NORTH DOCK",
-        "speaker": "North Dock",
-        "text": "We lose heat if it leaves."
-      },
-      {
-        "handle": "@starsplit.history.cal.rhyse",
-        "speaker": "Cal",
+        "handle": "@starsplit.warren.fitch",
         "text": "South loses air if it stays."
       },
       {
-        "handle": "NORTH DOCK",
-        "speaker": "North Dock",
-        "text": "You do not live here."
+        "speaker": "NORTH DOCK",
+        "text": "You don't live here."
       },
       {
-        "handle": "@starsplit.history.cal.rhyse",
-        "speaker": "Cal",
-        "text": "No. I have to see farther than here."
+        "handle": "@starsplit.warren.fitch",
+        "text": "No. I've got more docks than yours to look after."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I grew up with that man. There's one on every dock in the Verge."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "He can't see South Dock. Warren can."
       }
     ],
     "directionInline": [
-      "Cal's logic is defensible and painful. The page should make North Dock's local claim concrete rather than framing them as selfish."
+      {
+        "text": "Panels 1 to 4 look like the real cabin. Only in panel 5 do the cabin, the screen and Warren show the slight cool blue edge of a projection, still life-size and solid."
+      },
+      {
+        "text": "In the room for real: Desmond, Camille, the table and the boxes. They have no blue edge and stand in plain white light."
+      },
+      {
+        "text": "Desmond wears his flight jacket open over his cadet uniform. Camille is in her neat cadet uniform with no coat."
+      },
+      {
+        "text": "The first two boxes from the left are open."
+      }
+    ],
+    "continuityFrom": "RFA_DMC_I01_P07"
+  },
+  {
+    "id": "RFA_DMC_I01_P09",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 9,
+    "title": "Open the Stores",
+    "summary": "In a rainy city with one storehouse, the council wants another vote. Marian Bray signs an order instead.",
+    "setting": "RFA_Hist_Civic_Hall",
+    "region": "After_Shattering",
+    "characters": [
+      "C_marian_bray"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "The long tiled hall on a wet morning. Six tired councilors argue across a scarred table with empty plates and a plain steel seal in a dish at its center. The Councilor, a stooped man in his seventies with a white mustache and a bottle-green velvet jacket, is on his feet at the left with his hand raised for quiet. Marian, dark-skinned with close-cropped black hair and a long plum coat mended at the shoulder, stands at the right by the open doors with her back half to them, looking out at the line of umbrellas in the rain.",
+        "dialogueIndices": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "The Councilor spreads his hands. Behind him two others are still quarreling.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Marian has turned from the doorway. Just past her on the wet steps, a boy sleeps sitting up against his mother under a red umbrella.",
+        "dialogueIndices": [
+          4
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Her hand takes the steel seal out of the dish. All around the table, the other hands have stopped moving.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 5,
+        "action": "Marian, upright, seal in her fist, speaks to a young woman with a pen and a sheet of paper at the end of the table. The Councilor, behind her, is slowly sitting down.",
+        "dialogueIndices": [
+          5
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "grid",
+      "visualPriority": "Even, crowded panels that Marian breaks out of by standing still.",
+      "readingFlow": "Straight across and down, row by row.",
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "The top row, the full width of the grid."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "The second row, left."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "The second row, right, the same size as panel 2."
+        },
+        {
+          "panel": 4,
+          "role": "detail",
+          "scale": "small",
+          "placement": "The bottom row, left, narrower than the panel beside it."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "The bottom row, right, wide, and dropping a little below the edge of the grid."
+        }
+      ],
+      "lettering": {
+        "strategy": "White caption box at the top left. The Councilor's and Marian's balloons in panel 1 are at opposite ends of the table.",
+        "reservedZone": "The high arched glass in panel 1."
+      }
+    },
+    "dialogueInline": [
+      {
+        "speaker": "CAPTION",
+        "text": "The third year. A city with one storehouse."
+      },
+      {
+        "speaker": "COUNCILOR",
+        "text": "We need another vote."
+      },
+      {
+        "handle": "@starsplit.marian.bray",
+        "text": "We voted yesterday."
+      },
+      {
+        "speaker": "COUNCILOR",
+        "text": "There was no majority."
+      },
+      {
+        "handle": "@starsplit.marian.bray",
+        "text": "Three more days of this and there's nobody left to vote."
+      },
+      {
+        "handle": "@starsplit.marian.bray",
+        "text": "Write down my order and put my name on it. Open the stores."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "Stage this as a real place happening now, with its own real light and weather and solid people."
+      }
     ]
   },
   {
     "id": "RFA_DMC_I01_P10",
-    "summary": "A cascading failure proves the value of the beacon network, but one damaged local station is sacrificed to preserve the larger route web.",
-    "setting": "RFA_Archive_Theater",
-    "region": "Core",
-    "factions": [
-      "F_Fleet_Academy",
-      "F_Cerulean_Crown"
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 10,
+    "title": "You Bring This Order to Me",
+    "summary": "Marian takes a merchant's hoard for the city and signs for it to his face.",
+    "setting": "RFA_Hist_Private_Warehouse",
+    "region": "After_Shattering",
+    "characters": [
+      "C_marian_bray"
     ],
-    "charactersInline": [
+    "promptPanelMode": "clean",
+    "panelPlan": [
       {
-        "name": "Professor Lysa Corven",
-        "handle": "@starsplit.academy.lysa.corven"
+        "panel": 1,
+        "action": "Days later, still raining. The Warehouse Owner, a stout man in his fifties with slick dark hair, a turquoise waistcoat and a gold watch chain, stands on the left with his arms spread in front of racks stuffed with tins, cheeses and hams. Marian, in her plum coat, faces him on the right with the steel seal in one hand and a paper in the other. Between and behind them, a line of volunteers in colored raincoats is already carrying his food out to the bright wet doorway.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
       },
       {
-        "name": "Cadet Tali Ren",
-        "handle": "@starsplit.academy.tali.ren"
+        "panel": 2,
+        "action": "Close on the Owner. He's stopped shouting. A ham goes by behind him on somebody's shoulder.",
+        "dialogueIndices": [
+          2
+        ]
       },
       {
-        "name": "Cadet Bex Orra",
-        "handle": "@starsplit.academy.bex.orra"
+        "panel": 3,
+        "action": "Marian signs the order on the lid of a barrel, bent over it, looking up at him from under her brows with the pen still on the paper.",
+        "dialogueIndices": [
+          3
+        ]
       },
       {
-        "name": "Cadet Nara Vos",
-        "handle": "@starsplit.academy.nara.vos"
+        "panel": 4,
+        "action": "The Owner holds the signed order in both hands now and looks at the seal in her fist, not at the paper.",
+        "dialogueIndices": [
+          4
+        ]
+      },
+      {
+        "panel": 5,
+        "action": "Marian speaks to a young woman writing in a book at her side, already walking on. Outside the loading door behind them, a girl in a yellow raincoat bites into a cheese.",
+        "dialogueIndices": [
+          5
+        ]
       }
     ],
-    "panelPlan": [
-      "Projection shows coordinated reroutes preventing a chain collision during a beacon outage.",
-      "One peripheral station drops dark while the main network stabilizes.",
-      "Tali studies the saved-route count.",
-      "Nara studies the dark station.",
-      "Corven overlays both outcomes on the same map."
-    ],
+    "pageLayout": {
+      "composition": "freeform",
+      "visualPriority": "Two people standing still while a line of food runs out between them.",
+      "readingFlow": "Take the big panel from left to right, follow the line of carriers down, and step down the four smaller panels to the doorway.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The upper part of the page, three-fifths of its height, off the top and both sides, with the line of carriers curving toward the lower left."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Below at the far left, overlapping the bottom edge of panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "To the right of panel 2 and a step lower."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "To the right of panel 3 and a step lower again."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "The bottom right, tall, from the foot of panel 1 to the bottom corner of the page."
+        }
+      ],
+      "lettering": {
+        "strategy": "The Owner's balloon is above him at the left of panel 1 and Marian's is above her at the right. The later balloons sit at the top of each panel.",
+        "reservedZone": "The pale brick wall above the racks in panel 1."
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.academy.tali.ren",
-        "speaker": "Tali",
-        "text": "Without the network, they lose four docks."
+        "speaker": "WAREHOUSE OWNER",
+        "text": "You can't take this because you found a seal."
       },
       {
-        "handle": "@starsplit.academy.nara.vos",
-        "speaker": "Nara",
-        "text": "With it, they choose one."
+        "handle": "@starsplit.marian.bray",
+        "text": "I'm taking it because people are starving."
       },
       {
-        "handle": "@starsplit.academy.bex.orra",
-        "speaker": "Bex",
-        "text": "That is still better."
+        "speaker": "WAREHOUSE OWNER",
+        "text": "And when this is over?"
       },
       {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "Usually."
+        "handle": "@starsplit.marian.bray",
+        "text": "You bring this order to me."
       },
       {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "Cerulean thought begins with a true observation: separated systems die because nobody can see the whole."
+        "speaker": "WAREHOUSE OWNER",
+        "text": "If you still answer to anyone."
       },
       {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "Its danger begins when seeing the whole becomes permission to own every part."
+        "handle": "@starsplit.marian.bray",
+        "text": "Write that down, too."
       }
     ],
     "directionInline": [
-      "The saved docks and sacrificed station must be visually simultaneous. Tali's technical admiration should not erase the local loss."
-    ],
-    "promptIncludeFactions": true
+      {
+        "text": "Stage this as a real place happening now, with its own real light and weather and solid people."
+      }
+    ]
   },
   {
     "id": "RFA_DMC_I01_P11",
-    "summary": "The third reconstruction reaches a famine council that cannot agree; emergency steward Maera Quill takes temporary authority because indecision is consuming the remaining stores.",
-    "settingText": "HISTORICAL RECONSTRUCTION — CIVIC HALL DURING FAMINE — THIRD YEAR AFTER THE SHATTERING",
-    "regionText": "Post-Shattering isolation — reconstructed case",
-    "factions": [
-      "F_Ember_Crown"
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 11,
+    "title": "Who Signed for North Dock",
+    "summary": "Desmond has moved from Iona to Marian. Camille defends Warren. They argue between the two scenes.",
+    "setting": "RFA_Archive_Theater",
+    "region": "Core",
+    "characters": [
+      "C_camille_dupree",
+      "C_desmond_creel",
+      "C_ruth_corbin",
+      "C_warren_fitch",
+      "C_marian_bray"
     ],
-    "charactersInline": [
+    "promptPanelMode": "clean",
+    "panelPlan": [
       {
-        "name": "Maera Quill",
-        "handle": "@starsplit.history.maera.quill"
+        "panel": 1,
+        "action": "Two life-size projected scenes stand side by side in the round theater with a clear gap of white floor between them. On the left is Warren in his teal coveralls at the steel board, where one small lamp is dark and all the others are lit. On the right is Marian in her plum coat, bent over a barrel, signing, with the stout Warehouse Owner in his turquoise waistcoat in front of her. In the gap, Camille stands on the left, arms folded, and Desmond on the right, a thumb pointed back at Marian. Corbin sits on the edge of the white table behind them and lets them argue.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Camille, beside Warren, sweeps her hand along the row of lit lamps. She stops short of the dark one at the end.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Desmond has stepped in between Marian and the Owner. He points at the dark lamp across the gap with one hand and at the Owner's face with the other.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Camille leans out from Warren's side, dry, one eyebrow up.",
+        "dialogueIndices": [
+          4
+        ]
+      },
+      {
+        "panel": 5,
+        "action": "Desmond taps the barrel beside the wet signature and looks back at her, pleased with himself.",
+        "dialogueIndices": [
+          5
+        ]
       }
     ],
-    "panelPlan": [
-      "A civic table covered with empty ration bowls and competing allocation proposals.",
-      "Council members argue while a public queue grows beyond the doors.",
-      "Maera lifts the plain emergency seal from the center of the table.",
-      "She closes the debate and orders the storehouse opened under ration control."
-    ],
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "The empty gap between two decisions, with the two students arguing across it.",
+      "readingFlow": "Start with both scenes together at the top. Below, go from left to right across the gap, and then left to right again.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The top, edge to edge, a bit under half the page."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, a tall upright panel in cool teal and white."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Lower right, a taller upright panel in plum and wet gray, with a very wide white gutter between it and panel 2."
+        },
+        {
+          "panel": 4,
+          "role": "detail",
+          "scale": "small",
+          "placement": "A small panel at the bottom left under panel 2."
+        },
+        {
+          "panel": 5,
+          "role": "detail",
+          "scale": "small",
+          "placement": "A small panel at the bottom right under panel 3, facing panel 4 across the same wide gutter."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the wide gutter down the middle of the lower page",
+          "purpose": "the gap they are arguing across"
+        }
+      ],
+      "lettering": {
+        "strategy": "Desmond's long balloon in panel 3 takes the upper third of that tall panel. Camille's balloons stay on the left side of the page and Desmond's on the right.",
+        "reservedZone": "The dark glass above the two scenes in panel 1 and the top third of panel 3."
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "COUNCILOR",
-        "speaker": "Councilor",
-        "text": "We need another vote."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Don't tell me it's Marian now."
       },
       {
-        "handle": "@starsplit.history.maera.quill",
-        "speaker": "Maera",
-        "text": "We voted yesterday."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "She signed her name. Who signed for North Dock?"
       },
       {
-        "handle": "COUNCILOR",
-        "speaker": "Councilor",
-        "text": "There was no majority."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Without Warren's board they'd have lost four docks. They lost one."
       },
       {
-        "handle": "@starsplit.history.maera.quill",
-        "speaker": "Maera",
-        "text": "There will be no majority after three more days without bread."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "And it was North Dock. That supervisor told Warren it would be them, and all he got back was a voice on the radio. Marian took the warehouse man's food right to his face."
       },
       {
-        "handle": "@starsplit.history.maera.quill",
-        "speaker": "Maera",
-        "text": "Record my order. Record my name. Open the stores."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "He still lost the food."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "He knew whose door to knock on. It's Marian."
       }
     ],
     "directionInline": [
-      "No mature Ember red faction coding. The proto-Ember idea is visible in taking responsibility and accepting that the order must be attributable, not in theatrical fire imagery."
+      {
+        "text": "Projected into the room: Warren and his board on the left, and Marian, the barrel and the Warehouse Owner on the right. They're life-size and solid enough to act, with a slight cool blue edge, and they never notice the people in the room."
+      },
+      {
+        "text": "In the room for real: Camille, Desmond, Corbin, the table and the boxes. They have no blue edge and stand in plain white light."
+      },
+      {
+        "text": "Desmond wears his flight jacket open over his cadet uniform. Camille is in her neat cadet uniform with no coat."
+      },
+      {
+        "text": "The first three boxes from the left are open. The white one and the gray one are shut."
+      }
     ]
   },
   {
     "id": "RFA_DMC_I01_P12",
-    "summary": "Maera's emergency rule requisitions private reserves and standardizes rations, saving the public supply while making coercion unmistakable.",
-    "settingText": "HISTORICAL RECONSTRUCTION — PRIVATE WAREHOUSE / PUBLIC RATION LINE — DAYS LATER",
-    "regionText": "Post-Shattering isolation — reconstructed case",
-    "factions": [
-      "F_Ember_Crown"
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 12,
+    "title": "Nineteen Years",
+    "summary": "The city eats again and Marian keeps the seal. Desmond finds out for how long.",
+    "setting": "RFA_Archive_Theater",
+    "region": "Core",
+    "characters": [
+      "C_marian_bray",
+      "C_desmond_creel",
+      "C_camille_dupree",
+      "C_ruth_corbin"
     ],
-    "charactersInline": [
+    "promptPanelMode": "clean",
+    "panelPlan": [
       {
-        "name": "Maera Quill",
-        "handle": "@starsplit.history.maera.quill"
+        "panel": 1,
+        "action": "Months later in the record. Bright, dry daylight in the city storehouse, full shelves, loaves on a counter. The Councilor, stooped, with a white mustache and a bottle-green velvet jacket, holds out his open palm on the left. Marian, in her plum coat, on the right, has her fist closed at her chest.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Desmond leans his elbow on the projected bread counter, half smiling at Marian. Camille, on the far side of him, looks at him and not at her.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "The record has stopped. Marian's hand, closed tight around the steel seal, hangs frozen in the room, taller than a person. Desmond stands small below it, his back to the table, looking up, and he's stopped smiling. Corbin stands at the left of the table with her hand on the open lacquered box. Behind Desmond, smaller still, Camille has already turned away toward the white box and the gray box, both still shut.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
       }
     ],
-    "panelPlan": [
-      "Civic workers inventory a private warehouse under Maera's signed order.",
-      "The warehouse owner confronts her beside sealed luxury stores.",
-      "Public ration lines move under a new standardized allocation board.",
-      "Maera signs responsibility for the requisition in the same ledger."
-    ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "The enormous closed hand, with Desmond the size of its thumb.",
+      "readingFlow": "Two small panels at the top make the joke, then the hand takes the rest of the page and ends it.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Top left, a modest panel."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Top right, set a little lower than panel 1 and overlapping the top of panel 3."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Everything below, off both sides and the bottom, three-quarters of the page. The hand fills the upper center and the people are in the lowest quarter."
+        }
+      ],
+      "lettering": {
+        "strategy": "Desmond's question is low, close to his head. Corbin's answer is a small balloon at the lower left with a lot of dark space around it.",
+        "reservedZone": "The dark glass to the left and right of the hand."
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "OWNER",
-        "speaker": "Warehouse Owner",
-        "text": "You cannot take this because you found a seal."
+        "speaker": "COUNCILOR",
+        "text": "People are eating again. We'd like the seal back."
       },
       {
-        "handle": "@starsplit.history.maera.quill",
-        "speaker": "Maera",
-        "text": "I am taking it because people are starving."
+        "handle": "@starsplit.marian.bray",
+        "text": "There was a riot on Tuesday."
       },
       {
-        "handle": "OWNER",
-        "speaker": "Warehouse Owner",
-        "text": "And when this is over?"
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Well, if there was a riot."
       },
       {
-        "handle": "@starsplit.history.maera.quill",
-        "speaker": "Maera",
-        "text": "Then you bring this order to me."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "There's always going to be a Tuesday."
       },
       {
-        "handle": "OWNER",
-        "speaker": "Warehouse Owner",
-        "text": "If you still answer to anyone."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "How long did she keep it?"
       },
       {
-        "handle": "@starsplit.history.maera.quill",
-        "speaker": "Maera",
-        "text": "Write that down too."
+        "handle": "@starsplit.ruth.corbin",
+        "text": "Nineteen years."
       }
     ],
     "directionInline": [
-      "Maera is neither villain nor savior. Show both the real hoarded surplus and the frightening fact that one office can now seize it."
-    ]
+      {
+        "text": "Projected into the room: Marian, the Councilor, the storehouse and then the giant hand. They're life-size and solid enough to act, with a slight cool blue edge, and they never notice the people in the room."
+      },
+      {
+        "text": "In the room for real: Desmond, Camille, Corbin, the table and the boxes. They have no blue edge and stand in plain white light."
+      },
+      {
+        "text": "Desmond wears his flight jacket open over his cadet uniform. Camille is in her neat cadet uniform with no coat."
+      },
+      {
+        "text": "The first three boxes from the left are open."
+      }
+    ],
+    "continuityFrom": "RFA_DMC_I01_P11"
   },
   {
     "id": "RFA_DMC_I01_P13",
-    "summary": "The famine eases, but Maera keeps the emergency seal because unrest remains; the class identifies the Ember truth and its self-perpetuating danger.",
-    "setting": "RFA_Archive_Theater",
-    "region": "Core",
-    "factions": [
-      "F_Fleet_Academy",
-      "F_Ember_Crown"
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 13,
+    "title": "Two Days of Food",
+    "summary": "Raiders are parked across the only way down to a hungry town. Another captain wants to wait. Frank Renner has stopped waiting.",
+    "setting": "RFA_Hist_Blockade",
+    "region": "After_Shattering",
+    "characters": [
+      "C_frank_renner"
     ],
-    "charactersInline": [
+    "promptPanelMode": "clean",
+    "panelPlan": [
       {
-        "name": "Professor Lysa Corven",
-        "handle": "@starsplit.academy.lysa.corven"
+        "panel": 1,
+        "action": "The view through the big round glass port of a food ship. Below lies a blue-green world with white cloud and a small bright harbor town on its coast. Two huge fields of drifting gray rock leave one clear gap above it, and a loose line of dark, mismatched raider ships is parked across the gap.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "name": "Cadet Emil Soren",
-        "handle": "@starsplit.academy.emil.soren"
+        "panel": 2,
+        "action": "At the port, inside the food ship's loading bay. The Other Captain, a tall woman in her fifties with a long gray ponytail and a mustard-yellow flight suit, stands on the left with field glasses at her eyes. Frank, shaved head, red beard and patched gray and blue flight armor, is on the right with his back to the view, looking at her.",
+        "dialogueIndices": [
+          1
+        ]
       },
       {
-        "name": "Cadet Nara Vos",
-        "handle": "@starsplit.academy.nara.vos"
+        "panel": 3,
+        "action": "Frank slaps a sack in a wall of sacks, crates of apples and tins stacked to the ceiling behind him.",
+        "dialogueIndices": [
+          2
+        ]
       },
       {
-        "name": "Cadet Kez Ardin",
-        "handle": "@starsplit.academy.kez.ardin"
+        "panel": 4,
+        "action": "The Other Captain lowers the glasses and puts a hand on his arm.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 5,
+        "action": "Frank is already past her, pulling on his flight gloves at the open hatch of his small white and blue cutter. He looks back once.",
+        "dialogueIndices": [
+          4
+        ]
       }
     ],
-    "panelPlan": [
-      "Projection shows full ration shelves returning months later.",
-      "A council member reaches for the emergency seal; Maera keeps it in her palm.",
-      "The image freezes on that hand.",
-      "Emil and Nara study the same frozen frame from different sides."
-    ],
+    "pageLayout": {
+      "composition": "freeform",
+      "visualPriority": "The round view of a world with one way in and a row of ships across it.",
+      "readingFlow": "Start with the round view, step around its lower edge from left to right, and leave through the hatch at the bottom right.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "A great circle filling the top and most of the width of the page, cut off by the top edge."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Below on the left, its upper edge curved to fit the circle."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Bottom left, a small panel under panel 2."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Bottom center, beside panel 3 and the same height."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "The right side, a tall panel from the edge of the circle to the bottom of the page."
+        }
+      ],
+      "lettering": {
+        "strategy": "White caption box in the corner left by the circle at the top left. The balloons are at the top of each panel.",
+        "reservedZone": "The white corners outside the circle."
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "COUNCILOR",
-        "speaker": "Councilor",
-        "text": "The ration emergency is over."
+        "speaker": "CAPTION",
+        "text": "The sixth year. A town with raiders parked across the only way in."
       },
       {
-        "handle": "@starsplit.history.maera.quill",
-        "speaker": "Maera",
-        "text": "The riots are not."
+        "speaker": "OTHER CAPTAIN",
+        "text": "We don't know how many are behind them."
       },
       {
-        "handle": "@starsplit.academy.emil.soren",
-        "speaker": "Emil",
-        "text": "She saved them."
+        "handle": "@starsplit.frank.renner",
+        "text": "We know how much food's behind us."
       },
       {
-        "handle": "@starsplit.academy.nara.vos",
-        "speaker": "Nara",
-        "text": "And now she has a reason to keep saving them."
+        "speaker": "OTHER CAPTAIN",
+        "text": "Wait for another look."
       },
       {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "Ember remembers that authority can be a burden somebody must carry."
-      },
-      {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "It also remembers, less comfortably, that emergency authority can always find another emergency."
+        "handle": "@starsplit.frank.renner",
+        "text": "The town had two days of food left. We've spent one of them talking."
       }
     ],
     "directionInline": [
-      "The frozen emergency seal is the page's visual thesis. Avoid overt tyrant imagery; the danger is institutional continuation after a justified intervention."
-    ],
-    "promptIncludeFactions": true
-  },
-  {
-    "id": "RFA_DMC_I01_P14",
-    "summary": "The fourth reconstruction presents a convoy trapped behind a raider screen; Dax Renner argues that waiting for perfect information will let the food run out.",
-    "settingText": "HISTORICAL RECONSTRUCTION — PATCHED DEFENSE CUTTER ABOVE A BLOCKADED SETTLEMENT",
-    "regionText": "Kaldr-era post-Shattering fighting — reconstructed case",
-    "factions": [
-      "F_Tempest_Crown"
-    ],
-    "charactersInline": [
       {
-        "name": "Dax Renner",
-        "handle": "@starsplit.history.dax.renner"
+        "text": "Stage this as a real place happening now, with its own real light and weather and solid people."
       }
-    ],
-    "panelPlan": [
-      "Improvised defense cutter bridge with a sparse hostile screen between the convoy and settlement.",
-      "Fuel and food clocks tick down beside uncertain enemy counts.",
-      "Other captains argue over comms.",
-      "Dax draws a narrow attack vector through the screen."
-    ],
-    "dialogueInline": [
-      {
-        "handle": "CAPTAIN",
-        "speaker": "Other Captain",
-        "text": "We do not know how many are behind them."
-      },
-      {
-        "handle": "@starsplit.history.dax.renner",
-        "speaker": "Dax",
-        "text": "We know how much food is behind us."
-      },
-      {
-        "handle": "CAPTAIN",
-        "speaker": "Other Captain",
-        "text": "Wait for another pass."
-      },
-      {
-        "handle": "@starsplit.history.dax.renner",
-        "speaker": "Dax",
-        "text": "Every pass is a decision."
-      },
-      {
-        "handle": "@starsplit.history.dax.renner",
-        "speaker": "Dax",
-        "text": "If waiting spends the thing we came to save, waiting is not caution."
-      }
-    ],
-    "directionInline": [
-      "No mature Tempest heraldry. The proto-Tempest idea is that delay has an operational cost measurable in fuel, food and initiative."
     ]
   },
   {
-    "id": "RFA_DMC_I01_P15",
-    "summary": "Dax's improvised strike breaks the blockade long enough for the convoy to pass, but the victory is visibly expensive.",
-    "settingText": "HISTORICAL RECONSTRUCTION — BLOCKADE BREAK — CONTINUOUS",
-    "regionText": "Kaldr-era post-Shattering fighting — reconstructed case",
-    "factions": [
-      "F_Tempest_Crown"
+    "id": "RFA_DMC_I01_P14",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 14,
+    "title": "Keep the Lane Open",
+    "summary": "Frank's cutters pull the raiders off the gap, the food goes through, and Kestrel Two is hit.",
+    "setting": "RFA_Hist_Blockade",
+    "region": "After_Shattering",
+    "characters": [
+      "C_frank_renner"
     ],
-    "charactersInline": [
+    "promptPanelMode": "clean",
+    "panelPlan": [
       {
-        "name": "Dax Renner",
-        "handle": "@starsplit.history.dax.renner"
+        "panel": 1,
+        "action": "Head-on to Frank's small patched white and blue cutter diving straight at us, his face clear through the cockpit glass, his mouth open, shouting. Four more cutters fan out behind him, and behind them the fat, bright food ships begin to move. White sunlight, blue planet below.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "The Pilot, a young man with dark brown skin, wide eyes and a dented red helmet, twists in his cockpit to look over his shoulder. Two dark raider ships swing around behind his glass.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Frank in his cockpit, tight on his eyes and the scar on his right eyebrow. He's pulling hard on the stick and looks the other way, toward the food ships.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "The widest view. On the left, one white cutter breaks up in a burst of white and orange and loses its wing. In the same moment, on the right, three fat, bright food ships pour through the open gap toward the blue world, with raiders turned the wrong way behind them. The balloon comes from the Pilot's red-nosed cutter in the middle.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 5,
+        "action": "Frank, one gloved hand flat on the cockpit glass, looks back at a small tumbling white wreck. The food ships go by below him.",
+        "dialogueIndices": [
+          4
+        ]
       }
     ],
-    "panelPlan": [
-      "Defense cutters accelerate through a narrow gap rather than forming a conventional line.",
-      "One hostile ship turns too late as the convoy surges behind the attack.",
-      "A friendly cutter takes a severe hit while still clearing the lane.",
-      "Food transports cross the threshold toward the settlement.",
-      "Dax watches one friendly transponder go dark."
-    ],
+    "pageLayout": {
+      "composition": "montage",
+      "visualPriority": "The food getting through and the cutter breaking up, in one picture.",
+      "readingFlow": "Fast slanted panels fall from the upper left to the lower right. The wide one stops you, and the last one is still.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, a slanted wedge off the top left corner."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right, a narrow slanted sliver."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Right under panel 2, a second narrow slanted sliver running to the right edge."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Across the middle on a strong diagonal, off both sides, nearly half the page."
+        },
+        {
+          "panel": 5,
+          "role": "quiet",
+          "scale": "medium",
+          "placement": "Bottom right, the only squared-off panel on the page, with white to its left."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "to the left of panel 5",
+          "purpose": "a sudden quiet"
+        }
+      ],
+      "lettering": {
+        "strategy": "Short balloons close to each speaker, with radio edges in panels 1 and 4. Keep the damaged cutter and the gap clear of lettering.",
+        "reservedZone": "The blue planet along the lower edge of panel 4."
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.history.dax.renner",
-        "speaker": "Dax",
+        "handle": "@starsplit.frank.renner",
         "text": "Convoy, move now."
       },
       {
-        "handle": "PILOT",
-        "speaker": "Pilot",
-        "text": "They are turning on us."
+        "speaker": "PILOT",
+        "text": "They're turning on us."
       },
       {
-        "handle": "@starsplit.history.dax.renner",
-        "speaker": "Dax",
-        "text": "Good. That means they are not turning on the grain."
+        "handle": "@starsplit.frank.renner",
+        "text": "Good. They're not looking at the food."
       },
       {
-        "handle": "PILOT",
-        "speaker": "Pilot",
+        "speaker": "PILOT",
         "text": "Kestrel Two is hit."
       },
       {
-        "handle": "@starsplit.history.dax.renner",
-        "speaker": "Dax",
-        "text": "Mark them. Keep the lane open."
+        "handle": "@starsplit.frank.renner",
+        "text": "Mark where she is. Keep the lane open."
       }
     ],
     "directionInline": [
-      "The action should be legible and costly, not triumphant spectacle. The convoy passing and the friendly loss occur in the same visual beat."
+      {
+        "text": "Stage this as a real place happening now, with its own real light and weather and solid people."
+      }
+    ],
+    "continuityFrom": "RFA_DMC_I01_P13"
+  },
+  {
+    "id": "RFA_DMC_I01_P15",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 15,
+    "title": "Three Out of Five",
+    "summary": "Desmond picks Frank and waits for Camille to fight him. She doesn't.",
+    "setting": "RFA_Archive_Theater",
+    "region": "Core",
+    "characters": [
+      "C_frank_renner",
+      "C_desmond_creel",
+      "C_ruth_corbin",
+      "C_camille_dupree"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "The projected hangar of the harbor town, in cool morning light: a torn wall, a white cutter with a missing wing, wet concrete. Frank, bareheaded, in his patched armor, stands reading from a small card to four silent pilots. Behind him townspeople run sacks and crates of apples off a bright food ship, laughing. For real in the room, Desmond stands at the lower left with his thumbs in his jacket pockets, watching Frank.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Desmond has turned his back on Frank and grins, waiting for a fight. Well behind him, small, Camille stands at the white table by the gray tin box and answers without turning around.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Desmond walks backward toward the table, both hands out, and turns his head to put the question to Corbin.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Corbin, standing with the open white locker box in front of her, holds up a thin, worn logbook.",
+        "dialogueIndices": [
+          4
+        ]
+      },
+      {
+        "panel": 5,
+        "action": "From behind Desmond's shoulder. He's stopped halfway to the table. Beyond him, small and with her back to us, Camille stands with the one box that's still shut, the gray one. Frank's bowed shaved head is at the edge of the panel.",
+        "dialogueIndices": [
+          5
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "A man reading names with food coming off a ship behind him, and Desmond turning away from it.",
+      "readingFlow": "Take in the tall hangar first, then come down the steps of small panels on the right to the last wide look across the room.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The left half of the page from the top down to the last quarter, off the top and left edges."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top right, the widest of the three panels on this side."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Under panel 2, a little narrower."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Under panel 3, narrower again."
+        },
+        {
+          "panel": 5,
+          "role": "quiet",
+          "scale": "large",
+          "placement": "The bottom quarter, from the right edge back under panel 1, overlapping its lower corner."
+        }
+      ],
+      "lettering": {
+        "strategy": "Desmond's first balloon is at the lower left of panel 1, away from Frank. Camille's answer in panel 2 is a small balloon near her.",
+        "reservedZone": "The torn wall at the top of panel 1."
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Frank's my pick. If he waits, the town starves. He looked at it and he went."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "This is where you tell me he got lucky."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Maybe he did."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "That's all I get? You fought me harder over a tug. Fine, I'll ask it for you. How many more times did he try that?"
+      },
+      {
+        "handle": "@starsplit.ruth.corbin",
+        "text": "Five. He was right about three of them."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "You'd have loved that one, Camille. You're not even listening."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "Projected into the room: the hangar, Frank, the pilots, the townspeople and the ships. They're life-size and solid enough to act, with a slight cool blue edge, and they never notice the people in the room."
+      },
+      {
+        "text": "In the room for real: Desmond, Camille, Corbin, the table and the boxes. They have no blue edge and stand in plain white light."
+      },
+      {
+        "text": "Desmond wears his flight jacket open over his cadet uniform. Camille is in her neat cadet uniform with no coat."
+      },
+      {
+        "text": "Four boxes are open. Only the gray one is shut."
+      }
     ]
   },
   {
     "id": "RFA_DMC_I01_P16",
-    "summary": "After the blockade run, Dax counts the dead instead of celebrating; the Academy debate turns on whether decisive force saved lives or normalized escalation.",
-    "setting": "RFA_Archive_Theater",
-    "region": "Core",
-    "factions": [
-      "F_Fleet_Academy",
-      "F_Tempest_Crown"
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 16,
+    "title": "Two Hundred Twelve",
+    "summary": "A refugee convoy is on the worst stretch of road when a small station calls for help.",
+    "setting": "RFA_Hist_Convoy_Bridge",
+    "region": "After_Shattering",
+    "characters": [
+      "C_alma_orr"
     ],
-    "charactersInline": [
+    "promptPanelMode": "clean",
+    "panelPlan": [
       {
-        "name": "Professor Lysa Corven",
-        "handle": "@starsplit.academy.lysa.corven"
+        "panel": 1,
+        "action": "Outside. Deep violet-blue space with long pale cracks across it. A dozen old passenger ships, painted in many faded colors with rows of warm lit ports, travel packed close together, with six small white escort ships in a ring around them. Far off to the right, on its own, is one tiny gray dot.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "name": "Cadet Kez Ardin",
-        "handle": "@starsplit.academy.kez.ardin"
+        "panel": 2,
+        "action": "On the dim bridge, the Operator, a thin young man with brown skin, big ears and a red knitted scarf, turns from the radio on the left with one hand pressed to his headphone.",
+        "dialogueIndices": [
+          1
+        ]
       },
       {
-        "name": "Cadet Tali Ren",
-        "handle": "@starsplit.academy.tali.ren"
+        "panel": 3,
+        "action": "Alma, white-silver short hair and a patched white and navy jacket, stands at the controls. She's turned her head to look through the open hatch behind her, where families sit packed among bright blankets.",
+        "dialogueIndices": [
+          2
+        ]
       },
       {
-        "name": "Cadet Nara Vos",
-        "handle": "@starsplit.academy.nara.vos"
+        "panel": 4,
+        "action": "Alma, on the left, has two of the six small white escort markers from the shelf above the controls in her palm. The Operator, on the right, looks at the gap where they stood.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
       }
     ],
-    "panelPlan": [
-      "Projection shows Dax walking a damaged hangar and reading a short casualty list.",
-      "Behind him, food containers unload into the settlement.",
-      "Kez looks at the successful convoy path.",
-      "Nara looks at the casualty list.",
-      "Corven overlays the clock that had been running down before the attack."
-    ],
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "A tight ring of small ships around everybody she has, and one gray dot far outside it.",
+      "readingFlow": "Follow the convoy across from the left, find the dot at the right, then read down the three insets.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Fills the whole page. The convoy rides across the upper half from the left edge to the center, and the gray dot is alone near the right edge at the same height."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Lower left, over empty space.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Lower center, taller than panel 2 and starting a little higher.",
+          "insetOf": 1
+        },
+        {
+          "panel": 4,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Bottom right corner, the lowest of the three, well below the gray dot.",
+          "insetOf": 1
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "all around the gray dot",
+          "purpose": "how far away it is"
+        }
+      ],
+      "lettering": {
+        "strategy": "White caption box at the top left, above the convoy. Nothing is lettered near the gray dot. The one-word answer in the last panel has its own small balloon.",
+        "reservedZone": "The violet space along the top."
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.academy.kez.ardin",
-        "speaker": "Kez",
-        "text": "If he waits, the colony starves."
+        "speaker": "CAPTION",
+        "text": "The eighth year. Refugees, with the worst of the road ahead."
       },
       {
-        "handle": "@starsplit.academy.nara.vos",
-        "speaker": "Nara",
-        "text": "If every uncertain contact becomes a charge, somebody is always about to be attacked."
+        "speaker": "OPERATOR",
+        "text": "Station K-Three's calling for help. There are two hundred twelve people on it."
       },
       {
-        "handle": "@starsplit.academy.tali.ren",
-        "speaker": "Tali",
-        "text": "He was right about the clock."
+        "handle": "@starsplit.alma.orr",
+        "text": "We've got three thousand eight hundred."
       },
       {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "That is the Tempest truth."
+        "handle": "@starsplit.alma.orr",
+        "text": "If I send two escorts, what's left behind us?"
       },
       {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "Hesitation can kill."
-      },
-      {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "The danger is learning to call every uncertainty hesitation."
+        "speaker": "OPERATOR",
+        "text": "Nothing."
       }
     ],
     "directionInline": [
-      "Keep Dax's casualty counting sober. Tempest must emerge as a rational response to time pressure, not as a caricature of aggression."
-    ],
-    "promptIncludeFactions": true
-  },
-  {
-    "id": "RFA_DMC_I01_P17",
-    "summary": "The fifth reconstruction follows convoy chief Sela Orr forming a protective shell around refugee transports when a nearby station also calls for help.",
-    "settingText": "HISTORICAL RECONSTRUCTION — CIVILIAN REFUGEE CONVOY IN DAMAGED CORRIDOR SPACE",
-    "regionText": "Post-Shattering convoy route — reconstructed case",
-    "factions": [
-      "F_Aegis_Crown"
-    ],
-    "charactersInline": [
       {
-        "name": "Sela Orr",
-        "handle": "@starsplit.history.sela.orr"
+        "text": "Stage this as a real place happening now, with its own real light and weather and solid people."
       }
-    ],
-    "panelPlan": [
-      "Refugee transports cluster inside a ring of escorts.",
-      "A distress call flashes from a small station beyond the convoy route.",
-      "Sela plots an escort detachment toward the station.",
-      "The protection ring visibly thins on the model."
-    ],
-    "dialogueInline": [
-      {
-        "handle": "OPERATOR",
-        "speaker": "Operator",
-        "text": "Station K-Three has two hundred twelve people."
-      },
-      {
-        "handle": "@starsplit.history.sela.orr",
-        "speaker": "Sela",
-        "text": "And the convoy?"
-      },
-      {
-        "handle": "OPERATOR",
-        "speaker": "Operator",
-        "text": "Three thousand eight hundred."
-      },
-      {
-        "handle": "@starsplit.history.sela.orr",
-        "speaker": "Sela",
-        "text": "If I send two escorts, what happens to our aft screen?"
-      },
-      {
-        "handle": "OPERATOR",
-        "speaker": "Operator",
-        "text": "It opens."
-      },
-      {
-        "handle": "@starsplit.history.sela.orr",
-        "speaker": "Sela",
-        "text": "We have no escorts to spare."
-      }
-    ],
-    "directionInline": [
-      "No mature Aegis green coding. The proto-Aegis idea is a literal protective formation and the arithmetic of responsibility."
     ]
   },
   {
-    "id": "RFA_DMC_I01_P18",
-    "summary": "Sela refuses to break convoy integrity, holds the shield through an attack, and listens as the outside station's distress signal weakens.",
-    "settingText": "HISTORICAL RECONSTRUCTION — REFUGEE CONVOY UNDER ATTACK — CONTINUOUS",
-    "regionText": "Post-Shattering convoy route — reconstructed case",
-    "factions": [
-      "F_Aegis_Crown"
+    "id": "RFA_DMC_I01_P17",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 17,
+    "title": "The Channel Is Open",
+    "summary": "The station calls again. Alma keeps the convoy whole and tells the station who decided it.",
+    "setting": "RFA_Hist_Convoy_Bridge",
+    "region": "After_Shattering",
+    "characters": [
+      "C_alma_orr"
     ],
-    "charactersInline": [
+    "promptPanelMode": "clean",
+    "panelPlan": [
       {
-        "name": "Sela Orr",
-        "handle": "@starsplit.history.sela.orr"
+        "panel": 1,
+        "action": "The Operator, thin, with a red scarf and headphones, leans toward Alma with the radio's round speaker beside him. Through the front glass behind him the broken road flashes white, and the gray dot is just visible.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Alma looks through the open hatch into the hold. A little boy in an orange coat, sitting on somebody's knees, looks back at her. The two white escort markers are back on the shelf at her elbow.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "The Operator holds the radio's hand microphone out to her on its curly cord. A small white light on the radio is lit.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Alma, very close, from the front, the microphone at her mouth. Her jaw is tight and her eyes are open and steady. Her other hand hasn't left the controls. The shield-shaped token is at her throat.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 5,
+        "action": "The radio's round speaker, with the Operator's hand resting on the dial. The small white light is still lit.",
+        "dialogueIndices": [
+          4
+        ]
       }
     ],
-    "panelPlan": [
-      "Escorts close ranks as fire crosses the convoy edge.",
-      "A refugee transport with families visible through small ports remains inside the shield.",
-      "The distant station signal pulses on a side display.",
-      "Sela keeps the formation intact while the station signal drops to intermittent.",
-      "The convoy clears the danger zone."
-    ],
+    "pageLayout": {
+      "composition": "quiet",
+      "visualPriority": "Alma's face while she says her own name to people she isn't going to help.",
+      "readingFlow": "Two panels across the top, a small one at the left, then her face. The last little panel sits alone.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top left, a little more than half the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top right, narrower and taller than panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Middle left, a small panel under panel 1."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The center and right of the page, from under panel 2 down to the last fifth of the page."
+        },
+        {
+          "panel": 5,
+          "role": "detail",
+          "scale": "micro",
+          "placement": "Alone at the bottom right, under panel 4, with white space to its left all the way across."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the whole lower left of the page",
+          "purpose": "the silence after the station stops calling"
+        }
+      ],
+      "lettering": {
+        "strategy": "Alma's balloon in panel 4 sits beside her face at the left and never over it. The last balloon is small and comes from the Operator, just outside the panel.",
+        "reservedZone": "The dim bridge to the left of her face in panel 4."
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "OPERATOR",
-        "speaker": "Operator",
-        "text": "K-Three is calling again."
+        "speaker": "OPERATOR",
+        "text": "K-Three's calling again. We could still turn one ship."
       },
       {
-        "handle": "@starsplit.history.sela.orr",
-        "speaker": "Sela",
-        "text": "I hear them."
+        "handle": "@starsplit.alma.orr",
+        "text": "You counted who's in here. We stay."
       },
       {
-        "handle": "OPERATOR",
-        "speaker": "Operator",
-        "text": "We could still turn one ship."
+        "speaker": "OPERATOR",
+        "text": "The channel's open. They can hear you."
       },
       {
-        "handle": "@starsplit.history.sela.orr",
-        "speaker": "Sela",
-        "text": "And if this line breaks?"
+        "handle": "@starsplit.alma.orr",
+        "text": "They should know who said it. It's my order. Alma Orr."
       },
       {
-        "handle": "OPERATOR",
-        "speaker": "Operator",
-        "text": "I know."
-      },
-      {
-        "handle": "@starsplit.history.sela.orr",
-        "speaker": "Sela",
-        "text": "No. You heard the number. I have to give the order."
+        "speaker": "OPERATOR",
+        "text": "They've stopped calling."
       }
     ],
     "directionInline": [
-      "Sela's refusal is protective responsibility, not indifference. Keep the distant distress signal present while the people inside the formation remain physically visible."
+      {
+        "text": "Stage this as a real place happening now, with its own real light and weather and solid people."
+      }
+    ],
+    "continuityFrom": "RFA_DMC_I01_P16"
+  },
+  {
+    "id": "RFA_DMC_I01_P18",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 18,
+    "title": "What the Archive Has",
+    "summary": "The convoy is safe. Desmond waits for Camille to do the arithmetic, and she says something that is not in the record.",
+    "setting": "RFA_Archive_Theater",
+    "region": "Core",
+    "characters": [
+      "C_desmond_creel",
+      "C_camille_dupree",
+      "C_ruth_corbin"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "The theater is a busy landing field in clear, bright noon light under a deep blue sky. Projected families come down the ramps of the old painted passenger ships on every side, life-size, with blankets, bundles, a birdcage, a boy in an orange coat on his father's shoulders. They flow around the two students without seeing them. For real in the room, Desmond stands in front on the left and has turned his back on all of it to look at Camille. She's farther back on the right, small, and one gray dot hangs in the air by her shoulder.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Seen from Desmond's side. A woman with a blue suitcase crosses close in front. Past her, small, Camille talks to him with her eyes on the ground. The gray dot is at her shoulder.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Corbin, in front on the left, looks up from the open gray radio case with a strip of old paper in her fingers. Camille is a small figure at the back on the right and has already looked away.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Desmond, large in front on the left, has stopped moving. At the back on the right, small, Camille walks away toward the white table with her back to us. The gray dot stays where she was standing.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "open",
+      "visualPriority": "Hundreds of people arriving safely, and one man looking the other way at a woman and a gray dot.",
+      "readingFlow": "Drift down with the crowd from the top, settle on Desmond, then follow Camille as she gets smaller.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The upper three-fifths, no border. The crowd spills down the left margin of the page and thins out into white."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Below on the right, a small upright panel."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, wide, a step lower than panel 2 and partly on top of the thinning crowd."
+        },
+        {
+          "panel": 4,
+          "role": "quiet",
+          "scale": "medium",
+          "placement": "The bottom right corner, lower again."
+        }
+      ],
+      "lettering": {
+        "strategy": "Desmond's long balloon is in the blue sky at the upper left. Camille's balloons stay small and close to her small figure. The balloon for the question in panel 4 is at the far left.",
+        "reservedZone": "The blue sky at the top of panel 1."
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "If she turns one ship around, she could lose all of them. It's thirty-eight hundred people against two hundred. That's your kind of arithmetic. I keep waiting for you to do it."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "K-Three heard every word of that."
+      },
+      {
+        "handle": "@starsplit.ruth.corbin",
+        "text": "The archive has the station down as unknown."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "I know what it has."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "How?"
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Can we finish this, please?"
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "Projected into the room: the ships, the families and the gray dot. They're life-size and solid enough to act, with a slight cool blue edge, and they never notice the people in the room."
+      },
+      {
+        "text": "In the room for real: Desmond, Camille, Corbin, the table and the boxes. They have no blue edge and stand in plain white light."
+      },
+      {
+        "text": "Desmond wears his flight jacket open over his cadet uniform. Camille is in her neat cadet uniform with no coat."
+      },
+      {
+        "text": "Camille's trouble shows only in how she stands and where she looks. She's never close up on this page."
+      },
+      {
+        "text": "The dot is plain gray, with no lettering. All five boxes are open."
+      }
     ]
   },
   {
     "id": "RFA_DMC_I01_P19",
-    "summary": "The convoy reaches safety while the station's final status remains uncertain; the class names the Aegis dilemma: protection always creates an inside and an outside.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 19,
+    "title": "All Five",
+    "summary": "All five groups lived, and each became a Crown. The gray dot did not get a line.",
     "setting": "RFA_Archive_Theater",
     "region": "Core",
-    "factions": [
-      "F_Fleet_Academy",
-      "F_Aegis_Crown"
+    "characters": [
+      "C_desmond_creel",
+      "C_ruth_corbin",
+      "C_camille_dupree"
     ],
-    "charactersInline": [
+    "promptPanelMode": "clean",
+    "panelPlan": [
       {
-        "name": "Professor Lysa Corven",
-        "handle": "@starsplit.academy.lysa.corven"
+        "panel": 1,
+        "action": "The landing field is gone and the white room is back. Desmond, full length, sits on the theater steps with his elbows on his knees and looks up, worn out and half laughing.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "name": "Cadet Bex Orra",
-        "handle": "@starsplit.academy.bex.orra"
+        "panel": 2,
+        "action": "Five thin white lines of light rise from the five open boxes on the table's rim, climb the full height of the room, and end at the five Crown crests, shown in a row at one height on the high dark glass. Corbin stands at the left end of the table by the oak box and looks up along the lines. At the right, low and away from the table, one gray dot hangs with no line, and Camille stands beside it, small.",
+        "dialogueIndices": [
+          1
+        ]
       },
       {
-        "name": "Cadet Emil Soren",
-        "handle": "@starsplit.academy.emil.soren"
+        "panel": 3,
+        "action": "Corbin at the table, a hand on the oak box, turns from the crests to Desmond, who's come to stand across from her.",
+        "dialogueIndices": [
+          2
+        ]
       },
       {
-        "name": "Cadet Nara Vos",
-        "handle": "@starsplit.academy.nara.vos"
+        "panel": 4,
+        "action": "Camille, small at the back on the left, asks without coming closer. Corbin, in front on the right, looks around at her.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
+      },
+      {
+        "panel": 5,
+        "action": "The gray dot and Camille at the same height, seen from across the room. She's looking up at the crest farthest to the right, the paired shield arcs.",
+        "dialogueIndices": [
+          5
+        ]
       }
     ],
-    "panelPlan": [
-      "Projection shows thousands disembarking safely from the convoy.",
-      "A separate small icon for K-Three remains gray with status unknown.",
-      "Bex traces the convoy perimeter with a finger.",
-      "Emil looks toward the gray station marker.",
-      "Corven lets the boundary line remain after all other graphics fade."
-    ],
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "Five lines going all the way up, and a dot that stays where it is.",
+      "readingFlow": "Go down the tall narrow panel with Desmond, up and down the tall center, then down the right-hand column.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "The left column, very narrow and the full height of the page."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "The center, half the page wide, off the top and bottom edges."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top of the right-hand column."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Middle of the right-hand column."
+        },
+        {
+          "panel": 5,
+          "role": "quiet",
+          "scale": "small",
+          "placement": "Bottom of the right-hand column, mostly empty dark glass."
+        }
+      ],
+      "lettering": {
+        "strategy": "Desmond's balloon is at the top of the left column. Corbin's long balloon runs down the left edge of panel 2, clear of the five lines and the crests.",
+        "reservedZone": "The dark glass down the left edge of panel 2, outside the first line of light."
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.academy.bex.orra",
-        "speaker": "Bex",
-        "text": "If she breaks formation, she may lose everyone."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "All right, Professor. Who got it right? I've picked three of them today and I've been sorry every time."
       },
       {
-        "handle": "@starsplit.academy.emil.soren",
-        "speaker": "Emil",
-        "text": "So protection is just choosing the larger number?"
+        "handle": "@starsplit.ruth.corbin",
+        "text": "All five got through. Iona's people became the Aurelian Crown. Warren's are the Cerulean. Marian's are the Ember, Frank's are the Tempest, and Alma's are the Aegis."
       },
       {
-        "handle": "@starsplit.academy.nara.vos",
-        "speaker": "Nara",
-        "text": "No. It is choosing who is inside your promise."
+        "handle": "@starsplit.ruth.corbin",
+        "text": "People who counted everything raised children who counted everything. Give that a few generations and you've got a Crown."
       },
       {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "Aegis begins with duty: stand between danger and the vulnerable."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "What did Alma's people raise?"
       },
       {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "Its danger is forgetting that every shield draws a line."
+        "handle": "@starsplit.ruth.corbin",
+        "text": "Officers who'll put their ship between you and a gun."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "If you're in the convoy."
       }
     ],
     "directionInline": [
-      "Do not resolve K-Three's fate on this page. The ethical pressure comes from an incomplete outcome, exactly as the historical actors experienced it."
+      {
+        "text": "The crests are the five from the gallery, all one size: archive ring, beacon geometry, fire-forged metalwork, storm line, paired shield arcs. Each line of light is white and runs straight up from its own box, in the same left-to-right order."
+      },
+      {
+        "text": "The lines, the crests and the dot are projected. Everybody on the page is in the room for real."
+      },
+      {
+        "text": "Desmond wears his flight jacket open over his cadet uniform. Camille is in her neat cadet uniform with no coat."
+      }
     ],
-    "promptIncludeFactions": true
+    "continuityFrom": "RFA_DMC_I01_P18"
   },
   {
     "id": "RFA_DMC_I01_P20",
-    "summary": "Corven restores the five settlement models and reveals the answer to her opening question: all five survived, and their survival stances later hardened into the Five Crowns.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 20,
+    "title": "The Last Four",
+    "summary": "Corbin gives them a command of their own. Camille would leave the slow ships. Desmond would stay out there with them and tell them why.",
     "setting": "RFA_Archive_Theater",
     "region": "Core",
-    "factions": [
-      "F_Fleet_Academy"
+    "characters": [
+      "C_ruth_corbin",
+      "C_camille_dupree",
+      "C_desmond_creel"
     ],
-    "charactersInline": [
+    "promptPanelMode": "clean",
+    "panelPlan": [
       {
-        "name": "Professor Lysa Corven",
-        "handle": "@starsplit.academy.lysa.corven"
+        "panel": 1,
+        "action": "Seen from high above. The round white table is lit up as a map, with the five boxes pushed back to the rim. A green line of road crosses it and turns red at the far end. A cluster of small white lights runs along the green, with four more trailing well behind, and one red light sits off by itself. Corbin, at the left, is setting down the red one. Camille and Desmond lean in from opposite sides.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "name": "Cadet Kez Ardin",
-        "handle": "@starsplit.academy.kez.ardin"
+        "panel": 2,
+        "action": "Camille, on the left, bends over the table with a finger beside the four trailing lights, measuring the gap with her other hand. She's looking at the map.",
+        "dialogueIndices": [
+          1
+        ]
       },
       {
-        "name": "Cadet Tali Ren",
-        "handle": "@starsplit.academy.tali.ren"
+        "panel": 3,
+        "action": "Desmond, on the right, moves the leading lights along the green road with the side of one hand and plants his other fist beside the four slow ones. He speaks low and quick, looking down at the four.",
+        "dialogueIndices": [
+          2
+        ]
       },
       {
-        "name": "Cadet Emil Soren",
-        "handle": "@starsplit.academy.emil.soren"
+        "panel": 4,
+        "action": "Camille, eyes still on the map, puts her fingertip on the line where the green turns red.",
+        "dialogueIndices": [
+          3
+        ]
       },
       {
-        "name": "Cadet Bex Orra",
-        "handle": "@starsplit.academy.bex.orra"
-      },
-      {
-        "name": "Cadet Nara Vos",
-        "handle": "@starsplit.academy.nara.vos"
+        "panel": 5,
+        "action": "Across the lit table at eye level. Camille, on the left, has looked up from the map at Desmond. Desmond, on the right, looks back at her, his fist still beside the four small lights, which glow between them.",
+        "dialogueIndices": [
+          4
+        ]
       }
     ],
-    "panelPlan": [
-      "The five original settlement models reappear around the class.",
-      "Each grows a thin historical line forward through decades of isolation.",
-      "Only at the far end do the five mature Crown crests appear.",
-      "The cadets realize every line continues.",
-      "Corven stands inside the five converging histories."
-    ],
+    "pageLayout": {
+      "composition": "freeform",
+      "visualPriority": "Two faces over four small lights that are being left behind.",
+      "readingFlow": "Look down on the whole problem, go from her hand to his, a beat on the red end of the road, then up to their eyes.",
+      "primaryPanel": 5,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Upper left, the round table drawn as a large circle that breaks out of its panel at the top."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right, a tall panel fitted against the curve of the table."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Middle right, wide, under the curve and under panel 2."
+        },
+        {
+          "panel": 4,
+          "role": "detail",
+          "scale": "micro",
+          "placement": "Middle left, a small square tucked under the table circle and a step lower than panel 3, so the eye goes to it last before the big panel."
+        },
+        {
+          "panel": 5,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The bottom two-fifths of the page, off both sides and the bottom."
+        }
+      ],
+      "lettering": {
+        "strategy": "Corbin's balloon is at the top left, off the table. Desmond's long balloon is on the right-hand side of panel 3. In the last panel his balloon is high and to the right, clear of both faces and of the lights.",
+        "reservedZone": "The dim room above their heads in panel 5."
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.academy.kez.ardin",
-        "speaker": "Kez",
-        "text": "Which one was it?"
+        "handle": "@starsplit.ruth.corbin",
+        "text": "Your turn. There's a ship out there that won't answer, and a convoy of families behind you. The road closes in ten minutes. Desmond, you're in command. Camille, you've got the map."
       },
       {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "All five."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "The last four are too slow. If we wait for them, the road closes on everybody."
       },
       {
-        "handle": "@starsplit.academy.tali.ren",
-        "speaker": "Tali",
-        "text": "You said one emergency."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Send the fast ones through. I'll stay with the four. Keep calling that ship, and get me the slow ones on the radio. I want to tell them myself."
       },
       {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "It was."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Tell them what? You'll be shut out here with them."
       },
       {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "Five communities survived the same civilizational failure by learning different lessons from it."
-      },
-      {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "Isolation turned stances into institutions. Institutions into sovereignty. Later, we called them Crowns."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "That's what I'm going to tell them."
       }
     ],
     "directionInline": [
-      "This is the reveal. The historical lines should not imply these five case studies are the literal sole founders of each Crown; present them as representative archive cases feeding wider traditions."
-    ]
+      {
+        "text": "Desmond wears his flight jacket open over his cadet uniform. Camille is in her neat cadet uniform with no coat."
+      }
+    ],
+    "continuityFrom": "RFA_DMC_I01_P19"
   },
   {
     "id": "RFA_DMC_I01_P21",
-    "summary": "Back in seminar, Corven gives the cadets a mature Fleet command problem; instead of choosing one Crown answer, they begin asking the different questions each tradition preserves.",
-    "setting": "RFA_Doctrine_Seminar",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 21,
+    "title": "Thinking About Lunch",
+    "summary": "Desmond asks why they keep all five Crowns. Camille asks about the places that never got one, and dodges.",
+    "setting": "RFA_Archive_Theater",
     "region": "Core",
-    "factions": [
-      "F_Fleet_Academy"
+    "characters": [
+      "C_desmond_creel",
+      "C_ruth_corbin",
+      "C_camille_dupree"
     ],
-    "charactersInline": [
+    "promptPanelMode": "clean",
+    "panelPlan": [
       {
-        "name": "Professor Lysa Corven",
-        "handle": "@starsplit.academy.lysa.corven"
+        "panel": 1,
+        "action": "The record is over. The table is dark, and plain white light fills the round room. Desmond sits on the table's edge, boots swinging. Corbin slides the black lacquered box into an open drawer in the curved wall. The white box and the gray box are still on the table. Camille, at the back by the steps, is putting on her long deep-blue coat.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "name": "Cadet Kez Ardin",
-        "handle": "@starsplit.academy.kez.ardin"
+        "panel": 2,
+        "action": "Corbin, the scuffed white box in her arms on its way to its drawer, answers Desmond with a dry look.",
+        "dialogueIndices": [
+          1
+        ]
       },
       {
-        "name": "Cadet Tali Ren",
-        "handle": "@starsplit.academy.tali.ren"
+        "panel": 3,
+        "action": "Corbin has the last box, the gray tin one, in both hands, and has stopped with it halfway off the table. She looks over at Camille. Camille, small in the background at the foot of the steps, has her back to us.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
       },
       {
-        "name": "Cadet Emil Soren",
-        "handle": "@starsplit.academy.emil.soren"
-      },
-      {
-        "name": "Cadet Bex Orra",
-        "handle": "@starsplit.academy.bex.orra"
-      },
-      {
-        "name": "Cadet Nara Vos",
-        "handle": "@starsplit.academy.nara.vos"
+        "panel": 4,
+        "action": "Camille, small on the left at the top of the steps, buttons her coat and looks at the door. Desmond, large in front on the right, has slid off the table and is looking at her, not smiling.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
       }
     ],
-    "panelPlan": [
-      "A mature Fleet scenario appears: unidentified contact, refugee convoy, failing beacon, incomplete legal authority and a corridor about to close.",
-      "Kez starts to point at the intercept vector, then stops.",
-      "Tali opens the sensor-confidence layer.",
-      "Bex opens convoy endurance; Emil opens authority; Nara marks civilians outside the current protection radius.",
-      "The table fills with questions rather than one highlighted solution."
-    ],
+    "pageLayout": {
+      "composition": "quiet",
+      "visualPriority": "A tidied-up white room, and the one box that has not been put away.",
+      "readingFlow": "Left to right along the top, then left to right along the bottom.",
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Upper left, a big square."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right, a narrow upright panel the same height as panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, a narrow upright panel."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Lower right, a big square the same size as panel 1, so the four panels turn like a pinwheel around the middle of the page."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "wide even gutters",
+          "purpose": "a calm page before the next one"
+        }
+      ],
+      "lettering": {
+        "strategy": "Camille's balloon in panel 3 is near her small figure at the back, and Corbin's is close to the box. Keep a clear space between Camille's line and Desmond's in the last panel.",
+        "reservedZone": "The bare white walls."
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "Unknown contact. Failing beacon. Civilian convoy. Corridor closes in eleven minutes."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "All five of those people got somebody killed. Why keep all five? They can't agree on lunch."
       },
       {
-        "handle": "@starsplit.academy.kez.ardin",
-        "speaker": "Kez",
-        "text": "What happens if we wait?"
+        "handle": "@starsplit.ruth.corbin",
+        "text": "Each of them remembers something that nearly finished us. I'd sooner have five of them arguing than find out which one we forgot."
       },
       {
-        "handle": "@starsplit.academy.tali.ren",
-        "speaker": "Tali",
-        "text": "What do we actually know?"
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "What about the places that never got a Crown?"
       },
       {
-        "handle": "@starsplit.academy.emil.soren",
-        "speaker": "Emil",
-        "text": "Who can commit the convoy to a new route?"
+        "handle": "@starsplit.ruth.corbin",
+        "text": "Did you have one in mind?"
       },
       {
-        "handle": "@starsplit.academy.bex.orra",
-        "speaker": "Bex",
-        "text": "What breaks if we move it?"
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "I'm thinking about lunch."
       },
       {
-        "handle": "@starsplit.academy.nara.vos",
-        "speaker": "Nara",
-        "text": "Who is outside the protection plan?"
-      },
-      {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "Better."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "No, you're not."
       }
     ],
     "directionInline": [
-      "The point is not that each student now 'belongs' to one Crown. They are learning to deliberately invoke multiple lenses before an irreversible decision."
-    ]
+      {
+        "text": "Desmond wears his flight jacket. No projection is running."
+      }
+    ],
+    "continuityFrom": "RFA_DMC_I01_P20"
   },
   {
     "id": "RFA_DMC_I01_P22",
-    "summary": "Corven states the doctrine plainly: the Crowns are preserved because no single survival truth is sufficient to govern civilization, and each becomes dangerous when universalized.",
-    "setting": "RFA_Doctrine_Seminar",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 22,
+    "title": "Eleven of Them",
+    "summary": "In the gallery Desmond asks, and Camille tells them who came out of K-Three.",
+    "setting": "RFA_Crown_Gallery",
     "region": "Core",
-    "factions": [
-      "F_Fleet_Academy"
+    "characters": [
+      "C_camille_dupree",
+      "C_desmond_creel",
+      "C_ruth_corbin"
     ],
-    "charactersInline": [
+    "promptPanelMode": "clean",
+    "panelPlan": [
       {
-        "name": "Professor Lysa Corven",
-        "handle": "@starsplit.academy.lysa.corven"
+        "panel": 1,
+        "action": "The long gallery seen from the classroom end, with the glass on the left now, bright with sun and docks, and the five crests in a line down the right wall. The nearest crest, large, is the paired shield arcs of the Aegis. Camille has stopped right under it in her long blue coat. Desmond has walked back to her from farther down the hall and stands in front of her, his hand still half out from calling her. The hall is nearly empty.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "name": "Cadet Emil Soren",
-        "handle": "@starsplit.academy.emil.soren"
+        "panel": 2,
+        "action": "Camille looks at the floor between them. Behind her, Corbin has come out of the door at this end of the hall with the gray tin box under her arm, and stands still.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
       },
       {
-        "name": "Cadet Kez Ardin",
-        "handle": "@starsplit.academy.kez.ardin"
+        "panel": 3,
+        "action": "Camille, close at last, from the front, larger than anybody has been on this page. White sunlight is on one side of her face. She's looking straight at Desmond, dry-eyed and steady.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Desmond has taken it in. He's looking down and away, one hand at the back of his neck.",
+        "dialogueIndices": [
+          4
+        ]
+      },
+      {
+        "panel": 5,
+        "action": "Camille and Desmond stand side by side in front, turned to look back. Behind them, between their shoulders, Corbin asks her question with the plain gray tin box still under her arm.",
+        "dialogueIndices": [
+          5
+        ]
       }
     ],
-    "panelPlan": [
-      "Corven turns off the tactical outcome and leaves only the five question markers.",
-      "The five Crown crests appear above them, equal and incomplete.",
-      "Emil looks from one crest to another.",
-      "Kez sits back, no longer trying to pick a winner."
-    ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "Camille's face, close up for the first time since the last box was opened.",
+      "readingFlow": "Down the hall to the two of them, a short exchange, then stop at her face. The last two panels let it land.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, a tall panel two-fifths of the page wide, off the top and left edges."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right, beside panel 1 and shorter than it."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The center and right, from under panel 2 to below the middle of the page, borderless on its right side."
+        },
+        {
+          "panel": 4,
+          "role": "quiet",
+          "scale": "small",
+          "placement": "Lower left, a small panel under panel 1."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom right, wide, under panel 3."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "around panel 4",
+          "purpose": "his silence before the next line"
+        }
+      ],
+      "lettering": {
+        "strategy": "Camille's long balloon in panel 3 is in the bright glass on the left side of the panel, clear of her face. Everything else on the page is short.",
+        "reservedZone": "The sunlit glass to the left of her face in panel 3."
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.academy.emil.soren",
-        "speaker": "Emil",
-        "text": "So the doctrine says all five are right?"
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "You quit arguing before we even got to that convoy. You knew it was coming."
       },
       {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "No."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Eleven of them got out. From K-Three."
       },
       {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "It says no single truth of survival is sufficient to govern civilization."
+        "handle": "@starsplit.ruth.corbin",
+        "text": "That isn't in the archive."
       },
       {
-        "handle": "@starsplit.academy.kez.ardin",
-        "speaker": "Kez",
-        "text": "Why keep the Crowns at all?"
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Nobody asked us. At home we say we're from Meridian, and that's as far as it goes. My grandmother's grandmother was nine. She sat by the radio and listened to that convoy go by."
       },
       {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "Because each remembers a failure the others are capable of forgetting."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "And I told you to do the arithmetic."
       },
       {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "Many Crowns is not agreement. It is institutionalized incompleteness."
+        "handle": "@starsplit.ruth.corbin",
+        "text": "Would you write it down?"
       }
     ],
     "directionInline": [
-      "Treat this as the intellectual center of the issue, but keep it visually simple and human. The doctrine is a constraint on certainty, not a mystical revelation."
+      {
+        "text": "Desmond wears his flight jacket. Camille has her long deep-blue uniform coat on. Corbin is in her navy instructor's coat."
+      },
+      {
+        "text": "This is the same hall as page 3, seen from the other end. There's no picture of the past here. Stay on the three of them."
+      }
     ]
   },
   {
     "id": "RFA_DMC_I01_P23",
-    "summary": "Walking back through the Crown Gallery, the cadets now read the crests as warnings as well as traditions; Corven gives them the practical duty the doctrine imposes.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 23,
+    "title": "Her Name",
+    "summary": "Camille writes down the name of a nine-year-old girl who heard the convoy go by.",
     "setting": "RFA_Crown_Gallery",
     "region": "Core",
-    "factions": [
-      "F_Fleet_Academy"
+    "characters": [
+      "C_desmond_creel",
+      "C_camille_dupree",
+      "C_ruth_corbin"
     ],
-    "charactersInline": [
+    "promptPanelMode": "clean",
+    "panelPlan": [
       {
-        "name": "Professor Lysa Corven",
-        "handle": "@starsplit.academy.lysa.corven"
-      },
-      {
-        "name": "Cadet Kez Ardin",
-        "handle": "@starsplit.academy.kez.ardin"
-      },
-      {
-        "name": "Cadet Tali Ren",
-        "handle": "@starsplit.academy.tali.ren"
-      },
-      {
-        "name": "Cadet Emil Soren",
-        "handle": "@starsplit.academy.emil.soren"
-      },
-      {
-        "name": "Cadet Bex Orra",
-        "handle": "@starsplit.academy.bex.orra"
-      },
-      {
-        "name": "Cadet Nara Vos",
-        "handle": "@starsplit.academy.nara.vos"
+        "panel": 1,
+        "action": "One picture. Camille, in her long blue coat, has a small blank white card flat against the tall gallery glass and has just put her pen to it. Desmond stands at her left in his flight jacket, holding the gray tin box open for her in both arms, old papers inside it. He's looking at her, not at the box. Corbin, tall, with silver-threaded dark hair and her navy coat, waits two steps behind them on the right with her empty hands folded. Beyond the glass, in black space and hard white sunlight, four Fleet ships in blue, white and gold are leaving the docks, large and close, and the last and slowest of them is just passing the card. The far end of the line of crests shows at the edge of the hall.",
+        "dialogueIndices": [
+          0,
+          1,
+          2,
+          3
+        ]
       }
     ],
-    "panelPlan": [
-      "The same gallery composition as Page 1, now seen from the opposite direction.",
-      "Cadets pass beneath each crest without grouping themselves by it.",
-      "Bex glances back at the Aegis shield motif; Kez at the Tempest storm-line; Tali at Cerulean beacon geometry.",
-      "Corven continues walking instead of stopping beneath any one emblem."
-    ],
+    "pageLayout": {
+      "composition": "splash",
+      "visualPriority": "A small white card with big ships going by behind it, and the hand that has started to write on it.",
+      "readingFlow": "Come in at the top with Camille and Corbin talking, go down to Desmond, and end at the hand and the card.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "The full page, off all four edges. The glass takes up two-thirds of the picture, the card and hand are just below the center, and the three people stand in the lower half."
+        }
+      ],
+      "lettering": {
+        "strategy": "Camille's first line and Corbin's reply are at the top, over black space. Desmond's question is at the left, above his head. Camille's last balloon is lowest, to the right of her hand and clear of the card. The card itself has no readable writing.",
+        "reservedZone": "The black space above the ships."
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "Your duty is not to defend a Crown."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "What do I put?"
       },
       {
-        "handle": "@starsplit.academy.kez.ardin",
-        "speaker": "Kez",
-        "text": "That sounds like something the Crowns would object to."
+        "handle": "@starsplit.ruth.corbin",
+        "text": "Her name. After that, whatever your family told you."
       },
       {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "Frequently."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Was she angry at them?"
       },
       {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "Your duty is to notice what everyone else has stopped seeing."
-      },
-      {
-        "handle": "@starsplit.academy.nara.vos",
-        "speaker": "Nara",
-        "text": "Including your own side."
-      },
-      {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "Your own side first."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "All her life. But she said the woman on the radio told them who she was. She thought that was decent."
       }
     ],
     "directionInline": [
-      "Mirror Page 1 without repeating it exactly. The change is interpretive: the same crests now read as disciplined dissent rather than five competing brands."
-    ]
-  },
-  {
-    "id": "RFA_DMC_I01_P24",
-    "summary": "The lesson ends overlooking active Fleet departures; Corven connects Many Crowns to Reach and Resolve and points the course toward the harder question of how the five surviving traditions learned to share one Fleet.",
-    "setting": "RFA_Crown_Gallery",
-    "region": "Core",
-    "factions": [
-      "F_Fleet_Academy"
-    ],
-    "charactersInline": [
       {
-        "name": "Professor Lysa Corven",
-        "handle": "@starsplit.academy.lysa.corven"
-      },
-      {
-        "name": "Cadet Kez Ardin",
-        "handle": "@starsplit.academy.kez.ardin"
-      },
-      {
-        "name": "Cadet Tali Ren",
-        "handle": "@starsplit.academy.tali.ren"
-      },
-      {
-        "name": "Cadet Emil Soren",
-        "handle": "@starsplit.academy.emil.soren"
-      },
-      {
-        "name": "Cadet Bex Orra",
-        "handle": "@starsplit.academy.bex.orra"
-      },
-      {
-        "name": "Cadet Nara Vos",
-        "handle": "@starsplit.academy.nara.vos"
+        "text": "Desmond wears his flight jacket. Camille has her long deep-blue uniform coat on. Corbin is in her navy instructor's coat."
       }
     ],
-    "panelPlan": [
-      "Cadets stop at a gallery window overlooking multiple Fleet ships departing in disciplined traffic.",
-      "The five crests reflect faintly in the glass but the ships share one Fleet visual grammar.",
-      "Kez looks toward Corven with one last question.",
-      "Final wide: ships separate into different routes while remaining part of the same traffic picture."
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "Reach tells us to reconnect what was broken."
-      },
-      {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "Resolve tells us what we owe the people who survived it."
-      },
-      {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "Many Crowns tells us not to mistake one answer for all of them."
-      },
-      {
-        "handle": "@starsplit.academy.kez.ardin",
-        "speaker": "Kez",
-        "text": "And when the five answers contradict each other?"
-      },
-      {
-        "handle": "@starsplit.academy.lysa.corven",
-        "speaker": "Corven",
-        "text": "Tomorrow's lesson."
-      }
-    ],
-    "directionInline": [
-      "End on active Fleet service rather than ceremony. The shared Fleet is the practical result of preserving disagreement inside a common purpose."
-    ]
+    "continuityFrom": "RFA_DMC_I01_P22"
   }
 ]

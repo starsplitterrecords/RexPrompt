@@ -1,7 +1,146 @@
 [
   {
+    "id": "SDS_S1E05_P09",
+    "summary": "The call Astra promised to be on. Central, a cheerful voice from a desk speaker, asks which mood grew the sample and which one the crew could have more often. Astra hangs up.",
+    "setting": "SDS_Lab_Work_Area",
+    "characters": [
+      "SDS_Astra",
+      "SDS_Mira"
+    ],
+    "panelPlan": [
+      {
+        "text": "PANEL 1 — WIDE, across the lab bench in the morning. Astra, at left, and Mira, at right, sit on stools either side of a small round desk speaker with one green light, their chairs pulled in close to it, both on their best behavior. Mira has her sample vial ready and a page of notes. The planet's bright day side fills the lab's glass behind them."
+      },
+      {
+        "text": "PANEL 2 — MEDIUM on Mira, leaning toward the speaker, answering exactly what she was asked, one finger marking each fact on the bench top."
+      },
+      {
+        "text": "PANEL 3 — EXTREME CLOSE on the desk speaker from bench height, big and friendly in the frame, its one green light bright. Mira and Astra are soft shapes behind it, both leaning back an inch."
+      },
+      {
+        "text": "PANEL 4 — MEDIUM, low. Astra leans in over the speaker, both palms on the bench, polite and finished being polite."
+      },
+      {
+        "text": "PANEL 5 — CLOSE TWO-SHOT over the top of the speaker. Astra and Mira look at each other, eyebrows up, neither believing what they just heard. The green light glows between them."
+      },
+      {
+        "text": "PANEL 6 — LARGE, from above. Astra's finger comes down on the speaker's button while she looks Mira straight in the eye. Mira looks at the perfectly healthy green light, then at Astra, and starts to smile."
+      }
+    ],
+    "dialogueInline": [
+      {
+        "speaker": "CENTRAL (speaker)",
+        "text": "We're so excited about your sample! Quick question. What mood was the station in when it formed?",
+        "subtext": "Panel 1"
+      },
+      {
+        "handle": "@sds.Mira",
+        "speaker": "Mira Klare",
+        "text": "It was on a cable. Under a table. During a meeting.",
+        "subtext": "Panel 2"
+      },
+      {
+        "speaker": "CENTRAL (speaker)",
+        "text": "Wonderful. Would you say that meeting was tense, or very tense?",
+        "subtext": "Panel 3"
+      },
+      {
+        "handle": "@sds.Astra",
+        "speaker": "Astra Vega",
+        "text": "Mira tests samples. Ask her about the samples.",
+        "subtext": "Panel 4"
+      },
+      {
+        "speaker": "CENTRAL (speaker)",
+        "text": "We will! And if you could get one mood to happen more often, which would it be?",
+        "subtext": "Panel 5"
+      },
+      {
+        "handle": "@sds.Astra",
+        "speaker": "Astra Vega",
+        "text": "You're breaking up, Central.",
+        "subtext": "Panel 6"
+      },
+      {
+        "handle": "@sds.Mira",
+        "speaker": "Mira Klare",
+        "text": "They're not breaking up.",
+        "subtext": "Panel 6"
+      },
+      {
+        "handle": "@sds.Astra",
+        "speaker": "Astra Vega",
+        "text": "They're about to.",
+        "subtext": "Panel 6"
+      }
+    ],
+    "dialogueSource": "scene-dialogue overlay",
+    "promptSuppress": [
+      "summary"
+    ],
+    "promptCharacterMode": "cast",
+    "pageLayout": {
+      "composition": "grid",
+      "visualPriority": "IMAGE: Astra's finger coming down on the button of a speaker that is working perfectly, while she looks at Mira. She keeps her promise by hanging up.",
+      "readingFlow": "The two of them and the speaker open the page wide. A two-by-two block of talk follows, questions and answers trading sides, the speaker itself the closest thing in it. The hang-up takes the bottom third.",
+      "primaryPanel": 6,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top, wide: the bench, the speaker between the two of them."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Second row left: Mira answering."
+        },
+        {
+          "panel": 3,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Second row right: the speaker, very close."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Third row left: Astra leaning in."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Third row right: the look over the speaker."
+        },
+        {
+          "panel": 6,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Bottom third: Astra's finger on the button, Mira beginning to smile."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "glass above the bench in panel 1",
+          "purpose": "Central's opening question"
+        },
+        {
+          "where": "bench top around the speaker in panel 6",
+          "purpose": "three short balloons, Astra, Mira, Astra"
+        }
+      ],
+      "lettering": {
+        "strategy": "Central speaks from the speaker in a rounded balloon with a jagged tail to the green light. No face or logo for Central."
+      }
+    },
+    "page": 1
+  },
+  {
     "id": "SDS_S1E05_P01",
-    "summary": "Primary composition: 4-panel page in Main Bullpen / Admin Hub. Opening image: every terminal in the bullpen chimes at once in the middle of ordinary work. Middle image: Astra recognizes the threat before anyone stops working. Closing image: the label printer starts running on its own.",
+    "summary": "Every terminal chimes at once: Central has decided Stardust is a resource-efficiency site. The label printer starts without waiting for anybody.",
     "setting": "SDS_Admin_Hub",
     "characters": [
       "SDS_Pixa",
@@ -11,13 +150,13 @@
     ],
     "panelPlan": [
       {
-        "text": "PANEL 1 — EXTREME WIDE, high angle over the operations bullpen in the morning. Every terminal chimes at once and a dozen heads turn toward a dozen screens, while normal work continues underneath: a cart of parts rolling, a printer warming up, coworkers mid-sip. No text on the screens. The long viewport shows the planet's bright morning day side. Pixa hovers near the printers."
+        "text": "PANEL 1 — EXTREME WIDE, high angle over the operations bullpen in the morning. Every terminal chimes at once and a dozen heads turn toward a dozen screens, while normal work continues underneath: a cart of parts rolling, a printer warming up, coworkers mid-sip. No text on the screens. The long viewport shows the planet's bright morning day side. Pixa stands near the printers."
       },
       {
-        "text": "PANEL 2 — MEDIUM. Pixa stands beside the first strip of freshly printed category stickers as the label printer keeps running, a ribbon of small bright labels curling over the tray toward the floor."
+        "text": "PANEL 2 — MEDIUM TWO-SHOT. Astra, at left, has stopped with her cup halfway to her mouth and a stack of work orders under one arm. Pixa, beside her at the label printer, lifts the first strip of small bright stickers out of the tray to show her."
       },
       {
-        "text": "PANEL 3 — CLOSE. Astra freezes mid-coffee, cup at her lips, ordinary work orders still tucked under one arm, eyes on the nearest banner. Glorp, at the next desk, reads aloud."
+        "text": "PANEL 3 — CLOSE on Glorp at the next desk, leaning into his monitor with real interest, one pink finger following a branching list down the glass."
       },
       {
         "text": "PANEL 4 — MEDIUM WIDE. Glorp reads the growing classification tree on his monitor, branch after branch, while Jax, leaning on the printer with his metal forearm, watches it produce more labels than anyone asked for; the sticker ribbon has reached his boots. The ribbon runs off the right edge of the panel."
@@ -63,7 +202,7 @@
     "pageLayout": {
       "composition": "open",
       "visualPriority": "IMAGE: a whole bullpen of terminals chiming at once while the morning goes on underneath. The corporation arrives everywhere at the same moment, and nobody stops working.",
-      "readingFlow": "The bullpen runs borderless across the top half so the chime across every terminal reads as one event. Below it, a medium of Pixa and the printer and a close-up of Astra's frozen coffee. A wide panel along the bottom follows the sticker ribbon from Glorp's screen to Jax's boots and off the page.",
+      "readingFlow": "The bullpen runs borderless across the top half so the chime across every terminal reads as one event. Below it, Astra and Pixa at the printer and a close-up of Glorp's delight. A wide panel along the bottom follows the sticker ribbon from Glorp's screen to Jax's boots and off the page.",
       "primaryPanel": 1,
       "panels": [
         {
@@ -76,13 +215,13 @@
           "panel": 2,
           "role": "supporting",
           "scale": "small",
-          "placement": "Middle left: Pixa and the first sticker strip."
+          "placement": "Middle left: Astra with her cup, Pixa holding up the first sticker strip."
         },
         {
           "panel": 3,
           "role": "detail",
           "scale": "small",
-          "placement": "Middle right: Astra frozen mid-coffee."
+          "placement": "Middle right: Glorp following the list down his screen."
         },
         {
           "panel": 4,
@@ -100,11 +239,12 @@
       "lettering": {
         "strategy": "No text on the screens; keep the stickers blank."
       }
-    }
+    },
+    "page": 2
   },
   {
     "id": "SDS_S1E05_P02",
-    "summary": "Primary composition: 5-panel page in Maintenance Bay. Opening image: the ordinary temporary repair is already underway. Middle image: pilot eligibility appears beside the real eighteen-day part delay. Closing image: Zib catches Astra considering the temptation without needing her to say it.",
+    "summary": "Zib checks the temporary brace. Central wants the crew to collect Mira's residue, and saying yes would get the bracket request looked at sooner. Astra and Zib are both tempted.",
     "setting": "SDS_Maintenance_Bay",
     "characters": [
       "SDS_Mira",
@@ -117,10 +257,10 @@
         "text": "PANEL 1 — WIDE, eye level in the maintenance bay. Zib has the coolant-balancing unit open for its routine temporary-repair check, head and arm inside the housing; the replacement-part tag is clipped to the housing beside the yellow TEMPORARY tag from the brace repair. Morning light from the round viewport over the bench."
       },
       {
-        "text": "PANEL 2 — MEDIUM, over the exposed unit. Mira and Astra read the new resource-positive classification on Astra's tablet beside the open wall while Zib keeps working below them; Pixa hovers at Astra's shoulder."
+        "text": "PANEL 2 — MEDIUM, over the exposed unit. Pixa, standing with a small blue readout over her open palm, gives them Central's offer. Mira and Astra listen from the open wall while Zib keeps working below them, one ear turned."
       },
       {
-        "text": "PANEL 3 — MEDIUM. Pixa opens the pilot-benefits section on a compact projection held off to one side, without obscuring the equipment; Mira reads it with her arms folded, one eyebrow up."
+        "text": "PANEL 3 — MEDIUM on Mira, arms folded, one eyebrow up, looking from Pixa's readout to the empty hook on the wall where the new part should hang."
       },
       {
         "text": "PANEL 4 — LARGE, CLOSE, low across the housing. The physical replacement-part tag and its eighteen-day ETA fill the foreground, sharp and readable, while Astra's reaction sits beyond it in soft focus: lips pressed, eyes on the number. Lived-in detail: the old nineteen on the tag crossed out by hand, eighteen written beside it."
@@ -139,7 +279,7 @@
       {
         "handle": "@sds.Pixa",
         "speaker": "Pixa",
-        "text": "If we join the pilot, they'll look at the part request sooner. They won't promise anything.",
+        "text": "They want us to collect Mira's residue for them. If we say yes, they'll look at the bracket request sooner. They won't promise anything.",
         "subtext": "Panel 2"
       },
       {
@@ -169,7 +309,7 @@
     "pageLayout": {
       "composition": "asymmetric",
       "visualPriority": "IMAGE: a paper tag with nineteen crossed out and eighteen written in by hand, hanging in the foreground while Astra weighs a corporate pilot behind it. One day of progress, done in pen.",
-      "readingFlow": "A wide bay panel and two quick reading panels fill the upper half. The tag close-up takes the lower left, larger than anything else on the page, and Zib's look from inside the wall answers it at lower right.",
+      "readingFlow": "A wide bay panel and two quick talking panels fill the upper half. The tag close-up takes the lower left, larger than anything else on the page, and Zib's look from inside the wall answers it at lower right.",
       "primaryPanel": 4,
       "panels": [
         {
@@ -182,13 +322,13 @@
           "panel": 2,
           "role": "supporting",
           "scale": "small",
-          "placement": "Middle left: Mira and Astra reading above Zib."
+          "placement": "Middle left: Pixa with the offer, Mira and Astra above Zib."
         },
         {
           "panel": 3,
           "role": "supporting",
           "scale": "small",
-          "placement": "Middle right: Pixa's compact projection off to one side."
+          "placement": "Middle right: Mira, arms folded, by the empty hook."
         },
         {
           "panel": 4,
@@ -212,11 +352,12 @@
       "lettering": {
         "strategy": "Keep the tag and its handwritten correction completely clear of balloons."
       }
-    }
+    },
+    "page": 3
   },
   {
     "id": "SDS_S1E05_P03",
-    "summary": "Primary composition: 6-panel page in Main Bullpen / Admin Hub. Opening image: Astra returns from the maintenance bay with the eighteen-day replacement-part ETA still open on her slate just as delivery drones arrive with passive-recovery containers. Middle image: Pixa explains that accepting the limited pilot opens an expedited procurement review, not a guaranteed shipment. Closing image: Astra authorizes the pilot only after writing a local boundary across the top of the acceptance screen.",
+    "summary": "Drones deliver the collection bins before anyone has picked a place for them. Astra agrees to a limited pilot to get the part. Zib keeps the bins off the bench, and Astra says nobody writes down feelings.",
     "setting": "SDS_Admin_Hub",
     "characters": [
       "SDS_Astra",
@@ -230,19 +371,19 @@
         "text": "PANEL 1 — WIDE, eye level in the admin hub. Astra returns from the maintenance bay with the eighteen-day replacement-part ETA still open on her slate as small delivery drones arrive through the hub door with passive-recovery containers, setting them down in a neat row like ducklings. Lived-in detail: one drone carries a dented corner from years of doorframes."
       },
       {
-        "text": "PANEL 2 — CLOSE. Jax looks from the containers to Astra's maintenance slate and back, eyebrows climbing."
+        "text": "PANEL 2 — CLOSE on Jax, half turned out of the way of a passing drone, looking from the growing row of containers to Astra."
       },
       {
-        "text": "PANEL 3 — MEDIUM. Pixa displays the actual benefit in plain terms: expedited procurement review becomes available to active pilot sites; no shipment or outcome is guaranteed. The projection is small and honest."
+        "text": "PANEL 3 — MEDIUM. Pixa stands beside Astra and tells her gently, hands folded, while another container lands behind them."
       },
       {
-        "text": "PANEL 4 — MEDIUM, over Glorp's shoulder. Glorp opens the acceptance screen at Astra's terminal. In the background Zib stands with his hands in his vest pockets and does not touch the containers."
+        "text": "PANEL 4 — MEDIUM, over Glorp's shoulder. Glorp has the form open at Astra's desk, his finger stopped beside one empty box. He looks up at her, troubled."
       },
       {
-        "text": "PANEL 5 — EXTREME CLOSE on the stylus. Astra adds one short handwritten line of her own above her signature, too small to read. Zib's line comes from beside her."
+        "text": "PANEL 5 — MEDIUM, low. Zib stands square in the maintenance-bay doorway with his hands in his vest pockets, blocking a small drone that is trying to carry the last container in past him."
       },
       {
-        "text": "PANEL 6 — MEDIUM WIDE. Astra accepts the limited pilot with one tap, then looks at the row of containers. The containers are now their problem because she chose them; she holds that knowledge in her face without flinching. Morning light from the long viewport across the row."
+        "text": "PANEL 6 — MEDIUM WIDE. Astra signs with one short stroke, standing, then looks at the row of containers that are hers now. Glorp, beside her, watches the empty box stay empty. Clear morning light from the long viewport."
       }
     ],
     "dialogueInline": [
@@ -261,13 +402,13 @@
       {
         "handle": "@sds.Pixa",
         "speaker": "Pixa",
-        "text": "The acceptance opens a review. It does not mean a shipment is on its way.",
+        "text": "It's a trial run. At the end, they decide what this station is for.",
         "subtext": "Panel 3"
       },
       {
         "handle": "@sds.Glorp",
         "speaker": "Glorp",
-        "text": "The new form asks for staff-condition context.",
+        "text": "The form has a box for how everybody's feeling.",
         "subtext": "Panel 4"
       },
       {
@@ -290,45 +431,46 @@
     "promptCharacterMode": "cast",
     "pageLayout": {
       "composition": "montage",
-      "visualPriority": "IMAGE: a row of corporate collection containers set down by drones in the middle of the bullpen like new arrivals nobody ordered. Then Astra's handwriting deciding how they will be used.",
-      "readingFlow": "The drone arrival runs wide across the top. A cluster of small panels follows: Jax's double take, Pixa's plain benefit, Glorp's acceptance screen. The extreme close-up of Astra's handwritten condition is set large in the lower half, and a wide final panel shows the containers as hers.",
-      "primaryPanel": 5,
+      "visualPriority": "IMAGE: small drones setting a row of corporate collection containers down in the middle of the bullpen like ducklings nobody ordered. Astra has just agreed to them.",
+      "readingFlow": "The delivery fills the top two fifths. Jax's double take cuts into its lower right corner. Pixa's warning and Glorp's empty box sit side by side below. Zib in the doorway stands tall at lower left, and Astra signing closes the page beside him.",
+      "primaryPanel": 1,
       "panels": [
         {
           "panel": 1,
-          "role": "supporting",
-          "scale": "medium",
-          "placement": "Wide top: drones setting down the containers."
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Top two fifths, running off the left edge: the drones, the containers, Astra coming in with her slate."
         },
         {
           "panel": 2,
-          "role": "detail",
+          "role": "inset",
           "scale": "small",
-          "placement": "Small, under the top left: Jax's double take."
+          "insetOf": 1,
+          "placement": "Set into the lower right corner of panel 1: Jax's double take."
         },
         {
           "panel": 3,
           "role": "supporting",
           "scale": "small",
-          "placement": "Small, center: Pixa's plain projection."
+          "placement": "Middle left: Pixa telling Astra."
         },
         {
           "panel": 4,
           "role": "supporting",
           "scale": "small",
-          "placement": "Small, right: Glorp at the acceptance screen, Zib's hands in his pockets."
+          "placement": "Middle right: Glorp's finger at the empty box."
         },
         {
           "panel": 5,
-          "role": "dominant",
-          "scale": "large",
-          "placement": "Lower half left: the stylus adding Astra's short handwritten line above her signature."
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, tall and narrow: Zib blocking the doorway."
         },
         {
           "panel": 6,
           "role": "supporting",
           "scale": "medium",
-          "placement": "Lower half right: Astra and the row of containers."
+          "placement": "Lower right, wide: Astra signing, the row of containers beyond."
         }
       ],
       "negativeSpace": [
@@ -338,13 +480,14 @@
         }
       ],
       "lettering": {
-        "strategy": "Astra's handwritten line stays too small to read; keep balloons off it."
+        "strategy": "Containers, form and slate carry no readable words."
       }
-    }
+    },
+    "page": 4
   },
   {
     "id": "SDS_S1E05_P04",
-    "summary": "Primary composition: 4-panel page in Lab Work Area. Opening image: Astra admits why she accepted the pilot. Middle image: Mira tells her what the feasibility call was really about: Central read the inspector's report and wants to know what mood grows the most material. Closing image: the two of them agree on what they will and won't measure, with the samples between them.",
+    "summary": "In the lab, Astra admits why she said yes. Mira tells her Central called back after she hung up and asked three more times what mood they were in.",
     "setting": "SDS_Lab_Work_Area",
     "characters": [
       "SDS_Mira",
@@ -352,16 +495,16 @@
     ],
     "panelPlan": [
       {
-        "text": "PANEL 1 — MEDIUM WIDE across the lab bench. Astra sets the pilot packet beside Mira's retained physical samples and shows the procurement-review path she accepted on her slate. Blue-white lab light; Mira's goggles hang around her neck. Lived-in detail: a strip of tape on the bench labeled in Mira's handwriting, marking where nobody else may put coffee."
+        "text": "PANEL 1 — MEDIUM WIDE across the lab bench. Astra, at left, has come in and leaned both hands on the bench, explaining herself. Mira looks up from her rack of sealed samples, goggles around her neck. The desk speaker sits at the end of the bench with its light off. Lived-in detail: a strip of tape on the bench in Mira's handwriting, marking where nobody else may put coffee."
       },
       {
-        "text": "PANEL 2 — HIGH ANGLE over the bench. Mira separates the defensible physical variables from the unsupported staff-condition field directly on the workbench, sliding the packet's pages into two piles with the flat of her hand."
+        "text": "PANEL 2 — MEDIUM on Mira, glancing sideways at the silent speaker and holding up three gloved fingers, still offended."
       },
       {
-        "text": "PANEL 3 — CLOSE. Mira lays her palm flat over the staff-condition page of the packet, pressing it to the bench; Astra, leaning in, looks at the hand and then at Mira."
+        "text": "PANEL 3 — CLOSE TWO-SHOT. Astra, leaning in, really wants to know. Mira answers as if there were only ever one answer, sliding a vial back into its slot."
       },
       {
-        "text": "PANEL 4 — WIDE, eye level. They settle on the narrower study across the bench, the two of them on either side, with the physical samples left between them as the thing they actually agree to measure: a small rack of sealed vials in the light, a faint violet glint in each."
+        "text": "PANEL 4 — WIDE, eye level. The two of them on either side of the bench, a small rack of sealed vials between them in the light, a faint violet glint in each. Astra gives Mira one firm nod. Mira nods back; it's a deal."
       }
     ],
     "dialogueInline": [
@@ -374,7 +517,7 @@
       {
         "handle": "@sds.Mira",
         "speaker": "Mira Klare",
-        "text": "On the feasibility call, they asked me three times what mood the station was in when it formed.",
+        "text": "They called me back after you hung up. They asked me three more times what mood we were in.",
         "subtext": "Panel 2"
       },
       {
@@ -404,26 +547,26 @@
     "pageLayout": {
       "composition": "quiet",
       "visualPriority": "IMAGE: a rack of sealed vials standing between Astra and Mira across a lab bench, the only thing on the page both of them are willing to measure.",
-      "readingFlow": "Even, wide-guttered rows. The packet arrives in the first panel, the sorting is seen from above, and a small close-up of Mira's covering palm follows. The bottom half is the wide two-shot across the bench with the vials at its center.",
+      "readingFlow": "Even, wide-guttered rows. Astra explains herself in the first panel; Mira's three fingers and the close two-shot follow side by side. The bottom half is the wide two-shot across the bench with the vials at its center.",
       "primaryPanel": 4,
       "panels": [
         {
           "panel": 1,
           "role": "supporting",
           "scale": "medium",
-          "placement": "Top band: Astra setting down the packet beside the samples."
+          "placement": "Top band: Astra leaning on the bench, Mira with her samples."
         },
         {
           "panel": 2,
           "role": "detail",
           "scale": "small",
-          "placement": "Middle left: overhead on the two piles."
+          "placement": "Middle left: Mira's three fingers."
         },
         {
           "panel": 3,
           "role": "detail",
           "scale": "small",
-          "placement": "Middle right: Mira's palm over the field."
+          "placement": "Middle right: Astra asking, Mira answering."
         },
         {
           "panel": 4,
@@ -441,11 +584,12 @@
       "lettering": {
         "strategy": "Balloons in panel 4 sit high above each speaker; the vials stay clear."
       }
-    }
+    },
+    "page": 5
   },
   {
     "id": "SDS_S1E05_P05",
-    "summary": "Primary composition: 6-panel page in Main Bullpen / Admin Hub. Opening image: Jax is unloading a container when Pixa assigns him the suggested resource-communication role. Middle image: Instead of treating it as symbolic staffing, Jax identifies the bounded operational pieces: container placement, custody, route access and pickup records. Closing image: He accepts because it is a real job with edges.",
+    "summary": "Pixa tells Jax he has been recommended as resource-communication lead. He'll take the route and leave the title. Glorp keeps the sample log.",
     "setting": "SDS_Admin_Hub",
     "characters": [
       "SDS_Jax",
@@ -455,19 +599,19 @@
     ],
     "panelPlan": [
       {
-        "text": "PANEL 1 — MEDIUM. Jax is unloading a container from the delivery stack, wrestling its awkward handle with his metal fingers, when Pixa drifts up beside him with news."
+        "text": "PANEL 1 — MEDIUM. Jax is unloading a container from the delivery stack, wrestling its awkward handle with his metal fingers, as Pixa walks up beside him with news."
       },
       {
-        "text": "PANEL 2 — CLOSE. Jax asks for duties instead of reacting to the title, the container still hugged against his chest; Pixa repeats the recommendation brightly."
+        "text": "PANEL 2 — CLOSE TWO-SHOT. Pixa gives Jax the title brightly, hands clasped. Jax, the container hugged against his chest, already looks suspicious."
       },
       {
-        "text": "PANEL 3 — MEDIUM. Pixa lists container placement, custody seals, access checks, pickup timing and sample transfer, each item a small icon floating beside her; Jax counts them on his metal fingers."
+        "text": "PANEL 3 — MEDIUM. Jax sets the container down between them and puts his metal hand flat on its lid, drawing the line. Pixa, hands folded, listens and doesn't argue."
       },
       {
-        "text": "PANEL 4 — CLOSE. Jax looks at Astra, flat and expectant. Astra looks back."
+        "text": "PANEL 4 — CLOSE. Astra has stopped on her way past to back him up; Jax looks at her, flat and expectant."
       },
       {
-        "text": "PANEL 5 — MEDIUM. Astra gives him the authority to move any collection hardware that interferes with actual work, one decisive hand gesture; Glorp, beside her, offers to keep the custody records separate."
+        "text": "PANEL 5 — MEDIUM. Glorp, at his desk, holds up a brand-new ruled log book with real pride; Astra and Jax look at it, then at him."
       },
       {
         "text": "PANEL 6 — TALL, low angle. Jax takes the route slate and walks off with it under his arm, already reading, and leaves Glorp holding the ceremonial job description: a glossy, laminated sheet he holds up in both hands like an award nobody came to collect. Lived-in detail: one of the morning's category stickers stuck to the back of Jax's boot."
@@ -495,7 +639,7 @@
       {
         "handle": "@sds.Astra",
         "speaker": "Astra Vega",
-        "text": "You'll own the route and the handoffs.",
+        "text": "The route's yours. If a bin's in somebody's way, move it.",
         "subtext": "Panel 4"
       },
       {
@@ -507,7 +651,7 @@
       {
         "handle": "@sds.Jax",
         "speaker": "Jax Orien",
-        "text": "I like a job that actually ends.",
+        "text": "I empty the bins and I'm done. I like a job that ends.",
         "subtext": "Panel 6"
       }
     ],
@@ -519,38 +663,38 @@
     "pageLayout": {
       "composition": "vertical",
       "visualPriority": "IMAGE: Glorp, seen from low, holding up a glossy ceremonial job description like an unclaimed award while Jax walks out of frame with the plain route slate. Jax takes the work and leaves the title.",
-      "readingFlow": "Four short beats stack down the left two-thirds in two pairs: Pixa drifting up with the news, the duties question, the list of duties, and the look to Astra, then Astra's grant of authority. A full-height column on the right holds Glorp with the job description, Jax's back leaving its edge.",
+      "readingFlow": "Four short beats stack down the left two-thirds in two pairs: Pixa walking up with the news, the title, Jax drawing the line, and Astra backing him, then Glorp's log book. A full-height column on the right holds Glorp with the job description, Jax's back leaving its edge.",
       "primaryPanel": 6,
       "panels": [
         {
           "panel": 1,
           "role": "supporting",
           "scale": "small",
-          "placement": "Left, top: Jax wrestling a container as Pixa drifts up beside him."
+          "placement": "Left, top: Jax wrestling a container as Pixa walks up beside him."
         },
         {
           "panel": 2,
           "role": "supporting",
           "scale": "small",
-          "placement": "Center, top: Jax asking for duties."
+          "placement": "Center, top: Pixa giving him the title."
         },
         {
           "panel": 3,
           "role": "supporting",
           "scale": "small",
-          "placement": "Left, middle: Pixa's list, Jax counting on his fingers."
+          "placement": "Left, middle: Jax's metal hand flat on the lid."
         },
         {
           "panel": 4,
           "role": "detail",
           "scale": "small",
-          "placement": "Center, middle: Jax looking at Astra."
+          "placement": "Center, middle: Astra backing him up."
         },
         {
           "panel": 5,
           "role": "supporting",
           "scale": "medium",
-          "placement": "Left two-thirds, bottom: Astra's gesture, Glorp beside her."
+          "placement": "Left two-thirds, bottom: Glorp with his new log book, Astra and Jax beside the desk."
         },
         {
           "panel": 6,
@@ -568,11 +712,12 @@
       "lettering": {
         "strategy": "The ceremonial sheet in panel 6 stays wordless."
       }
-    }
+    },
+    "page": 6
   },
   {
     "id": "SDS_S1E05_P06",
-    "summary": "Primary composition: 4-panel page in Main Bullpen / Admin Hub. Opening image: the placement problem is treated as a working map problem. Middle image: Noola and Zib reveal two different access conflicts in the same proposed location. Closing image: Pixa visibly revises its own recommendation instead of merely reporting the correction.",
+    "summary": "The software wants the bin at the busiest junction on the deck. Jax, Zib and Noola know three reasons it can't go there. Pixa changes the map.",
     "setting": "SDS_Admin_Hub",
     "characters": [
       "SDS_Jax",
@@ -586,20 +731,20 @@
         "text": "PANEL 1 — HIGH ANGLE over a work table where the station map is projected flat. Jax and Zib lean over it from opposite sides while Pixa highlights the highest projected collection location: one junction glowing hot blue on the map."
       },
       {
-        "text": "PANEL 2 — MEDIUM WIDE in the corridor beyond the hub door. Noola passes in her water-dome rig and demonstrates, by simply making her regular turn, that the proposed bin would pinch it: her rig swings wide around a taped outline on the floor and only just clears it. Jax and Zib watch from the doorway, already speaking."
+        "text": "PANEL 2 — MEDIUM WIDE in the corridor beyond the hub door. Jax and Zib stand at the junction, a square of tape on the floor between them where the bin would go. Jax points one way with his metal thumb, at the diagnostic cart; Zib raps on the hatch the bin would block. Noola is coming toward them in her water-dome rig."
       },
       {
-        "text": "PANEL 3 — HIGH ANGLE on the map again. Zib overlays service clearance on the same point and shows the maintenance conflict behind Noola's path, his orange finger tracing a hatch outline; Noola, at the table edge now, points to her turn."
+        "text": "PANEL 3 — MEDIUM, high angle at the same junction. Noola makes her usual wide turn in the bulky rig and only just clears the taped square, one arm out for balance, looking down at it. Jax and Zib press back to let her by."
       },
       {
-        "text": "PANEL 4 — MEDIUM. Pixa removes its own recommendation, redraws the access envelope, and Jax moves the bin marker to the lower-yield location with one fingertip, unimpressed. Lived-in detail: the corridor floor tape near the junction is worn into a smooth curve where Noola turns every day."
+        "text": "PANEL 4 — MEDIUM. Pixa, standing at the map table, wipes away the glowing junction with her palm, and Jax moves the bin marker to the lower-yield location with one fingertip, unimpressed. Lived-in detail: the corridor floor tape near the junction is worn into a smooth curve where Noola turns every day."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@sds.Pixa",
         "speaker": "Pixa",
-        "text": "The shortest collection route uses this junction.",
+        "text": "The software wants the bin at this junction. It's the busiest spot on the deck.",
         "subtext": "Panel 1"
       },
       {
@@ -611,19 +756,19 @@
       {
         "handle": "@sds.Zib",
         "speaker": "Zib “Sgotcha” Diaz",
-        "text": "And blocks my access if the bin stays there.",
+        "text": "And I can't get my hatch open with a bin in front of it.",
         "subtext": "Panel 2"
       },
       {
         "handle": "@sds.Noola",
         "speaker": "Noola Vaneel",
-        "text": "The other spot is exactly where my water rig turns.",
+        "text": "It's also exactly where my water rig turns.",
         "subtext": "Panel 3"
       },
       {
         "handle": "@sds.Pixa",
         "speaker": "Pixa",
-        "text": "The map omitted things you know. I'll change it.",
+        "text": "The map doesn't know any of that. I'll change it.",
         "subtext": "Panel 4"
       },
       {
@@ -640,111 +785,123 @@
     "promptSettingMode": "label",
     "pageLayout": {
       "composition": "open",
-      "visualPriority": "IMAGE: the glowing station map seen from above, with Noola's real daily turn drawn across it as a worn curve. The map learns what the people already knew.",
-      "readingFlow": "The overhead map spreads borderless across most of the page. Noola's corridor turn sits as a panel floating over its upper right, and the clearance overlay and the moved marker are small panels laid on the map's lower edge, so the page itself reads as the plan being corrected.",
-      "primaryPanel": 1,
+      "visualPriority": "IMAGE: Noola in her bulky water rig squeezing past a taped square on the corridor floor. The map calls it the best spot on the deck, and she turns there every day.",
+      "readingFlow": "The glowing map opens the page at top left. The junction argument sits beside it. Noola's turn is the large borderless center, seen from above with the taped square in the middle. The marker moves in a wide panel at the bottom right.",
+      "primaryPanel": 3,
       "panels": [
         {
           "panel": 1,
-          "role": "dominant",
-          "scale": "splash",
-          "placement": "Borderless across the page: the projected map, Jax and Zib leaning over it."
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top left: the projected map, Jax and Zib leaning over it, Pixa pointing."
         },
         {
           "panel": 2,
           "role": "supporting",
           "scale": "medium",
-          "placement": "Floating over the map's upper right: Noola making her turn."
+          "placement": "Top right, tall: Jax and Zib at the junction, Noola coming."
         },
         {
           "panel": 3,
-          "role": "supporting",
-          "scale": "small",
-          "placement": "Laid over the map, lower left: Zib's clearance overlay, Noola pointing."
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Middle, borderless, about half the page: Noola's turn around the taped square."
         },
         {
           "panel": 4,
           "role": "supporting",
-          "scale": "small",
-          "placement": "Laid over the map, lower right: the marker moved to the quieter spot."
+          "scale": "medium",
+          "placement": "Bottom right, about two thirds of the width: Pixa redrawing the map, Jax moving the marker."
         }
       ],
       "negativeSpace": [
         {
-          "where": "dark table edge around the projected map",
-          "purpose": "Jax and Zib's two lines in panel 2, placed at the doorway"
+          "where": "bare corridor floor beyond the taped square in panel 3",
+          "purpose": "Noola's line"
         }
       ],
       "lettering": {
-        "strategy": "Map labels stay unreadable shapes; balloons sit on the dark tabletop, not on the routes."
+        "strategy": "Map labels stay unreadable shapes. Two balloons in panel 2, Jax's above Zib's."
       }
-    }
+    },
+    "page": 7
   },
   {
     "id": "SDS_S1E05_P07",
-    "summary": "Primary composition: 6-panel page in Main Bullpen / Admin Hub. Opening image: The limited pilot begins quietly while Jax checks seals and access instead of watching coworkers. Middle image: Glorp notices that the corporate context field would invite unsupported personal interpretation and narrows it himself to equipment and location context. Closing image: Pixa offers to suppress the unused staff-condition prompt on the local screen, and Glorp accepts.",
+    "summary": "The first bin goes out in the bullpen and everybody behaves strangely around it. Glorp asks what happens if he's annoyed near it. Kreeb asks whether he is. A violet speck turns up in the bin.",
     "setting": "SDS_Admin_Hub",
     "characters": [
       "SDS_Jax",
-      "SDS_Pixa",
       "SDS_Glorp",
-      "SDS_Astra"
+      "SDS_Kreeb"
     ],
     "panelPlan": [
       {
-        "text": "PANEL 1 — WIDE, eye level. The pilot begins with mostly empty containers in a neat row by the rack and ordinary work continuing around them: a coworker steps around one with a coffee, a cart rolls past. Jax stands by the first bin with his route slate. Late-morning light from the long viewport."
+        "text": "PANEL 1 — WIDE, eye level. A plain white collection bin stands in the main aisle. Three coworkers of different species edge around it with coffees, smiling at it much too hard. Jax, beside it with his route slate, watches them do it."
       },
       {
-        "text": "PANEL 2 — CLOSE. Jax checks seals and route clearance rather than watching coworkers, crouched with his metal fingers on a custody seal. Glorp, behind him at his desk, speaks over his shoulder."
+        "text": "PANEL 2 — MEDIUM. Glorp, at his desk right beside the aisle, leans as far from the bin as his chair will tip, chipped blue-striped mug held to his chest."
       },
       {
-        "text": "PANEL 3 — MEDIUM, over Glorp's shoulder. Glorp studies the corporate CONTEXT field beside the local custody sheet on his two monitors; Pixa hovers at his other shoulder pointing out the staff emotional state prompt."
+        "text": "PANEL 3 — CLOSE on Jax, his metal right hand resting on the bin's lid, completely unmoved."
       },
       {
-        "text": "PANEL 4 — CLOSE on the screen. He deletes the broad field and replaces it with EQUIPMENT / LOCATION CONTEXT, typing carefully with one finger. Astra, passing behind with a stack of work orders, answers over her shoulder."
+        "text": "PANEL 4 — MEDIUM TWO-SHOT. Kreeb has folded himself almost in half to bring his big yellow eyes level with Glorp's, antennae forward, all concern. Glorp, pinned in his tipped chair, looks more annoyed by the second."
       },
       {
-        "text": "PANEL 5 — MEDIUM. Pixa offers a local display option that hides the unused staff-condition prompt without altering the corporate source form; Glorp, rather moved, holds his chipped blue-striped mug in both hands."
+        "text": "PANEL 5 — LARGE, from inside the bin looking straight up. Jax, Glorp and Kreeb lean over the open rim, three faces against the ceiling lights, all staring down at one tiny violet speck glinting at the bottom, close to us."
       },
       {
-        "text": "PANEL 6 — MEDIUM WIDE. Glorp approves the local display change with a satisfied tap. Astra, on her way back past the desk, sees the narrower sheet and allows herself a small nod. Lived-in detail: one of the morning's category stickers has found its way onto Glorp's mug."
+        "text": "PANEL 6 — MEDIUM TWO-SHOT. Glorp points a pink finger straight at Jax. Jax is already writing in Glorp's own ruled log book, not looking up."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@sds.Jax",
         "speaker": "Jax Orien",
-        "text": "I'll take samples after maintenance. Nobody needs to know whose chair they were near.",
+        "text": "Nobody has to smile at it. It's a bin.",
         "subtext": "Panel 1"
       },
       {
         "handle": "@sds.Glorp",
         "speaker": "Glorp",
-        "text": "The context field should say equipment and location. That's all we know.",
+        "text": "What if I'm annoyed near it?",
         "subtext": "Panel 2"
       },
       {
-        "handle": "@sds.Pixa",
-        "speaker": "Pixa",
-        "text": "It also asks for staff emotional state.",
+        "handle": "@sds.Jax",
+        "speaker": "Jax Orien",
+        "text": "Then you're annoyed near a bin.",
         "subtext": "Panel 3"
       },
       {
-        "handle": "@sds.Astra",
-        "speaker": "Astra Vega",
-        "text": "Not ours to provide. Suppress it locally.",
+        "handle": "@sds.Kreeb",
+        "speaker": "Kreeb",
+        "text": "Are you annoyed?",
         "subtext": "Panel 4"
       },
       {
         "handle": "@sds.Glorp",
         "speaker": "Glorp",
-        "text": "I never thought I'd be pleased to delete a box.",
+        "text": "I wasn't until you asked.",
+        "subtext": "Panel 4"
+      },
+      {
+        "handle": "@sds.Jax",
+        "speaker": "Jax Orien",
+        "text": "Huh. There's a bit in there now.",
         "subtext": "Panel 5"
       },
       {
-        "handle": "@sds.Pixa",
-        "speaker": "Pixa",
-        "text": "You can remember this without documenting it.",
+        "handle": "@sds.Glorp",
+        "speaker": "Glorp",
+        "text": "Don't you dare write down that it was me.",
+        "subtext": "Panel 6"
+      },
+      {
+        "handle": "@sds.Jax",
+        "speaker": "Jax Orien",
+        "text": "Sample, place, time. Your rules.",
         "subtext": "Panel 6"
       }
     ],
@@ -753,64 +910,64 @@
       "summary"
     ],
     "promptCharacterMode": "cast",
-    "promptSettingMode": "label",
     "pageLayout": {
       "composition": "asymmetric",
-      "visualPriority": "IMAGE: Glorp's careful finger replacing a broad corporate field with EQUIPMENT / LOCATION CONTEXT, his face lit by the screen. A rule-keeper choosing the smaller, truer box.",
-      "readingFlow": "A wide opening shows the pilot as ordinary furniture. Two small panels follow, Jax's seal check and Glorp's two monitors. The screen close-up is the large panel at center right; Pixa's offer and Glorp's approval close the page along the bottom.",
-      "primaryPanel": 4,
+      "visualPriority": "IMAGE: three faces peering down into a bin at one violet speck that wasn't there a minute ago. Glorp got annoyed, and there it is.",
+      "readingFlow": "The aisle opens the page wide. Three small panels hurry down the left side, Glorp, Jax, then Kreeb. The view up from inside the bin takes the whole right side below the aisle. The accusation closes the page at the bottom left.",
+      "primaryPanel": 5,
       "panels": [
         {
           "panel": 1,
           "role": "supporting",
           "scale": "medium",
-          "placement": "Wide top: the row of mostly empty containers, work going on around them."
+          "placement": "Top, wide and shallow: the bin in the aisle, the smiling coworkers."
         },
         {
           "panel": 2,
-          "role": "detail",
+          "role": "supporting",
           "scale": "small",
-          "placement": "Second band left: Jax's fingers on a custody seal."
+          "placement": "Left side, first: Glorp tipping away."
         },
         {
           "panel": 3,
-          "role": "supporting",
+          "role": "detail",
           "scale": "small",
-          "placement": "Second band center: Glorp's two monitors."
+          "placement": "Left side, second: Jax's metal hand on the lid."
         },
         {
           "panel": 4,
-          "role": "dominant",
-          "scale": "large",
-          "placement": "Center right, tall: the field replaced, Astra passing behind."
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Left side, third: Kreeb bent down to Glorp."
         },
         {
           "panel": 5,
-          "role": "supporting",
-          "scale": "small",
-          "placement": "Bottom left: Pixa's offer, Glorp's mug."
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Right side, tall, more than half the width: up from inside the bin."
         },
         {
           "panel": 6,
           "role": "supporting",
           "scale": "medium",
-          "placement": "Bottom right: the approval tap, Astra's nod."
+          "placement": "Bottom left, overlapping the lower edge of panel 5: Glorp's finger, Jax writing."
         }
       ],
       "negativeSpace": [
         {
-          "where": "hub wall over the containers in panel 1",
-          "purpose": "Jax's opening line"
+          "where": "ceiling between the three faces in panel 5",
+          "purpose": "Jax's line"
         }
       ],
       "lettering": {
-        "strategy": "Keep CONTEXT and EQUIPMENT / LOCATION CONTEXT readable and clear of balloons."
+        "strategy": "Two balloons in panel 4: Kreeb's high, Glorp's low. No readable words on the bin, slate or log book."
       }
-    }
+    },
+    "page": 8
   },
   {
     "id": "SDS_S1E05_P08",
-    "summary": "Primary composition: 4-panel page in Main Bullpen / Admin Hub. Opening image: the first status check interrupts nothing. Middle image: low material volume collides with the still-pending procurement incentive. Closing image: Brick enters the conversation from the edge rather than through a formal group discussion.",
+    "summary": "The bins have collected less than Central expected. Mira isn't worried. Brick thinks a missing object is a clue; Astra tells him nothing is missing.",
     "setting": "SDS_Admin_Hub",
     "characters": [
       "SDS_Astra",
@@ -820,16 +977,16 @@
     ],
     "panelPlan": [
       {
-        "text": "PANEL 1 — WIDE, eye level. Midday in the bullpen: ceiling panels at full brightness, the planet high and bright in the long viewport. Astra's terminal shows the small private pilot status card in one corner while ordinary work carries on around it: someone eating lunch at a desk, a printer jam being cleared. Pixa's voice comes from the terminal. Lived-in detail: a lunch order list taped to a monitor, every line in a different handwriting."
+        "text": "PANEL 1 — WIDE, eye level. Midday in the bullpen: ceiling panels at full brightness, the planet high and bright in the long viewport. Pixa stands at Astra's desk with one collection bin open in her arms, tipped to show how little is in it, while ordinary work carries on around them: someone eating lunch at a desk, a printer jam being cleared. Mira leans on the divider with an apple."
       },
       {
-        "text": "PANEL 2 — CLOSE on the card. The physical collection total remains low; Mira, leaning on the desk beside Astra, watches the nearly empty result with no alarm at all, eating an apple."
+        "text": "PANEL 2 — CLOSE on Astra, elbow on the desk, holding up a sealed vial with a single violet speck in the bottom of it, unimpressed on Central's behalf."
       },
       {
-        "text": "PANEL 3 — MEDIUM. The pending procurement-review line sits on the screen between Astra and Mira as the institutional incentive becomes impossible to ignore; Mira points at the screen with the apple."
+        "text": "PANEL 3 — CLOSE on Mira, perfectly content, talking around a bite of apple."
       },
       {
-        "text": "PANEL 4 — MEDIUM, low. Brick has appeared just behind them with coffee, filling the frame behind their shoulders in coat and fedora, and has clearly heard enough; the mug looks tiny in his stone hand."
+        "text": "PANEL 4 — MEDIUM, low. Brick has appeared with coffee just behind Astra and Mira, filling the frame over their shoulders in coat and fedora, and has clearly heard enough; the mug looks tiny in his stone hand. Astra, not turning around, answers him."
       }
     ],
     "dialogueInline": [
@@ -848,7 +1005,7 @@
       {
         "handle": "@sds.Mira",
         "speaker": "Mira Klare",
-        "text": "And these are specimens. Nobody's harvesting apples.",
+        "text": "It turns up when it turns up. I've asked it nicely.",
         "subtext": "Panel 3"
       },
       {
@@ -860,7 +1017,7 @@
       {
         "handle": "@sds.Astra",
         "speaker": "Astra Vega",
-        "text": "A missing sample is not an invitation to investigate anyone.",
+        "text": "Nothing's missing, Brick. There just isn't much of it.",
         "subtext": "Panel 4"
       }
     ],
@@ -869,36 +1026,30 @@
       "summary"
     ],
     "promptCharacterMode": "cast",
-    "promptSettingMode": "label",
-    "promptVisibleCharacters": [
-      "SDS_Astra",
-      "SDS_Mira",
-      "SDS_Brick"
-    ],
     "pageLayout": {
       "composition": "splash-with-insets",
-      "visualPriority": "IMAGE: a busy midday bullpen in full light where the one thing that matters is a small card in the corner of one screen. The pressure is small, quiet and everywhere.",
-      "readingFlow": "The midday bullpen fills most of the page. Two insets set into its lower area zoom in on the status card and the pending line. A strip at the bottom shows Brick rising behind the two of them, mug in hand.",
+      "visualPriority": "IMAGE: a busy midday bullpen in full light where the only thing Central cares about is a nearly empty bin in Pixa's arms. Nobody else has stopped working.",
+      "readingFlow": "The midday bullpen fills most of the page. Two insets set into its lower area answer the bin: Astra with one speck in a vial, Mira with her apple. A strip at the bottom shows Brick rising behind the two of them, mug in hand.",
       "primaryPanel": 1,
       "panels": [
         {
           "panel": 1,
           "role": "dominant",
           "scale": "large",
-          "placement": "Most of the page: the midday bullpen, Astra's terminal with its small card."
+          "placement": "Upper three quarters of the page: the midday bullpen, Pixa with the nearly empty bin at Astra's desk."
         },
         {
           "panel": 2,
           "role": "inset",
           "scale": "small",
-          "placement": "Inset at lower left of panel 1: the low total, Mira with her apple.",
+          "placement": "Inset at lower left of panel 1: Astra holding up the vial.",
           "insetOf": 1
         },
         {
           "panel": 3,
           "role": "inset",
           "scale": "small",
-          "placement": "Inset at lower right of panel 1: the pending line between them.",
+          "placement": "Inset at lower right of panel 1: Mira with her apple.",
           "insetOf": 1
         },
         {
@@ -911,195 +1062,73 @@
       "negativeSpace": [
         {
           "where": "bright ceiling over the bullpen in panel 1",
-          "purpose": "Pixa's line from the terminal"
+          "purpose": "Pixa's line"
         }
       ],
       "lettering": {
-        "strategy": "Keep the status card readable inside its inset; Brick and Astra's exchange stacks in the bottom strip."
+        "strategy": "Brick and Astra's exchange stacks in the bottom strip."
       }
-    }
+    },
+    "page": 9
   },
   {
-    "id": "SDS_S1E05_P09",
-    "summary": "Primary composition: 6-panel page in Main Bullpen / Admin Hub. Opening image: The pilot software suggests relocating one bin to a busier junction to improve baseline coverage. Middle image: Jax checks the proposed spot and finds it conflicts with maintenance access. Closing image: Astra chooses the slower dataset rather than sacrificing the access rule she gave Jax.",
-    "setting": "SDS_Admin_Hub",
+    "id": "SDS_S1E05_P10",
+    "summary": "Astra brings the real meal she promised. It's flat and it has corners. Zib asks what happens if Central doesn't like what's in the bins, and Astra tells him.",
+    "setting": "SDS_Maintenance_Bay",
     "characters": [
       "SDS_Astra",
-      "SDS_Jax",
       "SDS_Zib",
-      "SDS_Pixa"
+      "SDS_Mira"
     ],
-    "continuityFrom": "SDS_S1E05_P08",
     "panelPlan": [
       {
-        "text": "PANEL 1 — CLOSE on Pixa. Pixa proposes a higher-traffic collection location, a corridor glowing on her small map."
+        "text": "PANEL 1 — MEDIUM WIDE in the maintenance bay. Astra, at left, sets three flat steaming takeout boxes down on the workbench between the tools with a little flourish. Mira is already pulling up a stool. Zib looks around from the open wall unit."
       },
       {
-        "text": "PANEL 2 — MEDIUM, same frame size, in the corridor. Jax walks the suggested spot with the route slate, measuring it with his strides."
+        "text": "PANEL 2 — MEDIUM TWO-SHOT. Zib has lifted a square of crisp flatbread out of its box, loaded with roasted red peppers and bright greens, and holds it level with his eye like a machinist checking an edge. Mira, beside him, has already bitten a corner off hers and has both eyes shut."
       },
       {
-        "text": "PANEL 3 — MEDIUM, same frame size. Zib opens the nearby service panel and the suggested bin footprint, marked in tape on the floor, overlaps the working clearance; he gestures from the tape to the open hatch."
+        "text": "PANEL 3 — CLOSE on Zib, chewing, one hand still flat on the brace inside the wall behind him. He asks it lightly and watches Astra's face."
       },
       {
-        "text": "PANEL 4 — MEDIUM, same frame size. Pixa notes that leaving the bin where it is may delay baseline sufficiency; Astra, arriving at the corridor mouth, says plainly what she has decided."
-      },
-      {
-        "text": "PANEL 5 — CLOSE, same frame size. Jax waits for Astra because this choice touches the procurement review, route slate held to his chest; Pixa repeats the warning."
-      },
-      {
-        "text": "PANEL 6 — MEDIUM, same frame size. Astra tells him to leave the bin where it does not block the station, and Jax, relieved, nudges the bin back with his boot. Lived-in detail: a diagnostic cart parked in its usual spot, wheels chocked with a folded work order."
+        "text": "PANEL 4 — LARGE, WIDE along the bench. The three of them in a row on mismatched stools with the open boxes in front of them, the yellow TEMPORARY tag hanging above. Astra, in the middle, has told the truth and is looking at the tag. Zib, at right, pushes her box closer to her with one finger. Mira, at left, has stopped eating to look at her."
       }
     ],
     "dialogueInline": [
       {
-        "handle": "@sds.Pixa",
-        "speaker": "Pixa",
-        "text": "The software suggests moving the bin to a busier corridor.",
+        "handle": "@sds.Astra",
+        "speaker": "Astra Vega",
+        "text": "One real meal, as promised. No spheres.",
         "subtext": "Panel 1"
       },
       {
-        "handle": "@sds.Jax",
-        "speaker": "Jax Orien",
-        "text": "That's where we bring the diagnostic cart.",
+        "handle": "@sds.Zib",
+        "speaker": "Zib “Sgotcha” Diaz",
+        "text": "It's flat. Look at that, Mira. It has corners.",
+        "subtext": "Panel 2"
+      },
+      {
+        "handle": "@sds.Mira",
+        "speaker": "Mira Klare",
+        "text": "I could cry. Not near the bins.",
         "subtext": "Panel 2"
       },
       {
         "handle": "@sds.Zib",
         "speaker": "Zib “Sgotcha” Diaz",
-        "text": "I can move the cart once. I can't move the whole day whenever a graph wants company.",
+        "text": "What happens if they don't like what's in the bins?",
         "subtext": "Panel 3"
       },
       {
         "handle": "@sds.Astra",
         "speaker": "Astra Vega",
-        "text": "We're leaving the bin where it is.",
+        "text": "Somebody asks why we still have a station. I'd like to have the bracket before they do.",
         "subtext": "Panel 4"
       },
       {
-        "handle": "@sds.Pixa",
-        "speaker": "Pixa",
-        "text": "That may delay procurement review.",
-        "subtext": "Panel 5"
-      },
-      {
-        "handle": "@sds.Jax",
-        "speaker": "Jax Orien",
-        "text": "At least the delayed part won't be joined by a delayed repair.",
-        "subtext": "Panel 6"
-      }
-    ],
-    "dialogueSource": "scene-dialogue overlay",
-    "promptSuppress": [
-      "summary"
-    ],
-    "promptCharacterMode": "cast",
-    "promptSettingMode": "label",
-    "pageLayout": {
-      "composition": "grid",
-      "visualPriority": "IMAGE: a taped bin outline on a corridor floor overlapping an open service hatch, Zib's hand pointing from one to the other. The software's busy spot is the station's working space.",
-      "readingFlow": "Six equal panels in a three-by-two grid, equal because the beat repeats: suggestion, check on the ground, objection, warning, wait, decision. The corridor stays in the same place in every frame, so the reader walks the spot with Jax.",
-      "primaryPanel": 3,
-      "panels": [
-        {
-          "panel": 1,
-          "role": "supporting",
-          "scale": "medium",
-          "placement": "Grid, top left: Pixa's suggestion."
-        },
-        {
-          "panel": 2,
-          "role": "supporting",
-          "scale": "medium",
-          "placement": "Grid, top center: Jax pacing the spot."
-        },
-        {
-          "panel": 3,
-          "role": "dominant",
-          "scale": "medium",
-          "placement": "Grid, top right: the tape outline over the open hatch."
-        },
-        {
-          "panel": 4,
-          "role": "supporting",
-          "scale": "medium",
-          "placement": "Grid, bottom left: Pixa's warning, Astra arriving."
-        },
-        {
-          "panel": 5,
-          "role": "supporting",
-          "scale": "medium",
-          "placement": "Grid, bottom center: Jax waiting, slate to his chest."
-        },
-        {
-          "panel": 6,
-          "role": "supporting",
-          "scale": "medium",
-          "placement": "Grid, bottom right: Astra's decision, the bin nudged back."
-        }
-      ],
-      "negativeSpace": [
-        {
-          "where": "corridor ceiling at the top of each grid frame",
-          "purpose": "one balloon per frame, in the same place each time"
-        }
-      ],
-      "lettering": {
-        "strategy": "Same balloon position in every frame so the rhythm reads."
-      }
-    }
-  },
-  {
-    "id": "SDS_S1E05_P10",
-    "summary": "Primary composition: 4-panel page in Lab Work Area. Opening image: the material itself earns Mira's attention. Middle image: she repeats the test because the physical behavior is interesting. Closing image: the corporate adjective is removed without flattening Mira's enthusiasm.",
-    "setting": "SDS_Lab_Work_Area",
-    "characters": [
-      "SDS_Mira",
-      "SDS_Astra",
-      "SDS_Pixa"
-    ],
-    "panelPlan": [
-      {
-        "text": "PANEL 1 — MEDIUM WIDE across the lab bench in afternoon light. Mira lays out the small first-day sample set on the lab bench in a neat row of sealed vials and opens her compression log. Lived-in detail: a little plush planet on top of the scanner, worn bald on one side."
-      },
-      {
-        "text": "PANEL 2 — CLOSE. Two fragments behave differently under the same handling in the jig: one cracks, one keeps its shape. Mira and Astra lean in together, reacting to the physical oddity rather than the program status; Pixa's voice offers the corporate phrase."
-      },
-      {
-        "text": "PANEL 3 — MEDIUM. Mira resets the compression jig for another run as Pixa quietly offers the corporate status language on a small projection; Mira doesn't even look up."
-      },
-      {
-        "text": "PANEL 4 — LARGE, CLOSE on Mira, slightly low. Mira edits the status back to a cautious label while Astra, behind her shoulder, watches her keep the curiosity and discard the hype. The graph glows on Mira's face and she is smiling at it, completely unguarded."
-      }
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@sds.Mira",
-        "speaker": "Mira Klare",
-        "text": "Look at this compression result. It survived longer than the first batch.",
-        "subtext": "Panel 1"
-      },
-      {
-        "handle": "@sds.Pixa",
-        "speaker": "Pixa",
-        "text": "Shall I call it a successful pilot?",
-        "subtext": "Panel 2"
-      },
-      {
-        "handle": "@sds.Mira",
-        "speaker": "Mira Klare",
-        "text": "Call it a sample behaving differently. That's exciting enough.",
-        "subtext": "Panel 3"
-      },
-      {
-        "handle": "@sds.Astra",
-        "speaker": "Astra Vega",
-        "text": "You've been smiling at the same graph for ten minutes.",
-        "subtext": "Panel 4"
-      },
-      {
-        "handle": "@sds.Mira",
-        "speaker": "Mira Klare",
-        "text": "Nobody had to pretend to feel anything for it to happen.",
+        "handle": "@sds.Zib",
+        "speaker": "Zib “Sgotcha” Diaz",
+        "text": "Eat. It's getting cold.",
         "subtext": "Panel 4"
       }
     ],
@@ -1109,50 +1138,51 @@
     ],
     "promptCharacterMode": "cast",
     "pageLayout": {
-      "composition": "asymmetric",
-      "visualPriority": "IMAGE: Mira smiling at a plain graph as if it were a letter from a friend, Astra watching her over her shoulder. Real curiosity, no sales pitch.",
-      "readingFlow": "Three panels stack in a narrow left column: the sample set, the fragments under the jig, the reset. Mira's smiling close-up fills the right two-thirds from top to bottom.",
+      "composition": "open",
+      "visualPriority": "IMAGE: three coworkers in a row at a workbench with a real meal among the wrenches, and the yellow TEMPORARY tag hanging over their heads. Dinner and the worry share the bench.",
+      "readingFlow": "The boxes land in a medium panel at top left. Zib admiring a corner sits beside it. His question is a narrow close-up at the left, its foot overlapping the last picture, which spreads borderless across the lower half.",
       "primaryPanel": 4,
       "panels": [
         {
           "panel": 1,
           "role": "supporting",
-          "scale": "small",
-          "placement": "Left column, top: the first-day vials."
+          "scale": "medium",
+          "placement": "Top left: Astra setting down the boxes."
         },
         {
           "panel": 2,
-          "role": "detail",
-          "scale": "small",
-          "placement": "Left column, middle: two fragments in the jig, Mira and Astra leaning in."
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top right, a little taller: Zib and the square of flatbread, Mira eating."
         },
         {
           "panel": 3,
           "role": "supporting",
           "scale": "small",
-          "placement": "Left column, bottom: the jig reset, Pixa's projection."
+          "placement": "Middle left, narrow, its lower edge overlapping panel 4: Zib asking."
         },
         {
           "panel": 4,
           "role": "dominant",
           "scale": "large",
-          "placement": "Right two-thirds, full height: Mira's smile in graph light, Astra behind."
+          "placement": "Lower half, borderless: the three of them along the bench under the tag."
         }
       ],
       "negativeSpace": [
         {
-          "where": "dark lab wall above Mira's head in panel 4",
-          "purpose": "Astra and Mira's closing exchange"
+          "where": "bay wall above the bench at right in panel 4",
+          "purpose": "Astra's line, then Zib's"
         }
       ],
       "lettering": {
-        "strategy": "Keep Mira's face and the graph clear; balloons hang high in panel 4."
+        "strategy": "Keep the TEMPORARY tag readable and clear. Panel 2 has Zib's balloon at left and Mira's lower right."
       }
-    }
+    },
+    "page": 10
   },
   {
     "id": "SDS_S1E05_P11",
-    "summary": "Primary composition: 4-panel page in Main Bullpen / Admin Hub. Opening image: Astra approaches Jax during routine route work. Middle image: the temptation to accelerate the pilot meets Jax's ordinary-work logic. Closing image: Brick tags the exchange from nearby, preserving the lived-in bullpen feel.",
+    "summary": "Astra asks Jax for one extra collection run. The dock team needs the corridor, and Jax likes a job he can finish. She tells him to go eat.",
     "setting": "SDS_Admin_Hub",
     "characters": [
       "SDS_Astra",
@@ -1161,13 +1191,13 @@
     ],
     "panelPlan": [
       {
-        "text": "PANEL 1 — WIDE, eye level, late afternoon. Astra finds Jax at a side desk updating the empty-bin route; Brick works at the next workstation without joining them yet, a stack of incident folders at his elbow. The long viewport has warmed toward gold."
+        "text": "PANEL 1 — WIDE, eye level, late afternoon. Astra finds Jax at a side desk updating the empty-bin route; Brick works at the next workstation without joining them yet, a stack of incident folders at his elbow."
       },
       {
-        "text": "PANEL 2 — MEDIUM. Astra asks the question she has been avoiding, perched on the edge of the desk; Jax keeps one hand on the route slate, the other already gesturing at the corridor."
+        "text": "PANEL 2 — MEDIUM. Astra has perched on the edge of the desk. Jax keeps one hand on the route slate and points with the other through the hub door, where two dock workers in orange vests are shoving a loaded cart."
       },
       {
-        "text": "PANEL 3 — CLOSE TWO-SHOT. Jax gives the annoyingly simple answer and Astra realizes she walked directly into it, a slow wince behind her smile."
+        "text": "PANEL 3 — CLOSE TWO-SHOT. Astra has leaned in to ask once more. Jax answers honestly, tapping the slate, and she hears it: her shoulders drop and she waves him away toward the door."
       },
       {
         "text": "PANEL 4 — MEDIUM, from behind Brick. Brick comments from the next workstation without looking up, his tape-mended pencil stub moving across his notebook. Beyond him Astra and Jax, small. Lived-in detail: Brick's fedora hung on the corner of his monitor."
@@ -1183,19 +1213,25 @@
       {
         "handle": "@sds.Jax",
         "speaker": "Jax Orien",
-        "text": "If nothing else needs the corridor. The dock team uses it tonight.",
+        "text": "The dock team needs the corridor tonight. They've been hauling crates since noon.",
         "subtext": "Panel 2"
       },
       {
         "handle": "@sds.Astra",
         "speaker": "Astra Vega",
-        "text": "You've become unusually strict about schedules.",
+        "text": "One run, Jax. It might be the one that gets Zib his part.",
         "subtext": "Panel 3"
       },
       {
         "handle": "@sds.Jax",
         "speaker": "Jax Orien",
         "text": "I liked this job because I could finish it. Don't let it eat my dinner.",
+        "subtext": "Panel 3"
+      },
+      {
+        "handle": "@sds.Astra",
+        "speaker": "Astra Vega",
+        "text": "No. You're right. Go eat.",
         "subtext": "Panel 3"
       },
       {
@@ -1226,13 +1262,13 @@
           "panel": 2,
           "role": "supporting",
           "scale": "small",
-          "placement": "Middle left: Astra asking, Jax's hand on the slate."
+          "placement": "Middle left: Jax pointing at the busy corridor."
         },
         {
           "panel": 3,
           "role": "supporting",
           "scale": "small",
-          "placement": "Middle right: Jax's answer, Astra's wince."
+          "placement": "Middle right: Astra asking once more, then letting him go."
         },
         {
           "panel": 4,
@@ -1243,18 +1279,19 @@
       ],
       "negativeSpace": [
         {
-          "where": "gold-lit wall over the desks in panel 1",
+          "where": "hub wall over the desks in panel 1",
           "purpose": "Astra's opening line"
         }
       ],
       "lettering": {
         "strategy": "Brick's line sits near his hat brim in panel 4."
       }
-    }
+    },
+    "page": 11
   },
   {
     "id": "SDS_S1E05_P12",
-    "summary": "Primary composition: 6-panel page in Maintenance Bay. Opening image: An ordinary air-return damper fault sends Zib, Jax and Mira into real work with Astra trailing. Middle image: A small amount of residue appears near a warm cable seam while the repair is active. Closing image: Jax leaves the sample alone until Zib declares the equipment work complete.",
+    "summary": "A duct fan sticks. Zib climbs up to fix it with Jax holding the panel and Mira watching the seam. A line of violet appears, and it can wait until the work is done.",
     "setting": "SDS_Maintenance_Bay",
     "characters": [
       "SDS_Zib",
@@ -1264,35 +1301,35 @@
     ],
     "panelPlan": [
       {
-        "text": "PANEL 1 — CLOSE. Zib's orange hand on the ceiling damper's lever, shoving; the vane doesn't move. Above it, the grille hangs half shut."
+        "text": "PANEL 1 — CLOSE. Behind a half-open ceiling grille, a small duct fan jerks and stalls, one blade caught. Zib's orange hand tests it with a fingertip."
       },
       {
-        "text": "PANEL 2 — TALL, low angle. Zib is moving before the pilot software can react: up a short service ladder toward the ceiling damper, tool belt swinging, tail out for balance. Jax steadies the panel below."
+        "text": "PANEL 2 — TALL, low angle. Zib is up a short service ladder with his head and shoulders in the ceiling, tool belt swinging, tail out for balance. Below him Jax holds the heavy grille panel up on both hands, metal right and human left, the sample kit clipped to his belt. Mira stands clear with her scanner, both elbows tucked in."
       },
       {
-        "text": "PANEL 3 — MEDIUM. Jax brings the route slate and access kit; Mira brings the diagnostic sensor, keeping her hands clear of the opening."
+        "text": "PANEL 3 — MEDIUM on Mira, up on her toes with her scanner raised, looking past Jax's shoulder into the opening, very obviously not touching anything."
       },
       {
-        "text": "PANEL 4 — EXTREME CLOSE inside the ceiling opening. During the repair, a small amount of residue appears along a warm cable seam: a faint violet line in the work light. Astra's line comes from below, off panel."
+        "text": "PANEL 4 — EXTREME CLOSE inside the ceiling opening. A faint violet line runs along a warm cable seam in Zib's work light. Past it, far below through the opening, Astra has come in and is looking up."
       },
       {
-        "text": "PANEL 5 — MEDIUM. Jax notices it and deliberately keeps working on the access task instead of interrupting Zib, holding the panel steady, eyes moving from the seam back to Zib's hands."
+        "text": "PANEL 5 — MEDIUM, up at the opening. Zib, still working, gives Astra the answer over his shoulder without stopping. Jax keeps the panel steady and his eyes on Zib's hands."
       },
       {
-        "text": "PANEL 6 — MEDIUM WIDE. Only after Zib closes the repair does Jax open the custody kit, its little vials and seals laid out on the ladder's tool shelf. Mira nods. Lived-in detail: a hand-drawn arrow on the ceiling tile pointing to the damper, left by some earlier technician."
+        "text": "PANEL 6 — MEDIUM WIDE. The fan spins freely behind the closed grille. Zib is climbing down, wiping his hands. Mira, vial ready but still capped, tells Astra; only now does Jax unclip the sample kit from his belt. Lived-in detail: a hand-drawn arrow on the ceiling tile, left by some earlier technician."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@sds.Zib",
         "speaker": "Zib “Sgotcha” Diaz",
-        "text": "Damper's stuck. I'd rather fix it before we stand here discussing the air.",
+        "text": "Fan's stuck. I'd rather fix it before we stand here discussing the air.",
         "subtext": "Panel 1"
       },
       {
         "handle": "@sds.Jax",
         "speaker": "Jax Orien",
-        "text": "I'll hold the panel. Mira, hands clear until he isolates power.",
+        "text": "I'll hold the panel. Mira, hands clear until he cuts the power.",
         "subtext": "Panel 2"
       },
       {
@@ -1310,7 +1347,7 @@
       {
         "handle": "@sds.Zib",
         "speaker": "Zib “Sgotcha” Diaz",
-        "text": "A faulty damper. That's why we came.",
+        "text": "A stuck fan. That's why we came.",
         "subtext": "Panel 5"
       },
       {
@@ -1325,52 +1362,47 @@
       "summary"
     ],
     "promptCharacterMode": "cast",
-    "promptVisibleCharacters": [
-      "SDS_Zib",
-      "SDS_Jax",
-      "SDS_Mira"
-    ],
     "pageLayout": {
       "composition": "vertical",
-      "visualPriority": "IMAGE: Zib climbing into the ceiling before the software can blink, tail out for balance, with Jax holding the ladder below. The real job comes first.",
-      "readingFlow": "A small panel of the stuck damper at top left. A full-height column at right holds Zib on the ladder. On the left below it, the arrival of the kit, the violet seam and Jax holding the panel stack down, ending on the custody kit opened at the bottom.",
+      "visualPriority": "IMAGE: Zib with his head in the ceiling and his tail out for balance while Jax holds the panel up below him. The real job comes first.",
+      "readingFlow": "A small panel of the stuck fan at top left. Zib on the ladder stands full height at the right. Down the left side Mira, the violet seam and Zib's answer follow, and the last panel widens under them.",
       "primaryPanel": 2,
       "panels": [
         {
           "panel": 1,
           "role": "detail",
           "scale": "small",
-          "placement": "Top left: Zib's hand shoving the stuck damper lever, the grille half shut."
+          "placement": "Top left: the stalled fan behind the grille."
         },
         {
           "panel": 2,
           "role": "dominant",
           "scale": "large",
-          "placement": "Full-height right column: Zib up the ladder, Jax below."
+          "placement": "Full-height right side: Zib up the ladder, Jax holding the panel, Mira clear of it."
         },
         {
           "panel": 3,
           "role": "supporting",
           "scale": "small",
-          "placement": "Left column, second: Jax and Mira arriving with kit and sensor."
+          "placement": "Left side, second: Mira looking, not touching."
         },
         {
           "panel": 4,
           "role": "detail",
           "scale": "small",
-          "placement": "Left column, third: the violet line on the warm cable seam."
+          "placement": "Left side, third: the violet line, Astra far below."
         },
         {
           "panel": 5,
           "role": "supporting",
           "scale": "small",
-          "placement": "Left column, fourth: Jax holding the panel, watching."
+          "placement": "Left side, fourth: Zib answering over his shoulder."
         },
         {
           "panel": 6,
           "role": "supporting",
           "scale": "medium",
-          "placement": "Bottom left: the custody kit opened after the repair."
+          "placement": "Bottom left, wider, its corner overlapping the foot of panel 2: the fan running, the kit coming out."
         }
       ],
       "negativeSpace": [
@@ -1380,13 +1412,14 @@
         }
       ],
       "lettering": {
-        "strategy": "Keep the violet seam clear; Astra's off-panel line tails to the panel edge."
+        "strategy": "Keep the violet seam clear of balloons."
       }
-    }
+    },
+    "page": 12
   },
   {
     "id": "SDS_S1E05_P13",
-    "summary": "Primary composition: 6-panel page in Lab Work Area. Opening image: Jax transfers the post-repair sample through the custody process he now owns. Middle image: Mira discovers that it survives compression better than the earlier material and immediately wants to run it again. Closing image: Pixa marks the baseline sufficient for review while Mira is still physically interested in the sample rather than the status.",
+    "summary": "Jax signs for his first crumb. Mira presses it twice and it lasts longer than the others. She's happier than when the pilot was approved.",
     "setting": "SDS_Lab_Work_Area",
     "characters": [
       "SDS_Mira",
@@ -1396,29 +1429,29 @@
     ],
     "panelPlan": [
       {
-        "text": "PANEL 1 — MEDIUM, in the lab. Jax hands Mira the sealed post-repair sample with its physical context logged on the custody record, holding both out in his metal hand."
+        "text": "PANEL 1 — MEDIUM, in the lab. Jax hands Mira the sealed sample and Glorp's log book together, holding both out in his metal right hand, absurdly proud. Mira reaches for the vial first."
       },
       {
-        "text": "PANEL 2 — CLOSE, equal frame. Mira runs the same compression test used on the earlier samples, eye level with the jig."
+        "text": "PANEL 2 — CLOSE, equal frame. Mira is bent to eye level with the press, turning the handle, a smile starting that she can't put away. The fragment sits whole under the plate."
       },
       {
-        "text": "PANEL 3 — CLOSE, same size and angle. The fragment holds. Mira resets the jig before anyone asks; Astra, at the bench edge, notices how happy she looks."
+        "text": "PANEL 3 — CLOSE, same size and angle. The fragment still holds. Mira hasn't moved and the smile is bigger. Astra has leaned in at the frame edge and is watching her, not the press."
       },
       {
-        "text": "PANEL 4 — CLOSE, same size and angle. Jax keeps the custody seal and test order straight while Mira repeats the compression, his finger on the next line of the record."
+        "text": "PANEL 4 — CLOSE, same size and angle. Mira resets the handle for a third try and answers Astra sideways, still smiling at the press."
       },
       {
-        "text": "PANEL 5 — MEDIUM. Astra asks whether they know why this sample behaves differently; Pixa answers in measured terms."
+        "text": "PANEL 5 — MEDIUM. Pixa stands at the end of the bench with a small blue readout over her palm, one finger ready to send. Astra looks at Mira for the answer."
       },
       {
-        "text": "PANEL 6 — MEDIUM WIDE. Mira says no without losing interest, already reaching for the next vial; Pixa updates BASELINE SUFFICIENT FOR REVIEW / MECHANISM UNDETERMINED on the bench display. Lived-in detail: the jig's handle is wrapped in bright tape where Mira's hand always goes."
+        "text": "PANEL 6 — MEDIUM WIDE. Mira, already lining up the next vial, says it over her shoulder. Jax writes the time in the log book. Astra nods to Pixa. Lived-in detail: the press handle is wrapped in bright tape where Mira's hand always goes."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@sds.Jax",
         "speaker": "Jax Orien",
-        "text": "Sample from the marked seam, after the repair. Here's the custody record.",
+        "text": "One sample, from the seam by the fan. I signed for it. I've never signed for a crumb before.",
         "subtext": "Panel 1"
       },
       {
@@ -1442,13 +1475,13 @@
       {
         "handle": "@sds.Pixa",
         "speaker": "Pixa",
-        "text": "We have enough for review, not a production forecast.",
+        "text": "That's enough for Central. Shall I call it a successful pilot?",
         "subtext": "Panel 5"
       },
       {
         "handle": "@sds.Mira",
         "speaker": "Mira Klare",
-        "text": "Good. There's something left to find out.",
+        "text": "Call it a sample behaving differently. That's exciting enough.",
         "subtext": "Panel 6"
       }
     ],
@@ -1459,45 +1492,45 @@
     "promptCharacterMode": "cast",
     "pageLayout": {
       "composition": "grid",
-      "visualPriority": "IMAGE: three equal close-ups of the same jig doing the same test, and a fragment that keeps holding. Repetition is the discovery.",
-      "readingFlow": "A handoff panel across the top. A row of three equal close-ups follows, equal because the test repeats: run, hold, repeat. Two panels close the page: Astra's question and the wide final display.",
+      "visualPriority": "IMAGE: three equal close-ups of Mira at the same press, her smile getting bigger while the fragment keeps holding.",
+      "readingFlow": "A handoff panel opens the page. Three equal close-ups follow in a row, equal because the test repeats: hold, hold, again. Pixa's question and the wide bench close the page.",
       "primaryPanel": 3,
       "panels": [
         {
           "panel": 1,
           "role": "supporting",
           "scale": "medium",
-          "placement": "Wide top: the sample handed over with its custody record."
+          "placement": "Top, about four fifths of the width, set left: Jax handing over the sample."
         },
         {
           "panel": 2,
           "role": "supporting",
           "scale": "small",
-          "placement": "Middle row, first of three equal panels: the test run."
+          "placement": "Middle row, first of three equal panels: Mira at the press."
         },
         {
           "panel": 3,
           "role": "dominant",
-          "scale": "small",
-          "placement": "Middle row, second equal panel: the fragment holding."
+          "scale": "medium",
+          "placement": "Middle row, second equal panel: the fragment holding, Astra watching her."
         },
         {
           "panel": 4,
           "role": "supporting",
           "scale": "small",
-          "placement": "Middle row, third equal panel: the repeat, Jax's finger on the record."
+          "placement": "Middle row, third equal panel: Mira resetting the handle."
         },
         {
           "panel": 5,
           "role": "supporting",
           "scale": "small",
-          "placement": "Bottom left: Astra's question, Pixa answering."
+          "placement": "Bottom left, narrow: Pixa asking."
         },
         {
           "panel": 6,
           "role": "supporting",
           "scale": "medium",
-          "placement": "Bottom right: BASELINE SUFFICIENT FOR REVIEW / MECHANISM UNDETERMINED."
+          "placement": "Bottom right, wide: Mira lining up the next vial, Jax with the log book."
         }
       ],
       "negativeSpace": [
@@ -1507,13 +1540,14 @@
         }
       ],
       "lettering": {
-        "strategy": "One balloon per equal panel in the same position; keep the final status text readable."
+        "strategy": "One balloon per equal panel, in the same position. No readable words on the readout or the log book."
       }
-    }
+    },
+    "page": 13
   },
   {
     "id": "SDS_S1E05_P14",
-    "summary": "Primary composition: 4-panel page in Main Bullpen / Admin Hub. Opening image: the pilot finally produces a tangible institutional benefit. Middle image: the part itself has not moved. Closing image: the next request arrives before Astra can fully enjoy the win.",
+    "summary": "Central will finally look at the bracket request. The part itself hasn't moved. Astra goes to tell Zib anyway.",
     "setting": "SDS_Admin_Hub",
     "characters": [
       "SDS_Astra",
@@ -1522,23 +1556,23 @@
     ],
     "panelPlan": [
       {
-        "text": "PANEL 1 — MEDIUM, at Astra's terminal in the hub. The screen finally shows expedited procurement review as available, with Pixa's voice announcing it from the speaker; Astra immediately leans in to ask about the replacement part."
+        "text": "PANEL 1 — MEDIUM at Astra's desk. Pixa has come to tell her in person, hands clasped, pleased to have good news. Astra looks up fast from her work orders."
       },
       {
-        "text": "PANEL 2 — LARGE, CLOSE on the screen. The unchanged eighteen-day ETA remains beside the new eligibility status, making the institutional reward visibly incomplete: one line bright and new, the other exactly where it was. Astra's reflection hovers between them."
+        "text": "PANEL 2 — LARGE, from behind Astra at the hub's long viewport. Outside, against the bright planet, the station's delivery arm reaches out over open space with nothing in its grip. Astra stands small at the glass looking at the empty claw."
       },
       {
-        "text": "PANEL 3 — MEDIUM TWO-SHOT. Mira and Astra trade the door-versus-trap argument without moving away from the terminal, Mira perched on the desk edge, Astra with her chin on her fist."
+        "text": "PANEL 3 — MEDIUM. Mira, perched on the corner of the desk with her apple core, says it kindly. Astra turns back from the glass."
       },
       {
-        "text": "PANEL 4 — CLOSE. A fresh enhancement notification appears at the edge of the same screen while Astra is still trying to enjoy the small win; her raised coffee stops halfway. Lived-in detail: a sun-faded crew photo tucked into the corner of the monitor frame."
+        "text": "PANEL 4 — MEDIUM. Astra has picked up her coffee and is already walking toward the maintenance bay with a real grin. Lived-in detail: a crew photo tucked into the corner of a monitor frame as she passes."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@sds.Pixa",
         "speaker": "Pixa",
-        "text": "We now qualify for procurement review.",
+        "text": "We've sent enough. They'll look at the bracket request now.",
         "subtext": "Panel 1"
       },
       {
@@ -1556,7 +1590,7 @@
       {
         "handle": "@sds.Astra",
         "speaker": "Astra Vega",
-        "text": "I'm enjoying it anyway. Right up until the next message.",
+        "text": "Somebody's finally going to look at it. I'm telling Zib.",
         "subtext": "Panel 4"
       }
     ],
@@ -1565,87 +1599,83 @@
       "summary"
     ],
     "promptCharacterMode": "cast",
-    "promptVisibleCharacters": [
-      "SDS_Astra",
-      "SDS_Mira"
-    ],
     "pageLayout": {
-      "composition": "asymmetric",
-      "visualPriority": "IMAGE: the new eligibility line glowing beside an eighteen-day ETA that hasn't moved, with Astra's reflection caught between the two. The reward arrives without the part.",
-      "readingFlow": "A narrow top panel at the terminal. The screen close-up fills the middle of the page edge to edge. Below it, the two-shot at left and the small intruding notification at right.",
+      "composition": "open",
+      "visualPriority": "IMAGE: Astra at the long viewport looking out at the station's delivery arm with nothing in its grip. Somebody will finally look at the request, and the part still isn't here.",
+      "readingFlow": "Pixa's news is a small panel set over the top left of the big view. The viewport opens borderless across the upper two thirds. Mira's joke and Astra on the move share the bottom, the second panel longer than the first.",
       "primaryPanel": 2,
       "panels": [
         {
           "panel": 1,
           "role": "supporting",
           "scale": "small",
-          "placement": "Narrow top: Astra leaning in at the terminal."
+          "placement": "Top left corner, its lower edge overlapping panel 2: Pixa and Astra at the desk."
         },
         {
           "panel": 2,
           "role": "dominant",
           "scale": "large",
-          "placement": "Middle band, full width: eligibility beside the unchanged ETA."
+          "placement": "Upper two thirds, borderless: Astra at the glass, the empty delivery arm, the planet."
         },
         {
           "panel": 3,
           "role": "supporting",
-          "scale": "medium",
-          "placement": "Bottom left: Mira and Astra trading the argument."
+          "scale": "small",
+          "placement": "Bottom left: Mira on the desk corner."
         },
         {
           "panel": 4,
-          "role": "detail",
-          "scale": "small",
-          "placement": "Bottom right: the new notification at the screen's edge."
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom right, longer: Astra striding toward the bay with her coffee."
         }
       ],
       "negativeSpace": [
         {
-          "where": "dark monitor bezel around the screen in panel 2",
-          "purpose": "Astra's line, kept off both status lines"
+          "where": "open space beside the delivery arm in panel 2",
+          "purpose": "Astra's line"
         }
       ],
       "lettering": {
-        "strategy": "Keep both status lines readable; the new notification stays a shape, not copy."
+        "strategy": "Nothing is lettered on any screen."
       }
-    }
+    },
+    "page": 14
   },
   {
     "id": "SDS_S1E05_P15",
-    "summary": "Primary composition: 5-panel page in Main Bullpen / Admin Hub, continuing directly from the procurement-review screen. Opening image: the next request is opened before the previous conversation has ended. Middle image: Glorp follows the optional language to its practical consequence. Closing image: Jax's finished, bounded work sits beside the expanding program as the clearest contrast.",
+    "summary": "The mood box is optional, and leaving it empty sends the bracket request to the back of the line. Zib, who wants the bracket most, says to leave it empty.",
     "setting": "SDS_Admin_Hub",
     "characters": [
       "SDS_Astra",
       "SDS_Mira",
-      "SDS_Kreeb",
       "SDS_Glorp",
-      "SDS_Pixa",
-      "SDS_Jax"
+      "SDS_Kreeb",
+      "SDS_Zib"
     ],
     "continuityFrom": "SDS_S1E05_P14",
     "panelPlan": [
       {
-        "text": "PANEL 1 — MEDIUM. Without leaving the terminal, Glorp stops Astra from dismissing the new enhancement packet unread, one pink hand laid gently over hers on the desk."
+        "text": "PANEL 1 — MEDIUM. Astra, at her desk, has read the bad part and looks up from the tablet at the people around it: Mira at her shoulder, Glorp at the next desk, Kreeb passing with a stack of clean cups."
       },
       {
-        "text": "PANEL 2 — CLOSE on the screen. The optional label and the eligibility penalty are visible together as Glorp and Pixa trace the language, a translucent finger and a thin projected pointer on the same two lines; Mira reads over Astra's shoulder."
+        "text": "PANEL 2 — CLOSE on Mira, lifting a vial with one violet speck in it and shaking her head at it, as if it were being asked to give a speech."
       },
       {
-        "text": "PANEL 3 — CLOSE on Glorp, lit by the screen. Glorp identifies the procedural contradiction in the same screen he normally would defend, his face shifting from loyal to troubled."
+        "text": "PANEL 3 — CLOSE on Glorp, deeply upset, a thick rule book open against his chest with a pink tab sticking out of one page."
       },
       {
-        "text": "PANEL 4 — MEDIUM. Kreeb and Mira react beside him, turning the discovery into a coworker exchange rather than a formal debate: Kreeb's antennae drop flat, Mira folds her arms."
+        "text": "PANEL 4 — MEDIUM. Kreeb has put the cups down. He says it quietly, long teal hands open, antennae low. Glorp, beside him, looks up at him."
       },
       {
-        "text": "PANEL 5 — MEDIUM WIDE. Jax closes the simple custody log beside the much larger enhancement packet: a single thin sheet next to a thick glossy bundle on the desk. Pixa answers him. Lived-in detail: Kreeb's yellow chair, pulled over from the break room, with Kreeb not sitting in it."
+        "text": "PANEL 5 — LARGE, WIDE, from beside Astra's shoulder toward the maintenance-bay doorway. Zib stands in it with his yellow vest half off, one arm still in, heading home, and he has heard all of it. He is looking at the floor. The yellow TEMPORARY tag shows small in the bay behind him. Astra, turned in her chair, looks at nobody but him. The others have gone still."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@sds.Astra",
         "speaker": "Astra Vega",
-        "text": "Now they want staff context as well as samples.",
+        "text": "The mood box is still optional. If we leave it empty, we go to the back of the line for the bracket.",
         "subtext": "Panel 1"
       },
       {
@@ -1657,25 +1687,31 @@
       {
         "handle": "@sds.Glorp",
         "speaker": "Glorp",
-        "text": "An optional field becomes routine when someone copies the template.",
+        "text": "That isn't what optional means. I looked it up. I have the page marked.",
         "subtext": "Panel 3"
       },
       {
         "handle": "@sds.Kreeb",
         "speaker": "Kreeb",
-        "text": "People trust us. We can't turn ordinary conversations into collection.",
+        "text": "When I ask people how they are, I want them to be able to tell me.",
         "subtext": "Panel 4"
       },
       {
-        "handle": "@sds.Jax",
-        "speaker": "Jax Orien",
-        "text": "My route log is complete. It doesn't say a word about moods.",
+        "handle": "@sds.Zib",
+        "speaker": "Zib “Sgotcha” Diaz",
+        "text": "I want that bracket more than anybody here. Leave the box empty.",
         "subtext": "Panel 5"
       },
       {
-        "handle": "@sds.Pixa",
-        "speaker": "Pixa",
-        "text": "Accurate, and incomplete on purpose. I'll say so.",
+        "handle": "@sds.Astra",
+        "speaker": "Astra Vega",
+        "text": "You're sure?",
+        "subtext": "Panel 5"
+      },
+      {
+        "handle": "@sds.Zib",
+        "speaker": "Zib “Sgotcha” Diaz",
+        "text": "No. Leave it empty before I change my mind.",
         "subtext": "Panel 5"
       }
     ],
@@ -1686,169 +1722,61 @@
     "promptCharacterMode": "cast",
     "promptSettingMode": "label",
     "pageLayout": {
-      "composition": "montage",
-      "visualPriority": "IMAGE: Glorp's translucent hand resting over Astra's to stop her closing a form. The man who defends procedure is the first to read it closely enough to object.",
-      "readingFlow": "The stopping hand opens the page large across the top. A small screen close-up and Glorp's lit face follow side by side, then Kreeb and Mira's reaction. Jax's thin log beside the fat packet sits along the bottom.",
-      "primaryPanel": 1,
+      "composition": "asymmetric",
+      "visualPriority": "IMAGE: Zib in the bay doorway with his vest half off, looking at the floor, giving up the part he wants most. Everybody has turned to him.",
+      "readingFlow": "Three panels run across the top in uneven widths, Astra's the widest, then Mira and Glorp. Kreeb sits below them at left, small. Zib's doorway takes the rest of the page.",
+      "primaryPanel": 5,
       "panels": [
         {
           "panel": 1,
-          "role": "dominant",
-          "scale": "large",
-          "placement": "Top band: Glorp's hand over Astra's at the terminal."
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top left, about half the width: Astra looking up at the others."
         },
         {
           "panel": 2,
           "role": "detail",
           "scale": "small",
-          "placement": "Middle left: two pointers on the optional label and the penalty."
+          "placement": "Top center: Mira and the vial."
         },
         {
           "panel": 3,
           "role": "supporting",
           "scale": "small",
-          "placement": "Middle right: Glorp's face in screen light."
+          "placement": "Top right: Glorp and his rule book."
         },
         {
           "panel": 4,
           "role": "supporting",
-          "scale": "medium",
-          "placement": "Lower middle: Kreeb and Mira reacting."
+          "scale": "small",
+          "placement": "Middle left, small: Kreeb, cups set down."
         },
         {
           "panel": 5,
-          "role": "supporting",
-          "scale": "medium",
-          "placement": "Bottom strip: the thin log and the fat packet, Jax and Pixa."
-        }
-      ],
-      "negativeSpace": [
-        {
-          "where": "hub wall above the terminal in panel 1",
-          "purpose": "Astra's opening line"
-        }
-      ],
-      "lettering": {
-        "strategy": "Two lines in panel 5 sit apart, Jax's at left, Pixa's at right."
-      }
-    }
-  },
-  {
-    "id": "SDS_S1E05_P16",
-    "summary": "At the admin-hub worktable, Astra asks the crew for concrete operating boundaries rather than speeches. Zib and Jax describe maintenance and routing, Mira and Glorp describe evidence and privacy, and Kreeb ends with the human consequence beside Jax's completed custody log.",
-    "setting": "SDS_Admin_Hub",
-    "characters": [
-      "SDS_Astra",
-      "SDS_Zib",
-      "SDS_Kreeb",
-      "SDS_Mira",
-      "SDS_Glorp",
-      "SDS_Jax"
-    ],
-    "continuityFrom": "SDS_S1E05_P15",
-    "panelPlan": [
-      {
-        "text": "PANEL 1 — MEDIUM WIDE, at a working table in the hub. Astra stops the procurement debate and asks the nearby crew for the tasks that actually need protection, both palms flat on the table. People are where their work keeps them, no posed six-person lineup: Zib with a tool case, Jax with his slate, Mira with a vial, Glorp with a form, Kreeb standing near the collection rack."
-      },
-      {
-        "text": "PANEL 2 — MEDIUM. Two compact job-site vignettes within one sequential panel, split by a doorframe: on one side Zib indicates a clear maintenance bench and an actual replacement-part request; on the other Jax holds his route slate and points out that collection paths must stay operational. Both speakers are identifiable."
-      },
-      {
-        "text": "PANEL 3 — MEDIUM, at the same table. Mira keeps the physical sample vial separate from Glorp's custody form, the vial on her side of the table and the form on his, a hand's width of bare table between them. Mira insists on testable evidence and Glorp on records without private diaries."
-      },
-      {
-        "text": "PANEL 4 — MEDIUM. Kreeb stands by Jax's completed custody log and gives the last practical boundary: a coworker gathering must not become a participation survey, antennae upright, sincere. Astra can acknowledge from the frame edge without another balloon. Lived-in detail: a birthday card for someone, half signed, waiting on the table's corner."
-      }
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@sds.Astra",
-        "speaker": "Astra Vega",
-        "text": "Tell me exactly what you need to keep working.",
-        "subtext": "Panel 1"
-      },
-      {
-        "handle": "@sds.Zib",
-        "speaker": "Zib “Sgotcha” Diaz",
-        "text": "A clear workbench and a replacement part before retirement.",
-        "subtext": "Panel 2"
-      },
-      {
-        "handle": "@sds.Jax",
-        "speaker": "Jax Orien",
-        "text": "A route that doesn't change because a dashboard gets bored.",
-        "subtext": "Panel 2"
-      },
-      {
-        "handle": "@sds.Mira",
-        "speaker": "Mira Klare",
-        "text": "Samples I can test without inventing their cause.",
-        "subtext": "Panel 3"
-      },
-      {
-        "handle": "@sds.Glorp",
-        "speaker": "Glorp",
-        "text": "Records that aren't secretly diaries.",
-        "subtext": "Panel 3"
-      },
-      {
-        "handle": "@sds.Kreeb",
-        "speaker": "Kreeb",
-        "text": "And a dinner that doesn't turn into an attendance survey.",
-        "subtext": "Panel 4"
-      }
-    ],
-    "dialogueSource": "scene-dialogue overlay",
-    "promptSuppress": [
-      "summary"
-    ],
-    "promptCharacterMode": "cast",
-    "promptSettingMode": "label",
-    "pageLayout": {
-      "composition": "freeform",
-      "visualPriority": "IMAGE: one working table with each coworker's real job laid on it, the tool case, the slate, the vial, the form, and Astra's two flat palms in the middle. What needs protecting is the work itself.",
-      "readingFlow": "Astra's table opens across the top. Panel 2 is shaped as two connected rooms joined by a doorframe. Panels 3 and 4 tilt slightly toward each other at the bottom, like two people leaning across the same table.",
-      "primaryPanel": 1,
-      "panels": [
-        {
-          "panel": 1,
           "role": "dominant",
           "scale": "large",
-          "placement": "Top: the working table, Astra's palms flat, the crew where their work keeps them."
-        },
-        {
-          "panel": 2,
-          "role": "supporting",
-          "scale": "medium",
-          "placement": "Middle, split by a doorframe: Zib's bench, Jax's route."
-        },
-        {
-          "panel": 3,
-          "role": "supporting",
-          "scale": "medium",
-          "placement": "Bottom left, tilted inward: Mira's vial and Glorp's form."
-        },
-        {
-          "panel": 4,
-          "role": "supporting",
-          "scale": "medium",
-          "placement": "Bottom right, tilted inward: Kreeb by the custody log, Astra at the edge."
+          "placement": "Right side and whole bottom, more than half the page: Zib in the doorway, Astra turned to him."
         }
       ],
       "negativeSpace": [
         {
-          "where": "hub wall above the table in panel 1",
-          "purpose": "Astra's opening line"
+          "where": "bay-door wall above Zib in panel 5",
+          "purpose": "his first line"
+        },
+        {
+          "where": "floor between Astra and Zib in panel 5",
+          "purpose": "Astra's two words, then Zib's last line close to him"
         }
       ],
       "lettering": {
-        "strategy": "In panel 2, Zib's balloon stays on his side of the doorframe and Jax's on his."
+        "strategy": "Three balloons in panel 5, well apart: Zib, Astra, Zib."
       }
-    }
+    },
+    "page": 15
   },
   {
     "id": "SDS_S1E05_P17",
-    "summary": "Primary composition: 4-panel page in Main Bullpen / Admin Hub. Opening image: Astra says yes to the bins and no to the feelings, and hands the answer to Glorp. Middle image: Mira names the cost. Closing image: Glorp adds his name to the refusal and Pixa sends it while Astra is already walking away.",
+    "summary": "Astra keeps the bins and refuses the mood box, knowing it costs the bracket. Glorp puts his name on it too. Pixa sends it with two pleases.",
     "setting": "SDS_Admin_Hub",
     "characters": [
       "SDS_Astra",
@@ -1856,13 +1784,12 @@
       "SDS_Glorp",
       "SDS_Pixa"
     ],
-    "continuityFrom": "SDS_S1E05_P16",
     "panelPlan": [
       {
-        "text": "PANEL 1 — MEDIUM, eye level. Astra stands at the terminal, back straight, and turns the tablet around to Glorp across the desk. Late-afternoon gold from the long viewport."
+        "text": "PANEL 1 — MEDIUM, eye level. Astra stands at the terminal, back straight, and turns the tablet around to Glorp across the desk."
       },
       {
-        "text": "PANEL 2 — MEDIUM. Mira, at the desk edge, arms folded, says the obvious thing."
+        "text": "PANEL 2 — MEDIUM. Mira, at the desk edge, says the obvious thing, not to stop her. Astra doesn't look away."
       },
       {
         "text": "PANEL 3 — CLOSE. Glorp reads it through once with his finger, then adds his initials at the bottom, careful."
@@ -1881,19 +1808,25 @@
       {
         "handle": "@sds.Mira",
         "speaker": "Mira Klare",
-        "text": "They'll say that makes the research less useful.",
+        "text": "That's the bracket you're saying no to.",
+        "subtext": "Panel 2"
+      },
+      {
+        "handle": "@sds.Astra",
+        "speaker": "Astra Vega",
+        "text": "I know what it is.",
         "subtext": "Panel 2"
       },
       {
         "handle": "@sds.Glorp",
         "speaker": "Glorp",
-        "text": "They will. I'd still put my name on this one.",
+        "text": "I'd still put my name on this one.",
         "subtext": "Panel 3"
       },
       {
         "handle": "@sds.Pixa",
         "speaker": "Pixa",
-        "text": "Sent. The samples remain exactly the same size.",
+        "text": "Sent. I put 'please' in twice.",
         "subtext": "Panel 4"
       }
     ],
@@ -1902,11 +1835,52 @@
       "summary"
     ],
     "promptCharacterMode": "cast",
-    "promptSettingMode": "label"
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "IMAGE: Glorp putting his own initials under Astra's on a refusal. The man who loves forms signs his name to an empty box.",
+      "readingFlow": "Astra turning the tablet runs down a tall left panel. Mira and Astra face each other at upper right. Glorp's careful finger is the big square in the middle right, and Pixa and the departing Astra close the page beneath it.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Left third, tall, top to about two thirds down: Astra standing, turning the tablet to Glorp."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right: Mira and Astra."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Middle right, the largest picture: Glorp adding his initials, his face close above them."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom, running under both: Pixa sending it, Astra three steps away with her cold coffee."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "hub wall above Astra's head in panel 1",
+          "purpose": "her line"
+        }
+      ],
+      "lettering": {
+        "strategy": "The refusal on the tablet is unreadable marks."
+      }
+    },
+    "page": 16
   },
   {
     "id": "SDS_S1E05_P18",
-    "summary": "Primary composition: 4-panel page in Main Bullpen / Admin Hub. Opening image: near the end of the shift, Central's answer comes back. Middle image: it accepts the refusal and keeps the part request waiting. Closing image: Glorp reads out the rest: the crew has been enrolled in Wellness Baseline Week.",
+    "summary": "End of shift. Central accepts the refusal and moves the bracket to the back of the line. Then Glorp reads the second page: Wellness Baseline Week.",
     "setting": "SDS_Admin_Hub",
     "characters": [
       "SDS_Astra",
@@ -1917,7 +1891,7 @@
     "continuityFrom": "SDS_S1E05_P17",
     "panelPlan": [
       {
-        "text": "PANEL 1 — MEDIUM. End of shift, the bullpen thinning out. Pixa drifts over to Astra, who is packing her bag."
+        "text": "PANEL 1 — MEDIUM. End of shift, the bullpen thinning out. Pixa walks over to Astra, who is packing her bag."
       },
       {
         "text": "PANEL 2 — MEDIUM. Astra straightens, hopeful in spite of herself, bag strap halfway onto her shoulder."
@@ -1933,19 +1907,19 @@
       {
         "handle": "@sds.Pixa",
         "speaker": "Pixa",
-        "text": "They accepted the refusal. Procurement review remains pending.",
+        "text": "They said fine. The bins stay, the box stays empty, and the bracket goes to the back of the line.",
         "subtext": "Panel 1"
       },
       {
         "handle": "@sds.Astra",
         "speaker": "Astra Vega",
-        "text": "That was almost reasonable.",
+        "text": "We're still in the line, though. They kept us in the line.",
         "subtext": "Panel 2"
       },
       {
         "handle": "@sds.Mira",
         "speaker": "Mira Klare",
-        "text": "Don't say that out loud.",
+        "text": "Is that the whole message? Theirs usually have a second page.",
         "subtext": "Panel 3"
       },
       {
@@ -1966,11 +1940,57 @@
       "summary"
     ],
     "promptCharacterMode": "cast",
-    "promptSettingMode": "label"
+    "promptSettingMode": "label",
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "IMAGE: Glorp turned around in his chair with the second page of the message still glowing behind him, and Astra's eyes closing. She knew there would be a second page.",
+      "readingFlow": "Three steps go down the left side, each a little wider than the last: the news, the hope, the warning. Glorp's low panel fills the right side and the bottom.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper left: Pixa and Astra packing her bag."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Middle left, slightly wider: Astra hopeful, bag strap halfway up."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right, over Astra's shoulder: Mira in her coat."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower half, rising along the right edge: Glorp turned in his chair, Mira and Astra hearing it."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "dark ceiling above Glorp's terminal in panel 4",
+          "purpose": "Glorp's line"
+        },
+        {
+          "where": "space beside Astra's face in panel 4",
+          "purpose": "her two words"
+        }
+      ],
+      "lettering": {
+        "strategy": "Glorp's screen shows a glow and no words."
+      }
+    },
+    "page": 17
   },
   {
     "id": "SDS_S1E05_P19",
-    "summary": "Primary composition: 5-panel page in Main Bullpen / Admin Hub, continuing the same scene after everyone else returns to work. Opening image: the argument contracts to Astra and Mira. Middle image: Mira's scientific curiosity survives her objection to the premise. Closing image: the institutional notice closes while the physical-data tab stays open.",
+    "summary": "After the others go, Mira tells Astra she won't make anyone's week worse to grow more of it. Astra is afraid of losing the part. They leave it as friends.",
     "setting": "SDS_Admin_Hub",
     "characters": [
       "SDS_Astra",
@@ -1979,19 +1999,19 @@
     "continuityFrom": "SDS_S1E05_P18",
     "panelPlan": [
       {
-        "text": "PANEL 1 — WIDE, eye level. Most of the crew has moved back to work, small and busy across the bullpen; Astra and Mira remain at the terminal with the Wellness Week notice open. Through the long viewport, dusk: the planet's day side going violet at the terminator."
+        "text": "PANEL 1 — WIDE, eye level. The bullpen has nearly emptied, two coworkers leaving by the far door. Mira, at left, in her coat, has pulled a chair up beside Astra's desk. Astra has let her bag slide back to the floor. Through the long viewport, dusk: the planet's day side going violet at its edge."
       },
       {
-        "text": "PANEL 2 — MEDIUM TWO-SHOT. Astra frames the outcome as the company getting a week anyway; Mira distinguishes it from the intervention they refused, gently, one hand on the back of Astra's chair."
+        "text": "PANEL 2 — MEDIUM on Astra, sunk back in her chair, looking toward the dark maintenance bay as she says it."
       },
       {
-        "text": "PANEL 3 — CLOSE. Mira opens the environmental-logging section, her eyes lighting up at the airflow data; Astra, beside her, notices where her attention went."
+        "text": "PANEL 3 — MEDIUM TWO-SHOT. Mira, one hand on the back of Astra's chair, teases her. Astra's mouth has started to turn up against her will."
       },
       {
-        "text": "PANEL 4 — CLOSE on Mira. Mira admits she dislikes the premise while still wanting the room data, a guilty half smile; Astra's admission answers her."
+        "text": "PANEL 4 — CLOSE on Astra, one eyebrow up, dry as dust."
       },
       {
-        "text": "PANEL 5 — MEDIUM WIDE, from behind them toward the violet viewport. Astra closes the main notice; Mira leaves the airflow section open, ending the scene on their familiar disagreement without hostility, two silhouettes at one glowing screen. Lived-in detail: Astra's spare cardigan draped over the back of her chair."
+        "text": "PANEL 5 — WIDE, from behind them toward the violet viewport. Two silhouettes in two chairs, Mira's feet up on the desk, Astra's cardigan draped over the back of hers. The desk lamp is the only one still on."
       }
     ],
     "dialogueInline": [
@@ -2010,13 +2030,13 @@
       {
         "handle": "@sds.Mira",
         "speaker": "Mira Klare",
-        "text": "You weren't difficult. You were precise. That tends to make people nervous.",
+        "text": "You weren't difficult. You said please. I've seen you be difficult.",
         "subtext": "Panel 3"
       },
       {
         "handle": "@sds.Astra",
         "speaker": "Astra Vega",
-        "text": "Including me, sometimes.",
+        "text": "I'm saving it for Wellness Week.",
         "subtext": "Panel 4"
       }
     ],
@@ -2028,39 +2048,39 @@
     "promptSettingMode": "label",
     "pageLayout": {
       "composition": "quiet",
-      "visualPriority": "IMAGE: Astra and Mira as two silhouettes at one terminal against a violet dusk viewport, one window closed and one left open. Friends who disagree, comfortably.",
-      "readingFlow": "Wide gutters. The emptying bullpen across the top. Three small panels in a row carry the exchange. The silhouette panel against the dusk viewport fills the bottom half.",
+      "visualPriority": "IMAGE: Astra and Mira in two chairs against a violet dusk viewport, the last two in the room. Friends who disagree, comfortably.",
+      "readingFlow": "Wide gutters. The emptying bullpen opens the page at upper left with Astra's worry beside it. The teasing and the answer sit small and close together. The two silhouettes take the bottom half.",
       "primaryPanel": 5,
       "panels": [
         {
           "panel": 1,
           "role": "supporting",
           "scale": "medium",
-          "placement": "Wide top: the bullpen at dusk, the two of them at the terminal."
+          "placement": "Upper left, about three fifths of the width: Mira pulled up beside the desk."
         },
         {
           "panel": 2,
           "role": "supporting",
           "scale": "small",
-          "placement": "Middle row, first: Mira's hand on Astra's chair."
+          "placement": "Upper right: Astra looking toward the bay."
         },
         {
           "panel": 3,
-          "role": "detail",
+          "role": "supporting",
           "scale": "small",
-          "placement": "Middle row, second: the airflow data lighting Mira's eyes."
+          "placement": "Middle left: Mira's hand on the chair back."
         },
         {
           "panel": 4,
-          "role": "supporting",
+          "role": "detail",
           "scale": "small",
-          "placement": "Middle row, third: Mira's guilty half smile."
+          "placement": "Middle right: Astra's raised eyebrow."
         },
         {
           "panel": 5,
           "role": "dominant",
           "scale": "large",
-          "placement": "Bottom half: two silhouettes at the screen, violet viewport beyond."
+          "placement": "Bottom half: two silhouettes at the dusk viewport."
         }
       ],
       "negativeSpace": [
@@ -2072,32 +2092,136 @@
       "lettering": {
         "strategy": "Panel 5 carries no lettering; let it hold the end of the scene."
       }
-    }
+    },
+    "page": 18
+  },
+  {
+    "id": "SDS_S1E05_P16",
+    "summary": "At the corridor junction at dusk, the dock crew brings its crates through on time because Jax said no to the extra run. Noola turns in clear space.",
+    "setting": "SDS_West_Corridor",
+    "characters": [
+      "SDS_Jax",
+      "SDS_Noola"
+    ],
+    "panelPlan": [
+      {
+        "text": "PANEL 1 — LARGE, WIDE. The corridor junction at dusk, violet planet light through the small observation window. A dock crew in orange vests wheels loaded crates through at a good clip. At the front cart is the NIGHT-CREW LOADER: a lanky man in his late twenties with medium-brown skin, short black curls and an open, gap-toothed face, orange vest over a teal sweatshirt. He calls out to Jax, who stands flat against the wall holding a collection bin out of their way with one boot."
+      },
+      {
+        "text": "PANEL 2 — MEDIUM on Jax, boot still on the bin, looking after the crates and keeping a straight face about whom he means."
+      },
+      {
+        "text": "PANEL 3 — MEDIUM, moving with the cart. The NIGHT-CREW LOADER leans his weight into the handle and pushes past, grinning back at Jax over his shoulder."
+      },
+      {
+        "text": "PANEL 4 — MEDIUM WIDE, high angle. The corridor is empty again. Noola, in her water-dome rig, makes her full wide turn through the middle of the junction with room to spare, one arm out just because she can. Jax walks the bin back to its corner with his foot."
+      }
+    ],
+    "dialogueInline": [
+      {
+        "speaker": "NIGHT-CREW LOADER",
+        "text": "I heard somebody wanted this corridor tonight.",
+        "subtext": "Panel 1"
+      },
+      {
+        "handle": "@sds.Jax",
+        "speaker": "Jax Orien",
+        "text": "Somebody did. She thought better of it.",
+        "subtext": "Panel 2"
+      },
+      {
+        "speaker": "NIGHT-CREW LOADER",
+        "text": "So I'll be home before my kids are in bed. First time this week.",
+        "subtext": "Panel 3"
+      },
+      {
+        "handle": "@sds.Noola",
+        "speaker": "Noola Vaneel",
+        "text": "That bin's in a different place every time I come by.",
+        "subtext": "Panel 4"
+      },
+      {
+        "handle": "@sds.Jax",
+        "speaker": "Jax Orien",
+        "text": "Yes. Out of your way.",
+        "subtext": "Panel 4"
+      }
+    ],
+    "dialogueSource": "scene-dialogue overlay",
+    "promptSuppress": [
+      "summary"
+    ],
+    "promptCharacterMode": "cast",
+    "pageLayout": {
+      "composition": "open",
+      "visualPriority": "IMAGE: a dock crew wheeling its crates through a clear corridor on the way home, with Jax holding a bin out of the way under one boot. This is what he said no for.",
+      "readingFlow": "The crates stream borderless across the top half from left to right. Jax's straight face and the loader's grin follow as two quick panels. Noola's turn, seen from above, closes the page at the bottom right.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Top half, borderless, the carts running toward the right edge: the crew, Jax and the bin at the wall."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower left, upper: Jax."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower left, lower: the loader leaning into his cart."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, square and larger than the two beside it: Noola's wide turn from above."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "corridor ceiling above the carts in panel 1",
+          "purpose": "the loader's opening line"
+        },
+        {
+          "where": "clear floor around Noola in panel 4",
+          "purpose": "her line, then Jax's"
+        }
+      ],
+      "lettering": {
+        "strategy": "Crates carry no readable words."
+      }
+    },
+    "page": 19
   },
   {
     "id": "SDS_S1E05_P20",
-    "summary": "Six small end-of-shift beats. Jax closes the route log. Pixa mentions that Kreeb is having people over and that she offered to organize the invitations. Glorp asks whether she is going or just keeping the calendar; Pixa admits she would like to go. Kreeb, passing, tells her he wants her there. Zib nudges a bin back off the walkway.",
+    "summary": "End of the shift. Jax finishes his route. Pixa admits she'd like to go to Kreeb's dinner herself, and Kreeb thought she knew she was invited. Zib squares the last bin and heads for one more job.",
     "setting": "SDS_Admin_Hub",
     "characters": [
       "SDS_Jax",
       "SDS_Pixa",
       "SDS_Glorp",
       "SDS_Zib",
-      "SDS_Kreeb",
-      "SDS_Astra"
+      "SDS_Kreeb"
     ],
     "panelPlan": [
       {
         "text": "PANEL 1 — MEDIUM. Jax completes the bounded passive-collection route log at the local terminal while ordinary end-of-shift cleanup starts around him: chairs pushed in, a coworker wiping a desk. A closed collection container remains beside the route slate. Violet evening in the viewport."
       },
       {
-        "text": "PANEL 2 — MEDIUM TWO-SHOT. Pixa checks that no emotional or personal fields entered the submission, then mentions Kreeb's dinner and the invitations she offered to organize. Keep this a Jax–Pixa exchange, not a crowd around the terminal."
+        "text": "PANEL 2 — MEDIUM TWO-SHOT. Pixa, standing at the terminal beside Jax, takes the log book from him and mentions Kreeb's dinner, glad to have been useful."
       },
       {
-        "text": "PANEL 3 — MEDIUM. Glorp comes to collect the custody sheet, mug in hand, and asks Pixa whether she is actually attending or only maintaining the calendar. Jax leaves the frame with the completed route slate."
+        "text": "PANEL 3 — MEDIUM. Glorp comes to collect his log book, mug in hand, and asks Pixa the question straight. Jax is leaving the frame behind him with his jacket over his shoulder."
       },
       {
-        "text": "PANEL 4 — CLOSE on Pixa. Pixa looks directly at Glorp and admits that she would like to attend herself. Her interface dims to a soft glow. This is an unhurried character beat, not an electronic announcement."
+        "text": "PANEL 4 — CLOSE on Pixa. She looks directly at Glorp and admits it, hands folded a little too carefully, the blue lights at her temples soft."
       },
       {
         "text": "PANEL 5 — MEDIUM WIDE. Kreeb hears the conversation while carrying a stack of borrowed plates toward the exit and tells Pixa she is welcome, plates tucked under one long arm."
@@ -2106,7 +2230,7 @@
         "text": "PANEL 6 — CLOSE TWO-SHOT. Pixa takes in the simple invitation. Hold her response and Kreeb's friendly reaction, his antennae lifting, without displaying a full crew assembled to celebrate."
       },
       {
-        "text": "PANEL 7 — WIDE, quiet closing view. Zib nudges the last collection bin back off the walkway with his boot, squares it on its taped spot, and leaves. The bins sit in the evening light, out of everyone's way."
+        "text": "PANEL 7 — WIDE, quiet closing view. The hub is empty except for Zib, who nudges the last collection bin back onto its taped spot with his boot, tool belt still on, on his way to the multipurpose room, where a light is on. The bins stand in the evening light, out of everyone's way."
       }
     ],
     "dialogueInline": [
@@ -2119,7 +2243,7 @@
       {
         "handle": "@sds.Pixa",
         "speaker": "Pixa",
-        "text": "Kreeb is having people over. I offered to organize the invitations.",
+        "text": "Kreeb is having people over after Wellness Week. I offered to organize the invitations.",
         "subtext": "Panel 2"
       },
       {
@@ -2152,7 +2276,6 @@
       "summary"
     ],
     "promptCharacterMode": "cast",
-    "promptSettingMode": "label",
     "pageLayout": {
       "composition": "montage",
       "visualPriority": "IMAGE: Pixa, a station AI, quietly saying she would like to come to a party, and Kreeb telling her she was always welcome. The softest moment in the issue, in a room that is clearing out for the night.",
@@ -2211,12 +2334,13 @@
       "lettering": {
         "strategy": "Keep Pixa's line in panel 4 close to her with room around it."
       }
-    }
+    },
+    "page": 20
   },
   {
     "id": "SDS_S1E05_P21",
-    "summary": "Primary composition: 3-panel page in Main Bullpen / Admin Hub. Opening image: the Wellness Baseline Week banner arrives with excessive cheer. Middle image: Zib tests the practical case for moving it. Closing image: Astra's temporary order leaves the banner hanging in place as the issue tag.",
-    "setting": "SDS_Admin_Hub",
+    "summary": "In the multipurpose room, the Wellness Week banner unrolls and covers Zib's service hatch. Astra is too tired to argue with a sign.",
+    "setting": "SDS_Multipurpose_Room",
     "characters": [
       "SDS_Zib",
       "SDS_Pixa",
@@ -2224,13 +2348,13 @@
     ],
     "panelPlan": [
       {
-        "text": "PANEL 1 — EXTREME WIDE, borderless. A cheerful Wellness Week banner automatically unrolls across the bullpen from a ceiling slot, bright pastel, far too big, sagging over desks, printers and the round conference table. We see it from behind, so its lettering faces away and reads only as pastel shapes through the fabric. The long viewport behind it shows the planet's night side, a thin blue rim. Pixa hovers beneath, announcing it. Lived-in detail: one of the morning's category stickers stuck to the bottom edge of the banner as it unrolled past the printer."
+        "text": "PANEL 1 — EXTREME WIDE, borderless. A cheerful Wellness Week banner unrolls by itself from a ceiling slot across the whole back of the multipurpose room, bright pink, yellow and mint, far too big, sagging over the screen and a stack of folded chairs. We see it from behind and to the side, so its lettering faces away and reads only as shapes through the cloth. The glass on the side wall shows the planet's night side, a thin blue rim. Pixa stands beneath it, announcing it to Zib and Astra in the doorway."
       },
       {
-        "text": "PANEL 2 — MEDIUM, low. Zib studies the mounting points from a desk, head tilted, measuring with his eyes, and asks about moving it while Pixa evaluates whether it blocks maintenance or merely his view; behind the banner's lower edge, the outline of a service hatch."
+        "text": "PANEL 2 — MEDIUM, low. Zib has lifted the banner's bottom edge with two fingers. Behind it is a louvered service hatch, its latch completely covered. He looks back at Astra."
       },
       {
-        "text": "PANEL 3 — MEDIUM TWO-SHOT. Astra forbids anyone from touching the banner until Monday, one finger raised, coat already over her arm to go home; Zib makes a point of recording the instruction on his wrist tablet, deadpan."
+        "text": "PANEL 3 — MEDIUM TWO-SHOT. Astra, coat already over her arm to go home, holds up one tired hand. Zib lets the banner fall back over the hatch and folds his arms."
       }
     ],
     "dialogueInline": [
@@ -2264,41 +2388,41 @@
       "summary"
     ],
     "promptCharacterMode": "cast",
-    "promptSettingMode": "label",
     "pageLayout": {
       "composition": "open",
-      "visualPriority": "IMAGE: an enormous cheerful wellness banner unrolling across the whole bullpen in the night-side dark, sagging over the desks and the round meeting table. The next problem has arrived and is hanging from the ceiling.",
-      "readingFlow": "The banner unrolls borderless across the top two-thirds of the page, wider than any panel in the issue. Two panels sit below it side by side: Zib sizing up the mounts and the hatch, then Astra's instruction and Zib's note.",
+      "visualPriority": "IMAGE: an enormous cheerful banner unrolling across the back wall of a plain room, sagging over the one hatch Zib needs. The next problem has arrived and is hanging from the ceiling.",
+      "readingFlow": "The banner unrolls borderless across the top two thirds. Zib lifting its edge sits below at left, small and close; Astra giving up for the night takes the wider panel beside it.",
       "primaryPanel": 1,
       "panels": [
         {
           "panel": 1,
           "role": "dominant",
-          "scale": "splash",
-          "placement": "Top two-thirds, borderless: the banner unrolling across the bullpen."
+          "scale": "large",
+          "placement": "Top two thirds, borderless: the banner unrolling, Pixa beneath it, Zib and Astra in the doorway."
         },
         {
           "panel": 2,
-          "role": "supporting",
+          "role": "detail",
           "scale": "medium",
-          "placement": "Bottom left: Zib measuring, the hatch behind the banner's edge."
+          "placement": "Bottom left, about two fifths of the width: the banner's edge lifted, the covered hatch."
         },
         {
           "panel": 3,
           "role": "supporting",
           "scale": "medium",
-          "placement": "Bottom right: Astra's raised finger, Zib recording."
+          "placement": "Bottom right, wider: Astra's tired hand, Zib with folded arms."
         }
       ],
       "negativeSpace": [
         {
-          "where": "dark space under the ceiling beside the banner in panel 1",
+          "where": "ceiling beside the banner in panel 1",
           "purpose": "Pixa's line"
         }
       ],
       "lettering": {
-        "strategy": "The banner is seen from behind, its lettering facing away; no balloon touches the banner."
+        "strategy": "The banner is seen from behind; no word on it can be read."
       }
-    }
+    },
+    "page": 21
   }
 ]

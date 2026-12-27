@@ -4,150 +4,240 @@
     "unit": "PAGE",
     "issue": 1,
     "page": 1,
-    "title": "Three Green Beacons",
+    "title": "Three Green Lights",
+    "summary": "Inside the Mirrorfold, the pilot of the Far Lantern starts to turn toward a green light and his young navigator stops his hand.",
     "setting": "far-lantern-bridge",
     "region": "mirrorfold",
     "factions": [
       "fleet-survey-service"
     ],
     "characters": [
-      "C_rfanm_vale",
-      "C_rfanm_pell",
-      "C_rfanm_iri"
+      "C_edith_crane_young",
+      "C_joel_hendry",
+      "C_sana_iqbal"
     ],
-    "summary": "Cold open inside the Mirrorfold: a younger Edda Vale sees three apparently identical safe-route beacons while Far Lantern is answering a distress call. Pilot Joren Pell starts toward the obvious one; Vale stops him because appearance is not position here.",
+    "promptIncludeFactions": true,
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Panel 1 — LARGE WIDE. RFV Far Lantern hangs inside a colossal Mirrorfold chamber. Three apparently identical GREEN route beacons repeat across different folded planes, each seeming to open onto the same corridor. Nova Blue and Plasma Violet reflections make the geometry beautiful but readable."
+        "panel": 1,
+        "action": "View from just behind the two front seats of the Far Lantern's bridge, straight out through the wide forward viewport. Three identical small green beacon lights hang in a loose row in the dark ahead, left, middle and right, each at the mouth of what looks like the same clear passage between glassy folds. Hendry, at the left, leans toward the glass with both hands on the yoke. Crane sits at the right with the route board on her knees. One dark metal strut sticks out from the ship's hull at the far right edge of the view, well clear of all three lights.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "text": "Panel 2 — MEDIUM on the compact bridge. Younger Edda Vale is at navigation, Joren Pell at pilot, Sana Iri at systems. The distress marker pulses on Edda's route table while Pell begins a turn."
+        "panel": 2,
+        "action": "Close on the yoke. Hendry's hands have started to turn it, and Crane's bare hand comes in from the right and clamps down on his wrist.",
+        "dialogueIndices": [
+          1
+        ]
       },
       {
-        "text": "Panel 3 — INSERT on Edda's display: three visual beacon solutions share the same identity code but show different path lengths. Do not make it a decorative HUD; the discrepancy is the point."
+        "panel": 3,
+        "action": "Seen from the front of the bridge, looking back at the crew. Crane, now at the left of the picture, still holds Hendry's wrist; Hendry, at the right, has turned his head to stare at her. Crane keeps her eyes on the lights ahead. Sana leans in between and behind them from the listening station, headset around her neck.",
+        "dialogueIndices": [
+          2
+        ]
       },
       {
-        "text": "Panel 4 — TIGHT TWO-SHOT. Edda reaches across and stops Pell's hand before the turn is committed."
-      },
-      {
-        "text": "Panel 5 — CLOSE on the forward view. The most convincing green beacon sits dead ahead, inviting the ship toward it."
+        "panel": 4,
+        "action": "From outside the ship, looking in through the viewport glass at Crane, left, and Hendry, right, side by side in their seats. The three green lights are reflected as three small sharp points across the glass between us and them. Hendry looks up at the lights, still hoping; Crane frowns at them, not convinced.",
+        "dialogueIndices": [
+          3
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "The row of three identical green lights at the top, answered by the same three lights reflected over the two faces at the bottom.",
+      "readingFlow": "Across the wide view, down to the hand on the wrist, right to the three faces, then down into the big closing picture.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Full page width across the top, about three-tenths of the page height; the three green lights sit in the upper half of the frame, evenly spaced. First balloon at the lower left, off Hendry."
+        },
+        {
+          "panel": 2,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Left third of the second row, almost square, directly under panel 1, about a fifth of the page height. Short balloon at the top right corner, off Crane's hand."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Right two-thirds of the second row, beside panel 2, same height. Balloon in the dark space above the three heads."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Full page width, the whole lower half of the page; the two faces fill it, with the three reflected lights crossing above eye level."
+        }
+      ],
+      "lettering": {
+        "strategy": "One short balloon in each panel, set in dark space and never over a green light.",
+        "reservedZone": "Lower left corner of panel 4, near Crane, for her last line"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@academy.pell",
-        "speaker": "Pell",
-        "text": "That's the gate.",
-        "subtext": "Panel 2"
+        "handle": "@starsplit.joel.hendry",
+        "text": "That's the gate."
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "Do not turn.",
-        "subtext": "Panel 2"
+        "handle": "@starsplit.edith.crane.young",
+        "text": "Do not turn."
       },
       {
-        "handle": "@academy.pell",
-        "speaker": "Pell",
-        "text": "Edda, it's green.",
-        "subtext": "Panel 4"
+        "handle": "@starsplit.joel.hendry",
+        "text": "Edith, it's green."
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "That's what it looks like.",
-        "subtext": "Panel 4"
+        "handle": "@starsplit.edith.crane.young",
+        "text": "That's what it looks like."
       }
     ],
-    "direction": [
-      "academy-story",
-      "mirrorfold-physics"
-    ],
-    "promptIncludeFactions": true
+    "directionInline": [
+      {
+        "text": "The old case, more than twenty years ago. Crane is in her late twenties: straight dark hair tied back in a short tail, no silver, smooth olive face, a junior navigator's plain blue survey coverall. The ship is small, worn and repaired. Natural full color with cool hard work light and white gutters; no aged-photo tint."
+      },
+      {
+        "text": "Bridge seating stays fixed: Hendry in the left front seat at the yoke, Crane in the right front seat with the metal route board across her knees, Sana behind and between them at the listening station. When a view faces the crew from the front of the ship, that turns around: Crane is at the left of the picture and Hendry at the right."
+      },
+      {
+        "text": "The three lights must be exactly alike in size, color and brightness. Nothing on this page hints which one is real."
+      }
+    ]
   },
   {
     "id": "RFA_NM_I01_P02",
     "unit": "PAGE",
     "issue": 1,
     "page": 2,
-    "title": "The First Instrument",
+    "title": "No for Two Years",
+    "summary": "Crane tells the two cadets why she has turned everybody down, then shows them the three lights.",
     "setting": "academy-nav-hall",
     "region": "bastion-academy",
     "factions": [
       "rex-fleet-academy"
     ],
     "characters": [
-      "C_rfanm_vale",
-      "C_rfanm_marin",
-      "C_rfanm_rook",
-      "C_rfanm_orin",
-      "C_rfanm_kess"
+      "C_edith_crane",
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
-    "summary": "In the present, Commander Edda Vale begins an Academy navigation lecture by asking what instrument fails first in the Mirrorfold. The cadets answer with hardware. Her answer is human perception.",
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Panel 1 — WIDE establishing the Academy navigation hall. Cadets sit around a live three-dimensional route table showing a calm Core corridor, not the Mirrorfold yet. Vale stands among them rather than behind a podium."
+        "panel": 1,
+        "action": "High view down the steep curve of empty blue seats to the round route table at the bottom of the hall. Crane stands on the far side of the table; Desmond and Camille have just stopped on the near side, small in all that empty seating. Daylight falls from a high side window onto the floor.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
       },
       {
-        "text": "Panel 2 — MEDIUM on Lio Marin leaning forward, confident. Tamsin Rook has a slate open; Hale Orin is already watching the hardware rather than Vale."
+        "panel": 2,
+        "action": "At the table. Crane, left, wipes the tabletop clean with a cloth and doesn't look up. Desmond, right, leans on the table's edge with both hands, comfortable, half smiling.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
       },
       {
-        "text": "Panel 3 — MEDIUM on Nadi Kess, command-track, considering the question more carefully."
+        "panel": 3,
+        "action": "Close on the tabletop as Crane's hand presses a plain switch at the rim. The table comes on, and three small identical green lights stand in a loose row over a dark field, in the same places as on page 1.",
+        "dialogueIndices": [
+          4
+        ]
       },
       {
-        "text": "Panel 4 — CLOSE on Vale. No theatrics; the line lands because she says it plainly."
-      },
-      {
-        "text": "Panel 5 — The route table changes from a simple corridor to a frozen image of the three green beacons from Page 1."
+        "panel": 4,
+        "action": "Desmond, left, looks straight at the three lights, sure of himself, the green just touching his chin. Camille, center, isn't looking at the lights at all; she's watching Desmond. Crane, right, watches them both with her arms folded.",
+        "dialogueIndices": [
+          5,
+          6
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "The tall empty hall with three people at the bottom of it, then Camille's sideways look at Desmond.",
+      "readingFlow": "Down the tall left panel, then down the right column to the last faces.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Left half of the page, full height from top to bottom; empty rows curve down to the three small figures in its lower third."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top of the right half, a little under a third of the page height."
+        },
+        {
+          "panel": 3,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Right half, a shallow panel under panel 2, only the hand, the switch and the three lights."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Bottom of the right half, about two-fifths of the page height, close on the three faces with the lights low in the foreground."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1 carries both opening balloons in the empty upper seating, Crane's above Camille's. One-word replies in panel 4 sit close to each speaker.",
+        "reservedZone": "Upper part of panel 1"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "What is the first instrument you stop trusting in the Mirrorfold?",
-        "subtext": "Panel 1"
+        "handle": "@starsplit.edith.crane",
+        "text": "You've both asked to fly the Mirrorfold. I've said no to everybody who's asked for two years."
       },
       {
-        "handle": "@academy.marin",
-        "speaker": "Lio",
-        "text": "Optical array.",
-        "subtext": "Panel 2"
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Our scores are better than theirs. I looked."
       },
       {
-        "handle": "@academy.rook",
-        "speaker": "Tamsin",
-        "text": "Active rangefinder.",
-        "subtext": "Panel 2"
+        "handle": "@starsplit.edith.crane",
+        "text": "Their scores were fine. They got in my simulator and believed their own eyes."
       },
       {
-        "handle": "@academy.orin",
-        "speaker": "Hale",
-        "text": "Whichever one has the longest return path.",
-        "subtext": "Panel 2"
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I got over that."
       },
       {
-        "handle": "@academy.kess",
-        "speaker": "Nadi",
-        "text": "Does it have to be a machine?",
-        "subtext": "Panel 3"
+        "handle": "@starsplit.edith.crane",
+        "text": "How many green lights are up there?"
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "No.",
-        "subtext": "Panel 4"
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Three."
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "Your eyes.",
-        "subtext": "Panel 4"
+        "handle": "@starsplit.edith.crane",
+        "text": "One."
       }
     ],
-    "direction": [
-      "academy-story",
-      "mirrorfold-physics"
+    "directionInline": [
+      {
+        "text": "Present day. Commander Crane is in her early fifties: close-cropped dark hair threaded with silver, lined olive face. Clean white room light, true blues and whites, white gutters."
+      },
+      {
+        "text": "The hall is otherwise empty. Nobody sits."
+      }
     ]
   },
   {
@@ -155,152 +245,246 @@
     "unit": "PAGE",
     "issue": 1,
     "page": 3,
-    "title": "Where It Was",
+    "title": "The Crease",
+    "summary": "Crane folds a model of a road and one green light turns up in several places. Neither cadet has a good answer.",
     "setting": "academy-nav-hall",
     "region": "bastion-academy",
     "factions": [
       "rex-fleet-academy"
     ],
     "characters": [
-      "C_rfanm_vale",
-      "C_rfanm_marin",
-      "C_rfanm_rook",
-      "C_rfanm_orin",
-      "C_rfanm_kess"
+      "C_edith_crane",
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
-    "summary": "Vale contrasts ordinary corridor navigation with Mirrorfold navigation. A chart is a record of verified geometry, not a promise that geometry has remained unchanged.",
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Panel 1 — The route table shows a PUBLIC CORRIDOR as a broad safe volume centered on a line of green verified beacons; ships travel near the beacon line inside the low-tension volume. Keep the display diegetic and simple."
+        "panel": 1,
+        "action": "Close over the route table on Crane's two strong, lined hands creasing the model of a road: a long flat ribbon of clear blue-white light, crisp-edged like a strip of plastic sheet, with one green beacon light set in it. Where she has pinched two sharp folds, the same single green light shows again in three other faces of the ribbon. Crane's face is above her hands, looking down at the work.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "text": "Panel 2 — Tamsin traces the safe volume with one finger while Vale watches."
+        "panel": 2,
+        "action": "Desmond, left, points one finger at the nearest copy of the green light as if picking it from a tray. Camille, right, has bent down until her eyes are level with the ribbon, counting the lights with the tip of her pen.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
       },
       {
-        "text": "Panel 3 — Vale folds the projected model. The same beacon line now appears in several places as light follows different paths through the fold."
+        "panel": 3,
+        "action": "Crane's hands slide the crease along. The copies of the light jump to new places on the ribbon, and Camille's pen is left pointing at an empty blank face of it. Only the hands, the pen and the ribbon are in the picture.",
+        "dialogueIndices": [
+          3
+        ]
       },
       {
-        "text": "Panel 4 — Hale overlays timestamp labels and shows that the apparent duplicates do not share identical travel time."
-      },
-      {
-        "text": "Panel 5 — Lio looks from the elegant folded model back to Vale, less certain than before."
+        "panel": 4,
+        "action": "Camille, left, straightens up and looks across the table at Crane. Crane, right, lets go of the ribbon, which springs back flat with one green light in it, and looks at Camille with dry patience.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "Crane's hands and the folded ribbon fill the page; the cadets' answers sit on top of it.",
+      "readingFlow": "Crane's speech at the upper left, down to her hands, across to the first inset, then the lower left and the lower right.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Full page. Crane's face near the top right, her hands and the creased ribbon across the middle, dark tabletop filling the lower part under the insets."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Wide inset at the right, just below the middle of the page, clear of Crane's hands.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Small square inset at the lower left, lower than panel 2.",
+          "insetOf": 1
+        },
+        {
+          "panel": 4,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Wide inset at the lower right, bottom edge near the bottom of the page.",
+          "insetOf": 1
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "dark hall behind Crane at the upper left",
+          "purpose": "her opening speech"
+        }
+      ],
+      "lettering": {
+        "strategy": "Crane's long opening speech is broken into two joined balloons down the upper left. Desmond's balloon sits above Camille's in panel 2.",
+        "reservedZone": "Upper left quarter of the page"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "Inside a stable corridor, a chart tells you where the verified low-tension volume is.",
-        "subtext": "Panel 1"
+        "handle": "@starsplit.edith.crane",
+        "text": "On a normal road you follow the green beacons. When the Shattering broke the roads, it folded space up out past the survey docks. That's the Mirrorfold. Light goes around the folds, and you can see one ship in five places."
       },
       {
-        "handle": "@academy.rook",
-        "speaker": "Tamsin",
-        "text": "Centered on the beacon line.",
-        "subtext": "Panel 2"
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I'd pick a beacon and fly at it. If it's the wrong one, I'd come back and try the next."
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "Yes. Green means the route has been verified. It does not mean space signed a contract.",
-        "subtext": "Panel 3"
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "I'd stay put until I had a map."
       },
       {
-        "handle": "@academy.orin",
-        "speaker": "Hale",
-        "text": "Same beacon. Different arrival times.",
-        "subtext": "Panel 4"
+        "handle": "@starsplit.edith.crane",
+        "text": "The folds move. He can't get back, and your map's wrong before you've finished it."
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "A map tells you where something was when somebody proved it.",
-        "subtext": "Panel 5"
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "How do you know which one to fly at?"
+      },
+      {
+        "handle": "@starsplit.edith.crane",
+        "text": "Now you know why I keep saying no."
       }
     ],
-    "continuityFrom": "RFA_NM_I01_P02",
-    "direction": [
-      "academy-story",
-      "mirrorfold-physics"
-    ]
+    "directionInline": [
+      {
+        "text": "Present day. Commander Crane is in her early fifties: close-cropped dark hair threaded with silver, lined olive face. Clean white room light, true blues and whites, white gutters."
+      }
+    ],
+    "continuityFrom": "RFA_NM_I01_P02"
   },
   {
     "id": "RFA_NM_I01_P04",
     "unit": "PAGE",
     "issue": 1,
     "page": 4,
-    "title": "Pairs",
+    "title": "The Tag on the Rail",
+    "summary": "In the bare simulator, Crane ropes the two of them together, and Desmond ties a red cloth tag to the platform rail.",
     "setting": "academy-sim-chamber",
     "region": "bastion-academy",
     "factions": [
       "rex-fleet-academy"
     ],
     "characters": [
-      "C_rfanm_vale",
-      "C_rfanm_marin",
-      "C_rfanm_rook",
-      "C_rfanm_orin",
-      "C_rfanm_kess"
+      "C_edith_crane",
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
-    "summary": "The cohort enters the Mirrorfold simulator. Vale makes them pair physically with tethers and explains why touch, inertial history, and partner verification matter when sight can produce convincing duplicates.",
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Panel 1 — WIDE. The cadets step into the bridge-scale simulator while technicians clip physical tether cords between paired stations. Lio and Tamsin are paired; Hale and Nadi are paired."
+        "panel": 1,
+        "action": "The simulator with its projectors off: a big plain gray-white chamber. In the middle stands a metal platform with a steel handrail on every side, and a small open two-seat sled hovers against its edge. Crane stands on the platform holding a bright yellow rope. Desmond, left of her, and Camille, right of her, are clipping its two ends to their belts.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "text": "Panel 2 — CLOSE on a tether carabiner locking to Lio's belt, then to Tamsin's."
+        "panel": 2,
+        "action": "Camille is already in the sled's right-hand seat, holding on as the yellow rope pulls straight from her belt up to Desmond's. Desmond crouches on the platform at the corner post of the handrail with a strip of red cloth in his hands.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
       },
       {
-        "text": "Panel 3 — Vale checks their inertial recorder and tactile route board by hand."
+        "panel": 3,
+        "action": "Close on Desmond's hands pulling a double knot tight. The red cloth tag is as long as his hand, with one torn end, tied around the top bar of the rail right beside the corner post.",
+        "dialogueIndices": [
+          3
+        ]
       },
       {
-        "text": "Panel 4 — Lio tests the tether with a small tug and gives Tamsin an amused look."
-      },
-      {
-        "text": "Panel 5 — The simulator walls darken; the stable room disappears into the first reflected chamber."
+        "panel": 4,
+        "action": "Both cadets are in the sled now, Desmond in the left seat and Camille in the right. Crane leans down over the rail from the platform and presses the yellow rope into Desmond's palm, closing his fingers on it. The red tag hangs from the rail beside her elbow.",
+        "dialogueIndices": [
+          4
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "The tight yellow rope between the two cadets, and the red tag as the brightest spot of color on the page.",
+      "readingFlow": "Across the wide chamber, down the tall rope panel on the left, then down the right side from the knot to Crane's hand.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Full width across the top, a little over a third of the page, wide enough to show the whole platform and the plain walls."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Tall panel filling the left half below panel 1; the rope makes a steep diagonal from Desmond at the top to Camille at the bottom."
+        },
+        {
+          "panel": 3,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Upper part of the right half, a small square close-up of the red tag."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower part of the right half, under panel 3."
+        }
+      ],
+      "lettering": {
+        "strategy": "Crane's long lines sit against plain gray wall. In panel 2 Desmond's balloon is at the top and Camille's lower down, near her.",
+        "reservedZone": "Blank chamber wall in panels 1 and 4"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "Your partner is a physical fact. Keep that fact.",
-        "subtext": "Panel 1"
+        "handle": "@starsplit.edith.crane",
+        "text": "You start from this platform and find your way out. You're tied to each other. That rope's the one thing in here I promise you is real."
       },
       {
-        "handle": "@academy.marin",
-        "speaker": "Lio",
-        "text": "Comforting.",
-        "subtext": "Panel 4"
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I'm tagging the rail."
       },
       {
-        "handle": "@academy.rook",
-        "speaker": "Tamsin",
-        "text": "Only if you stop pulling on it.",
-        "subtext": "Panel 4"
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "We're leaving the platform."
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "If you see your partner ahead while you are holding their tether, believe the tether.",
-        "subtext": "Panel 5"
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "That's why. The first ship I flew, one of the gauges was painted on. I like to leave myself a mark."
       },
       {
-        "handle": "@academy.kess",
-        "speaker": "Nadi",
-        "text": "And if the tether disagrees with everything else?",
-        "subtext": "Panel 5"
-      },
-      {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "Stop. Disagreement is information.",
-        "subtext": "Panel 5"
+        "handle": "@starsplit.edith.crane",
+        "text": "If you see her up ahead and her rope's in your hand, believe the rope. If anything doesn't match, stop and tell me."
       }
     ],
-    "direction": [
-      "academy-story",
-      "mirrorfold-physics"
+    "directionInline": [
+      {
+        "text": "Present day. Commander Crane is in her early fifties: close-cropped dark hair threaded with silver, lined olive face. Clean white room light, true blues and whites, white gutters."
+      },
+      {
+        "text": "The tag is plain red cloth with nothing written on it, on the corner post end of the top rail. Remember its exact shape and knot for page 7."
+      },
+      {
+        "text": "The sled is open, with two seats side by side, a yoke in front of the left seat, three bright screens in front of the right seat, and one small round needle dial set low beside Camille's knee."
+      }
     ]
   },
   {
@@ -308,330 +492,496 @@
     "unit": "PAGE",
     "issue": 1,
     "page": 5,
-    "title": "Hall of Copies",
+    "title": "The Late Hand",
+    "summary": "The chamber opens into folds. Desmond sees a second Camille, whose hand goes up late.",
     "setting": "academy-sim-chamber",
-    "region": "mirrorfold",
+    "region": "bastion-academy",
     "factions": [
       "rex-fleet-academy"
     ],
     "characters": [
-      "C_rfanm_vale",
-      "C_rfanm_marin",
-      "C_rfanm_rook",
-      "C_rfanm_orin",
-      "C_rfanm_kess"
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
-    "summary": "The simulation reveals the Mirrorfold's beauty and disorientation. Lio sees a convincing duplicate of Tamsin ahead while the real Tamsin is tethered beside him.",
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Panel 1 — FULL-WIDTH visual reveal. The simulated Mirrorfold opens around the cadets: repeating stars, distant survey struts, Veil Aurora curtains, and mirrored corridors receding into impossible depth."
+        "panel": 1,
+        "action": "The gray room is gone. The little open sled, seen from behind and above, is tiny in an enormous dark space of tall glassy folds and stars, with clear passages running off in several directions. Desmond sits left and Camille right, the yellow rope looped between their belts, a length of it in Desmond's left fist, pulled tight.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
       },
       {
-        "text": "Panel 2 — MEDIUM on Lio and Tamsin. Lio looks past her shoulder."
+        "panel": 2,
+        "action": "What Desmond sees: far off down one glassy passage, another Camille sits in the right half of another sled, small, paler and bluer, sliced off cleanly by the edge of the fold. Both her hands are down in her lap.",
+        "dialogueIndices": [
+          2
+        ]
       },
       {
-        "text": "Panel 3 — LIO POV. Another Tamsin stands twenty meters ahead in an apparently adjacent corridor, matching her posture a fraction late."
+        "panel": 3,
+        "action": "Close on the real Camille in the sled, warm and solid, the yellow rope at her belt. She holds her right hand straight up in the air and looks at Desmond, who is outside the picture, waiting for his answer.",
+        "dialogueIndices": [
+          3
+        ]
       },
       {
-        "text": "Panel 4 — CLOSE on Lio's gloved hand feeling the real tether under tension."
-      },
-      {
-        "text": "Panel 5 — Tamsin notices what he is looking at and deliberately raises one hand; the distant duplicate repeats it after a visible delay."
+        "panel": 4,
+        "action": "Over Desmond's shoulder, his head and the rope in his fist large in the foreground at the left. The same far-off pale Camille, in the same place as before, now has her right hand up. Crane's voice comes from a small round speaker on the sled's dash at the lower right.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "open",
+      "visualPriority": "The tiny sled in the huge folded space, then the same far-off figure twice: hand down, hand up.",
+      "readingFlow": "Into the big open picture at the top, then left to right along the three tall panels.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Upper three-fifths of the page, running off the top and sides with no border; the sled small and low at the center."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "First of three tall narrow panels along the bottom, at the left; the far-off Camille at mid-height."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Second tall narrow panel, in the middle; raised hand near the top of the frame."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Third tall panel, at the right and a little wider than the other two; the far-off Camille at the same size and height as in panel 2."
+        }
+      ],
+      "lettering": {
+        "strategy": "The two opening balloons float in dark space above the sled. Crane's balloon in the last panel has a jagged radio outline with its tail to the dash speaker.",
+        "reservedZone": "Dark upper part of panel 1"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@academy.marin",
-        "speaker": "Lio",
-        "text": "Tamsin.",
-        "subtext": "Panel 2"
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Camille."
       },
       {
-        "handle": "@academy.rook",
-        "speaker": "Tamsin",
-        "text": "Still attached.",
-        "subtext": "Panel 2"
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Still attached. You can stop pulling."
       },
       {
-        "handle": "@academy.marin",
-        "speaker": "Lio",
-        "text": "There's another you.",
-        "subtext": "Panel 3"
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "There's another you."
       },
       {
-        "handle": "@academy.rook",
-        "speaker": "Tamsin",
-        "text": "Good. One of us looks rested.",
-        "subtext": "Panel 5"
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "I've got my hand up. Has she?"
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "Do not dismiss it as an illusion. Light reached you. The question is what path it took.",
-        "subtext": "Panel 5"
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Now she has. She's late."
+      },
+      {
+        "handle": "@starsplit.edith.crane",
+        "text": "She isn't a trick. That's light off the real Camille. It took the long way around."
       }
     ],
-    "continuityFrom": "RFA_NM_I01_P04",
-    "direction": [
-      "academy-story",
-      "mirrorfold-physics"
-    ]
+    "directionInline": [
+      {
+        "text": "Present day, in the simulator. The projected space around them is dark, but the sled, the two cadets, the rope and the platform are lit clean and clear in true blues and whites. White gutters."
+      },
+      {
+        "text": "The folds are cold, clear, glassy space that bends light, like thick curved glass with stars behind it. A copy of a person or ship sits farther off, a little paler and bluer than the real one, and is cut off cleanly where the bent space ends. The real person is always the nearer, solid, full-color one. No ghosts, magic sparkle or haze."
+      },
+      {
+        "text": "Crane is heard over the sled's speaker and never seen on this page. The hand positions are the point: down in panel 2, up in panel 4."
+      }
+    ],
+    "continuityFrom": "RFA_NM_I01_P04"
   },
   {
     "id": "RFA_NM_I01_P06",
     "unit": "PAGE",
     "issue": 1,
     "page": 6,
-    "title": "The Obvious Way",
+    "title": "Dead Ahead",
+    "summary": "Three instruments agree with what Desmond sees. Camille notices one that doesn't, and says nothing.",
     "setting": "academy-sim-chamber",
-    "region": "mirrorfold",
+    "region": "bastion-academy",
     "factions": [
       "rex-fleet-academy"
     ],
     "characters": [
-      "C_rfanm_vale",
-      "C_rfanm_marin",
-      "C_rfanm_rook",
-      "C_rfanm_orin",
-      "C_rfanm_kess"
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
-    "summary": "A green exit beacon appears directly ahead. Lio trusts the visual route; Tamsin and Hale notice timing inconsistencies. Nadi must make the command decision and chooses to proceed.",
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Panel 1 — Forward view: a clean GREEN beacon burns at the end of a bright corridor, apparently the obvious exit."
+        "panel": 1,
+        "action": "From behind the two seats of the sled: Desmond, left, at the yoke, and Camille, right, with one clear green light straight ahead of them at the end of a bright open passage. The platform is far behind and out of sight.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "text": "Panel 2 — Lio points to the visual route while Tamsin compares two time-of-flight readings on her slate."
+        "panel": 2,
+        "action": "Camille leans over the three bright screens in front of her, touching the last of them. Each screen shows only the same simple picture: a straight white line running to a green dot. Behind her at the left, Desmond glances over, eyebrows up.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
       },
       {
-        "text": "Panel 3 — Hale shows Nadi that the optical range and passive beacon timing imply different path lengths."
+        "panel": 3,
+        "action": "From the side. Camille, right, sits back and gives Desmond a dry look with one shoulder lifted. Desmond, left, already grinning, eases the yoke forward.",
+        "dialogueIndices": [
+          3
+        ]
       },
       {
-        "text": "Panel 4 — Nadi looks between the three cadets, forced to decide rather than simply calculate."
-      },
-      {
-        "text": "Panel 5 — The simulated ship turns toward the green beacon and accelerates."
+        "panel": 4,
+        "action": "Large, low and close, facing the sled from the front, so Camille is at the left of the picture and Desmond at the right. Desmond leans into the turn with the yoke hard over, eyes locked on the green light, whose small reflection shows in both his eyes. Camille has stopped looking at the bright screens and frowns down at the one small round dial beside her knee, its needle swung well over to one side.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "Desmond's eyes up on the light and Camille's eyes down on the small dial, in the same picture.",
+      "readingFlow": "Left to right across the top pair, then the bottom pair, from Desmond's face down to Camille and the dial.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, about three-fifths of the page width and two-fifths of the height."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right, narrower and the same height as panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "quiet",
+          "scale": "small",
+          "placement": "Lower left, a narrow tall panel about a third of the width."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower right, two-thirds of the width and three-fifths of the page height; the dial large and plain in the near foreground at the bottom left of the frame, just below Camille's eyes."
+        }
+      ],
+      "lettering": {
+        "strategy": "Camille's long report is two joined balloons at the top of panel 2. In panel 4 Desmond's line is highest, at the top right, and Camille's small reply sits lower, close to her.",
+        "reservedZone": "Dark space above the heads in panel 4"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@academy.marin",
-        "speaker": "Lio",
-        "text": "There. Straight line.",
-        "subtext": "Panel 2"
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Green light, dead ahead. That's the way out."
       },
       {
-        "handle": "@academy.rook",
-        "speaker": "Tamsin",
-        "text": "It isn't straight.",
-        "subtext": "Panel 2"
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "It looks six kilometers off, and its radio says eleven. It's just farther than it looks. We've seen that before. The camera, the laser and the scanner all point right at it. Go."
       },
       {
-        "handle": "@academy.marin",
-        "speaker": "Lio",
-        "text": "It is from here.",
-        "subtext": "Panel 2"
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Just like that?"
       },
       {
-        "handle": "@academy.orin",
-        "speaker": "Hale",
-        "text": "Optical says six kilometers. Beacon timing says eleven.",
-        "subtext": "Panel 3"
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "I can argue if you want."
       },
       {
-        "handle": "@academy.kess",
-        "speaker": "Nadi",
-        "text": "Any failure flags?",
-        "subtext": "Panel 4"
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "It keeps sliding left. I'm staying with it. What are you looking at?"
       },
       {
-        "handle": "@academy.orin",
-        "speaker": "Hale",
-        "text": "No.",
-        "subtext": "Panel 4"
-      },
-      {
-        "handle": "@academy.kess",
-        "speaker": "Nadi",
-        "text": "Proceed. Slow.",
-        "subtext": "Panel 4"
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Nothing. Keep going."
       }
     ],
-    "continuityFrom": "RFA_NM_I01_P05",
-    "direction": [
-      "academy-story",
-      "mirrorfold-physics"
-    ]
+    "directionInline": [
+      {
+        "text": "Present day, in the simulator. The projected space around them is dark, but the sled, the two cadets, the rope and the platform are lit clean and clear in true blues and whites. White gutters."
+      },
+      {
+        "text": "The three screens are modern and bright. The dial is plain, old-fashioned and separate from them, with a needle and no readable numbers."
+      },
+      {
+        "text": "The needle's position and the turned yoke show the sled is in a steady left-hand turn."
+      }
+    ],
+    "continuityFrom": "RFA_NM_I01_P05"
   },
   {
     "id": "RFA_NM_I01_P07",
     "unit": "PAGE",
     "issue": 1,
     "page": 7,
-    "title": "Again",
+    "title": "The Same Rail",
+    "summary": "They drift up to a platform and find Desmond's own red tag on it.",
     "setting": "academy-sim-chamber",
-    "region": "mirrorfold",
+    "region": "bastion-academy",
     "factions": [
       "rex-fleet-academy"
     ],
     "characters": [
-      "C_rfanm_vale",
-      "C_rfanm_marin",
-      "C_rfanm_rook",
-      "C_rfanm_orin",
-      "C_rfanm_kess"
+      "C_edith_crane",
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
-    "summary": "The cadets follow the beacon and return to the same chamber without realizing it. Hale recognizes their own physical marker. Vale freezes the simulation and tells them they have been trapped in a recursive loop.",
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Panel 1 — The apparent exit opens into another beautiful chamber. At first it feels like progress."
+        "panel": 1,
+        "action": "The sled drifts out from between two glassy folds toward the back side of a metal platform with a steel handrail, half in shadow. Desmond, left, has let go of the yoke and is staring ahead. Camille, right, is still looking at her screens.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
       },
       {
-        "text": "Panel 2 — Hale notices a small training marker attached to a physical handrail beside them."
+        "panel": 2,
+        "action": "Very close. The red cloth tag with one torn end, in the same double knot, on the top bar beside the corner post. Desmond's fingers have just taken hold of its loose end. The yellow rope hangs from his belt behind his hand.",
+        "dialogueIndices": [
+          2
+        ]
       },
       {
-        "text": "Panel 3 — CLOSE on the marker: their own cohort code, placed earlier off-panel by the sim system when they entered."
+        "panel": 3,
+        "action": "Facing the sled from the front: Camille at the left of the picture and Desmond at the right, next to the rail, both looking down at the small round speaker on the dash as Crane's voice comes out of it. Desmond still has one arm stretched out to the rail at the right edge.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
       },
       {
-        "text": "Panel 4 — The cadets exchange looks as the chamber subtly resolves into the SAME geometry from Page 5."
-      },
-      {
-        "text": "Panel 5 — Vale freezes the simulation. All reflections stop mid-echo, making the stable real simulator hardware suddenly visible through them."
+        "panel": 4,
+        "action": "The simulation has frozen. The glassy folds and stars hang still, flat and faint, like a picture painted on clear glass, and the plain gray-white chamber shows through them: flat walls, projectors, a door. The sled sits against the platform it left from, with the two cadets in it. Crane stands on the chamber floor below at a simple control stand, looking up at them.",
+        "dialogueIndices": [
+          5
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "freeform",
+      "visualPriority": "The red tag, the largest and brightest thing on the page.",
+      "readingFlow": "Upper left to the big tag at the right, back to the lower left, then across the wide bottom panel.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, two-fifths of the page width and a third of the height."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Right three-fifths of the page, from the top down to two-thirds of the height; the tag fills the middle of it."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Left, under panel 1 and beside the lower half of panel 2, the same width as panel 1."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Full width across the bottom third."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 2 has one short balloon in the shadow at the top. Crane's line in panel 3 has a radio outline and its tail goes to the dash speaker; in panel 4 her tail goes to her.",
+        "reservedZone": "Plain chamber wall at the right of panel 4"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@academy.orin",
-        "speaker": "Hale",
-        "text": "Nadi.",
-        "subtext": "Panel 2"
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Camille. Look at the rail."
       },
       {
-        "handle": "@academy.kess",
-        "speaker": "Nadi",
-        "text": "What?",
-        "subtext": "Panel 2"
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "What rail? We left the rail."
       },
       {
-        "handle": "@academy.orin",
-        "speaker": "Hale",
-        "text": "That's ours.",
-        "subtext": "Panel 3"
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "That's my tag."
       },
       {
-        "handle": "@academy.marin",
-        "speaker": "Lio",
-        "text": "No. We moved.",
-        "subtext": "Panel 4"
+        "handle": "@starsplit.edith.crane",
+        "text": "Fourteen minutes. You're back where you started."
       },
       {
-        "handle": "@academy.rook",
-        "speaker": "Tamsin",
-        "text": "We moved. We didn't leave.",
-        "subtext": "Panel 4"
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I kept that beacon dead ahead the whole time."
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "Fourteen minutes.",
-        "subtext": "Panel 5"
-      },
-      {
-        "handle": "@academy.marin",
-        "speaker": "Lio",
-        "text": "We followed the beacon.",
-        "subtext": "Panel 5"
-      },
-      {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "You followed light.",
-        "subtext": "Panel 5"
+        "handle": "@starsplit.edith.crane",
+        "text": "You kept a picture of it dead ahead. It slid around, and you went around with it."
       }
     ],
-    "continuityFrom": "RFA_NM_I01_P06",
-    "direction": [
-      "academy-story",
-      "mirrorfold-physics"
-    ]
+    "directionInline": [
+      {
+        "text": "Present day, in the simulator. The projected space around them is dark, but the sled, the two cadets, the rope and the platform are lit clean and clear in true blues and whites. White gutters. Commander Crane is in her early fifties, with close-cropped silver-threaded dark hair."
+      },
+      {
+        "text": "The folds are cold, clear, glassy space that bends light, like thick curved glass with stars behind it. A copy of a person or ship sits farther off, a little paler and bluer than the real one, and is cut off cleanly where the bent space ends. The real person is always the nearer, solid, full-color one. No ghosts, magic sparkle or haze."
+      },
+      {
+        "text": "It is the same platform and tag as page 4, seen from the other side. Everything real stays solid when the projection freezes: platform, sled, rope, tag and people."
+      }
+    ],
+    "continuityFrom": "RFA_NM_I01_P06"
   },
   {
     "id": "RFA_NM_I01_P08",
     "unit": "PAGE",
     "issue": 1,
     "page": 8,
-    "title": "Witnesses",
+    "title": "One Thin Circle",
+    "summary": "They look at their flight from above. Three instruments agreed, and Camille kept quiet about the fourth.",
     "setting": "academy-nav-hall",
     "region": "bastion-academy",
     "factions": [
       "rex-fleet-academy"
     ],
     "characters": [
-      "C_rfanm_vale",
-      "C_rfanm_marin",
-      "C_rfanm_rook",
-      "C_rfanm_orin",
-      "C_rfanm_kess"
+      "C_edith_crane",
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
-    "summary": "Back in the lecture hall, Vale demonstrates that several instruments can repeat the same error if they depend on the same reflected path. The cadets begin thinking in terms of independent witnesses rather than instrument count.",
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Panel 1 — The route table replays the failed simulation from above. Three sensor traces overlay almost perfectly along the same folded path."
+        "panel": 1,
+        "action": "Straight down from above onto the round route table. Over it hangs a replay of their flight in crisp lines: three bright white lines lying on top of each other along one bent path, and one thin blue line, separate from them, that curves all the way around and closes into a circle. Around the table's edge we see the tops of three heads: Camille at the left, Desmond at the bottom, Crane at the right, her hand resting on the rim.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
       },
       {
-        "text": "Panel 2 — Hale separates the optical camera, laser rangefinder and active scanner traces; all three enter through the same reflection plane."
+        "panel": 2,
+        "action": "Camille leans in and follows the thin blue circle through the air with one fingertip, almost back to where she started.",
+        "dialogueIndices": [
+          2
+        ]
       },
       {
-        "text": "Panel 3 — Tamsin adds the inertial recorder, which shows a closed loop instead."
+        "panel": 3,
+        "action": "Desmond, left, has turned all the way around to look at Camille. Camille, right, keeps her eyes on the circle, her finger still raised.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
       },
       {
-        "text": "Panel 4 — Vale circles the three agreeing sensors with one hand, then points to the lone inertial line."
-      },
-      {
-        "text": "Panel 5 — Lio leans back, seeing the trap."
+        "panel": 4,
+        "action": "Crane alone across the table, both hands on its rim, looking from one to the other with the start of a smile.",
+        "dialogueIndices": [
+          5
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "The flight seen from above: three lines together and one thin circle.",
+      "readingFlow": "Down from the upper left balloons into the circle, then the three insets, right, lower left, lower right.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Full page, the round table and its hanging lines filling the upper two-thirds, plain blue floor below."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Tall narrow inset on the right edge at mid-page, below Crane's head.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Wide inset at the lower left, covering only floor.",
+          "insetOf": 1
+        },
+        {
+          "panel": 4,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Small inset at the lower right, its bottom edge lower than panel 3's.",
+          "insetOf": 1
+        }
+      ],
+      "lettering": {
+        "strategy": "The first two balloons sit on the floor at the top left and top right outside the table's edge. Camille's admission in panel 3 sits nearest to her.",
+        "reservedZone": "Plain blue floor outside the tabletop"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@academy.orin",
-        "speaker": "Hale",
-        "text": "Camera, rangefinder, active scan. Three instruments.",
-        "subtext": "Panel 2"
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "The camera, the laser and the scanner all said go. That's three."
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "How many witnesses?",
-        "subtext": "Panel 2"
+        "handle": "@starsplit.edith.crane",
+        "text": "They were all looking down the same bent path. That's three people telling you what one man told them."
       },
       {
-        "handle": "@academy.rook",
-        "speaker": "Tamsin",
-        "text": "One. Same path.",
-        "subtext": "Panel 3"
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "There's a dial that counts our turns. It doesn't look outside at all. It had us going in a circle."
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "Good.",
-        "subtext": "Panel 4"
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "That's what \"nothing\" was?"
       },
       {
-        "handle": "@academy.marin",
-        "speaker": "Lio",
-        "text": "So agreement can be the problem.",
-        "subtext": "Panel 5"
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "I thought it was broken. Everything else agreed, and so did you."
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "Agreement without independence is confidence wearing a uniform.",
-        "subtext": "Panel 5"
+        "handle": "@starsplit.edith.crane",
+        "text": "Every teacher you've had says you two argue about everything. I was waiting for it."
       }
     ],
-    "direction": [
-      "academy-story",
-      "mirrorfold-physics"
+    "directionInline": [
+      {
+        "text": "Present day. Commander Crane is in her early fifties: close-cropped dark hair threaded with silver, lined olive face. Clean white room light, true blues and whites, white gutters."
+      },
+      {
+        "text": "The three lines that agree look strong and convincing; the circle is thin but complete. Lines only, with no numbers or labels."
+      }
     ]
   },
   {
@@ -640,71 +990,123 @@
     "issue": 1,
     "page": 9,
     "title": "Case 41-F",
+    "summary": "Crane puts the old route board on the table. The three lights were real.",
     "setting": "academy-nav-hall",
     "region": "bastion-academy",
     "factions": [
       "rex-fleet-academy"
     ],
     "characters": [
-      "C_rfanm_vale",
-      "C_rfanm_marin",
-      "C_rfanm_rook",
-      "C_rfanm_orin",
-      "C_rfanm_kess"
+      "C_edith_crane",
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
-    "summary": "Vale opens a real survey case from her early service aboard RFV Far Lantern. The students realize the Page 1 cold open was not a simulation but her own navigation log.",
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Panel 1 — Vale places an old physical route wafer on the table beside the pristine Academy display. It is scratched, hand-noted and visibly used."
+        "panel": 1,
+        "action": "Crane, left, sets a heavy old route board down on the clean white tabletop: a dark blue metal plate the size of a tea tray, scratched and dented, with raised grid lines, a few steel pegs and an old white grease-pencil track. A metal label on its near edge carries the two lines of lettering. Desmond, center, and Camille, right, look down at it.",
+        "dialogueIndices": [
+          0,
+          1,
+          2
+        ]
       },
       {
-        "text": "Panel 2 — The table identifies RFV FAR LANTERN and MICA-7 RESCUE / CASE 41-F. Keep text limited to these scripted identifiers."
+        "panel": 2,
+        "action": "Camille has turned the board around to face her and rests her finger under one line on a small worn crew plate, its writing too small to read. She looks up at Crane, who stands across from her at the right.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
       },
       {
-        "text": "Panel 3 — Tamsin recognizes Vale's name in the archived navigator field."
+        "panel": 3,
+        "action": "Desmond, left, watches Crane closely. Crane, right, is reaching toward the board and doesn't answer him with her face.",
+        "dialogueIndices": [
+          5,
+          6
+        ]
       },
       {
-        "text": "Panel 4 — CLOSE on Vale, not sentimental."
-      },
-      {
-        "text": "Panel 5 — MATCH TRANSITION: the bright Academy table becomes the older Far Lantern navigation board under dim survey lighting."
+        "panel": 4,
+        "action": "The same board in the same position, but now newer, with bright paint, no scratches and no pencil track, on a dim cramped navigation station more than twenty years ago. A young woman's smooth hand in a plain blue coverall sleeve lies flat on it, where Crane's was about to be. Only the hand and forearm show.",
+        "dialogueIndices": []
       }
     ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "The scratched old board above and the same board, new, below.",
+      "readingFlow": "Down the board panel at the left, down the two small panels at the right, then into the wide dark picture.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Upper left, three-fifths of the width and just over half the page height; the board tilted toward us at the bottom of the frame."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right, top half of the right-hand column."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Right-hand column, under panel 2."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Full width across the bottom, a little under half the page, running off the bottom and sides; the board lies at the same angle as in panel 1."
+        }
+      ],
+      "lettering": {
+        "strategy": "The two scripted signs are stamped on the board's metal label, one above the other. No balloon in panel 4.",
+        "reservedZone": "White wall above Crane in panel 1"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "Simulation teaches the shape of a mistake. A case file teaches the price.",
-        "subtext": "Panel 1"
+        "speaker": "DISPLAY",
+        "text": "RFV FAR LANTERN"
       },
       {
-        "handle": "@academy.rook",
-        "speaker": "Tamsin",
-        "text": "You were the navigator.",
-        "subtext": "Panel 3"
+        "speaker": "DISPLAY",
+        "text": "CASE 41-F: MICA-7 RESCUE"
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "Junior navigator.",
-        "subtext": "Panel 4"
+        "handle": "@starsplit.edith.crane",
+        "text": "That was a simulator. This one happened."
       },
       {
-        "handle": "@academy.marin",
-        "speaker": "Lio",
-        "text": "The three beacons.",
-        "subtext": "Panel 4"
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "That's your name. You were the navigator."
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "Were real.",
-        "subtext": "Panel 4"
+        "handle": "@starsplit.edith.crane",
+        "text": "Junior navigator. The three lights I showed you are the ones we saw. We had two people to bring home."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Did you?"
+      },
+      {
+        "handle": "@starsplit.edith.crane",
+        "text": "Watch my pilot. Camille will know the type."
       }
     ],
-    "direction": [
-      "academy-story",
-      "mirrorfold-physics"
+    "directionInline": [
+      {
+        "text": "Present day. Commander Crane is in her early fifties: close-cropped dark hair threaded with silver, lined olive face. Clean white room light, true blues and whites, white gutters."
+      },
+      {
+        "text": "Only the two scripted lines on the label can be read. Panel 4 is the old case: darker, cooler work light, no sepia."
+      }
     ]
   },
   {
@@ -712,76 +1114,135 @@
     "unit": "PAGE",
     "issue": 1,
     "page": 10,
-    "title": "Far Lantern",
-    "setting": "glass-horizon-survey-docks",
+    "title": "Where the Chart Stops",
+    "summary": "The Far Lantern heads out for a silent research pod and runs off the edge of its chart.",
+    "setting": "far-lantern-bridge",
+    "settingText": "Outside the Glass Horizon Survey Docks for panel 1, then the bridge of the RFV Far Lantern.",
     "region": "mirrorfold",
     "factions": [
       "fleet-survey-service"
     ],
     "characters": [
-      "C_rfanm_vale",
-      "C_rfanm_pell",
-      "C_rfanm_iri"
+      "C_edith_crane_young",
+      "C_joel_hendry",
+      "C_sana_iqbal"
     ],
-    "summary": "In the historical case, Far Lantern departs Glass Horizon Survey Docks to recover Mica-7, a research pod overdue inside the Mirrorfold. Vale is young but already responsible for route verification.",
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Panel 1 — WIDE exterior at Glass Horizon Survey Docks. Compact RFV Far Lantern leaves a practical survey berth toward a calm-eddy gate; the distant Mirrorfold shimmers beyond stabilized space."
+        "panel": 1,
+        "action": "The small blue and white survey ship Far Lantern flies away from the busy lit arms of the Glass Horizon Survey Docks, past the last green beacon, toward a dark region where the stars are bent and doubled as if behind thick curved glass.",
+        "dialogueIndices": []
       },
       {
-        "text": "Panel 2 — MEDIUM bridge. Pell runs launch checks; Sana monitors the missing pod's intermittent signal; young Vale verifies the current route packet."
+        "panel": 2,
+        "action": "On the bridge. Sana, behind at the listening station, holds one earphone to her ear and frowns at three pens twitching over the paper strip on her panel. Hendry, in the left front seat, talks back over his shoulder with his hands on the yoke.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
       },
       {
-        "text": "Panel 3 — INSERT on Vale's route wafer: last verified path, timestamp and a red UNVERIFIED extension beyond the safe boundary. Do not add extra unreadable text."
+        "panel": 3,
+        "action": "Close on Sana, one eyebrow up, holding three fingers toward the front seats.",
+        "dialogueIndices": [
+          2
+        ]
       },
       {
-        "text": "Panel 4 — Pell looks to Vale before crossing the boundary."
+        "panel": 4,
+        "action": "Close on the route board across Crane's knees: the raised grid lines and the neat printed road run halfway across the blue metal and end. Past them the plate is bare. Her fingertip rests on the last line.",
+        "dialogueIndices": [
+          3
+        ]
       },
       {
-        "text": "Panel 5 — Far Lantern enters the calm eddy toward the first reflective chamber."
+        "panel": 5,
+        "action": "Hendry, left, looks at the bare half of the board. Crane, right, late twenties, pulls the cap off a white grease pencil with her teeth.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "The small ship leaving the lights for the bent stars, and the board's bare half.",
+      "readingFlow": "Up the tall left panel from the docks to the dark, then down the right column.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Left two-fifths of the page, full height; docks at the bottom in full color, the last green beacon at the middle, bent stars at the top."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top of the right column, about a third of its height."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Right column, second row, left of panel 4 and half its width."
+        },
+        {
+          "panel": 4,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Right column, second row, beside panel 3."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Bottom of the right column, two-fifths of the page height."
+        }
+      ],
+      "lettering": {
+        "strategy": "No lettering over the exterior. Balloons sit along the top of each right-hand panel.",
+        "reservedZone": "Bridge ceiling in panel 2"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@academy.iri",
-        "speaker": "Sana",
-        "text": "Mica-7 pinged again. Same identifier. No voice.",
-        "subtext": "Panel 2"
+        "handle": "@starsplit.sana.iqbal",
+        "text": "There's Mica-7 again. Two people in that research pod, a week overdue, and all we get is a ping. Nobody's talking."
       },
       {
-        "handle": "@academy.pell",
-        "speaker": "Pell",
-        "text": "Range?",
-        "subtext": "Panel 2"
+        "handle": "@starsplit.joel.hendry",
+        "text": "How far?"
       },
       {
-        "handle": "@academy.iri",
-        "speaker": "Sana",
-        "text": "Depends which return you believe.",
-        "subtext": "Panel 2"
+        "handle": "@starsplit.sana.iqbal",
+        "text": "Which one do you want? I've got three."
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "Verified route ends at the eddy.",
-        "subtext": "Panel 3"
+        "handle": "@starsplit.edith.crane.young",
+        "text": "The chart stops here."
       },
       {
-        "handle": "@academy.pell",
-        "speaker": "Pell",
-        "text": "After that?",
-        "subtext": "Panel 4"
+        "handle": "@starsplit.joel.hendry",
+        "text": "After that?"
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "After that we earn the next line.",
-        "subtext": "Panel 4"
+        "handle": "@starsplit.edith.crane.young",
+        "text": "After that we're drawing it."
       }
     ],
-    "direction": [
-      "academy-story",
-      "mirrorfold-physics"
+    "directionInline": [
+      {
+        "text": "The old case, more than twenty years ago. Crane is in her late twenties: straight dark hair tied back in a short tail, no silver, smooth olive face, a junior navigator's plain blue survey coverall. The ship is small, worn and repaired. Natural full color with cool hard work light and white gutters; no aged-photo tint."
+      },
+      {
+        "text": "Bridge seating stays fixed: Hendry in the left front seat at the yoke, Crane in the right front seat with the metal route board across her knees, Sana behind and between them at the listening station. When a view faces the crew from the front of the ship, that turns around: Crane is at the left of the picture and Hendry at the right."
+      },
+      {
+        "text": "The only green light on this page is the last road beacon outside."
+      }
     ]
   },
   {
@@ -789,330 +1250,547 @@
     "unit": "PAGE",
     "issue": 1,
     "page": 11,
-    "title": "Speak Once",
+    "title": "The Same Crackle",
+    "summary": "Three signals, one pod. Crane stops asking where the sound comes from and asks which one gets here first.",
     "setting": "far-lantern-bridge",
     "region": "mirrorfold",
     "factions": [
       "fleet-survey-service"
     ],
     "characters": [
-      "C_rfanm_vale",
-      "C_rfanm_pell",
-      "C_rfanm_iri"
+      "C_edith_crane_young",
+      "C_joel_hendry",
+      "C_sana_iqbal"
     ],
-    "summary": "Inside the Mirrorfold, Mica-7's single transmitter arrives from three apparent bearings. Sana proves the ship is hearing one source by three paths; Vale begins ranking the returns by travel time rather than apparent direction.",
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Panel 1 — The bridge windows fill with repeating stars as Far Lantern clears the eddy. A restrained paired-lantern reflection ritual is visible at the hatch, secondary to the work."
+        "panel": 1,
+        "action": "Hendry, left, has twisted around in his seat to look back at the three pens jumping on Sana's paper strip. Sana, right, shakes her head at him, headset on.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
       },
       {
-        "text": "Panel 2 — Sana's station shows three synchronized pings with tiny arrival-time offsets."
+        "panel": 2,
+        "action": "Close on Sana's listening station: a paper strip feeds out under three pens drawing three separate lines, and all three lines carry exactly the same odd little jagged break. Sana's finger points to the break on the middle line.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
       },
       {
-        "text": "Panel 3 — Pell hears the distress tone apparently move from left to right across the bridge audio field."
+        "panel": 3,
+        "action": "Crane has turned in her seat and pulled the end of the paper strip down onto her route board. She lays her finger on the line whose jagged break starts first, and holds a steel peg ready in her other hand.",
+        "dialogueIndices": [
+          4
+        ]
       },
       {
-        "text": "Panel 4 — Vale disables directional audio and keeps only timing marks on the route board."
-      },
-      {
-        "text": "Panel 5 — The three bearings draw separate arcs that converge only when Vale accounts for folded path length."
+        "panel": 4,
+        "action": "Hendry, left, rubs the back of his neck and looks doubtful. Crane, right, pushes the steel peg into the board without looking at him, almost amused.",
+        "dialogueIndices": [
+          5,
+          6
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "grid",
+      "visualPriority": "The three pen lines with one identical break. Even panels keep the talk quick.",
+      "readingFlow": "Left to right, top row and then bottom row.",
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left quarter, medium view of two people."
+        },
+        {
+          "panel": 2,
+          "role": "detail",
+          "scale": "medium",
+          "placement": "Upper right quarter, the paper strip running diagonally toward panel 3."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left quarter, close on hands, strip and board with Crane's face at the top."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right quarter, two faces."
+        }
+      ],
+      "lettering": {
+        "strategy": "Two balloons to a panel at most, high in each frame. Hendry's question in panel 2 comes from off the left edge.",
+        "reservedZone": "Top band of each panel"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@academy.pell",
-        "speaker": "Pell",
-        "text": "Three contacts.",
-        "subtext": "Panel 2"
+        "handle": "@starsplit.joel.hendry",
+        "text": "Three pods."
       },
       {
-        "handle": "@academy.iri",
-        "speaker": "Sana",
-        "text": "One transmitter.",
-        "subtext": "Panel 2"
+        "handle": "@starsplit.sana.iqbal",
+        "text": "One pod. Three copies."
       },
       {
-        "handle": "@academy.pell",
-        "speaker": "Pell",
-        "text": "You're sure?",
-        "subtext": "Panel 3"
+        "handle": "@starsplit.joel.hendry",
+        "text": "You're sure?"
       },
       {
-        "handle": "@academy.iri",
-        "speaker": "Sana",
-        "text": "Same clock error on all three. Unless three pods broke the same oscillator in the same way.",
-        "subtext": "Panel 3"
+        "handle": "@starsplit.sana.iqbal",
+        "text": "There's a crackle, and it's the same crackle on all three. Nobody's radio breaks like that three times."
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "Kill direction. Keep arrival time.",
-        "subtext": "Panel 4"
+        "handle": "@starsplit.edith.crane.young",
+        "text": "Forget where the ping sounds like it's coming from. Which one gets here first? That one came the short way."
       },
       {
-        "handle": "@academy.pell",
-        "speaker": "Pell",
-        "text": "That feels backward.",
-        "subtext": "Panel 4"
+        "handle": "@starsplit.joel.hendry",
+        "text": "That feels backward."
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "Good place for it.",
-        "subtext": "Panel 4"
+        "handle": "@starsplit.edith.crane.young",
+        "text": "Good place for it."
       }
     ],
-    "continuityFrom": "RFA_NM_I01_P10",
-    "direction": [
-      "academy-story",
-      "mirrorfold-physics"
-    ]
+    "directionInline": [
+      {
+        "text": "The old case, more than twenty years ago. Crane is in her late twenties: straight dark hair tied back in a short tail, no silver, smooth olive face, a junior navigator's plain blue survey coverall. The ship is small, worn and repaired. Natural full color with cool hard work light and white gutters; no aged-photo tint."
+      },
+      {
+        "text": "Bridge seating stays fixed: Hendry in the left front seat at the yoke, Crane in the right front seat with the metal route board across her knees, Sana behind and between them at the listening station. When a view faces the crew from the front of the ship, that turns around: Crane is at the left of the picture and Hendry at the right."
+      },
+      {
+        "text": "The breaks in the three lines match in shape but start one after another. No numbers on the strip."
+      }
+    ],
+    "continuityFrom": "RFA_NM_I01_P10"
   },
   {
     "id": "RFA_NM_I01_P12",
     "unit": "PAGE",
     "issue": 1,
     "page": 12,
-    "title": "Bearing Is Not Direction",
-    "setting": "mirrorfold-fracture-chamber",
+    "title": "Behind Us",
+    "summary": "Hendry can see the pod. Crane tells him to turn his back on it.",
+    "setting": "far-lantern-bridge",
     "region": "mirrorfold",
     "factions": [
       "fleet-survey-service"
     ],
     "characters": [
-      "C_rfanm_vale",
-      "C_rfanm_pell",
-      "C_rfanm_iri"
+      "C_edith_crane_young",
+      "C_joel_hendry",
+      "C_sana_iqbal"
     ],
-    "summary": "Far Lantern can visually see Mica-7 ahead, but Vale concludes the image is a reflected path. Reaching the real pod requires flying away from what they can see.",
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Panel 1 — Through the forward viewport, Mica-7 is VISIBLE in the distance, apparently stranded beside a crystalline fracture plane."
+        "panel": 1,
+        "action": "Over Hendry's and Crane's shoulders through the forward viewport: a small white research pod with orange stripes and one lit round porthole hangs in the dark ahead, sharp and clear. Hendry, left, is half out of his seat, leaning toward it. Crane, right, isn't looking out; she's looking down at her board.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
       },
       {
-        "text": "Panel 2 — Pell points at the pod while Vale's timing solution places the transmitter behind and below their apparent line of sight."
+        "panel": 2,
+        "action": "Hendry, left, points hard at the pod through the glass. Sana, right, leaning forward beside his seat, points instead at a thin straight glassy edge that cuts off the pod's tail and the stars around it.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
       },
       {
-        "text": "Panel 3 — Sana rotates the sensor model: the visible pod ray bounces through two folded planes before reaching them."
+        "panel": 3,
+        "action": "Close on the board. Crane's peg for their own ship is in the center, and her pencil has just marked the pod's place at the near edge, behind the peg. Her other hand sweeps back over her shoulder.",
+        "dialogueIndices": [
+          4
+        ]
       },
       {
-        "text": "Panel 4 — Vale gives Pell a counterintuitive turn away from the visible pod."
+        "panel": 4,
+        "action": "Hendry, left, has the yoke turned hard over, jaw tight, looking at Crane. Crane, right, looks straight back at him.",
+        "dialogueIndices": [
+          5,
+          6
+        ]
       },
       {
-        "text": "Panel 5 — Far Lantern turns; the visible Mica-7 slides farther away even as the measured signal delay SHORTENS."
+        "panel": 5,
+        "action": "Outside. The Far Lantern swings around, engines lit, with its stern now toward the pale picture of the pod, which hangs in its glassy fold at the far left.",
+        "dialogueIndices": []
       }
     ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "The pod in plain sight through the glass, and then the ship turning its back on it.",
+      "readingFlow": "From the large view, down the narrow right column, then across the bottom from the two faces to the turning ship.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Upper left, two-thirds of the page width and three-fifths of the height."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right, narrow, the top half of panel 1's height."
+        },
+        {
+          "panel": 3,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Right, under panel 2, same narrow width."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, two-fifths of the page width."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Lower right, three-fifths of the width, running off the bottom and right edges."
+        }
+      ],
+      "lettering": {
+        "strategy": "Hendry's first balloon sits at the upper left of panel 1 and Crane's reply low at the right. Panel 5 has no lettering.",
+        "reservedZone": "Dark space at the top of panel 1"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@academy.pell",
-        "speaker": "Pell",
-        "text": "I can see them.",
-        "subtext": "Panel 1"
+        "handle": "@starsplit.joel.hendry",
+        "text": "I can see them."
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "You can see light from them.",
-        "subtext": "Panel 2"
+        "handle": "@starsplit.edith.crane.young",
+        "text": "They're behind us."
       },
       {
-        "handle": "@academy.pell",
-        "speaker": "Pell",
-        "text": "Difference feels academic.",
-        "subtext": "Panel 2"
+        "handle": "@starsplit.joel.hendry",
+        "text": "I'm looking right at them."
       },
       {
-        "handle": "@academy.iri",
-        "speaker": "Sana",
-        "text": "Not if you want to arrive.",
-        "subtext": "Panel 3"
+        "handle": "@starsplit.sana.iqbal",
+        "text": "You're looking in a mirror."
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "Port eleven. Down three. Hold it.",
-        "subtext": "Panel 4"
+        "handle": "@starsplit.edith.crane.young",
+        "text": "Come around. Port eleven, down three."
       },
       {
-        "handle": "@academy.pell",
-        "speaker": "Pell",
-        "text": "That's away from the pod.",
-        "subtext": "Panel 4"
+        "handle": "@starsplit.joel.hendry",
+        "text": "If you're wrong, I just turned my back on two people."
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "Bearing is not direction here.",
-        "subtext": "Panel 4"
+        "handle": "@starsplit.edith.crane.young",
+        "text": "I know."
       }
     ],
-    "continuityFrom": "RFA_NM_I01_P11",
-    "direction": [
-      "academy-story",
-      "mirrorfold-physics"
-    ]
+    "directionInline": [
+      {
+        "text": "The old case, more than twenty years ago. Crane is in her late twenties: straight dark hair tied back in a short tail, no silver, smooth olive face, a junior navigator's plain blue survey coverall. The ship is small, worn and repaired. Natural full color with cool hard work light and white gutters; no aged-photo tint."
+      },
+      {
+        "text": "Bridge seating stays fixed: Hendry in the left front seat at the yoke, Crane in the right front seat with the metal route board across her knees, Sana behind and between them at the listening station. When a view faces the crew from the front of the ship, that turns around: Crane is at the left of the picture and Hendry at the right."
+      },
+      {
+        "text": "The folds are cold, clear, glassy space that bends light, like thick curved glass with stars behind it. A copy of a person or ship sits farther off, a little paler and bluer than the real one, and is cut off cleanly where the bent space ends. The real person is always the nearer, solid, full-color one. No ghosts, magic sparkle or haze."
+      }
+    ],
+    "continuityFrom": "RFA_NM_I01_P11"
   },
   {
     "id": "RFA_NM_I01_P13",
     "unit": "PAGE",
     "issue": 1,
     "page": 13,
-    "title": "Counterturn",
-    "setting": "mirrorfold-fracture-chamber",
+    "title": "The Gap",
+    "summary": "The picture of the pod shrinks while the real one gets closer, and a way through opens.",
+    "setting": "far-lantern-bridge",
     "region": "mirrorfold",
     "factions": [
       "fleet-survey-service"
     ],
     "characters": [
-      "C_rfanm_vale",
-      "C_rfanm_pell",
-      "C_rfanm_iri"
+      "C_edith_crane_young",
+      "C_joel_hendry",
+      "C_sana_iqbal"
     ],
-    "summary": "Pell follows Vale's counterturn. The visible pod retreats, but the true signal path shortens and a hidden corridor unfolds. The crew learns to trust a relationship among independent measurements rather than the picture ahead.",
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Panel 1 — Exterior. Far Lantern arcs away from the obvious pod image; repeated ship reflections peel away in several directions."
+        "panel": 1,
+        "action": "Sana bends over the paper strip with one earphone pressed to her ear. On the strip, the pen marks are coming closer and closer together.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "text": "Panel 2 — Pell watches the pod image shrink with visible discomfort."
+        "panel": 2,
+        "action": "Hendry, left, looks back unhappily through the bridge's side glass at the pale pod, now half the size it was. Crane, right, keeps a hand on his shoulder and her eyes on the board.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
       },
       {
-        "text": "Panel 3 — Sana calls out decreasing time-of-flight numbers while Vale's inertial path remains clean."
+        "panel": 3,
+        "action": "The side glass only, dark and full of stars. The pod is now one small pale dot in it.",
+        "dialogueIndices": [
+          3
+        ]
       },
       {
-        "text": "Panel 4 — A dark seam between two reflective planes opens into a corridor that was invisible head-on."
+        "panel": 4,
+        "action": "Through the forward viewport, seen from low behind Hendry's seat: two tall glassy folds that looked like one smooth wall have come apart, and between them is a narrow, dark, perfectly clear gap with steady stars in it. Hendry's right hand points up at it.",
+        "dialogueIndices": [
+          4
+        ]
       },
       {
-        "text": "Panel 5 — Vale marks the new path physically on the tactile route board, not just on a screen."
+        "panel": 5,
+        "action": "Close on Crane's young hand drawing a firm white pencil line onto the bare half of the metal board.",
+        "dialogueIndices": [
+          5
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "montage",
+      "visualPriority": "The tall dark gap at the right, against the pod getting smaller down the left.",
+      "readingFlow": "Down the left side as the panels shrink, then up into the tall gap, ending on the pencil line at the bottom right.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, almost half the page width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Left, under panel 1 and narrower than it."
+        },
+        {
+          "panel": 3,
+          "role": "quiet",
+          "scale": "micro",
+          "placement": "Lower left, under panel 2 and the smallest of the three, a tiny square with white page around it."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Right half of the page, full height; the gap runs nearly from top to bottom."
+        },
+        {
+          "panel": 5,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Set into the bottom right corner of the tall panel, below Hendry's hand.",
+          "insetOf": 4
+        }
+      ],
+      "lettering": {
+        "strategy": "Sana's two balloons and Hendry's worry run down the left side. Panel 3's balloon hangs just below its small frame. Hendry's discovery sits low in the dark of the gap.",
+        "reservedZone": "White page around panel 3"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@academy.iri",
-        "speaker": "Sana",
-        "text": "Delay down six milliseconds.",
-        "subtext": "Panel 3"
+        "handle": "@starsplit.sana.iqbal",
+        "text": "Their ping's getting here sooner. We're closer."
       },
       {
-        "handle": "@academy.pell",
-        "speaker": "Pell",
-        "text": "Pod is farther.",
-        "subtext": "Panel 3"
+        "handle": "@starsplit.joel.hendry",
+        "text": "The pod's getting smaller."
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "Image is farther.",
-        "subtext": "Panel 3"
+        "handle": "@starsplit.edith.crane.young",
+        "text": "The picture is."
       },
       {
-        "handle": "@academy.iri",
-        "speaker": "Sana",
-        "text": "Down nine.",
-        "subtext": "Panel 3"
+        "handle": "@starsplit.sana.iqbal",
+        "text": "Sooner again."
       },
       {
-        "handle": "@academy.pell",
-        "speaker": "Pell",
-        "text": "There.",
-        "subtext": "Panel 4"
+        "handle": "@starsplit.joel.hendry",
+        "text": "There. There's a gap."
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "Now we have a path.",
-        "subtext": "Panel 5"
+        "handle": "@starsplit.edith.crane.young",
+        "text": "Go. I'm marking the board."
       }
     ],
-    "continuityFrom": "RFA_NM_I01_P12",
-    "direction": [
-      "academy-story",
-      "mirrorfold-physics"
-    ]
+    "directionInline": [
+      {
+        "text": "The old case, more than twenty years ago. Crane is in her late twenties: straight dark hair tied back in a short tail, no silver, smooth olive face, a junior navigator's plain blue survey coverall. The ship is small, worn and repaired. Natural full color with cool hard work light and white gutters; no aged-photo tint."
+      },
+      {
+        "text": "Bridge seating stays fixed: Hendry in the left front seat at the yoke, Crane in the right front seat with the metal route board across her knees, Sana behind and between them at the listening station. When a view faces the crew from the front of the ship, that turns around: Crane is at the left of the picture and Hendry at the right."
+      },
+      {
+        "text": "The folds are cold, clear, glassy space that bends light, like thick curved glass with stars behind it. A copy of a person or ship sits farther off, a little paler and bluer than the real one, and is cut off cleanly where the bent space ends. The real person is always the nearer, solid, full-color one. No ghosts, magic sparkle or haze."
+      }
+    ],
+    "continuityFrom": "RFA_NM_I01_P12"
   },
   {
     "id": "RFA_NM_I01_P14",
     "unit": "PAGE",
     "issue": 1,
     "page": 14,
-    "title": "Silence",
+    "title": "Turn It Off",
+    "summary": "In a dark stretch full of echoes, Crane has Sana switch off the scanner and fly on less.",
     "setting": "mirrorfold-echo-void",
     "region": "mirrorfold",
     "factions": [
       "fleet-survey-service"
     ],
     "characters": [
-      "C_rfanm_vale",
-      "C_rfanm_pell",
-      "C_rfanm_iri"
+      "C_edith_crane_young",
+      "C_joel_hendry",
+      "C_sana_iqbal"
     ],
-    "summary": "The route enters an Echo Void where active scans and spoken sound multiply into unusable returns. The crew deliberately reduces information, switching to passive timing, inertial history and tactile confirmation.",
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Panel 1 — Far Lantern enters a much darker Echo Void. Reflections are sparse, but every active pulse blooms into multiple ghost returns."
+        "panel": 1,
+        "action": "A very dark stretch of folded space, almost no stars. The Far Lantern is tiny in the middle of it, its bridge a small lit square of glass with three heads in it.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
       },
       {
-        "text": "Panel 2 — Sana's active scanner fills with overlapping rings until the display is useless."
+        "panel": 2,
+        "action": "Sana, left, sits back from her round scanner screen, which is covered with overlapping pale rings until nothing on it means anything. Crane, right, has turned in her seat and is reaching back toward its switch.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
       },
       {
-        "text": "Panel 3 — Pell says one short word and hears it return from several directions at different delays."
+        "panel": 3,
+        "action": "Close on Crane's finger pressing the switch down. The round screen beside it is black.",
+        "dialogueIndices": [
+          4
+        ]
       },
       {
-        "text": "Panel 4 — Vale reaches over and powers down active ranging. The bridge becomes quieter and visually simpler."
-      },
-      {
-        "text": "Panel 5 — The remaining route solution uses only passive Mica-7 timing, inertial track and physical ship attitude."
+        "panel": 4,
+        "action": "The bridge is much darker now, lit only by one small white lamp clipped to the route board. Hendry, left, turns to Crane with both hands open. Crane, right, holds the earphone from Sana's station to one ear and rests her other hand on the white pencil track.",
+        "dialogueIndices": [
+          5,
+          6
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "Darkness, with one tiny lit ship in it.",
+      "readingFlow": "From the small ship at the top, down through three lit insets that step from left to right.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Full page of near-black space; the ship small in the upper third, a little left of center."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Wide inset at the left, just below the middle of the page.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "micro",
+          "placement": "Very small square inset, right of center, lower than panel 2.",
+          "insetOf": 1
+        },
+        {
+          "panel": 4,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Wide inset at the bottom right, the darkest of the three.",
+          "insetOf": 1
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the black space around the ship",
+          "purpose": "the silence after the scanner goes off"
+        }
+      ],
+      "lettering": {
+        "strategy": "Hendry's one word sits by itself near the ship with a lot of black around it, and Sana's reply below it. Dark space separates the insets.",
+        "reservedZone": "Black space right of the ship"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@academy.pell",
-        "speaker": "Pell",
-        "text": "Echo.",
-        "subtext": "Panel 3"
+        "handle": "@starsplit.joel.hendry",
+        "text": "Echo."
       },
       {
-        "handle": "@academy.iri",
-        "speaker": "Sana",
-        "text": "And four more of it.",
-        "subtext": "Panel 3"
+        "handle": "@starsplit.sana.iqbal",
+        "text": "And four more of it."
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "Active off.",
-        "subtext": "Panel 4"
+        "handle": "@starsplit.edith.crane.young",
+        "text": "Turn the scanner off."
       },
       {
-        "handle": "@academy.iri",
-        "speaker": "Sana",
-        "text": "We lose range.",
-        "subtext": "Panel 4"
+        "handle": "@starsplit.sana.iqbal",
+        "text": "We'll be blind."
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "We lose bad range.",
-        "subtext": "Panel 4"
+        "handle": "@starsplit.edith.crane.young",
+        "text": "We're blind now. It's just noisy."
       },
       {
-        "handle": "@academy.pell",
-        "speaker": "Pell",
-        "text": "What do I fly?",
-        "subtext": "Panel 5"
+        "handle": "@starsplit.joel.hendry",
+        "text": "What do I fly?"
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "What we can defend.",
-        "subtext": "Panel 5"
+        "handle": "@starsplit.edith.crane.young",
+        "text": "Their ping and our own track. That's all we've got."
       }
     ],
-    "continuityFrom": "RFA_NM_I01_P13",
-    "direction": [
-      "academy-story",
-      "mirrorfold-physics"
-    ]
+    "directionInline": [
+      {
+        "text": "The old case, more than twenty years ago. Crane is in her late twenties: straight dark hair tied back in a short tail, no silver, smooth olive face, a junior navigator's plain blue survey coverall. The ship is small, worn and repaired. Natural full color with cool hard work light and white gutters; no aged-photo tint."
+      },
+      {
+        "text": "Bridge seating stays fixed: Hendry in the left front seat at the yoke, Crane in the right front seat with the metal route board across her knees, Sana behind and between them at the listening station. When a view faces the crew from the front of the ship, that turns around: Crane is at the left of the picture and Hendry at the right."
+      },
+      {
+        "text": "The rings on the scanner are pale blue-white. Draw the echo only as those rings; add no extra lettering."
+      }
+    ],
+    "continuityFrom": "RFA_NM_I01_P13"
   },
   {
     "id": "RFA_NM_I01_P15",
@@ -1120,398 +1798,618 @@
     "issue": 1,
     "page": 15,
     "title": "Mica-7",
+    "summary": "They reach the real pod. It is wedged, and the people in it are alive.",
     "setting": "mirrorfold-fracture-chamber",
     "region": "mirrorfold",
     "factions": [
       "fleet-survey-service"
     ],
     "characters": [
-      "C_rfanm_vale",
-      "C_rfanm_pell",
-      "C_rfanm_iri",
-      "C_rfanm_researcher_a",
-      "C_rfanm_researcher_b"
+      "C_edith_crane_young",
+      "C_joel_hendry",
+      "C_sana_iqbal",
+      "C_mica7_researcher",
+      "C_mica7_second_researcher"
     ],
-    "summary": "Far Lantern reaches the actual Mica-7 pod in a blind chamber. The two researchers are alive, but their pod is caught against a fracture seam and cannot maneuver clear on its own.",
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Panel 1 — Reveal the REAL Mica-7 at close range, half-shadowed beside a fracture plane. It is smaller and more battered than the repeated image seen earlier."
+        "panel": 1,
+        "action": "Outside. The Far Lantern has come in close beside the real Mica-7, near enough to touch. The pod is solid, dirty and battered, white with scraped orange stripes, wedged tail first into a thin bright white crack in a glassy fold. The Researcher's face is pressed to its one round porthole, looking up at the ship.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "text": "Panel 2 — Far Lantern matches relative motion. Mica-7's hull is wedged against a thin luminous seam."
+        "panel": 2,
+        "action": "Hendry at the yoke, holding the ship very still with small movements, looking out his side glass at the pod with open relief.",
+        "dialogueIndices": [
+          1
+        ]
       },
       {
-        "text": "Panel 3 — Interior of Mica-7 via comm window: Dr. Eren Vos and Dr. Mina Saye are alive, strapped in amid loose equipment."
+        "panel": 3,
+        "action": "Looking in through the pod's round porthole. The Second Researcher, at the left, holds a radio handset and points with her other hand down and back toward the crack. The Researcher, at the right, has moved back from the glass to make room for her, among loose food boxes and tools.",
+        "dialogueIndices": [
+          2
+        ]
       },
       {
-        "text": "Panel 4 — Sana studies the pod's damaged maneuvering cluster."
-      },
-      {
-        "text": "Panel 5 — Pell looks to Vale; rescue now means disturbing their carefully established geometry."
+        "panel": 4,
+        "action": "On the bridge. Sana, left, studies the pod through the side glass, where its right-hand thrusters are only torn brackets. Crane, right, is already on her feet and pulling on a pressure-suit glove.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "freeform",
+      "visualPriority": "The real pod, solid and close, caught in the bright crack.",
+      "readingFlow": "Across the big exterior, then left to right along the bottom, through the round porthole.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Upper three-fifths of the page, full width; its lower edge slants down to the right along the line of the crack."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower left, a small upright panel under the high side of the slant."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom center, a round panel framed by the porthole itself, overlapping the slanted edge a little."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, a wide panel beside the round one."
+        }
+      ],
+      "lettering": {
+        "strategy": "The Researcher's balloon is in dark space near the porthole with a radio outline. The Second Researcher's long line sits across the top of the round panel.",
+        "reservedZone": "Dark space at the upper left of panel 1"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@academy.vos",
-        "speaker": "Vos",
-        "text": "Far Lantern, we have you physical and visual.",
-        "subtext": "Panel 3"
+        "handle": "@starsplit.mirrorfold.researcher",
+        "text": "Far Lantern, is that really you?"
       },
       {
-        "handle": "@academy.pell",
-        "speaker": "Pell",
-        "text": "Best news I've had all day.",
-        "subtext": "Panel 3"
+        "handle": "@starsplit.joel.hendry",
+        "text": "It's us. Best we can tell."
       },
       {
-        "handle": "@academy.saye",
-        "speaker": "Saye",
-        "text": "Starboard cluster is gone. If we push off, the seam takes the hull.",
-        "subtext": "Panel 3"
+        "handle": "@starsplit.mirrorfold.researcher.second",
+        "text": "Our starboard thrusters are gone. If we push off, that seam cuts us open."
       },
       {
-        "handle": "@academy.iri",
-        "speaker": "Sana",
-        "text": "She's right.",
-        "subtext": "Panel 4"
+        "handle": "@starsplit.sana.iqbal",
+        "text": "She's right."
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "We tow the whole pod out with us.",
-        "subtext": "Panel 5"
+        "handle": "@starsplit.edith.crane.young",
+        "text": "Sit tight. We'll pull the whole pod out."
       }
     ],
-    "continuityFrom": "RFA_NM_I01_P14",
-    "direction": [
-      "academy-story",
-      "mirrorfold-physics"
-    ]
+    "directionInline": [
+      {
+        "text": "The old case, more than twenty years ago. Crane is in her late twenties: straight dark hair tied back in a short tail, no silver, smooth olive face, a junior navigator's plain blue survey coverall. The ship is small, worn and repaired. Natural full color with cool hard work light and white gutters; no aged-photo tint."
+      },
+      {
+        "text": "This pod is full color, scratched and solid, unlike the pale picture of it on page 12. The crack is a narrow line of hard white light in glassy space."
+      },
+      {
+        "text": "The ship and pod keep the same positions in every panel."
+      }
+    ],
+    "continuityFrom": "RFA_NM_I01_P14"
   },
   {
     "id": "RFA_NM_I01_P16",
     "unit": "PAGE",
     "issue": 1,
     "page": 16,
-    "title": "Extraction",
-    "setting": "far-lantern-lock",
+    "title": "Old Light",
+    "summary": "They pull the pod free. The way home closes behind them, though one green light is still shining.",
+    "setting": "far-lantern-bridge",
+    "settingText": "The Far Lantern's side hatch and the space around the ship for panels 1 and 3; its bridge for panels 2, 4 and 5.",
     "region": "mirrorfold",
     "factions": [
       "fleet-survey-service"
     ],
     "characters": [
-      "C_rfanm_vale",
-      "C_rfanm_pell",
-      "C_rfanm_iri",
-      "C_rfanm_researcher_a",
-      "C_rfanm_researcher_b"
+      "C_edith_crane_young",
+      "C_joel_hendry",
+      "C_sana_iqbal"
     ],
-    "summary": "The crew secures Mica-7 with physical tethers and pulls it free. During extraction a Lattice tide shifts the chamber. Their return beacon drops from verified green to red and the route they used to enter is no longer certified.",
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Panel 1 — Sana and Vale in the field lock clip paired rescue tethers to a hardpoint line leading toward Mica-7. Keep the action technical and controlled."
+        "panel": 1,
+        "action": "Sana, left, and Crane, right, both in white pressure suits and helmets, brace their boots at the ship's open side hatch, holding a heavy tow line between them. At the other end of the line the pod has just slid out of the bright crack and floats free.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
       },
       {
-        "text": "Panel 2 — Exterior. Far Lantern uses a slow lateral pull while the pod clears the fracture seam by centimeters."
+        "panel": 2,
+        "action": "Hendry, alone on the bridge at the yoke, twists to look up through the glass as a tall fold slides past, much too near.",
+        "dialogueIndices": [
+          2
+        ]
       },
       {
-        "text": "Panel 3 — The seam flexes and the chamber's reflected planes slide relative to one another: a Lattice tide changing the local geometry."
+        "panel": 3,
+        "action": "Outside, wide. The great glassy folds are shifting against each other like slow doors, and the passage the ship came in by is narrowing. The ship and the pod behind it on its line are small between them.",
+        "dialogueIndices": []
       },
       {
-        "text": "Panel 4 — On the bridge, the return beacon indicator changes from GREEN to RED as verification fails. Reflected copies of the old green state remain visible elsewhere."
+        "panel": 4,
+        "action": "Sana, left, and Crane, right, back in their bridge seats out of breath, helmets off and pressure suits peeled down to the waist. The round beacon lamp on the corner of Crane's route board glows red, and Sana is pointing at it.",
+        "dialogueIndices": [
+          3
+        ]
       },
       {
-        "text": "Panel 5 — Pell sees one green-looking route in the window and the red verified status on the board."
+        "panel": 5,
+        "action": "From behind Hendry and Crane. Hendry, left, points out through the viewport at one small green light still shining far off in a glassy fold. Crane, right, holds up the board with its red lamp, so the red and the green are in the same picture.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "freeform",
+      "visualPriority": "The red lamp in the hand and the green light in the glass, side by side.",
+      "readingFlow": "Top left to top right, across the thin moving walls, then lower left to the big lower right panel.",
+      "primaryPanel": 5,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Upper left, two-thirds of the width; the tow line runs on a diagonal to the lower right."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right, a narrow upright panel."
+        },
+        {
+          "panel": 3,
+          "role": "quiet",
+          "scale": "small",
+          "placement": "Full width but shallow, through the middle of the page, its edges slightly out of level."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower left, a third of the width."
+        },
+        {
+          "panel": 5,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower right, two-thirds of the width and two-fifths of the page height; green light upper left, red lamp lower right."
+        }
+      ],
+      "lettering": {
+        "strategy": "Short balloons at the top of each panel; panel 3 has none. Crane's last line sits below Hendry's in panel 5.",
+        "reservedZone": "Dark glass at the top right of panel 5"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@academy.iri",
-        "speaker": "Sana",
-        "text": "Pod clear.",
-        "subtext": "Panel 2"
+        "handle": "@starsplit.sana.iqbal",
+        "text": "Pod's clear."
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "Hold relative. No acceleration.",
-        "subtext": "Panel 2"
+        "handle": "@starsplit.edith.crane.young",
+        "text": "Keep the line tight. Don't pull yet."
       },
       {
-        "handle": "@academy.pell",
-        "speaker": "Pell",
-        "text": "Geometry moving.",
-        "subtext": "Panel 3"
+        "handle": "@starsplit.joel.hendry",
+        "text": "The walls are moving."
       },
       {
-        "handle": "@academy.iri",
-        "speaker": "Sana",
-        "text": "Return beacon just failed verification.",
-        "subtext": "Panel 4"
+        "handle": "@starsplit.sana.iqbal",
+        "text": "The beacon behind us just went red."
       },
       {
-        "handle": "@academy.pell",
-        "speaker": "Pell",
-        "text": "I can still see green.",
-        "subtext": "Panel 5"
+        "handle": "@starsplit.joel.hendry",
+        "text": "I can still see green."
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "You can see an old answer.",
-        "subtext": "Panel 5"
+        "handle": "@starsplit.edith.crane.young",
+        "text": "That's old light. It left before the beacon changed."
       }
     ],
-    "continuityFrom": "RFA_NM_I01_P15",
-    "direction": [
-      "academy-story",
-      "mirrorfold-physics"
-    ]
+    "directionInline": [
+      {
+        "text": "The old case, more than twenty years ago. Crane is in her late twenties: straight dark hair tied back in a short tail, no silver, smooth olive face, a junior navigator's plain blue survey coverall. The ship is small, worn and repaired. Natural full color with cool hard work light and white gutters; no aged-photo tint."
+      },
+      {
+        "text": "Bridge seating stays fixed: Hendry in the left front seat at the yoke, Crane in the right front seat with the metal route board across her knees, Sana behind and between them at the listening station. When a view faces the crew from the front of the ship, that turns around: Crane is at the left of the picture and Hendry at the right."
+      },
+      {
+        "text": "Red means the road is closed; the green light is only an old picture arriving late. The pod is now on a tow line behind the ship and stays there until page 22."
+      }
+    ],
+    "continuityFrom": "RFA_NM_I01_P15"
   },
   {
     "id": "RFA_NM_I01_P17",
     "unit": "PAGE",
     "issue": 1,
     "page": 17,
-    "title": "Red Means No",
+    "title": "Hands Off",
+    "summary": "Hendry wants to go back the way they came. Crane says no, and he takes his hands off the yoke.",
     "setting": "far-lantern-bridge",
     "region": "mirrorfold",
     "factions": [
       "fleet-survey-service"
     ],
     "characters": [
-      "C_rfanm_vale",
-      "C_rfanm_pell",
-      "C_rfanm_iri"
+      "C_edith_crane_young",
+      "C_joel_hendry"
     ],
-    "summary": "Pell wants to reverse their remembered course. Vale refuses because the red beacon means the safe volume is no longer verified. The crew separates memory of the route from current evidence.",
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Panel 1 — Tactile route board shows their inbound track ending at a now-red verification marker."
+        "panel": 1,
+        "action": "Hendry, left, has reached across and is running his finger backward along the white pencil track on the route board, toward the red lamp at its end. Crane, right, pressure suit still peeled to her waist, puts her hand down flat on the track in front of his finger.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
       },
       {
-        "text": "Panel 2 — Pell sketches the reverse maneuver with his hand in the air, matching the route they just flew."
+        "panel": 2,
+        "action": "Closer. Hendry, left, tired and pressing her. Crane, right, tired too, steady, her head tipped toward the viewport, where the folds have closed over the way they came in.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
       },
       {
-        "text": "Panel 3 — Vale compares the old route to current passive drift; the chamber is sliding across it."
-      },
-      {
-        "text": "Panel 4 — Sana highlights a reflected green beacon image that still carries the old timing signature."
-      },
-      {
-        "text": "Panel 5 — Pell removes his hand from the controls, accepting the hold."
+        "panel": 3,
+        "action": "Hendry seen from straight in front, sitting back with both hands lifted away from the yoke, palms open. The yoke stands untouched in the foreground.",
+        "dialogueIndices": [
+          4
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "Hendry's empty lifted hands at the end.",
+      "readingFlow": "Three tall panels, left to right.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Left third of the page, full height; the board and the two hands in the lower half."
+        },
+        {
+          "panel": 2,
+          "role": "quiet",
+          "scale": "medium",
+          "placement": "Middle third, full height; the two faces low, dark viewport above them."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Right third, slightly wider than the others, full height; lots of dark, still space above Hendry."
+        }
+      ],
+      "lettering": {
+        "strategy": "Balloons step down from panel to panel, each in the dark upper half.",
+        "reservedZone": "Upper half of all three panels"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@academy.pell",
-        "speaker": "Pell",
-        "text": "Reverse the inbound track.",
-        "subtext": "Panel 2"
+        "handle": "@starsplit.joel.hendry",
+        "text": "I'll back out the way we came."
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "No.",
-        "subtext": "Panel 3"
+        "handle": "@starsplit.edith.crane.young",
+        "text": "No."
       },
       {
-        "handle": "@academy.pell",
-        "speaker": "Pell",
-        "text": "We know it worked.",
-        "subtext": "Panel 3"
+        "handle": "@starsplit.joel.hendry",
+        "text": "We know it worked."
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "It worked before the tide moved.",
-        "subtext": "Panel 3"
+        "handle": "@starsplit.edith.crane.young",
+        "text": "It worked before the walls moved. Red just means nobody can promise it anymore."
       },
       {
-        "handle": "@academy.iri",
-        "speaker": "Sana",
-        "text": "The green copy is carrying the old delay.",
-        "subtext": "Panel 4"
-      },
-      {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "Red does not mean doomed. It means unverified.",
-        "subtext": "Panel 5"
-      },
-      {
-        "handle": "@academy.pell",
-        "speaker": "Pell",
-        "text": "Holding.",
-        "subtext": "Panel 5"
+        "handle": "@starsplit.joel.hendry",
+        "text": "All right. My hands are off."
       }
     ],
-    "continuityFrom": "RFA_NM_I01_P16",
-    "direction": [
-      "academy-story",
-      "mirrorfold-physics"
-    ]
+    "directionInline": [
+      {
+        "text": "The old case, more than twenty years ago. Crane is in her late twenties: straight dark hair tied back in a short tail, no silver, smooth olive face, a junior navigator's plain blue survey coverall. The ship is small, worn and repaired. Natural full color with cool hard work light and white gutters; no aged-photo tint."
+      },
+      {
+        "text": "Bridge seating stays fixed: Hendry in the left front seat at the yoke, Crane in the right front seat with the metal route board across her knees, Sana behind and between them at the listening station. When a view faces the crew from the front of the ship, that turns around: Crane is at the left of the picture and Hendry at the right."
+      },
+      {
+        "text": "A still page. Nothing outside is moving fast."
+      }
+    ],
+    "continuityFrom": "RFA_NM_I01_P16"
   },
   {
     "id": "RFA_NM_I01_P18",
     "unit": "PAGE",
     "issue": 1,
     "page": 18,
-    "title": "The Mark That Moves",
-    "setting": "mirrorfold-fracture-chamber",
+    "title": "One Rope",
+    "summary": "Crane and Hendry go outside to find something she can put her hand on. He sees two of her.",
+    "setting": "mirrorfold-survey-pylon",
     "region": "mirrorfold",
     "factions": [
       "fleet-survey-service"
     ],
     "characters": [
-      "C_rfanm_vale",
-      "C_rfanm_pell",
-      "C_rfanm_iri"
+      "C_edith_crane_young",
+      "C_joel_hendry",
+      "C_sana_iqbal"
     ],
-    "summary": "Vale and Pell go to an exterior survey platform to physically verify a resonance mark. They see several apparent copies of the same mark and even a duplicate Vale, proving that only touch and tether continuity identify the local surface.",
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Panel 1 — Exterior field platform extending from Far Lantern. Vale and Pell are tethered together and to the ship, moving slowly along a real alloy strut."
+        "panel": 1,
+        "action": "Sana, in Hendry's seat with her hands on the yoke, turns to look out the side glass at two suited figures moving off along a yellow rope.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "text": "Panel 2 — Ahead, the same etched resonance mark appears on THREE mirrored planes."
+        "panel": 2,
+        "action": "A real steel survey pylon, dull and bolted, stands out into the dark. Crane goes ahead along it in a white pressure suit, her young face clear in the helmet, one hand on the metal. Hendry follows behind at the left, in a white suit with a blue band on the arm, holding the yellow rope that runs to her belt. The round bolted steel survey mark shows three times ahead of them: once on the pylon itself, just past Crane's hand, and twice, paler, in the glassy folds beyond. Beside one of the pale marks stands a second Crane, small and bluish, facing the other way and cut off at the knees by the edge of the fold.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
       },
       {
-        "text": "Panel 3 — Pell sees a duplicate image of Vale standing beyond the real Vale, facing the wrong direction."
+        "panel": 3,
+        "action": "Close on Hendry's gloved fist with one yellow rope in it, pulled tight. The rope runs straight out of the picture to the right.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
       },
       {
-        "text": "Panel 4 — CLOSE on Pell's gloved hand holding the real tether connected to Vale's harness."
-      },
-      {
-        "text": "Panel 5 — Vale physically touches the nearest resonance mark with a tool; only one returns a local vibration through the strut."
+        "panel": 4,
+        "action": "Close on Crane's gloved palm pressed flat on the round steel mark: a plain thick disk with four big bolts and a cut cross in the center. Her helmet is next to it, eyes shut for a second, relieved. The yellow rope is tight at her belt.",
+        "dialogueIndices": [
+          5
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "The nearer, solid Crane on the end of the rope, and the pale one far off that isn't.",
+      "readingFlow": "From the small bridge panel at the top into the big picture, then the fist at the lower left and the hand on the mark at the lower right.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Short panel at the top left, half the page width; white page to its right."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "The rest of the page below panel 1, running off the sides and bottom; the pylon climbs from the lower left to the upper right, the far-off copies in the upper left."
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Lower left corner, a small square.",
+          "insetOf": 2
+        },
+        {
+          "panel": 4,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Lower right corner, larger than panel 3 and a little lower.",
+          "insetOf": 2
+        }
+      ],
+      "lettering": {
+        "strategy": "Crane's and Hendry's balloons in panel 2 sit in the dark above the pylon and don't cover the marks. Crane's question in panel 3 comes from off the right edge.",
+        "reservedZone": "Dark space at the upper right of panel 2"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@academy.pell",
-        "speaker": "Pell",
-        "text": "Three marks.",
-        "subtext": "Panel 2"
+        "handle": "@starsplit.sana.iqbal",
+        "text": "I've got the ship. Don't be long."
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "One surface.",
-        "subtext": "Panel 2"
+        "handle": "@starsplit.edith.crane.young",
+        "text": "There's a survey mark bolted down out here. I want one thing in this place I can put my hand on."
       },
       {
-        "handle": "@academy.pell",
-        "speaker": "Pell",
-        "text": "There's another you.",
-        "subtext": "Panel 3"
+        "handle": "@starsplit.joel.hendry",
+        "text": "I see three of them. And there's another you."
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "How many are you holding?",
-        "subtext": "Panel 4"
+        "handle": "@starsplit.edith.crane.young",
+        "text": "How many ropes are you holding?"
       },
       {
-        "handle": "@academy.pell",
-        "speaker": "Pell",
-        "text": "One.",
-        "subtext": "Panel 4"
+        "handle": "@starsplit.joel.hendry",
+        "text": "One."
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "Keep that answer.",
-        "subtext": "Panel 4"
-      },
-      {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "This one is physical.",
-        "subtext": "Panel 5"
+        "handle": "@starsplit.edith.crane.young",
+        "text": "That one's me. And here's the mark. I can feel it."
       }
     ],
-    "continuityFrom": "RFA_NM_I01_P17",
-    "direction": [
-      "academy-story",
-      "mirrorfold-physics"
-    ]
+    "directionInline": [
+      {
+        "text": "The old case, more than twenty years ago. Crane is in her late twenties: straight dark hair tied back in a short tail, no silver, smooth olive face, a junior navigator's plain blue survey coverall. The ship is small, worn and repaired. Natural full color with cool hard work light and white gutters; no aged-photo tint."
+      },
+      {
+        "text": "The folds are cold, clear, glassy space that bends light, like thick curved glass with stars behind it. A copy of a person or ship sits farther off, a little paler and bluer than the real one, and is cut off cleanly where the bent space ends. The real person is always the nearer, solid, full-color one. No ghosts, magic sparkle or haze."
+      },
+      {
+        "text": "Only the real Crane has a rope on her. The far-off one has none."
+      },
+      {
+        "text": "The Mica-7 pod waits on its tow line behind the ship; it need not be seen."
+      }
+    ],
+    "continuityFrom": "RFA_NM_I01_P17"
   },
   {
     "id": "RFA_NM_I01_P19",
     "unit": "PAGE",
     "issue": 1,
     "page": 19,
-    "title": "The Line You Cannot See",
+    "title": "A Picture of a Wall",
+    "summary": "The mark gives them a way out. It goes straight at what looks like a solid wall.",
     "setting": "far-lantern-bridge",
     "region": "mirrorfold",
     "factions": [
       "fleet-survey-service"
     ],
     "characters": [
-      "C_rfanm_vale",
-      "C_rfanm_pell",
-      "C_rfanm_iri"
+      "C_edith_crane_young",
+      "C_joel_hendry",
+      "C_sana_iqbal"
     ],
-    "summary": "Using the physically verified resonance mark, passive drift and inertial history, Vale reconstructs a low-tension path that appears visually blocked by a reflective wall.",
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Panel 1 — Back on the bridge, Vale anchors the route model to the verified physical mark instead of the visible beacons."
+        "panel": 1,
+        "action": "Over the route board on Crane's knees. A steel peg stands in it for the survey mark, and Sana, leaning in from the left, draws her finger from the peg along a clear straight line. Crane, right, is already ruling it in with the white pencil.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "text": "Panel 2 — Sana adds local drift vectors; a narrow low-tension path emerges through the model."
+        "panel": 2,
+        "action": "Through the viewport, over Hendry's shoulder at the left and Crane's at the right: a huge mirror-bright wall of folded space, smooth and solid-looking, exactly where the line points. The ship's own small reflection hangs in it.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
       },
       {
-        "text": "Panel 3 — Forward viewport: the calculated path points directly at what looks like a solid mirror-bright fracture wall."
+        "panel": 3,
+        "action": "Seen from the front: Hendry, at the right of the picture, gives Crane a long sideways look. Crane, at the left, back in her blue coverall, keeps her eyes on the wall and can't quite hide a smile.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
       },
       {
-        "text": "Panel 4 — Pell studies the route, then the wall."
-      },
-      {
-        "text": "Panel 5 — Vale places one finger on the tactile route line and waits for Pell's decision."
+        "panel": 4,
+        "action": "Close on Hendry's two hands taking hold of the yoke again and pushing it forward.",
+        "dialogueIndices": [
+          5
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "The bright wall, taller than anything else on the page.",
+      "readingFlow": "Upper left to the tall wall at the right, back to the two faces at the lower left, then the hands along the bottom.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, two-fifths of the page width."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Right three-fifths, from the top to three-quarters of the page height; the wall fills it above two dark shoulders."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Left, under panel 1, same width, taller."
+        },
+        {
+          "panel": 4,
+          "role": "detail",
+          "scale": "small",
+          "placement": "A shallow panel across the bottom right, under the wall, with white page to its left."
+        }
+      ],
+      "lettering": {
+        "strategy": "Hendry's and Crane's short lines sit at the lower edge of panel 2 so the wall stays clean. In panel 3 Hendry's balloon is higher than Crane's.",
+        "reservedZone": "Lower band of panel 2"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@academy.iri",
-        "speaker": "Sana",
-        "text": "Physical mark plus drift gives us a corridor.",
-        "subtext": "Panel 2"
+        "handle": "@starsplit.sana.iqbal",
+        "text": "From your mark, there's a way through. Right there."
       },
       {
-        "handle": "@academy.pell",
-        "speaker": "Pell",
-        "text": "That is a wall.",
-        "subtext": "Panel 3"
+        "handle": "@starsplit.joel.hendry",
+        "text": "That's a wall."
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "That is light from a wall.",
-        "subtext": "Panel 3"
+        "handle": "@starsplit.edith.crane.young",
+        "text": "That's a picture of a wall."
       },
       {
-        "handle": "@academy.pell",
-        "speaker": "Pell",
-        "text": "You're enjoying this.",
-        "subtext": "Panel 4"
+        "handle": "@starsplit.joel.hendry",
+        "text": "You're enjoying this."
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "I will when we are outside.",
-        "subtext": "Panel 5"
+        "handle": "@starsplit.edith.crane.young",
+        "text": "I will when we're outside."
       },
       {
-        "handle": "@academy.pell",
-        "speaker": "Pell",
-        "text": "Course set.",
-        "subtext": "Panel 5"
+        "handle": "@starsplit.joel.hendry",
+        "text": "Course set."
       }
     ],
-    "continuityFrom": "RFA_NM_I01_P18",
-    "direction": [
-      "academy-story",
-      "mirrorfold-physics"
+    "directionInline": [
+      {
+        "text": "The old case, more than twenty years ago. Crane is in her late twenties: straight dark hair tied back in a short tail, no silver, smooth olive face, a junior navigator's plain blue survey coverall. The ship is small, worn and repaired. Natural full color with cool hard work light and white gutters; no aged-photo tint."
+      },
+      {
+        "text": "Bridge seating stays fixed: Hendry in the left front seat at the yoke, Crane in the right front seat with the metal route board across her knees, Sana behind and between them at the listening station. When a view faces the crew from the front of the ship, that turns around: Crane is at the left of the picture and Hendry at the right."
+      },
+      {
+        "text": "All three are back inside in plain blue coveralls."
+      }
     ]
   },
   {
@@ -1520,337 +2418,506 @@
     "issue": 1,
     "page": 20,
     "title": "Through the Wall",
+    "summary": "Hendry flies at the wall, and it comes apart.",
     "setting": "mirrorfold-fracture-chamber",
     "region": "mirrorfold",
     "factions": [
       "fleet-survey-service"
     ],
     "characters": [
-      "C_rfanm_vale",
-      "C_rfanm_pell",
-      "C_rfanm_iri"
+      "C_edith_crane_young",
+      "C_joel_hendry",
+      "C_sana_iqbal"
     ],
-    "summary": "Far Lantern flies toward the apparent wall. At the last moment the reflected plane peels away and reveals the calculated corridor. The rescue pod follows under tow.",
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Panel 1 — LARGE. Far Lantern advances toward the mirror-bright plane; its own reflection appears to charge directly back at it."
+        "panel": 1,
+        "action": "Outside, from the side. The Far Lantern, at the left, flies straight at the mirror-bright wall, the Mica-7 pod behind it on the tow line. Its own reflection, paler, comes nose first at it from the right.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
       },
       {
-        "text": "Panel 2 — Pell's hands remain steady on the controls. Vale watches the inertial and drift solution rather than the viewport."
+        "panel": 2,
+        "action": "Sana at the listening station, one hand on the earphone and one gripping the back of Crane's seat, watching her pen lines.",
+        "dialogueIndices": [
+          2
+        ]
       },
       {
-        "text": "Panel 3 — CLOSE on Sana as the calculated tension margin narrows but stays within limit."
+        "panel": 3,
+        "action": "Seen from the front: Hendry, at the right of the picture, with his head pulled down into his shoulders and one eye nearly shut, hands steady on the yoke. Crane, at the left, leans forward with her finger moving along the pencil line on the board.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
       },
       {
-        "text": "Panel 4 — The apparent wall splits sideways into two reflected planes as Far Lantern crosses the fold, revealing a dark real passage between them."
-      },
-      {
-        "text": "Panel 5 — WIDE REAR VIEW. Mica-7 follows safely through on the tow line; the false wall closes visually behind them."
+        "panel": 4,
+        "action": "Outside, from ahead. The bright wall has parted into two separate sheets of bent light that slide away left and right, and the ship comes straight out through the dark, clear opening between them with the pod close behind on its line. A few starlight glints run along the hull.",
+        "dialogueIndices": [
+          5
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "freeform",
+      "visualPriority": "The ship bursting out of the place where the wall was.",
+      "readingFlow": "Three panels across the top, each narrower than the last, then the whole lower half opens up.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Upper left, half the page width, its right edge slanting inward."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper middle, a slim upright panel with slanted sides."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right, a slim upright panel, the two heads close together."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "The lower three-fifths of the page, running off the sides and bottom; the ship comes toward us at the center."
+        }
+      ],
+      "lettering": {
+        "strategy": "The complaints and replies are small balloons placed high; in panel 3 Hendry's is above Crane's. Sana's last word stands alone beside the ship in panel 4.",
+        "reservedZone": "Dark space at the upper left of panel 4"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@academy.pell",
-        "speaker": "Pell",
-        "text": "I hate this.",
-        "subtext": "Panel 2"
+        "handle": "@starsplit.joel.hendry",
+        "text": "I hate this."
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "Noted.",
-        "subtext": "Panel 2"
+        "handle": "@starsplit.edith.crane.young",
+        "text": "Noted."
       },
       {
-        "handle": "@academy.iri",
-        "speaker": "Sana",
-        "text": "Margin holding.",
-        "subtext": "Panel 3"
+        "handle": "@starsplit.sana.iqbal",
+        "text": "Still clear."
       },
       {
-        "handle": "@academy.pell",
-        "speaker": "Pell",
-        "text": "Still hate it.",
-        "subtext": "Panel 3"
+        "handle": "@starsplit.joel.hendry",
+        "text": "Still hate it."
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "Also noted.",
-        "subtext": "Panel 3"
+        "handle": "@starsplit.edith.crane.young",
+        "text": "Also noted."
       },
       {
-        "handle": "@academy.iri",
-        "speaker": "Sana",
-        "text": "Through.",
-        "subtext": "Panel 5"
+        "handle": "@starsplit.sana.iqbal",
+        "text": "Through."
       }
     ],
-    "continuityFrom": "RFA_NM_I01_P19",
-    "direction": [
-      "academy-story",
-      "mirrorfold-physics"
-    ]
+    "directionInline": [
+      {
+        "text": "The old case, more than twenty years ago. Crane is in her late twenties: straight dark hair tied back in a short tail, no silver, smooth olive face, a junior navigator's plain blue survey coverall. The ship is small, worn and repaired. Natural full color with cool hard work light and white gutters; no aged-photo tint."
+      },
+      {
+        "text": "No breaking glass: nothing is hit. The wall was only light, and it slides apart like two curtains of clear ice."
+      }
+    ],
+    "continuityFrom": "RFA_NM_I01_P19"
   },
   {
     "id": "RFA_NM_I01_P21",
     "unit": "PAGE",
     "issue": 1,
     "page": 21,
-    "title": "Make Our Own Shadow",
-    "setting": "mirrorfold-fracture-chamber",
+    "title": "The Strut",
+    "summary": "The three lights again. Crane uses a strut on their own ship to find the one that is really there.",
+    "setting": "far-lantern-bridge",
     "region": "mirrorfold",
     "factions": [
       "fleet-survey-service"
     ],
     "characters": [
-      "C_rfanm_vale",
-      "C_rfanm_pell",
-      "C_rfanm_iri"
+      "C_edith_crane_young",
+      "C_joel_hendry",
+      "C_sana_iqbal"
     ],
-    "summary": "At the final chamber four green beacon images appear. Vale devises a controlled occlusion test: roll Far Lantern so a known external strut blocks the direct line. The one beacon that disappears at the predicted angle is the local source; the others are reflected paths.",
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Panel 1 — Four identical GREEN beacon images hang around the chamber, each plausible as the exit."
+        "panel": 1,
+        "action": "View from just behind the two front seats of the Far Lantern's bridge, straight out through the wide forward viewport. Three identical small green beacon lights hang in a loose row in the dark ahead, left, middle and right, each at the mouth of what looks like the same clear passage between glassy folds. Hendry, at the left, leans toward the glass with both hands on the yoke. Crane sits at the right with the route board on her knees. One dark metal strut sticks out from the ship's hull at the far right edge of the view, well clear of all three lights.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "text": "Panel 2 — Sana confirms all four carry the same identifier but different delays; none are flagged false because they are genuine returns."
+        "panel": 2,
+        "action": "Close on the yoke. Hendry's hands have started to turn it, and Crane's bare hand comes in from the right and clamps down on his wrist.",
+        "dialogueIndices": [
+          1
+        ]
       },
       {
-        "text": "Panel 3 — Vale looks at the known geometry of an exterior survey strut on Far Lantern and then at the beacon bearings."
+        "panel": 3,
+        "action": "Seen from the front of the bridge, looking back at the crew. Crane, now at the left of the picture, still holds Hendry's wrist; Hendry, at the right, has turned his head to stare at her. Crane keeps her eyes on the lights ahead. Sana leans in between and behind them from the listening station, headset around her neck.",
+        "dialogueIndices": [
+          2
+        ]
       },
       {
-        "text": "Panel 4 — Pell slowly rolls the ship. The strut crosses one bearing."
+        "panel": 4,
+        "action": "The view through the viewport, nothing else in it. The same three green lights in a row, left, middle and right, with the stars behind them tilted now that the ship is rolling. The dark metal strut stands upright across the LEFT light. That light still shines past it, bright green spilling around both sides of the bar. The middle and right lights are clear of the strut and lit.",
+        "dialogueIndices": [
+          3
+        ]
       },
       {
-        "text": "Panel 5 — Three green beacon images remain visible. ONE disappears exactly when the strut blocks it."
+        "panel": 5,
+        "action": "The same view, same size, same three places. The dark strut now stands across the MIDDLE light, and that light is completely gone: only the plain black bar, with no green at all on it or beside it. The left light, clear of the strut again, and the right light are both still lit.",
+        "dialogueIndices": [
+          4
+        ]
+      },
+      {
+        "panel": 6,
+        "action": "Close on Crane, looking ahead past us with complete certainty, one finger pointing forward. Hendry's hands on the yoke show at the lower right edge.",
+        "dialogueIndices": [
+          5
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "The matching pair in the lower half: strut across the left light, still shining; strut across the middle light, gone.",
+      "readingFlow": "The top two rows repeat page 1 exactly; then left to right across the matching pair, ending on Crane.",
+      "primaryPanel": 5,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Full page width across the top, about three-tenths of the page height; the three green lights sit in the upper half of the frame, evenly spaced. First balloon at the lower left, off Hendry."
+        },
+        {
+          "panel": 2,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Left third of the second row, almost square, directly under panel 1, about a fifth of the page height. Short balloon at the top right corner, off Crane's hand."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Right two-thirds of the second row, beside panel 2, same height. Balloon in the dark space above the three heads."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Left half of the page below the second row, a tall upright panel; the three lights cross it at mid-height."
+        },
+        {
+          "panel": 5,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Right half, beside panel 4, exactly the same size and view, so the two can be compared at a glance; the three lights are at the same height."
+        },
+        {
+          "panel": 6,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Small inset in the bottom right corner of panel 5, well below the lights and the strut.",
+          "insetOf": 5
+        }
+      ],
+      "lettering": {
+        "strategy": "Crane's instructions come from off the bottom edge of panel 4 and fill the black space above its lights as two joined balloons. Hendry's line fills the same space in panel 5. No balloon touches a light or the strut.",
+        "reservedZone": "Black space in the top third of panels 4 and 5"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@academy.pell",
-        "speaker": "Pell",
-        "text": "Four.",
-        "subtext": "Panel 1"
+        "handle": "@starsplit.joel.hendry",
+        "text": "That's the gate."
       },
       {
-        "handle": "@academy.iri",
-        "speaker": "Sana",
-        "text": "All genuine signal.",
-        "subtext": "Panel 2"
+        "handle": "@starsplit.edith.crane.young",
+        "text": "Do not turn."
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "We need a different test.",
-        "subtext": "Panel 3"
+        "handle": "@starsplit.sana.iqbal",
+        "text": "It's a new beacon, and it's the way out. I'm seeing it three times. Only one's where it looks."
       },
       {
-        "handle": "@academy.pell",
-        "speaker": "Pell",
-        "text": "Which is?",
-        "subtext": "Panel 3"
+        "handle": "@starsplit.edith.crane.young",
+        "text": "We've got a strut sticking out past the hull. Roll us until it's in front of a light. If the light's really there, the strut blocks it and it goes dark. The other two are bending in around the side of us. They'll shine no matter what's in front of them."
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "Which one can we physically block?",
-        "subtext": "Panel 3"
+        "handle": "@starsplit.joel.hendry",
+        "text": "It's on the first one. Still shining. Now the second one. It went dark."
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "Roll two degrees. Make our own shadow.",
-        "subtext": "Panel 4"
-      },
-      {
-        "handle": "@academy.iri",
-        "speaker": "Sana",
-        "text": "One contact occluded.",
-        "subtext": "Panel 5"
-      },
-      {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "That's the local beacon.",
-        "subtext": "Panel 5"
+        "handle": "@starsplit.edith.crane.young",
+        "text": "That's the gate."
       }
     ],
-    "continuityFrom": "RFA_NM_I01_P20",
-    "direction": [
-      "academy-story",
-      "mirrorfold-physics"
-    ]
+    "directionInline": [
+      {
+        "text": "The old case, more than twenty years ago. Crane is in her late twenties: straight dark hair tied back in a short tail, no silver, smooth olive face, a junior navigator's plain blue survey coverall. The ship is small, worn and repaired. Natural full color with cool hard work light and white gutters; no aged-photo tint."
+      },
+      {
+        "text": "Bridge seating stays fixed: Hendry in the left front seat at the yoke, Crane in the right front seat with the metal route board across her knees, Sana behind and between them at the listening station. When a view faces the crew from the front of the ship, that turns around: Crane is at the left of the picture and Hendry at the right."
+      },
+      {
+        "text": "Panels 1, 2 and 3 repeat page 1's first three panels: same camera, poses, light and shapes on the page. Only the last balloon is different."
+      },
+      {
+        "text": "In panels 4 and 5 our view holds on the three lights and the strut moves across them. Panel 4 shows three green lights. Panel 5 shows two, with a black gap where the middle one was. This must be clear without the words."
+      }
+    ],
+    "continuityFrom": "RFA_NM_I01_P20"
   },
   {
     "id": "RFA_NM_I01_P22",
     "unit": "PAGE",
     "issue": 1,
     "page": 22,
-    "title": "Calm Eddy",
+    "title": "One Dock",
+    "summary": "They come out into ordinary space. There is only one dock, and somebody has to check.",
     "setting": "glass-horizon-survey-docks",
     "region": "mirrorfold",
     "factions": [
       "fleet-survey-service"
     ],
     "characters": [
-      "C_rfanm_vale",
-      "C_rfanm_pell",
-      "C_rfanm_iri",
-      "C_rfanm_researcher_a",
-      "C_rfanm_researcher_b"
+      "C_edith_crane_young",
+      "C_joel_hendry",
+      "C_sana_iqbal",
+      "C_mica7_researcher",
+      "C_mica7_second_researcher"
     ],
-    "summary": "Far Lantern exits through the verified local beacon into a calm eddy and returns Mica-7 to Glass Horizon Survey Docks. Vale realizes navigation is less about possessing a perfect map than knowing the limits of each observation.",
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Panel 1 — Far Lantern and Mica-7 emerge from the Mirrorfold into the calm eddy. The visual field abruptly becomes ordinary, stable space."
+        "panel": 1,
+        "action": "The Glass Horizon Survey Docks in full color under steady stars: painted cranes, orange work boats, green planters along a walkway, dock crew in yellow and red jackets looking up. The Far Lantern comes in small from the left with the battered pod on its line.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
       },
       {
-        "text": "Panel 2 — Pell exhales and eases the ship toward Glass Horizon Survey Docks."
+        "panel": 2,
+        "action": "On the dock floor. The pod sits in a cradle with its hatch open. The Researcher, left, leans out holding the frame and presses one boot down on the deck plates to test them. Hendry, right, stands below with a hand held out to him. Behind them a medic wraps a blanket around the Second Researcher, who already has a bread roll in her mouth.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
       },
       {
-        "text": "Panel 3 — Mica-7 is received by dock crews; Vos and Saye are visible through the pod hatch, alive."
-      },
-      {
-        "text": "Panel 4 — Sana hands Vale the scratched route wafer containing their newly verified segment."
-      },
-      {
-        "text": "Panel 5 — Young Vale looks at the wafer, then back at the Mirrorfold beyond the docks."
+        "panel": 3,
+        "action": "Beside the ship's ramp. Sana, left, holds the route board out at arm's length, tilted, trying to make sense of the scribbled white line that wanders all over its bare half. Crane, right, sits on the ramp with her boots unlaced, worn out and pleased, looking up at her.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "open",
+      "visualPriority": "The Researcher's boot testing the deck.",
+      "readingFlow": "Across the open dock at the top, down to the boot and the hand, then to the two women at the lower right.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Top two-fifths of the page, no border, running off the top and sides."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Left three-fifths of the page below panel 1, a big upright panel from deck level, boot in the near foreground."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, a smaller upright panel starting lower than panel 2 does, white page above it."
+        }
+      ],
+      "lettering": {
+        "strategy": "The first two balloons point to the small ship. The other balloons go in the open air above the heads.",
+        "reservedZone": "Empty dark sky at the upper right of panel 1"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@academy.pell",
-        "speaker": "Pell",
-        "text": "There. A horizon that stays put.",
-        "subtext": "Panel 2"
+        "handle": "@starsplit.joel.hendry",
+        "text": "There. One dock."
       },
       {
-        "handle": "@academy.iri",
-        "speaker": "Sana",
-        "text": "Do not get attached.",
-        "subtext": "Panel 2"
+        "handle": "@starsplit.sana.iqbal",
+        "text": "Count again."
       },
       {
-        "handle": "@academy.vos",
-        "speaker": "Vos",
-        "text": "Far Lantern, thank you.",
-        "subtext": "Panel 3"
+        "handle": "@starsplit.mirrorfold.researcher",
+        "text": "Is that really the dock?"
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "Route packet is ugly.",
-        "subtext": "Panel 4"
+        "handle": "@starsplit.joel.hendry",
+        "text": "That's really the dock."
       },
       {
-        "handle": "@academy.iri",
-        "speaker": "Sana",
-        "text": "Ugly is honest.",
-        "subtext": "Panel 4"
+        "handle": "@starsplit.sana.iqbal",
+        "text": "Your map's a mess."
       },
       {
-        "handle": "@academy.pell",
-        "speaker": "Pell",
-        "text": "Keep the parts you can prove.",
-        "subtext": "Panel 5"
+        "handle": "@starsplit.edith.crane.young",
+        "text": "It got us out."
       }
     ],
-    "continuityFrom": "RFA_NM_I01_P21",
-    "direction": [
-      "academy-story",
-      "mirrorfold-physics"
-    ]
+    "directionInline": [
+      {
+        "text": "The old case, more than twenty years ago. Crane is in her late twenties: straight dark hair tied back in a short tail, no silver, smooth olive face, a junior navigator's plain blue survey coverall. The ship is small, worn and repaired. Natural full color with cool hard work light and white gutters; no aged-photo tint."
+      },
+      {
+        "text": "Everything here is solid and shown once. After the dark pages, let in plenty of varied real color and clear light."
+      }
+    ],
+    "continuityFrom": "RFA_NM_I01_P21"
   },
   {
     "id": "RFA_NM_I01_P23",
     "unit": "PAGE",
     "issue": 1,
     "page": 23,
-    "title": "What They Witnessed",
+    "title": "How Sure",
+    "summary": "Back at the table, Camille asks how sure Crane was.",
     "setting": "academy-nav-hall",
     "region": "bastion-academy",
     "factions": [
       "rex-fleet-academy"
     ],
     "characters": [
-      "C_rfanm_vale",
-      "C_rfanm_marin",
-      "C_rfanm_rook",
-      "C_rfanm_orin",
-      "C_rfanm_kess"
+      "C_edith_crane",
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
-    "summary": "Back in the Academy, the cadets articulate the lesson themselves: sight was not lying; it reported a real light path. Instruments are witnesses with positions and dependencies, and navigation means understanding the limits of their testimony.",
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Panel 1 — Present-day Academy hall. The old Far Lantern route wafer lies beside the modern simulation trace."
+        "panel": 1,
+        "action": "The empty hall with its lights back up. The scratched old route board lies on the table. Desmond, left, sits on the table's edge. Crane, center, stands behind the board. Camille, right, leans on her elbows across from her.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
       },
       {
-        "text": "Panel 2 — Lio points to the reflected beacon path from their failed simulation."
+        "panel": 2,
+        "action": "Close on Camille, looking up at Crane and not letting her off.",
+        "dialogueIndices": [
+          2
+        ]
       },
       {
-        "text": "Panel 3 — Tamsin separates sensor sources into independent and shared-path groups."
+        "panel": 3,
+        "action": "Crane, center, in her early fifties, looks down at the old board with two fingers resting on the white pencil line. Camille, right, has lowered her eyes to the board and gone still. Desmond, left, isn't looking at the board; he's looking at Camille.",
+        "dialogueIndices": [
+          3
+        ]
       },
       {
-        "text": "Panel 4 — Hale adds the physical tether, inertial log and controlled occlusion as observations of a different kind."
-      },
-      {
-        "text": "Panel 5 — Nadi looks to Vale, framing the command implication."
+        "panel": 4,
+        "action": "Desmond, left, has slid off the table to stand. Crane, right, tucks the board under her arm and is already turning toward the door.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "quiet",
+      "visualPriority": "Where the three of them are looking while Crane answers.",
+      "readingFlow": "Left to right across the top, down to the wide middle picture, then the smaller last panel.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, three-fifths of the page width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right, two-fifths of the width, same height."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Full width through the middle, just under half the page height, close on the three faces and the board."
+        },
+        {
+          "panel": 4,
+          "role": "quiet",
+          "scale": "small",
+          "placement": "Lower right, a little over half the page width, with white page to its left."
+        }
+      ],
+      "lettering": {
+        "strategy": "Crane's answer is two joined balloons in the pale wall above Desmond and her, clear of the line between Desmond's eyes and Camille.",
+        "reservedZone": "Plain wall across the top of panel 3"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@academy.marin",
-        "speaker": "Lio",
-        "text": "Sight wasn't wrong.",
-        "subtext": "Panel 2"
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Your pilot flew at a wall because you told him to."
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "Go on.",
-        "subtext": "Panel 2"
+        "handle": "@starsplit.edith.crane",
+        "text": "He complained the whole way."
       },
       {
-        "handle": "@academy.marin",
-        "speaker": "Lio",
-        "text": "It answered a different question. Where did the light come from, not where is the beacon.",
-        "subtext": "Panel 2"
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "You made him turn his back on that pod. How sure were you?"
       },
       {
-        "handle": "@academy.rook",
-        "speaker": "Tamsin",
-        "text": "And instruments are not truth either.",
-        "subtext": "Panel 3"
+        "handle": "@starsplit.edith.crane",
+        "text": "Not very. But he couldn't see my board. If I'd kept it to myself, he'd have gone after the picture."
       },
       {
-        "handle": "@academy.orin",
-        "speaker": "Hale",
-        "text": "They're witnesses.",
-        "subtext": "Panel 4"
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Did you ever go back in?"
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "With positions. Dependencies. Blind spots.",
-        "subtext": "Panel 4"
-      },
-      {
-        "handle": "@academy.kess",
-        "speaker": "Nadi",
-        "text": "So command is choosing which uncertainty we can live with.",
-        "subtext": "Panel 5"
-      },
-      {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "Now you're navigating.",
-        "subtext": "Panel 5"
+        "handle": "@starsplit.edith.crane",
+        "text": "Eleven times. People keep getting lost in there."
       }
     ],
-    "direction": [
-      "academy-story",
-      "mirrorfold-physics"
+    "directionInline": [
+      {
+        "text": "Present day. Commander Crane is in her early fifties: close-cropped dark hair threaded with silver, lined olive face. Clean white room light, true blues and whites, white gutters."
+      },
+      {
+        "text": "The board is the one from page 9: same dents, same pencil line. Camille is thinking of the dial she kept quiet about; play it only in her face."
+      }
     ]
   },
   {
@@ -1858,79 +2925,125 @@
     "unit": "PAGE",
     "issue": 1,
     "page": 24,
-    "title": "Field Orders",
+    "title": "A Crew of Three",
+    "summary": "The two of them get orders to go into the real Mirrorfold, and Crane is coming.",
     "setting": "academy-observation-gallery",
     "region": "bastion-academy",
     "factions": [
       "rex-fleet-academy"
     ],
     "characters": [
-      "C_rfanm_vale",
-      "C_rfanm_marin",
-      "C_rfanm_rook",
-      "C_rfanm_orin",
-      "C_rfanm_kess"
+      "C_edith_crane",
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
-    "summary": "Vale ends the first lesson by issuing field-practicum orders to Glass Horizon Survey Docks. The cohort realizes the next stage of the course will take place in the real Mirrorfold.",
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Panel 1 — WIDE observation gallery. Vale walks with the four cadets while ordinary Core traffic moves beyond the window."
+        "panel": 1,
+        "action": "The long observation gallery in clear daylight. In the near foreground Desmond, left, and Camille, right, have stopped with their heads together over one slate that Camille holds up, its lettering large and readable. Well down the gallery Crane walks on without them, the old board under her arm.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "text": "Panel 2 — Their slates simultaneously receive FIELD PRACTICUM / GLASS HORIZON SURVEY DOCKS. Keep only this scripted text legible."
+        "panel": 2,
+        "action": "Crane walks toward us in the near right of the picture, not turning around. Some way behind her at the left, Desmond has thrown his arms wide and Camille is still checking the slate.",
+        "dialogueIndices": [
+          1,
+          2,
+          3
+        ]
       },
       {
-        "text": "Panel 3 — Lio stops walking. Tamsin reads the order twice; Hale looks immediately interested; Nadi looks at Vale."
+        "panel": 3,
+        "action": "Desmond, left, and Camille, right, have run to catch up on either side of Crane, center. Desmond leans around to see her face. Crane keeps walking and glances at him sideways.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
       },
       {
-        "text": "Panel 4 — Vale keeps walking, forcing them to catch up."
-      },
-      {
-        "text": "Panel 5 — FINAL WIDE. The Academy route display shows the Core shrinking behind a plotted outbound line toward the Lattice and the Mirrorfold. The students stand small beneath it."
+        "panel": 4,
+        "action": "The gallery's great wall display from floor to ceiling: a cluster of small blue-white points low on it for the Core, and one thin white line running from them up and out into a wide dark blank. The three of them walk beneath it in a row, small, seen from behind, Desmond left, Crane center, Camille right, with Crane's hand raised over her shoulder.",
+        "dialogueIndices": [
+          6
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "The one line running out past everything on the map, with three small people under it.",
+      "readingFlow": "Across the top from the slate to Crane, down to the three walking, then up the tall last panel.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Upper left, three-fifths of the page width and two-fifths of the height; the slate low in the foreground."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right, two-fifths of the width, same height as panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, two-fifths of the width, shorter than panel 4 and set level with its lower edge, white page above it."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower right, three-fifths of the width and three-fifths of the page height, reaching the bottom of the page."
+        }
+      ],
+      "lettering": {
+        "strategy": "The slate is the only lettered surface. Crane's last line is small and low in panel 4, near her.",
+        "reservedZone": "Dark blank part of the display"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@academy.marin",
-        "speaker": "Lio",
-        "text": "We're actually going in.",
-        "subtext": "Panel 3"
+        "speaker": "DISPLAY",
+        "text": "FIELD PRACTICUM: GLASS HORIZON SURVEY DOCKS. CREW OF THREE."
       },
       {
-        "handle": "@academy.rook",
-        "speaker": "Tamsin",
-        "text": "That is what the order says.",
-        "subtext": "Panel 3"
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "We're actually going in."
       },
       {
-        "handle": "@academy.orin",
-        "speaker": "Hale",
-        "text": "Departure is zero six hundred.",
-        "subtext": "Panel 3"
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "This is probably nothing. It says a crew of three, and there are two of us."
       },
       {
-        "handle": "@academy.kess",
-        "speaker": "Nadi",
-        "text": "Commander?",
-        "subtext": "Panel 3"
+        "handle": "@starsplit.edith.crane",
+        "text": "I'm the third. We leave at six in the morning."
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "You passed the part where I tell you not to trust your eyes.",
-        "subtext": "Panel 4"
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "You've said no to everybody for two years."
       },
       {
-        "handle": "@academy.vale",
-        "speaker": "Vale",
-        "text": "Now I need to see whether you can do it.",
-        "subtext": "Panel 5"
+        "handle": "@starsplit.edith.crane",
+        "text": "In two years, none of them thought to tag the rail."
+      },
+      {
+        "handle": "@starsplit.edith.crane",
+        "text": "Bring rope."
       }
     ],
-    "continuityFrom": "RFA_NM_I01_P23",
-    "direction": [
-      "academy-story",
-      "mirrorfold-physics"
+    "directionInline": [
+      {
+        "text": "Present day. Commander Crane is in her early fifties: close-cropped dark hair threaded with silver, lined olive face. Clean white room light, true blues and whites, white gutters."
+      },
+      {
+        "text": "The map display has no labels. The line ends in the dark; nothing marks what is there."
+      }
     ]
   }
 ]

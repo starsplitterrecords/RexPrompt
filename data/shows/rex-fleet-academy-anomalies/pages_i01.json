@@ -1,7 +1,11 @@
 [
   {
     "id": "RFAA_ABS_I01_P01",
-    "summary": "Jia opens the anomaly block by stripping away notes and asking the cadets for a definition none of them has actually had to defend.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 1,
+    "title": "No Notes",
+    "summary": "Jia closes the notes and opens on a real case: a survey crew that came home blaming every instrument they had.",
     "setting": "RFAA_Lecture_Lab",
     "region": "Core",
     "factions": [
@@ -10,41 +14,103 @@
     ],
     "characters": [
       "C_jia_morgan",
-      "C_talia_quist",
-      "C_jonah_creel",
-      "C_jori_kest",
-      "C_amel_varo"
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Wide establishing panel: Fleet Academy reciprocal-field lecture lab at Bastion Spire Anchorage, active traffic visible through the observation window while a clean green corridor model hangs above the central geometry table. Jia stands at the table; the four cadets are at nearby workstations, close enough to talk naturally.",
-      "Medium on Jia closing the shared lesson display with one deliberate gesture. The cadets' personal slates go blank at the same time.",
-      "Reaction strip across the four cadets: Talia is attentive, Jonah mildly suspicious, Jori already checking whether the system actually locked them out, Amel waiting for the task.",
-      "Tight final panel on Jia beside the now-empty geometry table as she asks the question."
+      {
+        "panel": 1,
+        "action": "Morning in the lecture lab, sunlight across the floor from the tall glass wall, ships passing outside. Jia stands at the left of a big worktable and shuts Camille's open notebook with one flat hand. Camille sits across from her with her pen still in the air. Desmond is on the stool beside Camille, sideways to the table. A bowl of oranges sits on the table. On the shelf behind Jia is a scuffed dark-blue metal case with a white stripe. At the far end of the room stands something the size of a van under a gray cloth.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Close on Desmond and Camille. He leans toward her, talking out of the side of his mouth. She is looking at her shut notebook.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "What Jia is telling them. A repair dock on another day: a stocky survey pilot with a gray beard and a tall red-haired survey navigator, both in plain blue coveralls, stand at the open side of their small white skiff. He yanks an instrument out by its wires. She drops another on a heap of perfectly good instruments on the dock floor.",
+        "dialogueIndices": [
+          2
+        ]
+      }
     ],
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "The sunlit lab with Jia's hand on the notebook carries the page. The heap of instruments is the second look.",
+      "readingFlow": "The lab first, then the small close-up on its lower right corner, then down to the dock.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Fills the top two-thirds of the page and runs off the top and side edges."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "small",
+          "placement": "A small square set into the lower right corner of panel 1, over empty floor.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "The bottom third, full width, its top edge sloping down to the right."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the bright glass wall at upper left",
+          "purpose": "Jia's opening line"
+        },
+        {
+          "where": "the plain dock wall at the left of panel 3",
+          "purpose": "the long balloon"
+        }
+      ],
+      "lettering": {
+        "strategy": "Jia's first balloon goes in the pale glass at upper left near her. Her long balloon sits at the left of the dock picture, tail running up out of the panel toward her in the lab."
+      }
+    },
     "dialogueInline": [
       {
         "handle": "@starsplit.jia.morgan",
         "text": "All right. No notes."
       },
       {
-        "handle": "@starsplit.jonah.creel",
+        "handle": "@starsplit.academy.desmond.creel",
         "text": "That's usually bad."
       },
       {
         "handle": "@starsplit.jia.morgan",
-        "text": "What is broken space?"
+        "text": "The Shattering broke the roads between worlds, and it left bad patches in space. A survey crew flew into one and came home saying every instrument they had was broken."
       }
     ],
     "directionInline": [
-      "The Academy should feel like a working technical institution inside the mature Rex Fleet era, not a ceremonial temple and not a contemporary Earth classroom.",
-      "Keep the opening visually calm and orderly. The question should disrupt certainty, not the environment."
-    ],
-    "sceneId": "RFAA_ABS_I01_S01",
-    "promptIncludeFactions": true
+      {
+        "text": "The object under the cloth is shown plainly on page 3. Do not hint at its contents here."
+      },
+      {
+        "text": "White gutters and true, varied color; no tan, sepia or gold wash. Letter only the scripted words. Any other label, page or dial marking is too small to read."
+      }
+    ]
   },
   {
     "id": "RFAA_ABS_I01_P02",
-    "summary": "The cadets answer from their specialties, revealing four different assumptions about what an anomaly actually is.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 2,
+    "title": "Look Out the Front",
+    "summary": "Desmond would have trusted his eyes and Camille would have trusted the instruments. Jia tells them who paid for the mistake.",
     "setting": "RFAA_Lecture_Lab",
     "region": "Core",
     "factions": [
@@ -53,96 +119,229 @@
     ],
     "characters": [
       "C_jia_morgan",
-      "C_talia_quist",
-      "C_jonah_creel",
-      "C_jori_kest",
-      "C_amel_varo"
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Jonah answers first, gesturing toward the window and the corridor traffic beyond it as if the problem is obvious.",
-      "Talia turns toward him with a navigator's impatience; her blank slate is still in her hand.",
-      "Jori half-raises a diagnostic tool from habit, treating the disagreement as a possible hardware problem.",
-      "Amel looks to Jia rather than joining the specialist argument, asking what kind of answer the decision-maker is actually supposed to need.",
-      "Jia lets the disagreement sit for a beat instead of correcting anyone."
+      {
+        "panel": 1,
+        "action": "Desmond has left his stool and stands at the glass wall, rapping it with a knuckle. A blue-and-white patrol ship slides by right outside, big and close. He looks back over his shoulder into the room.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Camille has turned all the way around on her stool to face him, one hand open. Desmond, at the right, folds his arms with his back against the glass.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Camille alone, turned back to the table, her smile gone. She looks up at Jia, who is out of the picture.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Jia leans on both hands over a paper space chart spread on the worktable between the oranges and the shut notebook. One small patch is circled in blue pencil. She keeps her eyes on the circle.",
+        "dialogueIndices": [
+          4
+        ]
+      }
     ],
-    "continuityFrom": "RFAA_ABS_I01_P01",
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "Desmond at the glass with the big ship behind him, answered by Jia over the chart.",
+      "readingFlow": "Upper left, upper right, lower left, lower right, the panels turning like a pinwheel.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Upper left block, two-thirds of the width and just over half the height."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Tall and narrow, filling the upper right third beside panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Lower left third, a tight upright close-up."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Lower right, two-thirds of the width, level with panel 3."
+        }
+      ],
+      "lettering": {
+        "strategy": "Desmond's balloon sits on the glass above the ship. In the narrow panel the two balloons step down, Camille's above Desmond's. Jia's goes over the empty end of the table."
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.jonah.creel",
-        "text": "Where the instruments stop agreeing with what you can see."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I'd have looked out the front. If the numbers say something else, the numbers are wrong."
       },
       {
-        "handle": "@starsplit.talia.quist",
-        "text": "That's a sensor problem, not a definition."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "All of them? On the same afternoon?"
       },
       {
-        "handle": "@starsplit.jori.kest",
-        "text": "Sometimes it's a sensor problem."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "You've never flown anything out of a Verge yard."
       },
       {
-        "handle": "@starsplit.amel.varo",
-        "text": "Operational definition or physics?"
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "What happened to the crew?"
       },
       {
         "handle": "@starsplit.jia.morgan",
-        "text": "Good. You're already arguing with the question."
+        "text": "They got home fine. The next ship used their chart."
       }
     ],
-    "sceneId": "RFAA_ABS_I01_S01"
+    "directionInline": [
+      {
+        "text": "White gutters and true, varied color; no tan, sepia or gold wash. Letter only the scripted words. Any other label, page or dial marking is too small to read."
+      }
+    ],
+    "continuityFrom": "RFAA_ABS_I01_P01"
   },
   {
     "id": "RFAA_ABS_I01_P03",
-    "summary": "Rather than lecture, Jia assigns the four cadets to an archival survey reconstruction and makes Amel responsible for the crew's decisions.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 3,
+    "title": "Two Seats",
+    "summary": "Jia uncovers the simulator, and Desmond finds out who has been turning him down.",
     "setting": "RFAA_Lecture_Lab",
     "region": "Core",
     "factions": [
       "F_Fleet",
-      "F_Academy",
-      "F_Lattice"
+      "F_Academy"
     ],
     "characters": [
       "C_jia_morgan",
-      "C_talia_quist",
-      "C_jonah_creel",
-      "C_jori_kest",
-      "C_amel_varo"
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "The central geometry table folds open into four simulator stations while the room darkens only enough to shift attention; this is advanced Academy equipment, not magical transformation.",
-      "Jia assigns stations with quick pointing gestures: Jonah forward pilot, Talia navigation, Jori systems, Amel command.",
-      "Amel pauses at the command seat, registering that the exercise gives him authority over classmates who know more than he does in their specialties.",
-      "Jonah drops into the pilot seat and pulls on his training gloves with visible relief at finally getting something physical to do.",
-      "The simulator canopy closes around the four cadets while Jia remains outside the reconstruction."
+      {
+        "panel": 1,
+        "action": "Jia at the left hauls the gray cloth off the simulator: the sawn-off nose of a real survey skiff on a steel stand, white with a deep-blue stripe, its side hatch open. Two worn empty seats show inside. The cloth is still in the air. Desmond and Camille stand back at the right, looking in.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Camille has a hand on the hatch rim and looks from one seat to the other. Jia beside her folds the cloth over her arm.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Desmond is already in the pilot's seat, tugging the harness tight, talking up through the open hatch.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Jia has bent down in the hatch, level with him and close. She holds his look. Desmond's hands have stopped on the buckle.",
+        "dialogueIndices": [
+          4
+        ]
+      }
     ],
-    "continuityFrom": "RFAA_ABS_I01_P02",
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "The uncovered skiff nose, standing tall on its stand, with two empty seats inside.",
+      "readingFlow": "The tall panel first, then down the right side to Jia and Desmond face to face.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The left half of the page from top to bottom, showing the whole stand and the cloth flying."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Top of the right half."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Middle of the right half."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom of the right half, a little taller than the two above it."
+        }
+      ],
+      "lettering": {
+        "strategy": "Jia's first balloon sits at the top left, above the cloth. In the right column keep the balloons at the top of each panel, clear of the faces."
+      }
+    },
     "dialogueInline": [
       {
         "handle": "@starsplit.jia.morgan",
-        "text": "Four seats. One recorded survey problem."
+        "text": "Two seats. You're going to fly what they flew."
       },
       {
-        "handle": "@starsplit.amel.varo",
-        "text": "Who's in command?"
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "You are."
-      },
-      {
-        "handle": "@starsplit.jonah.creel",
-        "text": "If we break the ship, class ends early?"
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Which one of us is in command?"
       },
       {
         "handle": "@starsplit.jia.morgan",
-        "text": "You won't."
+        "text": "They couldn't agree on that, either."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I've put in for survey pilot twice. They keep telling me to take this class first."
+      },
+      {
+        "handle": "@starsplit.jia.morgan",
+        "text": "I know. I'm the one who keeps telling you no."
       }
     ],
-    "sceneId": "RFAA_ABS_I01_S01",
-    "promptIncludeFactions": true
+    "directionInline": [
+      {
+        "text": "Desmond's pilot's license is new and he knows it. He settles into the seat as if it's his."
+      },
+      {
+        "text": "White gutters and true, varied color; no tan, sepia or gold wash. Letter only the scripted words. Any other label, page or dial marking is too small to read."
+      }
+    ],
+    "continuityFrom": "RFAA_ABS_I01_P02"
   },
   {
     "id": "RFAA_ABS_I01_P04",
-    "summary": "The reconstruction drops the cadets into a routine survey of Calm Eddy Forty-Seven's charted boundary, where the safe pocket is supposed to end exactly where the map says.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 4,
+    "title": "Simple",
+    "summary": "The recording starts. They leave a patch of calm space to check where it ends.",
     "setting": "RFAA_Simulation_Skiff",
     "region": "Lattice",
     "factions": [
@@ -150,53 +349,119 @@
       "F_Lattice"
     ],
     "characters": [
-      "C_talia_quist",
-      "C_jonah_creel",
-      "C_jori_kest",
-      "C_amel_varo"
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Full-width transition into the immersive survey-skiff reconstruction: compact cockpit, sparse anchor beacons ahead, stable-looking stars, and one verified green safe marker at Calm Eddy Forty-Seven.",
-      "A small integrated training display presents the exact scripted system text without turning the page into an infographic.",
-      "Amel checks the mission card while Jonah settles the simulated craft into a slow survey hold.",
-      "Talia and Jori bring navigation and sensor feeds online; everything initially looks clean and professional."
+      {
+        "panel": 1,
+        "action": "Outside, wide and quiet. The small white skiff heads away from a slim buoy with a steady green light. Around them is ordinary black space with sharp, still stars. The skiff is tiny.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Looking in through the front glass. Camille, at the left of the picture, has a paper chart across her knees and tips her head toward the radio speaker overhead. Desmond, at the right, has one hand on the stick.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Desmond close up, easy and pleased, one wrist hung over the stick. He glances up at the speaker as it answers him.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "What they see ahead through the two panes: black space, stars and one small white light. There is nothing wrong with any of it.",
+        "dialogueIndices": []
+      }
     ],
+    "pageLayout": {
+      "composition": "open",
+      "visualPriority": "The tiny skiff leaving the green light. The page should feel empty and safe.",
+      "readingFlow": "Across the wide space from the green light to the skiff, then left to right below, ending on the view ahead.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The upper half, with no border, running off the top and both sides. The green light is at the left and the skiff right of center."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, half the width, its top edge overlapping the dark bottom of panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower right above panel 4, the other half of the width."
+        },
+        {
+          "panel": 4,
+          "role": "quiet",
+          "scale": "small",
+          "placement": "Lower right corner under panel 3, the same width."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the empty dark at the top of panel 1",
+          "purpose": "Jia's opening line"
+        }
+      ],
+      "lettering": {
+        "strategy": "Jia is heard over the radio and not seen: give her balloons a squared, broken edge. On panel 1 the tail points to the skiff. On the others it points to the overhead speaker."
+      }
+    },
     "dialogueInline": [
       {
-        "speaker": "SYSTEM",
-        "text": "TRAINING RECONSTRUCTION — CASE 47-DELTA"
+        "handle": "@starsplit.jia.morgan",
+        "text": "Everything you see is what their instruments recorded. I haven't fixed any of it."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "What did they go in for?"
       },
       {
         "handle": "@starsplit.jia.morgan",
-        "text": "Recorded conditions. Original crew data. No answer key."
+        "text": "Eddy Forty-Seven is a patch of calm space. They went to check that it still ends where the chart says."
       },
       {
-        "handle": "@starsplit.amel.varo",
-        "text": "Mission?"
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Confirm Eddy Forty-Seven's boundary is still where the chart says."
-      },
-      {
-        "handle": "@starsplit.jonah.creel",
+        "handle": "@starsplit.academy.desmond.creel",
         "text": "Simple."
       },
       {
         "handle": "@starsplit.jia.morgan",
-        "text": "That's what they logged."
+        "text": "That's the word they used."
       }
     ],
     "directionInline": [
-      "Jia is heard over the simulator comm on this page; do not place her physically inside the survey skiff.",
-      "The anomaly has not become visually spectacular. At first the exterior must look almost disappointingly normal.",
-      "The verified calm eddy remains the coherent safe reference. The survey begins at its charted edge; severe metric behavior belongs to the damaged space beyond a boundary that has shifted."
-    ],
-    "sceneId": "RFAA_ABS_I01_S02"
+      {
+        "text": "Jia is only a voice here. Do not draw her in the skiff."
+      },
+      {
+        "text": "White gutters and true, varied color; no tan, sepia or gold wash. Letter only the scripted words. Any other label, page or dial marking is too small to read."
+      }
+    ]
   },
   {
     "id": "RFAA_ABS_I01_P05",
-    "summary": "The first anomaly is tiny but concrete: optical and reciprocal-phase ranging give different distances to the same beacon.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 5,
+    "title": "Eleven Point Six",
+    "summary": "Camille has measured the distance to the beacon and Desmond has looked at it, and they don't get the same answer.",
     "setting": "RFAA_Simulation_Skiff",
     "region": "Lattice",
     "factions": [
@@ -204,96 +469,104 @@
       "F_Lattice"
     ],
     "characters": [
-      "C_talia_quist",
-      "C_jonah_creel",
-      "C_jori_kest",
-      "C_amel_varo"
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Talia tags the primary survey beacon on her navigation display; visually it hangs in a stable black field ahead.",
-      "Jori compares independent sensor channels, with two clearly distinct numeric readouts represented only through the scripted dialogue and simple interface graphics.",
-      "Jonah leans toward the forward view and judges the beacon by parallax and optical scale.",
-      "Talia asks for a rerun without alarm; this still feels like a calibration problem.",
-      "Jori's final expression shifts from routine to interested when the same disagreement repeats."
-    ],
-    "continuityFrom": "RFAA_ABS_I01_P04",
-    "dialogueInline": [
       {
-        "handle": "@starsplit.talia.quist",
-        "text": "Primary beacon. Eight point two kilometers."
+        "panel": 1,
+        "action": "Camille upright in her seat, a stopwatch in one hand, her other hand holding one side of the headset to her ear. She looks at the radio dial in front of her.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "handle": "@starsplit.jori.kest",
-        "text": "Phase range says eleven six."
+        "panel": 2,
+        "action": "The beacon hanging in front of them, seen straight through the front glass past the center post: a white mast with three fins, one of them bent, and a steady white light on top. It looks close and plain.",
+        "dialogueIndices": []
       },
       {
-        "handle": "@starsplit.jonah.creel",
-        "text": "Optical says eight."
+        "panel": 3,
+        "action": "Desmond leaning forward with his chin nearly on the console, one eye shut, holding his thumb up to the glass to measure the beacon.",
+        "dialogueIndices": [
+          1
+        ]
       },
       {
-        "handle": "@starsplit.talia.quist",
-        "text": "Run it again."
-      },
-      {
-        "handle": "@starsplit.jori.kest",
-        "text": "Already did."
+        "panel": 4,
+        "action": "Both of them from behind the seats, Desmond at the left and Camille at the right, with the beacon small in the glass between them. She has turned her head to look at him. He hasn't taken down his thumb.",
+        "dialogueIndices": [
+          2
+        ]
       }
     ],
-    "sceneId": "RFAA_ABS_I01_S02"
-  },
-  {
-    "id": "RFAA_ABS_I01_P06",
-    "summary": "Jori verifies the hardware while Talia realizes the disagreement survives independent measurement, forcing the crew to treat contradiction as data.",
-    "setting": "RFAA_Simulation_Skiff",
-    "region": "Lattice",
-    "factions": [
-      "F_Academy",
-      "F_Lattice"
-    ],
-    "characters": [
-      "C_talia_quist",
-      "C_jonah_creel",
-      "C_jori_kest",
-      "C_amel_varo"
-    ],
-    "panelPlan": [
-      "Jori runs a fast physical diagnostic across the sensor panel: optical channel, inertial solution, reciprocal-phase channel, clock health.",
-      "Talia overlays the independent measurements and sees that none is wandering or noisy; the disagreement is stable.",
-      "Amel looks from Jori to Talia, needing a decision rather than a philosophical answer.",
-      "Jonah keeps the beacon centered in the canopy, visibly unconvinced by an explanation that does not identify a broken component.",
-      "Talia looks at the steady contradictory values and reframes the problem."
-    ],
-    "continuityFrom": "RFAA_ABS_I01_P05",
+    "pageLayout": {
+      "composition": "freeform",
+      "visualPriority": "The beacon stands between the two of them like a post they are arguing across.",
+      "readingFlow": "Camille, the beacon, Desmond, then the wide view below.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Left third of the upper two-thirds, a tall panel."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Center third, the tallest panel: it starts at the top edge of the page and pushes down into the panel below."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Right third of the upper two-thirds, matching panel 1."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "The bottom third, full width, with the foot of panel 2 dropping into the top of it."
+        }
+      ],
+      "lettering": {
+        "strategy": "One balloon at the top of each side panel. Leave the beacon panel silent. The last balloon goes at the right, over Camille."
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.jori.kest",
-        "text": "Optical clean. Inertial clean. Phase channel clean."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "There's our beacon. I bounced a signal off it and timed it. Eleven point six kilometers."
       },
       {
-        "handle": "@starsplit.amel.varo",
-        "text": "Which one's wrong?"
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "It's eight. I'm looking right at it."
       },
       {
-        "handle": "@starsplit.jori.kest",
-        "text": "None of them are drifting."
-      },
-      {
-        "handle": "@starsplit.jonah.creel",
-        "text": "That's not an answer."
-      },
-      {
-        "handle": "@starsplit.talia.quist",
-        "text": "It is if the error isn't in the box."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "I ran it twice before I said anything. I knew you'd do this."
       }
     ],
     "directionInline": [
-      "Do not depict the instruments as glitching, sparking, or obviously malfunctioning. Their stability is the point."
+      {
+        "text": "The beacon's bent fin has to be easy to see. The reader must recognize this beacon again on page 13."
+      },
+      {
+        "text": "White gutters and true, varied color; no tan, sepia or gold wash. Letter only the scripted words. Any other label, page or dial marking is too small to read."
+      }
     ],
-    "sceneId": "RFAA_ABS_I01_S02"
+    "continuityFrom": "RFAA_ABS_I01_P04"
   },
   {
-    "id": "RFAA_ABS_I01_P07",
-    "summary": "Amel refuses a direct approach and orders a tether drone, turning the abstract range disagreement into a physical test.",
+    "id": "RFAA_ABS_I01_P06",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 6,
+    "title": "Nothing Wrong With Any of It",
+    "summary": "Camille checks everything, and everything works.",
     "setting": "RFAA_Simulation_Skiff",
     "region": "Lattice",
     "factions": [
@@ -301,42 +574,199 @@
       "F_Lattice"
     ],
     "characters": [
-      "C_talia_quist",
-      "C_jonah_creel",
-      "C_jori_kest",
-      "C_amel_varo"
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Amel studies the beacon, then the conflicting numbers, visibly resisting pressure to choose one just to simplify the problem.",
-      "He points Jori toward the physical tether-drone controls rather than authorizing Jonah to fly the whole skiff forward.",
-      "Jori ejects a compact survey drone from the skiff; a real physical tether begins to spool behind it.",
-      "Jonah watches the drone head toward a beacon that still looks close enough to reach quickly.",
-      "Talia starts a separate phase trace so the three forms of range can be compared during the test."
-    ],
-    "continuityFrom": "RFAA_ABS_I01_P06",
-    "dialogueInline": [
       {
-        "handle": "@starsplit.amel.varo",
-        "text": "No direct approach. Send the tether drone."
+        "panel": 1,
+        "action": "Camille is on her knees on the floor with a cover plate off the console, a small flashlight in one hand and the stopwatch held up against the ship's clock with the other. The plate and four screws are lined up neatly beside her. The wiring is clean. Desmond's boots and knees are at the edge of the picture.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "handle": "@starsplit.jonah.creel",
-        "text": "At eight kilometers?"
+        "panel": 2,
+        "action": "Desmond in his seat, arms crossed, staring out at the beacon. It is a white point reflected in his eyes.",
+        "dialogueIndices": [
+          1
+        ]
       },
       {
-        "handle": "@starsplit.amel.varo",
-        "text": "At however many kilometers it actually is."
-      },
-      {
-        "handle": "@starsplit.jori.kest",
-        "text": "Spooling."
+        "panel": 3,
+        "action": "Camille has sat back on the floor against the cable drum, the flashlight in her lap, and looks up at him with a tired half smile.",
+        "dialogueIndices": [
+          2
+        ]
       }
     ],
-    "sceneId": "RFAA_ABS_I01_S02"
+    "pageLayout": {
+      "composition": "quiet",
+      "visualPriority": "Camille working on the floor among tidy parts. There is nothing broken for her to find.",
+      "readingFlow": "The work first, then his face, then hers looking up at him.",
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "The upper right, four-fifths of the width and a little over half the height, leaving a strip of white page at the left."
+        },
+        {
+          "panel": 2,
+          "role": "quiet",
+          "scale": "small",
+          "placement": "Lower left, a small upright panel starting just under panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "quiet",
+          "scale": "medium",
+          "placement": "Lower right, wider than panel 2 and dropped slightly lower."
+        }
+      ],
+      "lettering": {
+        "strategy": "Few words, so keep them small and near the speakers, with plenty of quiet space."
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "The clock's fine. The radio's fine. I've checked them against each other, and there's nothing wrong with any of it."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "One of us has to be wrong."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "I know. I keep trying to make it you."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "No sparks, smoke, flicker or loose wires. Every instrument is healthy."
+      },
+      {
+        "text": "White gutters and true, varied color; no tan, sepia or gold wash. Letter only the scripted words. Any other label, page or dial marking is too small to read."
+      }
+    ],
+    "continuityFrom": "RFAA_ABS_I01_P05"
+  },
+  {
+    "id": "RFAA_ABS_I01_P07",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 7,
+    "title": "Out on a Cable",
+    "summary": "Desmond wants to fly straight there. Camille sends a drone on a cable to measure the distance.",
+    "setting": "RFAA_Simulation_Skiff",
+    "region": "Lattice",
+    "factions": [
+      "F_Academy",
+      "F_Lattice"
+    ],
+    "characters": [
+      "C_desmond_creel",
+      "C_camille_dupree"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "Desmond's hand is on the engine lever and he looks ahead at the beacon, ready to go.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Camille, back in her seat, has reached across the drum and laid her hand over the lever in front of his. She looks at him and not at the beacon.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Outside, under the skiff's white belly. A white drone the size of a suitcase drops out of its open hatch toward us, a steel cable unrolling behind it. Far beyond the skiff's nose is the beacon's small white light.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 4,
+        "action": "From behind the seats, the cable drum turning between them, the cable running down through the floor. Desmond, at the left, has one hand on the drum brake and is looking up at the ceiling. Camille, at the right, watches the cable go.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "The drone dropping out on a real steel cable.",
+      "readingFlow": "Down the two small panels at the left, over to the tall drone panel, then along the bottom.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Top of a narrow left column."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Under panel 1 in the same narrow column."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The upper right, two-thirds of the width and as tall as panels 1 and 2 together."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "The bottom quarter, full width."
+        }
+      ],
+      "lettering": {
+        "strategy": "Each small panel has its balloon at the top. Leave the drone panel silent. In the bottom panel Desmond's balloon is at the left and Camille's at the right."
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I could be there by now."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "We're not flying at something we can't measure. Send the drone out on a cable."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "A cable? It's only eight kilometers."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "You'll enjoy being right. Let it out slowly."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "White gutters and true, varied color; no tan, sepia or gold wash. Letter only the scripted words. Any other label, page or dial marking is too small to read."
+      }
+    ],
+    "continuityFrom": "RFAA_ABS_I01_P06"
   },
   {
     "id": "RFAA_ABS_I01_P08",
-    "summary": "The tether physically exceeds the visible distance before touching the beacon, proving that the disagreement cannot be dismissed as display error.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 8,
+    "title": "Eight. Nine. Ten.",
+    "summary": "The cable runs out farther than the beacon looks, and the drone still has to reach it.",
     "setting": "RFAA_SIM_EDDY_BOUNDARY",
     "region": "Lattice",
     "factions": [
@@ -344,58 +774,122 @@
       "F_Lattice"
     ],
     "characters": [
-      "C_talia_quist",
-      "C_jonah_creel",
-      "C_jori_kest",
-      "C_amel_varo"
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Exterior-heavy panel: the drone travels toward the visible beacon while the tether draws a clean physical line back to the survey skiff.",
-      "Inside the cockpit, Jori calls eight kilometers of actual deployed tether while the drone still has visible separation from the beacon.",
-      "A narrow exterior panel holds on the impossible practical fact: more cable has been paid out than the optical straight-line estimate, yet the drone has not arrived.",
-      "Jori continues the count while Talia watches the phase value converge on the same number.",
-      "The drone finally docks against the beacon at eleven point six kilometers of deployed tether; Jonah stares through the canopy at what still looks like an eight-kilometer gap."
-    ],
-    "continuityFrom": "RFAA_ABS_I01_P07",
-    "dialogueInline": [
       {
-        "handle": "@starsplit.jori.kest",
-        "text": "Eight kilometers."
+        "panel": 1,
+        "action": "Outside, the full page. The skiff is at the upper left. One thin steel cable runs from its belly in a clean straight line down across the page to the drone, which is still short of the beacon at the lower right. A gap of black space is left between them.",
+        "dialogueIndices": []
       },
       {
-        "handle": "@starsplit.jonah.creel",
+        "panel": 2,
+        "action": "Inside, looking in through the front glass. Camille at the left watches the cable drum between the seats, which is half empty. Desmond at the right watches the drone.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Close on the drum. Only a few turns of cable are left on it. Camille's fingertip follows the last turns at the left. Desmond's hand has tightened on the brake at the right.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Over their shoulders, Desmond at the left and Camille at the right. The drum has stopped. Through the glass, the little drone has its nose against the beacon. Camille holds the cable between two fingers. Desmond has both palms on the console and leans at the glass.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "One straight cable crossing the whole page, much longer than it ought to be.",
+      "readingFlow": "Follow the cable down from the upper left. The insets step down with it.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "The whole page. The cable runs on a diagonal from upper left to lower right."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Upper right, above the cable, clear of the skiff.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Left edge at mid-page, just below the cable.",
+          "insetOf": 1
+        },
+        {
+          "panel": 4,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Lower left, below the cable, leaving the beacon and drone clear in the lower right corner.",
+          "insetOf": 1
+        }
+      ],
+      "lettering": {
+        "strategy": "Balloons stay inside the insets. Leave the cable and the gap before the beacon free of lettering."
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "That's eight kilometers of cable."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
         "text": "It's still short."
       },
       {
-        "handle": "@starsplit.talia.quist",
-        "text": "Optical range hasn't moved."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Nine. Ten."
       },
       {
-        "handle": "@starsplit.amel.varo",
-        "text": "Keep it slow."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Don't say it."
       },
       {
-        "handle": "@starsplit.jori.kest",
-        "text": "Nine. Ten. Eleven."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Eleven point six. It's touching."
       },
       {
-        "handle": "@starsplit.jori.kest",
-        "text": "Contact. Eleven six."
-      },
-      {
-        "handle": "@starsplit.jonah.creel",
+        "handle": "@starsplit.academy.desmond.creel",
         "text": "I can see eight."
       }
     ],
     "directionInline": [
-      "Make the tether the visual proof. It must read as a physical cable with measurable deployed length, not an energy beam.",
-      "Avoid surreal distortion for its own sake; the contradiction should be understandable before it becomes uncanny."
+      {
+        "text": "The cable is dull steel with weight to it, never a beam of light. Nothing in space is warped or blurred."
+      },
+      {
+        "text": "White gutters and true, varied color; no tan, sepia or gold wash. Letter only the scripted words. Any other label, page or dial marking is too small to read."
+      }
     ],
-    "sceneId": "RFAA_ABS_I01_S02"
+    "continuityFrom": "RFAA_ABS_I01_P07"
   },
   {
     "id": "RFAA_ABS_I01_P09",
-    "summary": "As the drone returns, the tether appears to cross itself without contact, showing that projected position and actual path are no longer the same thing.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 9,
+    "title": "Tied in a Bow",
+    "summary": "The cable looks as if it crosses itself. From the other seat it crosses somewhere else.",
     "setting": "RFAA_SIM_EDDY_BOUNDARY",
     "region": "Lattice",
     "factions": [
@@ -403,46 +897,120 @@
       "F_Lattice"
     ],
     "characters": [
-      "C_talia_quist",
-      "C_jonah_creel",
-      "C_jori_kest",
-      "C_amel_varo"
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Exterior panel: the returning tether creates a simple visible crossing when projected against the stars, like two lengths occupying the same apparent point.",
-      "Jonah notices the crossing first through the canopy and points without touching the controls.",
-      "Jori checks the tether sensors for impact, abrasion, or tension change and finds none.",
-      "Talia rotates the navigation model; the apparent crossing persists from the skiff's current frame but the recorded path tracks remain distinct.",
-      "Tight final panel on the two apparently crossing cable segments with a small but clear physical gap implied by phase/path data rather than impossible material intersection."
-    ],
-    "continuityFrom": "RFAA_ABS_I01_P08",
-    "dialogueInline": [
       {
-        "handle": "@starsplit.jonah.creel",
-        "text": "Cable crosses itself."
+        "panel": 1,
+        "action": "Desmond's view through his pane, his pointing hand in the foreground. Outside, the cable to the drone makes a loop and crosses over itself like a shoelace bow. The loop is to the left of the beacon.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "handle": "@starsplit.jori.kest",
-        "text": "On the display?"
+        "panel": 2,
+        "action": "Camille, facing us, rests two fingers on the cable where it runs off the drum, feeling for a tug. She looks at her fingers. Desmond's arm still points across the edge of the picture.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
       },
       {
-        "handle": "@starsplit.jonah.creel",
-        "text": "Outside."
+        "panel": 3,
+        "action": "Camille has hold of Desmond's sleeve and pulls him over toward her seat. He is half out of his harness, stretched across the drum.",
+        "dialogueIndices": [
+          3
+        ]
       },
       {
-        "handle": "@starsplit.jori.kest",
-        "text": "No contact spike."
-      },
-      {
-        "handle": "@starsplit.talia.quist",
-        "text": "Because those lines aren't actually meeting."
+        "panel": 4,
+        "action": "The view through Camille's pane, their two heads close together in the foreground, Desmond at the left. It's the same cable, but now the bow is on the right side of the beacon. Desmond stares. Camille is watching him.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
       }
     ],
-    "sceneId": "RFAA_ABS_I01_S02"
+    "pageLayout": {
+      "composition": "grid",
+      "visualPriority": "The same cable seen twice, with the bow in two different places.",
+      "readingFlow": "Upper left, upper right, lower left, lower right. The two big views sit on a diagonal, so the eye compares them.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Upper left, three-fifths of the width and half the height."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right, two-fifths of the width, the same height as panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, two-fifths of the width."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower right, three-fifths of the width and half the height, the same shape as panel 1."
+        }
+      ],
+      "lettering": {
+        "strategy": "Lettering goes in the black space above the cable, never across the bow."
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "The cable's crossing over itself."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "It isn't. We'd feel it in the line."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I'm looking at it. It's tied in a bow."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Come and look from my side."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "It moved."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "You moved."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "Panels 1 and 4 match in every way except the place where the cable appears to cross. The two strands never touch."
+      },
+      {
+        "text": "White gutters and true, varied color; no tan, sepia or gold wash. Letter only the scripted words. Any other label, page or dial marking is too small to read."
+      }
+    ],
+    "continuityFrom": "RFAA_ABS_I01_P08"
   },
   {
     "id": "RFAA_ABS_I01_P10",
-    "summary": "Talia identifies the core problem: the crew is treating an apparent coordinate as though it uniquely determines path length through the damaged region.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 10,
+    "title": "A Fish Out of a Pond",
+    "summary": "Camille explains it with a fish.",
     "setting": "RFAA_Simulation_Skiff",
     "region": "Lattice",
     "factions": [
@@ -450,46 +1018,112 @@
       "F_Lattice"
     ],
     "characters": [
-      "C_talia_quist",
-      "C_jonah_creel",
-      "C_jori_kest",
-      "C_amel_varo"
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Talia strips the nav display down to only the skiff, beacon, tether trace, and reciprocal-phase track.",
-      "She draws two routes between the same apparent endpoints: one optical straight line and one measured tether/phase path.",
-      "Jonah looks between the simple visual outside and the ugly route model, frustrated because both describe the same beacon.",
-      "Amel asks the practical question while Jori keeps the drone recovery stable.",
-      "Talia answers by pointing not at a coordinate but at the path itself."
-    ],
-    "continuityFrom": "RFAA_ABS_I01_P09",
-    "dialogueInline": [
       {
-        "handle": "@starsplit.talia.quist",
-        "text": "Same apparent point. Different path length."
+        "panel": 1,
+        "action": "Camille turned sideways in her seat to face Desmond, one hand dipped down in front of her, fingers spread, as if she has it in water. Only his shoulder shows at the right.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "handle": "@starsplit.jonah.creel",
-        "text": "That's impossible."
+        "panel": 2,
+        "action": "Years ago in Meridian, noon sun in a garden courtyard with white walls, ferns and pink water lilies. Camille at eight, hair in two puffs, a yellow dress with one sleeve soaked, lies on the stone rim of a pond with her arm in up to the elbow. We look from right at the surface: above it her face, tongue between her teeth. Below it her arm looks broken sideways where it enters the water, and an orange-and-white fish hangs just past her closing fingers.",
+        "dialogueIndices": []
       },
       {
-        "handle": "@starsplit.talia.quist",
-        "text": "Not locally."
+        "panel": 3,
+        "action": "Desmond in the skiff, one eyebrow up, looking at her as if she has never told him anything before.",
+        "dialogueIndices": [
+          1
+        ]
       },
       {
-        "handle": "@starsplit.amel.varo",
-        "text": "Can we still navigate it?"
-      },
-      {
-        "handle": "@starsplit.talia.quist",
-        "text": "Not by pretending the picture is the route."
+        "panel": 4,
+        "action": "Camille facing front again, prim, straightening her cuff.",
+        "dialogueIndices": [
+          2
+        ]
       }
     ],
-    "sceneId": "RFAA_ABS_I01_S02"
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "The child's arm bent by the water and the fish not where she grabbed.",
+      "readingFlow": "Camille talking at the top, down into the pond, then the two small faces at the bottom.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "The top quarter, full width."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Everything below panel 1, running off the sides and bottom. The waterline crosses it near the middle."
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Lower left corner of panel 2, over dark water.",
+          "insetOf": 2
+        },
+        {
+          "panel": 4,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Lower right corner of panel 2, level with panel 3.",
+          "insetOf": 2
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the plain wall at the left of panel 1",
+          "purpose": "Camille's long balloon"
+        }
+      ],
+      "lettering": {
+        "strategy": "The long balloon takes the left of panel 1 with room around it. No lettering on the pond itself."
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "It's eight if you look, and eleven point six if you go. You ever try to grab a fish out of a pond? It's never quite where you see it. The water bends the light. Something out here does the same thing."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "When did you ever grab a fish?"
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "We have a pond in Meridian. You're not allowed to touch the fish."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "The pond is the brightest, most colorful picture in the book so far: blue sky, green leaves, orange fish. The bend in the arm is what real water does."
+      },
+      {
+        "text": "White gutters and true, varied color; no tan, sepia or gold wash. Letter only the scripted words. Any other label, page or dial marking is too small to read."
+      }
+    ],
+    "continuityFrom": "RFAA_ABS_I01_P09"
   },
   {
     "id": "RFAA_ABS_I01_P11",
-    "summary": "A survey recorder becomes the exercise objective, but its unchanged coordinates produce a shifting apparent location around the skiff.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 11,
+    "title": "Behind Us",
+    "summary": "They find the lost recorder. It turns up on the other side of the ship, and nobody has moved.",
     "setting": "RFAA_Simulation_Skiff",
     "region": "Lattice",
     "factions": [
@@ -497,53 +1131,127 @@
       "F_Lattice"
     ],
     "characters": [
-      "C_talia_quist",
-      "C_jonah_creel",
-      "C_jori_kest",
-      "C_amel_varo"
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "A new target marker appears on Talia's display: the original survey crew's recorder, recovered in the real incident but deliberately withheld until now.",
-      "Jonah spots the recorder as a small visible object ahead-right through the canopy.",
-      "Without the skiff moving, Jori notices the visual target slide toward the aft display while its recorded coordinate and local beacon references remain unchanged.",
-      "Talia checks whether the simulator changed the target; the data remains continuous.",
-      "Amel recognizes that the exercise now requires action inside a geometry they do not yet understand."
+      {
+        "panel": 1,
+        "action": "The round speaker overhead, close. Below it Camille and Desmond both look up.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Through the front glass, over Desmond's shoulder: a dark-blue metal case with a white stripe and a stubby antenna, drifting ahead with its small lamp lit. Desmond points right at it, his other hand going to the stick.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Camille's arm shoots out flat across Desmond's chest. Both his hands have come up off the stick.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Seen through the round rear window: the same blue case with the white stripe, hanging in the dark behind the skiff. Desmond's face is reflected in the glass, looking out at it.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 5,
+        "action": "Camille with her headset pressed to her ear and a finger on the radio dial. The needle isn't moving. She looks back toward the rear window.",
+        "dialogueIndices": [
+          4
+        ]
+      }
     ],
-    "continuityFrom": "RFAA_ABS_I01_P10",
+    "pageLayout": {
+      "composition": "freeform",
+      "visualPriority": "The round rear window with the case hanging in the wrong place.",
+      "readingFlow": "The speaker, the case ahead, the arm, then the big round window and Camille beside it.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "detail",
+          "scale": "small",
+          "placement": "A small panel in the upper left corner."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "The rest of the top third, to the right of panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "A short panel under panel 2, at the right side of the page."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "A big circle, the shape of the rear window, filling the lower left and rising beside panel 3."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower right corner, tucked against the curve of the circle."
+        }
+      ],
+      "lettering": {
+        "strategy": "Jia is heard over the radio and not seen: a squared, broken-edged balloon from the speaker. The balloon in the circle sits in the dark at its top."
+      }
+    },
     "dialogueInline": [
       {
-        "speaker": "SYSTEM",
-        "text": "RECORDER TARGET ACQUIRED"
+        "handle": "@starsplit.jia.morgan",
+        "text": "The crew left a recorder out there. Bring it back."
       },
       {
-        "handle": "@starsplit.jonah.creel",
-        "text": "There. Four kilometers."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "There. Four kilometers. I can be on it in a minute."
       },
       {
-        "handle": "@starsplit.talia.quist",
+        "handle": "@starsplit.academy.camille.dupree",
         "text": "Don't move."
       },
       {
-        "handle": "@starsplit.jori.kest",
-        "text": "Target just shifted aft."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I haven't moved. Why's it behind us?"
       },
       {
-        "handle": "@starsplit.amel.varo",
-        "text": "Without moving?"
-      },
-      {
-        "handle": "@starsplit.jori.kest",
-        "text": "Coordinates didn't change."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "The recorder hasn't moved, either. Its radio says it's sitting still."
       }
     ],
     "directionInline": [
-      "The recorder's shift should be shown as a change in apparent relation, not teleportation with a flash or magical effect."
+      {
+        "text": "The case doesn't flash, streak or fade. It is simply ahead, and then it is behind."
+      },
+      {
+        "text": "White gutters and true, varied color; no tan, sepia or gold wash. Letter only the scripted words. Any other label, page or dial marking is too small to read."
+      }
     ],
-    "sceneId": "RFAA_ABS_I01_S02"
+    "continuityFrom": "RFAA_ABS_I01_P10"
   },
   {
     "id": "RFAA_ABS_I01_P12",
-    "summary": "Jonah proposes a controlled inertial run: put the primary beacon behind them, hold one local vector, ignore the moving picture, and test what a physically straight course actually does.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 12,
+    "title": "What Straight Feels Like",
+    "summary": "Desmond gives up on his eyes. He still trusts his hands.",
     "setting": "RFAA_Simulation_Skiff",
     "region": "Lattice",
     "factions": [
@@ -551,46 +1259,101 @@
       "F_Lattice"
     ],
     "characters": [
-      "C_talia_quist",
-      "C_jonah_creel",
-      "C_jori_kest",
-      "C_amel_varo"
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Jonah puts both hands on the pilot controls and deliberately lowers the canopy overlay so the moving recorder cannot steer him unconsciously.",
-      "Talia chooses a local inertial vector that places the primary beacon clearly behind the skiff at the start of the run, then verifies the heading from independent local references.",
-      "Jori locks a diagnostic trace to thrust, acceleration, attitude, and clock data so any ordinary ship-control failure or hidden turn will be visible.",
-      "Amel authorizes the test with a strict abort condition rather than a vague 'be careful.'",
-      "The skiff begins a low-thrust straight run with the primary beacon visibly receding behind it; locally every instrument behaves normally."
-    ],
-    "continuityFrom": "RFAA_ABS_I01_P11",
-    "dialogueInline": [
       {
-        "handle": "@starsplit.jonah.creel",
-        "text": "Give me one clean vector."
+        "panel": 1,
+        "action": "Outside, the drone is back in its cradle under the skiff and the belly hatch is closing over it, the last loop of cable drawn in.",
+        "dialogueIndices": []
       },
       {
-        "handle": "@starsplit.talia.quist",
-        "text": "Local vector only."
+        "panel": 2,
+        "action": "Desmond, eyes shut, both hands settled lightly on the stick, breathing out.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "handle": "@starsplit.jori.kest",
-        "text": "Thrust and inertial are recording clean."
+        "panel": 3,
+        "action": "Camille kneels backward on her seat, one arm around the headrest, the stopwatch in her other hand. She faces the round rear window, where the beacon with the bent fin sits dead center.",
+        "dialogueIndices": [
+          1
+        ]
       },
       {
-        "handle": "@starsplit.amel.varo",
-        "text": "Thirty seconds. Abort on any shear rise."
-      },
-      {
-        "handle": "@starsplit.jonah.creel",
-        "text": "Moving."
+        "panel": 4,
+        "action": "Outside, the skiff flies straight at us with its engine lit. Directly behind it the beacon, bent fin and white light, is already getting small.",
+        "dialogueIndices": [
+          2
+        ]
       }
     ],
-    "sceneId": "RFAA_ABS_I01_S02"
+    "pageLayout": {
+      "composition": "montage",
+      "visualPriority": "The skiff leaving the beacon behind it, dead straight.",
+      "readingFlow": "Down through the three overlapping small pictures to the skiff coming out of the page.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Upper left, a small wide panel."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right, a tall close-up overlapping the edge of panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Left side at mid-page, overlapping the bottom corner of panel 2."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The lower half, running off the bottom and right edges, rising beside panel 3 at the right."
+        }
+      ],
+      "lettering": {
+        "strategy": "Desmond's first balloon runs down the open side of panel 2. His last short balloon has its tail to the skiff."
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "All right, I can't trust my eyes. I still know what straight feels like. Put that beacon behind us and give me thirty seconds."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "If we turn at all, I'll see it."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "We won't."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "White gutters and true, varied color; no tan, sepia or gold wash. Letter only the scripted words. Any other label, page or dial marking is too small to read."
+      }
+    ],
+    "continuityFrom": "RFAA_ABS_I01_P11"
   },
   {
     "id": "RFAA_ABS_I01_P13",
-    "summary": "After thirty seconds of uninterrupted locally straight acceleration away from the primary beacon, that same beacon reappears ahead even though the skiff never turned.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 13,
+    "title": "The Same Beacon",
+    "summary": "They fly thirty seconds dead straight away from the beacon and find it in front of them.",
     "setting": "RFAA_SIM_EDDY_BOUNDARY",
     "region": "Lattice",
     "factions": [
@@ -598,54 +1361,118 @@
       "F_Lattice"
     ],
     "characters": [
-      "C_talia_quist",
-      "C_jonah_creel",
-      "C_jori_kest",
-      "C_amel_varo"
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Exterior panel follows the skiff along a visually straight track through sparse black space; the primary beacon is now clearly behind and receding. No spiral tunnel or portal effect.",
-      "Inside, Jori confirms continuous thrust and no attitude change while Talia watches the phase trace close in a way the local heading does not.",
-      "The same verified green primary beacon that was left behind slowly appears ahead of the skiff despite the craft never turning toward it.",
-      "Jonah kills thrust on Amel's command and stares at the beacon identity, visibly unsettled for the first time.",
-      "Talia overlays the outbound track and realizes the locally straight path has closed back onto the same anchor relationship."
+      {
+        "panel": 1,
+        "action": "Inside, seen from the rear window. Camille, at the right, still kneels backward on her seat, so she faces us, looking down at the stopwatch, delighted. Desmond, at the left with his back to us, faces front with both hands on the stick.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "From behind Desmond's head, the front glass fills the picture. Dead ahead, large and close, stands the beacon: white mast, three fins, one bent, white light on top. He has gone very still.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Desmond's hand pulls the engine lever all the way back.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Camille has dropped around into her seat, facing front, the stopwatch forgotten in her hand and the white light of the beacon on her face.",
+        "dialogueIndices": [
+          3
+        ]
+      }
     ],
-    "continuityFrom": "RFAA_ABS_I01_P12",
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "The beacon in front of them, with the same bent fin.",
+      "readingFlow": "The small happy moment at the top, then the beacon, then the hand and Camille's face.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "A short panel at the top left, two-thirds of the width, with white page beside it."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Everything below panel 1, running off the sides and bottom, with the beacon standing nearly its full height."
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Lower left corner of panel 2.",
+          "insetOf": 2
+        },
+        {
+          "panel": 4,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Lower right corner of panel 2, wider than panel 3.",
+          "insetOf": 2
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the black space on both sides of the beacon",
+          "purpose": "the shock of seeing it, plus one balloon"
+        }
+      ],
+      "lettering": {
+        "strategy": "Desmond's balloon sits in the dark to the left of the beacon. Panel 3's balloon has its tail running off to the right, toward Camille."
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.jori.kest",
-        "text": "Twenty-eight seconds. No turn."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Twenty-eight seconds, and you haven't turned at all. That's the straightest flying I've ever seen."
       },
       {
-        "handle": "@starsplit.amel.varo",
-        "text": "Cut thrust."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Thank you. Tell me that isn't the beacon we just left."
       },
       {
-        "handle": "@starsplit.jonah.creel",
-        "text": "Tell me that's not the beacon behind us."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Cut the engine."
       },
       {
-        "handle": "@starsplit.jori.kest",
-        "text": "Same ID."
-      },
-      {
-        "handle": "@starsplit.talia.quist",
-        "text": "We never turned."
-      },
-      {
-        "handle": "@starsplit.amel.varo",
-        "text": "So the straight run closed."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "It's the same one. I watched the whole way. We never turned."
       }
     ],
     "directionInline": [
-      "This is the issue's central visual proof: local straight motion closes globally. Keep the ship's local behavior physically ordinary.",
-      "Do not depict a wormhole mouth, jump flash, magical fold, or sudden teleport."
+      {
+        "text": "It is the beacon from pages 5 and 12, not a second one like it. No tunnel, flash, portal or curved stars: the ship flew straight and here it is."
+      },
+      {
+        "text": "White gutters and true, varied color; no tan, sepia or gold wash. Letter only the scripted words. Any other label, page or dial marking is too small to read."
+      }
     ],
-    "sceneId": "RFAA_ABS_I01_S02"
+    "continuityFrom": "RFAA_ABS_I01_P12"
   },
   {
     "id": "RFAA_ABS_I01_P14",
-    "summary": "With the stable period running out, Talia proposes navigating changes in phase and anchor relation instead of apparent coordinates.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 14,
+    "title": "Hot and Cold",
+    "summary": "The calm area is closing. Camille gives Desmond a way to fly without a picture.",
     "setting": "RFAA_Simulation_Skiff",
     "region": "Lattice",
     "factions": [
@@ -653,50 +1480,115 @@
       "F_Lattice"
     ],
     "characters": [
-      "C_talia_quist",
-      "C_jonah_creel",
-      "C_jori_kest",
-      "C_amel_varo"
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "The simulator introduces a measured stability countdown as the calm eddy begins a small but real drift; keep the display integrated and practical.",
-      "Talia redraws the route not as a map of positions but as an ordered sequence of anchor relationships and phase changes.",
-      "Jonah studies the route and realizes it asks him to steer visually away from the recorder at first.",
-      "Jori couples the tether drone telemetry to Talia's phase trace, giving them a physical sanity check.",
-      "Amel chooses the new method and assigns the crew to it without pretending they now understand the underlying cause."
-    ],
-    "continuityFrom": "RFAA_ABS_I01_P13",
-    "dialogueInline": [
       {
-        "speaker": "SYSTEM",
-        "text": "BOUNDARY STABLE FOR SIX MINUTES"
+        "panel": 1,
+        "action": "A small plain screen between the two seats, lit red, with the scripted warning on it. Desmond's and Camille's hands are at either edge.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "handle": "@starsplit.talia.quist",
-        "text": "We stop navigating position."
+        "panel": 2,
+        "action": "From behind the seats. Through the glass, ahead and to the right, hangs the blue case with the white stripe. Camille has leaned over from the right with her open hand held up in front of Desmond's eyes, blocking his view of it. Her other hand taps the radio dial. Desmond, at the left, leans back from her hand.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
       },
       {
-        "handle": "@starsplit.jonah.creel",
-        "text": "What do I fly?"
+        "panel": 3,
+        "action": "Close on the radio dial, a plain needle over unreadable markings, with Camille's fingertip following it down.",
+        "dialogueIndices": [
+          3
+        ]
       },
       {
-        "handle": "@starsplit.talia.quist",
-        "text": "Changes. Phase down, one anchor at a time."
-      },
-      {
-        "handle": "@starsplit.jori.kest",
-        "text": "I'll keep the tether honest."
-      },
-      {
-        "handle": "@starsplit.amel.varo",
-        "text": "Do it."
+        "panel": 4,
+        "action": "Desmond pulls his harness strap tight with his teeth set, one eye on her.",
+        "dialogueIndices": [
+          4
+        ]
       }
     ],
-    "sceneId": "RFAA_ABS_I01_S02"
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "Camille's hand held up in front of the thing he wants to look at.",
+      "readingFlow": "The warning across the top, then the big two-person panel, then down the right side.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "detail",
+          "scale": "small",
+          "placement": "A shallow band across the top of the page, under a fifth of the height."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The left two-thirds of everything below the band."
+        },
+        {
+          "panel": 3,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Top of the right third."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom of the right third, taller than panel 3."
+        }
+      ],
+      "lettering": {
+        "strategy": "In panel 2 Camille's balloon is above her at the upper right and Desmond's is lower at the left. Panel 3's balloon tail points left, toward Camille."
+      }
+    },
+    "dialogueInline": [
+      {
+        "speaker": "DISPLAY",
+        "text": "CALM AREA CLOSING IN SIX MINUTES"
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Forget where it looks like it is. The recorder's radio tells me how far off it is, and I trust that."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I can't fly a number."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "It's hot and cold. The number drops, you're getting warmer. Fly whatever makes it drop."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "You'd better be loud."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "Letter the warning on the small screen exactly as scripted. It is the only readable screen in the skiff."
+      },
+      {
+        "text": "White gutters and true, varied color; no tan, sepia or gold wash. Letter only the scripted words. Any other label, page or dial marking is too small to read."
+      }
+    ],
+    "continuityFrom": "RFAA_ABS_I01_P13"
   },
   {
     "id": "RFAA_ABS_I01_P15",
-    "summary": "Jonah flies Talia's measured phase changes even when the visible recorder appears to move the wrong way.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 15,
+    "title": "Pull the Shade Down",
+    "summary": "He keeps steering at what he sees, so she makes him stop looking.",
     "setting": "RFAA_Simulation_Skiff",
     "region": "Lattice",
     "factions": [
@@ -704,97 +1596,126 @@
       "F_Lattice"
     ],
     "characters": [
-      "C_talia_quist",
-      "C_jonah_creel",
-      "C_jori_kest",
-      "C_amel_varo"
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Jonah keeps his attention on Talia and the pilot instruments rather than chasing the recorder through the canopy.",
-      "Talia calls a tiny left correction as the phase value falls toward the next verified relation.",
-      "Exterior panel: the skiff appears to angle away from the recorder even though the tether-probe path and anchor geometry begin simplifying.",
-      "Jori watches tether tension remain stable and confirms the path is physically opening rather than looping.",
-      "Amel stands behind the three specialists, focused on keeping the sequence coherent rather than adding his own technical input."
-    ],
-    "continuityFrom": "RFAA_ABS_I01_P14",
-    "dialogueInline": [
       {
-        "handle": "@starsplit.talia.quist",
-        "text": "Left two degrees. Hold until phase drops."
+        "panel": 1,
+        "action": "Looking in through the front glass, Camille at the left and Desmond at the right. He strains forward and toward the middle, eyes locked on the blue case, which hangs out of focus close to us at the left edge. She looks at the dial and winces.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
       },
       {
-        "handle": "@starsplit.jonah.creel",
-        "text": "Visual says that's away."
+        "panel": 2,
+        "action": "The same view, closer on Desmond's side. His arm is up, hauling the dark-blue cloth shade down over his pane. It has reached his eyes. Camille's pointing hand comes in from the left.",
+        "dialogueIndices": [
+          2
+        ]
       },
       {
-        "handle": "@starsplit.talia.quist",
-        "text": "Don't fly the visual."
+        "panel": 3,
+        "action": "Inside, Desmond in profile with the shade down, blue cloth an inch from his nose. His hands on the stick are the only bright thing.",
+        "dialogueIndices": [
+          3
+        ]
       },
       {
-        "handle": "@starsplit.amel.varo",
-        "text": "Fly her numbers."
+        "panel": 4,
+        "action": "Camille leans in close to his ear, one hand flat in the air tipping gently to the right. Behind her the needle has dropped.",
+        "dialogueIndices": [
+          4
+        ]
       },
       {
-        "handle": "@starsplit.jori.kest",
-        "text": "Tether tension stable."
-      },
-      {
-        "handle": "@starsplit.jonah.creel",
-        "text": "Eyes down."
+        "panel": 5,
+        "action": "Outside, from behind. The blue case floats at the right. The skiff is flying away from it, off to the left, into empty dark.",
+        "dialogueIndices": []
       }
     ],
-    "sceneId": "RFAA_ABS_I01_S02"
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "The shade coming down from panel to panel until there is nothing to see but cloth.",
+      "readingFlow": "Left to right across four tall panels, each with the shade lower, then the wide view underneath.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "The first and widest of four tall panels side by side across the upper three-quarters of the page."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "The second tall panel. The shade covers its top half."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The third tall panel, almost all blue cloth."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "The fourth tall panel, at the right edge."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "The bottom quarter, full width."
+        }
+      ],
+      "lettering": {
+        "strategy": "One or two balloons near the top of each tall panel, stepping down slightly from left to right. The bottom panel is silent."
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Little left. Colder. You're steering at what you see."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I can't stop looking at it."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Pull the shade down."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "This is like driving with a bag on my head."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Come back right. There. Warmer."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "Only Desmond's half of the front glass is covered. Camille's half stays clear."
+      },
+      {
+        "text": "White gutters and true, varied color; no tan, sepia or gold wash. Letter only the scripted words. Any other label, page or dial marking is too small to read."
+      }
+    ],
+    "continuityFrom": "RFAA_ABS_I01_P14"
   },
   {
     "id": "RFAA_ABS_I01_P16",
-    "summary": "The recorder finally approaches along the measured path, and the crew recovers it without ever obtaining a simple conventional map of the region.",
-    "setting": "RFAA_SIM_EDDY_BOUNDARY",
-    "region": "Lattice",
-    "factions": [
-      "F_Academy",
-      "F_Lattice"
-    ],
-    "characters": [
-      "C_talia_quist",
-      "C_jonah_creel",
-      "C_jori_kest",
-      "C_amel_varo"
-    ],
-    "panelPlan": [
-      "Exterior panel: the recorder that looked farther away now closes rapidly as the skiff follows the correct ordered anchor relationships.",
-      "Talia counts phase range down while Jonah makes small controlled corrections.",
-      "Jori reaches the physical recovery arm toward the recorder instead of relying on an abstract capture effect.",
-      "Amel calls the final approach and watches the stability clock rather than the target.",
-      "The recorder locks into the skiff's recovery cradle with a mundane mechanical clunk."
-    ],
-    "continuityFrom": "RFAA_ABS_I01_P15",
-    "dialogueInline": [
-      {
-        "handle": "@starsplit.talia.quist",
-        "text": "Three point one. Two four. One eight."
-      },
-      {
-        "handle": "@starsplit.jonah.creel",
-        "text": "Now it looks close."
-      },
-      {
-        "handle": "@starsplit.jori.kest",
-        "text": "Please don't start trusting it again."
-      },
-      {
-        "handle": "@starsplit.amel.varo",
-        "text": "Recover on contact."
-      },
-      {
-        "handle": "@starsplit.jori.kest",
-        "text": "Recorder secured."
-      }
-    ],
-    "sceneId": "RFAA_ABS_I01_S02"
-  },
-  {
-    "id": "RFAA_ABS_I01_P17",
-    "summary": "The crew exits by reversing the ordered anchor sequence rather than merely reversing the ship's vector, and the simulator returns them to the Academy lab.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 16,
+    "title": "Can I Look Yet?",
+    "summary": "She talks him in the last three kilometers blind.",
     "setting": "RFAA_Simulation_Skiff",
     "region": "Lattice",
     "factions": [
@@ -802,371 +1723,801 @@
       "F_Lattice"
     ],
     "characters": [
-      "C_talia_quist",
-      "C_jonah_creel",
-      "C_jori_kest",
-      "C_amel_varo"
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Talia lays out the exit as the same verified anchor sequence in reverse order.",
-      "Jonah starts to reverse the ship physically, then catches himself before committing to the intuitive but wrong solution.",
-      "Jori keeps the recovered recorder latched while checking the same phase milestones in reverse order.",
-      "The green safe marker stabilizes ahead; the external reconstruction fades only at the edges as the Academy lab returns around the cadets.",
-      "Jia stands outside the opened simulator with the original incident file on her slate."
+      {
+        "panel": 1,
+        "action": "Camille looks out through her clear pane, one hand on the lever that works the recovery arm, counting down on the fingers of the other.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Seen from behind and a little to one side. Desmond, at the left, faces the shade with his chin up, listening. Camille, at the right, answers without turning her head.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Outside, close. The skiff's steel recovery arm stretches out from under the nose, its open claw a hand's width from the blue case with the white stripe. Behind the arm Desmond's pane is covered with blue cloth.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Desmond's shade has snapped up. The blue case, held in the claw, is right against the glass in front of his face, scuffs and lamp and all. He has jerked back into his seat. At the right Camille has the shade cord in her hand and is very pleased.",
+        "dialogueIndices": [
+          4
+        ]
+      }
     ],
-    "continuityFrom": "RFAA_ABS_I01_P16",
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "The case filling the glass the moment the shade goes up.",
+      "readingFlow": "Down the narrow left column in the dark, then across to the tall reveal.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Top of the left third."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Middle of the left third."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Bottom of the left third."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The right two-thirds of the page, from top to bottom."
+        }
+      ],
+      "lettering": {
+        "strategy": "The balloon in panel 3 comes from behind the covered pane. In panel 4 the balloon is at the upper right, over Camille."
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.jonah.creel",
-        "text": "Same path back?"
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Three kilometers. Two. One."
       },
       {
-        "handle": "@starsplit.talia.quist",
-        "text": "Same markers. Reverse order."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Can I look yet?"
       },
       {
-        "handle": "@starsplit.jori.kest",
-        "text": "Not the vector."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "No."
       },
       {
-        "handle": "@starsplit.jonah.creel",
-        "text": "I heard you."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Is that because it's bad out there, or because you like saying it?"
       },
       {
-        "handle": "@starsplit.jia.morgan",
-        "text": "You got the recorder."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "The original crew did too."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "They still filed the wrong conclusion."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Got it. Now you can look."
       }
     ],
     "directionInline": [
-      "The return to the lecture lab should feel mechanical and grounded: simulator boundaries reappear around the cadets. Do not imply they physically traveled to the Lattice."
+      {
+        "text": "Panels 1 to 3 are dim and close. Panel 4 is bright."
+      },
+      {
+        "text": "White gutters and true, varied color; no tan, sepia or gold wash. Letter only the scripted words. Any other label, page or dial marking is too small to read."
+      }
     ],
-    "sceneId": "RFAA_ABS_I01_S02"
+    "continuityFrom": "RFAA_ABS_I01_P15"
+  },
+  {
+    "id": "RFAA_ABS_I01_P17",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 17,
+    "title": "Last One First",
+    "summary": "They fly home by the same numbers in reverse, and Jia opens the hatch.",
+    "setting": "RFAA_Simulation_Skiff",
+    "region": "Lattice",
+    "factions": [
+      "F_Academy",
+      "F_Lattice"
+    ],
+    "characters": [
+      "C_jia_morgan",
+      "C_desmond_creel",
+      "C_camille_dupree"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "Camille's small ruled notebook open on her knee, a column of pencil marks too rough to read, her finger at the bottom of it and starting up.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Desmond reaches up and pulls his own shade back down, easy about it this time.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Outside, wide and calm. The skiff comes in toward the slim buoy with the steady green light, the blue case held safe in the claw under its nose.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "The side hatch swings open on the sunlit lab. Jia crouches in it at the left, one arm on the rim. Desmond and Camille, at the right, blink in the daylight with their hair stuck down.",
+        "dialogueIndices": [
+          3
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "open",
+      "visualPriority": "The green light, and all the space around it.",
+      "readingFlow": "Two small panels at the top, across to the green light, then down into daylight.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Upper left, two-fifths of the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right, the rest of the width, set a little lower than panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The middle half of the page with no border, running off both sides. The skiff is at the left and the green light at the right."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, two-thirds of the width, overlapping the dark bottom of panel 3."
+        }
+      ],
+      "lettering": {
+        "strategy": "Camille's balloon in panel 3 has its tail to the skiff. Jia's balloon sits in the bright hatchway."
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "We go home by the same numbers, last one first."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Leave the shade down."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "There's the green light. We're out."
+      },
+      {
+        "handle": "@starsplit.jia.morgan",
+        "text": "That's farther than they got. They left the recorder and went home."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "They never left the building. The hatch opens straight onto the lecture lab."
+      },
+      {
+        "text": "White gutters and true, varied color; no tan, sepia or gold wash. Letter only the scripted words. Any other label, page or dial marking is too small to read."
+      }
+    ],
+    "continuityFrom": "RFAA_ABS_I01_P16"
   },
   {
     "id": "RFAA_ABS_I01_P18",
-    "summary": "In debrief, Jia reveals that the original survey team blamed instrument failure for eighteen months even though every major measurement system was healthy.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 18,
+    "title": "Eleven Days",
+    "summary": "Jia tells them what the bad chart cost, and who went back for the recorder.",
     "setting": "RFAA_Lecture_Lab",
     "region": "Core",
     "factions": [
       "F_Fleet",
-      "F_Academy",
-      "F_Lattice"
+      "F_Academy"
     ],
     "characters": [
       "C_jia_morgan",
-      "C_talia_quist",
-      "C_jonah_creel",
-      "C_jori_kest",
-      "C_amel_varo"
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "The cadets are back around the geometry table, physically tired from the simulator despite knowing it was a reconstruction.",
-      "Jia places the original filed incident conclusion beside the recovered telemetry without making the page a document close-up.",
-      "Jori reacts first to the idea that healthy instruments were blamed.",
-      "Talia reconstructs the assumption that made the false conclusion seem reasonable at the time.",
-      "Jia confirms the lesson with a small nod rather than a triumphal reveal."
-    ],
-    "dialogueInline": [
       {
-        "handle": "@starsplit.jonah.creel",
-        "text": "They called it sensor failure?"
+        "panel": 1,
+        "action": "Desmond, at the left, climbs out of the skiff nose, jacket over his shoulder. Jia is lifting the scuffed dark-blue case with the white stripe down from the shelf. It's the very one they just chased. Camille, half out of the hatch, has seen it.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "handle": "@starsplit.jia.morgan",
-        "text": "For eighteen months."
+        "panel": 2,
+        "action": "What Jia is telling them. A long freighter stacked with red, green and yellow cargo boxes passes the white mast of the beacon with its three fins, one of them bent. The same freighter passes the same beacon again below, and again below that, always from the same side. At the freighter's lit front glass, three worn-out crew members look out, unshaven, one asleep on his arm.",
+        "dialogueIndices": [
+          1
+        ]
       },
       {
-        "handle": "@starsplit.jori.kest",
-        "text": "But the sensors were right."
+        "panel": 3,
+        "action": "Camille at the worktable, both hands on the edge, frowning at Jia.",
+        "dialogueIndices": [
+          2
+        ]
       },
       {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Each measured what it was built to measure."
+        "panel": 4,
+        "action": "Jia on a night a few years ago, alone at a workbench under one lamp in a dark repair bay. The blue case is open in front of her and every part of it is laid out in neat rows. A sandwich with one bite out of it sits forgotten at her elbow.",
+        "dialogueIndices": [
+          3
+        ]
       },
       {
-        "handle": "@starsplit.talia.quist",
-        "text": "They assumed the measurements shared one geometry."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "There it is."
+        "panel": 5,
+        "action": "Today. Jia's hand rests on the closed lid of the case.",
+        "dialogueIndices": []
       }
     ],
-    "sceneId": "RFAA_ABS_I01_S03"
+    "pageLayout": {
+      "composition": "montage",
+      "visualPriority": "The one freighter going by the one beacon again and again.",
+      "readingFlow": "The case comes down, then the freighter three times, then Camille's question, the workbench, and the hand on the lid.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, just over half the width."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "A tall picture down the right side, from the top edge to two-thirds of the way down, tucked behind panel 1's right edge. The three passes sit one above the other."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Left side under panel 1."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "The bottom third, from the left edge to four-fifths of the way across."
+        },
+        {
+          "panel": 5,
+          "role": "detail",
+          "scale": "micro",
+          "placement": "A small square at the lower right corner, overlapping the end of panel 4."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the dark bay at the left of panel 4",
+          "purpose": "the long balloon"
+        }
+      ],
+      "lettering": {
+        "strategy": "Jia's balloon in the freighter picture sits at its top right. In the workbench panel her balloon takes the dark at the left. Both have tails that lead back toward her in the lab panels."
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "And they told everybody it was the instruments."
+      },
+      {
+        "handle": "@starsplit.jia.morgan",
+        "text": "Everybody believed them for eighteen months. A freighter came through on their chart, flew dead straight, and kept passing the same beacon. It took them eleven days to get out."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Nobody went back to check?"
+      },
+      {
+        "handle": "@starsplit.jia.morgan",
+        "text": "I did. I brought the recorder home, and there was nothing wrong on it. I still spent a week looking for what broke."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "The case on the shelf since page 1 and the case in the skiff's claw are the same object: same stripe, same scuffs."
+      },
+      {
+        "text": "White gutters and true, varied color; no tan, sepia or gold wash. Letter only the scripted words. Any other label, page or dial marking is too small to read."
+      }
+    ]
   },
   {
     "id": "RFAA_ABS_I01_P19",
-    "summary": "Jia defines the course's core distinction: local physical law remained ordinary while the relationships among valid measurements became non-simple.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 19,
+    "title": "An Ant on an Orange",
+    "summary": "Jia shows them how you can go straight and come back around.",
     "setting": "RFAA_Lecture_Lab",
     "region": "Core",
     "factions": [
       "F_Fleet",
-      "F_Academy",
-      "F_Lattice"
+      "F_Academy"
     ],
     "characters": [
       "C_jia_morgan",
-      "C_talia_quist",
-      "C_jonah_creel",
-      "C_jori_kest",
-      "C_amel_varo"
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Jia rebuilds the exercise as a stripped-down physical model: skiff, tether, beacon, thrust vector, and measured path only.",
-      "She isolates the ordinary local facts one by one through action in the model: thrust arrow, cable length, healthy clocks, light path.",
-      "Amel looks at the model and states the decision-relevant failure in plain language.",
-      "Jia folds the apparent map away, leaving only the measured relationships.",
-      "Close on the cadets seeing that the word 'broken' belongs to the mapping between quantities rather than to every local law."
+      {
+        "panel": 1,
+        "action": "At the worktable, the blue case pushed to one side. Jia, at the left, counts off on her fingers, sleeves rolled. Camille, at the right, sits up on the table edge and draws a straight line in the air that runs out and stops.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "One orange, enormous, held up in Jia's fingertips in the sunlight, every pore showing. A small black ant walks along the middle of it. A pencil line shows where the ant has been, dead straight, going out of sight around the curve and coming back to where it started.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Desmond, elbows on the table, eye level with the orange in Jia's hand, looking at it with real sympathy. Camille is behind him, laughing.",
+        "dialogueIndices": [
+          3
+        ]
+      }
     ],
-    "continuityFrom": "RFAA_ABS_I01_P18",
+    "pageLayout": {
+      "composition": "freeform",
+      "visualPriority": "The huge orange with the tiny ant on it.",
+      "readingFlow": "The talk at the upper left, down onto the orange and around its curve, then Desmond at the lower right.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, two-thirds of the width and a quarter of the height."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "A great round orange with no border in the middle of the page, as wide as the page, its top edge pushing up beside panel 1 at the right."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, half the width, overlapping the underside of the orange."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the white page around the orange",
+          "purpose": "the round shape, plus Jia's balloon"
+        }
+      ],
+      "lettering": {
+        "strategy": "Jia's balloon about the ant sits on the white page at the left of the orange, below panel 1. Keep the ant and the pencil line clear."
+      }
+    },
     "dialogueInline": [
       {
         "handle": "@starsplit.jia.morgan",
-        "text": "Thrust still produced acceleration."
+        "text": "Your engine worked. Your clock worked. The cable was as long as it said."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "And we flew straight and ended up where we started."
       },
       {
         "handle": "@starsplit.jia.morgan",
-        "text": "The cable still had length. The clocks still ran."
+        "text": "Put an ant on an orange and let it walk straight ahead. It'll come back around and swear it never turned."
       },
       {
-        "handle": "@starsplit.amel.varo",
-        "text": "But position stopped telling us distance."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Exactly."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Broken space is not where physics stops."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "It's where familiar relationships stop staying simple."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "We're the ant."
       }
     ],
     "directionInline": [
-      "This is a lecture moment earned by the exercise. Keep Jia conversational and physically engaged with the model rather than posing like a narrator."
+      {
+        "text": "White gutters and true, varied color; no tan, sepia or gold wash. Letter only the scripted words. Any other label, page or dial marking is too small to read."
+      }
     ],
-    "sceneId": "RFAA_ABS_I01_S03"
+    "continuityFrom": "RFAA_ABS_I01_P18"
   },
   {
     "id": "RFAA_ABS_I01_P20",
-    "summary": "Jia introduces the Academy's five working anomaly families while emphasizing that the categories are provisional tools rather than laws of nature.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 20,
+    "title": "Five Kinds",
+    "summary": "Jia puts five things on the table. Camille puts one on top of another.",
     "setting": "RFAA_Lecture_Lab",
     "region": "Core",
     "factions": [
       "F_Fleet",
-      "F_Academy",
-      "F_Lattice"
+      "F_Academy"
     ],
     "characters": [
       "C_jia_morgan",
-      "C_talia_quist",
-      "C_jonah_creel",
-      "C_jori_kest",
-      "C_amel_varo"
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "The central table presents five restrained visual exemplars as physically distinct small models, not a full-page infographic: folded route, separated clock traces, delayed signal path, shear field, crystallized phase boundary.",
-      "Jia names the families while walking around the table; the cadets follow the actual objects rather than reading a wall of text.",
-      "Jonah challenges whether the families are fixed.",
-      "Talia sees why overlap matters before Jia answers.",
-      "Jia closes the five models slightly together so their boundaries visually overlap."
+      {
+        "panel": 1,
+        "action": "Jia leans over the worktable setting down the last of five things in a row: the orange, Camille's stopwatch, a small hand radio, a steel spring and a chunk of cracked blue-green crystal. Desmond and Camille lean in from the other side.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "What Jia is telling them. A lone older pilot with a white mustache, in the cluttered cockpit of a patched Verge ship with a green blanket over the seat. He has lowered the microphone from his mouth and stares at the speaker on the wall. It's his own voice coming back.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Back at the table. Desmond, at the left, has picked up the hand radio and holds it to his ear. Jia takes it out of his hand.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Camille sets the stopwatch on top of the hand radio, making a little tower, with one finger to steady it.",
+        "dialogueIndices": [
+          4
+        ]
+      },
+      {
+        "panel": 5,
+        "action": "Jia's two hands and forearms sweep all five things together into one crowded heap. Her face above them is amused.",
+        "dialogueIndices": [
+          5
+        ]
+      }
     ],
-    "continuityFrom": "RFAA_ABS_I01_P19",
+    "pageLayout": {
+      "composition": "grid",
+      "visualPriority": "The old pilot listening to his own voice come out of the wall.",
+      "readingFlow": "Across the top, left to right through the middle, left to right along the bottom.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "The top quarter, full width, with the five things in a row."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Left side of the middle row, three-fifths of the width. The middle row is the tallest."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Right side of the middle row, two-fifths of the width."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Left side of the bottom row, two-fifths of the width."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Right side of the bottom row, three-fifths of the width."
+        }
+      ],
+      "lettering": {
+        "strategy": "Jia's balloon in the pilot's panel sits at the top, with its tail running up to her in panel 1. The rest sit above the hands and objects."
+      }
+    },
     "dialogueInline": [
       {
         "handle": "@starsplit.jia.morgan",
-        "text": "Academy uses five working families."
+        "text": "There are five kinds of these that we know about. You just met the kind that bends distance."
       },
       {
         "handle": "@starsplit.jia.morgan",
-        "text": "Metric. Temporal. Echo. Gradient. Phase."
+        "text": "Some bend time. In some of them you call for help and hear your own voice call back an hour later."
       },
       {
-        "handle": "@starsplit.jonah.creel",
-        "text": "So they could change?"
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "They might."
-      },
-      {
-        "handle": "@starsplit.talia.quist",
-        "text": "Because they overlap."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I'd answer it."
       },
       {
         "handle": "@starsplit.jia.morgan",
-        "text": "And because nature does not care about our filing system."
+        "text": "People do. Write down the time and call again."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "I'll bet some places are two kinds at once."
+      },
+      {
+        "handle": "@starsplit.jia.morgan",
+        "text": "Most of them are."
       }
     ],
     "directionInline": [
-      "The five examples are part of the physical Academy lesson. Do not turn the comic page itself into a labeled scientific poster."
+      {
+        "text": "Five ordinary things on a table. No labels, diagrams or glowing models."
+      },
+      {
+        "text": "White gutters and true, varied color; no tan, sepia or gold wash. Letter only the scripted words. Any other label, page or dial marking is too small to read."
+      }
     ],
-    "sceneId": "RFAA_ABS_I01_S03"
+    "continuityFrom": "RFAA_ABS_I01_P19"
   },
   {
     "id": "RFAA_ABS_I01_P21",
-    "summary": "The cadets test the five-family model against familiar named anomalies and discover how often Jia has to qualify a clean classification.",
-    "setting": "RFAA_Lecture_Lab",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 21,
+    "title": "I Don't Know",
+    "summary": "After class, Camille asks about the Ebon Maw, and Jia won't guess.",
+    "setting": "RFAA_Observation_Deck",
     "region": "Core",
     "factions": [
       "F_Fleet",
-      "F_Academy",
-      "F_Lattice"
+      "F_Academy"
     ],
     "characters": [
       "C_jia_morgan",
-      "C_talia_quist",
-      "C_jonah_creel",
-      "C_jori_kest",
-      "C_amel_varo"
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Talia brings up a compact Mirrorfold visual sample: repeating sightlines and doubled route traces rather than fantasy mirrors.",
-      "Jori swaps in a Memory Well signal trace that loops and arrives late.",
-      "Amel calls up a Lattice Tide shear map while Jonah selects a Fracture Bloom sample.",
-      "Jia moves among the examples, answering quickly but qualifying each answer where needed.",
-      "The cadets exchange a look when they realize 'usually' is going to matter throughout the course."
-    ],
-    "continuityFrom": "RFAA_ABS_I01_P20",
-    "dialogueInline": [
       {
-        "handle": "@starsplit.talia.quist",
-        "text": "Mirrorfold."
+        "panel": 1,
+        "action": "The observation deck after class, seen from above and ahead. A long glass wall down one side, planters of ferns and small trees down the other, a coffee cart, a few people in Fleet blue far off. Camille walks backward at the left so she can face the other two. Jia has a mug in her hand. Desmond is peeling the orange.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Metric-dominant."
+        "panel": 2,
+        "action": "Jia has stopped at the glass. Her face and its reflection both look out at the dark past the ships.",
+        "dialogueIndices": [
+          1
+        ]
       },
       {
-        "handle": "@starsplit.jori.kest",
-        "text": "Memory Wells?"
+        "panel": 3,
+        "action": "Camille at the left hasn't given up and has stepped in close. Jia turns from the glass to look at her.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
       },
       {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Echo-dominant."
-      },
-      {
-        "handle": "@starsplit.amel.varo",
-        "text": "Lattice Tides."
-      },
-      {
-        "handle": "@starsplit.talia.quist",
-        "text": "Gradient."
-      },
-      {
-        "handle": "@starsplit.jonah.creel",
-        "text": "Fracture Blooms."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Phase-heavy. Usually."
-      },
-      {
-        "handle": "@starsplit.jonah.creel",
-        "text": "And when it isn't?"
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "That's most of this course."
+        "panel": 4,
+        "action": "Desmond, a piece of orange halfway to his mouth, looking at Jia.",
+        "dialogueIndices": [
+          4
+        ]
       }
     ],
-    "sceneId": "RFAA_ABS_I01_S03"
+    "pageLayout": {
+      "composition": "quiet",
+      "visualPriority": "Jia stopped at the glass, with no answer.",
+      "readingFlow": "Down the long deck at the left, then down the three smaller panels at the right.",
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "The left half of the page, from top to bottom, looking down the length of the deck."
+        },
+        {
+          "panel": 2,
+          "role": "quiet",
+          "scale": "medium",
+          "placement": "Top of the right half, the tallest of the three."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Middle of the right half."
+        },
+        {
+          "panel": 4,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Bottom of the right half, narrower than the others, with white page left beside it."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the dark glass around Jia's reflection",
+          "purpose": "the pause after her answer"
+        }
+      ],
+      "lettering": {
+        "strategy": "Camille's balloon goes at the top of the tall panel. Jia's short answer sits alone in a lot of dark glass."
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "What about the Ebon Maw? Ships go in there and none of the readings make sense. Which kind is that?"
+      },
+      {
+        "handle": "@starsplit.jia.morgan",
+        "text": "I don't know."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "If you had to guess?"
+      },
+      {
+        "handle": "@starsplit.jia.morgan",
+        "text": "That first crew guessed."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I liked it better when you knew things."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "Do not picture the Ebon Maw."
+      },
+      {
+        "text": "White gutters and true, varied color; no tan, sepia or gold wash. Letter only the scripted words. Any other label, page or dial marking is too small to read."
+      }
+    ]
   },
   {
     "id": "RFAA_ABS_I01_P22",
-    "summary": "On the observation deck after class, Amel asks about the Ebon Maw and Jia openly admits that the five-family model does not explain it cleanly.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 22,
+    "title": "It Looks Normal Out There",
+    "summary": "A reading comes in from the training lane outside, where everything looks fine.",
     "setting": "RFAA_Observation_Deck",
     "region": "Core",
     "factions": [
       "F_Fleet",
-      "F_Academy",
-      "F_Lattice"
+      "F_Academy"
     ],
     "characters": [
       "C_jia_morgan",
-      "C_talia_quist",
-      "C_jonah_creel",
-      "C_jori_kest",
-      "C_amel_varo"
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Quiet wide panel on the Academy observation deck: verified green corridor traffic outside, ordinary and stable after the disorienting simulator sequence.",
-      "The group walks together rather than sitting in formal class formation; Amel catches Jia before they split.",
-      "Amel asks about the Ebon Maw while Talia and Jori slow down to listen.",
-      "Jia stops at the window, choosing a precise admission instead of filling the gap with theory.",
-      "Jonah looks from the safe corridor outside back to Jia, registering that the course contains real boundaries of knowledge."
-    ],
-    "dialogueInline": [
       {
-        "handle": "@starsplit.amel.varo",
-        "text": "Where does the Ebon Maw fit?"
+        "panel": 1,
+        "action": "From behind the three of them at the tall glass, Camille at the left, Jia in the middle, Desmond at the right. Outside, a lane marked by a line of small green lights curves gently away, with three stubby white training ships following one another along it. It couldn't look safer. Jia's mug is on the rail. She has lifted a small handheld screen and looks down at it.",
+        "dialogueIndices": []
       },
       {
-        "handle": "@starsplit.jia.morgan",
-        "text": "It doesn't. Not cleanly."
+        "panel": 2,
+        "action": "Close on the handheld in Jia's hand, with the scripted words on it. Camille leans in from the left to read it. Jia hasn't looked up.",
+        "dialogueIndices": [
+          0,
+          1,
+          2
+        ]
       },
       {
-        "handle": "@starsplit.talia.quist",
-        "text": "Which family is closest?"
+        "panel": 3,
+        "action": "Desmond, at the left, has his eyes on the handheld and one thumb pointed back at the glass behind him. Camille, at the right, has turned to look out.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
       },
       {
-        "handle": "@starsplit.jia.morgan",
-        "text": "All of them badly."
-      },
-      {
-        "handle": "@starsplit.jori.kest",
-        "text": "That's reassuring."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "It shouldn't be."
+        "panel": 4,
+        "action": "Jia, at the left, has pulled the notebook out of Camille's chest pocket and holds it out to her, open to a clean page, with the pen. Desmond has taken over the handheld.",
+        "dialogueIndices": [
+          5
+        ]
       }
     ],
-    "sceneId": "RFAA_ABS_I01_S04"
-  },
-  {
-    "id": "RFAA_ABS_I01_P23",
-    "summary": "A small live phase offset appears in a nearby monitored training lane, turning the day's lesson from archived problem into present observation.",
-    "setting": "RFAA_Observation_Deck",
-    "region": "Core",
-    "factions": [
-      "F_Fleet",
-      "F_Academy",
-      "F_Lattice"
-    ],
-    "characters": [
-      "C_jia_morgan",
-      "C_talia_quist",
-      "C_jonah_creel",
-      "C_jori_kest",
-      "C_amel_varo"
-    ],
-    "panelPlan": [
-      "The green corridor outside looks completely normal: commuter and training traffic moving on a verified line with no spectacular visual anomaly.",
-      "A small technical alert appears on Jia's Academy slate with the exact scripted system text; it is a monitored offset, not an emergency alarm.",
-      "Jori notices the number over Jia's shoulder before anyone else reacts.",
-      "Jonah looks back out at the visually normal corridor and recognizes the trap from the simulator.",
-      "Jia begins a fresh record rather than announcing a theory."
-    ],
-    "continuityFrom": "RFAA_ABS_I01_P22",
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "The calm, ordinary lane outside the glass. The only thing wrong is in Jia's hand.",
+      "readingFlow": "Out through the glass first, then the three insets left to right along the bottom.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "The whole page. The three figures stand small at mid-page, and the lane and ships fill the glass above them."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Lower left, a third of the width and a third of the height.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Lower center, a little shorter than panel 2.",
+          "insetOf": 1
+        },
+        {
+          "panel": 4,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Lower right corner, level with panel 3.",
+          "insetOf": 1
+        }
+      ],
+      "lettering": {
+        "strategy": "The scripted sign is lettered on the handheld. All balloons stay in the insets. Leave the lane outside silent."
+      }
+    },
     "dialogueInline": [
       {
-        "speaker": "SYSTEM",
-        "text": "TRAINING LANE 3 — PHASE OFFSET 0.4% — MONITORING"
+        "speaker": "DISPLAY",
+        "text": "TRAINING LANE 3: DISTANCES DO NOT MATCH"
       },
       {
-        "handle": "@starsplit.jori.kest",
+        "handle": "@starsplit.academy.camille.dupree",
         "text": "Is that part of the lesson?"
       },
       {
@@ -1174,83 +2525,157 @@
         "text": "No."
       },
       {
-        "handle": "@starsplit.jonah.creel",
-        "text": "Looks normal."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "The numbers are off, and it looks normal out there."
       },
       {
-        "handle": "@starsplit.talia.quist",
+        "handle": "@starsplit.academy.camille.dupree",
         "text": "So did the beacon."
       },
       {
         "handle": "@starsplit.jia.morgan",
-        "text": "Good. Record before you explain."
+        "text": "Write down the numbers. We can argue about them after."
       }
     ],
     "directionInline": [
-      "The alert is routine monitoring, not a crisis. Do not add alarms, evacuation, red emergency light, or visible corridor catastrophe.",
-      "The safe corridor must still look safe. The point is disciplined observation before interpretation."
+      {
+        "text": "It is a routine reading. No red light, alarms or running. Letter the handheld exactly as scripted."
+      },
+      {
+        "text": "On page 1 Jia shut this notebook. Here she opens it."
+      },
+      {
+        "text": "White gutters and true, varied color; no tan, sepia or gold wash. Letter only the scripted words. Any other label, page or dial marking is too small to read."
+      }
     ],
-    "sceneId": "RFAA_ABS_I01_S04"
+    "continuityFrom": "RFAA_ABS_I01_P21"
   },
   {
-    "id": "RFAA_ABS_I01_P24",
-    "summary": "Although class is over, all four cadets stay to log the live offset, and Jia names the next mistake they will study: confusing distance with position.",
+    "id": "RFAA_ABS_I01_P23",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 23,
+    "title": "Survey Pilot",
+    "summary": "Class is over and nobody leaves. Jia changes her mind about Desmond.",
     "setting": "RFAA_Observation_Deck",
     "region": "Core",
     "factions": [
       "F_Fleet",
-      "F_Academy",
-      "F_Lattice"
+      "F_Academy"
     ],
     "characters": [
       "C_jia_morgan",
-      "C_talia_quist",
-      "C_jonah_creel",
-      "C_jori_kest",
-      "C_amel_varo"
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Jia opens a clean monitoring record on the deck workstation while the corridor remains visible beyond the glass.",
-      "Jori plugs in a diagnostic feed without being asked; Talia pulls up the lane's anchor geometry; Amel closes the nearby door so they can work without blocking deck traffic.",
-      "Jonah lingers at the window, deliberately checks the instruments before looking back outside, then joins the others.",
-      "Jia notices that nobody has left and allows herself the smallest amused expression.",
-      "Final wide panel: the five of them gathered around the live lane data, stable green corridor beyond them. The course has shifted from lecture to shared practice."
+      {
+        "panel": 1,
+        "action": "The deck has emptied, the coffee cart shuttered, the far people gone. Desmond at the left still has the handheld. Jia beside him drinks the last of her coffee. The green lights of the lane run past outside.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Camille has sat down cross-legged on the floor against the glass, the notebook on her knee, already writing. She doesn't look up.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Jia, at the left, has turned to look at Desmond. He raises his eyes from the handheld to her. He has gone quiet.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Wide, all three. Jia has turned back to the glass with her mug, as if she has said nothing much. Desmond, in the middle, stares at the side of her face with a grin just starting. Camille, on the floor at the right, has stopped writing and is smiling at her notebook. Beyond them the training ships go by.",
+        "dialogueIndices": [
+          5
+        ]
+      }
     ],
-    "continuityFrom": "RFAA_ABS_I01_P23",
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "Desmond's face as he understands what she said.",
+      "readingFlow": "Upper left, down the right side, then the wide last picture.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, just over half the width and just under half the height."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right, beside the top of panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Right side under panel 2, ending level with panel 1."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The lower half, full width, running off the bottom edge."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the glass above the three of them",
+          "purpose": "Jia's last line"
+        }
+      ],
+      "lettering": {
+        "strategy": "Jia's last balloon sits alone at the upper left of the wide panel, with room around it. Nothing is lettered after it."
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.jonah.creel",
-        "text": "You said class was over."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Aren't we done for the day?"
       },
       {
         "handle": "@starsplit.jia.morgan",
-        "text": "It is."
+        "text": "We are."
       },
       {
-        "handle": "@starsplit.talia.quist",
-        "text": "This is field data."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Apparently."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "I'm not leaving. This one's real."
       },
       {
         "handle": "@starsplit.jia.morgan",
-        "text": "Tomorrow we start with the mistake you almost made."
+        "text": "Desmond. What did you look at first, just now?"
       },
       {
-        "handle": "@starsplit.jonah.creel",
-        "text": "Which one?"
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "The numbers."
       },
       {
         "handle": "@starsplit.jia.morgan",
-        "text": "Distance is not position."
+        "text": "Put in for survey pilot again."
       }
     ],
     "directionInline": [
-      "End on curiosity and disciplined work, not ominous spectacle. This is a science series about learning how to know things.",
-      "No teaser banner or promotional caption; the final dialogue line is the issue's handoff to the next subject."
+      {
+        "text": "End on this. No teaser, banner or closing caption."
+      },
+      {
+        "text": "White gutters and true, varied color; no tan, sepia or gold wash. Letter only the scripted words. Any other label, page or dial marking is too small to read."
+      }
     ],
-    "sceneId": "RFAA_ABS_I01_S04"
+    "continuityFrom": "RFAA_ABS_I01_P22"
   }
 ]

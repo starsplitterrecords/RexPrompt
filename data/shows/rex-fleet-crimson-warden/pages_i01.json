@@ -17,56 +17,105 @@
       "C_cw_korr",
       "C_cw_hart"
     ],
-    "summary": "A routine patrol launch establishes Crimson Warden as a working carrier: Quill catches a recurring actuator fault, Cal treats it like an old nuisance, Malk keeps the deck moving, and Korr takes new pilot Milo Hart out on an ordinary convoy-support rotation.",
+    "summary": "A routine morning on the carrier Crimson Warden. Cal and Quill find the same landing-gear fault in plane forty-seven, and Quill grounds it. Korr takes a new pilot, Hart, out for his first launch.",
     "panelPlan": [
-      "Wide upper panel: Crimson Warden's primary flight deck is already in motion before any crisis exists — deck crews tow fighters, mechanics finish panels, one aircraft rises on an elevator, and two launch lanes remain clearly readable. Korr and Hart walk toward their fighters while Quill and Cal crouch at an open landing-gear bay.",
-      "Medium on Cal holding a diagnostic lead beside a green status light. His battered gray coffee mug sits safely inside the open tool cage behind him, away from the active lane. Quill studies a second readout that disagrees with the first.",
-      "Tight on Quill physically moving the actuator while Cal watches the status flip from green to amber. Their exchange is dry, familiar work talk.",
-      "Malk steps into the lane with headset and hand-signal gloves, points Korr and Hart toward their aircraft and begins the launch count without looking away from moving hardware.",
-      "Bottom wide: Korr climbs into the worn lead fighter; Hart climbs into the visibly newer wing aircraft. Cal closes the gear panel and writes the fault down rather than merely resetting it."
+      "Panel 1 — The flight deck of Crimson Warden, a dark steel hall big as a street, red-striped lanes, blue ribs overhead. Crew in white-and-blue suits tow a fighter, a second rises on an elevator, sparks fall from a ladder. At lower left, small, Cal and Quill crouch under the open belly of a scarred blue fighter.",
+      "Panel 2 — Under the fighter's open landing gear. Cal, at left, sandy, freckled, a grin starting, holds a test lead beside a small, steady WHITE status light. Quill, silver-haired, magnifying lenses pushed up, gives the metal strut a hard shove with the heel of her hand and glares at it. Behind Cal, safe in the open tool cage, sits his battered gray coffee mug.",
+      "Panel 3 — Close: the same small light has turned RED. Quill's greasy finger points at it. Cal writes it down on a taped-up pad with a stub of pencil. The writing is unreadable.",
+      "Panel 4 — Malk strides down the lane in a headset, one gloved arm out like a signpost, eyes on a moving tow truck.",
+      "Panel 5 — Hart, at left, curly-haired, in a spotless new suit, walks beside Korr with his helmet under his arm and his mouth a little open. Korr, in a scuffed suit, doesn't break stride. All around them people work with their backs turned."
     ],
     "dialogueInline": [
       {
         "handle": "@crimson.cal",
         "speaker": "Cal",
-        "text": "Forty-seven's lying again."
+        "text": "Forty-seven's lying again.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@crimson.quill",
         "speaker": "Quill",
-        "text": "Actuator?"
+        "text": "The landing gear?",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@crimson.cal",
         "speaker": "Cal",
-        "text": "Says green if you don't ask twice."
+        "text": "Same as ever. The light says it's fine, if you don't ask it twice.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@crimson.quill",
         "speaker": "Quill",
-        "text": "Write it up. Nobody signs it off on one ask."
+        "text": "I just did, and look at it. Write it up, and nobody flies her till I say.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@crimson.malk",
         "speaker": "Malk",
-        "text": "Korr element, lane two. Ninety seconds."
+        "text": "Korr, Hart, you're in lane two. Ninety seconds.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@crimson.hart",
         "speaker": "Hart",
-        "text": "First carrier launch where somebody can see me miss it."
+        "text": "My first launch off a real carrier, and everybody I'll ever work with is standing here watching.",
+        "subtext": "Panel 5"
       },
       {
         "handle": "@crimson.korr",
         "speaker": "Korr",
-        "text": "Everyone's busy. Fly your launch."
+        "text": "Nobody's watching. They've all got jobs.",
+        "subtext": "Panel 5"
       }
     ],
     "direction": [
       "cw-story",
       "cw-carrier-ops"
     ],
-    "promptIncludeFactions": true
+    "promptIncludeFactions": true,
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "Cal and Quill with their heads together under a stubborn airplane, while the whole deck roars past behind them. The reader has to like Cal by the end of this page.",
+      "readingFlow": "The deck at the top, then the big picture of the two of them at lower left, then down the narrow right-hand column.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Upper 35 percent of the page, bleeding off the top and both sides."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower left, 60 percent of the width and down to the foot of the page."
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Inset at the lower left corner of panel 2.",
+          "insetOf": 2
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Right column, upper."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Right column, lower, tall."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 2 holds the four-way talk between Cal and Quill: three balloons above their heads against the dark belly of the plane. Quill's last line belongs with the red light in panel 3. In panel 5 Hart's long balloon sits high, Korr's short one low."
+      }
+    }
   },
   {
     "id": "RFCW_I01_P02",
@@ -84,55 +133,109 @@
       "C_cw_korr",
       "C_cw_hart"
     ],
-    "summary": "Hart's first launch from Crimson Warden is exhilarating only for a second; Korr immediately teaches him that the carrier is not scenery but moving geometry he must respect.",
+    "summary": "Hart's first launch from the carrier. Korr tells him to stop looking at the ship and look at the lane.",
     "panelPlan": [
-      "Panel 1: Hart's fighter rolls into lane two while deck crew clear the safety box. Malk's gloved hand is raised; Korr's fighter is already locked ahead.",
-      "Panel 2: Tight inside Hart's cockpit. Through the canopy Crimson Warden seems impossibly huge. Hart glances sideways toward the ship's superstructure.",
-      "Panel 3: Korr's voice cuts in as Malk drops her hand. Hart snaps his eyes back to the launch line and instrument cue.",
-      "Panel 4: Two sequential launch beats share a long horizontal composition: Korr accelerates first, then Hart follows from the same lane, preserving the deck's orientation.",
-      "Panel 5: Exterior bottom panel. The two small fighters peel away from Crimson Warden toward a line of green corridor beacons. The carrier remains behind them, massive but no longer the visual subject."
+      "Panel 1 — The deck. Malk stands braced in the lane with one gloved hand high. Beyond her, Korr's worn fighter and Hart's shiny one sit nose to tail in their launch cradles.",
+      "Panel 2 — Inside Hart's cockpit, close. His head is turned the wrong way, up and sideways, dazzled: the reflection of Crimson Warden's enormous red-and-black tower slides across his visor. Korr's voice is on his radio.",
+      "Panel 3 — Hart snaps his eyes to the front, ears red, hands tight on the stick.",
+      "Panel 4 — The launch lane from the side. Malk at left drops to one knee and slices her arm down. Korr's fighter is already a blue streak at the far door; Hart's has just jumped off the cradle behind it, tail fire white, deck crew ducking the blast.",
+      "Panel 5 — Outside. Two tiny fighters fly side by side toward a line of GREEN lamps, the dark-red wall of the carrier dropping away behind. Hart's voice, then Korr's."
     ],
     "dialogueInline": [
       {
         "handle": "@crimson.korr",
         "speaker": "Korr",
-        "text": "Hart. Look at the lane, not the ship."
+        "text": "Hart. Eyes on the lane.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@crimson.hart",
         "speaker": "Hart",
-        "text": "I was looking at both."
+        "text": "I was only looking at the ship for a second. It's so big.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@crimson.korr",
         "speaker": "Korr",
-        "text": "No, you were admiring one of them."
+        "text": "It'll be big when you get back.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@crimson.malk",
         "speaker": "Malk",
-        "text": "Lane two clear. Korr one, launch."
+        "text": "Lane two clear. Korr one, launch.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@crimson.malk",
         "speaker": "Malk",
-        "text": "Hart two, launch."
+        "text": "Hart two, launch.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@crimson.hart",
         "speaker": "Hart",
-        "text": "Okay. That's different."
+        "text": "Okay. That's different.",
+        "subtext": "Panel 5"
       },
       {
         "handle": "@crimson.korr",
         "speaker": "Korr",
-        "text": "It stops being different fast."
+        "text": "Give it a week.",
+        "subtext": "Panel 5"
       }
     ],
     "direction": [
       "cw-story",
       "cw-carrier-ops"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "freeform",
+      "visualPriority": "Two small ships fired out of a very big one. The slanted middle panel should feel like a shove in the back.",
+      "readingFlow": "Three short beats down the left, then the long slanted launch from lower left to upper right, then the last picture at the foot.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, half the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right, half the width, taller than panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Left, under panel 1, small."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "A long slanted panel through the lower middle of the page, rising from the left edge to the right edge."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, 65 percent of the width, bleeding off the foot."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "lower left, beside panel 5",
+          "purpose": "plain white page, so the launch seems to run off into space"
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 3 carries the most lettering (2 balloons, Hart then Korr); leave calm space above the heads for it. Panel 1 stays silent. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Sena Korr (panels 2 and 3), Milo Hart (panel 5)."
+      }
+    }
   },
   {
     "id": "RFCW_I01_P03",
@@ -148,51 +251,91 @@
     ],
     "characters": [
       "C_cw_neral",
-      "C_cw_malk"
+      "C_cw_korr"
     ],
-    "summary": "Flight Operations receives a broken civilian distress burst from a Verge relief convoy near the green-beacon line; Neral turns Korr's routine patrol into a look without yet treating it as a battle.",
+    "summary": "Flight Operations hears a broken call for help from six civilian ships near the Verge. Neral sends Korr and Hart to look, and hopes it stays a look.",
     "panelPlan": [
-      "Panel 1: Flight Operations above the deck. The launch board settles after Korr and Hart depart; fuel clocks and maintenance states are visible but calm.",
-      "Panel 2: A controller flags a burst transmission. On the route display, six civilian transponders bunch near a green beacon, one blinking irregularly.",
-      "Panel 3: Neral leans over the display, reading the actual tracks before reacting. Malk remains visible through the armored glass below, already turning the deck for the next launch.",
-      "Panel 4: Insert of the broken distress waveform and convoy identifiers; no holographic spectacle, just usable operational information.",
-      "Panel 5: Neral keys Korr directly while another operator starts checking civilian registry and beacon health."
+      "Panel 1 — Flight Operations, a glass-fronted room over the deck, blue shadow and white desk lamps. A young controller with a buzz cut and a red headset, at left, has a hand clamped to one earcup. Neral turns to her with a sandwich halfway to his mouth.",
+      "Panel 2 — Close on Neral, sandwich forgotten on the desk, leaning over her shoulder. The question is quick and quiet.",
+      "Panel 3 — Neral at left stands at the glass with the radio handset, the whole launch deck spread out below him, Malk a tiny figure pointing at something. He is looking out past all of it, through the open deck doors, at the stars.",
+      "Panel 4 — Korr's cockpit from the side, GREEN lamps passing beyond her canopy. She is already turning. Neral's voice comes from her radio."
     ],
     "dialogueInline": [
       {
         "speaker": "CONTROLLER",
-        "text": "Civilian distress, vergeward lane six. Burst only."
+        "text": "Somebody's calling for help. Civilian, out toward the Verge. It cut off halfway.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@crimson.neral",
         "speaker": "Neral",
-        "text": "Beacon status?"
+        "text": "Are the lights still green out there?",
+        "subtext": "Panel 2"
       },
       {
         "speaker": "CONTROLLER",
-        "text": "Green. Convoy tracks are not."
+        "text": "The lights are fine. The ships are all over the place.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@crimson.neral",
         "speaker": "Neral",
-        "text": "Korr, you have six civilian transponders twelve minutes ahead. Go look. Do not invent an enemy for me."
+        "text": "Korr, there are six civilian ships ahead of you, and something's happened to them. Go and look. Try not to find me a war.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@crimson.korr",
         "speaker": "Korr",
-        "text": "Copy. Looking first."
+        "text": "Just looking.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@crimson.neral",
         "speaker": "Neral",
-        "text": "Thank you for humoring command."
+        "text": "That's all I ever ask.",
+        "subtext": "Panel 4"
       }
     ],
     "direction": [
       "cw-story",
       "cw-carrier-ops"
     ],
-    "promptIncludeFactions": true
+    "promptIncludeFactions": true,
+    "pageLayout": {
+      "composition": "grid",
+      "visualPriority": "Neral, already worried and hiding it, with the busy deck below his feet.",
+      "readingFlow": "Two rows of two; the lower right panel cuts out to space for the answer.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left quarter."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right quarter."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower left, wider than the panels above and reaching the foot of the page."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, narrower."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 3 carries the most lettering (1 balloon, Neral); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Boy from Morrowline Two (panel 2), Dax Neral (panel 4)."
+      }
+    }
   },
   {
     "id": "RFCW_I01_P04",
@@ -210,48 +353,99 @@
       "C_cw_korr",
       "C_cw_hart"
     ],
-    "summary": "Korr and Hart find no clean battle scene: a corridor-stress event has scattered the convoy, one freighter is venting, a passenger transport has lost drive, and debris is drifting toward unsafe space.",
+    "summary": "Korr and Hart find six ships thrown all over the road and nobody shooting. The corridor itself did it. One ship is losing air, another is sliding out past the lights.",
     "panelPlan": [
-      "Wide establishing panel: six mismatched civilian ships are scattered around a green beacon line. One freighter vents atmosphere, another has cargo pods loose, and a passenger transport drifts nose-first toward the outer edge. No enemy craft are visible.",
-      "Cockpit two-shot split across Korr and Hart. Their targeting displays remain mostly empty while civilian emergency strobes clutter the navigation layer.",
-      "Hart passes close enough to the venting freighter to see suited civilians moving along an exposed service spine, immediately reframing the abstract distress tracks as people.",
-      "Korr rolls under the passenger transport and visually confirms its dead maneuvering thrusters while a green beacon slides dangerously farther behind it.",
-      "Bottom panel: Hart marks three separate rescue problems on his display. The page ends on the realization that the crisis is logistical before it is military."
+      "Panel 1 — Exterior. Six mismatched ships lie scattered every which way around the line of GREEN lamps. Morrowline Two, a fat yellow freighter, blows a long white plume from her side. Blue and red cargo pods tumble loose. Wayfarer Three, a long white passenger ship with rows of lit windows, drifts nose first toward the dark. Two small Fleet fighters slip in between.",
+      "Panel 2 — Hart in his cockpit, at left, head swinging from side to side, looking for somebody to be mad at. Korr's voice on the radio settles him.",
+      "Panel 3 — Along the yellow freighter's back, suited people climb hand over hand past the white plume, one of them towing another by the belt. A hand lamp flashes at Hart's passing wing.",
+      "Panel 4 — Close on Wayfarer Three's lit windows. A dozen faces, a small girl's palm flat on the glass.",
+      "Panel 5 — Hart, at left, close to his canopy, watching the last lamp slip behind the white ship. In the slanted other half of the panel, Korr counts on her glove, thumb and two fingers, and then looks at her two fighters."
     ],
     "dialogueInline": [
       {
         "handle": "@crimson.hart",
         "speaker": "Hart",
-        "text": "No weapons fire. I have debris everywhere."
+        "text": "Nobody's shooting. There's wreckage everywhere.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@crimson.korr",
         "speaker": "Korr",
-        "text": "Stop hunting. Look at the ships."
+        "text": "Stop looking for who did it, and look at the ships.",
+        "subtext": "Panel 2"
       },
       {
         "speaker": "CIVILIAN COMMS",
-        "text": "—pressure loss on Morrowline two—"
+        "text": "This is Morrowline Two. We're losing air, and we've got people hurt.",
+        "subtext": "Panel 3"
       },
       {
         "speaker": "CIVILIAN COMMS",
-        "text": "Wayfarer Three has no drive. Repeat, no drive."
+        "text": "Wayfarer Three. We've got families aboard and no engines. Can anybody hear me?",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@crimson.hart",
         "speaker": "Hart",
-        "text": "They're sliding out of green."
+        "text": "That one's sliding right out past the lights. Another few minutes of that, and the shear will pull her apart.",
+        "subtext": "Panel 5"
       },
       {
         "handle": "@crimson.korr",
         "speaker": "Korr",
-        "text": "I see it. Warden, this is not one rescue."
+        "text": "Warden, it's the road. It must have kicked right under them. I count three rescues out here, and two of us.",
+        "subtext": "Panel 5"
       }
     ],
     "direction": [
       "cw-story",
       "cw-combat-clarity"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "The scattered convoy: six broken ships of every color, no enemy, and one sliding toward the dark.",
+      "readingFlow": "Across the wide wreckage from the green lamps at left to the drifting liner at right, then down the insets, left to right.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Full page, all four edges. GREEN lamps run down the left side; the drifting passenger ship hangs far to the right, over open black."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Inset at the upper right.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Inset at the lower left.",
+          "insetOf": 1
+        },
+        {
+          "panel": 4,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Inset at the lower middle.",
+          "insetOf": 1
+        },
+        {
+          "panel": 5,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Inset at the lower right.",
+          "insetOf": 1
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 5 carries the most lettering (2 balloons, Hart then Korr); leave calm space above the heads for it. Panel 1 stays silent. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Sena Korr (panel 2), Boy from Morrowline Two (panels 3 and 4)."
+      }
+    }
   },
   {
     "id": "RFCW_I01_P05",
@@ -269,53 +463,101 @@
       "C_cw_rooke",
       "C_cw_neral"
     ],
-    "summary": "Rooke moves Crimson Warden closer to the damaged convoy and commits rescue craft, fighter cover and deck capacity before anyone knows whether the corridor event is finished.",
+    "summary": "Rooke asks how close she can bring the carrier. Neral can send Shaw's boat and six fighters. That leaves nothing on deck that flies. She sends them.",
     "panelPlan": [
-      "Panel 1: Crimson Warden bridge. The convoy appears as a tight cluster near the unsafe edge; the carrier is farther coreward. Rooke stands beside the operations table rather than isolated in a throne-like chair.",
-      "Panel 2: Neral arrives from Flight Operations with a slate showing the rescue needs: venting freighter, powerless passenger transport, debris field.",
-      "Panel 3: Rooke asks what moving closer costs. Navigation indicates reduced maneuver margin near the stressed beacon volume.",
-      "Panel 4: Rooke studies the shrinking distance between Wayfarer Three and the green line. She does not make a speech.",
-      "Panel 5: New orders populate across flight ops and deck control as Crimson Warden changes heading."
+      "Panel 1 — Crimson Warden's bridge, dark steel, deep blue, crimson bands on the rails. Rooke stands at left at a wide table where somebody has set out six little painted blocks for the convoy and one big red one for the carrier. She pushes the red block closer with one finger and stops it. Across from her, the navigation officer, a thin man with a gray ponytail, holds the block back with his.",
+      "Panel 2 — Neral arrives, out of breath from the stairs, jacket open, talking before he has stopped walking.",
+      "Panel 3 — Rooke, at left, eyes still on the blocks. Neral rubs the back of his neck and gives her the bad half.",
+      "Panel 4 — Close on Rooke's hand laying three small blocks beside the convoy, leaving nothing by the red one.",
+      "Panel 5 — Exterior. The huge red-and-black carrier heels over, side thrusters burning, toward a thin line of GREEN lamps and a scatter of tiny broken ships. The helm's voice from off the panel."
     ],
     "dialogueInline": [
       {
         "handle": "@crimson.rooke",
         "speaker": "Rooke",
-        "text": "How close can we get without joining the casualty list?"
+        "text": "How close can I take us before somebody has to come and rescue me?",
+        "subtext": "Panel 1"
       },
       {
         "speaker": "NAVIGATION",
-        "text": "Nine thousand kilometers closer. After that I want room to turn."
+        "text": "A good bit closer. But if that road kicks again, I want room to turn.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@crimson.neral",
         "speaker": "Neral",
-        "text": "I can put rescue one, two cover elements and a tug package out in six minutes."
+        "text": "I can have Shaw's boat and six fighters out in six minutes. No tugs. Ours are both in pieces.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@crimson.rooke",
         "speaker": "Rooke",
-        "text": "What does the deck lose?"
+        "text": "What does that leave us on deck?",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@crimson.neral",
         "speaker": "Neral",
-        "text": "Nothing yet."
+        "text": "Nothing that flies.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@crimson.rooke",
         "speaker": "Rooke",
-        "text": "Launch them."
+        "text": "Send them.",
+        "subtext": "Panel 4"
       },
       {
         "speaker": "HELM",
-        "text": "Coming vergeward."
+        "text": "Turning in.",
+        "subtext": "Panel 5"
       }
     ],
     "direction": [
       "cw-story",
       "cw-ember-burden"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "Rooke listening with her whole body, and then choosing.",
+      "readingFlow": "The big standing picture of Rooke on the left, then down the three smaller panels at the right, then the ship turning along the foot.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Upper left, 60 percent of the width and 60 percent of the height."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Right column, second."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Right column, third, ending level with panel 1."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower 35 percent of the page, bleeding off both sides and the foot."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1 carries the most lettering (2 balloons, Rooke then NAVIGATION); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "RFCW_I01_P06",
@@ -335,60 +577,109 @@
       "C_cw_cal",
       "C_cw_shaw"
     ],
-    "summary": "The first operational cost is small but revealing: Neral asks for six fighters and a rescue craft; Quill gives him five because the recurring actuator fault is now a no-go, while Malk launches what is actually safe.",
+    "summary": "Neral wants six fighters. Quill gives him five, because forty-seven's landing gear will fold on whoever's standing there. Shaw's boat and five fighters launch.",
     "panelPlan": [
-      "Panel 1: Deck crews tow rescue craft and fighters into separate lanes. Shaw climbs into the blunt rescue vehicle while Cal pulls the access panel on aircraft forty-seven again.",
-      "Panel 2: Quill sees the actuator lag under real load and slaps a red no-go tag over the aircraft's status board.",
-      "Panel 3: Neral appears on Malk's headset display asking for the sixth fighter while Malk continues physically sequencing the lane.",
-      "Panel 4: Quill points to the red-tagged craft through the glass and refuses the number rather than debating abstract readiness.",
-      "Panel 5: Five fighters and Shaw's rescue craft launch in a staggered sequence; forty-seven remains behind with its panel open."
+      "Panel 1 — The deck. Neral's voice comes out of the speaker on Malk's shoulder. Malk, at left, waves a tow truck on with one hand and turns the speaker toward Quill with the other.",
+      "Panel 2 — Close on forty-seven's open belly, Cal's freckled face behind it. He lets go of the strut and it sags, all by itself.",
+      "Panel 3 — Quill at the deck phone, one arm up on the plane's nose, speaking with dreadful patience.",
+      "Panel 4 — Quill stands square in front of forty-seven, phone in one fist, and slaps a plain red tag on its nose. Behind her Cal, still under the wing, points at the exact patch of deck he is crouching on, eyebrows up: that's whoever's standing there.",
+      "Panel 5 — Shaw's rescue boat, blunt and white with crimson tabs, shoots out of lane one with five fighters stacking up behind it. In its wide front glass, Shaw, shaved head and thin mustache, relaxed, two fingers up to Malk, who throws the signal in the foreground at left."
     ],
     "dialogueInline": [
       {
         "handle": "@crimson.neral",
         "speaker": "Neral",
-        "text": "I asked for six."
+        "text": "I asked for six.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@crimson.quill",
         "speaker": "Quill",
-        "text": "You have five."
+        "text": "You've got five.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@crimson.neral",
         "speaker": "Neral",
-        "text": "Can forty-seven fly?"
+        "text": "Can forty-seven fly?",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@crimson.quill",
         "speaker": "Quill",
-        "text": "Once, probably."
+        "text": "Once, probably.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@crimson.neral",
         "speaker": "Neral",
-        "text": "That's not what I asked."
+        "text": "Once is all I need.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@crimson.quill",
         "speaker": "Quill",
-        "text": "No. It flies once and lands on somebody."
+        "text": "It still has to land, and that gear folds up on whoever's standing there.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@crimson.malk",
         "speaker": "Malk",
-        "text": "Rescue one, lane one. Go."
+        "text": "Rescue one, lane one. Go.",
+        "subtext": "Panel 5"
       },
       {
         "handle": "@crimson.shaw",
         "speaker": "Shaw",
-        "text": "Going."
+        "text": "Going.",
+        "subtext": "Panel 5"
       }
     ],
     "direction": [
       "cw-story",
       "cw-carrier-ops"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "grid",
+      "visualPriority": "Quill refusing, planted in front of the plane with the red tag in her hand.",
+      "readingFlow": "Left to right along the top row, then the tall refusal, then the two launches at the lower right.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper left."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper middle."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right, taller."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower left, 55 percent of the width, from the middle of the page to the foot."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, the same height as panel 4."
+        }
+      ],
+      "lettering": {
+        "strategy": "Neral is heard only through Malk's shoulder speaker and the deck phone; give his balloons a jagged radio edge and tail them to the speaker. Quill's last line in panel 4 is the one the page is built for: big, clear, above her head. Panel 2 stays silent. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Dax Neral (panels 1 and 3 and 4)."
+      }
+    }
   },
   {
     "id": "RFCW_I01_P07",
@@ -408,55 +699,103 @@
       "C_cw_hart",
       "C_cw_shaw"
     ],
-    "summary": "Shaw approaches the venting freighter while Korr discovers that opportunistic unmarked raiders are already cutting cargo and life-support modules from the disabled convoy.",
+    "summary": "Raiders got to the convoy first. They're cutting the air tanks off a ship full of people. Korr warns them off, and one of them shoots at Shaw.",
     "panelPlan": [
-      "Panel 1: Shaw's rescue craft threads between drifting cargo toward Morrowline Two; suited civilians flash hand lamps from a breached docking collar.",
-      "Panel 2: Korr spots three small salvaged strike craft tucked against the freighter's dark side, one with a cutting rig attached to an external cargo spine.",
-      "Panel 3: Hart gets visual confirmation that the craft carry no recognized faction markings. One cutter peels away with a life-support canister still attached.",
-      "Panel 4: Korr broadcasts a clear warning while placing her fighter between the raiders and Shaw rather than charging them.",
-      "Panel 5: One raider responds by firing past Korr toward the rescue craft. Korr rolls to intercept the shot; the situation becomes combat because the raiders choose it."
+      "Panel 1 — Shaw's boat noses between tumbling blue cargo pods. Ahead, through his wide glass, people in suits wave hand lamps from a torn hatch in the yellow freighter. Shaw talks to them, easy as a bus driver.",
+      "Panel 2 — Exterior, the freighter's dark side. Three small raider craft, patched together from gray and rust-brown hull scraps, cling to her like ticks. One has a cutting torch burning white-blue against a row of silver air tanks; a tank is already swinging loose. Korr's fighter comes around the bow and lights them up.",
+      "Panel 3 — Hart, close, lips parted. Reflected in his visor, the white-blue torch.",
+      "Panel 4 — Korr, close and level, thumb on the radio key, her fighter's nose already swinging.",
+      "Panel 5 — Exterior. One raider lets go of the hull and fires past Korr at Shaw's boat. Korr has thrown her fighter sideways into the way. Red tracer, white boat, blue wing."
     ],
     "dialogueInline": [
       {
         "handle": "@crimson.shaw",
         "speaker": "Shaw",
-        "text": "Morrowline, rescue one. I have your collar in sight."
+        "text": "Morrowline, this is Shaw. I'm your ride. I can see your lamps.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@crimson.korr",
         "speaker": "Korr",
-        "text": "Hold. Three contacts on the dark side."
+        "text": "Shaw, stop there. There are three of them tucked in behind her.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@crimson.hart",
         "speaker": "Hart",
-        "text": "No marks. Mixed hulls."
+        "text": "No markings. They're cutting the air tanks off her.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@crimson.korr",
         "speaker": "Korr",
-        "text": "Unmarked craft, break contact with the civilian convoy and clear the rescue lane."
+        "text": "You, with the cutters. There are people breathing that. Get away from the ship.",
+        "subtext": "Panel 4"
       },
       {
         "speaker": "RAIDER COMMS",
-        "text": "You don't own the lane."
+        "text": "You don't own it.",
+        "subtext": "Panel 5"
       },
       {
         "handle": "@crimson.korr",
         "speaker": "Korr",
-        "text": "Correct."
+        "text": "No. They do.",
+        "subtext": "Panel 5"
       },
       {
         "handle": "@crimson.korr",
         "speaker": "Korr",
-        "text": "I do own this firing solution."
+        "text": "Shaw, get behind me.",
+        "subtext": "Panel 5"
       }
     ],
     "direction": [
       "cw-story",
       "cw-combat-clarity"
     ],
-    "promptIncludeFactions": true
+    "promptIncludeFactions": true,
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "Three gray raiders caught in the act under a big yellow ship, with a small white rescue boat too close to them.",
+      "readingFlow": "Shaw at the top left, then the wide shadowed discovery, then the row of cockpits, then the shot at the bottom.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, 45 percent of the width."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Upper right and across the middle: 55 percent of the width at the top, widening below panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Below, left."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Below, middle."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom right, half the width, bleeding off the foot."
+        }
+      ],
+      "lettering": {
+        "strategy": "Six radio voices: put Korr's warning in panel 4 in the largest balloon. The raider's answer in panel 5 is jagged and comes from the gray ship; Korr's two replies follow it, the second tailed toward Shaw's boat. Nothing covers the torch or the tanks. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Boy from Morrowline Two (panel 5)."
+      }
+    }
   },
   {
     "id": "RFCW_I01_P08",
@@ -476,55 +815,103 @@
       "C_cw_hart",
       "C_cw_shaw"
     ],
-    "summary": "Korr and Hart drive the first raiders off without abandoning the rescue geometry, teaching Hart that carrier cover is about controlling space rather than collecting kills.",
+    "summary": "Hart has a running raider in his sights. Korr makes him look back at Shaw, and he turns around. One raider signals somebody as he goes.",
     "panelPlan": [
-      "Panel 1: Korr cuts across the raiders' firing lane, forcing two craft to break away from Shaw. Hart has a clean angle on one fleeing raider.",
-      "Panel 2: Hart begins to pursue; Korr's tactical mark instead highlights the rescue craft and drifting Wayfarer Three behind him.",
-      "Panel 3: Hart visibly checks himself and rolls back into the protective arc. His frustration is small but real.",
-      "Panel 4: Shaw clamps onto Morrowline's emergency collar as suited survivors move toward the rescue lock.",
-      "Panel 5: Far beyond the convoy, one fleeing raider sends a tight burst signal into the dark. Korr notices but cannot know who received it."
+      "Panel 1 — Exterior. Two raiders break and run. At the edge of the picture one of the five Fleet fighters, its left gear door torn off and trailing sparks, limps away toward the carrier.",
+      "Panel 2 — Hart in his cockpit, teeth bared, leaning after a gray raider dead ahead in his gunsight. Korr's voice cuts in.",
+      "Panel 3 — Exterior from above. Hart's fighter hauls around in one long curve, its white trail bending from the fleeing raider back toward the convoy. At the near end of the curve sits Shaw's little white boat, alone and wide open against the yellow freighter.",
+      "Panel 4 — Shaw in his cockpit, boat clamped to the yellow hull, glancing up through his roof glass as Hart's shadow settles over him. Two suited people are already climbing in behind.",
+      "Panel 5 — Korr, close, looking the other way. Far off, a pinprick of light blinks on and off from the last raider as it goes."
     ],
     "dialogueInline": [
       {
         "handle": "@crimson.hart",
         "speaker": "Hart",
-        "text": "I've got the third one."
+        "text": "I've got one running. I can get him.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@crimson.korr",
         "speaker": "Korr",
-        "text": "Let it go."
+        "text": "Let him go.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@crimson.hart",
         "speaker": "Hart",
-        "text": "It's right there."
+        "text": "He's right there!",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@crimson.korr",
         "speaker": "Korr",
-        "text": "And rescue one is right here."
+        "text": "So is Shaw.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@crimson.hart",
         "speaker": "Hart",
-        "text": "Copy. Cover."
+        "text": "Okay. Okay. Coming back.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@crimson.shaw",
         "speaker": "Shaw",
-        "text": "Thanks, Hart. Stay right there."
+        "text": "Thanks, kid. I like you right there.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@crimson.korr",
         "speaker": "Korr",
-        "text": "Warden, one raider transmitted before withdrawal."
+        "text": "Warden, one of ours is hit and coming home. And one of theirs called somebody on his way out.",
+        "subtext": "Panel 5"
       }
     ],
     "direction": [
       "cw-story",
       "cw-combat-clarity"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "freeform",
+      "visualPriority": "Hart's turn: the long curve of a young pilot changing his mind.",
+      "readingFlow": "Follow the curve of Hart's fighter from the upper left, down around the middle, back to the boat at lower right.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, half the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The middle of the page, bleeding off both sides; no straight borders, the panel shaped by the curve of the turn."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, half the width."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower right."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 2 carries the most lettering (4 balloons, Hart then Korr); leave calm space above the heads for it. Panel 1 stays silent. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Sena Korr (panel 2)."
+      }
+    }
   },
   {
     "id": "RFCW_I01_P09",
@@ -542,55 +929,103 @@
       "C_cw_quill",
       "C_cw_cal"
     ],
-    "summary": "A damaged fighter from the first cover element limps home with landing gear failing and live ordnance that will not safe, forcing Malk, Quill and Cal into an emergency recovery.",
+    "summary": "A shot-up fighter crash-lands with a live missile under its wing. Cal does everything right. Then a power cell goes bad, and he shoves another deck hand clear.",
     "panelPlan": [
-      "Panel 1: Flight deck alarms shift the crew from launch mode to emergency recovery. Malk clears the recovery track while a distant fighter approaches asymmetrically.",
-      "Panel 2: Quill reads the incoming craft's telemetry: left gear intermittent, one missile still electrically live. Cal grabs the correct chocks and suppression kit without being told.",
-      "Panel 3: The fighter hits the deck hard. The left gear folds; the craft slews across the recovery track, showering sparks but remaining oriented consistently with the established deck.",
-      "Panel 4: Malk orders everyone behind the marked line while Cal and another tech move in only after the craft stops. Quill points out the hot ordnance housing.",
-      "Panel 5: A damaged power cell vents under the wing. Cal looks up, sees the warning light change, and shoves the other tech back."
+      "Panel 1 — The deck, red lamps turning. Malk sprints along a white line on the floor with both arms out, sweeping people back behind it.",
+      "Panel 2 — Quill, at left, field glasses up, jaw working. Beside her Cal already has the chocks under one arm and a red fire bottle in the other hand.",
+      "Panel 3 — The hurt fighter hits the deck on one wheel. The left leg folds, the wing drops, and it slews sideways across the landing track in a sheet of orange sparks.",
+      "Panel 4 — Stillness. The wreck lies crooked, smoking. Malk, at left, throws up a flat hand. Cal has stopped with his toes exactly on the white line and spreads his arms: see? Another deck hand, a very tall boy in thick glasses, has gone one step past him.",
+      "Panel 5 — Under the wing a cracked metal cell spits white vapor and its lamp turns from white to RED. Quill, at left, is only starting to point. Cal has let go of everything, chocks in midair, both hands flat in the tall boy's back, throwing him clear. He's looking straight at the red lamp."
     ],
     "dialogueInline": [
       {
         "handle": "@crimson.malk",
         "speaker": "Malk",
-        "text": "Recovery deck clear. Nobody crosses white until I call it."
+        "text": "Clear the landing track! Nobody crosses the white line till I say.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@crimson.quill",
         "speaker": "Quill",
-        "text": "Left gear is lying. Missile two won't safe."
+        "text": "His left wheel's no good, and he's still got a live missile under there.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@crimson.cal",
         "speaker": "Cal",
-        "text": "Of course it won't."
+        "text": "Of course he does.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@crimson.malk",
         "speaker": "Malk",
-        "text": "Cal, wait."
+        "text": "Cal, wait.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@crimson.cal",
         "speaker": "Cal",
-        "text": "I am waiting."
+        "text": "I am waiting.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@crimson.quill",
         "speaker": "Quill",
-        "text": "Power cell—"
+        "text": "Power cell—",
+        "subtext": "Panel 5"
       },
       {
         "handle": "@crimson.cal",
         "speaker": "Cal",
-        "text": "Back!"
+        "text": "Back!",
+        "subtext": "Panel 5"
       }
     ],
     "direction": [
       "cw-story",
       "cw-carrier-ops"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "The split second when Cal sees it and shoves. Everything on the page points to his hands.",
+      "readingFlow": "Quick and close at the top, down the slide of the crashing plane, then stop dead on Cal.",
+      "primaryPanel": 5,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper left."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "The middle band, slanting down from left to right, bleeding off both sides."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower left, 40 percent of the width."
+        },
+        {
+          "panel": 5,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower right, 60 percent of the width."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 2 carries the most lettering (2 balloons, Quill then Cal); leave calm space above the heads for it. Panel 3 stays silent. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "RFCW_I01_P10",
@@ -608,60 +1043,109 @@
       "C_cw_quill",
       "C_cw_cal"
     ],
-    "summary": "The power cell detonates locally, injuring Cal and blocking the recovery track with a burning airframe; Malk has to close half the deck while aircraft are already outside the ship.",
+    "summary": "The power cell blows, and Cal is badly hurt. The wreck lies across the landing track, and seven aircraft are still outside.",
     "continuityFrom": "RFCW_I01_P09",
     "panelPlan": [
-      "Panel 1: The vent becomes a contained but violent flash beneath the wing. Safety barriers and deck suppression keep it from becoming a cinematic fireball.",
-      "Panel 2: Cal is thrown against the deck edge. Quill and another crew member drag him clear while Malk keeps the rest of the crew from rushing in.",
-      "Panel 3: Overhead suppression floods the damaged fighter. The collapsed gear leaves the aircraft diagonally across the recovery track, physically showing why the deck is closed.",
-      "Panel 4: Malk checks Cal only long enough to see he is breathing, then hands him to a medical team arriving from the service spine.",
-      "Panel 5: She looks up at the recovery board: eleven aircraft currently outside, each with a fuel clock now running against a closed track."
+      "Panel 1 — A hard white flash under the wing, contained by a steel barrier that has sprung up from the deck. Cal is a dark shape thrown sideways. Malk, near left, has both arms out, holding back three people who want to run in.",
+      "Panel 2 — Foam comes down thick and white. Quill, at left, has dragged Cal clear by his harness and kneels over him, one bare hand each side of his face, lenses hanging off one ear. His suit is scorched. His eyes find her.",
+      "Panel 3 — Two medics in white lift Cal onto a stretcher; one freckled hand hangs over the side. Malk, at left, grips Quill's shoulder without looking away from the wreck.",
+      "Panel 4 — Malk and Quill side by side, small, in front of the whole mess: a broken fighter lying slantwise under a hill of foam, right across the landing track. There's no way around it.",
+      "Panel 5 — Malk, at left, at the deck phone, looks out through the open doors. Seven small lights are circling, far away in the black."
     ],
     "dialogueInline": [
       {
         "handle": "@crimson.malk",
         "speaker": "Malk",
-        "text": "Hold positions! Suppression first."
+        "text": "Stay where you are! Let the foam get it first.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@crimson.quill",
         "speaker": "Quill",
-        "text": "Renn. Look at me."
+        "text": "Cal. Renn. Look at me.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@crimson.cal",
         "speaker": "Cal",
-        "text": "I'm looking."
+        "text": "I'm looking.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@crimson.malk",
         "speaker": "Malk",
-        "text": "Medical has him. Quill, can we move the wreck?"
+        "text": "They've got him, Marta. Can we move that wreck?",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@crimson.quill",
         "speaker": "Quill",
-        "text": "Not until the cell is cold."
+        "text": "Not till it cools down. It could go off again.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@crimson.malk",
         "speaker": "Malk",
-        "text": "Flight Ops, recovery track is closed."
+        "text": "Flight Ops, nobody can land. The track's blocked.",
+        "subtext": "Panel 5"
       },
       {
         "speaker": "FLIGHT OPS",
-        "text": "We have eleven outside."
+        "text": "We've got seven out there.",
+        "subtext": "Panel 5"
       },
       {
         "handle": "@crimson.malk",
         "speaker": "Malk",
-        "text": "I know."
+        "text": "Tell them to save their fuel. This'll take a while.",
+        "subtext": "Panel 5"
       }
     ],
     "direction": [
       "cw-story",
       "cw-carrier-ops"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "grid",
+      "visualPriority": "Quill on her knees with Cal's head in her hands, and the white foam falling like snow.",
+      "readingFlow": "The flash at the top, then the big quiet panel, then the row of three at the bottom getting back to work.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper 28 percent of the page, stopping short of the right edge, jagged along its lower border."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Middle left, 65 percent of the width and 40 percent of the height."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Middle right, tall and narrow."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1 has Malk's shout. Panel 2 keeps two small balloons with plenty of white foam around them; let it be quiet. In panel 5 Malk and Flight Ops trade three lines; Flight Ops is a voice from the phone. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Boy from Morrowline Two (panel 5)."
+      }
+    }
   },
   {
     "id": "RFCW_I01_P11",
@@ -678,57 +1162,105 @@
       "C_cw_nyr",
       "C_cw_cal"
     ],
-    "summary": "Nyr stabilizes Cal and the recovered pilot while refusing pressure to rush either case; the carrier's operational crisis enters medical as injured people, not aircraft counts.",
+    "summary": "Dr. Nyr grounds the hurt pilot. Then she tells Cal he's burned on the inside, where he can't feel it yet, and asks him to stay awake and talk to her.",
     "panelPlan": [
-      "Panel 1: Medical receives Cal and the fighter pilot simultaneously. Nyr directs two teams without drama, cutting away Cal's scorched deck layer.",
-      "Panel 2: The pilot tries to sit up and asks about returning to flight. Nyr pushes them back with one hand while reading neural and pressure data.",
-      "Panel 3: Cal wakes briefly, disoriented, and asks whether the track is open before asking about himself.",
-      "Panel 4: Nyr answers the medical question he did not ask. A monitor shows internal injuries more serious than his alert expression suggests.",
-      "Panel 5: An operations message requests fit status on the pilot. Nyr marks the pilot grounded and turns the display face-down."
+      "Panel 1 — The medical bay, clean and white with dark-blue floors. Two beds side by side. On the left bed a stocky pilot with a bandaged ear has swung his feet to the floor and is reaching for his boots. Nyr, between the beds, hair tied back, plants one finger on his chest.",
+      "Panel 2 — Cal in the right-hand bed, propped up, soot on his freckles, more worried about the deck than himself. Beyond him the pilot sits back down. Nyr's voice.",
+      "Panel 3 — Nyr, at left, has sat down on the edge of Cal's bed so her face is level with his, and has hold of his good hand. She tells him straight. Cal listens with his head on one side, the smile still there and nothing behind it now. Quiet blue room; one white lamp.",
+      "Panel 4 — Nyr standing with her back to us, a wall phone at her ear. She's looking at the pilot's empty boots, which she's holding."
     ],
     "dialogueInline": [
       {
-        "handle": "@crimson.cal",
-        "speaker": "Cal",
-        "text": "Deck open?"
-      },
-      {
-        "handle": "@crimson.nyr",
-        "speaker": "Nyr",
-        "text": "No."
-      },
-      {
-        "handle": "@crimson.cal",
-        "speaker": "Cal",
-        "text": "That's bad."
-      },
-      {
-        "handle": "@crimson.nyr",
-        "speaker": "Nyr",
-        "text": "Renn, you have internal burns and a pressure injury. Stay with me."
-      },
-      {
         "speaker": "PILOT",
-        "text": "I can go back out."
+        "text": "I can go back out.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@crimson.nyr",
         "speaker": "Nyr",
-        "text": "No, you can stand up. Those are different findings."
+        "text": "You can stand up, and I'm very happy for you. Sit down.",
+        "subtext": "Panel 1"
       },
       {
-        "speaker": "MEDICAL SYSTEM",
-        "text": "Flight status requested."
+        "handle": "@crimson.cal",
+        "speaker": "Cal",
+        "text": "Is the deck open?",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@crimson.nyr",
         "speaker": "Nyr",
-        "text": "Denied."
+        "text": "No.",
+        "subtext": "Panel 2"
+      },
+      {
+        "speaker": "Cal",
+        "text": "That's bad.",
+        "handle": "@crimson.cal",
+        "subtext": "Panel 2"
+      },
+      {
+        "handle": "@crimson.nyr",
+        "speaker": "Nyr",
+        "text": "Renn, you're burned on the inside, where you can't feel it yet. I want you to stay awake and talk to me.",
+        "subtext": "Panel 3"
+      },
+      {
+        "speaker": "VOICE ON THE PHONE",
+        "text": "Doctor, Flight Ops wants to know when that pilot can fly.",
+        "subtext": "Panel 4"
+      },
+      {
+        "handle": "@crimson.nyr",
+        "speaker": "Nyr",
+        "text": "Not today.",
+        "subtext": "Panel 4"
       }
     ],
     "direction": [
       "cw-story"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "quiet",
+      "visualPriority": "Nyr's calm face over Cal, and the good cheer he can still manage.",
+      "readingFlow": "The pair at the top is comedy; the wide middle panel turns it; the last small panel shuts the door.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, 60 percent of the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The middle 45 percent of the page, bleeding off both sides."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower right, 45 percent of the width, set in from the edge with white page to its left."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "white page at the lower left, beside the last panel",
+          "purpose": "silence after what Cal has been told"
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 3 carries the most lettering (1 balloon, Nyr); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Vessa Nyr (panel 2), Boy from Morrowline Two (panel 4)."
+      }
+    }
   },
   {
     "id": "RFCW_I01_P12",
@@ -747,55 +1279,103 @@
       "C_cw_malk",
       "C_cw_rooke"
     ],
-    "summary": "With the recovery track blocked, Neral sees the crisis as fuel arithmetic: eleven aircraft are outside, three need the deck soon, and the nearest alternate cannot take them in time.",
+    "summary": "Three of the fighters are nearly out of fuel, and the only deck they can reach has a wreck across it. Malk needs nine minutes. Rooke hears it on the bridge.",
     "panelPlan": [
-      "Panel 1: Flight Operations display now centers fuel clocks rather than enemy tracks. Three timers have shifted amber.",
-      "Panel 2: Neral asks Malk for a recovery estimate; her answer comes from the deck where crews are cooling the wreck before moving it.",
-      "Panel 3: An operator plots the nearest compatible alternate deck. The transit time visibly exceeds the amber aircraft's remaining safe fuel.",
-      "Panel 4: Rooke enters and studies the same clocks without asking for a prettier summary.",
-      "Panel 5: Neral overlays the convoy: Wayfarer Three is still drifting toward unsafe space while Shaw remains docked to Morrowline."
+      "Panel 1 — Exterior. Six small fighters and one blunt white boat hang in the black around the convoy, spread wide, engines throttled down to sparks to save fuel. Beyond them the great red-and-black carrier, her deck doors open on a square of white light with a black smear of wreck across it.",
+      "Panel 2 — Neral in Flight Ops, at left, forehead on the glass, talking down to the deck on a hand phone. Far below, Malk stands by the foam-covered wreck with a phone at her own ear, one palm held near the metal to feel the heat.",
+      "Panel 3 — The young controller with the buzz cut and red headset pulls three plastic counters away from the other four on her desk. They're the ones nearly dry. She looks up at Neral.",
+      "Panel 4 — Rooke on the bridge, handset close to her mouth, her other hand spread on the rail.",
+      "Panel 5 — Split down the middle by a thin white gutter: Neral at left in the lamplight of Flight Ops, Rooke at right on the dark bridge, both with handsets, both looking down at the same wreck from two different windows."
     ],
     "dialogueInline": [
       {
         "handle": "@crimson.neral",
         "speaker": "Neral",
-        "text": "Rhea, I need a number."
+        "text": "Rhea, how long?",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@crimson.malk",
         "speaker": "Malk",
-        "text": "You need a cold power cell. Best number is nine minutes."
+        "text": "Nine minutes, if I'm lucky. I can't rush a thing that wants to blow up.",
+        "subtext": "Panel 2"
       },
       {
         "speaker": "CONTROLLER",
-        "text": "Three aircraft hit minimum in seven."
+        "text": "Three of ours are nearly dry. The rest aren't far behind.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@crimson.rooke",
         "speaker": "Rooke",
-        "text": "Alternate deck?"
+        "text": "Can they land anywhere else?",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@crimson.neral",
         "speaker": "Neral",
-        "text": "Fourteen minutes away for the fastest three."
+        "text": "There's one deck out here, and it's farther than their fuel.",
+        "subtext": "Panel 5"
       },
       {
         "handle": "@crimson.rooke",
         "speaker": "Rooke",
-        "text": "So we have no alternate."
+        "text": "And mine's got a wreck lying across it.",
+        "subtext": "Panel 5"
       },
       {
         "handle": "@crimson.neral",
         "speaker": "Neral",
-        "text": "No."
+        "text": "It's still the only one they can reach, Captain.",
+        "subtext": "Panel 5"
       }
     ],
     "direction": [
       "cw-story",
       "cw-carrier-ops",
       "cw-ember-burden"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "Seven planes circling in the dark with nowhere to come down.",
+      "readingFlow": "The circling planes at the top, then left to right through the small panels, ending on two people who can only hear each other.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Upper half of the page, bleeding off the top and both sides."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Under it, left third."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Under it, middle third."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Under it, right third."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom strip, 70 percent of the width, set to the right."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 5 carries the most lettering (3 balloons, Neral then Rooke); leave calm space above the heads for it. Panel 1 stays silent. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "RFCW_I01_P13",
@@ -814,54 +1394,95 @@
       "C_cw_korr",
       "C_cw_hart"
     ],
-    "summary": "Shaw evacuates the worst casualties from Morrowline and confirms that Wayfarer Three, carrying hundreds of civilians, will drift beyond the verified green volume unless a tug can hold it soon.",
+    "summary": "Shaw's boat is full, and twelve people have to stay behind on Morrowline. He promises to come back. The tug holding Wayfarer Three is failing, so Korr and Hart guard it.",
     "panelPlan": [
-      "Panel 1: Shaw's rear lock fills with injured civilians from Morrowline; the rescue craft is at capacity, forcing him to close the hatch on people who must wait for the next trip.",
-      "Panel 2: Exterior: Wayfarer Three has visibly crossed closer to the last green beacon. A small civilian tug is attached but its drive is stuttering.",
-      "Panel 3: Korr flies close to the tug while Hart scans its failing power signature.",
-      "Panel 4: Shaw undocks from Morrowline and has to choose between returning casualties to Warden or helping Wayfarer; he keeps the casualties aboard and heads carrierward because they cannot wait.",
-      "Panel 5: Hart watches the powerless passenger transport continue drifting as the green beacon recedes behind it."
+      "Panel 1 — Looking up through the hatch from inside Shaw's boat. Around the rim, packed close, twelve frightened people in cheap orange and blue emergency suits look down, one with a hand stretched out. In the foreground Shaw's long arm reaches up to the hatch wheel. Behind him the boat is crammed with the wounded, knee to knee. A child's shoe has dropped through the hatch onto his sleeve. He is looking each of the twelve in the face.",
+      "Panel 2 — Exterior. A small orange tug strains at a cable on Wayfarer Three's nose, the long white ship ten times her size. The tug's engine flickers. Hart's fighter slides along beside it.",
+      "Panel 3 — Korr in her cockpit, head back, looking for the lamp and finding it a long way behind her.",
+      "Panel 4 — Hart, at left, twisted around in his straps, squinting back at one small GREEN light. In a slanted half beside him, Korr drops her fighter down over the little orange tug like a hen on an egg."
     ],
     "dialogueInline": [
       {
         "handle": "@crimson.shaw",
         "speaker": "Shaw",
-        "text": "Morrowline, that's my pressure limit. I have to close."
+        "text": "That's all I can carry. I've got to shut the door.",
+        "subtext": "Panel 1"
       },
       {
         "speaker": "CIVILIAN COMMS",
-        "text": "There are still twelve here."
+        "text": "There's twelve of us still here!",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@crimson.shaw",
         "speaker": "Shaw",
-        "text": "I know. I'm coming back."
+        "text": "I counted. I'm coming back for you.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@crimson.hart",
         "speaker": "Hart",
-        "text": "Wayfarer's tug is losing drive."
+        "text": "That little tug can't hold Wayfarer. Its engine's quitting.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@crimson.korr",
         "speaker": "Korr",
-        "text": "How long to red?"
+        "text": "Never mind the tug. Where's her last light?",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@crimson.hart",
         "speaker": "Hart",
-        "text": "Seventeen minutes. Less if the drift increases."
+        "text": "Seventeen minutes off. Less, if she keeps picking up speed.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@crimson.korr",
         "speaker": "Korr",
-        "text": "Warden, Wayfarer needs a real tow now."
+        "text": "Warden, that tug's all she's got. We're going to sit on it.",
+        "subtext": "Panel 4"
       }
     ],
     "direction": [
       "cw-story",
       "cw-combat-clarity"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "Shaw's hand on the hatch, and twelve faces on the wrong side of it.",
+      "readingFlow": "The tall door first, on the left; then the right column from top to bottom.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Tall panel, the left half of the page, full height."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Right column, middle."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1 carries the most lettering (3 balloons, Shaw then CIVILIAN COMMS); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "RFCW_I01_P14",
@@ -880,53 +1501,61 @@
       "C_cw_rooke",
       "C_cw_neral"
     ],
-    "summary": "A larger unmarked raider group appears inbound while the deck is compromised; Neral presents the clean military answer—pull the carrier outward—but shows Rooke exactly who that choice strands.",
+    "summary": "Seven more raiders are coming. Pulling back would save the ship. It would lose two pilots, everybody on Wayfarer, and the twelve Shaw left behind. Rooke makes Neral say all of it.",
     "panelPlan": [
-      "Panel 1: Tactical display adds seven inbound unmarked contacts from the same vector as the earlier raider transmission.",
-      "Panel 2: Neral overlays a withdrawal vector for Crimson Warden that restores maneuver room and keeps the carrier outside the incoming strike envelope.",
-      "Panel 3: The same display shows the consequence: the recovering fighters' approach lengthens beyond two fuel clocks, and Wayfarer Three continues drifting toward red.",
-      "Panel 4: Rooke asks for the operational result, not whether withdrawal is 'safe.' Neral answers without softening it.",
-      "Panel 5: Close on Rooke looking at three different clocks: raider arrival, fighter minimum fuel, Wayfarer drift."
+      "Panel 1 — The bridge. The tactical officer, a heavy-browed woman with cropped red hair, sets seven little gray blocks down on the edge of the table, one after another.",
+      "Panel 2 — Neral at the glass in Flight Ops, tie pulled loose, phone in his fist, drawing a line on the window with his knuckle: straight back, away from everyone.",
+      "Panel 3 — Exterior: two of the circling fighters, seen from behind, their engine sparks guttering. The carrier is a long way off.",
+      "Panel 4 — From above. Rooke stands over the table, both hands flat on it, the red block between them. To one side lie the white block of Wayfarer, a tiny orange one, and twelve paper clips that somebody has counted out. Seven gray blocks wait at the edge. She doesn't move any of them. Neral's voice comes from the handset lying by her hand.",
+      "Panel 5 — Neral, close, in profile at the dark glass at left, saying it as gently as he can. Far below him, the white square of the deck."
     ],
     "dialogueInline": [
       {
         "speaker": "TACTICAL",
-        "text": "Seven new contacts. Same emissions family as the cutters."
+        "text": "Seven more of them, coming from the way that last one ran.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@crimson.neral",
         "speaker": "Neral",
-        "text": "If we pull coreward now, they have to chase us through our guns."
+        "text": "If we back off now, they have to come at us straight through our guns. It's what I'd teach.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@crimson.rooke",
         "speaker": "Rooke",
-        "text": "And the deck queue?"
+        "text": "And my pilots?",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@crimson.neral",
         "speaker": "Neral",
-        "text": "Two aircraft miss us by eight minutes."
+        "text": "Two of them run dry on the way.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@crimson.rooke",
         "speaker": "Rooke",
-        "text": "Wayfarer?"
+        "text": "And Wayfarer?",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@crimson.neral",
         "speaker": "Neral",
-        "text": "The tug can't hold it without cover."
+        "text": "The tug won't last without Korr sitting on it.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@crimson.rooke",
         "speaker": "Rooke",
-        "text": "And what does that cost us, Dax?"
+        "text": "Say the rest of it, Dax.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@crimson.neral",
         "speaker": "Neral",
-        "text": "We preserve the carrier by leaving people behind."
+        "text": "We'd keep the ship. We'd lose two pilots, everybody on Wayfarer, and the twelve that Shaw left behind.",
+        "subtext": "Panel 5"
       }
     ],
     "direction": [
@@ -934,7 +1563,48 @@
       "cw-ember-burden",
       "cw-combat-clarity"
     ],
-    "promptIncludeFactions": true
+    "promptIncludeFactions": true,
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "Rooke alone at the table with the painted blocks, being told exactly what each choice costs.",
+      "readingFlow": "The small alarm at upper left, the argument down the left side, then across to the big picture of Rooke.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper left."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Left, second."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Left, third."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Right 60 percent of the page, from the top edge down to three quarters of the height."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom strip, the full page width."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 4 carries the most lettering (3 balloons, Rooke then Neral); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Imani Rooke (panel 3), Dax Neral (panels 3 and 4)."
+      }
+    }
   },
   {
     "id": "RFCW_I01_P15",
@@ -953,55 +1623,103 @@
       "C_cw_rooke",
       "C_cw_neral"
     ],
-    "summary": "Rooke chooses to hold Crimson Warden in the dangerous position long enough to recover its aircraft and finish the civilian tow, accepting the risk without pretending the decision is noble or free.",
+    "summary": "Rooke asks if she'll still have a way out. Neral doesn't like staying, and neither does she. They stay, and Shaw's going back for his twelve.",
     "continuityFrom": "RFCW_I01_P14",
     "panelPlan": [
-      "Panel 1: Rooke asks one final practical question: whether holding position still leaves a maneuver option if the raiders break through.",
-      "Panel 2: Navigation marks a narrow retreat vector that remains possible for another eleven minutes, then worsens as corridor stress shifts.",
-      "Panel 3: Neral waits. Nobody around them performs agreement or dissent for the reader.",
-      "Panel 4: Rooke gives the order in plain language. The bridge immediately turns it into work: tactical retasks batteries, flight ops changes recovery sequence, helm holds position.",
-      "Panel 5: Exterior bottom panel: Crimson Warden stops its coreward drift and holds beside the green beacon line while the damaged convoy remains between it and the unsafe dark."
+      "Panel 1 — Rooke, at left, across the table from the navigation officer with the gray ponytail. He lays a pencil behind the red block to show the gap that's still open.",
+      "Panel 2 — Rooke with the handset, looking at nothing. She asks him with one word: his name.",
+      "Panel 3 — Neral at the glass in Flight Ops, eyes closed, relieved to have been asked and sorry about the answer.",
+      "Panel 4 — Close on Rooke's hand setting the red block down again, firmly, right beside the white one. Behind it, out of focus, every head on the bridge has come up. Her voice fills the panel.",
+      "Panel 5 — Exterior. Crimson Warden, dark red and scarred, brakes to a stop beside the GREEN lamps with her whole long side turned to the black. In her shelter: the yellow freighter, the white liner, the tiny orange tug. Neral's voice from off the panel."
     ],
     "dialogueInline": [
       {
         "handle": "@crimson.rooke",
         "speaker": "Rooke",
-        "text": "If we hold, do I still have a way out?"
+        "text": "If we stay, do I still have a way out?",
+        "subtext": "Panel 1"
       },
       {
         "speaker": "NAVIGATION",
-        "text": "For eleven minutes. After that I stop promising."
+        "text": "Till they get around behind us. After that, no.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@crimson.rooke",
         "speaker": "Rooke",
-        "text": "Dax?"
+        "text": "Dax?",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@crimson.neral",
         "speaker": "Neral",
-        "text": "I don't like it."
+        "text": "I don't like it.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@crimson.rooke",
         "speaker": "Rooke",
-        "text": "Neither do I."
+        "text": "Neither do I.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@crimson.rooke",
         "speaker": "Rooke",
-        "text": "Hold position. Keep the recovery track open. Rescue continues."
+        "text": "We stay. Tell Malk I need that deck back. And tell Shaw he's going back for his twelve.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@crimson.neral",
         "speaker": "Neral",
-        "text": "Flight Ops copies."
+        "text": "I'll tell them both.",
+        "subtext": "Panel 5"
       }
     ],
     "direction": [
       "cw-story",
       "cw-ember-burden"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "quiet",
+      "visualPriority": "Rooke picking up the red block and setting it down exactly where it was.",
+      "readingFlow": "Four even panels, two by two, plain as a held breath, then the ship standing still along the bottom.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "quiet",
+          "scale": "small",
+          "placement": "Top left."
+        },
+        {
+          "panel": 2,
+          "role": "quiet",
+          "scale": "small",
+          "placement": "Top right."
+        },
+        {
+          "panel": 3,
+          "role": "quiet",
+          "scale": "small",
+          "placement": "Middle left."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "medium",
+          "placement": "Middle right."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Lower 40 percent of the page, bleeding off both sides and the foot."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1 carries the most lettering (2 balloons, Rooke then NAVIGATION); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Imani Rooke (panel 3), Dax Neral (panel 5)."
+      }
+    }
   },
   {
     "id": "RFCW_I01_P16",
@@ -1018,55 +1736,97 @@
       "C_cw_malk",
       "C_cw_quill"
     ],
-    "summary": "Malk and Quill turn Rooke's decision into physical labor, cooling, jacking and dragging the wreck just far enough to create a narrow emergency recovery lane.",
+    "summary": "Malk is four meters short of a landing lane. The crew drags the hot wreck aside with tractors and chains, nearly loses it, and gets her the four meters.",
     "panelPlan": [
-      "Panel 1: The damaged fighter remains diagonally across the recovery track, suppression foam steaming. Malk marks the minimum corridor the first low-fuel aircraft needs.",
-      "Panel 2: Quill tests the power cell temperature manually with a probe and finally gives permission to move the wreck.",
-      "Panel 3: Deck tractors attach from two angles while crew place skids under the collapsed gear. The movement is slow and ugly, not a magical cleanup.",
-      "Panel 4: One tractor slips; the wreck pivots dangerously toward the service spine. Malk freezes the operation and resets the pull geometry.",
-      "Panel 5: They gain just enough space for a narrow recovery lane. Malk looks at the approach marker, then at the amber fuel clock."
+      "Panel 1 — Malk, at left, paces heel to toe along the deck beside the foam-covered wreck, arms out like a tape measure, and runs out of room. Quill crouches by the smoking wing root, not looking up.",
+      "Panel 2 — Close on Quill with her glove off, holding a long metal probe against the scorched cell. She lays the back of her bare hand on it and nods.",
+      "Panel 3 — Two blue tractors haul on chains at the wreck from two angles. Deck crew in white-and-blue suits, backs bent, shove greased steel plates under the broken leg. Foam slides off the wing. Malk walks backward in front of it all with her palms up, drawing it toward her.",
+      "Panel 4 — A chain snaps loose. The wreck's tail swings; people dive. Malk, at left, has both fists crossed over her head, shouting.",
+      "Panel 5 — The wreck has stopped, shoved up against the wall. Beside it runs one narrow clear strip of deck, wet and shining. Quill sits down on a tool chest with a grunt. Malk is already looking out of the open door."
     ],
     "dialogueInline": [
       {
         "handle": "@crimson.malk",
         "speaker": "Malk",
-        "text": "I don't need the deck. I need four meters of it."
+        "text": "I don't need all of it. I'm four meters short.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@crimson.quill",
         "speaker": "Quill",
-        "text": "You get four when this cell stops cooking."
-      },
-      {
-        "handle": "@crimson.malk",
-        "speaker": "Malk",
-        "text": "Temperature?"
+        "text": "You'll get them when this thing stops cooking.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@crimson.quill",
         "speaker": "Quill",
-        "text": "Ugly. Not murderous."
+        "text": "Cool enough now. Go ahead and pull.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@crimson.malk",
         "speaker": "Malk",
-        "text": "I'll take ugly."
+        "text": "Pull. Easy.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@crimson.malk",
         "speaker": "Malk",
-        "text": "Pull two, stop. Stop. Reset your angle."
+        "text": "Stop! It's swinging. Stop, and come at it from the other side.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@crimson.quill",
         "speaker": "Quill",
-        "text": "There's your four meters."
+        "text": "There's your four meters.",
+        "subtext": "Panel 5"
       }
     ],
     "direction": [
       "cw-story",
       "cw-carrier-ops"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "freeform",
+      "visualPriority": "Muscle: tractors, chains and forty people moving a dead airplane.",
+      "readingFlow": "Two tight panels at the top, then the long dragging picture, the jolt, and the bare strip of deck at the end.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, 60 percent of the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The middle 40 percent of the page, tilted, bleeding off both sides."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower left, tilted the other way."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, level and calm, 55 percent of the width."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1 carries the most lettering (2 balloons, Malk then Quill); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp."
+      }
+    }
   },
   {
     "id": "RFCW_I01_P17",
@@ -1085,49 +1845,100 @@
       "C_cw_korr",
       "C_cw_hart"
     ],
-    "summary": "Korr compresses the fighters into a defensive bubble around the rescue and tow effort, deliberately giving up chances to chase raiders so every maneuver protects a civilian task.",
+    "summary": "Korr keeps the fighters in a tight ring around the tug instead of chasing. The tug's engine stops. Hart spots a raider coming from below, and Korr gives it to him.",
     "panelPlan": [
-      "Panel 1: Establish clear geometry: Wayfarer Three and its failing tug near the beacon edge, rescue craft carrierward, Korr's fighters in a tight arc, raiders approaching from one side, Crimson Warden beyond.",
-      "Panel 2: A raider darts toward the tug; Korr angles across it while assigning Hart to the opposite side of the bubble.",
-      "Panel 3: Hart fires only when the raider crosses into the tow lane, damaging it enough to break off.",
-      "Panel 4: Another raider flees outward. Hart does not pursue this time; he immediately returns his nose toward the tug.",
-      "Panel 5: The tug's power flickers. Hart notices a raider lining up a shot from below the passenger transport."
+      "Panel 1 — Exterior from above. Wayfarer Three, long and white with lit windows, creeps behind the straining orange tug. Six blue Fleet fighters fly in a tight ring close around them, noses outward. One raider is veering off, smoking. The last GREEN lamp stands at the left edge. At lower right, under the white ship where the ring can't see it, a gray raider is sliding in.",
+      "Panel 2 — Korr, unhurried, head turning, checking everybody.",
+      "Panel 3 — Hart, at left, elbows in, another fighter's wingtip filling his side window. Korr's voice answers him.",
+      "Panel 4 — The tug's cramped cabin. The skipper, a round woman in a knitted red cap, one boot already drawn back, talks into the radio.",
+      "Panel 5 — Hart looks straight down between his own knees through the floor glass, and there's the raider. Korr, on the radio, uses his first name."
     ],
     "dialogueInline": [
       {
         "handle": "@crimson.korr",
         "speaker": "Korr",
-        "text": "Nobody chases. They leave the bubble, they stop being our problem."
+        "text": "Stay in close around the tug, all of you. If they run, let them.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@crimson.hart",
         "speaker": "Hart",
-        "text": "Bubble's getting small."
+        "text": "We're getting awfully close together.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@crimson.korr",
         "speaker": "Korr",
-        "text": "That's why it's defensible."
+        "text": "Get used to it. I can see everybody from here.",
+        "subtext": "Panel 3"
       },
       {
         "speaker": "TUG COMMS",
-        "text": "Drive is dropping again."
+        "text": "There goes the engine again. Give me a second, I've got to go kick it.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@crimson.hart",
         "speaker": "Hart",
-        "text": "Contact low, moving on the tug."
+        "text": "There's one underneath, going for the tug!",
+        "subtext": "Panel 5"
       },
       {
         "handle": "@crimson.korr",
         "speaker": "Korr",
-        "text": "You have it. Keep the tow alive."
+        "text": "He's yours, Milo.",
+        "subtext": "Panel 5"
       }
     ],
     "direction": [
       "cw-story",
       "cw-combat-clarity"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "The little ring of fighters around the tug and the white ship. The reader must see at a glance who's guarding whom.",
+      "readingFlow": "From Korr at the top, around the ring of fighters, down to the raider creeping up from below, then the insets at the foot.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Full page. Wayfarer Three lies across the center, the orange tug at her nose on the left; the lamps run down the left edge and the raider rises from the lower right corner."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Inset at the upper left.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Inset at the upper right.",
+          "insetOf": 1
+        },
+        {
+          "panel": 4,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Inset at the lower left.",
+          "insetOf": 1
+        },
+        {
+          "panel": 5,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Inset at the lower middle.",
+          "insetOf": 1
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 3 carries the most lettering (2 balloons, Hart then Korr); leave calm space above the heads for it. Panel 1 stays silent. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Sena Korr (panel 3)."
+      }
+    }
   },
   {
     "id": "RFCW_I01_P18",
@@ -1146,60 +1957,115 @@
       "C_cw_korr",
       "C_cw_hart"
     ],
-    "summary": "Hart protects the failing tow exactly as ordered but takes a hit that kills his fighter's drive and throws him beyond the verified green volume, turning a correct decision into another rescue problem.",
+    "summary": "Hart puts his fighter between the raider and the tug, and takes the hit. His engine's gone, and he's sliding out past the lights. Korr tells him to eject.",
     "continuityFrom": "RFCW_I01_P17",
     "panelPlan": [
-      "Panel 1: The low raider fires at the civilian tug. Hart is already crossing the line of fire rather than making a last-second heroic lunge.",
-      "Panel 2: Hart destroys or deflects the shot but a second burst clips his drive section. His fighter yaws violently away from the tow lane.",
-      "Panel 3: Korr tries to reach him while maintaining the bubble; another raider forces her to break back toward Wayfarer.",
-      "Panel 4: Hart's controls go dark in sections. The nearest green beacon slides behind him as residual momentum carries him outward.",
-      "Panel 5: His transponder flickers. Hart triggers emergency separation while the fighter tumbles into visually darker, less stable space beyond the beacon line."
+      "Panel 1 — The orange tug fills the panel. The skipper in the red cap stares up through her windshield as Hart's fighter drops in right in front of her, broadside, covering her.",
+      "Panel 2 — Red fire hits Hart's fighter instead. The tail opens up in a burst of white and blue. The raider beyond is coming apart too.",
+      "Panel 3 — Hart's cockpit going dark a piece at a time, blue emergency light on his face. He looks scared, and he's trying his switches in the right order.",
+      "Panel 4 — Korr, wrenched sideways by her own turn, one hand thrown out toward the canopy as if she could catch him.",
+      "Panel 5 — Exterior. The broken fighter tumbles away, tiny, trailing sparks, past one last GREEN lamp and out. At the near left, Korr's helmet in profile, big and still. The canopy blows off the tumbling ship; a small white shape kicks free."
     ],
     "dialogueInline": [
       {
         "handle": "@crimson.hart",
         "speaker": "Hart",
-        "text": "Tug, move now."
+        "text": "Tug, move now.",
+        "subtext": "Panel 1"
       },
       {
         "speaker": "TUG COMMS",
-        "text": "We don't have—"
+        "text": "We don't have—",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@crimson.hart",
         "speaker": "Hart",
-        "text": "Move!"
+        "text": "Move!",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@crimson.korr",
         "speaker": "Korr",
-        "text": "Hart, break high."
+        "text": "Hart, pull up!",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@crimson.hart",
         "speaker": "Hart",
-        "text": "Drive's gone."
+        "text": "My engine's gone.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@crimson.korr",
         "speaker": "Korr",
-        "text": "Eject while I still have you."
+        "text": "Get out of it, while I can still see you.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@crimson.hart",
         "speaker": "Hart",
-        "text": "Beacon's dropping—"
+        "text": "I'm going out past the lights...",
+        "subtext": "Panel 5"
       },
       {
         "handle": "@crimson.korr",
         "speaker": "Korr",
-        "text": "Milo. Eject."
+        "text": "Milo. Eject.",
+        "subtext": "Panel 5"
       }
     ],
     "direction": [
       "cw-story",
       "cw-combat-clarity"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "freeform",
+      "visualPriority": "Hart's fighter spinning away into the dark, and the green lamp getting smaller.",
+      "readingFlow": "Fast and slanted from upper left to lower right, each panel smaller than the last until the wide black one at the foot.",
+      "primaryPanel": 5,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, 60 percent of the width, slanted."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right, slanted to match, overlapping panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Middle left."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Middle right."
+        },
+        {
+          "panel": 5,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower half of the page, bleeding off three sides, almost all black."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the black right half of the last panel",
+          "purpose": "the dark he is falling into, left empty"
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1 carries the most lettering (3 balloons, Hart then TUG COMMS); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Sena Korr (panel 2), Milo Hart (panel 5)."
+      }
+    }
   },
   {
     "id": "RFCW_I01_P19",
@@ -1217,66 +2083,129 @@
       "C_cw_rooke",
       "C_cw_shaw"
     ],
-    "summary": "Hart's transponder appears only intermittently beyond the green line; Shaw offers to take the recovery craft back out immediately, forcing Rooke to spend another sortie while the carrier itself is under threat.",
+    "summary": "Hart is alive out past the lights. Shaw can go for him or for the twelve, but not both. Rooke sends him for Hart first, and Shaw says he'll tell Morrowline himself.",
     "panelPlan": [
-      "Panel 1: Flight Operations displays Hart's track ending just beyond the green beacon line, with a weak emergency ping appearing and disappearing.",
-      "Panel 2: Shaw has returned with injured civilians and is still in his rescue suit when he enters the operations feed from the flight deck.",
-      "Panel 3: Neral points out that the rescue craft would have to launch through the narrow emergency lane before the low-fuel fighters recover.",
-      "Panel 4: Rooke asks Shaw how long they really have for pickup; he gives a short answer based on suit reserve and drift.",
-      "Panel 5: Rooke changes the recovery queue: one aircraft traps now, Shaw launches next, remaining aircraft hold. The decision makes every fuel clock tighter."
+      "Panel 1 — Flight Ops. Neral stands with an earpiece pressed in and a finger up for quiet. He has just caught it again.",
+      "Panel 2 — The deck. Shaw stands at the open rear door of his boat, helmet off, a wall phone at his ear. Behind him medics hand wounded people down the ramp. The child's shoe that fell from Morrowline's hatch lies on the step; he picks it up while he talks.",
+      "Panel 3 — Close on Shaw with the small shoe in his hand. Neral's voice comes out of the wall phone.",
+      "Panel 4 — Rooke on the bridge, at left of the panel, head bowed to the handset, eyes shut to hear better. Shaw's voice comes from it.",
+      "Panel 5 — Rooke, eyes open now. This order takes back the last one, and she doesn't hide from that. Neral's protest comes from the handset.",
+      "Panel 6 — Shaw pulls his helmet on with one hand, boat door closing behind him. He has set the little shoe on top of his instrument panel where he can see it."
     ],
     "dialogueInline": [
       {
         "handle": "@crimson.neral",
         "speaker": "Neral",
-        "text": "I have Hart for one ping in five."
+        "text": "Hart got out. I can hear his beacon about one time in five.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@crimson.shaw",
         "speaker": "Shaw",
-        "text": "That's enough to start toward him."
+        "text": "That's enough to find him. But I told twelve people I was coming back.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@crimson.neral",
         "speaker": "Neral",
-        "text": "You're full of casualties."
+        "text": "You've still got wounded aboard.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@crimson.shaw",
         "speaker": "Shaw",
-        "text": "Medical is unloading them now."
+        "text": "They're being carried off now. I can go either way, Captain. I can't go both.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@crimson.rooke",
         "speaker": "Rooke",
-        "text": "How long does Hart have?"
+        "text": "How long can each of them wait?",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@crimson.shaw",
         "speaker": "Shaw",
-        "text": "Suit says twenty-two. Drift says less."
+        "text": "Hart's got twenty-two minutes of air, and he's drifting. Morrowline's patched her leak. They can wait, if nobody shoots at them.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@crimson.rooke",
         "speaker": "Rooke",
-        "text": "Recover amber one. Launch rescue immediately after."
+        "text": "I know what I told you. Hart first. One plane lands, then you go, then the rest.",
+        "subtext": "Panel 5"
       },
       {
         "handle": "@crimson.neral",
         "speaker": "Neral",
-        "text": "That leaves two aircraft below reserve."
+        "text": "That leaves two of my pilots up there on nothing.",
+        "subtext": "Panel 5"
       },
       {
         "handle": "@crimson.rooke",
         "speaker": "Rooke",
-        "text": "I know."
+        "text": "Tell me which two, and keep them talking.",
+        "subtext": "Panel 5"
+      },
+      {
+        "handle": "@crimson.shaw",
+        "speaker": "Shaw",
+        "text": "I'll tell Morrowline myself.",
+        "subtext": "Panel 6"
       }
     ],
     "direction": [
       "cw-story",
       "cw-carrier-ops",
       "cw-ember-burden"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "grid",
+      "visualPriority": "Shaw on the deck with blood on his sleeves, asking to be in two places.",
+      "readingFlow": "A six-panel page, three rows of two, quick and even; the widest panel is the answer in the middle row at right.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Top left, narrow."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "medium",
+          "placement": "Top right, wide."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Middle left, wide."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Middle right, narrow."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom left, half the width."
+        },
+        {
+          "panel": 6,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom right, half the width."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 5 carries the most lettering (3 balloons, Rooke then Neral); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Dax Neral (panel 3), Toren Shaw (panel 4)."
+      }
+    }
   },
   {
     "id": "RFCW_I01_P20",
@@ -1294,55 +2223,102 @@
       "C_cw_cal",
       "C_cw_quill"
     ],
-    "summary": "While the ship commits to another rescue, Cal's injuries worsen beyond what Nyr can reverse; Quill arrives in time for a short, unsentimental goodbye before returning to the deck.",
+    "summary": "Nyr calls Quill up to the medical bay. Cal wakes long enough to ask about the track. Quill tells him it's open. Then he's gone.",
     "panelPlan": [
-      "Panel 1: Nyr works with a compact team around Cal as his internal readings deteriorate. The room remains controlled; there is no visual gore.",
-      "Panel 2: Quill arrives still wearing dirty maintenance gear after being summoned. Nyr gives her one clear look that tells her the situation before words do.",
-      "Panel 3: Cal is awake just enough to recognize Quill. He tries to ask about work again and cannot finish the sentence.",
-      "Panel 4: Quill answers the question anyway, telling him they made the four meters and the first aircraft is down.",
-      "Panel 5: Nyr watches Cal's monitor flatten into a stable final state after Quill's hand settles over his gloved wrist. The last panel is small and quiet, with no caption explaining the death."
+      "Panel 1 — The medical bay, very still. Nyr has come to the door herself, gloves off. She says the name and nothing else.",
+      "Panel 2 — Quill, at left, in the doorway in her filthy coveralls, foam still on her boots, half turned to go. Nyr has a hand on the door frame, in her way.",
+      "Panel 3 — Quill has pulled a stool up to Cal's bed and sits with her forearms on the mattress, greasy hand over his clean one. He is gray under the freckles. He gets one word out. She leans in and gives him the news from the deck as if it were any other day.",
+      "Panel 4 — Only the hands: Quill's, scarred and black with grease, still holding Cal's. His fingers have let go."
     ],
     "dialogueInline": [
       {
         "handle": "@crimson.nyr",
         "speaker": "Nyr",
-        "text": "Marta."
+        "text": "Marta.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@crimson.quill",
         "speaker": "Quill",
-        "text": "How bad?"
+        "text": "I've got to get back down there.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@crimson.nyr",
         "speaker": "Nyr",
-        "text": "Bad enough that you should stay."
+        "text": "Not this minute, you don't.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@crimson.cal",
         "speaker": "Cal",
-        "text": "Track—"
+        "text": "Track—",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@crimson.quill",
         "speaker": "Quill",
-        "text": "Open enough. First one's down."
+        "text": "Open enough. First one's down.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@crimson.cal",
         "speaker": "Cal",
-        "text": "Good."
+        "text": "Good.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@crimson.quill",
         "speaker": "Quill",
-        "text": "Yeah."
+        "text": "Yeah.",
+        "subtext": "Panel 4"
       }
     ],
     "direction": [
       "cw-story",
       "cw-aftermath"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "quiet",
+      "visualPriority": "Two hands on a white sheet.",
+      "readingFlow": "Left to right along the top, down to the wide middle, and stop at the last small panel.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "quiet",
+          "scale": "small",
+          "placement": "Upper left, a third of the width."
+        },
+        {
+          "panel": 2,
+          "role": "quiet",
+          "scale": "medium",
+          "placement": "Upper right, two thirds of the width."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The middle 45 percent of the page, stopping short of both sides, white page all around it."
+        },
+        {
+          "panel": 4,
+          "role": "quiet",
+          "scale": "small",
+          "placement": "Lower right, small, alone in white space."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "all the white page around panels 3 and 4",
+          "purpose": "quiet, with nothing in it"
+        }
+      ],
+      "lettering": {
+        "strategy": "Seven very short balloons. Keep them small and far apart. Cal's last word sits just above his face; Quill's last word is by itself in panel 4, in the white beside the hands."
+      }
+    }
   },
   {
     "id": "RFCW_I01_P21",
@@ -1360,51 +2336,59 @@
       "C_cw_rooke",
       "C_cw_neral"
     ],
-    "summary": "The raiders finally reach weapons range and a strike penetrates Crimson Warden's defense, rupturing a pressure boundary beside the flight deck just as Shaw needs to launch.",
+    "summary": "Two raiders get behind the carrier, and she's hit right beside the flight deck. Shaw's boat is still on it. Rooke orders the helm to hold the ship steady.",
     "panelPlan": [
-      "Panel 1: Tactical display shows Korr's defensive bubble holding but two raiders slip wide toward the carrier while its batteries are constrained by friendly traffic.",
-      "Panel 2: Crimson Warden fires a controlled defensive pattern; one raider breaks, the other launches before being disabled.",
-      "Panel 3: Exterior impact on the carrier's aft flight-deck side — localized armor rupture, not ship-destroying spectacle.",
-      "Panel 4: Bridge and flight ops shake. Damage-control display marks a pressure boundary near the service spine and partial power loss to the recovery track.",
-      "Panel 5: Neral looks at Rooke: Shaw is queued to launch, two fighters still low on fuel, and the deck has just gone dark in sections."
+      "Panel 1 — The bridge. The red-haired tactical officer, at left, half out of her chair, turns to Rooke, pointing straight behind them.",
+      "Panel 2 — Neral in Flight Ops, palm flat on the window, shouting into the phone. Two raiders and four blue fighters whirl together outside in one tangle.",
+      "Panel 3 — Exterior, close along the carrier's dark-red stern. A flash tears open a strip of armor plate just beside the bright mouth of the flight deck. White air blasts out in a long plume, with sheets of metal and one spinning toolbox. A raider is cartwheeling away in pieces beyond it. Rooke's voice from off the panel.",
+      "Panel 4 — The bridge lurches. A coffee cup slides off the table with the painted blocks. The damage-control officer, a big man with a gray beard, hangs on to a rail and shouts from a wall phone.",
+      "Panel 5 — Rooke, at right of the panel, one hand on the helmsman's shoulder, already past being frightened. Neral's voice first, from the speaker at the left; then the damage man's. She holds the big ship still with her voice."
     ],
     "dialogueInline": [
       {
         "speaker": "TACTICAL",
-        "text": "Two contacts inside battery three."
+        "text": "Two of them got past our guns. They're behind us, Captain.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@crimson.neral",
         "speaker": "Neral",
-        "text": "Friendly rescue traffic blocks a full pattern."
+        "text": "You can't fire that way. My planes are in it.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@crimson.rooke",
         "speaker": "Rooke",
-        "text": "Fire a partial. Mind our traffic."
+        "text": "Shoot around them. Carefully.",
+        "subtext": "Panel 3"
       },
       {
         "speaker": "DAMAGE CONTROL",
-        "text": "Impact aft. Flight-deck service boundary. Pressure loss."
+        "text": "We're hit aft, next to the flight deck. We're losing air!",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@crimson.neral",
         "speaker": "Neral",
-        "text": "Shaw is still on deck."
+        "text": "Shaw's still on that deck.",
+        "subtext": "Panel 5"
       },
       {
         "handle": "@crimson.rooke",
         "speaker": "Rooke",
-        "text": "Can they isolate it?"
+        "text": "Can they seal it off?",
+        "subtext": "Panel 5"
       },
       {
         "speaker": "DAMAGE CONTROL",
-        "text": "Trying now."
+        "text": "They're trying.",
+        "subtext": "Panel 5"
       },
       {
         "handle": "@crimson.rooke",
         "speaker": "Rooke",
-        "text": "Keep the ship pointed where the deck needs it."
+        "text": "Hold her steady, helm. They can't launch him off a deck that's moving.",
+        "subtext": "Panel 5"
       }
     ],
     "direction": [
@@ -1412,7 +2396,48 @@
       "cw-ember-burden",
       "cw-combat-clarity"
     ],
-    "promptIncludeFactions": true
+    "promptIncludeFactions": true,
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "The hit: a bite out of the carrier's side, close to the lit deck.",
+      "readingFlow": "Small panels at the top left, the big impact at right, then along the shaking bottom row.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper left."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Left, under it."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Right 60 percent of the page, upper two thirds, bleeding off the top and right."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower left."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, wider."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 5 carries the most lettering (4 balloons, Neral then Rooke then DAMAGE CONTROL); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Imani Rooke (panel 3), Dax Neral (panel 5)."
+      }
+    }
   },
   {
     "id": "RFCW_I01_P22",
@@ -1430,60 +2455,121 @@
       "C_cw_quill",
       "C_cw_shaw"
     ],
-    "summary": "Malk and Quill isolate the damaged pressure boundary and manually restore the launch path while Shaw waits strapped into the rescue craft, every extra minute reducing Hart's survival time.",
+    "summary": "Malk and Quill get power back to one lane, for one launch. Malk sends Shaw out after Hart.",
     "panelPlan": [
-      "Panel 1: Service corridor near the deck vents atmosphere toward a sealed emergency door. Malk, Quill and damage-control crew work from the safe side in emergency hoods.",
-      "Panel 2: Quill identifies a severed power trunk feeding the launch restraint and chooses a temporary bypass rather than a full repair.",
-      "Panel 3: Malk checks the pressure differential and orders one isolation door dogged manually; two crew strain on the mechanical wheel.",
-      "Panel 4: Cut to Shaw strapped into the rescue craft on the dim flight deck, watching Hart's intermittent ping and suit clock while the launch indicator remains red.",
-      "Panel 5: Power returns to one launch lane. Malk's gloved hand appears through the cockpit view, giving Shaw the launch signal."
+      "Panel 1 — A narrow steel passage, frost on red fire pipes, a wind of leaking air tugging at everything. Malk, at left, and Quill, both in clear emergency hoods, lean together on a big iron door wheel. Quill's face is wet and she lets it be.",
+      "Panel 2 — Quill's hands inside a torn wall panel, splitting a thick blue cable with a hooked knife.",
+      "Panel 3 — Quill, at left, twists two bare copper ends together with pliers and answers over her shoulder. Malk, at right, holds the lamp for her.",
+      "Panel 4 — The flight deck, dark except for one lamp. Shaw, strapped in his cockpit, seen through the wide front glass, helmet on, hands in his lap. The small shoe is still on his instrument panel. A radio wire runs to his ear.",
+      "Panel 5 — White light bangs on along a single lane. Seen past Shaw's helmet: the very tall deck hand in thick glasses stands in the lane, arm swung down like an axe. Malk's voice is on the radio, and Shaw's glove is already forward."
     ],
     "dialogueInline": [
       {
         "handle": "@crimson.malk",
         "speaker": "Malk",
-        "text": "I need lane one. Nothing else."
+        "text": "You could have stayed with him, Marta.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@crimson.quill",
         "speaker": "Quill",
-        "text": "Lane one I can do. Not the whole bus."
+        "text": "He asked me about the track.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@crimson.malk",
         "speaker": "Malk",
-        "text": "Can you bypass it?"
+        "text": "I need one lane. That's all.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@crimson.quill",
         "speaker": "Quill",
-        "text": "For one launch."
-      },
-      {
-        "handle": "@crimson.shaw",
-        "speaker": "Shaw",
-        "text": "One is the number I need."
+        "text": "One lane I can do. The rest is fried.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@crimson.malk",
         "speaker": "Malk",
-        "text": "Pressure holding. Lane one live."
+        "text": "For how long?",
+        "subtext": "Panel 3"
       },
       {
-        "handle": "@crimson.malk",
-        "speaker": "Malk",
-        "text": "Toren. Go get him."
+        "handle": "@crimson.quill",
+        "speaker": "Quill",
+        "text": "For one launch.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@crimson.shaw",
         "speaker": "Shaw",
-        "text": "Going."
+        "text": "I only need the one.",
+        "subtext": "Panel 4"
+      },
+      {
+        "handle": "@crimson.malk",
+        "speaker": "Malk",
+        "text": "It's holding. You've got power.",
+        "subtext": "Panel 5"
+      },
+      {
+        "handle": "@crimson.malk",
+        "speaker": "Malk",
+        "text": "Toren. Go get him.",
+        "subtext": "Panel 5"
+      },
+      {
+        "handle": "@crimson.shaw",
+        "speaker": "Shaw",
+        "text": "Going.",
+        "subtext": "Panel 5"
       }
     ],
     "direction": [
       "cw-story",
       "cw-carrier-ops"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "grid",
+      "visualPriority": "Malk and Quill shoulder to shoulder in a freezing passage, talking about Cal without saying his name.",
+      "readingFlow": "Down the left side with the two women, then the row at the foot, ending on the hand signal through the glass.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Upper left, 60 percent of the width, half the height."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right, top."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right, below panel 2, level with the foot of panel 1."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, half the width."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, half the width."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1 has the only two lines about Cal; give them room and quiet. Panels 2 and 3 share the clipped talk about the lane. In panel 5 Malk is a radio voice, Shaw's one word ends the page. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Rhea Malk (panels 2 and 5)."
+      }
+    }
   },
   {
     "id": "RFCW_I01_P23",
@@ -1500,55 +2586,103 @@
       "C_cw_shaw",
       "C_cw_hart"
     ],
-    "summary": "Shaw crosses beyond the verified green beacon volume using Hart's intermittent transponder and physical inertial history, finding the young pilot alive but drifting with damaged suit telemetry.",
+    "summary": "Shaw goes out past the last light to find Hart. There are two signals, and only one of them is him. Hart has nine minutes of air.",
     "panelPlan": [
-      "Panel 1: Rescue craft leaves the last green beacon behind. The space beyond is not magical; navigation simply becomes less certain, with route solutions widening and beacon confidence dropping.",
-      "Panel 2: Shaw refuses a tempting visual reflection from a debris fragment and follows the inertial track and time-of-flight ping instead.",
-      "Panel 3: Hart's weak transponder appears off the predicted line. Shaw adjusts deliberately rather than lunging toward it.",
-      "Panel 4: Exterior reveal: Hart is alive, tethered to his ejection couch and a torn section of fighter skin, spinning slowly with one suit panel dark.",
-      "Panel 5: Shaw brings the rescue craft close enough to extend a manipulator/tether while talking Hart through the pickup."
+      "Panel 1 — Exterior from behind. Shaw's white boat leaves the last GREEN lamp behind and goes on, its two headlamps shining on nothing at all.",
+      "Panel 2 — Shaw's cockpit. He leans forward, hand cupped to his ear. Out of the glass, far apart, two faint blinking lights. He looks at one, then the other, in no hurry.",
+      "Panel 3 — Hart's face inside his cracked visor, close, lips blue, one side lit, one side dark. He tries to be funny.",
+      "Panel 4 — Shaw again, smiling with his voice and not with his eyes, both hands easing the boat around. Hart's voice on the radio.",
+      "Panel 5 — Exterior. Hart, small, strapped to his ejection seat with a torn blue wing panel still dragging from one cable, turning slowly head over heels. One of his suit lamps is out. Up at the very top of the panel, the boat's two headlamps have just found him."
     ],
     "dialogueInline": [
       {
         "handle": "@crimson.shaw",
         "speaker": "Shaw",
-        "text": "Milo, rescue one. If you hear me, do not chase the light."
+        "text": "Milo, it's Shaw. Say something. I've got two lights out here, and only one of them's you.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@crimson.hart",
         "speaker": "Hart",
-        "text": "Wasn't planning to."
+        "text": "I'm the one that's spinning.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@crimson.shaw",
         "speaker": "Shaw",
-        "text": "Good. Save your air for complaining later."
+        "text": "There you are. Save your air. You can complain when you're in.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@crimson.hart",
         "speaker": "Hart",
-        "text": "Suit says nine minutes."
+        "text": "The suit says I've got nine minutes.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@crimson.shaw",
         "speaker": "Shaw",
-        "text": "Suit's pessimistic."
+        "text": "They always say that.",
+        "subtext": "Panel 5"
       },
       {
         "handle": "@crimson.hart",
         "speaker": "Hart",
-        "text": "Are you?"
+        "text": "Is it true?",
+        "subtext": "Panel 5"
       },
       {
         "handle": "@crimson.shaw",
         "speaker": "Shaw",
-        "text": "Professionally."
+        "text": "I've never waited around to find out.",
+        "subtext": "Panel 5"
       }
     ],
     "direction": [
       "cw-story",
       "cw-combat-clarity"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "A very small person spinning in a very large dark.",
+      "readingFlow": "The tall black picture on the right is the last thing read: go down the left column first.",
+      "primaryPanel": 5,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, half the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Left column, second."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Left column, third."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left."
+        },
+        {
+          "panel": 5,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Tall panel, the right half of the page, full height, black to every edge."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 2 carries Shaw's longest line; put it in the dark above his windshield. The last three lines, Hart, Shaw, are small balloons strung down the black of panel 5, well clear of Hart. All radio voices have a jagged edge. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Milo Hart (panel 4), Toren Shaw (panel 5)."
+      }
+    }
   },
   {
     "id": "RFCW_I01_P24",
@@ -1565,55 +2699,103 @@
       "C_cw_shaw",
       "C_cw_hart"
     ],
-    "summary": "Shaw recovers Hart with a mechanical tether and brings him inside alive, but the rescue costs time Crimson Warden's remaining fighters no longer have.",
+    "summary": "Shaw gets a line on Hart and brings him in with air to spare. Then he turns the boat toward Morrowline, and gives Hart the door.",
     "continuityFrom": "RFCW_I01_P23",
     "panelPlan": [
-      "Panel 1: The rescue tether catches Hart's couch frame; the first pull twists him dangerously because the fighter fragment is still attached.",
-      "Panel 2: Hart follows Shaw's instruction to cut the secondary tether only after the rescue line is confirmed locked.",
-      "Panel 3: Shaw reels Hart toward the rear lock while using thrusters to cancel spin rather than simply dragging him through space.",
-      "Panel 4: Inside the pressure lock, Hart collapses onto the deck as pressure returns. Shaw checks him quickly and sees he is conscious.",
-      "Panel 5: Shaw's cockpit display updates from Warden: recovery lane reopened, two fighters at emergency fuel, Wayfarer tow nearly stable. He turns immediately carrierward."
+      "Panel 1 — Exterior. A metal clamp on a long line snaps shut on the frame of Hart's seat. It jerks him sideways; the torn wing panel whips around behind. Hart's free hand is already on his knife.",
+      "Panel 2 — Close on Hart's gloves. The rescue line is locked tight; he saws through the other cable, and the wing panel starts to float off.",
+      "Panel 3 — Exterior. The boat rolls gently to match his spin, reeling him toward the open rear door.",
+      "Panel 4 — Inside, white light. Hart lies flat on the deck plates, helmet off, curls stuck to his head, pulling in air with his whole chest. Shaw, at left, is down on one knee beside him with two fingers on his neck, and doesn't have time to smile much.",
+      "Panel 5 — Hart, on his feet and swaying, straps himself to the grab rail beside the rear door. Past him, out of the front glass, the yellow freighter Morrowline Two is swinging into view. The small shoe is on the panel."
     ],
     "dialogueInline": [
       {
         "handle": "@crimson.shaw",
         "speaker": "Shaw",
-        "text": "Do not cut anything yet."
+        "text": "Don't cut anything yet.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@crimson.hart",
         "speaker": "Hart",
-        "text": "That was specifically my next idea."
+        "text": "I was just about to.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@crimson.shaw",
         "speaker": "Shaw",
-        "text": "Rescue line locked. Now cut secondary."
+        "text": "I've got you. Now cut the other one.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@crimson.hart",
         "speaker": "Hart",
-        "text": "Cut."
+        "text": "It's off.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@crimson.shaw",
         "speaker": "Shaw",
-        "text": "Pressure coming up."
+        "text": "Here comes the air. Breathe.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@crimson.hart",
         "speaker": "Hart",
-        "text": "Korr?"
+        "text": "Is Korr all right?",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@crimson.shaw",
         "speaker": "Shaw",
-        "text": "Still working. So are we."
+        "text": "She's still up there. Can you stand? I've got a stop to make, and I could use somebody on the door.",
+        "subtext": "Panel 4"
       }
     ],
     "direction": [
       "cw-story"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "freeform",
+      "visualPriority": "Hart landing on the floor of the boat like a caught fish, alive.",
+      "readingFlow": "Two panels in space at the top, the reel-in on the slant, then the bright inside of the boat, then the turn.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, half the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right, half the width."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "A slim slanted panel across the left middle."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower left and middle, 60 percent of the width, 45 percent of the height."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, 40 percent of the width, tall."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 4 has the last three balloons: Shaw, Hart, Shaw. The last one is long, so stack it at the right side of the panel and let it lead the eye to panel 5, which stays silent. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Toren Shaw (panels 1 and 2)."
+      }
+    }
   },
   {
     "id": "RFCW_I01_P25",
@@ -1630,52 +2812,111 @@
     ],
     "characters": [
       "C_cw_korr",
-      "C_cw_neral"
+      "C_cw_shaw",
+      "C_cw_hart"
     ],
-    "summary": "Wayfarer's tow finally stabilizes and Korr's remaining fighters make the raider attack too expensive to continue; when the raiders disengage, Neral orders no pursuit because the carrier still has aircraft to recover.",
+    "summary": "The tug pulls Wayfarer Three back inside the lights. Shaw goes back for his twelve, and Hart gets the door. The raiders leave, and nobody chases them.",
     "panelPlan": [
-      "Panel 1: The civilian tug's drive steadies and Wayfarer Three begins moving back toward the green beacon line, slow but unmistakable.",
-      "Panel 2: Korr's remaining fighters hold a compact defensive arc while Crimson Warden's controlled batteries cover the corridor behind them.",
-      "Panel 3: One damaged raider signals withdrawal; the others peel away rather than charging a defended carrier for little remaining salvage.",
-      "Panel 4: Korr has a clean pursuit vector for a moment. Her fuel indicator is amber and the recovery cue from Warden is live.",
-      "Panel 5: She turns toward home without firing. Wayfarer crosses back fully inside green behind her."
+      "Panel 1 — Exterior. The orange tug, engine blazing blue, hauls Wayfarer Three back in past the GREEN lamp. In the cabin window the skipper in the red cap has both arms in the air.",
+      "Panel 2 — Morrowline's hatch swings open, seen from inside Shaw's boat. Hart, at left, pale, one arm strapped to his chest, holds the door with his good hand. Shaw stands behind him, reaching past. Twelve people in orange and blue emergency suits are pressed right up against the opening: an old man, two sisters holding hands, a boy with one bare foot. Beyond them, through the freighter's window, blue fighters keep watch.",
+      "Panel 3 — Exterior, distant. The gray raiders turn tail, engines shrinking.",
+      "Panel 4 — Korr with a clear shot, her thumb lying beside the trigger and not on it. Neral's voice on the radio.",
+      "Panel 5 — Korr's fighter from behind, peeling off toward the distant red carrier. A red fuel lamp glows on her panel."
     ],
     "dialogueInline": [
       {
         "speaker": "TUG COMMS",
-        "text": "Tow is holding. Wayfarer has positive movement."
+        "text": "She's holding! We're pulling her back in. Look at her, she's coming!",
+        "subtext": "Panel 1"
+      },
+      {
+        "handle": "@crimson.shaw",
+        "speaker": "Shaw",
+        "text": "Morrowline, it's Shaw. How many have I got?",
+        "subtext": "Panel 2"
+      },
+      {
+        "speaker": "CIVILIAN COMMS",
+        "text": "Twelve. We've been standing at this door since you shut it.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@crimson.korr",
         "speaker": "Korr",
-        "text": "Warden, they're breaking."
+        "text": "Warden, the raiders are leaving.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@crimson.neral",
         "speaker": "Neral",
-        "text": "Let them."
+        "text": "Let them.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@crimson.korr",
         "speaker": "Korr",
-        "text": "Already did."
+        "text": "Already did.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@crimson.neral",
         "speaker": "Neral",
-        "text": "Recovery order Korr one, then cover three. You're both below reserve."
+        "text": "Everybody else lands before you do. How's your fuel?",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@crimson.korr",
         "speaker": "Korr",
-        "text": "Copy. Coming home."
+        "text": "Ask me on the deck. Coming home.",
+        "subtext": "Panel 5"
       }
     ],
     "direction": [
       "cw-story",
       "cw-combat-clarity"
     ],
-    "promptIncludeFactions": true
+    "promptIncludeFactions": true,
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "The door opening on twelve people who had stood there the whole time.",
+      "readingFlow": "The tug and the white ship at the top, then the big doorway, then down the insets to Korr turning for home.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper 28 percent of the page, bleeding off the top."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The middle 45 percent of the page, bleeding off both sides."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower left third."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower middle third."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower right third."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 2 carries the most lettering (2 balloons, Shaw then CIVILIAN COMMS); leave calm space above the heads for it. No balloon covers a face, a hand at work or a beacon lamp. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Sena Korr (panel 3), Dax Neral (panel 4)."
+      }
+    }
   },
   {
     "id": "RFCW_I01_P26",
@@ -1695,65 +2936,109 @@
       "C_cw_shaw",
       "C_cw_hart"
     ],
-    "summary": "The damaged carrier recovers its remaining aircraft and Shaw's rescue craft through a narrow improvised lane; Korr lands last among the fighters, and the deck's relief is procedural rather than celebratory.",
+    "summary": "The last planes land in four meters of clear deck. Shaw's boat comes in behind Korr. Hart walks off it with all twelve of Shaw's people.",
     "panelPlan": [
-      "Panel 1: The emergency recovery lane is visibly only part of the original track, bordered by the dragged wreck and temporary power cables. Malk stands at control with no wasted space.",
-      "Panel 2: First low-fuel fighter traps hard but safely. Quill's crew immediately pushes it clear by hand because the normal tractor route remains blocked.",
-      "Panel 3: Korr approaches with warning lights showing. Malk holds the lane until the last possible beat, then gives the trap signal.",
-      "Panel 4: Korr lands, rolls past the wreck and stops. She removes her helmet but does not smile; her first look is toward the empty slot where Hart's fighter should be.",
-      "Panel 5: Shaw's rescue craft arrives behind her. The rear lock opens and Hart is transferred directly to medical while Korr sees him conscious."
+      "Panel 1 — The deck. A fighter bangs down in the narrow strip and rolls. Deck crew and Quill, at right, put their shoulders to its wing and shove it left, out of the way, boots skidding. Malk at left windmills her arm.",
+      "Panel 2 — Malk alone at the head of the lane, looking down it, both arms out level. The strip behind her is hardly wider than a wing.",
+      "Panel 3 — Korr's cockpit, dead ahead: the tiny lit strip rushing up, the foam-streaked wreck on one side, cables on the other. Malk's voice.",
+      "Panel 4 — Korr, down and stopped, helmet off, hair plastered flat. She's looking at the empty space on the deck where Hart's fighter should be.",
+      "Panel 5 — Shaw's boat with its ramp down. Hart, at left, comes down it with his arm strapped up, in the middle of a crowd of tired people in orange and blue suits, somebody's blanket around his neck. The boy hops beside him on one foot, and Shaw, behind, holds out the small shoe. Korr is walking toward them, then not walking."
     ],
     "dialogueInline": [
       {
         "handle": "@crimson.malk",
         "speaker": "Malk",
-        "text": "Keep rolling. Clear the wire. Clear it."
+        "text": "Keep rolling! Get him off the track.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@crimson.quill",
         "speaker": "Quill",
-        "text": "Push left. Left."
+        "text": "Push left. Left.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@crimson.malk",
         "speaker": "Malk",
-        "text": "Korr one, deck is yours."
+        "text": "Korr, it's all yours.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@crimson.korr",
         "speaker": "Korr",
-        "text": "Not much of it."
+        "text": "There's not much of it.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@crimson.malk",
         "speaker": "Malk",
-        "text": "Land on that part."
-      },
-      {
-        "handle": "@crimson.korr",
-        "speaker": "Korr",
-        "text": "Copy."
+        "text": "Land on that part.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@crimson.hart",
         "speaker": "Hart",
-        "text": "Sena."
+        "text": "Sena.",
+        "subtext": "Panel 5"
       },
       {
         "handle": "@crimson.korr",
         "speaker": "Korr",
-        "text": "You look terrible."
+        "text": "You look terrible. Who are all these people?",
+        "subtext": "Panel 5"
       },
       {
         "handle": "@crimson.hart",
         "speaker": "Hart",
-        "text": "I had help."
+        "text": "They're Shaw's. I did the door.",
+        "subtext": "Panel 5"
       }
     ],
     "direction": [
       "cw-story",
       "cw-carrier-ops"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "montage",
+      "visualPriority": "Twelve strangers and one skinny pilot coming down a ramp into the light.",
+      "readingFlow": "Three fast landings from upper left to lower right, then the big ramp at the bottom.",
+      "primaryPanel": 5,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, 55 percent of the width, slanted."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Middle left, slanted, 60 percent of the width."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Middle right."
+        },
+        {
+          "panel": 5,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower 45 percent of the page, bleeding off both sides and the foot."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panels 1 to 3 have short shouted lines over engine noise. The last three balloons are in panel 5: Hart says her name first, small; Korr's reply goes high at the right; Hart's last line is lowest. Panel 4 is silent. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Rhea Malk (panel 3)."
+      }
+    }
   },
   {
     "id": "RFCW_I01_P27",
@@ -1772,66 +3057,122 @@
       "C_cw_quill",
       "C_cw_malk"
     ],
-    "summary": "The mission is formally logged as successful while the crew confronts what that word contains: civilians saved, aircraft damaged, a deck tech dead, and tomorrow's flight schedule already being rebuilt.",
+    "summary": "Neral reads out the count. Quill makes him add the plane that killed Cal. Rooke asks her to tell it, if she wants to. She leaves his locker the way it is.",
     "panelPlan": [
-      "Panel 1: Maintenance bay after the action. Damaged aircraft sit open under work lights; crews tag parts, drain fluids and inventory wreckage. No cheering.",
-      "Panel 2: Quill places Cal's battered gray coffee mug inside his open locker beside his gloves. She does not pack the locker yet.",
-      "Panel 3: Rooke and Neral walk the maintenance bay rather than holding an abstract debrief on the bridge. Neral reads the preliminary outcome from a slate.",
-      "Panel 4: Malk joins them briefly, still in deck gear, and tells Rooke the recovery track can support limited operations after a temporary repair.",
-      "Panel 5: Behind them, a mechanic strips a good actuator from one damaged fighter to return another to flight. The work continues through the conversation."
+      "Panel 1 — The maintenance bay, blue and white, noisy but low. Opened-up fighters, racks of parts, a mechanic lifting a good strut out of a dead plane. Neral, at left, and Rooke walk through it slowly. He reads from a slate.",
+      "Panel 2 — They have stopped. Quill, at left, sits on an upturned crate with her back to them, wiping something with a clean rag. She corrects him without turning around. Rooke answers her and not him.",
+      "Panel 3 — Malk, still in her deck suit, stops at Rooke's elbow just long enough.",
+      "Panel 4 — An open locker, narrow and lit from inside. Cal's spare gloves, a blue cap, a pad with a pencil stub. Quill, close, sets his battered gray coffee mug on the shelf, handle turned out, just as he'd have left it. It's what she was wiping.",
+      "Panel 5 — Rooke, at left, has come to stand beside Quill, not in front of her, both of them looking in at the mug. Quill still has the rag in her hands. Neral waits back by the plane with his slate held against his chest."
     ],
     "dialogueInline": [
       {
         "handle": "@crimson.neral",
         "speaker": "Neral",
-        "text": "Wayfarer crossed green. Morrowline's remaining passengers are off. Raiders withdrew."
+        "text": "Wayfarer's back inside the lights. Shaw got his twelve. The raiders went home.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@crimson.rooke",
         "speaker": "Rooke",
-        "text": "And ours?"
+        "text": "And ours?",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@crimson.neral",
         "speaker": "Neral",
-        "text": "Hart is stable. Three aircraft down for major work."
+        "text": "Hart will mend. Three planes won't fly for a while.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@crimson.quill",
         "speaker": "Quill",
-        "text": "Four if you count the one that tried to kill Renn."
+        "text": "Four. You're leaving out the one that got Renn.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@crimson.rooke",
         "speaker": "Rooke",
-        "text": "I count it."
+        "text": "I'm not leaving it out.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@crimson.malk",
         "speaker": "Malk",
-        "text": "Recovery track can run limited by second shift."
+        "text": "You can have one lane by second shift. It won't be pretty.",
+        "subtext": "Panel 3"
       },
       {
         "handle": "@crimson.rooke",
         "speaker": "Rooke",
-        "text": "Renn?"
+        "text": "Nyr called me about Cal. I'd like to hear it from you, if you want to tell it.",
+        "subtext": "Panel 5"
       },
       {
         "handle": "@crimson.quill",
         "speaker": "Quill",
-        "text": "Didn't make it."
+        "text": "There isn't much. He asked if the track was open, and I said it was. He said, \"Good.\"",
+        "subtext": "Panel 5"
       },
       {
         "handle": "@crimson.rooke",
         "speaker": "Rooke",
-        "text": "All right."
+        "text": "All right. Leave his locker the way it is.",
+        "subtext": "Panel 5"
       }
     ],
     "direction": [
       "cw-story",
       "cw-aftermath",
       "cw-ember-burden"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "The gray mug going back into Cal's locker.",
+      "readingFlow": "The two of them walking in at the top, then the tall locker at right, then back across the bottom.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, 60 percent of the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Left, second, 60 percent of the width."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Left, third, small."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Tall panel, the right 40 percent of the page, from the top to three quarters of the height."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower strip, 75 percent of the width, set to the left, with white page after it."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the white space after panel 5",
+          "purpose": "a pause before the last page"
+        }
+      ],
+      "lettering": {
+        "strategy": "The talk about the count sits in panels 1 and 2 above the figures. Panel 4 has no lettering at all. Quill's telling is the longest balloon on the page; put it in panel 5 over the dark locker door, with Rooke's last line low at the right."
+      }
+    }
   },
   {
     "id": "RFCW_I01_P28",
@@ -1845,60 +3186,113 @@
       "crimson-warden"
     ],
     "characters": [
-      "C_cw_rooke",
       "C_cw_malk",
       "C_cw_quill",
       "C_cw_hart"
     ],
-    "summary": "Hours later, before grief can become ceremony, Crimson Warden receives another support tasking. Hart is grounded, Quill's patched fighter takes a different pilot, Malk reopens the lane, and Rooke sends the carrier back to work.",
+    "summary": "Hours later the deck has one lane open. Quill has rebuilt forty-seven from other planes, and she asked it twice. Malk calls for Cal out of habit, and Quill answers. The plane flies.",
     "panelPlan": [
-      "Panel 1: Quiet pre-launch deck hours later. The damaged track bears visible patch plates and scorch marks. Quill signs off one fighter built from parts taken from two others.",
-      "Panel 2: Hart, arm immobilized and still in medical underlayer, watches from behind the safety line as another pilot climbs into the aircraft he expected to fly next.",
-      "Panel 3: Malk receives a new tasking cue and looks across the deck. For one beat her eyes fall on the tool cage where Cal's station is empty.",
-      "Panel 4: Bridge inset or comm display: Rooke receives Malk's readiness report. She does not invoke sacrifice or destiny.",
-      "Panel 5: Full-width final panel: the patched fighter launches from Crimson Warden past the visible repair scars on the deck. Crew are already turning toward the next aircraft."
+      "Panel 1 — The deck, hours later, floor scorched and patched with bright new plates. Quill, at left, leans on forty-seven's nose. The plane is blue with one white wing, one red tail fin and a gray belly. Hart, arm in a sling, soft blue medical clothes, stands behind the white line looking it over.",
+      "Panel 2 — Close on the two of them. Quill hears her own words as she says them.",
+      "Panel 3 — Malk in the lane, at left, calls over her shoulder, the way she has every day. The tool cage behind her is open. There's no mug in it, and nobody.",
+      "Panel 4 — Quill has walked up on Malk's other side, where Cal would have stood, and answers for him. Malk touches her sleeve with the back of one glove, then keys her radio.",
+      "Panel 5 — Forty-seven blasts out of the single lane past the scorch marks, straight at us and up, odd-colored wings wide, tail fire white. Malk is down on one knee at left with her arm thrown forward. Behind her the crew are already turning to the next plane. Rooke's voice comes from the deck speaker."
     ],
     "dialogueInline": [
       {
         "handle": "@crimson.quill",
         "speaker": "Quill",
-        "text": "It is ugly."
+        "text": "It's forty-seven. She's ugly now. Half of her's off other planes.",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@crimson.hart",
         "speaker": "Hart",
-        "text": "Is it safe?"
+        "text": "Is she safe?",
+        "subtext": "Panel 1"
       },
       {
         "handle": "@crimson.quill",
         "speaker": "Quill",
-        "text": "Yes. That's why it's going."
+        "text": "I asked her twice.",
+        "subtext": "Panel 2"
       },
       {
         "handle": "@crimson.malk",
         "speaker": "Malk",
-        "text": "Bridge, deck is ready for limited launch."
+        "text": "Cal, are we clear?",
+        "subtext": "Panel 3"
       },
       {
-        "handle": "@crimson.rooke",
-        "speaker": "Rooke",
-        "text": "Understood."
-      },
-      {
-        "handle": "@crimson.rooke",
-        "speaker": "Rooke",
-        "text": "Launch when ready."
+        "handle": "@crimson.quill",
+        "speaker": "Quill",
+        "text": "We're clear, Rhea.",
+        "subtext": "Panel 4"
       },
       {
         "handle": "@crimson.malk",
         "speaker": "Malk",
-        "text": "Lane one. Launch."
+        "text": "Bridge, you've got one lane.",
+        "subtext": "Panel 4"
+      },
+      {
+        "handle": "@crimson.rooke",
+        "speaker": "Rooke",
+        "text": "Let's use it.",
+        "subtext": "Panel 5"
+      },
+      {
+        "handle": "@crimson.malk",
+        "speaker": "Malk",
+        "text": "Lane one. Launch.",
+        "subtext": "Panel 5"
       }
     ],
     "direction": [
       "cw-story",
       "cw-carrier-ops",
       "cw-aftermath"
-    ]
+    ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "Forty-seven going out: half its panels the wrong color, flying anyway.",
+      "readingFlow": "Down the four small panels at the left and top, then out with the plane through the big picture at the bottom.",
+      "primaryPanel": 5,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, 55 percent of the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Middle left, small."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Middle right, small."
+        },
+        {
+          "panel": 5,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower half of the page, bleeding off three sides."
+        }
+      ],
+      "lettering": {
+        "strategy": "Malk's question in panel 3 stands alone with space after it. In panel 5 Rooke is a voice from the deck speaker at the upper left, and Malk's launch call is the last thing read, near her arm. Heard but not in the picture, so tail the balloon to the radio, phone or panel edge it comes from: Imani Rooke (panel 5)."
+      }
+    }
   }
 ]

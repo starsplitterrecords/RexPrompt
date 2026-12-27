@@ -1,5 +1,7 @@
 # Rex Fleet Academy: Reach and Resolve
 
+> **Cast change, December 27, 2026.** The publisher approved a rewritten script for this book. The same two students, Desmond Creel and Camille Dupree, run through all seven Academy courses, with one teacher per course. Where this guide names other students or teachers, or quotes old lines, the recipe is right.
+
 Academy course   /   Issue 1   /   The Two Failures
 
 > A rescue ship visits two settlements. One has forgotten how to mend the things it needs. The other can make almost anything and has no way to know when its measurements go wrong.

@@ -280,18 +280,17 @@ assert m, r.stderr
 refs = {**m["units"][0]["characterReferences"], **m["units"][0]["canonReferences"]}
 assert any(v and "/keeper/character/" in v for v in refs.values()), refs
 # 10. Spin-off ship plates (publisher, 12-18: RF plates no RF recipe names go in the spin-off keepers).
-# Between the Beacons P21 names the Verdant Tides: its own keeper's copy attaches there and no other plate
-# does; P20 gets no plate; the only other Keeper image is Jia Morgan's sheet (both units cast her, see 11);
+# Between the Beacons P17 names the Verdant Tides: its own keeper's copy attaches there and no other plate
+# does; P20 gets no plate, and neither page casts anyone with a sheet;
 # the Rex Fleet keeper keeps its plate.
 r, m, order, names = build("rex-fleet-academy-between-beacons::rex-fleet-academy-between-beacons-i01",
-                           ["RFA_BB_I01_P20", "RFA_BB_I01_P21"])
+                           ["RFA_BB_I01_P17", "RFA_BB_I01_P20"])
 assert m, r.stderr
 units = {u["unit"]: u for u in m["units"]}
 verdant = "references/keeper/vehicle/verdant-tides-encyclopedia-v2-plate.jpg"
-assert units["RFA_BB_I01_P21"]["namedReferences"] == [verdant], units["RFA_BB_I01_P21"]["namedReferences"]
+assert units["RFA_BB_I01_P17"]["namedReferences"] == [verdant], units["RFA_BB_I01_P17"]["namedReferences"]
 assert units["RFA_BB_I01_P20"]["namedReferences"] == []
-jia = "references/keeper/character/jia-morgan-character-sheet.png"
-assert sorted(n for n in names if n.startswith("references/keeper/")) == sorted([verdant, jia])
+assert sorted(n for n in names if n.startswith("references/keeper/")) == [verdant]
 assert not [n for n in names if n.startswith("references/") and not n.startswith("references/keeper/")]
 assert keeper["rex-fleet-academy-between-beacons::vehicle::verdant-tides-encyclopedia-v2-plate"]["image"].startswith(
     "production/references/rex-fleet-academy-between-beacons/keeper/vehicle/")
@@ -363,8 +362,8 @@ print(f"Superseded previous page passed over in {checked} issues")
 for issue, unit, series, cast in [
         ("rex-fleet-full-performance::rex-fleet-full-performance-i02", "RFFP_I02_P016", "rex-fleet-full-performance",
          {"@starsplit.jex.marrin", "@starsplit.halev", "@starsplit.naomi.sol", "@starsplit.paul.secundo"}),
-        ("rex-fleet-academy-between-beacons::rex-fleet-academy-between-beacons-i01", "RFA_BB_I01_P02",
-         "rex-fleet-academy-between-beacons", {"C_jia_morgan"})]:
+        ("rex-fleet-academy-anomalies::rex-fleet-academy-anomalies-i01", "RFAA_ABS_I01_P02",
+         "rex-fleet-academy-anomalies", {"C_jia_morgan"})]:
     r, m, order, names = build(issue, [unit])
     assert m, r.stderr
     handles = wop.character_handles(series)

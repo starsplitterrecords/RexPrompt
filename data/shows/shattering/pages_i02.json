@@ -4,8 +4,11 @@
     "summary": "High Era infrastructure still moves people and goods at full scale, while old machinery and uneven maintenance beneath the civic surface reveal how much the network has inherited.",
     "settingText": "Full-page layered infrastructure vista: immaculate civic and transit architecture above, massive older corridor machinery and service structures beneath, and distant outer maintenance platforms showing more wear. Everything is still operating, but the inherited system's age is physically visible.",
     "panelPlan": [
-      "One full-page panoramic image, a deep vertical cross-section read top to bottom, visually linking immaculate Cooperative civic/transit structures to older corridor machinery and hard-to-reach peripheral maintenance platforms; show working traffic rather than collapse. At the top, morning gold light on ivory terraces, green-lit transit ribbons and commuters crossing a bridge with coffee in hand; in the middle, the light turns brass and amber over enormous older corridor machinery still turning; at the bottom and far edges, cold white work lamps on small, patched outer maintenance platforms.",
-      "Use scale, material age, uneven access, and workers under the architecture to express dependency: a lone maintenance worker in the lower third clipped to a ladder that is the only way down to a platform, her lamp the one warm point in the dark, while polished traffic glides untroubled far above her. No reserved lettering and no readable text."
+      {
+        "panel": 1,
+        "action": "One full-page panoramic image, a deep vertical cross-section read top to bottom, visually linking immaculate Cooperative civic/transit structures to older corridor machinery and hard-to-reach peripheral maintenance platforms; show working traffic rather than collapse. At the top, morning gold light on ivory terraces, green-lit transit ribbons and commuters crossing a bridge with coffee in hand; in the middle, the light turns brass and amber over enormous older corridor machinery still turning; at the bottom and far edges, cold white work lamps on small, patched outer maintenance platforms. Use scale, material age, uneven access, and workers under the architecture to express dependency: a lone maintenance worker in the lower third clipped to a ladder that is the only way down to a platform, her lamp the one warm point in the dark, while polished traffic glides untroubled far above her. No reserved lettering and no readable text.",
+        "dialogueIndices": []
+      }
     ],
     "dialogueInline": [],
     "directionInline": [
@@ -13,7 +16,22 @@
       "High Era Cooperative, BHA, Convoy, and Outer Band forms only; no mature successor-state designs.",
       "All infrastructure is still operating at this point; wear differs markedly across the network.",
       "Light and color: gold and ivory above, brass and amber through the old machinery, cold white work light at the worn edges; the single accent is the maintenance worker's small warm lamp."
-    ]
+    ],
+    "promptPanelMode": "clean",
+    "pageLayout": {
+      "composition": "splash",
+      "visualPriority": "One lone maintenance worker's warm lamp at the bottom of an enormous working machine, with a golden city gliding along untroubled at the top.",
+      "readingFlow": "One picture, read straight down: gold terraces, then the old brass machinery, then the cold patched platforms and the single lamp at the lower third.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Full page, edge to edge, one single picture with no gutters and no inset frames."
+        }
+      ]
+    }
   },
   {
     "id": "SHAT_I02_P02",
@@ -28,10 +46,31 @@
       "C_alan"
     ],
     "panelPlan": [
-      "Pre-shift resonance lab, before dawn, the room still dark except pools of neutral-white task light: Alan, sleeves pushed up, isolates three separate raw corridor traces on three separate small screens rather than opening with a generalized red crisis map; the third trace's clock module lies opened on the bench beside a worn service tag, his thumb resting on it like a suspect he almost released.",
-      "Large diagnostic panel, the image of the page: three thin green trace ribbons from three geographically separate routes run in parallel bands across the frame, each with a small inset map silhouette of its own distant route, and a single vertical line of red-amber light cuts through all three at once; the three errors occur in the same narrow span of time even though the routes are geographically separate.",
-      "Close on Liora's hands and face over a printed hardware topology sheet: she runs a pen along the three routes and finds no shared local beacon or sensor; her pen stops, lifts, and taps the empty place where a common part would have to be.",
-      "Finish with the simultaneous spikes foregrounded beside the engineers' wary reaction: low angle past the glowing red-amber spike line, Alan leaning back in his chair and Liora standing behind him with her arms folded, both lit from below by the screens; a local fault cannot explain their match."
+      {
+        "panel": 1,
+        "action": "Pre-shift resonance lab, before dawn, the room still dark except pools of neutral-white task light: Alan, sleeves pushed up, isolates three separate raw corridor traces on three separate small screens rather than opening with a generalized red crisis map; the third trace's clock module lies opened on the bench beside a worn service tag, his thumb resting on it like a suspect he almost released.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Large diagnostic panel, the image of the page: three thin green trace ribbons from three geographically separate routes run in parallel bands across the frame, each with a small inset map silhouette of its own distant route, and a single vertical line of red-amber light cuts through all three at once; the three errors occur in the same narrow span of time even though the routes are geographically separate.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 3,
+        "action": "Close on Liora's hands and face over a printed hardware topology sheet: she runs a pen along the three routes and finds no shared local beacon or sensor; her pen stops, lifts, and taps the empty place where a common part would have to be.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 4,
+        "action": "Finish with the simultaneous spikes foregrounded beside the engineers' wary reaction: low angle past the glowing red-amber spike line, Alan leaning back in his chair and Liora standing behind him with her arms folded, both lit from below by the screens; a local fault cannot explain their match.",
+        "dialogueIndices": [
+          2
+        ]
+      }
     ],
     "directionInline": [
       "The event is a new independent correlation beyond Issue 1's isolated/different-arc echoes. Do not use mystical geometry or literal music imagery.",
@@ -42,15 +81,15 @@
     "dialogueInline": [
       {
         "handle": "@starsplit.alan.kessler",
-        "text": "I nearly threw out the third trace. Its clock had a bad service history."
+        "text": "I nearly threw this one out. The clock on it has been in for repair so often, it's got its own shelf."
       },
       {
         "handle": "@starsplit.alan.kessler",
-        "text": "Checked it against a separate reference. Same phase error as the other two."
+        "text": "So I ran it against a good one. Same slip as the other two, in the same second, on three routes that never touch."
       },
       {
         "handle": "@starsplit.liora.virelia",
-        "text": "That trace goes in the report. Get me the unprocessed returns first."
+        "text": "It goes to the Council with the rest, bad history and all. If we hide one thing, that's the only thing anybody will talk about."
       }
     ],
     "sceneId": "SCN_SHAT_I02_S01",
@@ -88,14 +127,15 @@
       "negativeSpace": [
         {
           "where": "the dark upper corner of panel 1 above Alan's lamp",
-          "purpose": "Alan's two lines about the suspect clock"
+          "purpose": "2 balloons in this order: Alan, Alan"
         },
         {
           "where": "the shadowed lab wall behind Liora in panel 4",
-          "purpose": "Liora's instruction about the report"
+          "purpose": "one balloon: Liora"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I02_P03",
@@ -110,10 +150,31 @@
       "C_alan"
     ],
     "panelPlan": [
-      "Wide top panel, the gesture of the page: Alan disconnects the visualization layer and checks the primary returns against independent physical clock records; he pulls the cable and the big projected display collapses into dark glass, leaving him lit only by bench lamps and three small brass-cased physical clock housings, each sealed with its own provenance tag.",
-      "Use three compact technical inserts to show separate clock sources and the same moment of phase displacement: one wide panel divided into three equal compartments by thin brass gutters, because the beat repeats; each compartment is an extreme close-up on a different clock housing and its raw needle or trace, a different cable color running out of each, and the same small displacement at the same tick.",
-      "Over-the-shoulder from behind Liora as Liora tests whether a common measurement system could have created the apparent correlation; she traces each clock's cable to a separate wall feed with two fingers, follows the last one to its end, and finds the cross-check fails to eliminate it.",
-      "End on the aligned physical measurements, with the discarded software projection out of focus: three raw readouts sharp in the foreground, the dead projection a soft gray blur behind them, and Alan's hands flat on the bench on either side as if he is keeping them from moving."
+      {
+        "panel": 1,
+        "action": "Wide top panel, the gesture of the page: Alan disconnects the visualization layer and checks the primary returns against independent physical clock records; he pulls the cable and the big projected display collapses into dark glass, leaving him lit only by bench lamps and three small brass-cased physical clock housings, each sealed with its own provenance tag.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Use three compact technical inserts to show separate clock sources and the same moment of phase displacement: one wide panel divided into three equal compartments by thin brass gutters, because the beat repeats; each compartment is an extreme close-up on a different clock housing and its raw needle or trace, a different cable color running out of each, and the same small displacement at the same tick.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 3,
+        "action": "Over-the-shoulder from behind Liora on the left, Alan facing her across the bench on the right with the unplugged cable still in his fist, as Liora tests whether a common measurement system could have created the apparent correlation; she traces each clock's cable to a separate wall feed with two fingers, follows the last one to its end, and finds the cross-check fails to eliminate it.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "End on the aligned physical measurements, with the discarded software projection out of focus: three raw readouts sharp in the foreground, the dead projection a soft gray blur behind them, and Alan's hands flat on the bench on either side as if he is keeping them from moving.",
+        "dialogueIndices": []
+      }
     ],
     "directionInline": [
       "Differentiate measurement, inference, and forecast visually. This page establishes credibility, not yet an exact failure date.",
@@ -124,7 +185,7 @@
     "dialogueInline": [
       {
         "handle": "@starsplit.alan.kessler",
-        "text": "Three independent clocks. No shared processing. I can't make the error disappear."
+        "text": "Three clocks, on three different walls. I've unplugged everything I can think of, and it won't go away."
       },
       {
         "handle": "@starsplit.liora.virelia",
@@ -170,14 +231,15 @@
       "negativeSpace": [
         {
           "where": "the darkened projection glass in panel 1",
-          "purpose": "Alan's line about three independent clocks"
+          "purpose": "one balloon: Alan"
         },
         {
           "where": "the wall above the cable feeds in panel 3",
-          "purpose": "Liora's line about Lochran and Alan's reply"
+          "purpose": "2 balloons in this order: Liora, Alan"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I02_P04",
@@ -192,10 +254,32 @@
       "C_alan"
     ],
     "panelPlan": [
-      "Medium shot over Liora's shoulder as Liora feeds the independently verified observations into a bounded network-load simulation, explicitly distinct from a live control command: a tabletop network model of fine glass arcs on a brass armature, set apart from the lab's live consoles by a hinged guard rail and a plainly unplugged control jack.",
-      "Close, slightly high angle: she reduces modeled demand on one stressed arc by pressing a slider down with one finger; its red glow cools to green briefly while connected arcs rise, warming and brightening around it like water pushed aside in a basin.",
-      "Small tight panel: Alan checks the neighboring routes, leaning in with a stylus, and highlights the model's uncertainty at their transfer boundaries as soft, smeared halos rather than clean lines.",
-      "Final wide technical panel, high overhead view of the whole tabletop model: every arc now glows some degree of warning, the model has no isolated safe relief point, and the two engineers stand small at its edge; Liora has straightened and turned from the slider toward Alan, one hand sweeping across the whole model, shifting from closing a single route to a small cut across every route at once."
+      {
+        "panel": 1,
+        "action": "Medium shot over Liora's shoulder as Liora feeds the independently verified observations into a tabletop network model of fine glass arcs on a brass armature, set apart from the lab's live consoles by a hinged guard rail and a plainly unplugged control jack. Alan, on the far side of the model, points at the one arc glowing red.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Close, slightly high angle: she reduces modeled demand on one stressed arc by pressing a slider down with one finger; its red glow cools to green briefly while connected arcs rise, warming and brightening around it like water pushed aside in a basin.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Small tight panel: Alan checks the neighboring routes, leaning in with a stylus, and highlights the model's uncertainty at their transfer boundaries as soft, smeared halos rather than clean lines.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 4,
+        "action": "Final wide technical panel, high overhead view of the whole tabletop model: every arc now glows some degree of warning, the model has no isolated safe relief point, and the two engineers stand small at its edge; Liora has straightened and turned from the slider toward Alan, one hand sweeping across the whole model, shifting from closing a single route to a small cut across every route at once.",
+        "dialogueIndices": [
+          2
+        ]
+      }
     ],
     "directionInline": [
       "Never imply they secretly close real corridors here. The experiment is simulated and calibrated against observed independent timing data.",
@@ -211,11 +295,11 @@
       },
       {
         "handle": "@starsplit.liora.virelia",
-        "text": "I'm testing whether that would help."
+        "text": "Say they do. Watch what happens when I take the ships off it."
       },
       {
         "handle": "@starsplit.liora.virelia",
-        "text": "It doesn't. We'd have to slow everything a little, all at once, and measure after every step."
+        "text": "The strain just goes next door. We'd have to slow the whole network a little, all at once, and check it after every step."
       }
     ],
     "sceneId": "SCN_SHAT_I02_S01",
@@ -252,14 +336,20 @@
       ],
       "negativeSpace": [
         {
+          "where": "the quietest background above the heads in panel 1",
+          "purpose": "one balloon: Alan"
+        },
+        {
+          "where": "the quietest background above the heads in panel 2",
+          "purpose": "one balloon: Liora"
+        },
+        {
           "where": "the dark lab floor beyond the model's edge in panel 4",
-          "purpose": "Liora's final instruction"
+          "purpose": "one balloon: Liora"
         }
-      ],
-      "lettering": {
-        "strategy": "Alan's warning and Liora's first reply sit in the top frames; the silence of the redistribution happens in panel 4 before her last line, which sits low at the model's rim."
-      }
-    }
+      ]
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I02_P05",
@@ -275,10 +365,30 @@
       "C_outerTech"
     ],
     "panelPlan": [
-      "Tall establishing view up through the Outer Ring habitat: establish the inhabited Outer Ring infrastructure with practical patched maintenance spaces and a beacon collar visibly vibrating under load at the top of the frame. Low angle from deck level: welded patch plates of three different metals, laundry strung between conduit runs, a hydroponic rack with pale lettuce, a child's shoes outside a hatch, and high above all of it the great collar shaking hard enough to blur its edges and shed flakes of old paint.",
-      "Medium, tight and physical: Ruben wedges a tool against a mount while a technician reaches a failing fastener; Ruben's shoulder is braced against a girder, his jaw set, and the technician stretches full length with one boot hooked under a rail for anchor.",
-      "Close view into the opened housing: old fittings, repaired mounts, no fresh replacement hardware. Each repaired bolt carries a strip of colored rag knotted on by hand, a crew habit for marking past repairs; some rags are sun-faded, some new.",
-      "End on crew members bracing the assembly just enough to keep the node online, without making the hazard vanish: medium wide, three bodies leaning into the collar at once, faces turned away from the shaking metal, the habitat's lights dipping amber and recovering behind them."
+      {
+        "panel": 1,
+        "action": "Tall establishing view up through the Outer Ring habitat: establish the inhabited Outer Ring infrastructure with practical patched maintenance spaces and a beacon collar visibly vibrating under load at the top of the frame. Low angle from deck level: welded patch plates of three different metals, laundry strung between conduit runs, a hydroponic rack with pale lettuce, a child's shoes outside a hatch, and high above all of it the great collar shaking hard enough to blur its edges and shed flakes of old paint.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 2,
+        "action": "Medium, tight and physical: Ruben wedges a tool against a mount while a technician reaches a failing fastener; Ruben's shoulder is braced against a girder, his jaw set, and Tavi, the outer technician, stretches full length on the left with one boot hooked under a rail for anchor, shouting to him over her shoulder.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Close view into the opened housing: old fittings, repaired mounts, no fresh replacement hardware. Each repaired bolt carries a strip of colored rag knotted on by hand, a crew habit for marking past repairs; some rags are sun-faded, some new.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 4,
+        "action": "End on crew members bracing the assembly just enough to keep the node online, without making the hazard vanish: medium wide, Ruben, Tavi and one more worker leaning into the collar at once, Ruben calling out over his shoulder, the habitat's lights dipping amber and recovering behind them.",
+        "dialogueIndices": [
+          1
+        ]
+      }
     ],
     "directionInline": [
       "Industrial age and unequal maintenance are physical facts, not evidence that Outer engineers are careless or inferior.",
@@ -288,11 +398,11 @@
     "dialogueInline": [
       {
         "handle": "@starsplit.otech",
-        "text": "That collar's tearing the last mount loose."
+        "text": "Ruben! That collar's tearing the last mount loose."
       },
       {
         "handle": "@starsplit.ruben.markham",
-        "text": "Tavi, keep the relay powered. I'll take the housing; you get the brace underneath."
+        "text": "Tavi, keep the power on it. If this beacon goes dark, nobody can find us out here. I'll take the housing. Somebody get that brace underneath."
       }
     ],
     "sceneId": "SCN_SHAT_I02_S02",
@@ -329,15 +439,16 @@
       ],
       "negativeSpace": [
         {
-          "where": "the open air shaft beside the collar near the top of panel 1",
-          "purpose": "the technician's warning"
+          "where": "the quietest background above the heads in panel 2",
+          "purpose": "one balloon: Tavi"
         },
         {
           "where": "the dark girders above the crew in panel 4",
-          "purpose": "Ruben's instruction"
+          "purpose": "one balloon: Ruben"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I02_P06",
@@ -353,10 +464,31 @@
       "C_outerTech"
     ],
     "panelPlan": [
-      "Close, slightly overhead: Tavi tips a battered coffee can out onto a grease cloth beside the exposed mounts: a spill of sheared and worn collar bolts, the oldest rusted brown, the newest still bright, every one of them the same part and each with a faded rag knot; no new bolt among them.",
-      "The big image: Ruben compares the worn collar with a phase trace that appears just as the structure trembles. Foreground, his handheld trace screen sharp in his grip with a clean stepping drift; background, the worn collar out of focus and smeared by vibration. Two different kinds of failure in one frame, one blurred by motion and one perfectly steady.",
-      "Medium: Tavi holds up the newest sheared bolt in one hand and lays the other on the bolt head in the mount, which has backed out a visible thread width. Her frustration is in her jaw and aimed at the pile, not at Ruben.",
-      "A renewed shudder ends the discussion; they turn immediately to the repair rather than exchanging a thematic speech: a short, wide panel with a slight Dutch tilt, the bolts skittering off the cloth and Ruben already reaching past them for the brace."
+      {
+        "panel": 1,
+        "action": "Close, slightly overhead: Tavi tips a battered coffee can out onto a grease cloth beside the exposed mounts: a spill of sheared and worn collar bolts, the oldest rusted brown, the newest still bright, every one of them the same part and each with a faded rag knot; no new bolt among them.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "The big image: Ruben compares the worn collar with a phase trace that appears just as the structure trembles. Foreground, his handheld trace screen sharp in his grip with a clean stepping drift; background, the worn collar out of focus and smeared by vibration. Two different kinds of failure in one frame, one blurred by motion and one perfectly steady.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Medium: Tavi holds up the newest sheared bolt in one hand and lays the other on the bolt head in the mount, which has backed out a visible thread width. Her frustration is in her jaw and aimed at the pile, not at Ruben.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 4,
+        "action": "A renewed shudder ends the discussion; they turn immediately to the repair rather than exchanging a thematic speech: a short, wide panel with a slight Dutch tilt, the bolts skittering off the cloth and Ruben already reaching past them for the brace.",
+        "dialogueIndices": []
+      }
     ],
     "directionInline": [
       "The neglected mount increases risk but must not be depicted as the established cause of the system-wide synchronization error.",
@@ -368,7 +500,7 @@
     "dialogueInline": [
       {
         "handle": "@starsplit.otech",
-        "text": "Four requests. Six months. Not even a rejection."
+        "text": "We've asked the Core for new bolts four times. They haven't even said no."
       },
       {
         "handle": "@starsplit.otech",
@@ -376,7 +508,7 @@
       },
       {
         "handle": "@starsplit.ruben.markham",
-        "text": "Let them. Get the trace running before we touch it. I want to see what the brace changes."
+        "text": "Let them write. Keep that clock running while we work. I want to see what changes when the shaking stops."
       }
     ],
     "sceneId": "SCN_SHAT_I02_S02",
@@ -414,14 +546,15 @@
       "negativeSpace": [
         {
           "where": "the bulkhead above the bolts in panel 1",
-          "purpose": "Tavi's first two lines"
+          "purpose": "2 balloons in this order: Tavi, Tavi"
         },
         {
           "where": "the girders above Ruben's head in panel 2",
-          "purpose": "Ruben's instruction about the trace"
+          "purpose": "one balloon: Ruben"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I02_P07",
@@ -437,10 +570,31 @@
       "C_outerTech"
     ],
     "panelPlan": [
-      "Medium wide, sparks and work-lamp glare: workers cut a serviceable brace from a retired housing and install it under load; the retired housing still wears an older, different-colored paint, a reused part from another generation, and the cut piece is handed person to person up a ladder.",
-      "The big quiet image: Ruben fastens it; the violent mechanical vibration subsides and the physical alignment holds. The collar is sharp and still for the first time in the scene, a hanging tool lanyard falls slack, and the crew's shoulders drop; Ruben keeps one gloved palm resting flat on the metal, feeling for it.",
-      "Technical insert floating over the still collar: the independent timing trace continues to slip despite the now-stable housing; the same clean stepping drift from the previous page, unchanged, in Ruben's handheld screen. Hold a silent beat on his face, half in the insert's glow.",
-      "Ruben sends the before-and-after measurements toward the Core; the repair is successful locally but disproves the comforting explanation that bad mounts caused all the drift. Low angle up a long relay conduit as a small packet light leaves his terminal and climbs inward toward the distant bright Core, Ruben small at the bottom watching it go."
+      {
+        "panel": 1,
+        "action": "Medium wide, sparks and work-lamp glare: workers cut a serviceable brace from a retired housing and install it under load; the retired housing still wears an older, different-colored paint, a reused part from another generation, and the cut piece is handed person to person up a ladder.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 2,
+        "action": "The big quiet image: Ruben fastens it; the violent mechanical vibration subsides and the physical alignment holds. The collar is sharp and still for the first time in the scene, a hanging tool lanyard falls slack, and the crew's shoulders drop; Tavi, on the left, wipes her face on her sleeve, already thinking about supper; Ruben, on the right, keeps one gloved palm resting flat on the metal, feeling for it.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Technical insert floating over the still collar: the independent timing trace continues to slip despite the now-stable housing; the same clean stepping drift from the previous page, unchanged, in Ruben's handheld screen. Hold a silent beat on his face, half in the insert's glow.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 4,
+        "action": "Ruben sends the before-and-after measurements toward the Core; the repair is successful locally but disproves the comforting explanation that bad mounts caused all the drift. Low angle up a long relay conduit as a small packet light leaves his terminal and climbs inward toward the distant bright Core, Ruben small at the bottom watching it go.",
+        "dialogueIndices": [
+          2
+        ]
+      }
     ],
     "directionInline": [
       "Show practical Outer Band innovation without anachronistic later Shard insignia or doctrine.",
@@ -460,7 +614,7 @@
       },
       {
         "handle": "@starsplit.ruben.markham",
-        "text": "Send both traces to Core. Let them call this a mount fault and explain that offset."
+        "text": "The metal's not moving, and the clock's still slipping. Send the Core both. I'd like to hear them tell me that's a loose bolt."
       }
     ],
     "sceneId": "SCN_SHAT_I02_S02",
@@ -499,18 +653,19 @@
       "negativeSpace": [
         {
           "where": "the quiet open space above the still collar in panel 2",
-          "purpose": "the technician's question and Ruben's answer"
+          "purpose": "2 balloons in this order: Tavi, Ruben"
         },
         {
           "where": "the dark conduit wall in panel 4",
-          "purpose": "Ruben's last line"
+          "purpose": "one balloon: Ruben"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I02_P08",
-    "summary": "Ava finds that medical supplies are stranded at Orban-Tier because the lane times keep shifting faster than a crew can commit to a departure.",
+    "summary": "Medical supplies for Sector Nine are stuck at Orban-Tier because the departure times keep shifting faster than Ava can get a crew aboard.",
     "setting": "S_OrbanPort",
     "region": "HighEraNetwork",
     "factions": [
@@ -521,10 +676,31 @@
       "C_trafficCtrl"
     ],
     "panelPlan": [
-      "Wide establishing, eye level across the staging floor of Orban-Tier Transit Port: urgently needed medicine in temperature-controlled pallets, with a ready transport beside ordinary freight. The pallets glow ice blue at their seams, frost on their corners; above them, on the family greeting terraces, people wait with flowers and children on shoulders, under bright transit-grade light.",
-      "Medium on Ava at a dispatch console as she tries to get a departure the lane will actually hold; successive status projections disagree, shown as three ghosted, overlapping departure-time bars sliding past each other on the glass in front of her. She is standing, coat still on, one hand on a pallet manifest clipboard she has not put down.",
-      "Over the shoulder of the traffic controller as he checks the lane himself and cannot give her a departure that will hold; his own receiver shows a lane lock that catches and slips; he turns his empty palm up toward Ava without looking away from it.",
-      "Big closing image, high wide angle: end with the medicine pallets ready and the ships still stationary, the destination's medical reserve shrinking, but no departure has been authorized. The ice-blue pallets in a neat row in the foreground, the ready transport's ramp down and empty, and beyond it the dark, silent corridor mouth in the far background with its guide lights unlit."
+      {
+        "panel": 1,
+        "action": "Wide establishing, eye level across the staging floor of Orban-Tier Transit Port: urgently needed medicine in temperature-controlled pallets, with a ready transport beside ordinary freight. The pallets glow ice blue at their seams, frost on their corners; above them, on the family greeting terraces, people wait with flowers and children on shoulders, under bright transit-grade light.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 2,
+        "action": "Medium on Ava at a dispatch console beside the traffic controller as she tries to get a departure the lane will actually hold; successive status projections disagree, shown as three ghosted, overlapping departure-time bars sliding past each other on the glass in front of her. She is standing, coat still on, one hand on a pallet manifest clipboard she has not put down.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Over the shoulder of the traffic controller as he checks the lane himself and cannot give her a departure that will hold; his own receiver shows a lane lock that catches and slips; he turns his empty palm up toward Ava, at the edge of the frame, without looking away from it.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Big closing image, high wide angle: end with the medicine pallets ready and the ships still stationary, the destination's medical reserve shrinking, but no departure has been authorized. The ice-blue pallets in a neat row in the foreground, the ready transport's ramp down and empty, and beyond it the dark, silent corridor mouth in the far background with its guide lights unlit.",
+        "dialogueIndices": []
+      }
     ],
     "directionInline": [
       "No fixed four-hour delivery deadline: this medical need persists into Issue 4's Sector Nine decision.",
@@ -535,15 +711,15 @@
     "dialogueInline": [
       {
         "handle": "@starsplit.ava.seltos",
-        "text": "The wards are already on reserve stock. I'm not asking for another forecast."
+        "text": "That's medicine for the wards in Sector Nine, and they're already into their reserve. Every time I get a crew aboard, your departure time moves."
       },
       {
         "handle": "@starsplit.ava.seltos",
-        "text": "Show me the raw lane feed. What can your receiver actually hold?"
+        "text": "Forget the schedule. How long can you actually hold a lane open?"
       },
       {
         "handle": "@starsplit.tctrl",
-        "text": "Nothing long enough to clear a ship, Ava."
+        "text": "Not long enough to get a ship through it, Ava."
       }
     ],
     "sceneId": "SCN_SHAT_I02_S03",
@@ -580,19 +756,20 @@
       ],
       "negativeSpace": [
         {
-          "where": "the bright terrace railings in panel 1 and the glass beside Ava in panel 2",
-          "purpose": "Ava's two lines"
+          "where": "the quietest background above the heads in panel 2",
+          "purpose": "2 balloons in this order: Ava, Ava"
         },
         {
-          "where": "the dark port ceiling above the corridor mouth in panel 4",
-          "purpose": "the controller's reply"
+          "where": "the quietest background above the heads in panel 3",
+          "purpose": "one balloon: the traffic controller"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I02_P09",
-    "summary": "Ava gives the medical convoy the last refrigerated berth and tells the waiting freight driver herself, so the medicine is aboard and ready the moment a lane holds, without launching early.",
+    "summary": "Ava gives the medical convoy the last cold berth and tells the freight driver who was in it herself. He gives her a peach out of his load.",
     "setting": "S_OrbanPort",
     "region": "HighEraNetwork",
     "factions": [
@@ -603,41 +780,64 @@
       "C_trafficCtrl"
     ],
     "panelPlan": [
-      "Medium close on the controller's console as the controller switches from unreliable forecasts to raw corridor telemetry, leaving the medical convoy with no departure: the smooth forecast layer wiped away and replaced by a rough, jittering raw trace; Ava leans in over his shoulder, reflected in the glass.",
-      "Overhead on the berth allocation board, a model of the docks: Ava examines a berth allocation where holding the refrigerated convoy ready blocks a scheduled general-freight movement. Her finger rests on the last cold hookup berth; beyond the board, on the real floor, a general-freight crew sits on their crates eating out of tins, waiting.",
-      "The center of the page, eye level and close: Ava walks to the waiting general-freight hauler herself and raps on the cab; the driver, a tin of food in one hand, listens, looks past her at the blue pallets, and starts the engine; the controller watches her from his console. Behind them, the hauler begins backing out of the cold berth with its lights on.",
-      "Finish on the medical pallets entering the ship while the corridor entrance remains unverified and empty; the convoy is prepared, not yet dispatched. Long shot down the loading ramp from inside the hold: the blue pallets rolling up toward us, and at the far end of the dock, framed in the hold door, the dark corridor mouth."
+      {
+        "panel": 1,
+        "action": "Medium close on the controller's console as the controller switches from unreliable forecasts to raw corridor telemetry, leaving the medical convoy with no departure: the smooth forecast layer wiped away and replaced by a rough, jittering raw trace; Ava leans in over his shoulder, reflected in the glass.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Overhead on the berth allocation board, a model of the docks, the traffic controller on the left and Ava on the right leaning over it. Her finger rests on the last cold hookup berth; beyond the board, on the real floor, a general-freight driver sits on his fruit crates eating out of a tin, waiting.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "The center of the page, eye level and close: Ava has walked over to the freight hauler herself. The driver, a weathered older man, leans down out of his cab with crates of peaches stacked behind him, and puts one peach in her hand. He isn't angry. Behind them the hauler's lights are already on and it has begun to back out of the cold berth; the blue pallets wait at the edge of the dock.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 4,
+        "action": "Long shot down the loading ramp from inside the hold: Ava stands in the near foreground with the peach in her hand, turned to the controller beside her, while the blue pallets roll up toward us. At the far end of the dock, framed in the hold door, the corridor mouth is dark and empty.",
+        "dialogueIndices": [
+          3
+        ]
+      }
     ],
     "continuityFrom": "SHAT_I02_P08",
     "dialogueInline": [
       {
         "handle": "@starsplit.ava.seltos",
-        "text": "I'm not asking you to launch it. Move general freight and give medicine the refrigerated berth."
+        "text": "We'll load it now and let it sit. The minute a lane holds, it goes. I need the cold berth."
       },
       {
         "handle": "@starsplit.tctrl",
-        "text": "That captain has waited two days. This is our last cold hookup."
+        "text": "There's a driver in it. He's waited two days, and it's our last cold hookup."
       },
       {
         "handle": "@starsplit.ava.seltos",
-        "text": "I'll tell him myself. I don't want this passed off as a computer change."
+        "text": "I'll tell him myself. He shouldn't have to hear it from a board."
       },
       {
         "handle": "@starsplit.ava.seltos",
-        "text": "If anyone asks, it was me. The medical ship stays docked until a lane holds."
+        "text": "He didn't shout. He gave me a peach out of his load and said somebody ought to eat it. If anyone asks who moved him, it was me."
       }
     ],
     "sceneId": "SCN_SHAT_I02_S03",
     "directionInline": [
       "This is a costly preparatory action, not the launch. Ava's actual unverified Sector Nine transit remains in Issue 4.",
       "Show the affected freight and cold-storage capacity without adding unlisted speaking characters.",
-      "The displaced freight driver is not a speaking role. Show Ava telling him in person and the hauler backing out; the medical ship stays docked and is only made ready. Her last line takes the cost on herself.",
-      "Light and color: bright port white with the blue cold-chain glow carried onto the ship; the freight hauler's warm amber running lights backing away are the cost."
+      "The freight driver does not speak on the page. The medical ship stays docked and is only made ready.",
+      "Light and color: bright port white with the blue cold-chain glow carried onto the ship; the freight hauler's amber running lights backing away are the cost. Accent: the one ripe peach, orange and red, in panels 3 and 4."
     ],
     "pageLayout": {
       "composition": "asymmetric",
-      "visualPriority": "Ava at the cab of the displaced freight hauler as it backs out of the cold berth.",
-      "readingFlow": "Two smaller frames on the left set up the trade, the tall center frame holds her telling the driver herself, and the bottom strip looks out of the hold toward the empty corridor that the next page leaves behind.",
+      "visualPriority": "A freight driver who has just lost his place leaning out of his cab to put a peach in Ava's hand.",
+      "readingFlow": "Two smaller frames on the left set up the trade, the tall right-hand frame holds the driver and the peach, and the bottom strip looks out of the hold toward the empty corridor that the next page leaves behind.",
       "primaryPanel": 3,
       "panels": [
         {
@@ -667,15 +867,20 @@
       ],
       "negativeSpace": [
         {
-          "where": "the port ceiling above the berth board in panel 2",
-          "purpose": "Ava's request and the controller's warning"
+          "where": "the quietest background above the heads in panel 1",
+          "purpose": "one balloon: Ava"
         },
         {
-          "where": "the dark upper part of panel 3 above Ava and the hauler cab",
-          "purpose": "Ava's last two lines"
+          "where": "the port ceiling above the berth board in panel 2",
+          "purpose": "2 balloons in this order: the traffic controller, Ava"
+        },
+        {
+          "where": "the quietest background above the heads in panel 4",
+          "purpose": "one balloon: Ava"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I02_P10",
@@ -746,7 +951,7 @@
   },
   {
     "id": "SHAT_I02_P11",
-    "summary": "Heska reconstructs how later manuals preserved references to the damping infrastructure while omitting its operating method, and forwards the surviving schematic to Liora.",
+    "summary": "Heska works out what the old drawings show, a machine that once took the strain off the whole network, and sends them to Liora with a recorded message.",
     "setting": "S_RecordsVault",
     "region": "HighEraCore",
     "factions": [
@@ -756,23 +961,46 @@
       "C_heska"
     ],
     "panelPlan": [
-      "Overhead, wide: place Dawn Era schematic and later operational manuals side by side; the newer books still refer to hardware but their linked procedure terminates in missing or purely referential records. The old drawing on deep indigo stock with fine copper-colored lines; the later manuals glossy white and newer, their linked procedure sections visibly cut short where pages end in blank reference tabs.",
-      "Graphic close-up on the old network-level relief path and later localized maintenance routines, visually distinguishing the two philosophies of upkeep: the left half one continuous copper line flowing through the whole network drawing, the right half many short, separate local loops boxed in black, Heska's magnifier lens sitting at the seam between them.",
-      "Small, close on her hands: Heska identifies a surviving calibration table but no trustworthy current-network protocol; she lays a flat ruler under the old table's rows and slides a slip of blank paper into the manual where the modern protocol should be.",
-      "Silent final panel: Heska dispatches the original schematic, calibration table, and source provenance to Liora; no explanatory balloon or invented message text. Wide at the vault's dispatch station, she seals all three into one courier case with both hands, and its small status light turns from amber to green as it goes."
+      {
+        "panel": 1,
+        "action": "Overhead, wide: place Dawn Era schematic and later operational manuals side by side; the newer books still refer to hardware but their linked procedure terminates in missing or purely referential records. The old drawing on deep indigo stock with fine copper-colored lines; the later manuals glossy white and newer, their linked procedure sections visibly cut short where pages end in blank reference tabs.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 2,
+        "action": "Graphic close-up on the old network-level relief path and later localized maintenance routines, visually distinguishing the two philosophies of upkeep: the left half one continuous copper line flowing through the whole network drawing, the right half many short, separate local loops boxed in black, Heska's magnifier lens sitting at the seam between them.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 3,
+        "action": "Small, close on her hands: Heska identifies a surviving calibration table but no trustworthy current-network protocol; she lays a flat ruler under the old table's rows and slides a slip of blank paper into the manual where the modern protocol should be.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 4,
+        "action": "Wide at the vault's dispatch station: Heska speaks into the small recorder she carried in Issue 1, held close to her mouth in one hand, while with the other she closes one courier case over the indigo drawing, the calibration table and the recorder's cradle. The case's small status light has turned from amber to green.",
+        "dialogueIndices": [
+          0
+        ]
+      }
     ],
     "directionInline": [
       "Discovery provides a possible instrument, not an easy or fully certified solution; ancient calibration cannot be assumed safe for the expanded modern network.",
-      "Completely silent reconstruction. Show preserved original calibration material, missing modern operating instructions, and Heska forwarding primary evidence to Liora. No explanatory self-talk, captions, thought balloons, or unscripted interface copy. The old calibration is not certified for current network branches.",
+      "Three silent panels, then one recorded message in the last. No captions, thought balloons or readable screens. The old calibration is not certified for current network branches.",
       "Light and color: warm archive lamp; indigo and copper for the Dawn Era material, flat white for the later manuals. The courier case's green light at the end is the page's only new color."
     ],
     "continuityFrom": "SHAT_I02_P10",
-    "dialogueInline": [],
+    "dialogueInline": [
+      {
+        "speaker": "HESKA",
+        "text": "Liora, it's Heska, at the vault. I've found a machine in the old drawings. It used to take the strain off the whole network, and every manual since has a blank page where it ought to be. I'm sending you the drawing. Nobody kept the instructions."
+      }
+    ],
     "sceneId": "SCN_SHAT_I02_S04",
     "pageLayout": {
       "composition": "grid",
       "visualPriority": "One continuous copper relief line on old indigo paper beside the broken-up local loops of the newer manuals.",
-      "readingFlow": "A calm overhead comparison across the top, the large split close-up through the middle, then two small silent beats along the bottom with wide gutters between them for the hush.",
+      "readingFlow": "A calm overhead comparison across the top, the large split close-up through the middle, then a small silent close of her hands and the wider last panel, where she finally speaks, along the bottom.",
       "primaryPanel": 2,
       "panels": [
         {
@@ -797,20 +1025,21 @@
           "panel": 4,
           "role": "supporting",
           "scale": "medium",
-          "placement": "Lower right, wider, the dispatch station; widen the gutter between panels 3 and 4."
+          "placement": "Lower right, two-thirds of the width, the dispatch station, with room above her for one large balloon."
         }
       ],
       "negativeSpace": [
         {
-          "where": "the wide gutters on this silent page",
-          "purpose": "silence; no captions, thought balloons or invented text"
+          "where": "the dark vault above Heska at the dispatch station in panel 4, wide enough for one large balloon",
+          "purpose": "one balloon: HESKA"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I02_P12",
-    "summary": "Lochran orders Damian to issue continuity guidance because he fears uncoordinated closures could trigger supply shortages before a common response can be planned.",
+    "summary": "Damian wants one line in the notice telling gate crews to stop boarding if they can't hold a lane. Lochran is afraid that some ports will shut every gate they have, and the Outer Band will go hungry.",
     "setting": "S_BHANexus",
     "region": "HighEraCore",
     "factions": [
@@ -821,40 +1050,64 @@
       "C_damian"
     ],
     "panelPlan": [
-      "Wide, eye level, cool blue-white Nexus: inside BHA Nexus, Lochran stands at a long console between the unreliable live dispatch feeds and a wall map of vital supply corridors, Damian's draft notice open in front of him; a cold cup of tea sits untouched by his elbow.",
-      "Over Lochran's shoulder toward Damian: Damian traces Waystation Twelve's repeatedly lost gate lock and points to the one line in his draft that tells stations with failed locks to stop boarding; he leans in, earnest, his finger tapping it twice.",
-      "The big image, low angle on Lochran in front of the wall-sized supply corridor map: Lochran turns to the continuing Outer Band food routes and explains why even conditional wording in a network-wide announcement could trigger widespread closures. The Outer food routes are a thin line of amber lights moving outward to the map's dark edge; his hand is raised toward them, palm open, as if to keep them moving.",
-      "Small close panel: end on his instruction to describe services as rescheduled rather than admit that some routes cannot currently be verified; Lochran's fingertip on the draft, Damian's hand frozen above it."
+      {
+        "panel": 1,
+        "action": "Wide, eye level, cool blue-white Nexus: inside BHA Nexus, Lochran stands at a long console between the unreliable live dispatch feeds and a wall map of vital supply corridors, a cold cup of tea untouched by his elbow. Damian, on the left, has just laid his draft notice open in front of him and is talking.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Over Lochran's shoulder toward Damian: Damian traces Waystation Twelve's repeatedly lost gate lock and points to the one line in his draft that tells stations with failed locks to stop boarding; he leans in, earnest, his finger tapping it twice.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "The big image, low angle on Lochran in front of the wall-sized supply corridor map: Lochran turns to the continuing Outer Band food routes and says what he is really afraid of. The Outer food routes are a thin line of amber lights moving outward to the map's dark edge; his hand is raised toward them, palm open, as if to keep them moving.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Small close panel: Lochran's fingertip resting on the one line in the draft, which is too small to read, and Damian's hand stopped above it.",
+        "dialogueIndices": []
+      }
     ],
     "directionInline": [
       "Lochran's stated fear is genuine institutional risk; he understands operational damage but prioritizes stability.",
       "The divergence between technical uncertainty and public reassurance must be visibly concrete, not a debate about word choice alone.",
       "Damian is asking for operationally honest public guidance. Lochran genuinely fears an uncoordinated shutdown of food routes. Let his decision interrupt the edit process rather than treating the scene as a formal debate.",
-      "Light and color: cool even blue-white workstation light; the accent is the thin line of amber Outer food routes on the map, the warmest thing in the room."
+      "Light and color: cool even blue-white workstation light; the accent is the thin line of amber Outer food routes on the map, the warmest thing in the room.",
+      "LOOK — Lochran has short silver hair combed back. Damian has dark hair. Keep the two men easy to tell apart."
     ],
     "dialogueInline": [
       {
         "handle": "@starsplit.damian.cole",
-        "text": "Waystation Twelve has a queue at a gate its own receiver won't clear."
+        "text": "There's a line of people at Waystation Twelve, at a gate that keeps losing its lane. They're boarding anyway, because we haven't told them not to."
       },
       {
         "handle": "@starsplit.damian.cole",
-        "text": "I put one line in: stop boarding wherever the station's own receiver can't lock the lane."
+        "text": "So I put one line in the notice. If your own instruments can't hold the lane, stop boarding."
       },
       {
         "handle": "@starsplit.lochran",
-        "text": "A network-wide message won't stay conditional. Some ports will close every gate when they see it."
+        "text": "If I send that to everyone, some ports will close every gate they've got, just to be safe."
       },
       {
         "handle": "@starsplit.lochran",
-        "text": "Outer food shipments are still moving. Stranding them will become tomorrow's emergency."
+        "text": "The Outer Band eats what comes down those lanes. Nobody out there has a field. If the gates shut, I've made people go hungry on a guess."
       }
     ],
     "sceneId": "SCN_SHAT_I02_S05",
     "pageLayout": {
       "composition": "quiet",
       "visualPriority": "Lochran small against a wall map, reaching toward one thin amber line of Outer food traffic.",
-      "readingFlow": "A calm wide room, a conversation across a console, then the large map image where his reason becomes visible, and a small close panel where he decides.",
+      "readingFlow": "A calm wide room, a conversation across a console, then the large map image where his reason becomes visible, and a small close panel on the one line in the notice.",
       "primaryPanel": 3,
       "panels": [
         {
@@ -884,19 +1137,24 @@
       ],
       "negativeSpace": [
         {
-          "where": "the dark Nexus ceiling in panel 1 and the console glow behind Damian in panel 2",
-          "purpose": "Damian's two lines"
+          "where": "the quietest background above the heads in panel 1",
+          "purpose": "one balloon: Damian"
+        },
+        {
+          "where": "the quietest background above the heads in panel 2",
+          "purpose": "one balloon: Damian"
         },
         {
           "where": "the unlit map margin above Lochran in panel 3",
-          "purpose": "Lochran's two lines"
+          "purpose": "2 balloons in this order: Lochran, Lochran"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I02_P13",
-    "summary": "Damian knowingly sends guidance that preserves the appearance of available service, despite recognizing that staff will use it to continue unsafe boarding.",
+    "summary": "Lochran has the boarding line cut and signs the notice. Damian won't say the gate is safe, but he keeps the crews' reports and presses send.",
     "setting": "S_BHANexus",
     "region": "HighEraCore",
     "factions": [
@@ -907,10 +1165,33 @@
       "C_damian"
     ],
     "panelPlan": [
-      "Straight on at Damian's workstation, split down the middle: Damian's final draft and the live route status occupy opposing sides of his workstation, calm, even blocks of draft copy too small to read on the left screen and a scatter of red unlocked gates on the right; Damian sits exactly between them, lit half cool and half red.",
-      "Two-shot, Lochran standing and Damian seated: Lochran tells Damian to cut the boarding line while Damian studies the gate reports. Damian answers without looking up.",
-      "Close on hands: Damian slides the unedited station reports into his own folder; Lochran's hand rests on the folder's edge for a moment, agreeing.",
-      "Large closing image, high angle over Damian's shoulder onto the Nexus network display: Damian sends Lochran's softened notice and keeps the unedited station reports; Waystation Twelve's local receiver remains unreliable. The notice spreads across the network map as a calm, even ripple of white, and at its far edge one small red point, Waystation Twelve, keeps flickering under it."
+      {
+        "panel": 1,
+        "action": "Straight on at Damian's workstation, split down the middle: Damian's final draft and the live route status occupy opposing sides of his workstation, calm, even blocks of draft copy too small to read on the left screen and a scatter of red unlocked gates on the right; Damian sits exactly between them, lit half cool and half red.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 2,
+        "action": "Two-shot, Lochran standing and Damian seated: Lochran tells Damian to cut the boarding line while Damian studies the gate reports. Damian answers without looking up.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Close on hands: Lochran signs the notice, one quick stroke too small to read, while beside it Damian slides the unedited station reports into his own folder.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Large closing image, high angle over Damian's shoulder onto the Nexus network display: Damian's finger is on the send key, Lochran's signed notice lying beside it. The notice spreads across the network map as a calm, even ripple of white, and at its far edge one small red point, Waystation Twelve, keeps flickering under it.",
+        "dialogueIndices": [
+          3
+        ]
+      }
     ],
     "continuityFrom": "SHAT_I02_P12",
     "dialogueInline": [
@@ -920,19 +1201,24 @@
       },
       {
         "handle": "@starsplit.damian.cole",
-        "text": "Then sign it yourself. I'm not telling people that gate is safe."
+        "text": "You sign it. I'm not telling anybody that gate is safe."
       },
       {
         "handle": "@starsplit.lochran",
         "text": "Keep what the gate crews sent. All of it. I want to know what they actually saw."
+      },
+      {
+        "handle": "@starsplit.damian.cole",
+        "text": "Your name's on it, and they'll still hear me when they read it. They always do."
       }
     ],
     "sceneId": "SCN_SHAT_I02_S05",
     "directionInline": [
       "Damian is knowingly complicit, not unwitting. His own action produces the information failure shown next at Waystation Twelve.",
       "Only scripted spoken dialogue should be readable; the precise phrasing of the guidance is shown by the next scene's dialogue, not invented interface text.",
-      "After Lochran orders the boarding line removed, Damian silently removes it, keeps the gate crews' reports and sends the notice. Avoid any spoken recap of Damian's moral dilemma; the choice is visible.",
-      "Light and color: Damian split between cool white and alarm red; the outgoing notice is a soft white ripple. Accent: the flickering red point of Waystation Twelve, bottom right."
+      "Lochran signs it and Damian sends it. Both of them are in it now.",
+      "Light and color: Damian split between cool white and alarm red; the outgoing notice is a soft white ripple. Accent: the flickering red point of Waystation Twelve, bottom right.",
+      "LOOK — Lochran has short silver hair combed back. Damian has dark hair. Keep the two men easy to tell apart."
     ],
     "pageLayout": {
       "composition": "asymmetric",
@@ -968,18 +1254,23 @@
       "negativeSpace": [
         {
           "where": "the space above the two men in panel 2",
-          "purpose": "Lochran's order and Damian's reply"
+          "purpose": "2 balloons in this order: Lochran, Damian"
+        },
+        {
+          "where": "the quietest background above the heads in panel 3",
+          "purpose": "one balloon: Lochran"
         },
         {
           "where": "the dark Nexus ceiling at the top of panel 4",
-          "purpose": "Lochran's line about the original reports"
+          "purpose": "one balloon: Damian"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I02_P14",
-    "summary": "At Waystation Twelve, Damian's continuity guidance conflicts with disappearing departures, leaving staff to manage passengers under an instruction they cannot verify.",
+    "summary": "At Waystation Twelve the traveler is looking for a way out to Harrow, where her sister is. The staffer has a notice from Central that says one thing and a gate that says another.",
     "setting": "S_Waystation12",
     "region": "HighEraNetwork",
     "factions": [
@@ -990,25 +1281,48 @@
       "C_staff"
     ],
     "panelPlan": [
-      "Tall, crowded, low angle down the length of the Waystation Twelve concourse: busy Waystation Twelve concourse where departure assignments vanish and reappear before queues can move. Narrow platforms, exposed conduit overhead, light slots over each gate blinking off and on in different places; travelers asleep on their bags, a child riding on a parent's shoulders, a vending kiosk with a short line.",
-      "Medium, eye level: a traveler brings the same cancelled-and-relisted departure to a staff desk, pushing a pass slate across the counter with one hand while the other clutches a single small carry bag to her chest, the only luggage she has left.",
-      "Close on the staffer's hands and face: staff holds the central continuity guidance against a local gate receiver with no stable route lock, one slate in each hand, the calm guidance in the left, the receiver's searching, unlocked trace in the right, eyes moving between them.",
-      "End on the line bunching at a gate whose boarding status cannot honestly be established: high angle over the gate, the queue compressing into the narrow ramp mouth, the gate's lock lamp stuttering red."
+      {
+        "panel": 1,
+        "action": "Tall, crowded, low angle down the length of the Waystation Twelve concourse: busy Waystation Twelve concourse where departure assignments vanish and reappear before queues can move. Narrow platforms, exposed conduit overhead, light slots over each gate blinking off and on in different places; travelers asleep on their bags, a child riding on a parent's shoulders, a vending kiosk with a short line.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 2,
+        "action": "Medium, eye level: a traveler brings the same cancelled-and-relisted departure to a staff desk, pushing a pass slate across the counter with one hand while the other clutches a single small carry bag to her chest, the only luggage she has left.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Close on the staffer's hands and face: staff holds the central continuity guidance against a local gate receiver with no stable route lock, one slate in each hand, the calm guidance in the left, the receiver's searching, unlocked trace in the right, eyes moving between them.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "High angle over the gate: the queue compressing into the narrow ramp mouth, the gate's lock lamp stuttering red. The traveler, at the front with her one small bag, has twisted around to say it to the staffer behind her.",
+        "dialogueIndices": [
+          2
+        ]
+      }
     ],
     "directionInline": [
       "The staff member is constrained by contradictory guidance and cannot be blamed for the central mismatch.",
       "Do not invent arrival board text; the disappearing arrival times and dialogue carry the contradiction.",
       "The traveler has already followed one official reassignment and lost time and access to belongings. The staff member is caught between central rescheduling guidance and a gate receiver that cannot hold a lock. Do not explain the display redundantly.",
-      "Light and color: functional greenish corridor light with flicker in the stressed zones; tired faces. Accent: the stuttering red gate lock lamp."
+      "Light and color: functional greenish corridor light with flicker in the stressed zones; tired faces. Accent: the stuttering red gate lock lamp.",
+      "LOOK — The traveler is a woman with short gray curls and a red coat, the same in every panel and in every issue."
     ],
     "dialogueInline": [
       {
         "handle": "@starsplit.travl",
-        "text": "You sent us here after the last gate disappeared."
+        "text": "My sister never came in at Orban, so I'm going out to Harrow to find her. Your people sent me here when the last gate disappeared."
       },
       {
         "handle": "@starsplit.pstf",
-        "text": "Central says the departures are rescheduled. My receiver hasn't held this lane once."
+        "text": "Central says it's only rescheduled. I've watched this lane all day, and it hasn't held once."
       },
       {
         "handle": "@starsplit.travl",
@@ -1049,15 +1363,20 @@
       ],
       "negativeSpace": [
         {
-          "where": "the conduit-crossed ceiling at the top of panel 1",
-          "purpose": "the traveler's first line"
+          "where": "the quietest background above the heads in panel 2",
+          "purpose": "one balloon: the traveler"
         },
         {
-          "where": "the wall above the desk in panel 2 and beside the staffer in panel 3",
-          "purpose": "the staffer's reply and the traveler's line about her bags"
+          "where": "the quietest background above the heads in panel 3",
+          "purpose": "one balloon: the staffer"
+        },
+        {
+          "where": "the dark ramp mouth in panel 4",
+          "purpose": "one balloon: the traveler"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I02_P15",
@@ -1072,15 +1391,39 @@
       "C_staff"
     ],
     "panelPlan": [
-      "Return to the same gate and waiting travelers, not a separate crowd crisis: medium wide, same angle as the end of the last page, the queue still bunched at the ramp, the traveler at its front.",
-      "Close on the gate receiver: the local receiver loses its lock again while the official continuity guidance remains present, the trace falling flat beside the calm guidance slate propped next to it.",
-      "The big silent beat, eye level and close: after the traveler makes the risk personal, the staffer stops boarding; dwell on the decision before the order is spoken. She pulls the manual hold lever, painted with the old BHA safety mark, with one hand and puts her other arm across the ramp mouth, the traveler watching from a step away; behind them the gate lamp settles to a steady amber hold.",
-      "Wide, slightly high: the traveler quietly moves away from the ramp, and others follow, one by one stepping back into open concourse; the staffer stays at the lever until the ramp is empty, then reaches for the handset to call dispatch."
+      {
+        "panel": 1,
+        "action": "Return to the same gate and waiting travelers, not a separate crowd crisis: medium wide, same angle as the end of the last page, the queue still bunched at the ramp, the traveler at its front.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Close on the gate receiver: the local receiver loses its lock again while the official continuity guidance remains present, the trace falling flat beside the calm guidance slate propped next to it, and the staffer's face just behind it, turned to the traveler, answering her.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "The big silent beat, eye level and close: after the traveler makes the risk personal, the staffer stops boarding; dwell on the decision before the order is spoken. She pulls the manual hold lever, painted with the old BHA safety mark, with one hand and puts her other arm across the ramp mouth, the traveler watching from a step away; behind them the gate lamp settles to a steady amber hold.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Wide, slightly high: the traveler quietly moves away from the ramp, and others follow, one by one stepping back into open concourse; the staffer stays at the lever until the ramp is empty, then reaches for the handset to call dispatch.",
+        "dialogueIndices": []
+      }
     ],
     "directionInline": [
       "Close on a consequential local decision, not merely a character admitting uncertainty.",
       "Hold on the staffer's silence after the traveler's challenge; the staffer closes the gate and directs passengers off the ramp. The traveler and crowd comply without a closing affirmation speech.",
-      "Light and color: the same flickering green-gray light; the gate lamp changes from stuttering red to a steady amber hold. Warmth on the staffer's face from that amber."
+      "Light and color: the same flickering green-gray light; the gate lamp changes from stuttering red to a steady amber hold. Warmth on the staffer's face from that amber.",
+      "LOOK — The traveler is a woman with short gray curls and a red coat, the same in every panel and in every issue."
     ],
     "continuityFrom": "SHAT_I02_P14",
     "dialogueInline": [
@@ -1090,7 +1433,7 @@
       },
       {
         "handle": "@starsplit.pstf",
-        "text": "Not on a lane I can't lock."
+        "text": "No. I wouldn't."
       },
       {
         "handle": "@starsplit.travl",
@@ -1118,7 +1461,7 @@
           "panel": 2,
           "role": "supporting",
           "scale": "small",
-          "placement": "Upper right, small, close on the receiver."
+          "placement": "Upper right, small, close on the receiver and the staffer's face."
         },
         {
           "panel": 3,
@@ -1136,14 +1479,19 @@
       "negativeSpace": [
         {
           "where": "the concourse ceiling above the queue in panel 1",
-          "purpose": "the traveler's question and the staffer's answer"
+          "purpose": "one balloon: the traveler"
+        },
+        {
+          "where": "the quietest background above the heads in panel 2",
+          "purpose": "one balloon: the staffer"
         },
         {
           "where": "the dark ramp mouth at the right of panel 3",
-          "purpose": "the traveler's challenge and the staffer's order"
+          "purpose": "2 balloons in this order: the traveler, the staffer"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I02_P16",
@@ -1161,33 +1509,56 @@
       "C_damian"
     ],
     "panelPlan": [
-      "Extreme wide, high angle from the upper tiers of Cooperative Council Chambers: establish Cooperative Council Chambers with observed incident points distinguished visually from forecast stress bands and from local departures held by staff, on the floor-scale network map. Measured points are hard white pins; forecast stress is a soft red haze; staff-held departures are small steady amber squares. Delegates arrive through the delegation gates behind the tiers.",
-      "The big image, medium on Liora at the presentation rail: Liora adds verified independent timing from Core and Outer Band; one Outer trace is annotated visually against a stabilized mechanical housing. Her open hand sets a new white pin into the Outer edge of the map, and above it floats Ruben's before-and-after image: the still collar beside the still-slipping trace.",
-      "Small detail: Council delegates compare the new evidence with the earlier Issue 1 warning, an older delegate holding a worn slate of the first warning beside the new map; independent observations have multiplied, but predictions remain uncertain.",
-      "Three-way medium shot across the map: Lochran names the potential human cost of closing the wrong supply route; Liora refuses to fabricate an exact failure sequence, chin up, hands flat on the rail. Iskara brings her staged traffic proposal forward as the only available planned reduction, stepping into the light from the side with her slate already raised."
+      {
+        "panel": 1,
+        "action": "Extreme wide, high angle from the upper tiers of Cooperative Council Chambers: establish Cooperative Council Chambers with observed incident points distinguished visually from forecast stress bands and from local departures held by staff, on the floor-scale network map. Measured points are hard white pins; forecast stress is a soft red haze; staff-held departures are small steady amber squares. Delegates arrive through the delegation gates behind the tiers.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 2,
+        "action": "The big image, medium on Liora at the presentation rail: Liora adds verified independent timing from Core and Outer Band; one Outer trace is annotated visually against a stabilized mechanical housing. Her open hand sets a new white pin into the Outer edge of the map, and above it floats Ruben's before-and-after image: the still collar beside the still-slipping trace.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Small detail: Council delegates compare the new evidence with the earlier Issue 1 warning, an older delegate holding a worn slate of the first warning beside the new map; independent observations have multiplied, but predictions remain uncertain.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 4,
+        "action": "Three-way medium shot across the map: Lochran names the potential human cost of closing the wrong supply route; Liora refuses to fabricate an exact failure sequence, chin up, hands flat on the rail. Iskara brings her staged traffic proposal forward as the only available planned reduction, stepping into the light from the side with her slate already raised.",
+        "dialogueIndices": [
+          1,
+          2,
+          3
+        ]
+      }
     ],
     "directionInline": [
       "The hearing advances beyond Issue 1: corroborated multi-region data and concrete operational holds, not the same general argument with a larger red map.",
       "Keep measured points visually distinct from modeled danger zones.",
       "Observed field results are legible visually as evidence, not a full technical lecture. Liora explicitly refuses to pretend to know a failure order. Iskara redirects the hearing to her actionable, contested traffic-reduction request.",
-      "Light and color: warm civic gold and ivory chamber; the map in green with white measured pins, red forecast haze and amber held departures, each kept visibly distinct."
+      "Light and color: warm civic gold and ivory chamber; the map in green with white measured pins, red forecast haze and amber held departures, each kept visibly distinct.",
+      "LOOK — Lochran has short silver hair combed back. Damian has dark hair. Keep the two men easy to tell apart."
     ],
     "dialogueInline": [
       {
         "handle": "@starsplit.liora.virelia",
-        "text": "The Outer crew repaired their mount. The metal steadied. The timing didn't. Four independent clocks shifted with it."
+        "text": "This is Ruben Markham's beacon, out on the edge. Everybody thought it was a loose mount. His crew fixed the mount, the shaking stopped, and the clock kept slipping. So did three of ours, in the same second."
       },
       {
         "handle": "@starsplit.lochran",
-        "text": "And you still can't name the corridor that fails first."
+        "text": "And you still can't tell me which route goes first."
       },
       {
         "handle": "@starsplit.lochran",
-        "text": "If I close the wrong two routes, someone else misses a food delivery."
+        "text": "If I close the wrong one, somebody doesn't eat."
       },
       {
         "handle": "@starsplit.liora.virelia",
-        "text": "I won't invent a failure order to make that decision easier."
+        "text": "No, I can't. I could make one up. You'd feel better, and it would be worth nothing."
       }
     ],
     "sceneId": "SCN_SHAT_I02_S07",
@@ -1224,15 +1595,16 @@
       ],
       "negativeSpace": [
         {
-          "where": "the upper tiers and gates in panel 1",
-          "purpose": "Liora's opening line"
+          "where": "the quietest background above the heads in panel 2",
+          "purpose": "one balloon: Liora"
         },
         {
           "where": "the dim chamber behind the three figures in panel 4",
-          "purpose": "Lochran's two lines and Liora's refusal"
+          "purpose": "3 balloons in this order: Lochran, Lochran, Liora"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I02_P17",
@@ -1250,22 +1622,46 @@
       "C_damian"
     ],
     "panelPlan": [
-      "The big image, wide and slightly low across the floor map: Iskara puts a detailed one-cycle restriction proposal before the Council, naming the high-load arcs, preserved medical routes and food priority in one sustained intervention rather than a string of question-answer panels. She stands on the map's edge with both hands drawing two high-load arcs into amber, the medical lanes held open as clean white threads, the food routes marked first in line; delegates lean forward along the rail.",
-      "Medium on Lochran: Lochran identifies the Outer Band supply traffic carried by those corridors, his hand following the thin amber food line outward; concerned delegates examine the affected destinations, one leaning over to find her own world's port lit on a neighbor's slate.",
-      "Medium on Liora, matching Lochran's framing as his counterweight: Liora overlays the predicted redirected load and its uncertainty, spreading it on the map as a soft, wide band, and explains why every stage must be measured rather than assumed safe, one finger raised for each stage.",
-      "Wide, flat, quiet strip: end on the first concrete prevent-or-delay choice in the chamber, a limited disruption now with real risk to dependent communities. The map seen edge-on at table height, the two amber arcs and the soft redirect band hovering over the room, delegates' faces in a row behind it, nobody moving."
+      {
+        "panel": 1,
+        "action": "The big image, wide and slightly low across the floor map: Iskara puts a detailed one-cycle restriction proposal before the Council, naming the high-load arcs, preserved medical routes and food priority in one sustained intervention rather than a string of question-answer panels. She stands on the map's edge with both hands drawing two high-load arcs into amber, the medical lanes held open as clean white threads, the food routes marked first in line; delegates lean forward along the rail.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Medium on Lochran: Lochran identifies the Outer Band supply traffic carried by those corridors, his hand following the thin amber food line outward; concerned delegates examine the affected destinations, one leaning over to find her own world's port lit on a neighbor's slate.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Medium on Liora, matching Lochran's framing as his counterweight: Liora overlays the predicted redirected load and its uncertainty, spreading it on the map as a soft, wide band, and explains why every stage must be measured rather than assumed safe, one finger raised for each stage.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Wide, flat, quiet strip: end on the first concrete prevent-or-delay choice in the chamber, a limited disruption now with real risk to dependent communities. The map seen edge-on at table height, the two amber arcs and the soft redirect band hovering over the room, delegates' faces in a row behind it, nobody moving.",
+        "dialogueIndices": []
+      }
     ],
     "directionInline": [
       "Restricting capacity is a risky proposal with costs, not an obvious universally safe solution. Lochran must have a serious objection.",
       "Do not imply the Council has approved or executed the reduction.",
       "Lochran's objection is grounded in Orban's real cargo displacement established on page 9, not abstract anti-science. Iskara owns a bounded operating plan; Liora contributes one safety condition. Keep the map active and detailed.",
-      "Light and color: warm gold chamber; the proposal arcs in amber, the protected medical lanes in clean white, the redirected load as a soft red-gray band."
+      "Light and color: warm gold chamber; the proposal arcs in amber, the protected medical lanes in clean white, the redirected load as a soft red-gray band.",
+      "LOOK — Lochran has short silver hair combed back. Damian has dark hair. Keep the two men easy to tell apart."
     ],
     "continuityFrom": "SHAT_I02_P16",
     "dialogueInline": [
       {
         "handle": "@starsplit.iskara.foster",
-        "text": "Two high-load arcs, one cycle. Medical lanes stay open. Food goes first."
+        "text": "The two busiest routes, slowed for one day. Medicine still moves. Food goes first."
       },
       {
         "handle": "@starsplit.iskara.foster",
@@ -1273,11 +1669,11 @@
       },
       {
         "handle": "@starsplit.lochran",
-        "text": "Orban is already moving freight to make room for medicine. Where does the displaced cargo wait?"
+        "text": "Orban's already put a load of peaches out on the dock to make room for medicine. Whose food goes on the dock next?"
       },
       {
         "handle": "@starsplit.liora.virelia",
-        "text": "We measure after every step. If the load jumps somewhere else, we stop."
+        "text": "I wanted every route slowed a little. Two is what the ports will stand for. We check after every step, and if the strain jumps, we stop."
       }
     ],
     "sceneId": "SCN_SHAT_I02_S07",
@@ -1315,18 +1711,23 @@
       "negativeSpace": [
         {
           "where": "the upper chamber above Iskara in panel 1",
-          "purpose": "Iskara's two lines"
+          "purpose": "2 balloons in this order: Iskara, Iskara"
         },
         {
-          "where": "the tiers above the heads in panels 2 and 3",
-          "purpose": "Lochran's objection and Liora's condition"
+          "where": "the quietest background above the heads in panel 2",
+          "purpose": "one balloon: Lochran"
+        },
+        {
+          "where": "the quietest background above the heads in panel 3",
+          "purpose": "one balloon: Liora"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I02_P18",
-    "summary": "Lochran rejects the staged restriction because the uncertainty about load transfer and supply interruption is politically and operationally unacceptable to him.",
+    "summary": "Lochran asks where the stopped ships would sit and who would go without what they carry. Iskara asks him to let her try. He says no.",
     "setting": "S_CoopHall",
     "region": "HighEraCore",
     "factions": [
@@ -1340,30 +1741,53 @@
       "C_damian"
     ],
     "panelPlan": [
-      "Close, map-level: Council map separates the measured timing anomalies from modeled redistribution, hard white pins against a soft red redirect band; neither supports a guaranteed safe alternative. A delegate's hand hovers between them and does not choose.",
-      "Close on Lochran, eye level: Lochran presses the practical problem of cargo already in transit and vulnerable communities waiting on supply, leaning on the rail, looking straight at Iskara.",
-      "Close on Liora, eye level, same height and distance as Lochran's panel: Liora explains the proposed safeguards but refuses to certify something her science cannot promise, eyes steady, one hand closed on the rail.",
-      "The big image, low angle on Lochran from below the rail: Lochran says no and turns his slate face down on the rail; the diagram behind him shows ordinary traffic continuing under an acknowledged risk, the green lanes resuming their flow around him while the two amber proposal arcs fade back to plain green. Iskara is a shadow at the edge of the frame."
+      {
+        "panel": 1,
+        "action": "Close, map-level: Council map separates the measured timing anomalies from modeled redistribution, hard white pins against a soft red redirect band; neither supports a guaranteed safe alternative. A delegate's hand hovers between them and does not choose.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 2,
+        "action": "Close on Lochran, eye level: Lochran presses the practical problem of cargo already in transit and vulnerable communities waiting on supply, leaning on the rail, looking straight at Iskara.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Close on Iskara, eye level, same height and distance as Lochran's panel: she leans in, one hand held out across the rail, asking him to let her try. Liora is at her shoulder, eyes steady, one hand closed on the rail.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "The big image, low angle on Lochran from below the rail: Lochran says no and turns his slate face down on the rail; the diagram behind him shows ordinary traffic continuing under an acknowledged risk, the green lanes resuming their flow around him while the two amber proposal arcs fade back to plain green. Iskara is a shadow at the edge of the frame.",
+        "dialogueIndices": [
+          2
+        ]
+      }
     ],
     "directionInline": [
       "This is a new denial of a specific proposal, not a replay of Issue 1's general dispute about whether a forecast counts as proof.",
       "Lochran remains attentive, knowledgeable and morally compromised by his choice.",
       "Lochran's refusal follows a real shortage of storage and the unknown load transfer; Iskara offers to carry it herself but cannot conjure storage. Give the refusal a decisive visual consequence, not an exchange of slogans.",
-      "Light and color: warm gold chamber light, cooler and dimmer than the previous page; the amber proposal arcs drain back to routine green behind Lochran."
+      "Light and color: warm gold chamber light, cooler and dimmer than the previous page; the amber proposal arcs drain back to routine green behind Lochran.",
+      "LOOK — Lochran has short silver hair combed back. Damian has dark hair. Keep the two men easy to tell apart."
     ],
     "continuityFrom": "SHAT_I02_P17",
     "dialogueInline": [
       {
         "handle": "@starsplit.lochran",
-        "text": "The receiving ports have no guaranteed storage. Some of those shipments can't sit on a dock."
+        "text": "If you stop those ships, they have to sit somewhere. Half of what's aboard won't keep, and the ports can't tell me who's got room."
       },
       {
         "handle": "@starsplit.iskara.foster",
-        "text": "Then I'll hold ships only where there's room to put them. Let me try."
+        "text": "I'll only stop a ship where there's room for it. Let me try."
       },
       {
         "handle": "@starsplit.lochran",
-        "text": "You don't know where there's room. Nobody does. I can't shut lanes first and go looking for a dock after."
+        "text": "And when you can't find any? There are people at the other end of those ships who've already set the table. No. I'm sorry, Iskara. No."
       }
     ],
     "sceneId": "SCN_SHAT_I02_S07",
@@ -1400,19 +1824,24 @@
       ],
       "negativeSpace": [
         {
-          "where": "the upper edges of the three top panels",
-          "purpose": "Lochran's storage line and Iskara's offer"
+          "where": "the quietest background above the heads in panel 2",
+          "purpose": "one balloon: Lochran"
+        },
+        {
+          "where": "the quietest background above the heads in panel 3",
+          "purpose": "one balloon: Iskara"
         },
         {
           "where": "the dim tiers above Lochran in panel 4",
-          "purpose": "Lochran's refusal"
+          "purpose": "one balloon: Lochran"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I02_P19",
-    "summary": "Damian offers a narrowly worded maintenance interval, but Lochran's refusal stands; Iskara and Liora leave with no way to reduce load and one dangerous old alternative.",
+    "summary": "Damian offers to call the slowdown maintenance; Lochran says the word won't find him a dock. When the room has emptied, Liora shows Iskara Heska's drawing of a machine built to take the strain off the whole network.",
     "setting": "S_CoopHall",
     "region": "HighEraCore",
     "factions": [
@@ -1426,34 +1855,59 @@
       "C_damian"
     ],
     "panelPlan": [
-      "Medium two-shot: Damian proposes a short maintenance hold as a limited compromise, hands open, almost apologetic; Iskara is willing to accept it if the physical reduction actually occurs, turning toward him with a nod that waits for the condition.",
-      "Close on Lochran, not unkind: Lochran makes clear that relabeling a closure does not solve the uncertain load-transfer problem, a tired hand resting on Damian's shoulder for a beat as he says it.",
-      "The refusal stands, wide: the limited hold does not go ahead, while new incident alerts arrive from working ports; the delegates rise and the tiers begin to empty, and small new amber points blink onto the map's outer ring as people turn their backs on it.",
-      "Large closing image, wide and high from the empty upper tiers: at the edge of the dispersing Council, Liora quietly shows Iskara the old damping schematic Heska just sent; the new possibility is plainly older than most current corridors. Two small figures alone on the emptied floor beside the map, heads close together over Liora's slate, its indigo-and-copper drawing the only cool light in the gold room."
+      {
+        "panel": 1,
+        "action": "Medium two-shot: Damian proposes a short maintenance hold as a limited compromise, hands open, almost apologetic; Iskara is willing to accept it if the physical reduction actually occurs, turning toward him with a nod that waits for the condition.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Close on Lochran, not unkind: Lochran makes clear that relabeling a closure does not solve the uncertain load-transfer problem, a tired hand resting on Damian's shoulder for a beat as he says it.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Wide: Iskara, large in the foreground at the left, has her slate under her arm and says it to Lochran's face; he and Damian are at the right. Behind them the delegates rise and the tiers begin to empty, and small new amber points blink onto the map's outer ring as people turn their backs on it.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Large closing image, wide and high from the empty upper tiers: at the edge of the dispersing Council, Liora quietly shows Iskara the old damping schematic Heska just sent; the new possibility is plainly older than most current corridors. Two small figures alone on the emptied floor beside the map, heads close together over Liora's slate, its indigo-and-copper drawing the only cool light in the gold room.",
+        "dialogueIndices": [
+          3
+        ]
+      }
     ],
     "directionInline": [
       "End the four-page Council scene with a concrete refusal and transition to Heska's damping evidence; do not repeat debates about choosing names for the crisis.",
       "Use a personal/technical handoff rather than a grand retrospective prophecy.",
       "Damian's last compromise fails because wording cannot create dock capacity. Iskara refuses to keep vouching for routes she knows are unsound. After the scene closes, Liora quietly shares Heska's discovery as a frightening alternative, not a heroic revelation.",
-      "Light and color: the chamber's gold dims as the delegates leave; new incident points in amber on the map. Accent: the indigo and copper glow of Heska's drawing on Liora's slate."
+      "Light and color: the chamber's gold dims as the delegates leave; new incident points in amber on the map. Accent: the indigo and copper glow of Heska's drawing on Liora's slate.",
+      "LOOK — Lochran has short silver hair combed back. Damian has dark hair. Keep the two men easy to tell apart."
     ],
     "continuityFrom": "SHAT_I02_P18",
     "dialogueInline": [
       {
         "handle": "@starsplit.damian.cole",
-        "text": "What about one maintenance interval? We might buy enough room for the first hold."
+        "text": "What if we call it maintenance? One day, two routes, and nobody has to say the word closure."
       },
       {
         "handle": "@starsplit.lochran",
-        "text": "Changing the notice won't make more storage available, Damian."
+        "text": "It's a good word, Damian. It doesn't find me a dock."
       },
       {
         "handle": "@starsplit.iskara.foster",
-        "text": "Then don't ask me to tell pilots those routes are sound. I won't."
+        "text": "Don't ask me to tell pilots those routes are sound. I won't do it."
       },
       {
         "handle": "@starsplit.liora.virelia",
-        "text": "Heska sent me a network damping procedure. The drawings predate most of the corridors we use now."
+        "text": "Heska found this in the old stacks. It's a machine. It was built to take the strain off the whole network at once, and nobody ever took it apart."
       }
     ],
     "sceneId": "SCN_SHAT_I02_S07",
@@ -1479,7 +1933,7 @@
           "panel": 3,
           "role": "supporting",
           "scale": "medium",
-          "placement": "Full-width narrow band under the top frames, the chamber emptying."
+          "placement": "Full-width band under the top frames, Iskara in front, the chamber emptying behind her."
         },
         {
           "panel": 4,
@@ -1490,15 +1944,24 @@
       ],
       "negativeSpace": [
         {
-          "where": "the tiers behind the figures in panels 1 and 2",
-          "purpose": "Damian's question, Lochran's reply and Iskara's line"
+          "where": "the quietest background above the heads in panel 1",
+          "purpose": "one balloon: Damian"
+        },
+        {
+          "where": "the quietest background above the heads in panel 2",
+          "purpose": "one balloon: Lochran"
+        },
+        {
+          "where": "the quietest background above the heads in panel 3",
+          "purpose": "one balloon: Iskara"
         },
         {
           "where": "the empty gold tiers at the top of panel 4",
-          "purpose": "Liora's line about Heska"
+          "purpose": "one balloon: Liora"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I02_P20",
@@ -1514,10 +1977,32 @@
       "C_iskara"
     ],
     "panelPlan": [
-      "Wide, imposing first view of the dormant damping chamber, a tall panel looking down from the access gantry: ancient emitters, old network couplings and visually distinct later High Era controllers. Concentric rings of dull bronze-and-ceramic emitter heads descend into the dark like the inside of a great engine, the old couplings thick as tree trunks; bright ivory-and-brass later controllers are bolted onto them at odd angles. Three tiny figures with hand work lamps stand at the gantry rail.",
-      "Medium on the two engineers at an emitter base: Liora and Alan match Heska's drawing to emitter positions and discover modern branches grafted onto the same system. Liora holds the indigo drawing up against the real emitter, Alan's work lamp lifted to a later weld seam that the drawing does not show.",
-      "Medium on Iskara: she lays her palm flat on a heavy network coupling as if holding it shut, her other hand holding her slate down at her side.",
-      "End on the technicians confronting the actual old relief equipment and its modern additions, still dormant: medium wide from behind, their three lamps the only light on a wall of old emitters and newer controllers, their shadows thrown huge across the machinery."
+      {
+        "panel": 1,
+        "action": "Wide, imposing first view of the dormant damping chamber, a tall panel looking down from the access gantry: ancient emitters, old network couplings and visually distinct later High Era controllers. Concentric rings of dull bronze-and-ceramic emitter heads descend into the dark like the inside of a great engine, the old couplings thick as tree trunks; bright ivory-and-brass later controllers are bolted onto them at odd angles. Three tiny figures with hand work lamps stand at the gantry rail.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 2,
+        "action": "Medium on the two engineers at an emitter base: Liora and Alan match Heska's drawing to emitter positions and discover modern branches grafted onto the same system. Liora holds the indigo drawing up against the real emitter, Alan's work lamp lifted to a later weld seam that the drawing does not show.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Medium on Iskara: she lays her palm flat on a heavy network coupling as if holding it shut, her other hand holding her slate down at her side.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "End on the technicians confronting the actual old relief equipment and its modern additions, still dormant: medium wide from behind, Liora in the middle pointing Alan to the heavy coupling that joins the chamber to the network, their three lamps the only light on a wall of old emitters and newer controllers, their shadows thrown huge across the machinery.",
+        "dialogueIndices": [
+          2
+        ]
+      }
     ],
     "directionInline": [
       "Distinguish old hardware from retrofits; do not turn the damping technology into an occult object or a magically self-healing artifact.",
@@ -1528,15 +2013,15 @@
     "dialogueInline": [
       {
         "handle": "@starsplit.alan.kessler",
-        "text": "The original emitters are here. I can't account for everything welded onto them since."
+        "text": "It's all here. Somebody looked after this once. Everyone who's come along since has welded something on and not written it down."
       },
       {
         "handle": "@starsplit.iskara.foster",
-        "text": "We look. Nothing gets connected to the network."
+        "text": "We're only looking. Nothing gets connected to the network."
       },
       {
         "handle": "@starsplit.liora.virelia",
-        "text": "Alan, isolate the network side before you open the diagnostic loop."
+        "text": "Alan, pull that coupling apart before you power anything."
       }
     ],
     "sceneId": "SCN_SHAT_I02_S08",
@@ -1573,15 +2058,20 @@
       ],
       "negativeSpace": [
         {
-          "where": "the dark upper air of the chamber in panel 1",
-          "purpose": "Alan's line about the original emitters"
+          "where": "the quietest background above the heads in panel 2",
+          "purpose": "one balloon: Alan"
         },
         {
-          "where": "the shadowed machinery around panels 3 and 4",
-          "purpose": "Iskara's boundary and Liora's instruction"
+          "where": "the quietest background above the heads in panel 3",
+          "purpose": "one balloon: Iskara"
+        },
+        {
+          "where": "the quietest background above the heads in panel 4",
+          "purpose": "one balloon: Liora"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I02_P21",
@@ -1597,10 +2087,30 @@
       "C_iskara"
     ],
     "panelPlan": [
-      "Medium on Alan at a temporary diagnostic panel: Alan powers an isolated diagnostic loop at low energy; the emitters answer slowly without transmitting a damping pulse into the wider network; his hand eases a dial a fraction at a time, his lamp set down on the floor.",
-      "The big image, wide inside the emitter ring: Liora checks the measured response against the surviving Dawn Era table and sees a coherent local phase return. A soft pale glow walks around the first emitter ring one head at a time and comes back to where it started, contained inside the chamber; Liora stands at the center with the old table, turned to follow the light all the way round.",
-      "Close on Alan's slate: Alan traces the missing modern branch mappings, marking the additional variables the old procedure cannot cover, a stylus circling each grafted branch in the same rough loop.",
-      "Finish on a plausible but incomplete path forward, functioning machinery, unverified network-scale calibration: wide, eye level, the ring's glow fading back to dark on the left while the long row of retrofit branches, unlit and unmapped, continues off the right edge of the frame."
+      {
+        "panel": 1,
+        "action": "Medium on Alan at a temporary diagnostic panel: Alan powers an isolated diagnostic loop at low energy; the emitters answer slowly without transmitting a damping pulse into the wider network; his hand eases a dial a fraction at a time, his lamp set down on the floor.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "The big image, wide inside the emitter ring: Liora checks the measured response against the surviving Dawn Era table and sees a coherent local phase return. A soft pale glow walks around the first emitter ring one head at a time and comes back to where it started, contained inside the chamber; Liora stands at the center with the old table, turned to follow the light all the way round.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 3,
+        "action": "Close on Alan's slate: Alan traces the missing modern branch mappings, marking the additional variables the old procedure cannot cover, a stylus circling each grafted branch in the same rough loop, while Liora leans in at his shoulder, her face still lit from the ring, pointing at one he has missed.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Finish on a plausible but incomplete path forward, functioning machinery, unverified network-scale calibration: wide, eye level, the ring's glow fading back to dark on the left while the long row of retrofit branches, unlit and unmapped, continues off the right edge of the frame.",
+        "dialogueIndices": []
+      }
     ],
     "directionInline": [
       "Hope is earned from a local measurement only; no full damping cycle has begun.",
@@ -1616,7 +2126,7 @@
       },
       {
         "handle": "@starsplit.liora.virelia",
-        "text": "Mark every branch we can't trace before you show Iskara this."
+        "text": "Mark every add-on we can't trace. Iskara's going to see that light go around and want to use it. I know, because I do."
       }
     ],
     "sceneId": "SCN_SHAT_I02_S08",
@@ -1653,15 +2163,16 @@
       ],
       "negativeSpace": [
         {
-          "where": "the dark ceiling above the glowing ring in panel 2",
-          "purpose": "Alan's line about the old emitters"
+          "where": "the dark chamber above Alan in panel 1",
+          "purpose": "one balloon: Alan"
         },
         {
-          "where": "the dark machinery above the unlit branches in panel 4",
-          "purpose": "Liora's instruction"
+          "where": "the quietest background above the heads in panel 3",
+          "purpose": "one balloon: Liora"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I02_P22",
@@ -1677,10 +2188,31 @@
       "C_iskara"
     ],
     "panelPlan": [
-      "Medium over Alan's shoulder at a portable model display set on a crate: Alan extends the local result into a clearly simulated model that includes later branches missing from the historical plan; the simulation is framed as a flat diagram on his screen, its edge sharp against the real dark chamber behind.",
-      "The big image, the simulation filling the frame: he varies one phase calibration by only half a percent; an otherwise coherent relief pulse folds into stress transfer across neighboring arcs. On the left, a smooth round pulse of pale gold; where it meets the grafted modern branches it creases and folds like a wave hitting a seawall, throwing jagged red stress into the arcs beside it. A thin diagram border reminds us this is the model.",
-      "Small: Liora checks that the effect is tied to the modern branch geometry rather than an error in the original records, laying the old drawing beside the screen and running a finger from the fold point to the place where the drawing simply ends.",
-      "Final panel holds on Iskara looking from the dangerous simulation to the real unpowered network emitters: the instrument exists, but it could make the crisis worse. Close on her profile, the simulation's red light on one side of her face, the dark real emitters reflected in her eye on the other."
+      {
+        "panel": 1,
+        "action": "Medium over Alan's shoulder at a portable model display set on a crate: Alan extends the local result into a clearly simulated model that includes later branches missing from the historical plan; the simulation is framed as a flat diagram on his screen, its edge sharp against the real dark chamber behind.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "The big image, the simulation filling the frame: he varies one phase calibration by only half a percent; an otherwise coherent relief pulse folds into stress transfer across neighboring arcs. On the left, a smooth round pulse of pale gold; where it meets the grafted modern branches it creases and folds like a wave hitting a seawall, throwing jagged red stress into the arcs beside it. A thin diagram border reminds us this is the model.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 3,
+        "action": "Small: Liora checks that the effect is tied to the modern branch geometry rather than an error in the original records, laying the old drawing beside the screen and running a finger from the fold point to the place where the drawing simply ends.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 4,
+        "action": "Final panel holds on Iskara looking from the dangerous simulation to the real unpowered network emitters: the instrument exists, but it could make the crisis worse. Close on her profile, the simulation's red light on one side of her face, the dark real emitters reflected in her eye on the other. Liora is just behind her shoulder, looking at the same thing.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
+      }
     ],
     "directionInline": [
       "This establishes initial calibration sensitivity. Issue 3 will advance to the modern remote-write/control-layer vulnerability, not rediscover this same hazard.",
@@ -1692,7 +2224,7 @@
     "dialogueInline": [
       {
         "handle": "@starsplit.alan.kessler",
-        "text": "Half a percent. The original section holds; the retrofit throws the pulse into neighboring arcs."
+        "text": "This is only a model. I set it wrong by half a percent. The old part took it fine. Everything they welded on since threw it into the routes next door."
       },
       {
         "handle": "@starsplit.iskara.foster",
@@ -1700,7 +2232,7 @@
       },
       {
         "handle": "@starsplit.liora.virelia",
-        "text": "And don't wipe the bad ones, Alan. I want those too."
+        "text": "It might be me who tells you. Show it to me, too."
       }
     ],
     "sceneId": "SCN_SHAT_I02_S08",
@@ -1738,18 +2270,19 @@
       "negativeSpace": [
         {
           "where": "the dark chamber above the crate in panel 1",
-          "purpose": "Alan's half-percent line"
+          "purpose": "one balloon: Alan"
         },
         {
-          "where": "the shadow behind Iskara in panel 4 and the space beside the drawing in panel 3",
-          "purpose": "Iskara's and Liora's lines"
+          "where": "the quietest background above the heads in panel 4",
+          "purpose": "2 balloons in this order: Iskara, Liora"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I02_P23",
-    "summary": "With the Council's plan refused, Iskara orders the chamber warmed up on her own say-so and signs for it herself, with both engineers' objections kept on the work order: a local precharge only, with nothing connected to the network.",
+    "summary": "Iskara has the chamber warmed up on her own say-so and signs for it herself, with nothing connected to the network. Hers is the only name on the order.",
     "setting": "S_DampChamber",
     "region": "HighEraCore",
     "factions": [
@@ -1761,16 +2294,41 @@
       "C_iskara"
     ],
     "panelPlan": [
-      "Wide chamber panel, overhead from the gantry: the inactive emitters, the incomplete modern mapping and the three specialists arranged around one bounded, local-only preparation path, a single line of work lamps laid along the chamber floor from the controllers to the emitter ring and stopping short of the network coupling.",
-      "Close on Iskara at a console: Iskara silently reads both engineers' objections and the absence of Council authorization, then signs personal responsibility for local-only preparation; her stylus pauses above the slate for one beat before she signs.",
-      "Medium on Alan's hands: Alan engages protective isolation and begins chamber-local precharge, pulling a heavy isolation lever down with both hands; a small controlled response appears in the hardware, a faint warm glow in the first emitter heads, but no outbound damping pulse leaves the chamber.",
-      "Final dominant panel, low and wide across the massive network coupling: the chamber locally precharges behind the physically isolated network coupling. The coupling's huge jaws stand open with a clear black gap of air between them; on the chamber side the emitter rings breathe a slow amber, on the network side everything is cold and dark. Iskara remains with the record and the machine as the technical consequences remain unresolved, standing at the gap with her signed slate held against her chest."
+      {
+        "panel": 1,
+        "action": "Wide chamber panel, overhead from the gantry: the inactive emitters, the incomplete modern mapping and the three specialists arranged around one bounded, local-only preparation path, a single line of work lamps laid along the chamber floor from the controllers to the emitter ring and stopping short of the network coupling.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Close on Iskara at a console: Iskara silently reads both engineers' objections and the absence of Council authorization, then signs personal responsibility for local-only preparation; her stylus pauses above the slate for one beat before she signs.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Medium on Alan: both hands on a heavy isolation lever, not pulling it yet, looking back over his shoulder at Iskara. Behind him the emitter heads are still dark.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Final dominant panel, low and wide across the massive network coupling: the lever is down, and the chamber warms behind the physically isolated network coupling. The coupling's huge jaws stand open with a clear black gap of air between them; on the chamber side the emitter rings breathe a slow amber, on the network side everything is cold and dark. Iskara remains with the record and the machine as the technical consequences remain unresolved, standing at the gap with her signed slate held against her chest.",
+        "dialogueIndices": [
+          4
+        ]
+      }
     ],
     "continuityFrom": "SHAT_I02_P22",
     "dialogueInline": [
       {
         "handle": "@starsplit.alan.kessler",
-        "text": "I can warm it up in here. I'm not sending a pulse out there."
+        "text": "It's slow to wake. If you want it ready, it has to start tonight. I can warm it up in here. I'm not sending anything out there."
       },
       {
         "handle": "@starsplit.liora.virelia",
@@ -1786,7 +2344,7 @@
       },
       {
         "handle": "@starsplit.iskara.foster",
-        "text": "I know. Pull it."
+        "text": "Show them. There's only the one name on it. Pull it."
       }
     ],
     "sceneId": "SCN_SHAT_I02_S08",
@@ -1800,7 +2358,7 @@
     "pageLayout": {
       "composition": "open",
       "visualPriority": "The open jaws of the network coupling, a black gap of air between a slowly warming chamber and the cold network, with Iskara standing at the gap.",
-      "readingFlow": "Look down on the plan, step into the signature and the lever in two small frames, then the page opens borderless at the bottom on the coupling and its gap.",
+      "readingFlow": "Look down on the plan, step into the signature and the waiting lever in two small frames, then the page opens borderless at the bottom on the coupling and its gap.",
       "primaryPanel": 4,
       "panels": [
         {
@@ -1819,7 +2377,7 @@
           "panel": 3,
           "role": "supporting",
           "scale": "small",
-          "placement": "Middle right, the lever and the first faint glow."
+          "placement": "Middle right, Alan waiting at the lever."
         },
         {
           "panel": 4,
@@ -1831,30 +2389,34 @@
       "negativeSpace": [
         {
           "where": "the dark machinery above the gantry view in panel 1",
-          "purpose": "Alan's and Liora's objections"
+          "purpose": "2 balloons in this order: Alan, Liora"
         },
         {
           "where": "the shadow beside the paused stylus in panel 2",
-          "purpose": "Iskara's line about the objections and the preparation"
+          "purpose": "one balloon: Iskara"
         },
         {
           "where": "the dark above the lever in panel 3",
-          "purpose": "Alan's question about who signed"
+          "purpose": "one balloon: Alan"
         },
         {
           "where": "the cold network side of panel 4, left of the gap",
-          "purpose": "Iskara's final line"
+          "purpose": "one balloon: Iskara"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I02_P24",
     "summary": "The precharged damping chamber waits behind its local isolation while still-functioning routes and frightened communities approach the limits of coordinated action.",
     "settingText": "Full-page view centered on the immense dormant damping chamber, ancient enough to dwarf the small figures working near it. Corridor telemetry shows unstable load relationships while the chamber's old emitter systems are prepared for use.",
     "panelPlan": [
-      "One full-page closing editorial illustration, composed around the quiet precharged damping chamber contrasted with distant still-operating corridor traffic and mounting maintenance strain. Extreme wide, low angle from the chamber floor: the emitter rings breathe a slow amber behind the open, isolated coupling, and through a high far port at the top of the image, tiny bright corridor traffic still streams across the dark; between them, small work-lamp figures on catwalks tighten braces and carry tools.",
-      "The field has not been pulsed network-wide. Show potential energy and human scale, not a false picture of a completed relief cycle: the amber glow stays inside the chamber and stops at the coupling's gap, and the people are small enough that the machine's size is felt; no readable copy or reserved caption space."
+      {
+        "panel": 1,
+        "action": "One full-page closing editorial illustration, composed around the quiet precharged damping chamber contrasted with distant still-operating corridor traffic and mounting maintenance strain. Extreme wide, low angle from the chamber floor: the emitter rings breathe a slow amber behind the open, isolated coupling, and through a high far port at the top of the image, tiny bright corridor traffic still streams across the dark; between them, small work-lamp figures on catwalks tighten braces and carry tools. The field has not been pulsed network-wide. Show potential energy and human scale, not a false picture of a completed relief cycle: the amber glow stays inside the chamber and stops at the coupling's gap, and the people are small enough that the machine's size is felt; no readable copy or reserved caption space.",
+        "dialogueIndices": []
+      }
     ],
     "dialogueInline": [],
     "directionInline": [
@@ -1862,6 +2424,21 @@
       "Preserve the Issue 2 final state: isolated local precharge, incomplete matrix verification, Council denial and Iskara's assumed responsibility.",
       "No mature Rex Fleet/Verge/Shard visual language.",
       "Light and color: deep blue-black chamber, slow amber precharge glow held inside the emitter rings, small warm work lamps, and far cool-white traffic through the high port."
-    ]
+    ],
+    "promptPanelMode": "clean",
+    "pageLayout": {
+      "composition": "splash",
+      "visualPriority": "An immense old chamber breathing a slow amber, with a black gap of air between it and the still-moving traffic far above.",
+      "readingFlow": "One picture: from the dark floor up through the glowing rings to the open coupling, and out through the high port to the tiny bright traffic.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Full page, edge to edge, one single picture with no gutters and no inset frames."
+        }
+      ]
+    }
   }
 ]

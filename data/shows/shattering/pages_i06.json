@@ -1,11 +1,14 @@
 [
   {
     "id": "SHAT_I06_P01",
-    "summary": "The prototype rescue vessel nears completion as incompatible post-Break practices are forced into one working mission.",
-    "settingText": "Full-page view of the nearly completed prototype rescue vessel surrounded by mixed crews and equipment from emerging post-Break traditions. The shared safety sigil is visible as a common operating mark, while the ship remains visibly improvised and transitional.",
+    "summary": "The rescue ship is nearly done. Three crews who work three different ways are all over it.",
+    "settingText": "Full-page view of the nearly completed rescue ship surrounded by mixed crews and their gear in a stripped logistics bay.",
     "panelPlan": [
-      "Single full-page story-world splash. Use one cinematic full-bleed illustration rather than conventional story panels. Extreme wide, three-quarter view from high in the gantry: the prototype rescue vessel nearly complete in a stripped Cooperative logistics bay, its hull a patchwork that reads at a glance: bronze old-hardware ribs, clean ivory retrofit panels, raw Outer patch plates; scaffold half struck, umbilicals still attached. Mixed crews swarm it, each in its own working clothes and habits.",
-      "Build the beat entirely through environment, infrastructure, equipment, and human activity. No reserved text area and no readable copy. Around the ship the three traditions are already distinct in their gear: a Shard welding crew with colored rags on their tool belts at a seam; Verge drivers rolling a long route map up the ramp past a hand-built board; a standards inspector in clean coveralls with a chalk slate at the main hatch. The shared safety sigil is painted at each access point, the same shape in three slightly different hands. A mechanic eats lunch sitting on a crate in the hull's shadow, feet dangling."
+      {
+        "panel": 1,
+        "action": "Single full-page story-world splash, one full-bleed picture. Extreme wide, three-quarter view from high in the gantry: the rescue ship nearly complete in a stripped Cooperative logistics bay, its hull a patchwork that reads at a glance: bronze old-hardware ribs, clean ivory retrofit panels, raw Outer patch plates, one gap still open near the stern; scaffold half struck, umbilicals still attached. Mixed crews swarm it, each in its own working clothes: an Outer welding crew with colored rags on their tool belts at a seam, Verge drivers rolling a long route map up the ramp, an inspector in clean coveralls with a chalk slate at the main hatch. A mechanic eats lunch sitting on a crate in the hull's shadow, feet dangling.",
+        "dialogueIndices": []
+      }
     ],
     "dialogueInline": [],
     "directionInline": [
@@ -13,8 +16,23 @@
       "No environmental lettering, labels, signage, logos, or incidental readable text.",
       "Preserve the established historical period, faction precursor design, technology state, and accumulated damage for this point in continuity.",
       "Use the visible situation itself to carry the beat.",
-      "Light and color: amber work lamps and white welding flashes in a blue-black bay; bronze, ivory and raw steel kept distinct on the hull. Accent: the sigil at each hatch, catching the lamps three different ways."
-    ]
+      "Light and color: amber work lamps and white welding flashes in a blue-black bay; bronze, ivory and raw steel kept distinct on the hull. Accent: the colored rags along the last open seam. No safety mark is on the ship yet; it is painted on page 12."
+    ],
+    "promptPanelMode": "clean",
+    "pageLayout": {
+      "composition": "splash",
+      "visualPriority": "A patchwork ship, three kinds of metal in one hull, with three kinds of people working on it.",
+      "readingFlow": "One picture: along the patched hull from bow to stern, down the ramp with the route map, to the mechanic eating lunch in its shadow.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Full page, edge to edge, one single picture with no gutters and no inset frames."
+        }
+      ]
+    }
   },
   {
     "id": "SHAT_I06_P02",
@@ -28,9 +46,21 @@
       "C_liora"
     ],
     "panelPlan": [
-      "Wide quiet panel in the hideout: Liora's nearly finished treatise is surrounded by crossed-out conclusions, preserved contradictions, and maps from the collapse. Wide and still, high angle: the hideout at night, the bench covered with the nearly finished treatise in neat stacks, crossed-out conclusions, pinned notes, collapse maps on the wall above; Liora a small seated figure at the center in a coat, one lamp.",
-      "Closer panel as she starts to fill one remaining gap, stops, and removes the sentence rather than manufacture certainty. Medium close: Liora's pen touching the paper to finish a sentence in a gap, then stopping; in the same frame her other hand already reaching for the eraser.",
-      "Final close on the deliberate blank space left inside the completed body of work. The big image, close overhead on one page: a clean rectangle of blank paper in the middle of dense handwriting, crumbs of eraser around it, the pen laid down beside it, parallel."
+      {
+        "panel": 1,
+        "action": "Wide quiet panel in the hideout: Liora's nearly finished treatise is surrounded by crossed-out conclusions, preserved contradictions, and maps from the collapse. Wide and still, high angle: the hideout at night, the bench covered with the nearly finished treatise in neat stacks, crossed-out conclusions, pinned notes, collapse maps on the wall above; Liora a small seated figure at the center in a coat, one lamp.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 2,
+        "action": "Closer panel as she starts to fill one remaining gap, stops, and removes the sentence rather than manufacture certainty. Medium close: Liora's pencil touching the paper to finish a sentence in a gap, then stopping; in the same frame her other hand already reaching for the eraser.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 3,
+        "action": "Final close on the deliberate blank space left inside the completed body of work. The big image, close overhead on one page: a clean rectangle of blank paper in the middle of dense handwriting, crumbs of eraser around it, the pencil laid down beside it, parallel.",
+        "dialogueIndices": []
+      }
     ],
     "directionInline": [
       "Make the unfinished sections visibly deliberate: Liora chooses to preserve open questions rather than accidentally leaving gaps.",
@@ -41,26 +71,26 @@
     "pageLayout": {
       "composition": "quiet",
       "visualPriority": "A clean blank rectangle left on purpose in the middle of a dense page.",
-      "readingFlow": "Very quiet: three panels down the page with wide gutters, each closer than the last. The final panel takes the bottom half, and the blank on the paper is the brightest thing on the page.",
+      "readingFlow": "Very quiet, wide gutters: the hideout in a wide frame at the top left, the stopped pencil in a small one stepped down at the right, then the large blank on the paper, the brightest thing on the page.",
       "primaryPanel": 3,
       "panels": [
         {
           "panel": 1,
           "role": "quiet",
           "scale": "medium",
-          "placement": "Top band: the hideout and the nearly finished treatise."
+          "placement": "Top left, two-thirds of the width: the hideout and the nearly finished treatise."
         },
         {
           "panel": 2,
           "role": "quiet",
-          "scale": "medium",
-          "placement": "Middle band, narrower: the pen stopping."
+          "scale": "small",
+          "placement": "Right, set a little lower than panel 1: the pencil stopping."
         },
         {
           "panel": 3,
           "role": "dominant",
           "scale": "large",
-          "placement": "Bottom half: the deliberate blank."
+          "placement": "The lower half and more, full width: the deliberate blank."
         }
       ],
       "negativeSpace": [
@@ -73,7 +103,8 @@
           "purpose": "unhurried visual pacing; do not fill with invented signage or extra figures"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I06_P03",
@@ -87,10 +118,28 @@
       "C_liora"
     ],
     "panelPlan": [
-      "Liora records one last note beside the deliberately open sections. Close: Liora writing one short final note in the margin beside an open section, her pencil small and quick.",
-      "She places the fragmented final sheet among the rest instead of sealing a definitive version. Medium, overhead: her hand sliding a torn, fragmentary last sheet into the middle of the stack, not on top of it; the seal and string for binding pushed aside, unused.",
-      "Close on Liora refusing to finish the gaps for future readers. Close on Liora's face, three-quarter, in lamplight: settled, a small tired smile; her hand flat on the stack, not holding it.",
-      "End on the treatise resting as a body of work that requires interpretation. The big image, wide: the treatise alone on the bench in the lamplight, loose and layered, edges uneven, pages of different paper and color, the chair pushed back and empty; the hideout door ajar."
+      {
+        "panel": 1,
+        "action": "Liora records one last note beside the deliberately open sections. Close: Liora writing one short final note in the margin beside an open section, her pencil small and quick.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 2,
+        "action": "She places the fragmented final sheet among the rest instead of sealing a definitive version. Medium, overhead: her hand sliding a torn, fragmentary last sheet into the middle of the stack, not on top of it; the seal and string for binding pushed aside, unused.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 3,
+        "action": "Close on Liora refusing to finish the gaps for future readers. Close on Liora's face, three-quarter, in lamplight: settled, a small tired smile; her hand flat on the stack, not holding it.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "End on the treatise resting as a body of work that requires interpretation. The big image, wide: the treatise alone on the bench in the lamplight, loose and layered, edges uneven, pages of different paper and color, the chair pushed back and empty; the hideout door ajar.",
+        "dialogueIndices": []
+      }
     ],
     "directionInline": [
       "This is Liora relinquishing control over how the text will be completed.",
@@ -100,52 +149,53 @@
     "dialogueInline": [
       {
         "handle": "@starsplit.liora.virelia",
-        "text": "I'm not finishing that answer for them."
+        "text": "Somebody's going to find this part out. I'll leave them room."
       }
     ],
     "sceneId": "SCN_SHAT_I06_S01",
     "pageLayout": {
-      "composition": "vertical",
+      "composition": "asymmetric",
       "visualPriority": "The treatise left loose and layered on an empty bench, the chair pushed back.",
-      "readingFlow": "Three narrow horizontal strips step down the top half like the last lines of a page; the bottom half is one wide panel of the bench with nobody at it. The empty chair pulls the reader over to the next scene.",
+      "readingFlow": "Three small frames step down the left side, the last note, the sheet going into the middle and Liora's face; the tall right side is the treatise alone with the chair empty.",
       "primaryPanel": 4,
       "panels": [
         {
           "panel": 1,
-          "role": "quiet",
+          "role": "supporting",
           "scale": "small",
-          "placement": "Top strip: the final note."
+          "placement": "Left third, top: the final note."
         },
         {
           "panel": 2,
-          "role": "quiet",
+          "role": "supporting",
           "scale": "small",
-          "placement": "Second strip: the last sheet placed in the middle."
+          "placement": "Left third, middle: the last sheet placed in the middle."
         },
         {
           "panel": 3,
-          "role": "quiet",
+          "role": "supporting",
           "scale": "medium",
-          "placement": "Third strip: Liora's face."
+          "placement": "Left third, bottom, the tallest of the three: Liora's face."
         },
         {
           "panel": 4,
           "role": "dominant",
           "scale": "large",
-          "placement": "Bottom half: the treatise alone, the chair empty."
+          "placement": "Right two-thirds, full height: the treatise alone, the chair empty."
         }
       ],
       "negativeSpace": [
         {
           "where": "the lamp-dark beside Liora's face in panel 3",
-          "purpose": "Liora's line"
+          "purpose": "one balloon: Liora"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I06_P04",
-    "summary": "In the Resolve Circle, with the rescue ship in the gantry next door, Iskara flags a passage in Liora's book that a tired crew could use to justify an unsafe repair; Ruben answers with the real coupler from the ship and writes its tested limit beside the passage.",
+    "summary": "Iskara is afraid a tired crew will trust one page of Liora's book without knowing what broke first. Ruben puts the real part down on the page and writes in its limit.",
     "setting": "S_ResolveCircle",
     "region": "PostBreakMixed",
     "factions": [
@@ -159,10 +209,34 @@
       "C_ava"
     ],
     "panelPlan": [
-      "Establish the Resolve Circle as a repurposed logistics rotunda rather than an abstract chamber: beyond its stripped civic interior, the unfinished rescue vessel is visible through an open gantry. The big image, wide: the Resolve Circle, a stripped Cooperative logistics rotunda with the old ivory-and-gold civic floor scuffed bare; mismatched tables and salvaged displays in a ring; on one side the wall is gone to an open service gantry, and through it, close and huge, the unfinished rescue vessel in its scaffold, sparks falling from a weld.",
-      "Medium, over the table: Iskara laying an open copy of Liora's book beside the actual coupler from the ship, her finger on a line, her other hand pointing out through the gantry at the ship.",
-      "Medium: Ruben reaching across the table and pulling the heavy coupler toward himself with one gloved hand, turning it so the others can see its scarred sleeve.",
-      "The big image, overhead on the table: the scarred, sleeved coupler set right on top of the open page; Ruben's grease pencil writing a tested pressure limit in the margin beside Liora's paragraph, his thumbprint in grease on the page; Ava leaning in at the edge of the frame, the start of a smile."
+      {
+        "panel": 1,
+        "action": "Establish the Resolve Circle as a repurposed logistics rotunda rather than an abstract chamber: beyond its stripped civic interior, the unfinished rescue vessel is visible through an open gantry. Wide: the Resolve Circle, a stripped Cooperative logistics rotunda with the old ivory-and-gold civic floor scuffed bare; mismatched tables and salvaged displays in a ring; on one side the wall is gone to an open service gantry, and through it, close and huge, the unfinished rescue vessel in its scaffold, sparks falling from a weld. At the near table Iskara, on the left, has a hand on an open book and is saying it to Ruben and Ava.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Medium, over the table: Iskara laying an open copy of Liora's book beside the actual coupler from the ship, her finger on a line, her other hand pointing out through the gantry at the ship.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 3,
+        "action": "Medium: Ruben reaching across the table and pulling the heavy coupler toward himself with one gloved hand, turning it so the others can see its scarred sleeve.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "The big image, overhead on the table: the scarred, sleeved coupler set right on top of the open page; Ruben's grease pencil writing a tested pressure limit in the margin beside Liora's paragraph, his thumbprint in grease on the page; Ava leaning in at the edge of the frame, the start of a smile; Iskara's face close above the page on the other side, still asking.",
+        "dialogueIndices": [
+          2,
+          3,
+          4
+        ]
+      }
     ],
     "directionInline": [
       "Ruben corrects an abstraction with lived breakage; Iskara asks, she does not refuse.",
@@ -171,19 +245,19 @@
     "dialogueInline": [
       {
         "handle": "@starsplit.iskara.foster",
-        "text": "This part's going to get somebody hurt. A crew will use it on that ship without knowing what broke first."
+        "text": "Damian's had Liora's book copied, and this page scares me. A crew's going to trust it on that ship without knowing what broke first."
       },
       {
         "handle": "@starsplit.ruben.markham",
-        "text": "Then tell them what broke first. This sleeve holds under eight."
+        "text": "Tell them what broke first. This sleeve did. It's good to eight atmospheres."
       },
       {
         "handle": "@starsplit.iskara.foster",
-        "text": "Above eight?"
+        "text": "And at nine?"
       },
       {
         "handle": "@starsplit.ruben.markham",
-        "text": "Replace the whole assembly."
+        "text": "At nine, you swap the whole thing out."
       },
       {
         "handle": "@starsplit.ava.seltos",
@@ -225,22 +299,19 @@
       "negativeSpace": [
         {
           "where": "the rotunda ceiling at the top of panel 1",
-          "purpose": "Iskara's first line"
+          "purpose": "one balloon: Iskara"
         },
         {
           "where": "the table edge in panel 3",
-          "purpose": "Ruben's line about the sleeve"
+          "purpose": "one balloon: Ruben"
         },
         {
           "where": "the margin of the page in panel 4",
-          "purpose": "Iskara's question, Ruben's answer and Ava's reply"
+          "purpose": "3 balloons in this order: Iskara, Ruben, Ava"
         }
-      ],
-      "lettering": {
-        "strategy": "Keep all scripted voices distinct and in sequence; preserve room for balloons even if that reduces scenic detail.",
-        "reservedZone": "Unobtrusive upper margins and quiet secondary backgrounds, away from characters' faces and important instrumentation."
-      }
-    }
+      ]
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I06_P05",
@@ -258,10 +329,36 @@
       "C_ava"
     ],
     "panelPlan": [
-      "Ava lays the prototype's first mission route over a paragraph that assumes one recognized corridor authority can validate the whole journey. Medium, overhead: Ava unrolling the prototype's first mission route, a hand-drawn strip map, across the paragraph that assumes one corridor authority; her palm flattening it.",
-      "The route crosses surviving systems that answer to different people and use different evidence for whether a lane is usable. Close on the route: it crosses broken lanes past several surviving systems, each marked in a different hand: one with a stamped seal, one with names and dates, one with a scratched repair symbol.",
-      "Iskara and Ruben give incompatible but practical validation methods; neither can cover the whole trip alone. Medium two-shot across the table: Iskara and Ruben each pointing at the route with a different tool, her stylus and his wrench, neither covering the whole line.",
-      "End on Ava placing three annotated copies beside the ship's mission packet instead of pretending one version has won. The big image, wide: Ava setting three annotated copies of the treatise in a row beside the ship's mission packet on a crate at the foot of the gantry ramp, each copy tied with a different cord, the ship's hull rising behind."
+      {
+        "panel": 1,
+        "action": "Ava lays the prototype's first mission route over a paragraph that assumes one recognized corridor authority can validate the whole journey. Medium, overhead: Ava unrolling the prototype's first mission route, a hand-drawn strip map, across the paragraph that assumes one corridor authority; her palm flattening it.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "The route crosses surviving systems that answer to different people and use different evidence for whether a lane is usable. Close on the route: it crosses broken lanes past several surviving systems, each marked in a different hand: one with a stamped seal, one with names and dates, one with a scratched repair symbol. Iskara's finger is on the sealed one, at the left; Ava, at the right, looks up from the map at her.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Iskara and Ruben give incompatible but practical validation methods; neither can cover the whole trip alone. Medium two-shot across the table: Iskara and Ruben each pointing at the route with a different tool, her stylus and his wrench, neither covering the whole line.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "End on Ava placing three annotated copies beside the ship's mission packet instead of pretending one version has won. The big image, wide: Ava setting three annotated copies of the treatise in a row beside the ship's mission packet on a crate at the foot of the gantry ramp, each copy tied with a different cord, the ship's hull rising behind.",
+        "dialogueIndices": [
+          5
+        ]
+      }
     ],
     "directionInline": [
       "The division should emerge through sincere attempts to make the text usable.",
@@ -271,7 +368,7 @@
     "dialogueInline": [
       {
         "handle": "@starsplit.ava.seltos",
-        "text": "This assumes there's still one route office."
+        "text": "This page thinks there's still one office you can ask."
       },
       {
         "handle": "@starsplit.iskara.foster",
@@ -279,19 +376,19 @@
       },
       {
         "handle": "@starsplit.ava.seltos",
-        "text": "Not by tomorrow. What am I loading tonight?"
+        "text": "Not by tomorrow. That ship leaves in the morning for people nobody else can reach. What am I loading tonight?"
       },
       {
         "handle": "@starsplit.ruben.markham",
-        "text": "Mine says ask whoever made it through last."
+        "text": "In my copy I wrote, ask whoever made it through last."
       },
       {
         "handle": "@starsplit.iskara.foster",
-        "text": "Mine says cross it twice before you trust it."
+        "text": "In mine, cross it twice before you trust it."
       },
       {
         "handle": "@starsplit.ava.seltos",
-        "text": "Give me all three."
+        "text": "Give me both. Mine goes in too."
       }
     ],
     "sceneId": "SCN_SHAT_I06_S02",
@@ -329,30 +426,27 @@
       "negativeSpace": [
         {
           "where": "the table edge in panel 1",
-          "purpose": "Ava's line about one route office"
+          "purpose": "one balloon: Ava"
         },
         {
           "where": "the margins of the map in panel 2",
-          "purpose": "Iskara's reply and Ava's question"
+          "purpose": "2 balloons in this order: Iskara, Ava"
         },
         {
           "where": "the space above the tools in panel 3",
-          "purpose": "Ruben's and Iskara's lines"
+          "purpose": "2 balloons in this order: Ruben, Iskara"
         },
         {
           "where": "the hull above the three copies in panel 4",
-          "purpose": "Ava's last line"
+          "purpose": "one balloon: Ava"
         }
-      ],
-      "lettering": {
-        "strategy": "Keep all scripted voices distinct and in sequence; preserve room for balloons even if that reduces scenic detail.",
-        "reservedZone": "Unobtrusive upper margins and quiet secondary backgrounds, away from characters' faces and important instrumentation."
-      }
-    }
+      ]
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I06_P06",
-    "summary": "At a fragile courier relay, Ava moves Core down the prototype's first mission priority list because other settlements have less heat, air, and time.",
+    "summary": "The courier wants to know why the Core has been moved down the list. Ava says that Bren has two days of air and goes first.",
     "setting": "S_CourierRelay",
     "region": "PostBreakMixed",
     "factions": [
@@ -363,10 +457,34 @@
       "C_courier"
     ],
     "panelPlan": [
-      "Establish the Courier Relay as a manual handoff point feeding the rescue ship's first mission. Wide, handheld feeling: the Courier Relay Post, a crowded junction where couriers, drivers and runners push through between message racks and a shelf of thermal cells.",
-      "The courier notices Core has been moved down despite having requested service first and having contributed scarce parts. Medium: the courier, road-dusty, with a satchel of bundles, holding up the mission packet and running a finger down the list, stopping halfway.",
-      "Ava compares Core's remaining heat against another settlement's remaining atmosphere instead of answering with status or allegiance. The big image, medium two-shot at a scarred counter: Ava with two gauges in front of her, a heat reading on one side and an air reading on the other, her two hands resting beside them like a scale; the courier leaning in across the counter.",
-      "End on the mission packet being reordered by time-to-harm rather than political importance. Close: Ava's grease pencil drawing an arrow that moves one tag above another on the packet, by time left, not by name."
+      {
+        "panel": 1,
+        "action": "Establish the Courier Relay as a manual handoff point feeding the rescue ship's first mission. Wide, handheld feeling: the Courier Relay Post, a crowded junction where couriers, drivers and runners push through between message racks and a shelf of thermal cells. The courier is shouldering through them toward the counter, where Ava is working.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 2,
+        "action": "The courier notices Core has been moved down despite having requested service first and having contributed scarce parts. Medium: the courier, road-dusty, with a satchel of bundles, holding up the mission packet and running a finger down the list, stopping halfway.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Ava compares Core's remaining heat against another settlement's remaining atmosphere instead of answering with status or allegiance. The big image, medium two-shot at a scarred counter: Ava with two gauges in front of her, a heat reading on one side and an air reading on the other, her two hands resting beside them like a scale; the courier leaning in across the counter.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "End on the mission packet being reordered by time-to-harm rather than political importance. Close: Ava's grease pencil drawing an arrow that moves one tag above another on the packet, by time left, not by name. Ava's face is close above it, looking up at the courier.",
+        "dialogueIndices": [
+          4
+        ]
+      }
     ],
     "directionInline": [
       "Make scarcity, not ideology, the immediate cause of the dispute.",
@@ -375,7 +493,7 @@
     "dialogueInline": [
       {
         "handle": "@starsplit.cour",
-        "text": "Core moved down the list."
+        "text": "You've moved the Core down the list."
       },
       {
         "handle": "@starsplit.cour",
@@ -383,15 +501,15 @@
       },
       {
         "handle": "@starsplit.ava.seltos",
-        "text": "They have heat."
+        "text": "They've got heat."
       },
       {
         "handle": "@starsplit.cour",
-        "text": "They also sent half the drive couplings."
+        "text": "They sent half the parts for the engine, too."
       },
       {
         "handle": "@starsplit.ava.seltos",
-        "text": "Bren has six hours of air. Put Bren first."
+        "text": "And I thanked them. Bren's got two days of air left, and there are families there. Bren goes first."
       }
     ],
     "sceneId": "SCN_SHAT_I06_S03",
@@ -428,23 +546,24 @@
       ],
       "negativeSpace": [
         {
-          "where": "the top of the racks in panel 1",
-          "purpose": "the courier's first two lines"
+          "where": "the quietest background above the heads in panel 2",
+          "purpose": "2 balloons in this order: the courier, the courier"
         },
         {
           "where": "the space above the counter in panel 3",
-          "purpose": "Ava's reply and the courier's answer"
+          "purpose": "2 balloons in this order: Ava, the courier"
         },
         {
           "where": "the packet margin in panel 4",
-          "purpose": "Ava's last line"
+          "purpose": "one balloon: Ava"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I06_P07",
-    "summary": "The courier challenges Ava's right to rank the rescue; Ava admits nobody gave it to her and hands the call to the person who will see the gauges first.",
+    "summary": "The courier asks who gave Ava the right to decide. Nobody did. She turns Bren's last reading around so the courier can see it.",
     "setting": "S_CourierRelay",
     "region": "PostBreakMixed",
     "factions": [
@@ -455,9 +574,28 @@
       "C_courier"
     ],
     "panelPlan": [
-      "The courier keeps hold of the reordered packet instead of immediately carrying it, forcing Ava to defend the choice face to face. Medium, eye level across the counter: the courier holding the reordered packet against their chest with both arms, not moving toward the door; Ava facing them.",
-      "Close on Ava: open hands on the counter, no badge, no seal; she turns the air gauge toward the courier so they can check it themselves.",
-      "Final panel: the courier carries the packet only after looking at the gauge. The big image, medium: the courier studying the air gauge, then nodding, slinging the packet into the satchel and already turning for the door, one hand lifting a witness token from the bowl."
+      {
+        "panel": 1,
+        "action": "The courier keeps hold of the reordered packet instead of immediately carrying it, forcing Ava to defend the choice face to face. Medium, eye level across the counter: the courier holding the reordered packet against their chest with both arms, not moving toward the door; Ava facing them.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Close on Ava, the courier's shoulder at the left edge: open hands on the counter, no badge, no seal. On the counter is a small receiving dial that shows the last reading sent in from Bren; she turns it around to face the courier.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Final panel: the courier carries the packet only after looking at the gauge. The big image, medium: the courier has looked at the reading from Bren and is slinging the packet into the satchel, already turning for the door, while Ava, behind the counter, says it after them, one hand lifting a witness token from the bowl.",
+        "dialogueIndices": [
+          3
+        ]
+      }
     ],
     "directionInline": [
       "Keep the legitimacy challenge unresolved; Ava has practical reasons for prioritizing need but no universal law to invoke.",
@@ -467,11 +605,11 @@
     "dialogueInline": [
       {
         "handle": "@starsplit.cour",
-        "text": "Who gave you the right to rank need?"
+        "text": "Who gave you the right to decide that?"
       },
       {
         "handle": "@starsplit.ava.seltos",
-        "text": "Nobody. I looked at the air gauges."
+        "text": "Nobody did. That's what Bren sent us an hour ago. Look at it."
       },
       {
         "handle": "@starsplit.cour",
@@ -479,14 +617,14 @@
       },
       {
         "handle": "@starsplit.ava.seltos",
-        "text": "If Bren has more air than I think, move them. You'll see the gauges before I do."
+        "text": "If they call in with better before you get to the yard, move them down. I'd love to be wrong."
       }
     ],
     "sceneId": "SCN_SHAT_I06_S03",
     "pageLayout": {
       "composition": "quiet",
-      "visualPriority": "The courier studying the air gauge Ava has turned toward them before carrying the packet.",
-      "readingFlow": "Quiet and close: two calm panels at the top for the challenge and the answer, wide gutters; the large lower panel holds the courier checking the gauge and turning for the door.",
+      "visualPriority": "The courier taking the packet after all, with Bren's reading still turned to face the room.",
+      "readingFlow": "Quiet and close: two calm panels at the top for the challenge and the answer, wide gutters; the large lower panel holds the courier turning for the door with the packet.",
       "primaryPanel": 3,
       "panels": [
         {
@@ -499,34 +637,35 @@
           "panel": 2,
           "role": "quiet",
           "scale": "medium",
-          "placement": "Top right: Ava's open hands turning the air gauge."
+          "placement": "Top right: Ava turning Bren's reading around."
         },
         {
           "panel": 3,
           "role": "dominant",
           "scale": "large",
-          "placement": "Bottom two-thirds: the courier reading the gauge, then leaving."
+          "placement": "Bottom two-thirds: the courier leaving with the packet, Ava behind the counter."
         }
       ],
       "negativeSpace": [
         {
           "where": "the dark relay behind the courier in panel 1",
-          "purpose": "the courier's question"
+          "purpose": "one balloon: the courier"
         },
         {
           "where": "the space above Ava's hands in panel 2",
-          "purpose": "Ava's answer and the courier's reply"
+          "purpose": "2 balloons in this order: Ava, the courier"
         },
         {
           "where": "the doorway light in panel 3",
-          "purpose": "Ava's last line"
+          "purpose": "one balloon: Ava"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I06_P08",
-    "summary": "At the Outer yard supplying the prototype, every battery from a Core cache arrives dead, dropping launch-support power and reopening the old suspicion that Outer needs are always the ones expected to absorb failure.",
+    "summary": "Every battery in the crate from the Core is dead. Lochran says they were tested. Ruben has eleven percent and a ship to launch.",
     "setting": "S_OuterRing",
     "region": "OuterBand",
     "factions": [
@@ -539,14 +678,41 @@
       "C_lochran"
     ],
     "panelPlan": [
-      "Outer technicians open the Core shipment intended for prototype launch support and test the first battery dead. Medium: an Outer yard at the edge of the gantry; outer technicians cracking open a crate stamped with an old ivory Core seal, a technician touching a tester to the first battery: its needle does not move.",
-      "A second and third pack fail the same test while the launch-support bus falls toward a critical reserve. Close, a row: a second pack, a third, the same dead needle; behind them a bus meter on the wall sinking toward its last red mark.",
-      "Ruben brings Lochran onto the call and makes him watch the failed readings rather than debate them in the abstract. Medium: Ruben holding a handheld comm screen up at the open crate so it can see the dead tester; on the cracked screen, Lochran in cold blue light inside a small shuttle cabin en route to the yard, robe and slate, leaning toward the camera.",
-      "End on rows of identical dead packs beside a launch countdown that does not stop. The big image, wide and slightly tilted: rows of identical dead battery packs laid out on the deck like casualties, technicians standing among them; beyond, the launch clock on the gantry, a big analog dial, its hand still sweeping."
+      {
+        "panel": 1,
+        "action": "Outer technicians open the Core shipment intended for prototype launch support and test the first battery dead. Medium: an Outer yard at the edge of the gantry; outer technicians cracking open a crate stamped with an old ivory Core seal, Ruben, on the right, touching a tester to the first battery: its needle does not move.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "A second and third pack fail the same test while the launch-support bus falls toward a critical reserve. Close, a row: a second pack, a third, the same dead needle; Tavi's hands setting the third one down with the others, her face grim above them; behind her a bus meter on the wall sinking toward its last red mark.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Ruben brings Lochran onto the call and makes him watch the failed readings rather than debate them in the abstract. Medium: Ruben holding a handheld comm screen up at the open crate so it can see the dead tester; on the cracked screen, Lochran in cold blue light inside a small shuttle cabin en route to the yard, robe and slate, leaning toward the camera.",
+        "dialogueIndices": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "End on rows of identical dead packs beside a launch countdown that does not stop. The big image, wide and slightly tilted: rows of identical dead battery packs laid out on the deck like casualties, technicians standing among them and Ruben in front, the comm screen hanging from his hand; beyond, the launch clock on the gantry, a big analog dial, its hand still sweeping.",
+        "dialogueIndices": [
+          5
+        ]
+      }
     ],
     "directionInline": [
       "The evidence supports negligence or exhaustion, not proven sabotage.",
-      "Light and color: harsh Outer utility light sagging toward amber as the bus drains; the cracked comm screen is the only cold blue, the remote voice of the old center. Accent: the dead testers' needles, all at zero."
+      "Light and color: harsh Outer utility light sagging toward amber as the bus drains; the cracked comm screen is the only cold blue, the remote voice of the old center. Accent: the dead testers' needles, all at zero.",
+      "LOOK — Lochran has short silver hair combed back."
     ],
     "dialogueInline": [
       {
@@ -609,30 +775,27 @@
       "negativeSpace": [
         {
           "where": "the dark above the crate in panel 1",
-          "purpose": "Ruben's first line"
+          "purpose": "one balloon: Ruben"
         },
         {
           "where": "the wall above the meter in panel 2",
-          "purpose": "Tavi's line and Lochran's reply"
+          "purpose": "one balloon: Tavi"
         },
         {
           "where": "the yard air above the comm screen in panel 3",
-          "purpose": "Ruben's answer and Lochran's question"
+          "purpose": "3 balloons in this order: Lochran, Ruben, Lochran"
         },
         {
           "where": "the open gantry above the clock in panel 4",
-          "purpose": "Ruben's last line"
+          "purpose": "one balloon: Ruben"
         }
-      ],
-      "lettering": {
-        "strategy": "Keep all scripted voices distinct and in sequence; preserve room for balloons even if that reduces scenic detail.",
-        "reservedZone": "Unobtrusive upper margins and quiet secondary backgrounds, away from characters' faces and important instrumentation."
-      }
-    }
+      ]
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I06_P09",
-    "summary": "Lochran comes to the yard himself to say there is nothing left in the Core to send. Ruben doesn't believe it, and says so; Lochran picks up a dead battery anyway and carries it out of the way with the Outer crew, without a word.",
+    "summary": "Lochran comes out to the yard himself to say there's nothing left to send. Ruben doesn't believe him. Lochran picks up a dead battery and helps carry.",
     "setting": "S_OuterRing",
     "region": "OuterBand",
     "factions": [
@@ -645,20 +808,45 @@
       "C_lochran"
     ],
     "panelPlan": [
-      "The technician points from the dead batteries to people working in the dark. The big image, wide and dark: the yard on minimum power, outer technicians working by hand lamps on the gantry's support lines, faces lit from below, breath fogging; in the foreground the outer technician pointing from the dead batteries to the people in the dark.",
-      "Lochran arrives in person, empty-handed. Medium: Lochran stepping off a shuttle ramp into the yard, robe dusty, nothing in his arms, the comm still in one hand.",
-      "Medium close: Ruben, arms folded, looking at Lochran.",
-      "End on Lochran, robe and all, lifting a dead battery pack off the deck and carrying it to the pile with Tavi, Ruben watching; behind them a node barely holding, rags knotted on new braces."
+      {
+        "panel": 1,
+        "action": "The technician points from the dead batteries to people working in the dark. The big image, wide and dark: the yard on minimum power, outer technicians working by hand lamps on the gantry's support lines, faces lit from below, breath fogging; in the foreground Tavi pointing from the dead batteries to the people in the dark, telling Ruben.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Lochran arrives in person, empty-handed. Medium: Lochran stepping off a shuttle ramp into the yard, robe dusty, nothing in his arms, the comm still in one hand.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Medium two-shot, face to face over the crate of dead batteries: Ruben on the left, arms folded, worn out more than angry; Lochran on the right, taking it, his empty hands at his sides.",
+        "dialogueIndices": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Silent. Lochran, robe and all, lifting a dead battery pack off the deck and carrying it to the pile with Tavi, Ruben watching; behind them a node barely holding, rags knotted on new braces.",
+        "dialogueIndices": []
+      }
     ],
     "directionInline": [
       "Preserve the ambiguity: mistrust grows from accumulated experience even where intent is unproven.",
-      "Light and color: dark yard, small warm hand lamps, breath fog; the Core crates' ivory seal pale in the gloom. Accent: one bulb on the barely stabilized node, flickering."
+      "Light and color: dark yard, small warm hand lamps, breath fog; the Core crates' ivory seal pale in the gloom. Accent: one bulb on the barely stabilized node, flickering.",
+      "LOOK — Lochran has short silver hair combed back."
     ],
     "continuityFrom": "SHAT_I06_P08",
     "dialogueInline": [
       {
         "handle": "@starsplit.otech",
-        "text": "Launch bus is at eleven percent."
+        "text": "We're down to hand lamps out here."
       },
       {
         "handle": "@starsplit.lochran",
@@ -674,14 +862,14 @@
       },
       {
         "handle": "@starsplit.ruben.markham",
-        "text": "Call it what you want. It was dark down here either way."
+        "text": "We asked you for new bolts, over and over, and we were polite about it. You never even said no."
       }
     ],
     "sceneId": "SCN_SHAT_I06_S04",
     "pageLayout": {
       "composition": "quiet",
       "visualPriority": "Lochran, robe and all, carrying a dead battery to the pile with the Outer crew in the dark yard.",
-      "readingFlow": "The dark yard fills the top half, slow and wide. Three level, quiet panels below with wide gutters, the three people separated into their own frames until the last brings Lochran and Tavi into one under Ruben's eye.",
+      "readingFlow": "The dark yard fills the top half, slow and wide. Three level, quiet panels below with wide gutters, Lochran arriving, the two men face to face, and last Lochran and Tavi sharing the weight of one battery.",
       "primaryPanel": 1,
       "panels": [
         {
@@ -700,7 +888,7 @@
           "panel": 3,
           "role": "quiet",
           "scale": "medium",
-          "placement": "Bottom middle: Ruben, arms folded."
+          "placement": "Bottom middle, the widest of the three: Ruben and Lochran face to face over the crate."
         },
         {
           "panel": 4,
@@ -712,22 +900,19 @@
       "negativeSpace": [
         {
           "where": "the black above the work lamps in panel 1",
-          "purpose": "Tavi's line about the launch bus"
+          "purpose": "one balloon: Tavi"
         },
         {
           "where": "the shuttle hull behind Lochran in panel 2",
-          "purpose": "Lochran's line about the Core"
+          "purpose": "one balloon: Lochran"
         },
         {
           "where": "the dark beside Ruben in panel 3",
-          "purpose": "Ruben's reply"
-        },
-        {
-          "where": "the dark above the pile in panel 4",
-          "purpose": "Lochran's line about sabotage and Ruben's answer"
+          "purpose": "3 balloons in this order: Ruben, Lochran, Ruben"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I06_P10",
@@ -745,20 +930,44 @@
       "C_alan"
     ],
     "panelPlan": [
-      "Wide, the dark Outer yard: a line of convoy haulers pulling in with their lamps on, route lamps strung along their sides; drivers already climbing down with pry bars.",
-      "Medium: two drivers levering a battery pack out of a hauler's belly and carrying it between them across the deck toward the launch bus, Tavi waving them in with a hand lamp.",
-      "Medium two-shot: Ruben and Ava by the launch bus as its meter needle starts to climb; Ruben looking at the stripped haulers, Ava at the needle.",
-      "The big image, low angle: Alan climbing down from a hauler cab, a duffel over his shoulder, the pale healed line across his brow, looking up past them at the ship on the gantry."
+      {
+        "panel": 1,
+        "action": "Wide, the dark Outer yard: a line of convoy haulers pulling in with their lamps on, route lamps strung along their sides. Ava, in the foreground on the running board of the first one, shouts the order back down the line; drivers are already climbing down with pry bars. The last hauler in line keeps its hood shut and its lamps burning.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Medium: two drivers levering a battery pack out of a hauler's belly and carrying it between them across the deck toward the launch bus, Tavi waving them in with a hand lamp.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 3,
+        "action": "Medium two-shot: Ruben and Ava by the launch bus as its meter needle starts to climb; Ruben, on the left, has just looked past her and stopped, eyebrows up, at somebody coming; Ava, on the right, is watching the needle.",
+        "dialogueIndices": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "The big image, low angle: Alan climbing down from a hauler cab, a duffel over his shoulder, the pale healed line across his brow, looking up past them at the ship on the gantry.",
+        "dialogueIndices": [
+          4
+        ]
+      }
     ],
     "directionInline": [
-      "Another crew's work solves the batteries: Ava's drivers strip their own haulers and will travel home slowly because of it. Nobody makes a speech about it.",
+      "Another crew's work solves the batteries: Ava's drivers strip their own haulers, all but the last in line, which keeps its batteries and lamps and flies escort on page 22. Nobody makes a speech about it.",
       "Alan's reason for being here is practical and said once.",
       "Light and color: the dark yard brightening as the haulers' lamps arrive; amber route lamps; the bus meter's needle rising. Accent: Alan's healed scar catching the light."
     ],
     "dialogueInline": [
       {
         "handle": "@starsplit.ava.seltos",
-        "text": "Take every cell out of every hauler that came in tonight."
+        "text": "Take every cell out of every hauler that came in tonight. Leave me one that runs."
       },
       {
         "handle": "@starsplit.ruben.markham",
@@ -774,7 +983,7 @@
       },
       {
         "handle": "@starsplit.alan.kessler",
-        "text": "Ava says your ship has to get past the Break with no beacons. I know which ones still hold."
+        "text": "Ava says your ship's going out past the old junction. Most of the beacons are gone. I know which ones aren't."
       }
     ],
     "sceneId": "SCN_SHAT_I06_S04",
@@ -812,22 +1021,23 @@
       "negativeSpace": [
         {
           "where": "the dark yard above the haulers in panel 1",
-          "purpose": "Ava's order"
+          "purpose": "one balloon: Ava"
         },
         {
           "where": "the space above Ruben and Ava in panel 3",
-          "purpose": "Ruben's question, Ava's answer and Ruben's call to Kessler"
+          "purpose": "3 balloons in this order: Ruben, Ava, Ruben"
         },
         {
           "where": "the dark gantry above Alan in panel 4",
-          "purpose": "Alan's line"
+          "purpose": "one balloon: Alan"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I06_P11",
-    "summary": "With the launch clock running, the Circle starts quoting Liora's book at each other. Liora comes in from hiding long enough to stop it, and the argument narrows to one real question: who gets to make an exception when the right part doesn't exist.",
+    "summary": "The Circle is quoting Liora's book at each other. She comes out of hiding long enough to stop it. Then Iskara and Ruben get down to the real argument: what the next crew inherits, and whether there'll be one.",
     "setting": "S_ResolveCircle",
     "region": "PostBreakMixed",
     "factions": [
@@ -843,11 +1053,43 @@
       "C_engineer"
     ],
     "panelPlan": [
-      "Wide: the Circle at the table under a big analog launch clock hung on the gantry, the ship filling the open wall; three annotated copies of the book open on the table, each tied with its own cord; Liora coming in through a side door with her hood up.",
-      "Iskara cites Liora for common limits, Ruben cites her for adaptive field judgment, and Ava marks a section that does not fit the actual route network. Medium, a three-way cross: Iskara's finger on a page, Ruben's grease-stained thumb on another, Ava slapping a yellow tab onto a third; the Resolve engineer leaning in behind them.",
-      "The big image, medium close: Liora standing, closing one copy with a flat hand, the book's covers coming together; her other hand pushing the plain mission plan into the center of the table.",
-      "Medium: Iskara holding up the annotated coupler from the ship, its grease-pencil limit tag tied on with wire and swinging into view; Ruben slapping a hand flat on the table beside it.",
-      "Medium: Ava a step back, arms folded, looking from one to the other; behind her, the side door swinging shut where Liora has already gone, and the Resolve engineer watching."
+      {
+        "panel": 1,
+        "action": "Wide: the Circle at the table under a big analog launch clock hung on the gantry, the ship filling the open wall; three annotated copies of the book open on the table, each tied with its own cord; Liora, on the left, coming in through a side door with her hood up, already talking.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Iskara cites Liora for common limits, Ruben cites her for adaptive field judgment, and Ava marks a section that does not fit the actual route network. Medium, a three-way cross: Iskara's finger on a page, Ruben's grease-stained thumb on another, Ava slapping a yellow tab onto a third; the Resolve engineer leaning in behind them.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "The big image, medium close: Liora standing, closing one copy with a flat hand, the book's covers coming together; her other hand pushing the plain mission plan into the center of the table.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Medium: Iskara holding up the annotated coupler from the ship, its grease-pencil limit tag tied on with wire and swinging into view; Ruben slapping a hand flat on the table beside it.",
+        "dialogueIndices": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "panel": 5,
+        "action": "Medium: Ava a step back, arms folded, looking from one to the other; behind her, the side door swinging shut where Liora has already gone, and the Resolve engineer watching.",
+        "dialogueIndices": [
+          6
+        ]
+      }
     ],
     "directionInline": [
       "Keep Liora active: she challenges how her work is being used, then leaves before anyone can ask her to stay.",
@@ -866,6 +1108,10 @@
       {
         "handle": "@starsplit.liora.virelia",
         "text": "You're waving it at each other. Fix what doesn't fit. Don't make me referee it."
+      },
+      {
+        "handle": "@starsplit.ruben.markham",
+        "text": "You heard her. What doesn't fit?"
       },
       {
         "handle": "@starsplit.iskara.foster",
@@ -921,34 +1167,31 @@
       "negativeSpace": [
         {
           "where": "the rotunda ceiling beside the clock in panel 1",
-          "purpose": "Liora's first line"
+          "purpose": "one balloon: Liora"
         },
         {
           "where": "the space above the hands in panel 2",
-          "purpose": "Iskara's reply"
+          "purpose": "one balloon: Iskara"
         },
         {
           "where": "the table beyond Liora in panel 3",
-          "purpose": "Liora's answer"
+          "purpose": "one balloon: Liora"
         },
         {
           "where": "the space above the coupler in panel 4",
-          "purpose": "Iskara's line and Ruben's line"
+          "purpose": "3 balloons in this order: Ruben, Iskara, Ruben"
         },
         {
           "where": "the wall beside the door in panel 5",
-          "purpose": "Ava's line"
+          "purpose": "one balloon: Ava"
         }
-      ],
-      "lettering": {
-        "strategy": "Keep all scripted voices distinct and in sequence; preserve room for balloons even if that reduces scenic detail.",
-        "reservedZone": "Unobtrusive upper margins and quiet secondary backgrounds, away from characters' faces and important instrumentation."
-      }
-    }
+      ]
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I06_P12",
-    "summary": "Ava follows one part from Ruben's yard to the ship, and the Resolve engineer names the one thing everyone can agree on: maker, carrier, receiver. Then the Resolve engineer brings the mark the field officer has been painting on doors, and Iskara, Ruben and Ava each say what it will mean. None of them agree.",
+    "summary": "Everybody who makes, carries or receives a part will sign for it. The engineer brings in the field officer's mark for the ship. Iskara, Ruben and Ava each say what it will mean to their people, and no two agree.",
     "setting": "S_ResolveCircle",
     "region": "PostBreakMixed",
     "factions": [
@@ -963,10 +1206,36 @@
       "C_engineer"
     ],
     "panelPlan": [
-      "Close: the actual coupler passed hand to hand along the table, a greasy glove to a driver's bare hand to Iskara's clean one, each hand a different kind of hand.",
-      "Medium: the Resolve engineer setting a paint can and the field officer's worn brush down in the middle of the table; on the can's lid, the hand-painted mark from the ruins, following the approved SHAT-R1 design.",
-      "Medium three-shot: Iskara flat-handed on the table; Ruben across from her, rubbing a thumb across a fresh mark on a Shard toolbox; Ava pressing a mark card onto the corner of a route map.",
-      "The big image, wide: through the gantry, the three crews at three access points of the ship, each painting the same mark beside their hatch in their own way: the Shard crew with rags and welding masks, the Verge drivers with route lamps, the inspectors in clean coveralls; Iskara in the foreground watching them."
+      {
+        "panel": 1,
+        "action": "Close along the table: the actual coupler passed hand to hand, from Ruben's greasy glove at the center to a driver's bare hand to Iskara's clean one, Ava leaning in at the left asking and the Resolve engineer at the right, stylus out, their faces cropped at the eyes.",
+        "dialogueIndices": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Medium: the Resolve engineer, facing the others, sets a new can of paint and a clean brush down in the middle of the table. On the can's lid is the field officer's hand-painted mark from the ruins, following the approved SHAT-R1 design.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Medium three-shot: Iskara flat-handed on the table; Ruben across from her, rubbing a thumb across a fresh mark on a Shard toolbox; Ava pressing a mark card onto the corner of a route map.",
+        "dialogueIndices": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "The big image, wide and silent: through the gantry, the three crews at three access points of the ship, each painting the same mark beside their hatch in their own way: the Shard crew with rags and welding masks, the Verge drivers with route lamps, the inspectors in clean coveralls; Iskara, Ruben and Ava in the foreground, backs to us, watching.",
+        "dialogueIndices": []
+      }
     ],
     "directionInline": [
       "The agreement is narrow by design. The mark is a common form without a common meaning.",
@@ -985,7 +1254,7 @@
       },
       {
         "handle": "@starsplit.reng",
-        "text": "Whoever makes it signs for it. The driver signs when they pick it up. She signs when it lands on her bench."
+        "text": "So all three of them sign for it. If it breaks, we know who to go and ask."
       },
       {
         "handle": "@starsplit.reng",
@@ -1015,7 +1284,7 @@
           "panel": 1,
           "role": "supporting",
           "scale": "small",
-          "placement": "Thin full-width strip at the top: the coupler passing hand to hand."
+          "placement": "Full-width strip at the top, tall enough for three short balloons: the coupler passing hand to hand."
         },
         {
           "panel": 2,
@@ -1033,28 +1302,25 @@
           "panel": 4,
           "role": "dominant",
           "scale": "large",
-          "placement": "Bottom half, wide: the three crews painting at three hatches, Iskara in the foreground."
+          "placement": "Bottom half, wide: the three crews painting at three hatches, the three of them watching in the foreground."
         }
       ],
       "negativeSpace": [
         {
           "where": "the table above the passing hands in panel 1",
-          "purpose": "Ava's question, Ruben's answer and the engineer's line about who signs"
+          "purpose": "3 balloons in this order: Ava, Ruben, the engineer"
         },
         {
           "where": "the space above the paint can in panel 2",
-          "purpose": "the engineer's line about the mark"
+          "purpose": "one balloon: the engineer"
         },
         {
           "where": "the space above the three in panel 3",
-          "purpose": "Iskara's, Ruben's and Ava's readings of the mark"
+          "purpose": "3 balloons in this order: Iskara, Ruben, Ava"
         }
-      ],
-      "lettering": {
-        "strategy": "Keep all scripted voices distinct and in sequence; preserve room for balloons even if that reduces scenic detail.",
-        "reservedZone": "Unobtrusive upper margins and quiet secondary backgrounds, away from characters' faces and important instrumentation."
-      }
-    }
+      ]
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I06_P13",
@@ -1070,10 +1336,34 @@
       "C_owen"
     ],
     "panelPlan": [
-      "The big image, a tall panel looking down an aisle of the vault: sealed cases rising into dark; at the bottom, Heska at a reading table with the three copies open in a row, dog-eared, tied with their three different cords, a grease thumbprint on one; Owen Hale in the doorway in his torn BHA coat, the curator turning toward him.",
-      "Medium: Heska putting a hand on each copy in turn as she speaks: the grease-thumbed one, the yellow-tabbed one, the clean one.",
-      "Close: Heska looking up at Owen, glasses pushed up, not standing.",
-      "Wide: Heska and the curator sliding the three copies onto one shelf, side by side at the same height between older sealed cases; Owen in the aisle behind them, empty-handed, turning to go."
+      {
+        "panel": 1,
+        "action": "The big image, a tall panel looking down an aisle of the vault: sealed cases rising into dark; at the bottom, Heska at a reading table with the three copies open in a row, dog-eared, tied with their three different cords, a grease thumbprint on one; Owen Hale in the doorway in his torn BHA coat, the curator turning toward him.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Medium: Heska putting a hand on each copy in turn as she speaks: the grease-thumbed one, the yellow-tabbed one, the clean one.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Close: Heska looking up at Owen, glasses pushed up, not standing.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Wide: Heska and the curator sliding the three copies onto one shelf, side by side at the same height between older sealed cases; Owen in the aisle behind them, empty-handed, turning to go.",
+        "dialogueIndices": []
+      }
     ],
     "directionInline": [
       "No seals, labels or master-copy ceremony. Heska handles the copies; she doesn't file them.",
@@ -1087,11 +1377,11 @@
       },
       {
         "handle": "@starsplit.archv",
-        "text": "They'll want to know which one that is."
+        "text": "The ship has its own copies. And the dates on these don't agree about which came first."
       },
       {
         "handle": "@starsplit.heska",
-        "text": "This one held a coupler together. This one routed the Bren run. This one stopped somebody fitting the wrong part."
+        "text": "This one's got Ruben's thumbprint on it. This one's got the road to Bren. This one's got Iskara's handwriting all over it."
       },
       {
         "handle": "@starsplit.owen.hale",
@@ -1099,7 +1389,7 @@
       },
       {
         "handle": "@starsplit.heska",
-        "text": "I found the drawings for that chamber, Owen, and sent them to one room. The dates on these don't even agree on which came first. I'm not picking one for you. They stay here, all three."
+        "text": "I found the drawings for that chamber, Owen, and I sent them to one person. Nobody else ever saw them. I'm not doing that again. All three stay here."
       }
     ],
     "sceneId": "SCN_SHAT_I06_S07",
@@ -1137,22 +1427,23 @@
       "negativeSpace": [
         {
           "where": "the dark between the sealed cases at the top of panel 1",
-          "purpose": "Owen's line and the curator's reply"
+          "purpose": "2 balloons in this order: Owen, the curator"
         },
         {
           "where": "the table edge in panel 2",
-          "purpose": "Heska's line about the three copies"
+          "purpose": "one balloon: Heska"
         },
         {
           "where": "the gray vault behind Heska in panel 3",
-          "purpose": "Owen's second line and Heska's answer"
+          "purpose": "2 balloons in this order: Owen, Heska"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I06_P14",
-    "summary": "In the BHA ruins, Lochran wants Owen aboard to command for the Core. The field officer, who was asked to choose who takes the Core's berth, takes it themself as the one who goes into rooms first, and the ship will leave with no captain named.",
+    "summary": "Lochran wants Owen aboard to be in charge. The field officer says they'll need somebody who goes into the room first, and takes the berth. The ship still has no captain.",
     "setting": "S_PreBHA_Ruins",
     "region": "PostBreakCore",
     "factions": [
@@ -1165,14 +1456,43 @@
       "C_iskara"
     ],
     "panelPlan": [
-      "Open in a damaged BHA facility with the prototype vessel visible or audible beyond the command area. Wide, oblique: a damaged BHA facility's command area, its old tiered consoles cracked and dark, the bronze safety sigils on the walls scorched; through a blown-out wall, the prototype on its gantry in the distance, lit.",
-      "Medium: the field officer packing a hand lamp into a shoulder bag at a makeshift table, the paint can and worn brush set down on the console and left there; Lochran beside them, one palm flat on the old console.",
-      "Medium: Iskara stepping between them from the broken doorway, dust on her coat.",
-      "The big image, wide and open: the field officer walking out through the broken wall toward the ship with the bag over one shoulder; Lochran and Iskara left standing at the console; beyond, the ship lit up and ready, a heat shimmer coming off its engines."
+      {
+        "panel": 1,
+        "action": "Open in a damaged BHA facility with the prototype vessel visible or audible beyond the command area. Wide, oblique: a damaged BHA facility's command area, its old tiered consoles cracked and dark, the bronze safety sigils on the walls scorched; through a blown-out wall, the ship on its gantry in the distance, lit. Lochran, on the left, has turned from it to the field officer, on the right, who is on one knee pulling a shoulder bag out from under a console.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Medium: the field officer packing a hand lamp into a shoulder bag at a makeshift table, the paint can and worn brush set down on the console and left there; Lochran beside them, one palm flat on the old console.",
+        "dialogueIndices": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Medium: Lochran on the left, one hand still lifted to make his point; Iskara stepping in from the broken doorway on the right, dust on her coat.",
+        "dialogueIndices": [
+          5,
+          6
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "The big image, wide and open: the field officer walking out through the broken wall toward the ship with the bag over one shoulder, calling the last word back; Lochran and Iskara left standing at the console; beyond, the ship lit up and ready, a heat shimmer coming off its engines.",
+        "dialogueIndices": [
+          7
+        ]
+      }
     ],
     "directionInline": [
       "No roster sheet or written list: the choice is made by the officer picking up a bag and walking out.",
-      "Light and color: uneven corridor spill; scorched bronze marks; the distant amber-lit ship. Accent: the officer's paint-stained gloves."
+      "Light and color: uneven corridor spill; scorched bronze marks; the distant amber-lit ship. Accent: the officer's paint-stained gloves.",
+      "LOOK — Lochran has short silver hair combed back."
     ],
     "dialogueInline": [
       {
@@ -1201,7 +1521,7 @@
       },
       {
         "handle": "@starsplit.iskara.foster",
-        "text": "Somebody has to fly it. Whoever they'll listen to out there, that might be somebody else."
+        "text": "It needs a pilot, and it needs somebody those crews will follow."
       },
       {
         "handle": "@starsplit.foff",
@@ -1243,30 +1563,27 @@
       "negativeSpace": [
         {
           "where": "the dark ceiling in panel 1",
-          "purpose": "Lochran's line about the berth and the officer's answer"
+          "purpose": "2 balloons in this order: Lochran, the field officer"
         },
         {
           "where": "the space above the console in panel 2",
-          "purpose": "Lochran's line about the office, the officer's reply and the officer's choice"
+          "purpose": "3 balloons in this order: Lochran, the field officer, the field officer"
         },
         {
           "where": "the broken doorway in panel 3",
-          "purpose": "Lochran's line about a captain and Iskara's answer"
+          "purpose": "2 balloons in this order: Lochran, Iskara"
         },
         {
           "where": "the open sky beyond the wall in panel 4",
-          "purpose": "the officer's last line"
+          "purpose": "one balloon: the field officer"
         }
-      ],
-      "lettering": {
-        "strategy": "Keep all scripted voices distinct and in sequence; preserve room for balloons even if that reduces scenic detail.",
-        "reservedZone": "Unobtrusive upper margins and quiet secondary backgrounds, away from characters' faces and important instrumentation."
-      }
-    }
+      ]
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I06_P15",
-    "summary": "At night in the empty cockpit, Ruben puts Tavi in the pilot's seat. Alan walks her through the beacons that still hold past the Break.",
+    "summary": "In the dark cockpit Alan shows Tavi the beacons that still hold. Ruben tells Alan that she'll feel it before he sees it.",
     "setting": "S_ResolveCircle",
     "region": "PostBreakMixed",
     "factions": [
@@ -1280,10 +1597,34 @@
       "C_ruben"
     ],
     "panelPlan": [
-      "Wide, the ship's small cockpit at night, work lamps off, only the panel glow: Tavi in the pilot's seat for the first time, hands not yet on anything; Alan crouched beside her with a hand-drawn strip of beacon positions; Ruben in the hatch.",
-      "Close: Alan's finger on the strip, a pencil mark at each beacon that still holds, with long empty stretches between them.",
-      "Medium: Tavi's hands settling on the controls, testing their weight; her face set the way it was when she braced the collar in Issue 2.",
-      "Medium close: Ruben in the hatch, arms folded, watching her and saying nothing about how he feels."
+      {
+        "panel": 1,
+        "action": "Wide, the ship's small cockpit at night, work lamps off, only the panel glow: Tavi in the pilot's seat for the first time, hands not yet on anything; Alan crouched beside her with a hand-drawn strip of beacon positions; Ruben in the hatch.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Close: Alan's finger on the strip, a pencil mark at each beacon that still holds, with long empty stretches between them. Tavi's face is right above it, turned to him.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Medium: Tavi's hands settling on the controls, testing their weight, her face set the way it was when she braced the collar in Issue 2. Alan, still crouched beside her on the left, tips his head toward the gantry outside.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Medium close: Ruben in the hatch, arms folded, saying it to Alan and not looking at Tavi. Behind him in the seat, soft, she has turned her head.",
+        "dialogueIndices": [
+          3
+        ]
+      }
     ],
     "directionInline": [
       "Alan's job is plain: from the gantry radio he will talk the pilot from one surviving beacon to the next, as he did at the Broken Node.",
@@ -1293,7 +1634,7 @@
     "dialogueInline": [
       {
         "handle": "@starsplit.alan.kessler",
-        "text": "Past the yard it's dark until the first beacon that still holds. Then a long stretch to the old Harrow marker."
+        "text": "Past the yard it's dark until the first beacon that still holds. Bren's just beyond it, a day out. After that it's a long stretch to the old Harrow marker."
       },
       {
         "handle": "@starsplit.otech",
@@ -1301,7 +1642,11 @@
       },
       {
         "handle": "@starsplit.alan.kessler",
-        "text": "On the gantry radio. Same as the Node. You fly; I tell you what isn't moving."
+        "text": "On the gantry radio, same as at the junction. You fly, and I'll tell you what isn't moving."
+      },
+      {
+        "handle": "@starsplit.ruben.markham",
+        "text": "She'll feel it before you see it. She always has."
       }
     ],
     "sceneId": "SCN_SHAT_I06_S09",
@@ -1339,22 +1684,27 @@
       "negativeSpace": [
         {
           "where": "the dark cockpit ceiling in panel 1",
-          "purpose": "Alan's line about the beacons"
+          "purpose": "one balloon: Alan"
         },
         {
           "where": "the empty stretches of the strip in panel 2",
-          "purpose": "Tavi's question"
+          "purpose": "one balloon: Tavi"
         },
         {
           "where": "the panel glow above Tavi's hands in panel 3",
-          "purpose": "Alan's answer"
+          "purpose": "one balloon: Alan"
+        },
+        {
+          "where": "the quietest background above the heads in panel 4",
+          "purpose": "one balloon: Ruben"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I06_P16",
-    "summary": "Later that night, under the hull, Iskara asks Alan about the scar. He tells her the network was coming apart before she ever had the chamber warmed, and she admits why she never argued about Bren's place on the list.",
+    "summary": "Iskara asks Alan whether it was her order that did it. He doesn't tell her everything. Then she tells him why she hasn't argued about Bren being first: her mother lives there.",
     "setting": "S_ResolveCircle",
     "region": "PostBreakMixed",
     "factions": [
@@ -1367,10 +1717,36 @@
       "C_alan"
     ],
     "panelPlan": [
-      "Wide, under the ship's belly at night: the gantry nearly empty, one work lamp; Alan sitting on a crate eating from a tin, Iskara walking out of the dark toward him, coat over her shoulders.",
-      "Medium: Iskara sitting down on the crate beside him, looking at the healed line on his brow rather than at him.",
-      "Close on Alan, mid-mouthful, shrugging, gentle.",
-      "The big image, two-shot from behind: the two of them small under the huge hull, Iskara's head bowed, Alan holding the tin out to her."
+      {
+        "panel": 1,
+        "action": "Wide, under the ship's belly at night: the gantry nearly empty, one work lamp; Alan sitting on a crate eating from a tin, Iskara walking out of the dark toward him, coat over her shoulders.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 2,
+        "action": "Medium: Iskara sitting down on the crate beside him, looking at the healed line on his brow rather than at him.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Close on Alan, the spoon stopped halfway to his mouth. He takes a moment before he answers, looking not at her but at the tin, and then he is gentle about it.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "The big image, two-shot from behind: the two of them small under the huge hull, their faces turned to each other in profile, Alan holding the tin out to her.",
+        "dialogueIndices": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
     ],
     "directionInline": [
       "Iskara's one unguarded moment in the series. She does not cry and does not explain herself at length.",
@@ -1380,11 +1756,11 @@
     "dialogueInline": [
       {
         "handle": "@starsplit.iskara.foster",
-        "text": "If I hadn't told you to warm it up—"
+        "text": "If I hadn't told you to connect it—"
       },
       {
         "handle": "@starsplit.alan.kessler",
-        "text": "It was coming apart either way. Liora's got the runs to show it. At least we got to try something."
+        "text": "It was coming apart either way. Liora's got the runs to show it. And it worked, Iskara. For a little while, it really worked."
       },
       {
         "handle": "@starsplit.iskara.foster",
@@ -1392,11 +1768,11 @@
       },
       {
         "handle": "@starsplit.alan.kessler",
-        "text": "Six hours of air."
+        "text": "They're down to a day and a half of air."
       },
       {
         "handle": "@starsplit.iskara.foster",
-        "text": "My mother lives on Bren. I didn't say a word at the table."
+        "text": "My mother lives on Bren. I haven't told anyone."
       },
       {
         "handle": "@starsplit.alan.kessler",
@@ -1404,7 +1780,7 @@
       },
       {
         "handle": "@starsplit.iskara.foster",
-        "text": "Then everybody would know why Bren was first."
+        "text": "They'd all think that's why it's first."
       }
     ],
     "sceneId": "SCN_SHAT_I06_S09",
@@ -1430,7 +1806,7 @@
           "panel": 3,
           "role": "quiet",
           "scale": "small",
-          "placement": "Middle right: Alan shrugging, mid-mouthful."
+          "placement": "Middle right: Alan with the spoon stopped halfway."
         },
         {
           "panel": 4,
@@ -1441,23 +1817,20 @@
       ],
       "negativeSpace": [
         {
-          "where": "the dark gantry above Iskara in panel 1",
-          "purpose": "Iskara's first line"
-        },
-        {
           "where": "the lamp shadow beside them in panel 2",
-          "purpose": "Alan's answer"
+          "purpose": "one balloon: Iskara"
         },
         {
           "where": "the dark behind Alan in panel 3",
-          "purpose": "Iskara's line about Bren and Alan's reply"
+          "purpose": "one balloon: Alan"
         },
         {
-          "where": "the dark hull above them in panel 4",
-          "purpose": "Iskara's line about her mother, Alan's question and her last line"
+          "where": "the great dark hull above them in panel 4: a loose stair of five short balloons",
+          "purpose": "5 balloons in this order: Iskara, Alan, Iskara, Alan, Iskara"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I06_P17",
@@ -1474,10 +1847,33 @@
       "C_outerTech"
     ],
     "panelPlan": [
-      "Wide, dawn at the crew hatch: the gantry gray-blue, Shard crew filing aboard with toolboxes; Tavi with her bag at the foot of the hatch, Ruben beside her.",
-      "Close: Ruben's hands knotting a new strip of colored rag onto her tool belt, the same knot as on the repaired bolts in Issue 2.",
-      "Medium two-shot: Tavi looking down at the knot, then at him.",
-      "Medium: Tavi going up into the hatch; Ruben below with one hand raised, already turning back toward the yard."
+      {
+        "panel": 1,
+        "action": "Wide, dawn at the crew hatch: the gantry gray-blue, Shard crew filing aboard with toolboxes; Tavi with her bag at the foot of the hatch, Ruben beside her.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Close: Ruben's hands knotting a new strip of colored rag onto her tool belt, the same knot as on the repaired bolts in Issue 2.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 3,
+        "action": "Medium two-shot: Tavi looking down at the knot, then at him.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Medium: Tavi going up into the hatch; Ruben below with one hand raised, already turning back toward the yard.",
+        "dialogueIndices": [
+          3
+        ]
+      }
     ],
     "directionInline": [
       "Show what Tavi means to Ruben in the knot, not in a speech.",
@@ -1494,7 +1890,7 @@
       },
       {
         "handle": "@starsplit.otech",
-        "text": "Somebody has to eat my share of the soup."
+        "text": "You're just after my bunk."
       },
       {
         "handle": "@starsplit.ruben.markham",
@@ -1536,22 +1932,23 @@
       "negativeSpace": [
         {
           "where": "the gray-blue gantry above them in panel 1",
-          "purpose": "Tavi's first line and Ruben's answer"
+          "purpose": "2 balloons in this order: Tavi, Ruben"
         },
         {
           "where": "the space beside the two in panel 3",
-          "purpose": "Tavi's line about the soup"
+          "purpose": "one balloon: Tavi"
         },
         {
           "where": "the hull above the hatch in panel 4",
-          "purpose": "Ruben's last line"
+          "purpose": "one balloon: Ruben"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I06_P18",
-    "summary": "At preflight, the patched rescue ship runs on the drivers' hauler batteries. The hull is checked, the routes are loaded, and boarding begins with no ceremony.",
+    "summary": "The hull is checked, the last hauler battery goes in, and everybody goes aboard. There's no ceremony.",
     "setting": "S_ResolveCircle",
     "region": "PostBreakMixed",
     "factions": [
@@ -1565,9 +1962,28 @@
       "C_ava"
     ],
     "panelPlan": [
-      "Large preflight panel: the prototype sits ready in the gantry, visibly transitional and assembled from several engineering traditions rather than polished into a later Fleet aesthetic. Large preflight panel, low angle from the gantry floor: the prototype ready, all three traditions visible in its skin, bronze ribs, ivory retrofit panels, raw Outer patch plates, rags at the seams; scaffold struck, umbilicals dropping away, it is not polished and does not try to be.",
-      "Resolve engineers check the hull while Ruben stands at the crew hatch and Ava loads the route packet; nobody pauses long enough for ceremony. Inset, medium: a Resolve engineer under the hull with a lamp; Ruben at the crew hatch; Ava hauling the route packet up the ramp herself; two of her drivers bolting the last hauler battery into the launch bus.",
-      "Final panel: boarding begins as soon as the minimum systems clear. Inset, medium: the boarding ramp crowded with people going aboard, the field officer among them with the shoulder bag; no ribbon, no podium."
+      {
+        "panel": 1,
+        "action": "Large preflight panel, low angle from the gantry floor: the prototype ready, all three traditions visible in its skin, bronze ribs, ivory retrofit panels, raw Outer patch plates, rags at the seams; scaffold struck, umbilicals dropping away, it is not polished and does not try to be. At its foot, small but clear, the Resolve engineer comes out from under the hull wiping a lamp, and Ruben stands at the crew hatch above, looking down.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Inset, medium: Ava at the foot of the ramp with the route packet under her arm, calling up to Ruben; behind her two of her drivers bolting the last hauler battery into the launch bus.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Final panel: boarding begins as soon as the minimum systems clear. Inset, medium: the boarding ramp crowded with people going aboard, the field officer among them with the shoulder bag; Ruben at the hatch waving them in; no ribbon, no podium.",
+        "dialogueIndices": [
+          3
+        ]
+      }
     ],
     "directionInline": [
       "Keep the ship practical, patched, and visibly mixed-origin; avoid the polished uniform finish of mature Fleet vessels.",
@@ -1584,19 +2000,11 @@
       },
       {
         "handle": "@starsplit.ava.seltos",
-        "text": "Routes are loaded."
+        "text": "That's the last of the batteries. My drivers would like you to know they're walking."
       },
       {
         "handle": "@starsplit.ruben.markham",
-        "text": "Shard crew?"
-      },
-      {
-        "handle": "@starsplit.reng",
-        "text": "Aboard."
-      },
-      {
-        "handle": "@starsplit.ruben.markham",
-        "text": "Quit admiring it. People are waiting."
+        "text": "Tell them I owe them a ride. Everybody aboard. People are waiting."
       }
     ],
     "sceneId": "SCN_SHAT_I06_S09",
@@ -1630,26 +2038,23 @@
       "negativeSpace": [
         {
           "where": "the gantry dark above the ship's bow in panel 1",
-          "purpose": "the engineer's line and Ruben's answer"
+          "purpose": "2 balloons in this order: the engineer, Ruben"
         },
         {
           "where": "the space at the top of the first inset, panel 2",
-          "purpose": "Ava's line, Ruben's question and the engineer's answer"
+          "purpose": "one balloon: Ava"
         },
         {
           "where": "the hull above the second inset, panel 3",
-          "purpose": "Ruben's last line"
+          "purpose": "one balloon: Ruben"
         }
-      ],
-      "lettering": {
-        "strategy": "Keep all scripted voices distinct and in sequence; preserve room for balloons even if that reduces scenic detail.",
-        "reservedZone": "Unobtrusive upper margins and quiet secondary backgrounds, away from characters' faces and important instrumentation."
-      }
-    }
+      ]
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I06_P19",
-    "summary": "The ship launches with nobody named captain. Ruben sends his crew aboard as crew, not cargo; Ava locks her routes into navigation; and Tavi takes it off the gantry.",
+    "summary": "Ruben tells his crew they're crew, not cargo. Ava tells Mera's sister that the ship has Mera's name. Nobody has been named captain. Tavi takes it up.",
     "setting": "S_ResolveCircle",
     "region": "PostBreakMixed",
     "factions": [
@@ -1665,14 +2070,40 @@
       "C_traveler"
     ],
     "panelPlan": [
-      "Ruben watches Shard crew board through one access point while insisting they are not passengers. Medium at the crew hatch: Ruben, arms folded, at the access point as Shard crew file past him into the ship, each with a toolbox and a rag on it; he taps each one on the shoulder.",
-      "Ava loads the Verge route-map into navigation and refuses to wait for a final central command settlement. Medium, cockpit: Ava sliding the Verge route-map packet into the navigation rack and locking it in place with a firm push; on the gantry below, through the open hatch, Mera's sister watches it go in, the route that ends at Harrow.",
-      "Ground crew clear the launch zone with the captain question still unresolved. Medium wide: ground crew waving lamps and pulling back from the launch zone, the Resolve engineer with a raised hand at the edge; through the cockpit glass, Tavi in the pilot's seat, Ava's route strip clipped above her.",
-      "End on the prototype lifting away under shared but unsettled purpose. The big image, a tall panel looking straight up: the prototype lifting off the gantry, thrusters white, scaffold falling away below; small figures on the ground looking up."
+      {
+        "panel": 1,
+        "action": "Medium at the crew hatch: Ruben at the access point as the Shard crew file past him into the ship, each with a toolbox and a rag on it. He has stopped the last and youngest of them, one hand on the kid's shoulder.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Close at the foot of the hatch: the traveler, Mera's sister, in her red coat, her face filling most of the frame, eyes wet, mouth closed tight. Ava, at the left edge, is telling her, one hand on her sleeve.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Medium wide: ground crew waving lamps and pulling back from the launch zone. The Resolve engineer, on the left, one hand raised to signal, asks it over a shoulder; Ava, on the right, is backing away with the rest and looking up. Through the cockpit glass above them, Tavi in the pilot's seat, Ava's route strip clipped above her.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "The big image, a tall panel looking straight up: the prototype lifting off the gantry, thrusters white, scaffold falling away below; small figures on the ground looking up, one of them in a red coat.",
+        "dialogueIndices": [
+          4
+        ]
+      }
     ],
     "directionInline": [
       "The launch works because the groups cooperate operationally without resolving ideology.",
-      "Light and color: white thruster light flooding the gantry; amber lamps on the ground crew. Accent: a single colored rag fluttering from the crew hatch as it closes."
+      "Light and color: white thruster light flooding the gantry; amber lamps on the ground crew. Accent: a single colored rag fluttering from the crew hatch as it closes.",
+      "LOOK — The traveler is a woman with short gray curls and a red coat, the same in every panel and in every issue."
     ],
     "continuityFrom": "SHAT_I06_P18",
     "dialogueInline": [
@@ -1682,7 +2113,7 @@
       },
       {
         "handle": "@starsplit.ava.seltos",
-        "text": "Don't let anybody wipe these. You'll need them to get back."
+        "text": "Bren first. Harrow after that. They've got Mera's name."
       },
       {
         "handle": "@starsplit.reng",
@@ -1690,7 +2121,7 @@
       },
       {
         "handle": "@starsplit.ava.seltos",
-        "text": "Then they'll sort it out up there."
+        "text": "They'll have to sort it out up there."
       },
       {
         "handle": "@starsplit.reng",
@@ -1701,57 +2132,54 @@
     "pageLayout": {
       "composition": "vertical",
       "visualPriority": "Looking straight up as the patched ship lifts away from its gantry.",
-      "readingFlow": "Three short panels in a row across the bottom third, the hatch, the cockpit with Mera's sister watching below, and the ground crew with Tavi at the controls; the top two-thirds is one tall panel that rises off the top of the page with the ship.",
+      "readingFlow": "Three small panels in a row across the top third, the hatch, the sister's face and the ground crew; then the rest of the page is one tall panel, and the ship goes up through it.",
       "primaryPanel": 4,
       "panels": [
         {
           "panel": 1,
           "role": "supporting",
           "scale": "small",
-          "placement": "Bottom row left: Ruben at the hatch."
+          "placement": "Top row left: Ruben at the hatch."
         },
         {
           "panel": 2,
-          "role": "supporting",
+          "role": "detail",
           "scale": "small",
-          "placement": "Bottom row middle: Ava loading the routes, Mera's sister below."
+          "placement": "Top row middle, narrow and tall: Mera's sister's face."
         },
         {
           "panel": 3,
           "role": "supporting",
-          "scale": "small",
-          "placement": "Bottom row right: the ground crew clearing, Tavi in the pilot's seat."
+          "scale": "medium",
+          "placement": "Top row right, the widest of the three: the ground crew clearing."
         },
         {
           "panel": 4,
           "role": "dominant",
           "scale": "large",
-          "placement": "Top two-thirds, tall: the ship lifting away."
+          "placement": "The lower two-thirds of the page, full width, looking straight up the gantry at the rising ship."
         }
       ],
       "negativeSpace": [
         {
-          "where": "the hatch frame in panel 1",
-          "purpose": "Ruben's line about crew"
+          "where": "the hatch frame above Ruben in panel 1",
+          "purpose": "one balloon: Ruben"
         },
         {
-          "where": "the dark of the cockpit in panel 2",
-          "purpose": "Ava's line about the routes"
+          "where": "the dark behind Ava at the left of panel 2, clear of the sister's face",
+          "purpose": "one balloon: Ava"
         },
         {
-          "where": "the space above the ground crew in panel 3",
-          "purpose": "the engineer's line about the captain and Ava's answer"
+          "where": "the dark gantry above the ground crew in panel 3",
+          "purpose": "2 balloons in this order: the engineer, Ava"
         },
         {
-          "where": "the open sky around the ship in panel 4",
-          "purpose": "the engineer's last line"
+          "where": "the open sky beside the ship in panel 4",
+          "purpose": "one balloon: the engineer"
         }
-      ],
-      "lettering": {
-        "strategy": "Keep all scripted voices distinct and in sequence; preserve room for balloons even if that reduces scenic detail.",
-        "reservedZone": "Unobtrusive upper margins and quiet secondary backgrounds, away from characters' faces and important instrumentation."
-      }
-    }
+      ]
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I06_P20",
@@ -1768,10 +2196,35 @@
       "C_alan"
     ],
     "panelPlan": [
-      "Wide, exterior: the rescue ship passing the last of the yard's lights, three escort craft falling in behind it; ahead, the broken lanes in short, dark segments, and a first hand-placed beacon lamp.",
-      "Inset: Alan on the gantry in a headset, at a radio on a crate with a lamp at his feet, pressing the earpiece as the static rises, glancing once up toward the dark maintenance gallery high above the yard.",
-      "Medium, cockpit: Tavi pulling Ava's route strip down from its clip and laying it across her knee, one hand still on the controls; the field officer and two Shard crew crowding the hatch behind her.",
-      "The big image, over Tavi's shoulder: her hands on the controls, Ava's route strip across her knee, and the next beacon lamp a small warm point far ahead, where the route says it will be."
+      {
+        "panel": 1,
+        "action": "Wide, exterior: the rescue ship passing the last of the yard's lights, three escort craft falling in behind it; ahead, the broken lanes in short, dark segments, and a first hand-placed beacon lamp.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Inset: Alan on the gantry in a headset, at a radio on a crate with a lamp at his feet, pressing the earpiece as the static rises, glancing once up toward the dark maintenance gallery high above the yard.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Medium, cockpit: Tavi pulling Ava's route strip down from its clip and laying it across her knee, one hand still on the controls; the field officer and two Shard crew crowding the hatch behind her.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "The big image, over Tavi's shoulder: her hands on the controls, Ava's route strip across her knee, and the next beacon lamp a small warm point far ahead, where the route says it will be.",
+        "dialogueIndices": [
+          4
+        ]
+      }
     ],
     "directionInline": [
       "The handoff is between navigator and pilot: Alan's voice guides her until it breaks up, and then she flies on Ava's Verge route. Command is not settled: the pilot is not the captain.",
@@ -1837,22 +2290,23 @@
       "negativeSpace": [
         {
           "where": "the dark space ahead of the ship in panel 1",
-          "purpose": "Alan's first line"
+          "purpose": "one balloon: Alan"
         },
         {
           "where": "the dark around the radio in panel 2",
-          "purpose": "Alan's line about breaking up"
+          "purpose": "one balloon: Alan"
         },
         {
           "where": "the hatch behind Tavi in panel 3",
-          "purpose": "Tavi's reply and the field officer's question"
+          "purpose": "2 balloons in this order: Tavi, the field officer"
         },
         {
           "where": "the black space around the beacon in panel 4",
-          "purpose": "Tavi's last line"
+          "purpose": "one balloon: Tavi"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I06_P21",
@@ -1867,14 +2321,32 @@
       "C_lochran"
     ],
     "panelPlan": [
-      "Wide, dawn: Lochran alone in the broken BHA wall; dust sifts down as the distant launch rumbles through the floor, and he does not look up.",
-      "Medium: Lochran picking up the paint can and brush the field officer left on the console.",
-      "Medium, inside a dim side room: Lochran with a lamp raised, pressing a palm against a beam and looking up at the ceiling; at the door, a mother with a child and bedding, waiting.",
-      "The big image, close: Lochran's hand painting the mark beside the door, the paint wet; behind him the mother carrying the child inside."
+      {
+        "panel": 1,
+        "action": "Wide, dawn: Lochran alone in the broken BHA wall; dust sifts down as the distant launch rumbles through the floor, and he does not look up.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 2,
+        "action": "Medium: Lochran picking up the paint can and brush the field officer left on the console.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 3,
+        "action": "Medium, inside a dim side room: Lochran with a lamp raised, pressing a palm against a beam and looking up at the ceiling; at the door, a mother with a child and bedding, waiting.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 4,
+        "action": "The big image, close: Lochran's hand painting the mark beside the door, the paint wet; behind him the mother carrying the child inside.",
+        "dialogueIndices": []
+      }
     ],
     "directionInline": [
       "Silent page. Lochran does the officer's work himself: he looks first, then paints.",
-      "Light and color: cold dawn; the lamp warm in the side room. Accent: the wet paint."
+      "Light and color: cold dawn; the lamp warm in the side room. Accent: the wet paint.",
+      "The paint can and the worn brush are the field officer's own, left here on page 14, not the new can the ship's crews used.",
+      "LOOK — Lochran has short silver hair combed back."
     ],
     "dialogueInline": [],
     "sceneId": "SCN_SHAT_I06_S08",
@@ -1908,15 +2380,13 @@
           "scale": "large",
           "placement": "Bottom half, close: the wet mark and the mother carrying the child in."
         }
-      ],
-      "lettering": {
-        "strategy": "No dialogue or captions. Keep the page silent."
-      }
-    }
+      ]
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I06_P22",
-    "summary": "Hidden in a dark maintenance gallery with the lamps out, Liora and Damian watch the ship and its three escorts go, each escort wearing the same mark in its own way.",
+    "summary": "From a dark gallery Damian and Liora watch the ship go with three escorts behind it. Through the field glasses she can see how each one has put on the same mark.",
     "settingText": "A dark maintenance gallery high above the yard, lamps out so no one below can see in, with a narrow high viewport and a sill.",
     "region": "PostBreakHidden",
     "factions": [
@@ -1928,10 +2398,33 @@
       "C_damian"
     ],
     "panelPlan": [
-      "Establish Liora and Damian hidden far from the launch. Wide: a dark maintenance gallery high above the yard, lamps out so no one below can see them, Liora and Damian in silhouette at a narrow high viewport; a cold cup of tea on the sill.",
-      "The prototype rises while three escort craft fall into formation behind it. Wide, through the glass: the prototype a small bright point rising, three escort craft falling into formation behind it.",
-      "Each escort uses the shared sigil within a visibly different emerging visual and operational language. The big image, close on the three escorts in a row: one tidy ivory hull with gold edging and the sigil painted precisely inside a clean ring; one mismatched convoy hauler with route lamps strung along it and the sigil chalked beside its hatch; one raw patched craft with rags at its seams and the sigil welded into its plate. Same shape, three hands.",
-      "Liora sees the divergence happening before the first fleet tradition is even settled. Close on Liora: her face reflected in the glass over the three tiny lights, eyes narrowing, a small breath."
+      {
+        "panel": 1,
+        "action": "Wide: a dark maintenance gallery high above the yard, lamps out so no one below can see them, Damian on the left and Liora on the right in silhouette at a narrow high viewport. Damian has taken a pair of field glasses down from his eyes and is handing them to her; a cold cup of tea on the sill.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "The prototype rises while three escort craft fall into formation behind it. Wide, through the glass: the prototype a small bright point rising, three escort craft falling into formation behind it.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 3,
+        "action": "Each escort uses the shared sigil within a visibly different emerging visual and operational language. The big image, what Liora sees through the field glasses, the edges of the frame softly rounded and dark, the three escorts in a row: one tidy ivory hull with gold edging and the sigil painted precisely inside a clean ring; one mismatched convoy hauler, the one that kept its batteries, with route lamps strung along it and the sigil chalked beside its hatch; one raw patched craft with rags at its seams and the sigil welded into its plate. Same shape, three hands.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Close on Liora: she has lowered the field glasses, her face reflected in the glass over the three tiny lights, one corner of her mouth up.",
+        "dialogueIndices": [
+          3
+        ]
+      }
     ],
     "directionInline": [
       "Give the three escorts distinct emerging design and formation habits while preserving the same shared sigil; do not copy mature faction uniforms or finished iconography.",
@@ -1948,7 +2441,7 @@
       },
       {
         "handle": "@starsplit.damian.cole",
-        "text": "And the white one?"
+        "text": "And the white one? The Core said it had nothing left."
       },
       {
         "handle": "@starsplit.liora.virelia",
@@ -1990,22 +2483,23 @@
       "negativeSpace": [
         {
           "where": "the dark above the viewport in panel 1",
-          "purpose": "Damian's first line"
+          "purpose": "one balloon: Damian"
         },
         {
-          "where": "the black space around the three craft in panel 3",
-          "purpose": "Liora's line about the marks and Damian's question"
+          "where": "the black space above and below the three craft in panel 3: voices from the gallery",
+          "purpose": "2 balloons in this order: Liora, Damian"
         },
         {
           "where": "the glass beside Liora's face in panel 4",
-          "purpose": "Liora's last line"
+          "purpose": "one balloon: Liora"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I06_P23",
-    "summary": "Damian sees the launch as the start of many future fleets, each likely to claim the same inheritance; Liora takes some comfort that Heska kept all three copies.",
+    "summary": "Damian thinks every crew out there will claim the real book someday. Liora says to ask Heska, who kept all three. She won't go down and say goodbye. They'll be fine without her.",
     "settingText": "A dark maintenance gallery high above the yard, lamps out so no one below can see in, with a narrow high viewport and a sill.",
     "region": "PostBreakHidden",
     "factions": [
@@ -2017,45 +2511,64 @@
       "C_damian"
     ],
     "panelPlan": [
-      "Wide panel: the rescue vessel and its three escorts separate slightly as they approach different broken lanes, each craft carrying the same inherited mark inside a different emerging visual language. Wide: the rescue vessel and its three escorts beginning to separate slightly as they approach three different broken lanes, each craft carrying the same mark in its own style.",
-      "Closer two-shot on Liora and Damian as he asks what one shared history becomes when nobody inherits it whole. Medium close two-shot at the viewport: Damian turned to Liora, Liora still looking out, her hand on the sill near his.",
-      "Final full-width image: the formation divides toward multiple destinations without becoming enemies or one unified fleet, leaving shared history visibly intact inside divergent futures. Final full-width image, borderless: the formation dividing toward multiple destinations across broken space, the lanes fractured but lit, each ship a small distinct light, not turned against each other and not one fleet; the shared mark small and visible on each; in the near corner, the gallery rail and two small silhouettes."
+      {
+        "panel": 1,
+        "action": "Wide, past the backs of Damian and Liora's heads at the viewport: the rescue ship ahead and its three escorts drifting wide of it, each in its own way, one in a tidy line, one weaving, one hanging back, all four going the same direction.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Closer two-shot on Liora and Damian as he asks what one shared history becomes when nobody inherits it whole. Medium close two-shot at the viewport: Damian turned to Liora, Liora still looking out, her hand on the sill near his.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Final full-width image, borderless: the rescue ship going out over broken space, the lanes fractured but lit. Its three escorts ride wide of it, one high, one low, one trailing, each a small distinct light, not one formation and still not turning off; the shared mark small on each hull. In the near corner, the gallery rail and two small silhouettes, one of them leaning on it, at ease.",
+        "dialogueIndices": [
+          3
+        ]
+      }
     ],
     "directionInline": [
-      "Keep the common sigil visible as the formation divides toward different broken lanes, so shared inheritance remains visible inside the separation.",
+      "The escorts drift wide but none of them turns off: the same three are still with the ship on the last page.",
       "Light and color: deep blue-black space; broken lanes in fractured green-white; each ship's own light, ivory-gold, amber and raw white. Accent: the shared mark catching light on every hull."
     ],
     "continuityFrom": "SHAT_I06_P22",
     "dialogueInline": [
       {
         "handle": "@starsplit.damian.cole",
-        "text": "Give it fifty years. Every one of those crews will say theirs is the real one."
+        "text": "Give it fifty years. Every one of those crews will say they've got the real book."
       },
       {
         "handle": "@starsplit.liora.virelia",
-        "text": "Then they can go ask Heska. She kept all three."
+        "text": "They can go and ask Heska. She kept all three."
       },
       {
         "handle": "@starsplit.damian.cole",
-        "text": "How many fleets do you think this turns into?"
+        "text": "You could go down there and say goodbye."
       },
       {
         "handle": "@starsplit.liora.virelia",
-        "text": "More than one."
+        "text": "Ruben Markham fixed my sums in grease pencil, all the way across the page. I checked. He's right. They'll be fine without me down there."
       }
     ],
     "sceneId": "SCN_SHAT_I06_S10",
     "pageLayout": {
       "composition": "open",
-      "visualPriority": "Four small ships separating into broken space, each carrying the same mark.",
-      "readingFlow": "Two framed panels at the top; the final panel drops its borders and opens across the whole bottom of the page, the ships spreading apart into the margins.",
+      "visualPriority": "One patched ship and three escorts that can't agree how to fly, all still going the same way.",
+      "readingFlow": "Two framed panels at the top; the final panel drops its borders and opens across the whole bottom of the page, the escorts riding wide, out toward the margins.",
       "primaryPanel": 3,
       "panels": [
         {
           "panel": 1,
           "role": "supporting",
           "scale": "medium",
-          "placement": "Top left: the formation beginning to separate."
+          "placement": "Top left: the escorts drifting wide of the ship."
         },
         {
           "panel": 2,
@@ -2067,40 +2580,86 @@
           "panel": 3,
           "role": "dominant",
           "scale": "large",
-          "placement": "Bottom two-thirds, borderless: the formation dividing."
+          "placement": "Bottom two-thirds, borderless: the ship and its three escorts going out."
         }
       ],
       "negativeSpace": [
         {
           "where": "the black space above the formation in panel 1",
-          "purpose": "Damian's first line and Liora's answer"
+          "purpose": "2 balloons in this order: Damian, Liora"
         },
         {
           "where": "the glass beside them in panel 2",
-          "purpose": "Damian's question"
+          "purpose": "one balloon: Damian"
         },
         {
           "where": "the open space at the top of panel 3",
-          "purpose": "Liora's last line"
+          "purpose": "one balloon: Liora"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I06_P24",
-    "summary": "The prototype rescue vessel departs through fractured but usable routes with distinct escort groups operating under a shared ancestral mark.",
-    "settingText": "Full-page departure vista: the prototype rescue vessel moves through fractured but usable routes accompanied by distinct escort groups. Their equipment, route practices, and crew organization remain visibly different even as they share one safety sigil.",
+    "summary": "Six days later, inside the lock at Harrow. The ship and its three escorts are coming in, and Mera answers the radio.",
+    "settingText": "Full-page view from inside the lock at Harrow, a small, cold, patched settlement, six days after the launch.",
     "panelPlan": [
-      "Single full-page story-world splash. Use one cinematic full-bleed illustration rather than conventional story panels. Extreme wide departure vista: the prototype rescue vessel moving through a fractured corridor whose lanes are broken into short segments but usable, with beacon lamps hand-placed at the gaps; three escort groups around it, each with its own formation habit: a tidy line of ivory-and-gold craft, a loose convoy of mismatched haulers strung with route lamps, a cluster of patched raw-steel craft with rags at their seams.",
-      "Build the beat entirely through environment, infrastructure, equipment, and human activity. No reserved text area and no readable copy. In the foreground, close to the viewer, a crew member at an open escort hatch on a tether, hand-signaling to the next ship; the same shared safety sigil painted beside each hatch in each group's own way; far ahead, a small lit settlement waiting."
+      {
+        "panel": 1,
+        "action": "Single full-page picture, full bleed, no gutters. Inside the lock at Harrow, from behind a crowd of people pressed up to a wide port, looking out over their shoulders: patched coats, blankets, a child on somebody's back, and one person holding a hand lamp up high against the glass. Outside in the dark the rescue ship and its three escorts are coming in, small and bright. In front of the others, from behind, a woman with a long gray-streaked braid down the back of a dark blue work jacket holds a radio handset to her mouth. This is Mera. We don't see her face, and it isn't reflected in the glass. The top third of the picture is dark ceiling, left clear for the caption and two balloons.",
+        "dialogueIndices": [
+          0,
+          1,
+          2
+        ]
+      }
     ],
-    "dialogueInline": [],
+    "dialogueInline": [
+      {
+        "speaker": "CAPTION",
+        "text": "SIX DAYS LATER"
+      },
+      {
+        "speaker": "TAVI (RADIO)",
+        "text": "Harrow, this is Tavi Orrel. We left Bren breathing, and somebody's mother wouldn't let us go without coats. I'm looking for a woman called Mera."
+      },
+      {
+        "speaker": "MERA (RADIO)",
+        "text": "This is Mera. Is my sister still at the gate?"
+      }
+    ],
     "directionInline": [
-      "No captions or speech balloons.",
-      "No environmental lettering, labels, signage, logos, or incidental readable text.",
-      "Preserve the established historical period, faction precursor design, technology state, and accumulated damage for this point in continuity.",
-      "Use the visible situation itself to carry the beat.",
-      "Light and color: blue-black space; the lanes' broken green-white segments joined by small warm amber hand-placed beacons; three escort palettes, ivory-gold, amber route lamps, raw steel with rags. Accent: the far settlement's single lit window."
-    ]
+      "The only lettering is the caption and the two radio balloons. No signs, labels or screens.",
+      "Tavi is heard over the radio and not seen: her balloon has a radio edge, and its tail runs to the handset. Mera's balloon comes from the woman holding it.",
+      "Never show Mera's face.",
+      "The same three escorts as on pages 20 to 23: one ivory, one hauler strung with route lamps, one raw steel with rags.",
+      "Light and color: a dim, cold lock, breath on the glass, coats in many worn colors; the ships' lights white, gold and amber. Accent: the one hand lamp held up to the glass."
+    ],
+    "promptPanelMode": "clean",
+    "pageLayout": {
+      "composition": "splash",
+      "visualPriority": "Four small bright lights coming in out of the dark, seen over the shoulders of the people who have been waiting for them.",
+      "readingFlow": "One picture: the caption in the dark at the upper left, Tavi's radio balloon under it, the lights of the four ships beyond the glass, then the woman with the handset and her own balloon beside her, last.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Full page, edge to edge, one single picture with no gutters and no inset frames."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the dark ceiling across the top third of the picture",
+          "purpose": "the caption first, at the upper left, then Tavi's radio balloon"
+        },
+        {
+          "where": "the dark beside the handset, lower down",
+          "purpose": "Mera's one short balloon, read last"
+        }
+      ]
+    }
   }
 ]

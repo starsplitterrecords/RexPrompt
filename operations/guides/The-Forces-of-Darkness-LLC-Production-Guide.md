@@ -118,7 +118,7 @@ FROM THE SCRIPT
 
 >Murray    “The curse activates the moment the victim signs.”
 
->Burz    “What if they refuse to read the terms?”
+>Burz    “What if they refuse to sign?”
 
 >Murray    “We solved that. The shadow has power of attorney.”
 
@@ -166,7 +166,7 @@ FROM THE SCRIPT
 
 >Dark Lord    “This general owns a province we haven't taken.”
 
->Burz    “His reward only vests upon conquest.”
+>Burz    “He's already renting it to the elves.”
 
 ### What is the premium package?
 

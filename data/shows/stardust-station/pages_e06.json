@@ -1,7 +1,7 @@
 [
   {
     "id": "SDS_S1E06_P01",
-    "summary": "Primary composition: 4-panel page in Main Bullpen / Admin Hub. Opening image: Wellness Week arrives as furniture in everybody's way. Middle image: Astra and Kreeb find the contradiction and the one useful idea in the packet. Closing image: Zib points to the wall behind the chairs.",
+    "summary": "Monday. Wellness Week arrives as rows of pastel chairs and forty pages of instructions. Kreeb likes the quiet room. Zib needs ten minutes with the damper in the meeting room.",
     "setting": "SDS_Admin_Hub",
     "characters": [
       "SDS_Astra",
@@ -13,16 +13,21 @@
         "text": "PANEL 1 — EXTREME WIDE, borderless, from high in a corner of the operations bullpen in the morning. Pastel pink-and-cream relaxation chairs stand in rows down the aisles and in front of desks, a thick wellness packet on every seat, while ordinary station work goes on around them: a cart of parts edging between two chairs, a coworker stepping over one with a tray of mugs, the printers running. The long viewport shows the planet's bright blue morning day side. Astra walks in below, small among the chairs, coffee in one hand and a packet in the other."
       },
       {
-        "text": "PANEL 2 — MEDIUM CLOSE. Astra reads the required-participation / optional-disclosure language with coffee still in hand, the cup paused halfway to her mouth, one eyebrow lowering as she reads the two phrases twice. Kreeb leans in over her shoulder, antennae tipped forward, reading along and already hopeful."
+        "text": "PANEL 2 — MEDIUM CLOSE. Astra reads with her cup paused halfway to her mouth. Kreeb leans in over her shoulder, antennae tipped forward, one long finger already resting on the page he likes, hopeful and a little shy about it."
       },
       {
-        "text": "PANEL 3 — CLOSE on the packet in Kreeb's long fingers. Kreeb finds the quiet-room provision in the packet and marks it as the first potentially useful element: one careful little pen star in the margin, the only mark on forty pages. Zib's head and one raised hand pop up at the bottom edge of the panel."
+        "text": "PANEL 3 — MEDIUM. Zib, tool belt on, has stopped in the aisle between two pastel chairs and points with a screwdriver through the open door of the multipurpose room behind him, where more chairs and a big screen can be seen. A yellow paper repair ticket sticks out of his vest pocket."
       },
       {
-        "text": "PANEL 4 — MEDIUM WIDE, low. Zib drags one pastel chair aside by its back and raps his knuckles on the plain blue-white service wall it was blocking. A yellow paper repair ticket sticks out of his vest pocket. Astra answers from the foreground edge, coffee raised like a gavel. The chair's shadow runs off the right edge of the page."
+        "text": "PANEL 4 — MEDIUM WIDE, low. Astra looks from Zib, waiting in the doorway, to the thick packet in her hand. She turns a page. Kreeb and Zib watch her turn it. No one speaks."
       }
     ],
     "dialogueInline": [
+      {
+        "speaker": "CAPTION",
+        "text": "MONDAY",
+        "subtext": "Panel 1"
+      },
       {
         "handle": "@sds.Astra",
         "speaker": "Astra Vega",
@@ -38,20 +43,8 @@
       {
         "handle": "@sds.Zib",
         "speaker": "Zib “Sgotcha” Diaz",
-        "text": "Well, they can begin by giving me permission to fix that damper.",
+        "text": "They can start by giving me ten minutes with the air damper in the meeting room. It's sticking.",
         "subtext": "Panel 3"
-      },
-      {
-        "handle": "@sds.Astra",
-        "speaker": "Astra Vega",
-        "text": "You'll get your ten minutes after the first session.",
-        "subtext": "Panel 4"
-      },
-      {
-        "handle": "@sds.Zib",
-        "speaker": "Zib “Sgotcha” Diaz",
-        "text": "That's in three hours. The damper doesn't need a lecture.",
-        "subtext": "Panel 4"
       }
     ],
     "dialogueSource": "scene-dialogue overlay",
@@ -62,7 +55,7 @@
     "pageLayout": {
       "composition": "open",
       "visualPriority": "IMAGE: pastel relaxation chairs planted everywhere in a working bullpen, so the crew does its ordinary morning stepping around them. The program sits on top of the station, and the station keeps working around it.",
-      "readingFlow": "The bullpen runs borderless across the top 60 percent of the page, the rows of pastel chairs crowding down toward the two panels below. Under it, Astra's coffee-paused read on the left and Kreeb's starred margin on the right. A wide strip along the bottom follows the chair Zib drags aside, its shadow running to the page edge.",
+      "readingFlow": "The bullpen runs borderless across the top 60 percent, the rows of chairs crowding down toward the panels below. Kreeb's hopeful finger sits lower left, Zib pointing lower middle, and Astra's silent page closes the page at the right edge.",
       "primaryPanel": 1,
       "panels": [
         {
@@ -75,35 +68,36 @@
           "panel": 2,
           "role": "supporting",
           "scale": "small",
-          "placement": "Middle left: Astra reading, Kreeb at her shoulder."
+          "placement": "Lower left: Astra reading, Kreeb's finger on the page."
         },
         {
           "panel": 3,
-          "role": "detail",
-          "scale": "small",
-          "placement": "Middle right: the pen star in the margin, Zib popping up at the bottom."
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower middle, the widest of the three: Zib pointing through the multipurpose-room door."
         },
         {
           "panel": 4,
-          "role": "supporting",
-          "scale": "medium",
-          "placement": "Bottom strip: Zib dragging a chair aside and rapping the plain wall, Astra in the foreground."
+          "role": "quiet",
+          "scale": "small",
+          "placement": "Lower right, narrow and tall: Astra turning a page, Zib waiting."
         }
       ],
       "negativeSpace": [
         {
           "where": "ceiling and viewport wall above the chairs in panel 1",
-          "purpose": "Astra's opening line"
+          "purpose": "the caption and Astra's opening line"
         }
       ],
       "lettering": {
-        "strategy": "No banners or readable signage; keep packet text unreadable except as page shapes."
+        "strategy": "No banners or readable signage; packet text is unreadable. Panel 4 carries no lettering."
       }
-    }
+    },
+    "page": 1
   },
   {
     "id": "SDS_S1E06_P02",
-    "summary": "Primary composition: 5-panel page in Multipurpose Room. Opening image: the room conversion creates the physical conflict immediately. Middle image: a ten-minute repair collides with a day-long program schedule. Closing image: Astra knowingly delays the work for one block.",
+    "summary": "The program has parked itself in front of the hatch Zib needs. Astra gives them the first session, knowing he's right.",
     "setting": "SDS_Multipurpose_Room",
     "characters": [
       "SDS_Zib",
@@ -115,7 +109,7 @@
         "text": "PANEL 1 — LARGE, OVERHEAD, looking straight down on the multipurpose room. The multipurpose room is fully dressed for the program; the largest screen and chair arc visibly block the ventilation service chase: chairs in perfect concentric arcs like ripples, all facing the big screen, and the screen parked squarely in front of the louvered grille on the back wall, so every ring centers on the one hatch Zib needs. Soft pink-and-cream program light; a cool blue-white slice of daylight from the window on the side wall. Zib stands alone at the outer ring, a small orange figure looking in. Lived-in detail: a bowl of identical pastel stress balls on a side table, one already squeezed out of shape."
       },
       {
-        "text": "PANEL 2 — MEDIUM, at the blocked wall, eye level. Zib shows Astra the ten-minute damper ticket, a yellow paper slip held up between two fingers, the louvered grille just visible past the screen's edge behind him. Pixa hovers in at Astra's shoulder."
+        "text": "PANEL 2 — MEDIUM, at the blocked wall, eye level. Zib shows Astra the ten-minute damper ticket, a yellow paper slip held up between two fingers, the louvered grille just visible past the screen's edge behind him. Pixa stands at Astra's shoulder."
       },
       {
         "text": "PANEL 3 — MEDIUM. Pixa holds up a small pastel schedule glow on her palm, no lettering; Astra reads it, her coffee cup now empty in her hand."
@@ -131,7 +125,7 @@
       {
         "handle": "@sds.Zib",
         "speaker": "Zib “Sgotcha” Diaz",
-        "text": "All the chairs are over the access hatch.",
+        "text": "They've put the whole thing in front of my hatch.",
         "subtext": "Panel 1"
       },
       {
@@ -155,7 +149,7 @@
       {
         "handle": "@sds.Astra",
         "speaker": "Astra Vega",
-        "text": "Give them one block. I know you're right about the damper.",
+        "text": "Give them the first session. I know you're right about the damper.",
         "subtext": "Panel 5"
       }
     ],
@@ -210,11 +204,12 @@
       "lettering": {
         "strategy": "Keep the overhead rings and the hatch clear of balloons; schedule blocks carry no readable copy."
       }
-    }
+    },
+    "page": 2
   },
   {
     "id": "SDS_S1E06_P03",
-    "summary": "Primary composition: 4-panel page in Quiet Room. Opening image: the alternative room is deliberately plain. Middle image: Glorp solves the tracking problem without invading the room. Closing image: Kreeb accepts the practical compromise.",
+    "summary": "Kreeb sets up the quiet room. Glorp moves the counter to the hall so it can count without knowing who. Kreeb thinks he could sit there for an hour.",
     "setting": "SDS_Quiet_Room",
     "characters": [
       "SDS_Kreeb",
@@ -257,7 +252,7 @@
       {
         "handle": "@sds.Glorp",
         "speaker": "Glorp",
-        "text": "That might be the best thing we've invented all week.",
+        "text": "That might be the best thing we've ever invented.",
         "subtext": "Panel 3"
       },
       {
@@ -318,11 +313,12 @@
       "lettering": {
         "strategy": "Keep the quiet room itself free of signage and readable text; balloons in panel 4 stay in the hall."
       }
-    }
+    },
+    "page": 3
   },
   {
     "id": "SDS_S1E06_P04",
-    "summary": "Primary composition: 3-panel page in Main Bullpen / Admin Hub. Opening image: the tracker mistakes an ordinary delay for a wellness event. Middle image: Jax tests the absurdity with Pixa. Closing image: Astra passes through without stopping the workday.",
+    "summary": "Jax's tracker congratulates him for twenty-two minutes in an approved chair. He was asleep.",
     "setting": "SDS_Admin_Hub",
     "characters": [
       "SDS_Jax",
@@ -334,10 +330,10 @@
         "text": "PANEL 1 — TALL, eye level beside a cargo lift. Jax waits beside a cargo lift with a parts cart as his tracker announces a mindful pause: he is slumped in a pastel approved relaxation chair someone parked by the lift doors, just waking, hair flattened on one side, squinting at the clip-on tracker card on his collar as it chimes with a tiny leaf icon. His metal hand still rests on the parts cart's handle. The lift's floor indicator above the doors shows it still far away."
       },
       {
-        "text": "PANEL 2 — MEDIUM TWO-SHOT. Jax argues with Pixa about whether ordinary waiting has accidentally become wellness, still sunk in the chair, gesturing at the lift; Pixa hovers before him with a bright little progress ring completed."
+        "text": "PANEL 2 — MEDIUM TWO-SHOT. Jax argues with Pixa about whether ordinary waiting has accidentally become wellness, still sunk in the chair, gesturing at the lift; Pixa stands in front of him holding out a bright little completed progress ring on her palm."
       },
       {
-        "text": "PANEL 3 — WIDE. Astra passes with the multipurpose-room schedule under her arm, walking through left to right without stopping, and warns Jax not to become a case study before lunch, over her shoulder. Jax, finally standing, cart in hand. Through a small port beside the lift, the planet's day side in late-morning light. Lived-in detail: scuffs on the lift doors at exactly cart height."
+        "text": "PANEL 3 — WIDE. Astra passes with the multipurpose-room schedule under her arm, walking through left to right without stopping, and says it over her shoulder. Jax, finally standing, cart in hand, calls after her. Through a small port beside the lift, the planet's day side in late-morning light. Lived-in detail: scuffs on the lift doors at exactly cart height."
       }
     ],
     "dialogueInline": [
@@ -411,11 +407,12 @@
       "lettering": {
         "strategy": "Keep the tracker card to a tiny icon with no readable copy."
       }
-    }
+    },
+    "page": 4
   },
   {
     "id": "SDS_S1E06_P05",
-    "summary": "Primary composition: 4-panel page in Multipurpose Room. Opening image: Noola experiences the delayed maintenance as a physical condition rather than an abstract metric. Middle image: Zib identifies the blocked access as the reason. Closing image: Astra acknowledges Noola's agency before the session starts.",
+    "summary": "Noola's water is getting too warm. Zib could fix the air if there weren't chairs in front of the hatch. Astra keeps the doorway clear for her.",
     "setting": "SDS_Multipurpose_Room",
     "characters": [
       "SDS_Noola",
@@ -431,7 +428,7 @@
         "text": "PANEL 2 — INSET, CLOSE on the dome. She checks the heavier condensation, beads running down the inside of the glass, one tentacle wiping a clear streak to see through, and looks toward the room controls on the wall before speaking. Zib's answer comes from across the room."
       },
       {
-        "text": "PANEL 3 — INSET, MEDIUM. Zib points to the blocked service chase behind the big screen, his yellow ticket still poking from his vest, while Kreeb, holding a stack of cheerful blank cards, reminds Noola that the quiet room is available. Noola's reply tails back to her in the large panel."
+        "text": "PANEL 3 — INSET, MEDIUM. Kreeb, holding a stack of cheerful blank cards, bends down to Noola, kind and earnest. Noola answers him flatly, one gloved hand pointing past him to the far side of the room. Behind them Zib points at the blocked service hatch behind the big screen, his yellow ticket poking from his vest."
       },
       {
         "text": "PANEL 4 — INSET, MEDIUM. Astra catches the practical exchange from the front of the room and explicitly leaves Noola free to leave whenever she chooses, one open hand toward the doorway behind Noola."
@@ -476,7 +473,7 @@
     "pageLayout": {
       "composition": "splash-with-insets",
       "visualPriority": "IMAGE: Noola's water dome fogging up in a pink, crowded wellness room, a small weather globe of how hot the room really is. The room's problem shows on her before anyone measures it.",
-      "readingFlow": "One large panel fills the page: the room settling, Noola in the doorway. Three insets sit over it along the right side and bottom, each over the part of the room it belongs to: her fogged dome near her, Zib and Kreeb over the chair rows, Astra over the front of the room.",
+      "readingFlow": "One large panel fills the page: the room settling, Noola in the doorway. Three insets sit over it along the right side and bottom, each over the part of the room it belongs to: her fogged dome near her, Kreeb and Noola over the chair rows, Astra over the front of the room.",
       "primaryPanel": 1,
       "panels": [
         {
@@ -496,7 +493,7 @@
           "panel": 3,
           "role": "inset",
           "scale": "small",
-          "placement": "Inset over the chair rows: Zib pointing, Kreeb with the cards.",
+          "placement": "Inset over the chair rows: Kreeb bending to Noola, Zib pointing behind them.",
           "insetOf": 1
         },
         {
@@ -516,16 +513,18 @@
       "lettering": {
         "strategy": "Keep Noola's dome and face clear of balloons and inset borders."
       }
-    }
+    },
+    "page": 5
   },
   {
     "id": "SDS_S1E06_P06",
-    "summary": "Primary composition: 5-panel page in Multipurpose Room, continuing directly from Noola's arrival. Opening image: the scene widens from comfort to instrumentation. Middle image: the room is already a compromised experiment. Closing image: Mira keeps the physical curiosity while rejecting the institutional claim.",
+    "summary": "Mira brings real instruments. The room is hotter at the door than at the vent. Pixa's form only asks how comfortable everybody is.",
     "setting": "SDS_Multipurpose_Room",
     "characters": [
       "SDS_Mira",
       "SDS_Astra",
-      "SDS_Pixa"
+      "SDS_Pixa",
+      "SDS_Noola"
     ],
     "panelPlan": [
       {
@@ -535,10 +534,10 @@
         "text": "PANEL 2 — TALL. She places temperature and airflow sensors at different heights: a column of small sensors clipped to the tripod pole at ankle, waist, head and up near the ceiling, Mira on tiptoe setting the top one. Astra, one hand half raised, glances toward Noola's chair."
       },
       {
-        "text": "PANEL 3 — MEDIUM. Pixa offers the staff-condition fields as a pastel form projection; Mira dismisses them with the back of her hand while calibrating the physical sensors, eyes never leaving her scanner."
+        "text": "PANEL 3 — MEDIUM. Mira, still on tiptoe, answers Astra with her eyes on her scanner. Behind them Noola, in her fogged dome, lifts one hand to confirm it."
       },
       {
-        "text": "PANEL 4 — CLOSE. Astra asks whether anything useful can still come from a room with a known maintenance problem, looking past Mira to the blocked chase; Pixa's pastel form still hovers at the panel's edge."
+        "text": "PANEL 4 — CLOSE on Pixa, holding up a pastel form glowing over her palm, reading out the question with an apologetic tilt of the head."
       },
       {
         "text": "PANEL 5 — WIDE, low across the sensor readouts. Mira admires the instrumentation, a small delighted look at the first clean trace, and makes clear that useful room data is not the same thing as useful wellness evidence; the tripod pole of sensors stands between her and the chair arcs. Lived-in detail: each sensor stalk carries a strip of Mira's handwritten label tape."
@@ -548,7 +547,7 @@
       {
         "handle": "@sds.Mira",
         "speaker": "Mira Klare",
-        "text": "The temperature's higher at the door than the return grille. Their baseline is already compromised.",
+        "text": "It's hotter at the door than at the vent. That's backwards. Anything they measure in here today is junk.",
         "subtext": "Panel 1"
       },
       {
@@ -566,7 +565,7 @@
       {
         "handle": "@sds.Pixa",
         "speaker": "Pixa",
-        "text": "The corporate form asks for perceived comfort.",
+        "text": "The form asks how comfortable everybody is.",
         "subtext": "Panel 4"
       },
       {
@@ -586,7 +585,7 @@
     "pageLayout": {
       "composition": "asymmetric",
       "visualPriority": "IMAGE: a pole of small sensors climbing from the floor to the ceiling in the middle of a pink wellness room, Mira on tiptoe setting the top one. The scientist reads the room, not the people.",
-      "readingFlow": "A wide arrival panel across the top. Below it, a tall panel down the left side holds the sensor pole floor to ceiling; Pixa's form and Astra's question stack to its right. A wide panel along the bottom closes on Mira and her readouts.",
+      "readingFlow": "A wide arrival panel across the top. Below it, a tall panel down the left side holds the sensor pole floor to ceiling; Mira's answer and Pixa's form stack to its right. A wide panel along the bottom closes on Mira and her readouts.",
       "primaryPanel": 2,
       "panels": [
         {
@@ -605,13 +604,13 @@
           "panel": 3,
           "role": "supporting",
           "scale": "small",
-          "placement": "Right, upper: Mira waving off Pixa's form."
+          "placement": "Right, upper: Mira answering, Noola's lifted hand."
         },
         {
           "panel": 4,
           "role": "detail",
           "scale": "small",
-          "placement": "Right, lower: Astra looking past to the chase."
+          "placement": "Right, lower: Pixa and the pastel form."
         },
         {
           "panel": 5,
@@ -629,11 +628,12 @@
       "lettering": {
         "strategy": "Readouts show only simple lines and numbers; keep the top sensor and Mira's hands clear of balloons."
       }
-    }
+    },
+    "page": 6
   },
   {
     "id": "SDS_S1E06_P07",
-    "summary": "Wellness Week begins in the overheated multipurpose room while the real ventilation problem continues. Each exchange belongs to the people visibly involved; the exit is available rather than theatrically offered.",
+    "summary": "The session starts anyway. Kreeb was looking forward to it; Noola gives him her turn. The vent rattles behind the wall.",
     "setting": "SDS_Multipurpose_Room",
     "characters": [
       "SDS_Astra",
@@ -654,7 +654,7 @@
         "text": "PANEL 3 — MEDIUM, behind the screen. Zib checks the rattling vent behind the blocked service wall as the program continues: ear pressed to the louvered grille, eyes narrowed, one finger on a louver. A strip of yellow tag tape he has tied to the grille hangs limp: no airflow. Noola adjusts the cooling controls at the edge of the room in the background. Keep the diagnostic action identifiable."
       },
       {
-        "text": "PANEL 4 — MEDIUM, by the door. Pixa points out the clear exit route; her line arrives from off-panel, and the panel holds Noola, still standing near the door, giving a dry approving response. Behind her the open door frames the cool blue-white hall. Astra need not appear in this close exchange."
+        "text": "PANEL 4 — MEDIUM, by the door. Pixa stands beside the open doorway, one hand out toward it like an usher. Noola, already nearest the door, approves. Behind them the cool blue-white hall."
       }
     ],
     "dialogueInline": [
@@ -673,7 +673,7 @@
       {
         "handle": "@sds.Noola",
         "speaker": "Noola Vaneel",
-        "text": "Good. You don't need an audience for it.",
+        "text": "Enjoy it, Kreeb. You can have my turn as well.",
         "subtext": "Panel 2"
       },
       {
@@ -691,7 +691,7 @@
       {
         "handle": "@sds.Noola",
         "speaker": "Noola Vaneel",
-        "text": "Good. The first sensible part of the program.",
+        "text": "That's the first sensible part of the program.",
         "subtext": "Panel 4"
       }
     ],
@@ -701,12 +701,6 @@
     ],
     "promptCharacterMode": "cast",
     "promptSettingMode": "label",
-    "promptVisibleCharacters": [
-      "SDS_Astra",
-      "SDS_Zib",
-      "SDS_Kreeb",
-      "SDS_Noola"
-    ],
     "pageLayout": {
       "composition": "open",
       "visualPriority": "IMAGE: a wellness session seen from the back row, everyone politely fanning themselves in pink light while the big screen stands in front of the wall that is the actual problem. The program has started in a room that is failing.",
@@ -735,7 +729,7 @@
           "panel": 4,
           "role": "supporting",
           "scale": "small",
-          "placement": "Bottom row, right: Noola by the open door, blue hall light."
+          "placement": "Bottom row, right: Pixa ushering, Noola beside her, blue hall light."
         }
       ],
       "negativeSpace": [
@@ -747,11 +741,12 @@
       "lettering": {
         "strategy": "The big screen shows soft pastel shapes only; keep the limp tape and the grille clear of balloons."
       }
-    }
+    },
+    "page": 7
   },
   {
     "id": "SDS_S1E06_P08",
-    "summary": "Primary composition: 4-panel page in Multipurpose Room, continuing the session. Opening image: Noola acts on her own limit. Middle image: the exit becomes contagious without becoming theatrical. Closing image: the physical condition and participation failure become inseparable for Astra.",
+    "summary": "Noola leaves, and two others follow her. Mira has the numbers: three degrees since they sat down. Astra stops the session to fix the room.",
     "setting": "SDS_Multipurpose_Room",
     "characters": [
       "SDS_Noola",
@@ -762,7 +757,7 @@
     ],
     "panelPlan": [
       {
-        "text": "PANEL 1 — WIDE STRIP, low. Noola decides the room is too warm and stands immediately, without waiting for a program prompt: her rig rising to full height in one decisive motion, dome fogged to the brim. Heads in the arcs turn."
+        "text": "PANEL 1 — WIDE, low. Noola decides the room is too warm and stands immediately, without waiting for a program prompt: her rig rising to full height in one decisive motion, dome fogged to the brim. Heads in the arcs turn."
       },
       {
         "text": "PANEL 2 — TALL, from inside the room toward the door. Pixa clears the doorway and Kreeb opens it; Noola exits and two other workers follow. The open door is a tall slab of cool blue-white hall light cutting into the pink room: Noola's silhouette walks into it, the two workers a few steps behind, one holding a packet over her head like shade. Kreeb holds the door, half bowing."
@@ -790,13 +785,13 @@
       {
         "handle": "@sds.Noola",
         "speaker": "Noola Vaneel",
-        "text": "No. I'm not declaring independence; I'm going somewhere cooler.",
+        "text": "No. I'm going next door. It's cooler, and nobody's in it.",
         "subtext": "Panel 2"
       },
       {
         "handle": "@sds.Mira",
         "speaker": "Mira Klare",
-        "text": "I'll check the return temperature after they clear the chairs.",
+        "text": "Three degrees since we sat down. She isn't imagining it.",
         "subtext": "Panel 3"
       },
       {
@@ -853,11 +848,12 @@
       "lettering": {
         "strategy": "Keep the doorway's blue light unbroken by balloons; readouts carry only simple numbers."
       }
-    }
+    },
+    "page": 8
   },
   {
     "id": "SDS_S1E06_P09",
-    "summary": "The failed baseline turns back into a maintenance handoff: Astra refuses a meaningless attendance count, Zib asks for access, Kreeb clears the chairs, Mira plans a post-repair measurement, and Jax helps move furniture rather than pose as a participant.",
+    "summary": "Astra won't count heads in an oven. Zib finally gets his wall, and Kreeb moves the chairs he helped put there.",
     "setting": "SDS_Multipurpose_Room",
     "characters": [
       "SDS_Astra",
@@ -872,20 +868,26 @@
         "text": "PANEL 1 — MEDIUM TWO-SHOT near the multipurpose-room door. Jax offers to stay only if Astra needs a head count, a thumb jerked at the half-empty arcs; Astra refuses to count a session held in an unsafe room, packet closed against her chest; their two-shot captures the decision."
       },
       {
-        "text": "PANEL 2 — LARGE, OVERHEAD, the same view as the room's first overhead. Zib requests full access to the wall as Kreeb begins shifting chairs out of the service hatch's clearance area: the perfect concentric arcs are breaking, a clear path opening from the door to the hatch, Kreeb carrying two chairs at once in his long arms. Zib stands at the wall with his hands on his hips. Neither needs a crowd watching."
+        "text": "PANEL 2 — LARGE, HIGH ANGLE, the same view as the room's first overhead. The perfect rings of pastel chairs are coming apart into a path from the door to the back wall. The big screen has been rolled aside, and Zib swings the service hatch open, clean blue-white work light spilling out of it across the floor toward him. Kreeb is carrying four chairs at once in his long arms, apologizing with his whole back."
       },
       {
-        "text": "PANEL 3 — MEDIUM. Mira takes a baseline temperature reading for comparison after repair, scanner held up at grille height, noting the compromised environmental data while Kreeb finishes opening the access path in the background."
+        "text": "PANEL 3 — MEDIUM. Mira, halfway out of the room with a chair under one arm, turns back to guard her pole of sensors with the other."
       },
       {
-        "text": "PANEL 4 — MEDIUM WIDE, low. Jax carries the last chair out of Zib's way, hoisted over his head on his metal arm, as Astra officially ends the wellness block. Jax's exit joke can land over the departing chair."
+        "text": "PANEL 4 — MEDIUM WIDE, low. Jax carries a chair out of Zib's way over his head on his metal right arm, a floor cushion tucked under the other for himself."
       }
     ],
     "dialogueInline": [
       {
+        "handle": "@sds.Jax",
+        "speaker": "Jax Orien",
+        "text": "I can stay if you need heads.",
+        "subtext": "Panel 1"
+      },
+      {
         "handle": "@sds.Astra",
         "speaker": "Astra Vega",
-        "text": "The attendance count is meaningless if the room isn't safe for the people using it.",
+        "text": "I'm not counting heads in an oven. We're done. Everybody up.",
         "subtext": "Panel 1"
       },
       {
@@ -903,7 +905,7 @@
       {
         "handle": "@sds.Mira",
         "speaker": "Mira Klare",
-        "text": "Let's measure it after repair, so we know what actually changed.",
+        "text": "Leave my sensors up. I want to watch it drop.",
         "subtext": "Panel 3"
       },
       {
@@ -921,8 +923,8 @@
     "promptSettingMode": "label",
     "pageLayout": {
       "composition": "asymmetric",
-      "visualPriority": "IMAGE: the same overhead as the morning, but the rings of chairs are breaking open into a path from the door to the hatch. The target comes apart.",
-      "readingFlow": "A narrow two-shot across the top. The overhead takes the large middle band, echoing the earlier overhead so the change reads at a glance. Two panels share the bottom: Mira's reading and Jax carrying the last chair out to the right.",
+      "visualPriority": "IMAGE: the same overhead as the morning, but the rings of chairs are breaking open into a path from the door to the hatch, and the hatch is finally open.",
+      "readingFlow": "A narrow two-shot across the top. The overhead takes the large middle band, echoing the earlier overhead so the change reads at a glance. Two panels share the bottom: Mira guarding her sensors and Jax carrying a chair and a cushion.",
       "primaryPanel": 2,
       "panels": [
         {
@@ -935,13 +937,13 @@
           "panel": 2,
           "role": "dominant",
           "scale": "large",
-          "placement": "Middle band: overhead on the breaking rings, the path to the hatch."
+          "placement": "Middle band: high view of the breaking rings, the open hatch and its blue light."
         },
         {
           "panel": 3,
           "role": "supporting",
           "scale": "small",
-          "placement": "Bottom left: Mira's baseline reading."
+          "placement": "Bottom left: Mira guarding her sensors."
         },
         {
           "panel": 4,
@@ -959,145 +961,33 @@
       "lettering": {
         "strategy": "Keep the cleared path in panel 2 free of balloons; place lines at the room's edges."
       }
-    }
-  },
-  {
-    "id": "SDS_S1E06_P10",
-    "summary": "Primary composition: 5-panel page in Multipurpose Room, continuing the same scene as the program space becomes a work site. Opening image: the timer ends. Middle image: everyone finds a practical job clearing the room. Closing image: Zib finally gets the wall he asked for hours earlier.",
-    "setting": "SDS_Multipurpose_Room",
-    "characters": [
-      "SDS_Zib",
-      "SDS_Jax",
-      "SDS_Kreeb",
-      "SDS_Pixa"
-    ],
-    "continuityFrom": "SDS_S1E06_P09",
-    "panelPlan": [
-      {
-        "text": "PANEL 1 — SMALL. Pixa ends the session timer as the room begins changing function: the pastel countdown on the big screen blinks out to plain blue. Jax, in the foreground, holds up an armful of floor cushions, puzzled."
-      },
-      {
-        "text": "PANEL 2 — SMALL. Jax unplugs the speaker and jokes with Pixa while people start clearing equipment; Kreeb, passing with chairs, answers about the cushions."
-      },
-      {
-        "text": "PANEL 3 — SMALL. Pixa takes the speaker cart and rolls it out of the service path, volunteering physical help, both hands on the handle; Zib, at the wall in the background, points at the folding table."
-      },
-      {
-        "text": "PANEL 4 — SMALL. Kreeb stacks chairs into a neat tower and a pastel stress ball rolls off the top and drops into Zib's dented tool case. Pixa's line comes from the panel's edge."
-      },
-      {
-        "text": "PANEL 5 — LARGE, low angle at the wall. Zib reaches the service panel at last and opens it: the screen gone, the chairs gone, the hatch door swinging wide, plain blue-white work light from inside the chase falling across his face and vest. He pins the yellow ticket to the hatch frame. Jax, behind him with the folding table on his shoulder, delivers his line."
-      }
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@sds.Jax",
-        "speaker": "Jax Orien",
-        "text": "Where do these cushions go? They weren't here yesterday.",
-        "subtext": "Panel 1"
-      },
-      {
-        "handle": "@sds.Kreeb",
-        "speaker": "Kreeb",
-        "text": "They were under the folding table. I put them out.",
-        "subtext": "Panel 2"
-      },
-      {
-        "handle": "@sds.Zib",
-        "speaker": "Zib “Sgotcha” Diaz",
-        "text": "I'll need the table moved too.",
-        "subtext": "Panel 3"
-      },
-      {
-        "handle": "@sds.Pixa",
-        "speaker": "Pixa",
-        "text": "The program clock has ended.",
-        "subtext": "Panel 4"
-      },
-      {
-        "handle": "@sds.Jax",
-        "speaker": "Jax Orien",
-        "text": "That's a relief. I was afraid we'd have to finish something before we started work.",
-        "subtext": "Panel 5"
-      }
-    ],
-    "dialogueSource": "scene-dialogue overlay",
-    "promptSuppress": [
-      "summary"
-    ],
-    "promptCharacterMode": "cast",
-    "promptSettingMode": "label",
-    "pageLayout": {
-      "composition": "grid",
-      "visualPriority": "IMAGE: Zib, seen from low, swinging open the service hatch at last, blue-white work light falling on his face after a morning of pink. The wall he asked for.",
-      "readingFlow": "Four equal small panels across the top half in two rows of two. They are equal because the beat repeats: everyone finds a job clearing the room. The bottom half is the open hatch, low and large.",
-      "primaryPanel": 5,
-      "panels": [
-        {
-          "panel": 1,
-          "role": "supporting",
-          "scale": "small",
-          "placement": "Top row, left: the timer blinking out, Jax with cushions."
-        },
-        {
-          "panel": 2,
-          "role": "supporting",
-          "scale": "small",
-          "placement": "Top row, right: Jax unplugging the speaker, Kreeb passing."
-        },
-        {
-          "panel": 3,
-          "role": "supporting",
-          "scale": "small",
-          "placement": "Second row, left: Pixa rolling the speaker cart."
-        },
-        {
-          "panel": 4,
-          "role": "detail",
-          "scale": "small",
-          "placement": "Second row, right: a stress ball dropping into Zib's tool case."
-        },
-        {
-          "panel": 5,
-          "role": "dominant",
-          "scale": "large",
-          "placement": "Bottom half: Zib opening the hatch, work light on his face."
-        }
-      ],
-      "negativeSpace": [
-        {
-          "where": "plain wall above the open hatch in panel 5",
-          "purpose": "Jax's closing line"
-        }
-      ],
-      "lettering": {
-        "strategy": "No readable signage."
-      }
-    }
+    },
+    "page": 9
   },
   {
     "id": "SDS_S1E06_P11",
-    "summary": "Primary composition: 4-panel page in Multipurpose Room, continuing the repair. Opening image: the fault is small and legible. Middle image: the three-hour delay collapses into a ten-minute mechanical fix. Closing image: the room visibly recovers before any wellness interpretation can catch up.",
+    "summary": "Ten minutes with a small hooked tool, after most of a morning's delay. The air comes back. Jax sleeps through all of it on the floor cushions.",
     "setting": "SDS_Multipurpose_Room",
     "characters": [
       "SDS_Zib",
       "SDS_Mira",
       "SDS_Astra",
-      "SDS_Pixa"
+      "SDS_Pixa",
+      "SDS_Jax"
     ],
-    "continuityFrom": "SDS_S1E06_P10",
+    "continuityFrom": "SDS_S1E06_P09",
     "panelPlan": [
       {
         "text": "PANEL 1 — EXTREME CLOSE inside the chase. Zib exposes the binding hinge immediately once the service chase is open: a small damper actuator hinge, its pin skewed, a thumb-sized fault in a penlight beam between his orange fingers."
       },
       {
-        "text": "PANEL 2 — MEDIUM TWO-SHOT. Astra reacts to how ordinary the fault is, leaning in, eyebrows up; Mira, arms folded beside her, reminds her how long Zib has been waiting."
+        "text": "PANEL 2 — MEDIUM TWO-SHOT. Mira and Astra crouch beside the open hatch, looking in past Zib's elbow, Mira's scanner ready. In the background Jax has lain down on the floor cushions and is already asleep, mouth open, metal arm across his chest."
       },
       {
         "text": "PANEL 3 — MEDIUM. Zib frees the hinge and cycles the damper with a small hooked tool, his tail curled around a pipe for balance. Astra's line and his answer pass over his shoulder."
       },
       {
-        "text": "PANEL 4 — LARGE, WIDE. Airflow returns: the louvers breathe open, the strip of yellow tag tape on the grille lifts and streams straight out, and paper edges on the stacked packets lift and settle; Noola's earlier condensation cues visually reverse, the fog clearing off the water jug and the window glass, while Pixa and Mira report the physical recovery, Mira's sensor pole readouts settling from warm to cool. The program light is off; the room is blue-white again, and the planet's day side shows clean through the window."
+        "text": "PANEL 4 — LARGE, WIDE. The air comes back. The louvers open, a strip of yellow tape on the grille lifts and streams straight out, and the pages of the stacked packets riffle. The fog slides off the side glass and the planet shows bright and clear through it. Pixa stands with her face turned up into the breeze; Astra shuts her eyes in it; Zib sits back on his heels, satisfied. In the background Jax sleeps on, his hair blowing. The pink program light is off and the room is clear blue-white."
       }
     ],
     "dialogueInline": [
@@ -1139,34 +1029,34 @@
     "promptCharacterMode": "cast",
     "promptSettingMode": "label",
     "pageLayout": {
-      "composition": "asymmetric",
-      "visualPriority": "IMAGE: a strip of yellow tape on a vent grille lifting straight out as the air comes back, papers stirring. Hours of program, ten minutes of wrench, and the room breathes.",
-      "readingFlow": "Three narrow panels across the top third: the skewed hinge, Astra and Mira, Zib freeing it. The bottom two-thirds is the room recovering, with the tape streaming from the grille at its center.",
+      "composition": "splash-with-insets",
+      "visualPriority": "IMAGE: a strip of yellow tape on a vent grille lifting straight out as the air comes back, papers stirring, faces turned up into it, and Jax asleep through the whole thing.",
+      "readingFlow": "Three small panels climb down the upper left corner like Zib's three steps: the hinge, the two who watch, the tool. The room itself fills everything else, with the streaming tape near its center.",
       "primaryPanel": 4,
       "panels": [
         {
           "panel": 1,
           "role": "detail",
           "scale": "small",
-          "placement": "Top row, first: the hinge in the penlight."
+          "placement": "Top left corner: the crooked hinge in the penlight."
         },
         {
           "panel": 2,
           "role": "supporting",
           "scale": "small",
-          "placement": "Top row, second: Astra and Mira."
+          "placement": "Top middle, a step lower: Mira and Astra looking in, Jax asleep beyond."
         },
         {
           "panel": 3,
           "role": "supporting",
           "scale": "small",
-          "placement": "Top row, third: Zib freeing the hinge."
+          "placement": "Upper left, below panel 1: Zib working the damper, Astra's face past his shoulder."
         },
         {
           "panel": 4,
           "role": "dominant",
           "scale": "large",
-          "placement": "Bottom two-thirds: airflow back, tape streaming, the room blue-white."
+          "placement": "The right side and the whole lower two thirds: the air back, the tape streaming, everyone in the breeze, Jax asleep."
         }
       ],
       "negativeSpace": [
@@ -1176,13 +1066,14 @@
         }
       ],
       "lettering": {
-        "strategy": "Keep the yellow tape and the grille completely clear of balloons."
+        "strategy": "Panel 3 has two balloons, Astra's above Zib's. Keep the yellow tape clear."
       }
-    }
+    },
+    "page": 10
   },
   {
     "id": "SDS_S1E06_P12",
-    "summary": "The repaired multipurpose room returns to useful everyday service without a wellness session. Noola verifies her water-rig comfort, Jax jokes about napping through the repair, Kreeb asks whether anyone is staying, and Noola chooses to remain for herself.",
+    "summary": "The room is just a nice room again. Jax slept through the entire repair. Noola stays because it's pleasant.",
     "setting": "SDS_Multipurpose_Room",
     "characters": [
       "SDS_Jax",
@@ -1195,7 +1086,7 @@
         "text": "PANEL 1 — WIDE, eye level. Later, the multipurpose room is cool again in clear blue-white station light and the program seats are pushed aside in plain stacks along the wall. Noola steps in, checks her dome temperature on her rig's wrist gauge, the glass clear now, and acknowledges the comfortable result."
       },
       {
-        "text": "PANEL 2 — MEDIUM. Jax retrieves his abandoned coffee from the windowsill and jokes that he preferred sleeping in the warmer room, while the repaired vent runs quietly overhead, the yellow tape stirring gently on the grille."
+        "text": "PANEL 2 — MEDIUM. Jax sits up on the floor cushions with a pillow crease down one cheek and his hair flattened, reaching for his cold coffee. The repaired vent runs quietly over his head, the yellow tape stirring."
       },
       {
         "text": "PANEL 3 — MEDIUM TWO-SHOT. Near the service hatch, Zib finishes a normal repair log on his wrist tablet and answers Jax, who is holding his coffee; both faces and their relationship to the repaired unit are clear, the closed hatch between them."
@@ -1250,7 +1141,6 @@
       "summary"
     ],
     "promptCharacterMode": "cast",
-    "promptSettingMode": "label",
     "pageLayout": {
       "composition": "quiet",
       "visualPriority": "IMAGE: Noola settled in a chair by the window, her dome clear, the planet bright beyond the glass, in a room that is now just a nice room. Staying because she wants to.",
@@ -1297,64 +1187,69 @@
       "lettering": {
         "strategy": "Panel 5 keeps the window and Noola's dome clear; her line sits in the room's open upper corner."
       }
-    }
+    },
+    "page": 11
   },
   {
-    "id": "SDS_S1E06_P13",
-    "summary": "Primary composition: 5-panel page in Main Bullpen / Admin Hub. Opening image: the administrative problem arrives only after the physical one is solved. Middle image: Glorp independently discovers the useful distinction in the form. Closing image: Kreeb's prepared argument turns into ordinary coworker teasing.",
-    "setting": "SDS_Admin_Hub",
+    "id": "SDS_S1E06_P10",
+    "summary": "Tuesday, in the hall. Mira slips into the quiet room and nobody is supposed to know. Kreeb arrives with water and wants to know who's in there. Glorp's counter says one.",
+    "setting": "SDS_Quiet_Room",
     "characters": [
-      "SDS_Glorp",
+      "SDS_Mira",
       "SDS_Kreeb",
-      "SDS_Pixa",
-      "SDS_Astra"
+      "SDS_Glorp"
     ],
     "panelPlan": [
       {
-        "text": "PANEL 1 — MEDIUM, over Glorp's shoulder at his desk. Back in operations, Glorp opens the interrupted-session record and notices that participation and reflection are separate fields: two plain boxes, one above the other, with a gap between them. Early-afternoon light from the long viewport; a banner still sags overhead. His chipped blue-striped mug sits at his elbow."
+        "text": "PANEL 1 — MEDIUM WIDE in the hall outside the quiet room. Mira, white coat pocket bulging with vials, has one hand on the door and is looking back over her shoulder the other way down the empty hall. The small plain card beside the door, lettered QUIET ROOM, and under it Glorp's little counter unit."
       },
       {
-        "text": "PANEL 2 — CLOSE on Glorp. He rereads the distinction rather than immediately calling Kreeb over, leaning closer, the screen's glow on his face. Kreeb's line comes from his own desk across the bullpen, its tail entering from the right."
+        "text": "PANEL 2 — TALL, inside. Mira sits in the plain chair by the lamp with her head tipped back against the wall and her eyes shut, both hands open in her lap. The door is closed. Her shoulders have dropped."
       },
       {
-        "text": "PANEL 3 — SMALL. Pixa confirms the fields can be completed independently while Glorp closes a test no-entry record with one careful tap."
+        "text": "PANEL 3 — MEDIUM in the hall. Kreeb arrives on tiptoe with a full water jug and bends his long body down to the shut door, antennae almost touching it. Glorp stands beside his counter with a clipboard, on duty."
       },
       {
-        "text": "PANEL 4 — MEDIUM. Kreeb arrives ready to object, a printed page in hand and antennae forward, and discovers that Glorp has already protected the no-entry state; Glorp turns the screen toward him. Astra, passing behind with her coffee, answers Pixa."
+        "text": "PANEL 4 — CLOSE TWO-SHOT over the counter, which shows a single glowing figure 1. Kreeb's big yellow eyes plead. Glorp looks straight ahead, immovable and enjoying it."
       },
       {
-        "text": "PANEL 5 — MEDIUM WIDE. Astra approves the local rule with a nod on her way past while Glorp enjoys, briefly, having solved the problem first: straightening his tie and lifting his mug in a tiny private toast. Kreeb, robbed of his speech, smiles anyway. Lived-in detail: a sticky note on Glorp's monitor frame with a small doodled checkmark."
+        "text": "PANEL 5 — WIDE down the hall. Kreeb tiptoes away with the jug held out in front of him so it won't slosh. Glorp watches him go. A line of soft light shows under the quiet-room door."
       }
     ],
     "dialogueInline": [
       {
-        "handle": "@sds.Glorp",
-        "speaker": "Glorp",
-        "text": "The report says we had unusually low participation.",
+        "speaker": "CAPTION",
+        "text": "TUESDAY",
         "subtext": "Panel 1"
       },
       {
         "handle": "@sds.Kreeb",
         "speaker": "Kreeb",
-        "text": "It also says the room was too hot. People were right to leave.",
-        "subtext": "Panel 2"
-      },
-      {
-        "handle": "@sds.Pixa",
-        "speaker": "Pixa",
-        "text": "I can separate attendance from physical conditions.",
+        "text": "Is somebody in there? Who is it?",
         "subtext": "Panel 3"
       },
       {
-        "handle": "@sds.Astra",
-        "speaker": "Astra Vega",
-        "text": "Do. I want the report to resemble the day we actually had.",
+        "handle": "@sds.Glorp",
+        "speaker": "Glorp",
+        "text": "One.",
+        "subtext": "Panel 3"
+      },
+      {
+        "handle": "@sds.Kreeb",
+        "speaker": "Kreeb",
+        "text": "One who?",
         "subtext": "Panel 4"
       },
       {
         "handle": "@sds.Glorp",
         "speaker": "Glorp",
-        "text": "I never thought I'd be relieved to have so few records.",
+        "text": "One.",
+        "subtext": "Panel 4"
+      },
+      {
+        "handle": "@sds.Kreeb",
+        "speaker": "Kreeb",
+        "text": "I'll come back later.",
         "subtext": "Panel 5"
       }
     ],
@@ -1365,100 +1260,125 @@
     "promptCharacterMode": "cast",
     "pageLayout": {
       "composition": "montage",
-      "visualPriority": "IMAGE: Glorp raising his chipped mug in a tiny private toast to himself after finding a blank field that is allowed to stay blank. The quietest victory in the issue.",
-      "readingFlow": "An over-the-shoulder panel across the top. A close-up of Glorp and a small panel of the tap sit side by side beneath it. Kreeb's arrival takes a medium panel at lower left, and Glorp's private toast takes the larger panel at lower right.",
-      "primaryPanel": 5,
+      "visualPriority": "IMAGE: Mira alone in a plain little room with her head back and her eyes shut, while outside Kreeb and Glorp whisper over a counter that says one.",
+      "readingFlow": "Mira checks the hall at top left. Inside, she stands as a tall still panel down the right side, bordered in extra white. The whispering goes down the left beside her, and Kreeb's tiptoe exit runs along the bottom under the shut door.",
+      "primaryPanel": 2,
       "panels": [
         {
           "panel": 1,
           "role": "supporting",
           "scale": "medium",
-          "placement": "Wide top: over Glorp's shoulder at the two fields."
+          "placement": "Top left, about three fifths of the width: Mira checking the hall."
         },
         {
           "panel": 2,
-          "role": "supporting",
-          "scale": "small",
-          "placement": "Middle left: Glorp rereading, Kreeb's line from off-panel right."
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Right side, tall, from the top to two thirds of the way down, wide white around it: Mira in the chair."
         },
         {
           "panel": 3,
-          "role": "detail",
+          "role": "supporting",
           "scale": "small",
-          "placement": "Middle right: the careful tap."
+          "placement": "Middle left, upper: Kreeb at the door, Glorp on duty."
         },
         {
           "panel": 4,
           "role": "supporting",
           "scale": "medium",
-          "placement": "Lower left: Kreeb arriving to object."
+          "placement": "Middle left, lower: the two of them over the counter."
         },
         {
           "panel": 5,
-          "role": "dominant",
-          "scale": "large",
-          "placement": "Lower right: Glorp's mug toast, Astra nodding past, Kreeb smiling."
+          "role": "quiet",
+          "scale": "medium",
+          "placement": "Bottom, wide and shallow: Kreeb tiptoeing away."
         }
       ],
       "negativeSpace": [
         {
-          "where": "viewport wall above the monitor in panel 1",
-          "purpose": "Glorp's opening line"
+          "where": "hall wall above the two of them in panels 3 and 4",
+          "purpose": "Kreeb's questions high at left, Glorp's one-word answers low at right"
         }
       ],
       "lettering": {
-        "strategy": "The two fields read as plain empty boxes with no readable labels."
+        "strategy": "The caption sits in the top left corner of panel 1. QUIET ROOM and the figure 1 are the only readable marks. Panel 2 carries no lettering."
       }
-    }
+    },
+    "page": 12
   },
   {
-    "id": "SDS_S1E06_P14",
-    "summary": "Primary composition: 4-panel page in Main Bullpen / Admin Hub. Opening image: Jax's messy day enters the same system. Middle image: Noola's very different participation record joins it. Closing image: Glorp accepts both without forcing them into the same story.",
-    "setting": "SDS_Admin_Hub",
+    "id": "SDS_S1E06_P13",
+    "summary": "Wednesday. Thirty chairs and one volunteer. Kreeb asks Brick to picture somewhere calm. Brick is in an alley, it's raining, and somebody's been murdered.",
+    "setting": "SDS_Multipurpose_Room",
     "characters": [
-      "SDS_Jax",
-      "SDS_Noola",
-      "SDS_Glorp",
-      "SDS_Pixa"
+      "SDS_Kreeb",
+      "SDS_Brick"
     ],
     "panelPlan": [
       {
-        "text": "PANEL 1 — MEDIUM. Jax turns in a tracker that records ordinary waiting, an early exit, speaker moving and no disclosure, setting the clip-on card down on Glorp's desk with his metal fingers; it has a coffee ring on its back. Afternoon sun from the long viewport."
+        "text": "PANEL 1 — WIDE from the back of the multipurpose room, cool and tidy now. Thirty empty pastel chairs in rows, and in the middle of the front row one enormous stone man in a dark coat and fedora, sitting up straight with his hands on his knees. Kreeb stands facing him with a small card, antennae high, delighted that anybody came."
       },
       {
-        "text": "PANEL 2 — MEDIUM. Noola turns in her shorter record with the room-temperature exit and no disclosure, setting her card down beside Jax's, still dotted with a few drops of water from her rig. Glorp, at the desk, answers Jax."
+        "text": "PANEL 2 — MEDIUM on Brick, at left, eyes shut under the hat brim, deeply relaxed. Kreeb's hopeful face leans in at the right edge."
       },
       {
-        "text": "PANEL 3 — LARGE, OVERHEAD on Glorp's desk. Glorp checks both records and finds that they are equally complete despite describing different days: two tracker cards side by side, one scuffed with a coffee ring, one dotted with water drops, his hand resting flat between them, his mug at the corner. Noola's line comes from above the frame."
+        "text": "PANEL 3 — MEDIUM CLOSE on Brick, nearer. The corners of his stone mouth have gone soft."
       },
       {
-        "text": "PANEL 4 — MEDIUM THREE-SHOT. Jax tries to make the symmetry sentimental, one hand over his heart, and Glorp refuses with a flat raised palm; Noola is already turning away. Pixa's line arrives from off-panel."
+        "text": "PANEL 4 — CLOSE on Brick, his face filling the panel edge to edge, utterly at peace."
+      },
+      {
+        "text": "PANEL 5 — MEDIUM TWO-SHOT. Kreeb looks down at his card for help, turns it over, finds nothing on the back, and bravely keeps going. Brick breathes out through his nose, still smiling."
       }
     ],
     "dialogueInline": [
       {
-        "handle": "@sds.Jax",
-        "speaker": "Jax Orien",
-        "text": "I got a certificate for taking a nap, and now someone wants my personal wellness goal.",
+        "speaker": "CAPTION",
+        "text": "WEDNESDAY",
         "subtext": "Panel 1"
       },
       {
-        "handle": "@sds.Glorp",
-        "speaker": "Glorp",
-        "text": "You can leave it blank. The form permits that.",
+        "handle": "@sds.Kreeb",
+        "speaker": "Kreeb",
+        "text": "Close your eyes. Picture somewhere calm.",
+        "subtext": "Panel 1"
+      },
+      {
+        "handle": "@sds.Brick",
+        "speaker": "Brick Talos",
+        "text": "I'm in an alley.",
         "subtext": "Panel 2"
       },
       {
-        "handle": "@sds.Noola",
-        "speaker": "Noola Vaneel",
-        "text": "My goal is to reach the end of the day without another stranger describing my water.",
+        "handle": "@sds.Kreeb",
+        "speaker": "Kreeb",
+        "text": "Is it a calm alley?",
+        "subtext": "Panel 2"
+      },
+      {
+        "handle": "@sds.Brick",
+        "speaker": "Brick Talos",
+        "text": "It's raining.",
         "subtext": "Panel 3"
       },
       {
-        "handle": "@sds.Pixa",
-        "speaker": "Pixa",
-        "text": "I'll file them side by side. Same folder, same font.",
+        "handle": "@sds.Kreeb",
+        "speaker": "Kreeb",
+        "text": "Rain can be calm.",
+        "subtext": "Panel 3"
+      },
+      {
+        "handle": "@sds.Brick",
+        "speaker": "Brick Talos",
+        "text": "Somebody's been murdered.",
         "subtext": "Panel 4"
+      },
+      {
+        "handle": "@sds.Kreeb",
+        "speaker": "Kreeb",
+        "text": "...And breathe out.",
+        "subtext": "Panel 5"
       }
     ],
     "dialogueSource": "scene-dialogue overlay",
@@ -1466,57 +1386,58 @@
       "summary"
     ],
     "promptCharacterMode": "cast",
-    "promptSettingMode": "label",
-    "promptVisibleCharacters": [
-      "SDS_Jax",
-      "SDS_Noola",
-      "SDS_Glorp"
-    ],
     "pageLayout": {
-      "composition": "asymmetric",
-      "visualPriority": "IMAGE: from above, two tracker cards side by side on Glorp's desk, one coffee-ringed and one dotted with water, equally complete. Two very different days, filed the same.",
-      "readingFlow": "Two narrow panels stack down the left side for the two turn-ins. The overhead of the desk takes the large right side. A wide panel across the bottom holds Jax's sentiment and Glorp's palm.",
-      "primaryPanel": 3,
+      "composition": "grid",
+      "visualPriority": "IMAGE: Brick's great stone face, eyes shut under his hat, more peaceful with every panel while his calm place gets worse.",
+      "readingFlow": "The empty rows open the page wide. Then three frames of Brick stand side by side, each wider than the last, so he seems to come closer. Kreeb and his card close the page at the bottom, off to the right with empty chairs beside him.",
+      "primaryPanel": 4,
       "panels": [
         {
           "panel": 1,
           "role": "supporting",
-          "scale": "small",
-          "placement": "Left, upper: Jax setting down his card."
+          "scale": "medium",
+          "placement": "Top third: thirty chairs, Brick in the front row, Kreeb with his card."
         },
         {
           "panel": 2,
           "role": "supporting",
           "scale": "small",
-          "placement": "Left, lower: Noola setting down hers."
+          "placement": "Middle row, first and narrowest: Brick, eyes shut."
         },
         {
           "panel": 3,
-          "role": "dominant",
-          "scale": "large",
-          "placement": "Right, large: overhead on the two cards and Glorp's hand."
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Middle row, second, wider: Brick nearer."
         },
         {
           "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Middle row, third and widest: Brick's face filling it."
+        },
+        {
+          "panel": 5,
           "role": "supporting",
           "scale": "medium",
-          "placement": "Wide bottom: Jax's hand on heart, Glorp's palm, Noola turning."
+          "placement": "Bottom right, about two thirds of the width: Kreeb turning over the card, Brick breathing out."
         }
       ],
       "negativeSpace": [
         {
-          "where": "viewport sky behind Jax in panel 1",
-          "purpose": "Jax's opening line"
+          "where": "wall above the empty chairs in panel 1",
+          "purpose": "the caption and Kreeb's first line"
         }
       ],
       "lettering": {
-        "strategy": "The tracker cards carry only tiny icons, no readable copy; keep both cards clear of balloons."
+        "strategy": "Kreeb is off to the side in panels 2 and 3; his balloons enter from the right edge, always above Brick's hat. Card unreadable."
       }
-    }
+    },
+    "page": 13
   },
   {
     "id": "SDS_S1E06_P15",
-    "summary": "Primary composition: 3-panel page in Quiet Room. Opening image: Astra nearly reproduces the wellness-program behavior in the refuge. Middle image: Noola redirects her with dry literalism. Closing image: the only question that remains is practical and welcome.",
+    "summary": "Still Wednesday. Astra opens the quiet-room door to see whether anyone uses it. Noola did, until someone came to check.",
     "setting": "SDS_Quiet_Room",
     "characters": [
       "SDS_Kreeb",
@@ -1525,13 +1446,13 @@
     ],
     "panelPlan": [
       {
-        "text": "PANEL 1 — TALL, from inside the quiet room toward the door, camera fixed. In the quiet room, Astra opens the door with the report in hand and starts to ask Noola a broader question, half in and half out, blue hall light behind her. Noola sits in the near chair by the lamp; Kreeb in the other chair, angled away as he set it."
+        "text": "PANEL 1 — TALL, from inside the quiet room toward the door, camera fixed. Astra has opened the door and stands half in and half out, tablet in hand, blue hall light behind her. Noola sits in the near chair by the lamp and turns her dome toward her. Kreeb is in the other chair, set at an angle."
       },
       {
-        "text": "PANEL 2 — TALL, same fixed camera. Noola's literal answer stops the check-in from becoming another program conversation. Astra stays half in the doorway, the door now half closed against her shoulder; Kreeb, unable to help himself, leans forward to chat."
+        "text": "PANEL 2 — TALL, same fixed camera. Astra has started backing out; the door is half closed against her shoulder. Kreeb leans forward, hands spread, very pleased with himself. Noola looks at him, not at Astra."
       },
       {
-        "text": "PANEL 3 — TALL, same fixed camera. Kreeb approves, and Astra accepts that restraint as progress: the door is almost shut, only a narrow strip of Astra's face and the report showing in the gap, a small private smile. The lamp's warm light fills the room again."
+        "text": "PANEL 3 — TALL, same fixed camera. The door is almost shut, only a narrow strip of Astra's face showing in the gap with a small private smile. Kreeb has sat back and folded his hands. Noola has shut her eyes."
       }
     ],
     "dialogueInline": [
@@ -1550,7 +1471,7 @@
       {
         "handle": "@sds.Kreeb",
         "speaker": "Kreeb",
-        "text": "I didn't think I'd like sitting quietly. It turns out I do.",
+        "text": "I told Glorp I could sit here quietly for an hour. And I can.",
         "subtext": "Panel 2"
       },
       {
@@ -1611,40 +1532,262 @@
       "lettering": {
         "strategy": "Balloons sit high on the plain wall in each panel; keep the door's edge and the gap clear."
       }
-    }
+    },
+    "page": 14
+  },
+  {
+    "id": "SDS_S1E06_P17",
+    "summary": "That evening. Kreeb, in his coat, stops at Noola's desk by the glass. She has the late shift all week, and he's saving her a chair.",
+    "setting": "SDS_Admin_Hub",
+    "characters": [
+      "SDS_Kreeb",
+      "SDS_Noola"
+    ],
+    "panelPlan": [
+      {
+        "text": "PANEL 1 — MEDIUM WIDE in the hub in the evening, most desks dark. Kreeb, at left, buttoned into a long green coat with a shopping bag on his arm, has stopped on his way out. Noola sits at her desk by the long viewport, one lamp on, the violet dusk behind her dome."
+      },
+      {
+        "text": "PANEL 2 — CLOSE on Noola, turned to him, perfectly dry."
+      },
+      {
+        "text": "PANEL 3 — LARGE, from behind Noola. She has turned her dome to the glass and doesn't answer. The planet's dark side fills it, one thin blue rim of light, her own face faint and small in the reflection. Kreeb's reflection waits behind hers."
+      },
+      {
+        "text": "PANEL 4 — MEDIUM. Kreeb is at the far door with one hand on the frame, looking back. Noola, in the foreground, is still turned toward him, very nearly smiling."
+      }
+    ],
+    "dialogueInline": [
+      {
+        "speaker": "CAPTION",
+        "text": "THAT EVENING",
+        "subtext": "Panel 1"
+      },
+      {
+        "handle": "@sds.Kreeb",
+        "speaker": "Kreeb",
+        "text": "You've got the late shift again?",
+        "subtext": "Panel 1"
+      },
+      {
+        "handle": "@sds.Noola",
+        "speaker": "Noola Vaneel",
+        "text": "All week. It's quiet. I'm told quiet is good for me.",
+        "subtext": "Panel 2"
+      },
+      {
+        "handle": "@sds.Kreeb",
+        "speaker": "Kreeb",
+        "text": "Is it?",
+        "subtext": "Panel 3"
+      },
+      {
+        "handle": "@sds.Noola",
+        "speaker": "Noola Vaneel",
+        "text": "You have a dinner to plan, Kreeb.",
+        "subtext": "Panel 4"
+      },
+      {
+        "handle": "@sds.Kreeb",
+        "speaker": "Kreeb",
+        "text": "I'm saving you a chair. You pick where it goes.",
+        "subtext": "Panel 4"
+      }
+    ],
+    "dialogueSource": "scene-dialogue overlay",
+    "promptSuppress": [
+      "summary"
+    ],
+    "promptCharacterMode": "cast",
+    "pageLayout": {
+      "composition": "quiet",
+      "visualPriority": "IMAGE: Noola looking out at the dark planet instead of answering, Kreeb's reflection waiting behind hers. She misses somewhere, and he has noticed.",
+      "readingFlow": "Wide white space. Two small panels at the top trade the joke. The viewport takes the large middle, almost silent. Kreeb at the door closes the page at the lower right.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top left, about three fifths of the width: Kreeb in his coat, Noola at the lamp."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Top right: Noola, dry."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Middle, half the page, wide white around it: Noola and the dark planet, both reflections."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom right, about two thirds of the width: Kreeb at the door, Noola looking after him."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "dark glass above the planet in panel 3",
+          "purpose": "Kreeb's two words, very small"
+        },
+        {
+          "where": "hub wall between the two of them in panel 4",
+          "purpose": "Noola's line, then Kreeb's"
+        }
+      ],
+      "lettering": {
+        "strategy": "The caption sits at the top left of panel 1. Small, quiet balloons."
+      }
+    },
+    "page": 15
+  },
+  {
+    "id": "SDS_S1E06_P14",
+    "summary": "The last day. Jax and Noola hand in their cards with nothing personal on them. Glorp has never been so relieved to have so few records.",
+    "setting": "SDS_Admin_Hub",
+    "characters": [
+      "SDS_Jax",
+      "SDS_Noola",
+      "SDS_Glorp",
+      "SDS_Pixa"
+    ],
+    "panelPlan": [
+      {
+        "text": "PANEL 1 — MEDIUM. Jax, at left, drops his clip-on tracker card on Glorp's desk with his metal fingers; it has a coffee ring on its back. Glorp looks up. Clear afternoon light from the long viewport."
+      },
+      {
+        "text": "PANEL 2 — CLOSE on Glorp, gentle about it, sliding a blank form an inch toward Jax with one pink finger."
+      },
+      {
+        "text": "PANEL 3 — LARGE, HIGH ANGLE over Glorp's desk. Noola, on the right, leans in and lays her own card beside Jax's, still dotted with water. Two small cards, one coffee-ringed and one wet, Glorp's hand resting between them, his striped mug at the corner. Noola's face, inside the dome, is looking at Jax."
+      },
+      {
+        "text": "PANEL 4 — MEDIUM WIDE. Pixa has taken both cards and squares them together in her hands. Glorp leans back in his chair with his fingers laced on his stomach and an almost empty tray in front of him, happy. Jax and Noola are already leaving behind him, side by side."
+      }
+    ],
+    "dialogueInline": [
+      {
+        "speaker": "CAPTION",
+        "text": "THE LAST DAY",
+        "subtext": "Panel 1"
+      },
+      {
+        "handle": "@sds.Jax",
+        "speaker": "Jax Orien",
+        "text": "I got a certificate for taking a nap, and now someone wants my personal wellness goal.",
+        "subtext": "Panel 1"
+      },
+      {
+        "handle": "@sds.Glorp",
+        "speaker": "Glorp",
+        "text": "You can leave it blank. The form permits that.",
+        "subtext": "Panel 2"
+      },
+      {
+        "handle": "@sds.Noola",
+        "speaker": "Noola Vaneel",
+        "text": "My goal is to reach the end of the day without another stranger describing my water.",
+        "subtext": "Panel 3"
+      },
+      {
+        "handle": "@sds.Pixa",
+        "speaker": "Pixa",
+        "text": "I'll file them side by side. Same folder, same font.",
+        "subtext": "Panel 4"
+      },
+      {
+        "handle": "@sds.Glorp",
+        "speaker": "Glorp",
+        "text": "That's everybody. I never thought I'd be relieved to have so few records.",
+        "subtext": "Panel 4"
+      }
+    ],
+    "dialogueSource": "scene-dialogue overlay",
+    "promptSuppress": [
+      "summary"
+    ],
+    "promptCharacterMode": "cast",
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "IMAGE: from above, two tracker cards side by side on Glorp's desk, one coffee-ringed and one dotted with water, equally complete. Two very different days, filed the same.",
+      "readingFlow": "Two narrow panels stack down the left side for Jax and Glorp. The overhead of the desk takes the large right side. A wide panel across the bottom holds Pixa with the cards and Glorp's empty tray.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Left, upper: Jax setting down his card."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Left, lower: Glorp sliding the blank form."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Right, large: Noola laying her card beside Jax's, Glorp's hand between."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Wide bottom: Pixa squaring the two cards, Glorp leaning back, Jax and Noola leaving."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "viewport sky behind Jax in panel 1",
+          "purpose": "Jax's opening line"
+        }
+      ],
+      "lettering": {
+        "strategy": "The tracker cards carry only tiny icons, no readable copy; keep both cards clear of balloons."
+      }
+    },
+    "page": 16
   },
   {
     "id": "SDS_S1E06_P16",
-    "summary": "Primary composition: 5-panel page in Multipurpose Room. Opening image: Mira turns the day into a physical timeline. Middle image: the one clean causal chain is mechanical. Closing image: the room recovery is legible while wellness attribution remains deliberately absent.",
+    "summary": "Mira lays the week out as one long line. There's only one thing she'd swear to: a stuck damper, and ten minutes with a wrench. Kreeb wishes Central knew the quiet room was nice.",
     "setting": "SDS_Multipurpose_Room",
     "characters": [
       "SDS_Mira",
       "SDS_Astra",
       "SDS_Zib",
-      "SDS_Pixa"
+      "SDS_Pixa",
+      "SDS_Kreeb"
     ],
     "panelPlan": [
       {
         "text": "PANEL 1 — WIDE, eye level in the cleared multipurpose room, afternoon light from the window. Mira lays out the room timeline with before, during, repair and after states: a long printed temperature trace taped along the bare wall at eye height, the four stretches marked with colored tape tabs. Zib leans in the open doorway, arms folded, listening."
       },
       {
-        "text": "PANEL 2 — CLOSE on the trace. The temperature rise is visible beside the beginning of the session: the line climbing steeply, Mira's fingertip following it."
+        "text": "PANEL 2 — CLOSE. The line climbs steeply under Mira's fingertip. Zib has come in to stand at her shoulder and corrects her."
       },
       {
-        "text": "PANEL 3 — CLOSE on the trace. Session exits are shown in the same period without assigning a common motive: a few small tick marks along the paper's bottom edge, unlabeled, nothing connecting them. Pixa's line arrives from off-panel."
+        "text": "PANEL 3 — CLOSE on Pixa, further along the wall, holding her open palm up to the paper to compare. Beside her a stretch of the line runs along high and level, exactly as before."
       },
       {
-        "text": "PANEL 4 — LARGE, the middle of the trace with Zib. Zib's damper repair sits at the center of the sequence as the clear intervention that actually occurred: one sharp break in the line, taped up right beside the repaired grille itself, Zib standing under it and pointing his wrench at the exact spot with mock modesty. Astra's line arrives from off-panel."
+        "text": "PANEL 4 — LARGE. Zib stands under the one sharp drop in the line, taped up right beside the repaired grille itself. He points his wrench at the exact spot, modest and not modest at all. Everyone else is looking where he points."
       },
       {
-        "text": "PANEL 5 — MEDIUM. Temperature and airflow recover afterward, the line settling low and flat, while the wellness claim remains outside the physical conclusion: the corporate wellness packet sits alone on a chair well away from the wall. Mira steps back with her pen behind her ear, pleased; the yellow tape on the grille streams in the steady air."
+        "text": "PANEL 5 — MEDIUM WIDE. Astra has the finished report on her tablet and tips it to show them, a few short lines. Kreeb, next to her, hands folded, says what he wishes. She turns from the tablet to him. The thick corporate packet sits alone on a chair behind them; the yellow tape on the grille streams in the steady air."
       }
     ],
     "dialogueInline": [
       {
         "handle": "@sds.Mira",
         "speaker": "Mira Klare",
-        "text": "The only unambiguous trend is the damper failed before the session and worked afterward.",
+        "text": "There's only one thing I'd swear to. The damper was stuck on Monday morning and fine by lunch.",
         "subtext": "Panel 1"
       },
       {
@@ -1656,19 +1799,25 @@
       {
         "handle": "@sds.Pixa",
         "speaker": "Pixa",
-        "text": "Wellness activity did not change the mechanical trace.",
+        "text": "The breathing made no difference to the temperature.",
         "subtext": "Panel 3"
       },
       {
         "handle": "@sds.Astra",
         "speaker": "Astra Vega",
-        "text": "Good. The breathing exercise doesn't get credit for your wrench.",
-        "subtext": "Panel 4"
+        "text": "That's the report, then. Hot room, blocked hatch, ten minutes with a wrench.",
+        "subtext": "Panel 5"
       },
       {
-        "handle": "@sds.Mira",
-        "speaker": "Mira Klare",
-        "text": "I like science much more when it disagrees politely.",
+        "handle": "@sds.Kreeb",
+        "speaker": "Kreeb",
+        "text": "I wish there were a way to tell them the quiet room was actually nice.",
+        "subtext": "Panel 5"
+      },
+      {
+        "handle": "@sds.Astra",
+        "speaker": "Astra Vega",
+        "text": "You just did. You told me. That counts here.",
         "subtext": "Panel 5"
       }
     ],
@@ -1677,182 +1826,79 @@
       "summary"
     ],
     "promptCharacterMode": "cast",
-    "promptVisibleCharacters": [
-      "SDS_Mira",
-      "SDS_Zib"
-    ],
     "pageLayout": {
       "composition": "freeform",
-      "visualPriority": "IMAGE: Zib under a taped-up temperature trace, pointing his wrench at the one sharp break in the line. The page reads like Mira's chart.",
-      "readingFlow": "Mira's wall runs wide across the top third. Below, the other four panels run left to right like segments of the chart itself, before, during, repair, after, with the repair panel the tallest and widest at the center of the row.",
+      "visualPriority": "IMAGE: Zib under a taped-up line of temperature, pointing his wrench at the one sharp drop. The page reads like Mira's chart.",
+      "readingFlow": "Mira's wall runs across the top. Below, the line climbs at left, runs level past Pixa, and drops at Zib, whose panel is the tallest on the page. Astra and Kreeb close it at the lower left and center, under the climb.",
       "primaryPanel": 4,
       "panels": [
         {
           "panel": 1,
           "role": "supporting",
           "scale": "medium",
-          "placement": "Top third, wide: Mira taping the trace along the wall, Zib in the doorway."
+          "placement": "Top, wide: Mira taping the line along the wall, Zib in the doorway."
         },
         {
           "panel": 2,
           "role": "detail",
           "scale": "small",
-          "placement": "Lower row, first: the line climbing."
+          "placement": "Second row, left: the line climbing, Zib at Mira's shoulder."
         },
         {
           "panel": 3,
-          "role": "detail",
+          "role": "supporting",
           "scale": "small",
-          "placement": "Lower row, second: the tick marks."
+          "placement": "Second row, center: Pixa and the level stretch."
         },
         {
           "panel": 4,
           "role": "dominant",
           "scale": "large",
-          "placement": "Lower row, center and tallest: Zib under the break in the line."
+          "placement": "Right side, tall, from the second row to the bottom: Zib under the drop."
         },
         {
           "panel": 5,
           "role": "supporting",
-          "scale": "small",
-          "placement": "Lower row, last: the line settling, the packet left on a chair."
-        }
-      ],
-      "negativeSpace": [
-        {
-          "where": "bare wall above the trace in panel 1",
-          "purpose": "Mira's opening line"
-        }
-      ],
-      "lettering": {
-        "strategy": "The trace is a clean line with no readable labels; keep the break in the line clear of balloons."
-      }
-    }
-  },
-  {
-    "id": "SDS_S1E06_P17",
-    "summary": "Primary composition: 4-panel page in Main Bullpen / Admin Hub. Opening image: the report starts from the actual day. Middle image: Mira, Glorp and Kreeb react to how plain it is. Closing image: Astra turns the screen so Kreeb can read what she has already sent.",
-    "setting": "SDS_Admin_Hub",
-    "characters": [
-      "SDS_Astra",
-      "SDS_Mira",
-      "SDS_Glorp",
-      "SDS_Kreeb"
-    ],
-    "panelPlan": [
-      {
-        "text": "PANEL 1 — MEDIUM, over Astra's shoulder. Astra drafts the report beside the repaired-room trace rather than beside a wellness dashboard: a strip of Mira's printed trace pinned to the edge of her monitor, the draft plain and short. Late-afternoon gold light from the long viewport slants across the desk."
-      },
-      {
-        "text": "PANEL 2 — CLOSE. Mira, leaning on the desk divider, enjoys the simple hot-room / repaired-damper / recovered-room sequence for what it is, tracing the line on the strip with a fingertip, a quiet scientist's smile."
-      },
-      {
-        "text": "PANEL 3 — MEDIUM. Glorp and Kreeb react to how readable the report has become, reading over the divider side by side, Glorp's mug paused at his mouth, Kreeb's antennae rising."
-      },
-      {
-        "text": "PANEL 4 — MEDIUM TWO-SHOT, low across the desk. Astra swivels the monitor toward Kreeb so he can read it, already sent, and looks up at him, warm and plain, answering his wish. The gold light catches both of them."
-      }
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@sds.Astra",
-        "speaker": "Astra Vega",
-        "text": "I'm sending what happened, including the bad temperature and the repair.",
-        "subtext": "Panel 1"
-      },
-      {
-        "handle": "@sds.Mira",
-        "speaker": "Mira Klare",
-        "text": "Not a theory about what people felt while it was hot.",
-        "subtext": "Panel 2"
-      },
-      {
-        "handle": "@sds.Glorp",
-        "speaker": "Glorp",
-        "text": "And not a list of names who didn't attend.",
-        "subtext": "Panel 3"
-      },
-      {
-        "handle": "@sds.Kreeb",
-        "speaker": "Kreeb",
-        "text": "I wish there were a way to tell them the quiet room was actually nice.",
-        "subtext": "Panel 4"
-      },
-      {
-        "handle": "@sds.Astra",
-        "speaker": "Astra Vega",
-        "text": "You just did. You told me. That counts here.",
-        "subtext": "Panel 4"
-      }
-    ],
-    "dialogueSource": "scene-dialogue overlay",
-    "promptSuppress": [
-      "summary"
-    ],
-    "promptCharacterMode": "cast",
-    "pageLayout": {
-      "composition": "asymmetric",
-      "visualPriority": "IMAGE: Astra turning the already-sent report toward Kreeb and looking up at him, in late gold light, telling him that telling her counts. The report is plain and the kindness is plainer.",
-      "readingFlow": "A wide over-the-shoulder panel across the top. Two small panels share the middle: Mira's fingertip on the trace and Glorp and Kreeb over the divider. The bottom half is Astra swiveling the monitor toward Kreeb and her look up at him.",
-      "primaryPanel": 4,
-      "panels": [
-        {
-          "panel": 1,
-          "role": "supporting",
           "scale": "medium",
-          "placement": "Wide top: Astra drafting, the trace strip on her monitor."
-        },
-        {
-          "panel": 2,
-          "role": "detail",
-          "scale": "small",
-          "placement": "Middle left: Mira tracing the line."
-        },
-        {
-          "panel": 3,
-          "role": "supporting",
-          "scale": "small",
-          "placement": "Middle right: Glorp and Kreeb over the divider."
-        },
-        {
-          "panel": 4,
-          "role": "dominant",
-          "scale": "large",
-          "placement": "Bottom half: the monitor turned toward Kreeb, Astra looking up at him."
+          "placement": "Bottom left, about three fifths of the width: Astra with the report, Kreeb beside her."
         }
       ],
       "negativeSpace": [
         {
-          "where": "gold viewport sky above the monitor in panel 1",
-          "purpose": "Astra's opening line"
+          "where": "bare wall above the paper in panel 1",
+          "purpose": "Mira's opening line"
+        },
+        {
+          "where": "wall above Astra and Kreeb in panel 5",
+          "purpose": "three balloons, Astra, Kreeb, Astra"
         }
       ],
       "lettering": {
-        "strategy": "Keep the draft unreadable as short plain lines; Astra's face stays clear in panel 4."
+        "strategy": "The long paper is a clean line with no readable labels. Panel 4 carries no lettering."
       }
-    }
+    },
+    "page": 17
   },
   {
     "id": "SDS_S1E06_P18",
-    "summary": "Primary composition: 4-panel page in Main Bullpen / Admin Hub. Opening image: later that afternoon, Central's answer comes back. Middle image: it treats the empty fields as the program's failure. Closing image: it proposes more personal reflection, and Astra refuses to invent any.",
+    "summary": "Central's answer: too few feelings means the program wasn't engaging enough, so there should be more of it. Astra won't make up feelings to fill in a box.",
     "setting": "SDS_Admin_Hub",
     "characters": [
       "SDS_Astra",
       "SDS_Pixa"
     ],
-    "continuityFrom": "SDS_S1E06_P17",
     "panelPlan": [
       {
-        "text": "PANEL 1 — MEDIUM, over Astra's shoulder. Later that afternoon, Pixa floats to Astra's desk with the answer; Astra, mid-bite of a late lunch, leans back slowly and folds her arms."
+        "text": "PANEL 1 — MEDIUM, over Astra's shoulder. Pixa has walked over to Astra's desk with the answer. Astra, mid-bite of a late sandwich, stops chewing."
       },
       {
-        "text": "PANEL 2 — CLOSE. Astra, sandwich lowered, listening."
+        "text": "PANEL 2 — CLOSE on Astra, sandwich lowered, repeating the words as if they were in a foreign language."
       },
       {
-        "text": "PANEL 3 — CLOSE. Pixa, apologetic on Central's behalf."
+        "text": "PANEL 3 — CLOSE on Pixa, hands folded, sorry to be the one saying it."
       },
       {
-        "text": "PANEL 4 — TALL, low angle. Astra on her feet, one palm flat on the desk, the viewport behind her deepening from gold to amber. Pixa holds her place calmly beside the monitor."
+        "text": "PANEL 4 — TALL, low angle. Astra is on her feet, one palm flat on the desk, the sandwich forgotten beside it, the viewport behind her deepening to violet. Pixa, at the edge, straightens too, on her side."
       }
     ],
     "dialogueInline": [
@@ -1865,7 +1911,7 @@
       {
         "handle": "@sds.Astra",
         "speaker": "Astra Vega",
-        "text": "They weren't here. The room was too hot and the service hatch was blocked.",
+        "text": "Insufficiently engaging. It was thirty chairs and a heat wave.",
         "subtext": "Panel 2"
       },
       {
@@ -1877,7 +1923,7 @@
       {
         "handle": "@sds.Astra",
         "speaker": "Astra Vega",
-        "text": "Tell them we've completed the physical repair. Don't invent feelings to improve the graph.",
+        "text": "Tell them the air works. I'm not making up feelings to fill in a box.",
         "subtext": "Panel 4"
       }
     ],
@@ -1886,11 +1932,52 @@
       "summary"
     ],
     "promptCharacterMode": "cast",
-    "promptSettingMode": "label"
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "IMAGE: Astra on her feet with one palm flat on the desk and half a sandwich beside it, refusing to make up feelings.",
+      "readingFlow": "Three small panels step down the left side as the message gets worse. Astra stands full height at the right and ends it.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, the widest of the three: Pixa at the desk, Astra mid-bite."
+        },
+        {
+          "panel": 2,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Middle left: Astra repeating the words."
+        },
+        {
+          "panel": 3,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Lower left: Pixa, apologetic."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Full-height right side: Astra standing, Pixa at the edge, violet viewport."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "violet viewport above Astra in panel 4",
+          "purpose": "her line"
+        }
+      ],
+      "lettering": {
+        "strategy": "One balloon per panel. No readable screens."
+      }
+    },
+    "page": 18
   },
   {
     "id": "SDS_S1E06_P19",
-    "summary": "Primary composition: 4-panel page in Main Bullpen / Admin Hub, continuing the same response scene. Opening image: Astra reacts to the institutional lesson. Middle image: Kreeb and Mira reveal different personal wins. Closing image: the crew's takeaways remain plural rather than being forced into one meaning.",
+    "summary": "Kreeb still believes in people having time to rest. Mira admits who was in the quiet room on Tuesday. They'll keep the room, and the rest of the station working.",
     "setting": "SDS_Admin_Hub",
     "characters": [
       "SDS_Astra",
@@ -1900,16 +1987,16 @@
     "continuityFrom": "SDS_S1E06_P18",
     "panelPlan": [
       {
-        "text": "PANEL 1 — MEDIUM WIDE. Astra keeps the new program open long enough to complain that almost no feelings produced yet another feelings program, slumped back in her chair, both hands spread at the screen. Kreeb, perched on the edge of the next desk, answers gently. Amber late light."
+        "text": "PANEL 1 — MEDIUM WIDE. Astra is slumped back in her chair with both hands over her face. Kreeb, perched on the edge of the next desk with a cup of tea for her, answers gently. Violet dusk light in the long viewport."
       },
       {
-        "text": "PANEL 2 — CLOSE. Kreeb points to the preserved NO ENTRY rule as the boundary worth keeping, holding up a printout with the no-entry option circled in pen; Mira answers him."
+        "text": "PANEL 2 — CLOSE TWO-SHOT. Mira has leaned over the divider to tell him, hand half shielding her mouth. Kreeb's antennae shoot straight up."
       },
       {
-        "text": "PANEL 3 — MEDIUM. Mira is already looking back at the airflow curve from the repaired room instead of the new program, on her own tablet, half turned away from the pastel screen. Astra speaks between them."
+        "text": "PANEL 3 — MEDIUM. Astra has taken the tea. She is looking at the two of them over the rim, better already."
       },
       {
-        "text": "PANEL 4 — WIDE, from behind the three of them toward the long viewport, the planet's terminator going from amber to violet. Astra realizes they each took a different useful thing from the failed week: three figures in a row, each lit by something different, Kreeb by the white of his printout, Mira by the blue of her tablet curve, Astra by the pastel screen she is finally closing."
+        "text": "PANEL 4 — WIDE, from behind the three of them toward the long viewport, the planet's edge violet and blue. Kreeb sits in the middle with an elbow on each knee, Mira on the desk at his left, Astra in her chair at his right. Mira is laughing at what he just said."
       }
     ],
     "dialogueInline": [
@@ -1922,13 +2009,13 @@
       {
         "handle": "@sds.Mira",
         "speaker": "Mira Klare",
-        "text": "There is. I sat in there for ten minutes on Tuesday. I'm not telling Central.",
+        "text": "There is. That was me in the quiet room on Tuesday, when you came asking. I sat very still.",
         "subtext": "Panel 2"
       },
       {
         "handle": "@sds.Astra",
         "speaker": "Astra Vega",
-        "text": "We can keep the quiet room. We can also keep the rest of the station working.",
+        "text": "We can keep it. We can also keep the rest of the station working.",
         "subtext": "Panel 3"
       },
       {
@@ -1946,33 +2033,33 @@
     "promptSettingMode": "label",
     "pageLayout": {
       "composition": "quiet",
-      "visualPriority": "IMAGE: Astra, Mira and Kreeb from behind against a violet terminator, each lit by a different small light: a printout, a tablet curve, a closing screen. Three takeaways, none forced into one.",
-      "readingFlow": "Wide, calm gutters. Three panels across the top half: Astra slumped, Kreeb's printout, Mira's tablet. The bottom half holds the three of them against the viewport.",
+      "visualPriority": "IMAGE: Astra, Kreeb and Mira from behind against a violet planet, done for the day and in no hurry. Kreeb has just made a joke at his own expense.",
+      "readingFlow": "Wide, calm gutters. Kreeb and the slumped Astra open the page at upper left. Mira's secret is a tall close panel at upper right. Astra with the tea sits small beneath the first. The viewport takes the bottom half.",
       "primaryPanel": 4,
       "panels": [
         {
           "panel": 1,
           "role": "supporting",
-          "scale": "small",
-          "placement": "Top row, first: Astra slumped at the screen, Kreeb on the desk edge."
+          "scale": "medium",
+          "placement": "Upper left: Astra slumped, Kreeb with the tea."
         },
         {
           "panel": 2,
-          "role": "detail",
-          "scale": "small",
-          "placement": "Top row, second: the circled printout."
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right, tall: Mira's secret, Kreeb's antennae."
         },
         {
           "panel": 3,
           "role": "supporting",
           "scale": "small",
-          "placement": "Top row, third: Mira on her tablet."
+          "placement": "Middle left, under panel 1: Astra over the rim of her cup."
         },
         {
           "panel": 4,
           "role": "dominant",
           "scale": "large",
-          "placement": "Bottom half: three figures against the violet viewport, three lights."
+          "placement": "Bottom half: the three of them against the violet viewport."
         }
       ],
       "negativeSpace": [
@@ -1982,13 +2069,14 @@
         }
       ],
       "lettering": {
-        "strategy": "Keep the printout's circle visible but its words unreadable except NO ENTRY."
+        "strategy": "One balloon per panel; no papers and no readable screens."
       }
-    }
+    },
+    "page": 19
   },
   {
     "id": "SDS_S1E06_P20",
-    "summary": "Primary composition: 4-panel page in Multipurpose Room. Opening image: the last pastel chairs leave the room. Middle image: Kreeb asks to keep the quiet room. Middle-to-closing: one plain sign stays by the quiet-room door, and Kreeb and Glorp go back to bickering over it. Closing image: on her way out, Pixa tells Astra tomorrow's initiative, so the news arrives at work and not at Kreeb's dinner.",
+    "summary": "The last pink chairs go out. The quiet room keeps its plain sign. Then Pixa has tomorrow's initiative: Bring Your Feelings to Work Day.",
     "setting": "SDS_Multipurpose_Room",
     "characters": [
       "SDS_Zib",
@@ -2004,13 +2092,13 @@
         "text": "PANEL 1 — LARGE, WIDE, borderless, from low in the room. Zib and Jax carry the last two pastel chairs out of the multipurpose room, one each, revealing the plain wall, the closed hatch and the yellow tape stirring on the grille in steady air. The window shows the planet's night side, a thin blue rim; plain blue-white station light fills the room."
       },
       {
-        "text": "PANEL 2 — SMALL, CLOSE. One small plain card by the quiet-room door across the hall, lettered only QUIET ROOM. Kreeb and Glorp stand on either side of it."
+        "text": "PANEL 2 — CLOSE. One small plain card on the hall wall by the quiet-room door, lettered only QUIET ROOM. Kreeb's face at left of it, hopeful; Glorp's at right, checking that it's straight."
       },
       {
         "text": "PANEL 3 — MEDIUM. Astra walks between them carrying an armful of pastel packets toward recycling; Kreeb nudges the sign straight, and Glorp tilts it back."
       },
       {
-        "text": "PANEL 4 — SMALL. In the corridor, coat over her arm, Astra stops as Pixa drifts up at her elbow; Jax, passing with the last pastel chair, leans in, and Noola rolls up behind him on her way to Kreeb's."
+        "text": "PANEL 4 — MEDIUM WIDE in the corridor. Pixa, at left, has caught up with Astra, who stops with her coat over her arm and shuts her eyes. Jax, passing with the last pastel chair on his shoulder, leans in between them. Noola has come up behind him in her rig, on her way to Kreeb's."
       }
     ],
     "dialogueInline": [
@@ -2068,52 +2156,56 @@
       "summary"
     ],
     "promptCharacterMode": "cast",
-    "promptSettingMode": "label",
     "pageLayout": {
       "composition": "open",
-      "visualPriority": "IMAGE: the last pastel chairs carried out of the room, revealing a plain wall and a grille with a yellow tape streamer stirring in the air. The program goes out and the station is underneath.",
-      "readingFlow": "The room opens borderless through the top half of the page. Below it, the small sign close-up and the bickering side by side, then Pixa catching Astra in the corridor toward the page turn.",
+      "visualPriority": "IMAGE: the last pastel chairs carried out of the room, leaving a plain wall and a grille with a yellow streamer stirring in the air. The program goes out and the station is underneath.",
+      "readingFlow": "The room opens borderless through the top 45 percent. The sign close-up and the bickering sit side by side in the middle, the sign smaller. The corridor closes the page as a deep panel with room for four voices.",
       "primaryPanel": 1,
       "panels": [
         {
           "panel": 1,
           "role": "dominant",
           "scale": "large",
-          "placement": "Top half, borderless: Zib and Jax carrying out the last chairs, the grille and tape revealed."
+          "placement": "Top 45 percent, borderless: Zib and Jax carrying out the last chairs, the grille and tape revealed."
         },
         {
           "panel": 2,
           "role": "detail",
           "scale": "small",
-          "placement": "Middle left: the plain QUIET ROOM card, Kreeb and Glorp either side."
+          "placement": "Middle left, narrow: the QUIET ROOM card, Kreeb and Glorp either side."
         },
         {
           "panel": 3,
           "role": "supporting",
-          "scale": "medium",
-          "placement": "Middle right: Kreeb and Glorp adjusting the sign, Astra passing with the packets."
+          "scale": "small",
+          "placement": "Middle right: Kreeb and Glorp adjusting the sign, Astra passing with an armful of pink."
         },
         {
           "panel": 4,
           "role": "supporting",
-          "scale": "small",
-          "placement": "Bottom: Astra stopped in the corridor, Pixa at her elbow, Jax leaning in, Noola behind him."
+          "scale": "medium",
+          "placement": "Bottom 30 percent: Pixa, Jax, Astra and Noola in the corridor."
         }
       ],
       "negativeSpace": [
         {
-          "where": "dark window and upper wall in panel 1",
+          "where": "upper wall in panel 1",
           "purpose": "Zib's line"
+        },
+        {
+          "where": "long corridor wall above the four heads in panel 4",
+          "purpose": "four balloons in a gentle descent, left to right"
         }
       ],
       "lettering": {
-        "strategy": "Keep QUIET ROOM readable; it is the only readable sign on the page. Panel 4 carries four short lines; stack them along the corridor wall."
+        "strategy": "QUIET ROOM is the only readable sign on the page."
       }
-    }
+    },
+    "page": 20
   },
   {
     "id": "SDS_S1E06_P21",
-    "summary": "That evening, Kreeb's dinner. His quarters are small, warm and overfull. Glorp walks in without knocking. Pixa, who came because she was asked out loud, sits at the table a little formally. Mira brings pastry. Over cards, Pixa calmly points out that Kreeb is dealing Noola the good cards again: he only ever cheats for other people.",
+    "summary": "Kreeb's dinner. Glorp doesn't knock. Pixa came because she was invited out loud. Kreeb only ever cheats for other people.",
     "setting": "SDS_Kreebs_Quarters",
     "characters": [
       "SDS_Kreeb",
@@ -2122,11 +2214,12 @@
       "SDS_Noola",
       "SDS_Mira",
       "SDS_Zib",
-      "SDS_Jax"
+      "SDS_Jax",
+      "SDS_Brick"
     ],
     "panelPlan": [
       {
-        "text": "PANEL 1 — WIDE, eye level, borderless across the top. Kreeb's quarters at night: a small room made smaller by a folding table, mismatched chairs, a pot steaming on a hot plate, a string of warm lights along a shelf of potted cuttings, and nine people's worth of coats on the bunk. The door has just swung open; Glorp is already inside it with a battered deck of cards, and Kreeb turns from the pot with a ladle."
+        "text": "PANEL 1 — WIDE, eye level, borderless across the top. Kreeb's quarters at night: a small room made smaller by a folding table, mismatched chairs, a string of warm lights along a shelf of potted cuttings, and a heap of coats on the bunk. Brick is wedged onto a very small stool with his hat on his knee. The door has just swung open; Glorp is already inside it with a battered deck of cards, and Kreeb turns from the hot plate with a spatula and a pan of golden dumplings."
       },
       {
         "text": "PANEL 2 — MEDIUM. Pixa sits upright at the table with her hands folded, as if at an appointment. Noola, beside her, tips her dome toward her, pleased."
@@ -2141,7 +2234,7 @@
         "text": "PANEL 5 — MEDIUM. Pixa, mild as milk; Kreeb freezes mid-deal, antennae straight up. Noola fans her hand and looks at it."
       },
       {
-        "text": "PANEL 6 — MEDIUM WIDE. The whole table laughing, Jax leaning back so far his chair tips; Kreeb covering his face with both hands; Pixa smiling, a little surprised at herself."
+        "text": "PANEL 6 — MEDIUM WIDE. The whole table is laughing, Jax leaning back so far his chair tips; Kreeb covering his face with both hands; Pixa smiling, a little surprised at herself."
       }
     ],
     "dialogueInline": [
@@ -2224,60 +2317,77 @@
     ],
     "promptCharacterMode": "cast",
     "pageLayout": {
-      "composition": "open",
-      "visualPriority": "IMAGE: a small warm room overfull of coworkers and food, the one place in the run nobody is measuring anything.",
-      "readingFlow": "The quarters spread borderless across the top; five panels below.",
+      "composition": "splash-with-insets",
+      "visualPriority": "IMAGE: a small room overfull of coworkers, plates and coats, no two chairs alike. Nobody here is measuring anything.",
+      "readingFlow": "The crowded room fills the top half. Pixa's arrival and Mira's pastries are set over its lower edge like snapshots. Kreeb's hands and the accusation come next as a tight pair. The laughing table closes the page wide at the lower right.",
       "primaryPanel": 1,
       "panels": [
         {
           "panel": 1,
           "role": "dominant",
           "scale": "large",
-          "placement": "Borderless across the top: Kreeb's quarters at night, Glorp in the doorway with the cards, Kreeb turning from the pot."
+          "placement": "Top half, running off three edges: Kreeb's quarters, Glorp in the doorway, Kreeb at the hot plate."
         },
         {
           "panel": 2,
-          "role": "supporting",
+          "role": "inset",
           "scale": "small",
-          "placement": "Below, first: Pixa upright at the table, Noola beside her."
+          "insetOf": 1,
+          "placement": "Overlapping the lower left edge of panel 1: Pixa upright at the table, Noola beside her."
         },
         {
           "panel": 3,
-          "role": "supporting",
+          "role": "inset",
           "scale": "small",
-          "placement": "Below, second: Mira's pastry box, Zib reaching."
+          "insetOf": 1,
+          "placement": "Overlapping the lower right edge of panel 1: the pastry box, Zib's stopped hand."
         },
         {
           "panel": 4,
           "role": "detail",
           "scale": "small",
-          "placement": "Below, third: Kreeb's hands dealing, a card sliding off the bottom toward Noola."
+          "placement": "Lower left, upper: Kreeb's hands dealing, one card sliding off the bottom of the deck, Pixa's eyes on it."
         },
         {
           "panel": 5,
           "role": "supporting",
-          "scale": "small",
-          "placement": "Below, fourth: Pixa calm, Kreeb frozen mid-deal."
+          "scale": "medium",
+          "placement": "Lower left, lower, about half the width: Pixa calm, Kreeb frozen, Noola with her fan of cards."
         },
         {
           "panel": 6,
           "role": "supporting",
           "scale": "medium",
-          "placement": "Below, last and widest: the whole table laughing."
+          "placement": "Lower right, tall: the whole table laughing, Jax's chair tipping."
         }
-      ]
-    }
+      ],
+      "negativeSpace": [
+        {
+          "where": "wall between Kreeb and the doorway in panel 1",
+          "purpose": "three short balloons, Kreeb, Glorp, Kreeb"
+        },
+        {
+          "where": "wall above the table in panel 6",
+          "purpose": "Jax's question, then Pixa's longer answer"
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 4 carries no lettering. Playing cards show suits and queens, no words."
+      }
+    },
+    "page": 21
   },
   {
     "id": "SDS_S1E06_P22",
-    "summary": "Astra arrives late, coat still on, and asks to be dealt in. Nobody brings up tomorrow; Pixa, who knows, deals her a hand. Later, as people drift out, Glorp rolls up his sleeves at Kreeb's little sink and Pixa picks up a towel. They are the ones who stay to help.",
+    "summary": "Astra arrives late and gets dealt in. When the others go, Glorp and Pixa stay to wash and dry.",
     "setting": "SDS_Kreebs_Quarters",
     "characters": [
       "SDS_Astra",
       "SDS_Noola",
       "SDS_Glorp",
       "SDS_Pixa",
-      "SDS_Kreeb"
+      "SDS_Kreeb",
+      "SDS_Zib"
     ],
     "panelPlan": [
       {
@@ -2293,7 +2403,7 @@
         "text": "PANEL 4 — WIDE. Later. The table is a wreck of plates and cards; the last guests are going out the door into the corridor's blue light, Zib with leftovers. At the small sink, Glorp has rolled his sleeves up to the elbow and is washing; Pixa stands beside him holding a dish towel like something new."
       },
       {
-        "text": "PANEL 5 — MEDIUM, from the doorway. Kreeb leans on the frame, watching the two of them at his sink, warm light on all three."
+        "text": "PANEL 5 — MEDIUM, from the doorway. Kreeb leans on the frame, watching the two of them at his sink, the string of little lights reflected in the wet plates."
       }
     ],
     "dialogueInline": [
@@ -2333,6 +2443,59 @@
       "summary"
     ],
     "promptCharacterMode": "cast",
-    "continuityFrom": "SDS_S1E06_P21"
+    "continuityFrom": "SDS_S1E06_P21",
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "IMAGE: Glorp with his sleeves rolled up at Kreeb's little sink and Pixa beside him holding a dish towel like something new. They are the ones who stay.",
+      "readingFlow": "Astra's arrival is a tall panel at top left. Sitting down and being dealt in are two small panels beside it. The wrecked table and the sink take the wide middle, the page's largest picture. Kreeb in the doorway closes the page small at the lower right, with white around him.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top left, tall: Astra in the doorway with a pastry."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Top right, upper: Astra dropping into the last chair, Noola's glance."
+        },
+        {
+          "panel": 3,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Top right, lower: Pixa sliding the cards across."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Middle and lower left, about half the page: the wrecked table, guests leaving, Glorp and Pixa at the sink."
+        },
+        {
+          "panel": 5,
+          "role": "quiet",
+          "scale": "medium",
+          "placement": "Lower right, overlapping the corner of panel 4: Kreeb leaning on the frame, watching them."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "wall above the sink in panel 4",
+          "purpose": "Kreeb's line and Glorp's two words"
+        },
+        {
+          "where": "dark door frame beside Kreeb in panel 5",
+          "purpose": "the last two lines"
+        }
+      ],
+      "lettering": {
+        "strategy": "Panels 2 and 3 carry no lettering."
+      }
+    },
+    "page": 22,
+    "promptSettingMode": "label"
   }
 ]
