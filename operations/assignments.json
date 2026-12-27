@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-27T02:27:57Z",
+  "updatedAt": "2026-12-27T14:40:47Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -6966,7 +6966,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-07T23:39:26Z",
-      "updatedAt": "2026-12-27T02:27:57Z",
+      "updatedAt": "2026-12-27T14:40:47Z",
       "checkpoints": [
         {
           "at": "2026-12-07T23:39:26Z",
@@ -7081,6 +7081,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "Division Threshold 7 script approved by the publisher 12-27; approved lines are in the recipes and the issue is packaged for Craig, on hold behind Issue 6. Issue 8 script sent for reading."
+        },
+        {
+          "at": "2026-12-27T14:40:47Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Publisher approved every season script on 2026-12-27, and the seven Academy books. All are in the recipes with page layouts and pictures to match: RexPrompt #912 (68bfc008). Julian's quiet moments in Azure Reach stay as they were."
         }
       ]
     },
@@ -11671,7 +11677,7 @@
       "role": "wr",
       "series": "forces-of-darkness-llc",
       "priority": "P1",
-      "status": "blocked",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": "The 150 V03-V08 strips were reviewed (FoD-INDEX.md and the V03-V08 files, sent to the publisher). COS recommends reading V03 this week; later volumes one at a time."
@@ -11684,9 +11690,11 @@
       ],
       "approvalBoundary": "Writing approval is the publisher's alone.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "Strips 27-200 approved by the publisher 2026-12-27 and in the recipes: RexPrompt #912 (68bfc008)"
+      ],
       "createdAt": "2026-12-18T17:56:22Z",
-      "updatedAt": "2026-12-18T19:16:10Z",
+      "updatedAt": "2026-12-27T14:40:47Z",
       "checkpoints": [
         {
           "at": "2026-12-18T17:56:22Z",
@@ -11711,14 +11719,20 @@
           "by": "cos",
           "status": "blocked",
           "note": "NEXT: publisher reads V03 and replies 'FoD V03: approve' or sends notes. Deadline: approved and drawn by 2027-01-19."
+        },
+        {
+          "at": "2026-12-27T14:40:47Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Publisher approved strips 27-200 on 2026-12-27."
+        },
+        {
+          "at": "2026-12-27T14:40:47Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
-      ],
-      "blockedBy": {
-        "on": "publisher",
-        "kind": "publisher-decision",
-        "detail": "NEXT: publisher reads V03 and replies 'FoD V03: approve' or sends notes (12-18 questions sheet). Deadline: approved and drawn by 2027-01-19.",
-        "since": "2026-12-18T17:56:23Z"
-      }
+      ]
     },
     {
       "id": "OPS-0219",
@@ -12411,6 +12425,67 @@
           "by": "cos",
           "status": "done",
           "note": "Publisher said yes and merged 900 on 2026-12-26. One command writes the board."
+        }
+      ]
+    },
+    {
+      "id": "OPS-0235",
+      "title": "Forces of Darkness: draw strips 51-57 before 2027-01-20",
+      "role": "img",
+      "series": "forces-of-darkness-llc",
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "chatgpt",
+        "context": "The approved schedule ends with strip 50 on 2027-01-19. The scripts are approved. Extend the website schedule once the new strips are saved."
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Strips 51-57 are saved and on the website schedule before 2027-01-20"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-27T14:40:47Z",
+      "updatedAt": "2026-12-27T14:40:47Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-27T14:40:47Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0236",
+      "title": "Division Threshold 2-7: draw in the new Stack look",
+      "role": "prod",
+      "series": "division-threshold",
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "chatgpt",
+        "context": "Publisher approved the look on 2026-12-27. Issue 2 opened for Craig the same day in the 12-28 packages; Issue 3 is packed and on hold; Issues 4-7 need new packages, because the 12-27 ones had the old look."
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Each issue opens as soon as the one before it is done",
+        "Every returned page passes docs/issue-checklist.md"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-27T14:40:47Z",
+      "updatedAt": "2026-12-27T14:40:47Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-27T14:40:47Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
         }
       ]
     }
