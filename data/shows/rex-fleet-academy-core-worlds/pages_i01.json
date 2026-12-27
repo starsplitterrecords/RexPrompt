@@ -1,274 +1,548 @@
 [
   {
     "id": "RFA_CW_I01_P01",
-    "summary": "The Core Worlds course opens on a familiar map with Meridian enlarged at its center, and Professor Aven Teral makes the map itself the first object of suspicion.",
-    "setting": "S_AcademyCartography",
-    "region": "R_BastionSpire",
-    "factions": [
-      "F_RFAcademy"
-    ],
-    "characters": [
-      "C_aven_teral",
-      "C_lysa_renn",
-      "C_corin_bale",
-      "C_jalen_kesh"
-    ],
-    "panelPlan": [
-      {
-        "text": "Single full-page Academy lecture splash. Aven stands small beneath a wall-scale corridor map whose visual composition places Meridian at the obvious center, with Bastion Spire and other Core nodes radiating around it."
-      },
-      {
-        "text": "Integrate the exact lecture title into the wall display as designed Academy typography, leaving ample negative space and preserving the human scale of the cadets below."
-      }
-    ],
-    "dialogueInline": [
-      {
-        "speaker": "DISPLAY",
-        "text": "REX FLEET ACADEMY"
-      },
-      {
-        "speaker": "DISPLAY",
-        "text": "THE CORE WORLDS"
-      },
-      {
-        "speaker": "DISPLAY",
-        "text": "LECTURE ONE: MERIDIAN IS NOT THE CORE"
-      },
-      {
-        "handle": "@starsplit.academy.aven.teral",
-        "text": "Before we begin, one question."
-      }
-    ],
-    "directionInline": [
-      "Treat DISPLAY entries as exact integrated lecture typography. No other readable environmental text or decorative labels."
-    ],
     "unit": "PAGE",
     "issue": 1,
     "page": 1,
-    "promptIncludeFactions": true
+    "title": "Not on the Map",
+    "summary": "A teacher stands under the classroom's great map of the Core and says his own world isn't on it.",
+    "setting": "S_AcademyCartography",
+    "region": "R_BastionSpire",
+    "factions": [
+      "F_RFAcademy"
+    ],
+    "characters": [
+      "C_leon_whitaker",
+      "C_camille_dupree",
+      "C_desmond_creel"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "The whole classroom from the back corner, in clear morning light. The printed map covers the long wall from floor to ceiling, with Meridian a big blue-green disc dead center. Whitaker stands small beneath it, hands in his coat pockets, looking up at it and talking over his shoulder. Camille sits very straight in the front row with a ruled notebook open and her pen ready, watching him. At the far right, past the map's edge, Desmond has just stepped through the open door beside a row of bare coat hooks, jacket still on, and is looking at the map too.",
+        "dialogueIndices": [
+          0
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "splash",
+      "visualPriority": "The size of the map against the small man under it. Meridian is what the eye hits first, then Whitaker, then Desmond alone at the far edge.",
+      "readingFlow": "From Meridian down to Whitaker and his balloon, across the front row to Camille, and out right to Desmond by the hooks.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "One full-bleed picture. The map takes the upper two thirds, running out near the right side of the page to leave a strip of bare white wall, the hooks and the door. The three people are in the lower third."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "The strip of bare white wall between the map's edge and the door",
+          "purpose": "a clear gap, so we see how far off the map Desmond is standing"
+        }
+      ],
+      "lettering": {
+        "strategy": "One balloon close to Whitaker, over the plain dark blue of the map below Meridian.",
+        "reservedZone": "The dark lower field of the map beside Whitaker"
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.leon.whitaker",
+        "text": "The world I was born on isn't on this map."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "The map carries no readable names. The row of hooks must be clear enough to be remembered; the hook nearest the map matters later."
+      }
+    ]
   },
   {
     "id": "RFA_CW_I01_P02",
-    "summary": "Aven asks what is wrong with the map; Lysa answers that nothing is, exposing how natural Meridian-centered geography feels to a Meridian-raised cadet.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 2,
+    "title": "A Small Place",
+    "summary": "Desmond shows where his home would be if the map kept going, and puts his finger on a coat hook.",
     "setting": "S_AcademyCartography",
     "region": "R_BastionSpire",
     "factions": [
       "F_RFAcademy"
     ],
     "characters": [
-      "C_aven_teral",
-      "C_lysa_renn",
-      "C_corin_bale",
-      "C_jalen_kesh"
+      "C_leon_whitaker",
+      "C_camille_dupree",
+      "C_desmond_creel"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Wide classroom panel: Aven faces the cadets with the Meridian-centered route map behind him."
+        "panel": 1,
+        "action": "Whitaker has turned his back on the map to face the room. One thumb points up over his shoulder at Meridian. Behind him the disc fills most of the frame.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "text": "Medium on Lysa studying the display with genuine concentration rather than searching for a trick."
+        "panel": 2,
+        "action": "Camille in the front row, pen over her notebook, looking up past us at the map as if checking it. She's perfectly satisfied with it.",
+        "dialogueIndices": [
+          1
+        ]
       },
       {
-        "text": "Corin glances sideways at her answer; Jalen watches Aven instead of the map."
+        "panel": 3,
+        "action": "Desmond stands at the far right with one finger resting on the coat hook nearest the map, and looks back toward the front row. The map's printed edge is at the far left of the picture. Between it and his hand is a long stretch of bare white wall.",
+        "dialogueIndices": [
+          2
+        ]
       },
       {
-        "text": "Close on Aven, almost amused but not mocking."
+        "panel": 4,
+        "action": "Camille has swung all the way around in her chair, an elbow over its back, to stare at him. The notebook has slid down her lap.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 5,
+        "action": "Close on the plain steel hook, with Desmond's fingertip still on it and his face just behind, half a smile.",
+        "dialogueIndices": [
+          4
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "The empty wall between the edge of the map and the coat hook. That gap is the joke and the point.",
+      "readingFlow": "Whitaker, then Camille across the top. Drop to the long wall and travel right to Desmond. Finish with the two small panels below.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, about three fifths of the page width and a third of its height."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right, the remaining two fifths, same height as panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Full-width middle panel, over a third of the page height, running off both side edges."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom left, a little over half the width."
+        },
+        {
+          "panel": 5,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Bottom right, narrower, set slightly lower than panel 4."
+        }
+      ],
+      "lettering": {
+        "strategy": "Desmond's balloon in panel 3 sits over the bare wall near his head, so the wall stays mostly empty.",
+        "reservedZone": "Bare wall in panel 3"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.academy.aven.teral",
-        "text": "What is wrong with this map?"
+        "handle": "@starsplit.leon.whitaker",
+        "text": "It's supposed to show the Core, the oldest settled worlds there are. I asked why mine was left off. They told me there wasn't room."
       },
       {
-        "handle": "@starsplit.academy.lysa.renn",
-        "text": "Nothing."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Well, everything important is on it."
       },
       {
-        "handle": "@starsplit.academy.aven.teral",
-        "text": "Good."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I'm from the Verge. If they'd kept drawing, I'd be about here."
       },
       {
-        "handle": "@starsplit.academy.aven.teral",
-        "text": "You volunteered."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "That's a coat hook."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "It's a small place."
       }
     ],
-    "continuityFrom": "RFA_CW_I01_P01",
-    "unit": "PAGE",
-    "issue": 1,
-    "page": 2
+    "continuityFrom": "RFA_CW_I01_P01"
   },
   {
     "id": "RFA_CW_I01_P03",
-    "summary": "The cadets defend different ideas of the Core's center—Meridian, Bastion Spire, and the supply network—revealing that each is already answering a different question.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 3,
+    "title": "Breakfast",
+    "summary": "Camille defends Meridian, Desmond defends the dock that fixed his town's pump, and Whitaker introduces them too late.",
     "setting": "S_AcademyCartography",
     "region": "R_BastionSpire",
     "factions": [
       "F_RFAcademy"
     ],
     "characters": [
-      "C_aven_teral",
-      "C_lysa_renn",
-      "C_corin_bale",
-      "C_jalen_kesh"
+      "C_leon_whitaker",
+      "C_camille_dupree",
+      "C_desmond_creel"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Lysa stands at the display and points to Meridian's dense route convergence."
+        "panel": 1,
+        "action": "Camille has gone up to the map and stands with her palm flat on Meridian. The disc is taller than she is and spreads out behind her like a sunrise. She's turned to look off right, toward Desmond.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "text": "Corin leans forward from his desk, countering with Bastion Spire's Fleet and repair infrastructure."
+        "panel": 2,
+        "action": "Desmond leans on the wall with one shoulder beside the coat hook, arms folded, looking at her along the length of the map.",
+        "dialogueIndices": [
+          1
+        ]
       },
       {
-        "text": "Jalen remains seated, tracing the outer green routes entering the Core rather than either highlighted node."
+        "panel": 3,
+        "action": "Seen past Camille's shoulder on the left. Her hand is still on Meridian. Desmond, across the room on the right, tips his head as he asks her something harmless.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
       },
       {
-        "text": "Aven lets the disagreement develop without rescuing them."
+        "panel": 4,
+        "action": "Wide on all three. Camille at the left by Meridian, chin up. Whitaker sits on the edge of the table between them, looking from one to the other and enjoying it. Desmond at the right beside the hook.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "Camille with her hand on a Meridian bigger than she is.",
+      "readingFlow": "Down the tall left panel, then down the two panels on the right, then across the bottom.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Tall panel on the left, half the page width and two thirds of the page height."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right, beside the top half of panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Right side beneath panel 2, ending level with the bottom of panel 1."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Full-width bottom third."
+        }
+      ],
+      "lettering": {
+        "strategy": "Camille's long balloon goes in two joined parts, above her head and beside her shoulder. In the bottom panel her short answer comes first at the left, Whitaker's in the middle.",
+        "reservedZone": "Dark blue upper field of the map in panel 1"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.academy.lysa.renn",
-        "text": "Trade, population, administration, passenger traffic. They all converge on Meridian."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "It's a map of the Core. The Verge isn't in the Core. Meridian is, and nine billion people live there. Every ship stops there sooner or later. I grew up on it. It's the center."
       },
       {
-        "handle": "@starsplit.academy.corin.bale",
-        "text": "Ships do not get rebuilt on Meridian."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Nine billion people, and not one of them could fix our pump. They sent us here to Bastion."
       },
       {
-        "handle": "@starsplit.academy.lysa.renn",
-        "text": "That does not make the drydock the center of civilization."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "A repair dock isn't the center of anything."
       },
       {
-        "handle": "@starsplit.academy.jalen.kesh",
-        "text": "You both left out the routes feeding it."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "What did you have for breakfast, and where did it come from?"
       },
       {
-        "handle": "@starsplit.academy.aven.teral",
-        "text": "Excellent. Three answers. One map."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Toast. Downstairs."
+      },
+      {
+        "handle": "@starsplit.leon.whitaker",
+        "text": "Camille Dupree, Desmond Creel. Now you've met."
       }
     ],
-    "continuityFrom": "RFA_CW_I01_P02",
-    "unit": "PAGE",
-    "issue": 1,
-    "page": 3
+    "continuityFrom": "RFA_CW_I01_P02"
   },
   {
     "id": "RFA_CW_I01_P04",
-    "summary": "Aven turns the argument into a field assignment: the three cadets must leave the classroom and return with one defensible map of the Core.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 4,
+    "title": "One Map",
+    "summary": "Whitaker wants one map with two signatures. Camille already has one, and Desmond is leaving to find breakfast.",
     "setting": "S_AcademyCartography",
     "region": "R_BastionSpire",
     "factions": [
       "F_RFAcademy"
     ],
     "characters": [
-      "C_aven_teral",
-      "C_lysa_renn",
-      "C_corin_bale",
-      "C_jalen_kesh"
+      "C_leon_whitaker",
+      "C_camille_dupree",
+      "C_desmond_creel"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Aven collapses the wall display to a blank field with only a few unlabelled route nodes."
+        "panel": 1,
+        "action": "Whitaker, still on the edge of the table, holds up one finger. He's looking at both of them, past us.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "text": "He sets three temporary field passes on the front desk."
+        "panel": 2,
+        "action": "Camille holds her open notebook up at arm's length, close to us on the left: a small, perfect ink copy of the wall map. Behind it the real one lines up with it exactly. Desmond has come over from the wall and stands at the right, looking from the page to the wall.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
       },
       {
-        "text": "The cadets exchange looks as the assignment becomes physical rather than rhetorical."
+        "panel": 3,
+        "action": "Camille has lowered the notebook and is smoothing its page. Whitaker, at the right, nods toward the door.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
       },
       {
-        "text": "Final narrow panel: Lysa snatches one pass first, competitive energy restored."
+        "panel": 4,
+        "action": "Desmond is already on his way through the door, walking out toward us and pulling his jacket straight, with the bright busy corridor in front of him. Behind him Camille is hurrying up from the front row, putting the pen back in her chest pocket.",
+        "dialogueIndices": [
+          5
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "The little map held up in front of the big one, the same in every line.",
+      "readingFlow": "Whitaker's narrow panel into the big one, down to the lower left, then out through the door at the lower right.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Narrow upright panel at the upper left, a quarter of the page width."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Three quarters of the page width beside panel 1 and a bit over half the page height."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, about two fifths of the page width."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, wider, with no border. Desmond's leading foot and shoulder come out over the white margin."
+        }
+      ],
+      "lettering": {
+        "strategy": "In panel 2 Camille's balloon is upper left and Desmond's is lower right, clear of both maps."
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.academy.aven.teral",
-        "text": "By fourteen hundred, bring me one map of the Core."
+        "handle": "@starsplit.leon.whitaker",
+        "text": "By two o'clock I want a map of the Core that both of you will sign. One map."
       },
       {
-        "handle": "@starsplit.academy.aven.teral",
-        "text": "One."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "I made one last night. He can sign that."
       },
       {
-        "handle": "@starsplit.academy.corin.bale",
-        "text": "You want us to agree?"
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "It's the same as the one on the wall."
       },
       {
-        "handle": "@starsplit.academy.aven.teral",
-        "text": "I want you to find out what the Core actually is before you draw it."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "It's neater."
       },
       {
-        "handle": "@starsplit.academy.lysa.renn",
-        "text": "Where do we start?"
+        "handle": "@starsplit.leon.whitaker",
+        "text": "Go out and look at the place before you draw it."
       },
       {
-        "handle": "@starsplit.academy.aven.teral",
-        "text": "Outside."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I know where I'm starting. I haven't had breakfast."
       }
     ],
-    "continuityFrom": "RFA_CW_I01_P03",
-    "unit": "PAGE",
-    "issue": 1,
-    "page": 4
+    "directionInline": [
+      {
+        "text": "The notebook map and the wall map must match: Meridian big in the center, the same roads around it. No readable names on either."
+      }
+    ],
+    "continuityFrom": "RFA_CW_I01_P03"
   },
   {
     "id": "RFA_CW_I01_P05",
-    "summary": "Crossing Bastion Spire's Crown Gallery, Corin makes the case that the Fleet's working and ceremonial heart is a stronger candidate for the Core's center than Meridian.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 5,
+    "title": "Half of This Dock",
+    "summary": "On a high walkway above the repair docks, Desmond makes his case for Bastion and Camille asks who pays for it.",
     "setting": "S_CrownGalleryTransit",
     "region": "R_BastionSpire",
     "factions": [
       "F_RFAcademy"
     ],
     "characters": [
-      "C_lysa_renn",
-      "C_corin_bale",
-      "C_jalen_kesh"
+      "C_camille_dupree",
+      "C_desmond_creel"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Large establishing panel: the three cadets move through the Crown Gallery Transit Walk beneath enormous banners while workers, travelers, and dock traffic flow through the same space."
+        "panel": 1,
+        "action": "The great dock at Bastion, seen from behind and above the high walkway. Long blue and white Fleet banners hang overhead. Beyond a tall wall of glass an old ship rests in its cradle, more patches than hull, in a dozen mismatched metals, with small repair crews on ropes and platforms all over it and white welding sparks along the keel. Desmond is at the rail on the left, one arm flung out toward it. Camille stands to his right with her notebook under her arm. A dock worker with a loaded cart goes by behind them.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "text": "Through a window, a major Fleet hull sits in drydock while maintenance crews swarm around it."
+        "panel": 2,
+        "action": "Camille has turned from the glass to Desmond, one eyebrow up. He's shut his eyes, waiting for it.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
       },
       {
-        "text": "Corin walks backward for a few steps, gesturing at the working structure around them."
+        "panel": 3,
+        "action": "Camille alone, head and shoulders, giving the answer with great pleasure.",
+        "dialogueIndices": [
+          3
+        ]
       },
       {
-        "text": "Lysa keeps moving, unimpressed by his local pride."
+        "panel": 4,
+        "action": "Desmond, at the left, walks on along the walkway with his hands spread. Camille follows at his shoulder, already writing in her notebook.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "The patched ship and its crews, huge beyond the glass, with the two of them small at the rail.",
+      "readingFlow": "From Desmond at the upper left, along his arm to the ship, then down the three insets at the bottom, left to right.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Fills the whole page to every edge. Walkway and people in the upper left, banners along the top, the ship running down through the middle."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Lower left, over the dark dock floor.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "micro",
+          "placement": "Lower middle, a small square a step lower than panel 2.",
+          "insetOf": 1
+        },
+        {
+          "panel": 4,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Bottom right corner, a step lower again and a little wider.",
+          "insetOf": 1
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "The dark dock floor under the ship",
+          "purpose": "the three insets, so they don't cover the repair crews"
+        }
+      ],
+      "lettering": {
+        "strategy": "Desmond's long balloon sits high at the left, over the shaded ceiling between banners. Camille speaks first in panel 2.",
+        "reservedZone": "Shaded ceiling at the upper left"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.academy.corin.bale",
-        "text": "Command, repair, launch, memorials, oath halls. This place keeps the Fleet alive."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "See that old ship? There's more patch than hull on her. We had one like that at home, and when we couldn't fix her ourselves, she came here. If I had to pick a center, this would be it."
       },
       {
-        "handle": "@starsplit.academy.lysa.renn",
-        "text": "And who pays for half of it?"
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "And who do you think pays for half of this dock?"
       },
       {
-        "handle": "@starsplit.academy.corin.bale",
-        "text": "There. Meridian."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Here it comes."
       },
       {
-        "handle": "@starsplit.academy.jalen.kesh",
-        "text": "Great. We have discovered money."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Meridian."
       },
       {
-        "handle": "@starsplit.academy.corin.bale",
-        "text": "Do not put that on the map."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Great. We've discovered money."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "I'm putting that on the map."
       }
-    ],
-    "continuityFrom": "RFA_CW_I01_P04",
-    "unit": "PAGE",
-    "issue": 1,
-    "page": 5
+    ]
   },
   {
     "id": "RFA_CW_I01_P06",
-    "summary": "In the Anchor Markets, the cadets confront how thoroughly the Core's celebrated abundance is assembled from goods and people arriving from beyond its prestigious centers.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 6,
+    "title": "The Line",
+    "summary": "The market looks like the whole Core in one place, until Desmond spots the empty Verge sacks and the bread line that has stopped.",
     "setting": "S_AnchorMarketsCore",
     "region": "R_BastionSpire",
     "factions": [
@@ -276,1059 +550,2110 @@
       "F_CoreCivil"
     ],
     "characters": [
-      "C_lysa_renn",
-      "C_corin_bale",
-      "C_jalen_kesh",
-      "C_ma_neris"
+      "C_camille_dupree",
+      "C_desmond_creel",
+      "C_ma_pearl"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Dense but readable market panorama: Verge grain sacks, Core textiles, Shard-forged salvage, ship provisions, food stalls, commuters, and spacers share one vaulted concourse."
+        "panel": 1,
+        "action": "Camille and Desmond come down a wide stair into the market hall. She's in front with one arm out, showing it off like a host. Below them are bolts of cobalt and crimson silk, crates of oranges and peppers, blown glass, salvaged ship parts, hanging herbs and a couple of hundred shoppers.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "text": "Jalen silently points out the origin diversity of goods without relying on readable labels."
+        "panel": 2,
+        "action": "Desmond is down on one knee at the left at the side of the bread stall, by a pile of flat, empty woven sacks with a blue and rust-red stripe, holding one up. It hangs limp. Camille bends to look at it.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
       },
       {
-        "text": "Lysa scans the scene and starts taking notes on her slate."
-      },
-      {
-        "text": "They reach Ma Neris's bread stall where a queue has stopped moving."
+        "panel": 3,
+        "action": "Looking down the length of the bread line from above. It winds from the far end of the hall, around a flower cart and between the stalls: dockhands, a mother with a baby, clerks, an old man on a folding stool. Everybody has stopped. At the front, close to us, Ma Pearl leans over her counter with floury arms to look at the two cadets. Desmond is on the near side with a sack still in his hand, and Camille is beside him.",
+        "dialogueIndices": [
+          3,
+          4,
+          5
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "The stopped line of people, winding the full height of the page to Ma Pearl.",
+      "readingFlow": "Down the left side, panel 1 then panel 2, then to the tall panel on the right, from the far end of the line down to the counter.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, just under half the page width and half its height."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, directly beneath panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Tall panel on the right, over half the page width and the full page height, running off the top, right and bottom."
+        }
+      ],
+      "lettering": {
+        "strategy": "In panel 3 the three balloons step down the lower half beside the counter: Ma Pearl, Desmond, Ma Pearl.",
+        "reservedZone": "Above the counter awning in panel 3"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.academy.lysa.renn",
-        "text": "This is still a Core market."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "You can get anything you want here, all in one place. That's the Core for you."
       },
       {
-        "handle": "@starsplit.academy.jalen.kesh",
-        "text": "Look at what is in it."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Look what it came in. Those are Verge grain sacks. I've carried enough of them."
       },
       {
-        "handle": "@starsplit.academy.corin.bale",
-        "text": "And what is not moving."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "They're empty, Desmond."
       },
       {
-        "handle": "@starsplit.academy.ma.neris",
-        "text": "If you three are here to study the line, congratulations. It is getting longer."
+        "handle": "@starsplit.ma.pearl",
+        "text": "If you two are here to study the line, congratulations. It's getting longer."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "We're here for breakfast."
+      },
+      {
+        "handle": "@starsplit.ma.pearl",
+        "text": "So are they."
       }
     ],
-    "continuityFrom": "RFA_CW_I01_P05",
-    "unit": "PAGE",
-    "issue": 1,
-    "page": 6,
-    "promptIncludeFactions": true
+    "directionInline": [
+      {
+        "text": "No readable words on sacks, stalls or crates."
+      }
+    ]
   },
   {
     "id": "RFA_CW_I01_P07",
-    "summary": "A grain hold stops Ma Neris's morning production, turning abstract interdependence into an ordinary breakfast problem inside the Core's ceremonial heart.",
-    "setting": "S_NerisStall",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 7,
+    "title": "No Second Bake",
+    "summary": "The grain is late, the bin is nearly empty, and Camille learns what Bastion thinks of Meridian's breakfasts.",
+    "setting": "S_MaPearlStall",
     "region": "R_BastionSpire",
     "factions": [
       "F_CoreCivil"
     ],
     "characters": [
-      "C_lysa_renn",
-      "C_corin_bale",
-      "C_jalen_kesh",
-      "C_ma_neris"
+      "C_camille_dupree",
+      "C_desmond_creel",
+      "C_ma_pearl"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Ma checks a small status display beside nearly empty grain bins while finished loaves disappear from the counter."
+        "panel": 1,
+        "action": "The arrivals sign hanging from the market roof over the stall, its one line of white letters perfectly clear. Below it are the tops of the oven and the heads of people in the line, looking up at it.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "text": "Insert on the one exact status line, simple and legible."
+        "panel": 2,
+        "action": "Ma Pearl scrapes the last of the flour out of a deep steel bin with a wooden scoop. We look up at her from inside the bin.",
+        "dialogueIndices": [
+          1
+        ]
       },
       {
-        "text": "Lysa looks from the hold notice to the crowded market around them."
+        "panel": 3,
+        "action": "Camille, at the left, leans over the counter to see into the bin. Ma Pearl tips it to show her the bare bottom.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
       },
       {
-        "text": "Ma keeps working with the flour she has left."
+        "panel": 4,
+        "action": "Desmond with both elbows on the counter, telling on Camille out of the side of his mouth. Ma Pearl's floury hands are at work in front of him.",
+        "dialogueIndices": [
+          4
+        ]
+      },
+      {
+        "panel": 5,
+        "action": "Ma Pearl has stopped with a loaf in each hand and gives Camille, who's off to one side, a long, sympathetic look.",
+        "dialogueIndices": [
+          5
+        ]
+      },
+      {
+        "panel": 6,
+        "action": "Camille, straight-backed and dignified. A small boy at the head of the line is staring up at her.",
+        "dialogueIndices": [
+          6
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "grid",
+      "visualPriority": "Timing. The faces carry it, and Camille's last panel lands because the rhythm never changes.",
+      "readingFlow": "A steady two across and three down, left to right.",
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Row 1, left."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Row 1, right."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Row 2, left."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Row 2, right."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Row 3, left."
+        },
+        {
+          "panel": 6,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Row 3, right."
+        }
+      ],
+      "lettering": {
+        "strategy": "One or two short balloons at the top of each panel. The sign in panel 1 has nothing over it."
+      }
+    },
     "dialogueInline": [
       {
         "speaker": "DISPLAY",
-        "text": "BERTH 14 — GRAIN HOLD"
+        "text": "BERTH 14: GRAIN DELAYED"
       },
       {
-        "handle": "@starsplit.academy.ma.neris",
+        "handle": "@starsplit.ma.pearl",
         "text": "No grain, no second bake."
       },
       {
-        "handle": "@starsplit.academy.lysa.renn",
-        "text": "You do not keep local stock?"
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "You don't keep extra?"
       },
       {
-        "handle": "@starsplit.academy.ma.neris",
+        "handle": "@starsplit.ma.pearl",
         "text": "I keep enough for breakfast."
       },
       {
-        "handle": "@starsplit.academy.ma.neris",
-        "text": "Meridian keeps enough to believe breakfast is guaranteed."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "She's from Meridian."
+      },
+      {
+        "handle": "@starsplit.ma.pearl",
+        "text": "Ah. Over there they think breakfast just happens."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "It comes from downstairs."
       }
     ],
-    "continuityFrom": "RFA_CW_I01_P06",
     "directionInline": [
-      "The scripted BERTH 14 line is the only readable operational text in the stall."
+      {
+        "text": "Six equal panels. Vary the angle and the distance in each. The only readable words in the picture are BERTH 14: GRAIN DELAYED on the sign in panel 1."
+      }
     ],
-    "unit": "PAGE",
-    "issue": 1,
-    "page": 7
+    "continuityFrom": "RFA_CW_I01_P06"
   },
   {
     "id": "RFA_CW_I01_P08",
-    "summary": "Ma serves the remaining Shatterbread and strips away the students' assumption that the food is merely a charming Core tradition.",
-    "setting": "S_NerisStall",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 8,
+    "title": "Ration Brick",
+    "summary": "The bread Camille knows from holidays is what other people's families survived on.",
+    "setting": "S_MaPearlStall",
     "region": "R_BastionSpire",
     "factions": [
       "F_CoreCivil"
     ],
     "characters": [
-      "C_lysa_renn",
-      "C_corin_bale",
-      "C_jalen_kesh",
-      "C_ma_neris"
+      "C_camille_dupree",
+      "C_desmond_creel",
+      "C_ma_pearl"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Ma cuts one dense dark Shatterbread loaf into small pieces for the stalled queue rather than hoarding it behind the counter."
+        "panel": 1,
+        "action": "Camille leans in at the counter. Ma Pearl's hands have just set one dark, dense loaf on the board in front of her, and she knows it at once.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "text": "Lysa recognizes the famous food immediately."
+        "panel": 2,
+        "action": "Ma Pearl bears down on the bread knife with both hands and cuts the loaf into small, even squares. She talks without looking up. All along the counter hands are held out for a piece: a welder's glove, a clerk's cuff, a child's fingers. The oven glows behind her.",
+        "dialogueIndices": [
+          1
+        ]
       },
       {
-        "text": "Close on Ma's flour-marked hand pressing a piece into Lysa's palm."
+        "panel": 3,
+        "action": "Desmond and Camille side by side against the end of the counter, each with a piece. Desmond is at the left, already chewing. Camille hasn't taken a bite. She holds hers flat on her palm and looks at it.",
+        "dialogueIndices": [
+          2
+        ]
       },
       {
-        "text": "Jalen tastes his piece; Corin studies the empty grain bin."
+        "panel": 4,
+        "action": "Ma Pearl leans down to give a square to a little girl in the line. Behind them, high up, a bright holiday banner shows a painted golden loaf and a honey pot.",
+        "dialogueIndices": [
+          3
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "montage",
+      "visualPriority": "One small loaf and all the hands reaching for a piece of it.",
+      "readingFlow": "The narrow panel on the left, across to the big one, then the lower left and the lower right.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Narrow upright panel at the upper left, a third of the page width and half the page height."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Upper right, two thirds of the page width and nearly two thirds of the page height, running off the top and right edges."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, starting higher than panel 4, right under panel 1, and reaching to the bottom of the page."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, beneath panel 2, a little shallower than panel 3."
+        }
+      ],
+      "lettering": {
+        "strategy": "Ma Pearl's long balloon goes in two joined parts, above and to the left of her, clear of the hands and the bread.",
+        "reservedZone": "Upper wall and oven hood in panel 2"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.academy.lysa.renn",
-        "text": "Shatterbread."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "That's Shatterbread. We have it at home on holidays, with honey."
       },
       {
-        "handle": "@starsplit.academy.ma.neris",
-        "text": "Festival version."
+        "handle": "@starsplit.ma.pearl",
+        "text": "That's the holiday kind. My grandmother called it ration brick. It's what her people lived on after the Shattering, when the roads broke and the ships stopped coming."
       },
       {
-        "handle": "@starsplit.academy.lysa.renn",
-        "text": "There is another version?"
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I grew up on that. We didn't get the honey."
       },
       {
-        "handle": "@starsplit.academy.ma.neris",
-        "text": "My grandmother called it ration brick."
-      },
-      {
-        "handle": "@starsplit.academy.ma.neris",
-        "text": "Nobody put that on the holiday banners."
+        "handle": "@starsplit.ma.pearl",
+        "text": "They leave the ration brick off the holiday banners."
       }
     ],
-    "continuityFrom": "RFA_CW_I01_P07",
-    "unit": "PAGE",
-    "issue": 1,
-    "page": 8
+    "directionInline": [
+      {
+        "text": "Shatterbread is a very dark, almost black loaf with a rough, broken-looking crust. The holiday banner is a picture only, with no words."
+      }
+    ],
+    "continuityFrom": "RFA_CW_I01_P07"
   },
   {
     "id": "RFA_CW_I01_P09",
-    "summary": "Ma gives the cadets the first usable rule for their map: chart what hurts when movement stops, not merely what looks important when everything works.",
-    "setting": "S_NerisStall",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 9,
+    "title": "Off the Edge of the Paper",
+    "summary": "Camille tries to map where the food comes from and runs out of page.",
+    "setting": "S_MaPearlStall",
     "region": "R_BastionSpire",
     "factions": [
       "F_CoreCivil"
     ],
     "characters": [
-      "C_lysa_renn",
-      "C_corin_bale",
-      "C_jalen_kesh",
-      "C_ma_neris"
+      "C_camille_dupree",
+      "C_desmond_creel",
+      "C_ma_pearl"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "The queue starts moving again slowly as Ma switches to smaller portions and alternative stock."
+        "panel": 1,
+        "action": "Camille has the notebook flat on the counter among crumbs and bread trays, drawing a line outward with her pen. Desmond, at the right, props his chin on his fist and watches the pen, not her.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
       },
       {
-        "text": "Lysa adds supply lines to the group's draft map."
+        "panel": 2,
+        "action": "Very close from above: the pen tip at the very edge of the ruled page, a dot of ink already on the counter past it. Camille's face is upside down at the top of the panel, looking at the spot.",
+        "dialogueIndices": [
+          2
+        ]
       },
       {
-        "text": "Jalen watches her add routes extending beyond the Core."
+        "panel": 3,
+        "action": "Ma Pearl points at the notebook with the long bread knife in one hand and passes bread to a dockhand with the other. She's looking Camille right in the eye.",
+        "dialogueIndices": [
+          3
+        ]
       },
       {
-        "text": "Ma points with her bread knife toward the market's freight side without pausing her work."
+        "panel": 4,
+        "action": "The stall from the side. Camille, at the left, has picked the notebook up and holds it to her chest, arguing. Ma Pearl already has her back half turned, sliding a tray into the oven. Desmond, between them, helps himself to a crust. The line has started to move again.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "Ma Pearl and the knife, the biggest figure on the page.",
+      "readingFlow": "Upper left, then the small close panel tucked under it, then right to the tall panel of Ma Pearl, then along the bottom.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, half the page width and a third of its height."
+        },
+        {
+          "panel": 2,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Under panel 1 on the left, a wide shallow close-up reaching down to two thirds of the page height."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Tall panel on the right, the other half of the page width, top to two thirds down. The knife reaches out over its left border toward the notebook in panel 2."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Full-width bottom third."
+        }
+      ],
+      "lettering": {
+        "strategy": "Ma Pearl's line in panel 3 sits above her head, with nothing crossing the knife."
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.academy.jalen.kesh",
-        "text": "So the map needs the food routes."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "We're supposed to be drawing a map of the Core. I'm putting in the food routes. How far out do they go?"
       },
       {
-        "handle": "@starsplit.academy.ma.neris",
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Keep going."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "I'm off the edge of the paper."
+      },
+      {
+        "handle": "@starsplit.ma.pearl",
         "text": "Your map needs whatever hurts when it stops."
       },
       {
-        "handle": "@starsplit.academy.corin.bale",
-        "text": "That is not how maps work."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Maps don't work like that."
       },
       {
-        "handle": "@starsplit.academy.ma.neris",
-        "text": "Make one that does."
-      },
-      {
-        "handle": "@starsplit.academy.lysa.renn",
-        "text": "She is going in the bibliography."
-      },
-      {
-        "handle": "@starsplit.academy.ma.neris",
-        "text": "Put the bakery in too."
+        "handle": "@starsplit.ma.pearl",
+        "text": "Make one that does. And put the bakery on it."
       }
     ],
-    "continuityFrom": "RFA_CW_I01_P08",
-    "unit": "PAGE",
-    "issue": 1,
-    "page": 9
+    "continuityFrom": "RFA_CW_I01_P08"
   },
   {
     "id": "RFA_CW_I01_P10",
-    "summary": "On the ferry toward Meridian, the planet's overwhelming scale restores Lysa's confidence that visual and cultural centrality must count for something.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 10,
+    "title": "All Those Lights",
+    "summary": "The ferry passes Meridian at night, and even Desmond gets up to look.",
     "setting": "S_MeridianFerry",
     "region": "R_Meridian",
     "factions": [
       "F_CoreCivil"
     ],
     "characters": [
-      "C_lysa_renn",
-      "C_corin_bale",
-      "C_jalen_kesh"
+      "C_camille_dupree",
+      "C_desmond_creel"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Wide observation-window panel: Meridian fills much of the view, blue-green with luminous cities and violet storm belts."
+        "panel": 1,
+        "action": "Rows of ferry seats with their blue cushions, half full: a dozing nurse, two porters playing cards, a family with bags. Camille is by the aisle at the left with the notebook on her knee. Desmond is slouched across from her with his boots under the seat.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
       },
       {
-        "text": "Lysa stands at the glass while Corin and Jalen sit behind her with their half-finished map."
+        "panel": 2,
+        "action": "Meridian fills the ferry's big window, its night side covered from edge to edge in city lights, with a thin line of blue daylight along its rim and violet storms flickering in the south. Camille stands at the glass, smiling, one hand on the rail. Desmond has come up on her right in spite of himself, his jacket half off one shoulder. We see them from behind and a little to the side, small against it.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
       },
       {
-        "text": "A civilian child nearby presses both hands to the window, reinforcing how naturally impressive the world is."
-      },
-      {
-        "text": "Close on Lysa, smiling despite herself."
+        "panel": 3,
+        "action": "Close on the two faces, lit blue and white from the window. Camille gives Desmond a sideways look. He hasn't taken his eyes off the planet.",
+        "dialogueIndices": [
+          4
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "open",
+      "visualPriority": "Meridian and its lights. It ought to be beautiful enough that the reader agrees with Camille.",
+      "readingFlow": "The small panel at the top, down into the great window, then the inset at the lower right.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper left, two thirds of the page width and under a quarter of the page height, with white margin to its right."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "All the rest of the page, with no border, running off the sides and the bottom. The curve of the planet rises up beside panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Lower right corner, over the dark ferry floor.",
+          "insetOf": 2
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "Dark space around the planet's rim",
+          "purpose": "the two balloons, clear of the city lights"
+        }
+      ],
+      "lettering": {
+        "strategy": "Camille's balloon to the left of her and Desmond's to the right, over dark space above the planet's rim.",
+        "reservedZone": "Dark space above the planet"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.academy.lysa.renn",
-        "text": "You can say what you want."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Core Spire's one stop past Meridian. They send every ship in the Core where it's going. They'll know."
       },
       {
-        "handle": "@starsplit.academy.lysa.renn",
-        "text": "It still looks like the center."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "And the ferry goes right past your house."
       },
       {
-        "handle": "@starsplit.academy.corin.bale",
-        "text": "Of the view."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Say what you want. It looks like the center."
       },
       {
-        "handle": "@starsplit.academy.jalen.kesh",
-        "text": "From a ferry that left Bastion."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "The first time I saw all those lights, I thought the place was on fire."
       },
       {
-        "handle": "@starsplit.academy.lysa.renn",
-        "text": "You two are exhausting."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "That's downtown."
       }
-    ],
-    "continuityFrom": "RFA_CW_I01_P09",
-    "unit": "PAGE",
-    "issue": 1,
-    "page": 10
+    ]
   },
   {
     "id": "RFA_CW_I01_P11",
-    "summary": "At Core Spire Station, senior controller Tomas Kade rejects the students' central question as operationally meaningless until they define what their map is for.",
-    "setting": "S_CoreSpireLogistics",
-    "region": "R_BastionSpire",
-    "factions": [
-      "F_CoreCivil",
-      "F_FleetLogistics"
-    ],
-    "characters": [
-      "C_lysa_renn",
-      "C_corin_bale",
-      "C_jalen_kesh",
-      "C_tomas_kade"
-    ],
-    "panelPlan": [
-      {
-        "text": "Establish the busy Core Spire logistics floor with multiple human teams working real traffic and maintenance routing."
-      },
-      {
-        "text": "The cadets show Tomas their composite map on a handheld slate."
-      },
-      {
-        "text": "Tomas gives it one fast look while still tracking his own active board."
-      },
-      {
-        "text": "He hands the slate back without contempt."
-      }
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@starsplit.academy.tomas.kade",
-        "text": "What question did you ask?"
-      },
-      {
-        "handle": "@starsplit.academy.lysa.renn",
-        "text": "What is the center of the Core?"
-      },
-      {
-        "handle": "@starsplit.academy.tomas.kade",
-        "text": "That is not a logistics question."
-      },
-      {
-        "handle": "@starsplit.academy.corin.bale",
-        "text": "What is?"
-      },
-      {
-        "handle": "@starsplit.academy.tomas.kade",
-        "text": "Center of what?"
-      }
-    ],
-    "continuityFrom": "RFA_CW_I01_P10",
     "unit": "PAGE",
     "issue": 1,
     "page": 11,
-    "promptIncludeFactions": true
+    "title": "Center of What?",
+    "summary": "At Core Spire, the man who runs the traffic floor takes one look at their map and asks what it's for.",
+    "setting": "S_CoreSpireLogistics",
+    "region": "R_CoreWorlds",
+    "factions": [
+      "F_CoreCivil",
+      "F_FleetLogistics"
+    ],
+    "characters": [
+      "C_camille_dupree",
+      "C_desmond_creel",
+      "C_core_spire_controller"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "The traffic hall at Core Spire from the top gallery, looking straight down four floors. The great road board climbs one wall, taller than a house, with technicians on its catwalks and one on a rolling ladder. Opposite it, a wall of glass just as tall looks out on a long file of ships coming and going. People cross the floor below with cups, headsets and armfuls of flight plans. At the rail of the center platform are three small figures: the Controller, Camille and Desmond.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 2,
+        "action": "The Controller stands at the platform rail with Camille's notebook open in one hand and his eyes up on his board. Camille is beside him at the right, on her toes to see her own map.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "The Controller, at the left, has at last looked down at the notebook. Desmond, at the right, leans in past Camille, who shuts her eyes.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "The Controller hands the notebook back over his shoulder without looking and waves them in closer with the other hand. The lit board is reflected in his eyes.",
+        "dialogueIndices": [
+          4
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "The drop: four floors of people, one enormous board and a wall of ships.",
+      "readingFlow": "Down the full height of the left panel to the three small figures, then down the three panels on the right.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Tall panel on the left, half the page width and the full page height, running off the top, left and bottom."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Middle right."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower right, a little shallower than the two above."
+        }
+      ],
+      "lettering": {
+        "strategy": "No balloons in panel 1. The Controller speaks first in panels 2 and 3 and is on the left in both."
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.core.spire.controller",
+        "text": "What's it for?"
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "It's a map of the Core. We need to find the center."
+      },
+      {
+        "handle": "@starsplit.core.spire.controller",
+        "text": "Center of what?"
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "She says Meridian. I say lunch."
+      },
+      {
+        "handle": "@starsplit.core.spire.controller",
+        "text": "Come here. Look at my board."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "The road from the upper left of the board straight across the top to the upper right is a bright green line here. It's the one that goes red two pages on."
+      }
+    ]
   },
   {
     "id": "RFA_CW_I01_P12",
-    "summary": "Tomas cycles through four legitimate network views, each producing a different center and proving that geography changes with function.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 12,
+    "title": "Four Boards",
+    "summary": "The same map of the Core lights up four different ways, and the last two have nothing in the middle.",
     "setting": "S_CoreSpireLogistics",
-    "region": "R_BastionSpire",
+    "region": "R_CoreWorlds",
     "factions": [
       "F_CoreCivil",
       "F_FleetLogistics"
     ],
     "characters": [
-      "C_lysa_renn",
-      "C_corin_bale",
-      "C_jalen_kesh",
-      "C_tomas_kade"
+      "C_camille_dupree",
+      "C_desmond_creel",
+      "C_core_spire_controller"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "First operations display: passenger movement makes Meridian visibly dominant."
+        "panel": 1,
+        "action": "The great board seen straight on from the platform. ONE huge white glow sits on the blue-green disc of Meridian, dead center, and everything else is dim. The backs of three heads are along the bottom: the Controller at the left with his hand on a big dial, Camille in the middle, Desmond at the right. Camille's fist is up in triumph.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
       },
       {
-        "text": "Second: defense and heavy repair traffic concentrates around Bastion Spire."
+        "panel": 2,
+        "action": "The same board from exactly the same place and at the same size, the same thin green roads. The backs of three heads are along the bottom: the Controller at the left with his hand on a big dial, Camille in the middle, Desmond at the right. Now the ONE huge white glow is at the lower left, on the ringed tower of Bastion. Meridian has gone dim. Camille's arm has come down, and Desmond takes a small bow.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
       },
       {
-        "text": "Third: freight interchange emphasizes Core Spire and multiple less glamorous transfer nodes."
+        "panel": 3,
+        "action": "The same board from exactly the same place and at the same size, the same thin green roads. The backs of three heads are along the bottom: the Controller at the left with his hand on a big dial, Camille in the middle, Desmond at the right. Now there are SIX middling white glows, well apart, spread over the whole board. Meridian and Bastion are two of the six and no bigger than the rest. The Controller has half turned to the cadets.",
+        "dialogueIndices": [
+          4
+        ]
       },
       {
-        "text": "Fourth: emergency medical reserves create yet another pattern with distributed stockpiles."
+        "panel": 4,
+        "action": "The same board from exactly the same place and at the same size, the same thin green roads. The backs of three heads are along the bottom: the Controller at the left with his hand on a big dial, Camille in the middle, Desmond at the right. Now there are some TWENTY small white sparks scattered out toward the edges, with a dark hole where the middle was. Camille has leaned forward over the rail. Desmond has tipped his head to one side.",
+        "dialogueIndices": []
       },
       {
-        "text": "End on the students' faces as none of the maps looks like their single clean diagram."
+        "panel": 5,
+        "action": "Turned around: the faces, looking up, with white specks of light on their cheeks. The Controller at the left watches Camille. Camille is in the middle, frowning with real interest. Desmond is at the right, grinning.",
+        "dialogueIndices": [
+          5
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "grid",
+      "visualPriority": "Four boards that can be compared at a glance: one glow in the center, one glow at the lower left, six spread out, twenty scattered with an empty middle.",
+      "readingFlow": "Upper left, upper right, lower left, lower right, then the faces along the bottom.",
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Upper left square."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Upper right square, the same size as panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Lower left square, the same size as panel 1."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Lower right square, the same size as panel 1."
+        },
+        {
+          "panel": 5,
+          "role": "quiet",
+          "scale": "small",
+          "placement": "Shallow strip across the full width beneath the four squares, about a sixth of the page height."
+        }
+      ],
+      "lettering": {
+        "strategy": "Balloons sit low in each square, just over the heads, and never cover a glow. Panel 4 has none.",
+        "reservedZone": "The band between the bottom of the board and the three heads"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.academy.tomas.kade",
-        "text": "Passengers."
+        "handle": "@starsplit.core.spire.controller",
+        "text": "This is passengers."
       },
       {
-        "handle": "@starsplit.academy.tomas.kade",
-        "text": "Defense."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Meridian. Thank you."
       },
       {
-        "handle": "@starsplit.academy.tomas.kade",
-        "text": "Freight."
+        "handle": "@starsplit.core.spire.controller",
+        "text": "This is defense."
       },
       {
-        "handle": "@starsplit.academy.tomas.kade",
-        "text": "Medical reserve."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Bastion. Thank you."
       },
       {
-        "handle": "@starsplit.academy.jalen.kesh",
-        "text": "Same Core."
+        "handle": "@starsplit.core.spire.controller",
+        "text": "Here's freight, and here's medicine. What's in the middle of those?"
       },
       {
-        "handle": "@starsplit.academy.tomas.kade",
-        "text": "Four centers."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Nothing I've ever heard of."
       }
     ],
-    "continuityFrom": "RFA_CW_I01_P11",
     "directionInline": [
-      "Displays should communicate changing network emphasis visually without adding unscripted labels or legends."
+      {
+        "text": "The four boards are one drawing with only the white lights changed: same roads, same worlds, same camera, same size. Nothing is labeled. The lights are plain white; the roads stay green."
+      }
     ],
-    "unit": "PAGE",
-    "issue": 1,
-    "page": 12
+    "continuityFrom": "RFA_CW_I01_P11"
   },
   {
     "id": "RFA_CW_I01_P13",
-    "summary": "A live corridor hold interrupts the lesson, and the logistics floor instantly shifts from analysis to consequence as a verified route turns unsafe.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 13,
+    "title": "Closed",
+    "summary": "A road goes red with a ship full of medicine on its way in.",
     "setting": "S_CoreSpireLogistics",
-    "region": "R_BastionSpire",
+    "region": "R_CoreWorlds",
     "factions": [
       "F_CoreCivil",
       "F_FleetLogistics"
     ],
     "characters": [
-      "C_lysa_renn",
-      "C_corin_bale",
-      "C_jalen_kesh",
-      "C_tomas_kade"
+      "C_camille_dupree",
+      "C_desmond_creel",
+      "C_core_spire_controller"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "A green route on the main operations display snaps to red while one concise alert appears."
+        "panel": 1,
+        "action": "The road across the top of the great board has turned red from end to end, a hard red slash across the hall. On the catwalk under it two technicians have frozen, and a third is running. The lit strip at the foot of the board shows its one line of white letters.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "text": "Tomas turns away from the cadets immediately and joins two controllers at a neighboring station."
+        "panel": 2,
+        "action": "The Controller leans out over the platform rail with one arm thrown straight out toward the glass, calling down to the floor. Heads turn up to him from the desks below.",
+        "dialogueIndices": [
+          1
+        ]
       },
       {
-        "text": "Cargo and passenger route lines begin recomputing around the held segment."
+        "panel": 3,
+        "action": "Beyond the tall glass, very close, the medicine ship brakes hard, thrusters firing forward: a small white ship with one broad blue band around it. Just ahead of its nose, a line of road lights running off into the dark is red. Inside, a dispatcher has stood up with her palm against the window.",
+        "dialogueIndices": []
       },
       {
-        "text": "The cadets step back, suddenly observing professionals rather than a demonstration."
+        "panel": 4,
+        "action": "Desmond, at the left, stares up at the red line. The Controller, at the right, hasn't turned around. He holds one side of his headset and points at a dark gap in the middle of the line.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "panel": 5,
+        "action": "Camille has come up on the Controller's left with her notebook forgotten at her side. She's looking at the ship outside, not the board. He answers more quietly.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "The red line cutting across the top of the page, and the little white ship stopping just short of it.",
+      "readingFlow": "Along the red line at the top from left to right, down to the Controller, across to the ship, then the two small panels at the lower right.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Across the top third of the page, off three edges, with its bottom border slanting down from left to right."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Tall panel on the left beneath panel 1, two fifths of the page width, down to the bottom of the page."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Right side beneath panel 1, three fifths of the page width, about a third of the page height."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Beneath panel 3, the left half of the space that's left."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Beneath panel 3, the right half, bottom right corner of the page."
+        }
+      ],
+      "lettering": {
+        "strategy": "The lettered strip in panel 1 stays clear. The Controller's call in panel 2 goes above his head."
+      }
+    },
     "dialogueInline": [
       {
         "speaker": "DISPLAY",
-        "text": "CORRIDOR C-19 — HOLD"
+        "text": "CORRIDOR C-19 CLOSED"
       },
       {
-        "handle": "@starsplit.academy.tomas.kade",
-        "text": "Medical transfer on C-19. Hold every entry."
+        "handle": "@starsplit.core.spire.controller",
+        "text": "There's a ship with medicine headed for C-19. Stop it before it goes in."
       },
       {
-        "handle": "@starsplit.academy.tomas.kade",
-        "text": "Confirm the red at both beacons."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "That road was green a minute ago."
       },
       {
-        "handle": "@starsplit.academy.corin.bale",
-        "text": "That was green."
+        "handle": "@starsplit.core.spire.controller",
+        "text": "The relay's out. We can't see the middle of that road, so no ship goes in."
       },
       {
-        "handle": "@starsplit.academy.jalen.kesh",
-        "text": "Not anymore."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Who's the medicine for?"
+      },
+      {
+        "handle": "@starsplit.core.spire.controller",
+        "text": "A clinic at the other end."
       }
     ],
-    "continuityFrom": "RFA_CW_I01_P12",
     "directionInline": [
-      "Red must read as unsafe/held and green as verified safe. The C-19 alert is the only readable system alert."
+      {
+        "text": "Red here means a closed road. The only readable words are CORRIDOR C-19 CLOSED on the strip."
+      }
     ],
-    "unit": "PAGE",
-    "issue": 1,
-    "page": 13
+    "continuityFrom": "RFA_CW_I01_P12"
   },
   {
     "id": "RFA_CW_I01_P14",
-    "summary": "Tomas gives the students a scrubbed copy of the live routing problem, forcing them to make a timed recommendation while the real operations team works beside them.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 14,
+    "title": "The Copy",
+    "summary": "The Controller gives the cadets a copy of the board, twelve minutes and the question.",
     "setting": "S_CoreSpireLogistics",
-    "region": "R_BastionSpire",
+    "region": "R_CoreWorlds",
     "factions": [
       "F_CoreCivil",
       "F_FleetLogistics"
     ],
     "characters": [
-      "C_lysa_renn",
-      "C_corin_bale",
-      "C_jalen_kesh",
-      "C_tomas_kade"
+      "C_camille_dupree",
+      "C_desmond_creel",
+      "C_core_spire_controller"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Tomas flicks a sanitized duplicate of the affected network to a side workstation away from the live controls."
+        "panel": 1,
+        "action": "The Controller swings a sloping side desk around on its pivot. Set into the top is a table-sized copy of the great board with little lit roads and small metal ships that slide by hand. He's holding up one of the ships, white with a blue band. Camille and Desmond have followed him over.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "text": "The cadets cluster around it, seeing a medical shipment stranded behind the red segment and several green alternatives of different lengths."
+        "panel": 2,
+        "action": "Camille, at the left, has already put the little ship down on the blue-green disc in the middle of the desk. Desmond, at the right, has his hands in the air: he hasn't even sat down.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
       },
       {
-        "text": "A small physical timer counts down without readable digits dominating the art."
-      },
-      {
-        "text": "Tomas points once, then returns to his real team."
+        "panel": 3,
+        "action": "The traffic hall behind the two of them, deep and tall. Camille is on a stool at the near left, bent over the desk, certain. Desmond stands at her right and looks back over his shoulder. Far beyond them the Controller is already small, striding across the floor to his platform, where people are waiting with questions. The red line burns across the great board above him. The real medicine ship hangs motionless outside the tall glass, its lights on.",
+        "dialogueIndices": [
+          3
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "freeform",
+      "visualPriority": "Two students at a small desk, and behind them the real thing, much bigger and in trouble.",
+      "readingFlow": "Upper left, upper right, then down into the deep picture that fills the rest.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, three fifths of the page width and a third of the page height."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right, set a little higher and shorter than panel 1, so the tops and bottoms don't line up."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The lower two thirds of the page, off the sides and the bottom. The great board and the glass rise up behind the lower edge of panel 2."
+        }
+      ],
+      "lettering": {
+        "strategy": "The Controller's long balloon in panel 1 runs along the top, over the dark gallery. Camille's last line sits close to her at the lower left.",
+        "reservedZone": "Dark gallery above the figures in panel 1"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.academy.tomas.kade",
-        "text": "Training copy. You cannot touch traffic."
+        "handle": "@starsplit.core.spire.controller",
+        "text": "This is a copy. Nothing you do on it moves a real ship. In twelve minutes I have to send that medicine somewhere. Tell me where."
       },
       {
-        "handle": "@starsplit.academy.tomas.kade",
-        "text": "Nine minutes to the next verified crossing."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Through Meridian."
       },
       {
-        "handle": "@starsplit.academy.tomas.kade",
-        "text": "Tell me what you would do."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "You didn't even look."
       },
       {
-        "handle": "@starsplit.academy.lysa.renn",
-        "text": "Route it through Meridian."
-      },
-      {
-        "handle": "@starsplit.academy.jalen.kesh",
-        "text": "Of course you did."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "I don't have to. I know every road in and out of there."
       }
     ],
-    "continuityFrom": "RFA_CW_I01_P13",
-    "unit": "PAGE",
-    "issue": 1,
-    "page": 14
+    "continuityFrom": "RFA_CW_I01_P13"
   },
   {
     "id": "RFA_CW_I01_P15",
-    "summary": "Lysa's Meridian detour is safe and obvious but slow, exposing the cost of treating the most prominent hub as the default solution.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 15,
+    "title": "Nine Hours",
+    "summary": "Camille's way around is safe and very long. Desmond is thinking about who's waiting at the other end.",
     "setting": "S_CoreSpireLogistics",
-    "region": "R_BastionSpire",
+    "region": "R_CoreWorlds",
     "factions": [
       "F_CoreCivil",
       "F_FleetLogistics"
     ],
     "characters": [
-      "C_lysa_renn",
-      "C_corin_bale",
-      "C_jalen_kesh"
+      "C_camille_dupree",
+      "C_desmond_creel"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Lysa draws the detour through Meridian on the training display; the path is long but entirely green."
+        "panel": 1,
+        "action": "Looking down on the copy desk from high behind the two cadets, so the map is right way up. Camille, at the lower left, draws her finger along the last stretch and the little road lights up green behind it: a long loop from the upper left down through Meridian in the middle, out to the bottom edge, and all the way back up to the small far world at the upper right. The straight red road runs across the top. Desmond, at the lower right, isn't looking at the loop. He's in profile, gazing off toward the tall glass.",
+        "dialogueIndices": [
+          0,
+          1,
+          2
+        ]
       },
       {
-        "text": "Jalen compares the new arrival time to the original direct route."
+        "panel": 2,
+        "action": "Desmond at the tall glass a few steps from the desk, one forearm on the window, looking out at the medicine ship. In its small lit cockpit a pilot sits with her chin on her hand, waiting. Desmond has gone quiet.",
+        "dialogueIndices": [
+          3
+        ]
       },
       {
-        "text": "Corin checks the certified status of each segment and reluctantly sees Lysa's logic."
-      },
-      {
-        "text": "Lysa holds her ground."
+        "panel": 3,
+        "action": "Camille, at the left, has turned on her stool to look at Desmond with her arms crossed. He's back at the desk with his nose almost on it, leaning in close to the ringed tower at the lower left of the map. Behind them, on a catwalk, two technicians pass a tool from hand to hand.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "The long green loop, wandering the whole height of the first panel around the short red line.",
+      "readingFlow": "Three upright panels, left to right. Follow the green loop down and back up, cross to the glass, then to the desk again.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Tall panel on the left, a bit under half the page width and the full page height, running off the top, left and bottom."
+        },
+        {
+          "panel": 2,
+          "role": "quiet",
+          "scale": "medium",
+          "placement": "Tall narrow panel in the middle, starting a little lower than the others, a fifth of the page width."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Tall panel on the right, about a third of the page width, the full height."
+        }
+      ],
+      "lettering": {
+        "strategy": "In panel 1 the balloons go in the dark hall floor around the desk, top to bottom: Camille, Desmond, Camille. In panel 2 Desmond's balloon is over dark space at the top.",
+        "reservedZone": "Dark space at the top of panel 2"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.academy.lysa.renn",
-        "text": "Every leg is verified."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "There. It's green the whole way."
       },
       {
-        "handle": "@starsplit.academy.jalen.kesh",
+        "handle": "@starsplit.academy.desmond.creel",
         "text": "And nine hours longer."
       },
       {
-        "handle": "@starsplit.academy.lysa.renn",
-        "text": "The cargo arrives."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "It gets there."
       },
       {
-        "handle": "@starsplit.academy.corin.bale",
-        "text": "If the clinic can wait nine hours."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "That's a long nine hours if you're the one in the bed."
       },
       {
-        "handle": "@starsplit.academy.lysa.renn",
-        "text": "Do you have a safer route?"
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Have you got something better?"
       },
       {
-        "handle": "@starsplit.academy.corin.bale",
-        "text": "Maybe."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Give me a second."
       }
     ],
-    "continuityFrom": "RFA_CW_I01_P14",
-    "unit": "PAGE",
-    "issue": 1,
-    "page": 15
+    "directionInline": [
+      {
+        "text": "Green is a safe road and red is a closed one. No numbers or names on the desk."
+      }
+    ],
+    "continuityFrom": "RFA_CW_I01_P14"
   },
   {
     "id": "RFA_CW_I01_P16",
-    "summary": "Corin proposes using a Bastion maintenance tug to reopen the relay, but the solution consumes support assigned to a major Fleet launch, making infrastructure itself a contested resource.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 16,
+    "title": "A Tug",
+    "summary": "Desmond finds a repair tug and gets excited. Camille knows what it's doing today.",
     "setting": "S_CoreSpireLogistics",
-    "region": "R_BastionSpire",
+    "region": "R_CoreWorlds",
     "factions": [
       "F_CoreCivil",
       "F_FleetLogistics"
     ],
     "characters": [
-      "C_lysa_renn",
-      "C_corin_bale",
-      "C_jalen_kesh"
+      "C_camille_dupree",
+      "C_desmond_creel"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Corin expands a maintenance layer and identifies a tug staged near Bastion Spire."
+        "panel": 1,
+        "action": "Desmond, lit up with the idea, holds a stubby metal toy-sized tug between finger and thumb over the desk. With his other hand he mimes pulling out one part and pushing in another.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "text": "The tug's current assignment links visually to a scheduled carrier launch."
+        "panel": 2,
+        "action": "Camille, at the left, puts her fingertip on the desk where he picked it up, beside a long carrier marker at Bastion's docks. Desmond, at the right, is already waving it away, still holding the tug.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
       },
       {
-        "text": "Jalen sees the conflict before Corin finishes."
+        "panel": 3,
+        "action": "What they're arguing about, at Bastion right now: a launch gallery as big as a stadium. A white and blue Fleet carrier fills it from end to end, and the real repair tug, stubby and orange, is nosed up under its bow with cables run out. All along the gallery floor crew in blue and white sit on their duffel bags in long loose groups, playing cards, sleeping, braiding hair, sharing fruit. Two small children wave at the ship from a balcony. Camille and Desmond aren't here.",
+        "dialogueIndices": []
       },
       {
-        "text": "The three cadets argue quietly while the real floor moves around them."
+        "panel": 4,
+        "action": "Back at the desk. Camille, at the left, looks at Desmond with her chin on her fist. Desmond sets the little tug down again exactly where he found it.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "montage",
+      "visualPriority": "The carrier and the thousands of people sitting on their bags. One small tug turns out to be holding up all of it.",
+      "readingFlow": "Upper left, upper right, down into the launch gallery, then the inset at the lower right.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, half the page width and a bit over a quarter of the page height."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right, the other half, ending a little lower than panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "The rest of the page with no border, off both sides and the bottom. The carrier's hull runs up on a slant from the lower left behind the bottom edges of panels 1 and 2."
+        },
+        {
+          "panel": 4,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Lower right corner, white border, over the shaded end of the gallery floor.",
+          "insetOf": 3
+        }
+      ],
+      "lettering": {
+        "strategy": "Desmond's long balloon fills the top of panel 1. Panel 3 has no words at all."
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.academy.corin.bale",
-        "text": "Maintenance tug here. Send it to the relay, verify the lane, reopen C-19."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "There's a repair tug, right here. When a relay quits, you pull the dead part and put in a new one. Send the tug, and C-19 opens again."
       },
       {
-        "handle": "@starsplit.academy.jalen.kesh",
-        "text": "That tug is committed."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "That tug's getting a carrier launched."
       },
       {
-        "handle": "@starsplit.academy.corin.bale",
-        "text": "Move the launch."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "The carrier can wait."
       },
       {
-        "handle": "@starsplit.academy.lysa.renn",
-        "text": "You just moved three thousand crew and a defense schedule."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "That's three thousand crew sitting on their bags. You didn't look, either."
       },
       {
-        "handle": "@starsplit.academy.corin.bale",
-        "text": "You moved medicine nine hours."
-      },
-      {
-        "handle": "@starsplit.academy.jalen.kesh",
-        "text": "Now we are finally mapping something."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "No. I saw a tug and got excited."
       }
     ],
-    "continuityFrom": "RFA_CW_I01_P15",
-    "unit": "PAGE",
-    "issue": 1,
-    "page": 16
+    "directionInline": [
+      {
+        "text": "Panel 3 is another place at the same moment, in clear daylight-white dock light, so it doesn't look like the traffic hall. No readable markings on the ship."
+      }
+    ],
+    "continuityFrom": "RFA_CW_I01_P15"
   },
   {
     "id": "RFA_CW_I01_P17",
-    "summary": "The professional routing team finds a third option through an overlooked maintenance spur, showing the cadets that the network's least prestigious infrastructure can become the most important route in a crisis.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 17,
+    "title": "Spur Six",
+    "summary": "While the cadets argued, the people who know the roads found a small one that was open.",
     "setting": "S_CoreSpireLogistics",
-    "region": "R_BastionSpire",
+    "region": "R_CoreWorlds",
     "factions": [
       "F_CoreCivil",
       "F_FleetLogistics"
     ],
     "characters": [
-      "C_lysa_renn",
-      "C_corin_bale",
-      "C_jalen_kesh",
-      "C_tomas_kade"
+      "C_camille_dupree",
+      "C_desmond_creel",
+      "C_core_spire_controller"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "On the live board, a thin maintenance spur flashes amber while sensors check it."
+        "panel": 1,
+        "action": "A technician with a gray braid stands at the top of the rolling ladder against the great board, high above the hall, one hand on the lamp she's just reset. From under her hand a single thin line has turned green. It leaves the road just before the red begins, dips around the dark gap and comes up at the far world. A small white ship marker has begun to slide along it. The lit strip at the foot of the board shows its one line of white letters.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "text": "A controller confirms the spur; its line turns verified green."
+        "panel": 2,
+        "action": "The Controller at the platform rail lifts one hand toward the ladder in thanks and speaks into his headset, his eyes on the tall glass. He lets out a breath.",
+        "dialogueIndices": [
+          1
+        ]
       },
       {
-        "text": "The medical route redraws through it without passing Meridian or consuming the Bastion tug."
+        "panel": 3,
+        "action": "The real medicine ship swings its nose around right outside the tall glass, engines lighting blue-white, and heads out along a narrow line of small green road lights. Its glow slides across the floor and up the galleries, where people have stopped to watch it go. At the side desk below, their backs to us, Camille on the left and Desmond on the right have turned from their copy. Desmond watches the ship. Camille points up at the thin green line, which is mirrored in the tall glass beside it.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
       },
       {
-        "text": "Tomas glances toward the cadets as the cargo starts moving again."
+        "panel": 4,
+        "action": "The two of them, faces to us now, Camille on the left. Camille speaks out of the corner of her mouth. Desmond takes it.",
+        "dialogueIndices": [
+          4
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "The white ship on its way, enormous in the glass, with the whole hall watching.",
+      "readingFlow": "Up the ladder on the left to the thin green line, across to the Controller, down to the ship, then the small inset.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Tall narrow panel on the left, a third of the page width and the full page height. The ladder runs all the way up it."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right, two thirds of the page width and under a quarter of the page height."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Right side beneath panel 2, two thirds of the page width, down to the bottom, running off the right and bottom edges."
+        },
+        {
+          "panel": 4,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Lower right corner of panel 3.",
+          "insetOf": 3
+        }
+      ],
+      "lettering": {
+        "strategy": "In panel 3 the two balloons sit above the students' heads, below the ship. The strip in panel 1 stays clear at the bottom.",
+        "reservedZone": "Dark floor of the hall in the lower part of panel 3"
+      }
+    },
     "dialogueInline": [
       {
         "speaker": "DISPLAY",
-        "text": "MAINTENANCE SPUR 6 — VERIFIED GREEN"
+        "text": "SPUR 6 OPEN"
       },
       {
-        "handle": "@starsplit.academy.tomas.kade",
-        "text": "Spur Six is clean. Move the medical transfer."
+        "handle": "@starsplit.core.spire.controller",
+        "text": "Spur Six is open. It's a service road. Send the medicine that way. They'll have it in an hour."
       },
       {
-        "handle": "@starsplit.academy.corin.bale",
+        "handle": "@starsplit.academy.camille.dupree",
         "text": "Where did that come from?"
       },
       {
-        "handle": "@starsplit.academy.jalen.kesh",
+        "handle": "@starsplit.academy.desmond.creel",
         "text": "Not Meridian."
       },
       {
-        "handle": "@starsplit.academy.lysa.renn",
-        "text": "Helpful."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Not a tug, either."
       }
     ],
-    "continuityFrom": "RFA_CW_I01_P16",
     "directionInline": [
-      "The Spur Six verification is the only readable status text on this page."
+      {
+        "text": "The new green line is thinner than every other road on the board. The only readable words are SPUR 6 OPEN on the strip."
+      }
     ],
-    "unit": "PAGE",
-    "issue": 1,
-    "page": 17
+    "continuityFrom": "RFA_CW_I01_P16"
   },
   {
     "id": "RFA_CW_I01_P18",
-    "summary": "Lysa discovers that the successful route was always documented; it was invisible only to the prestige map she had mistaken for the system itself.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 18,
+    "title": "You Draw It In",
+    "summary": "The road that worked was never on Camille's map. She hands Desmond the pen.",
     "setting": "S_CoreSpireLogistics",
-    "region": "R_BastionSpire",
+    "region": "R_CoreWorlds",
     "factions": [
       "F_CoreCivil",
       "F_FleetLogistics"
     ],
     "characters": [
-      "C_lysa_renn",
-      "C_corin_bale",
-      "C_jalen_kesh",
-      "C_tomas_kade"
+      "C_camille_dupree",
+      "C_desmond_creel",
+      "C_core_spire_controller"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Lysa pulls up their public-facing Core map beside the operations layer and sees that Spur Six is absent from the simplified view."
+        "panel": 1,
+        "action": "Camille holds her open notebook up beside the great board at arm's length, comparing them. The thin green road is there on the board and there's only blank paper on her page. The Controller, at the right, has come down from his platform with a cup in his hand.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
       },
       {
-        "text": "Tomas closes one alert and finally gives the cadets his full attention."
+        "panel": 2,
+        "action": "Camille, at the left, is still looking at the page, rattled. The Controller, at the right, takes a sip and says it kindly. Behind them two people from the floor laugh together and the board shows green again but for the one red road.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
       },
       {
-        "text": "Corin points to the maintenance layer, vindicated but thoughtful rather than triumphant."
+        "panel": 3,
+        "action": "Desmond sits on the desk edge with the little metal ship in his palm, turning it over, more annoyed with himself than with her.",
+        "dialogueIndices": [
+          4
+        ]
       },
       {
-        "text": "Jalen adds the thin spur to their own map."
+        "panel": 4,
+        "action": "Camille, at the left, holds out her pen and her open notebook to Desmond. He's looking at the pen, not at her, and his hand is just coming up to take it. Behind them the tall glass shows quiet space and one far-off green light.",
+        "dialogueIndices": [
+          5
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "quiet",
+      "visualPriority": "The pen and the notebook between the two of them. It's the first thing she's given him.",
+      "readingFlow": "The upper row left to right, the small panel stepping down at the left, then the large one.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, half the page width and a third of its height."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right, the same height, a little narrower, with white margin outside it."
+        },
+        {
+          "panel": 3,
+          "role": "quiet",
+          "scale": "small",
+          "placement": "Middle left, a third of the page width, starting under panel 1 and ending two thirds of the way down."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower right, with no border. It starts beside panel 3, widens under it to the full page width and fades to white at the lower left."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "White around panel 4",
+          "purpose": "quiet around the gesture, to slow the page down"
+        }
+      ],
+      "lettering": {
+        "strategy": "Camille's last balloon sits high in panel 4 at the left, well away from the two hands.",
+        "reservedZone": "Plain dark glass in panel 4"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.academy.lysa.renn",
-        "text": "Why is that not on the Core atlas?"
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "That road isn't on my map."
       },
       {
-        "handle": "@starsplit.academy.tomas.kade",
-        "text": "It is on the operations atlas."
+        "handle": "@starsplit.core.spire.controller",
+        "text": "It's on mine."
       },
       {
-        "handle": "@starsplit.academy.lysa.renn",
-        "text": "Not the one everyone sees."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "I copied every line off the one in our classroom."
       },
       {
-        "handle": "@starsplit.academy.tomas.kade",
-        "text": "Nobody puts maintenance spurs on monuments."
+        "handle": "@starsplit.core.spire.controller",
+        "text": "That one's for visitors."
       },
       {
-        "handle": "@starsplit.academy.jalen.kesh",
-        "text": "Maybe they should."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I learned to fly on a road like that, and I never thought to look for one."
       },
       {
-        "handle": "@starsplit.academy.tomas.kade",
-        "text": "Maybe cadets should learn there is more than one map."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Here. You draw it in. I'd make it too neat."
       }
     ],
-    "continuityFrom": "RFA_CW_I01_P17",
-    "unit": "PAGE",
-    "issue": 1,
-    "page": 18
+    "continuityFrom": "RFA_CW_I01_P17"
   },
   {
     "id": "RFA_CW_I01_P19",
-    "summary": "Back at the Academy, the group's single assignment has become three incompatible but defensible maps: civic movement, repair capacity, and survival supply.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 19,
+    "title": "Three Maps",
+    "summary": "Whitaker asked for one map and got three, and one of them goes all the way to his coat hook.",
     "setting": "S_AcademyCartography",
     "region": "R_BastionSpire",
     "factions": [
       "F_RFAcademy"
     ],
     "characters": [
-      "C_aven_teral",
-      "C_lysa_renn",
-      "C_corin_bale",
-      "C_jalen_kesh"
+      "C_leon_whitaker",
+      "C_camille_dupree",
+      "C_desmond_creel"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Three distinct student maps fill the wall: Lysa's civic/passenger network, Corin's repair and maintenance network, Jalen's food and supply network."
+        "panel": 1,
+        "action": "Whitaker comes in at the classroom door in afternoon light with his overcoat over his arm. He's stopped short, looking past us at the wall.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "text": "Aven walks slowly across them while the cadets stand beneath their own work."
+        "panel": 2,
+        "action": "The whole long wall. Three big hand-drawn maps are pinned up in a row over the right half of the printed map, leaving big Meridian uncovered: a neat one in fine blue lines, a loose one in heavy black strokes, and one in several colors that didn't fit its sheet. More sheets are taped to that one, end to end, off the edge of the printed map and across the bare wall to the row of hooks at the far right. Camille stands on a chair by the first of them, pressing in a last pin. Desmond is at the far right by the door, holding a roll of tape in his teeth. Whitaker isn't in this picture.",
+        "dialogueIndices": [
+          1
+        ]
       },
       {
-        "text": "Lysa looks mildly annoyed at the assignment's impossible wording."
+        "panel": 3,
+        "action": "Whitaker at the row of hooks. The last sheet is punched right through onto the hook nearest the map. He's lifted his coat to hang it up and has nowhere to put it.",
+        "dialogueIndices": [
+          2
+        ]
       },
       {
-        "text": "Aven turns back to the class."
+        "panel": 4,
+        "action": "Camille, at the left, runs one hand along the taped sheets as she explains. Desmond, at the right, has the tape around his wrist like a bracelet. Whitaker stands behind them, the coat back over his arm, reading the last sheet closely.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "open",
+      "visualPriority": "The paper trail that leaves the map and crosses the bare wall to the hook.",
+      "readingFlow": "Whitaker at the upper left, then along the wall from left to right to the hooks, down to Whitaker and his coat, then the last panel.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper left, two fifths of the page width, with white space to its right."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Full width and nearly half the page height, no border, off both side edges. Its top rises into the white space beside panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, two fifths of the page width, a little taller than panel 4 so the coat hangs down full length."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, three fifths of the page width."
+        }
+      ],
+      "lettering": {
+        "strategy": "Camille's balloon in panel 2 is at the upper left, over the plain upper field of the printed map."
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.academy.aven.teral",
-        "text": "Which map is wrong?"
+        "handle": "@starsplit.leon.whitaker",
+        "text": "I asked for one map. This is three."
       },
       {
-        "handle": "@starsplit.academy.lysa.renn",
-        "text": "All of them."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "We tried to make it one. Every time we did, something that mattered fell off."
       },
       {
-        "handle": "@starsplit.academy.aven.teral",
-        "text": "No."
+        "handle": "@starsplit.leon.whitaker",
+        "text": "It does that. Why is this one on my coat hook?"
       },
       {
-        "handle": "@starsplit.academy.aven.teral",
-        "text": "Worse."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "That's the food. The grain comes from over there."
       },
       {
-        "handle": "@starsplit.academy.aven.teral",
-        "text": "All of them are useful."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "She ran out of paper."
       }
     ],
-    "continuityFrom": "RFA_CW_I01_P18",
-    "unit": "PAGE",
-    "issue": 1,
-    "page": 19
+    "directionInline": [
+      {
+        "text": "It's the same hook Desmond touched that morning, the one nearest the map. The hand-drawn maps have no readable words. Each one is centered on something different: the neat blue one on Meridian, the heavy black one on Bastion's docks with one thin green road drawn in, the colored one on nothing."
+      }
+    ]
   },
   {
     "id": "RFA_CW_I01_P20",
-    "summary": "Aven names the real lesson: a map is an answer to a question, and danger begins when one useful answer becomes the unquestioned picture of the whole civilization.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 20,
+    "title": "A Good Map",
+    "summary": "Whitaker would use all three, and he's kinder to the old map than Camille expects.",
     "setting": "S_AcademyCartography",
     "region": "R_BastionSpire",
     "factions": [
       "F_RFAcademy"
     ],
     "characters": [
-      "C_aven_teral",
-      "C_lysa_renn",
-      "C_corin_bale",
-      "C_jalen_kesh"
+      "C_leon_whitaker",
+      "C_camille_dupree",
+      "C_desmond_creel"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Aven overlays the three student maps so their centers visibly fail to coincide."
+        "panel": 1,
+        "action": "Whitaker walks along the three hand-drawn maps with his overcoat over his arm, rapping each with a knuckle. He's at the last and longest of them now. Camille and Desmond follow a step behind, watching his hand.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "text": "Lysa looks back at the original Meridian-centered map from the morning."
+        "panel": 2,
+        "action": "Desmond has stepped back and looks the other way along the wall, past the hand-drawn sheets, at the big printed Meridian.",
+        "dialogueIndices": [
+          1
+        ]
       },
       {
-        "text": "Jalen folds his arms, considering how often maps arrive with authority already attached."
+        "panel": 3,
+        "action": "From below: Whitaker with his palm on the great printed Meridian, where Camille had hers that morning. There are faint worn patches in the ink around it, where years of hands have done the same. He's looking at the map with some affection.",
+        "dialogueIndices": [
+          2
+        ]
       },
       {
-        "text": "Corin sees maintenance lines nearly disappear beneath the prettier layers."
+        "panel": 4,
+        "action": "Camille, at the left, perched on the end of the long table with her arms folded, sticks up for home. Whitaker, at the right, smiles for the first time that day. Desmond sits on a chair between them, looking from one to the other.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "Whitaker's hand on the worn spot. A lot of people have pointed at Meridian.",
+      "readingFlow": "Upper left, the small panel under it, then the tall panel on the right, then along the bottom.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, half the page width and a bit over a third of the page height."
+        },
+        {
+          "panel": 2,
+          "role": "quiet",
+          "scale": "small",
+          "placement": "Under panel 1, the same width and shallower."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Tall panel on the right, half the page width, from the top to two thirds down, running off the top and right."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom third, pulled in from the left margin and running off the right edge."
+        }
+      ],
+      "lettering": {
+        "strategy": "Whitaker's long balloon in panel 3 is above his head and to the left, clear of the hand and the worn spot.",
+        "reservedZone": "Dark blue map field above Whitaker in panel 3"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.academy.aven.teral",
-        "text": "A map is an answer."
+        "handle": "@starsplit.leon.whitaker",
+        "text": "This one's for passengers. This one's for repairs. This one's for food. I'd use all three."
       },
       {
-        "handle": "@starsplit.academy.aven.teral",
-        "text": "Passenger map. Repair map. Food map. Each answers a different question."
-      },
-      {
-        "handle": "@starsplit.academy.jalen.kesh",
+        "handle": "@starsplit.academy.desmond.creel",
         "text": "And the one with Meridian in the middle?"
       },
       {
-        "handle": "@starsplit.academy.aven.teral",
-        "text": "A useful answer that learned to call itself the question."
+        "handle": "@starsplit.leon.whitaker",
+        "text": "Somebody drew that to show people how to get to Meridian. After a while everybody thought it was a picture of the Core."
       },
       {
-        "handle": "@starsplit.academy.lysa.renn",
-        "text": "That sounds unfair to Meridian."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "That's a little unfair to Meridian."
       },
       {
-        "handle": "@starsplit.academy.aven.teral",
-        "text": "Good. Defend it."
+        "handle": "@starsplit.leon.whitaker",
+        "text": "It's a good map. It's how I got here."
       }
     ],
-    "continuityFrom": "RFA_CW_I01_P19",
-    "unit": "PAGE",
-    "issue": 1,
-    "page": 20
+    "continuityFrom": "RFA_CW_I01_P19"
   },
   {
     "id": "RFA_CW_I01_P21",
-    "summary": "For the final exercise, Aven gives the cadets one guaranteed corridor crossing and three urgent claims on it—medicine, repair capability, and evacuation—forcing them to choose what continuity means in practice.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 21,
+    "title": "One Crossing",
+    "summary": "Medicine, parts or people. Only one gets across, and there isn't a clever way out.",
     "setting": "S_AcademyCartography",
     "region": "R_BastionSpire",
     "factions": [
       "F_RFAcademy"
     ],
     "characters": [
-      "C_aven_teral",
-      "C_lysa_renn",
-      "C_corin_bale",
-      "C_jalen_kesh"
+      "C_leon_whitaker",
+      "C_camille_dupree",
+      "C_desmond_creel"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Aven replaces the map with three clean visual case tiles: medical cargo, relay-control parts, and civilian evacuees, all converging on one safe green crossing before a predicted closure."
+        "panel": 1,
+        "action": "Whitaker takes three big cards from the drawer of the long table. The two cadets are coming over to it, Desmond pulling out a chair. The three hand-drawn maps are still up on the wall behind them.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "text": "He places a physical decision slate on the desk in front of the three cadets."
+        "panel": 2,
+        "action": "Looking straight down at the bare table. Whitaker's two hands are laying the last of three large painted picture cards in a row. The first shows a white medicine case. The second shows an open crate of machine parts. The third, just coming down, shows a crowd of families with bags, holding children and looking out at us. The heads of Camille, left, and Desmond, right, lean in from the bottom edge.",
+        "dialogueIndices": [
+          1
+        ]
       },
       {
-        "text": "Lysa reads the manifests twice."
+        "panel": 3,
+        "action": "Desmond, at the left, has looked up from the cards, hopeful. Whitaker, at the right, looks straight back at him and doesn't soften it.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
       },
       {
-        "text": "Corin and Jalen realize there is no hidden fourth route this time."
+        "panel": 4,
+        "action": "A blank sheet of paper on the table with Camille's pen on top of it. Whitaker's fingers have just slid it into the space between the two cadets. His face is at the top of the panel, waiting.",
+        "dialogueIndices": [
+          4
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "freeform",
+      "visualPriority": "The three cards, big enough to look into, and the faces on the third one.",
+      "readingFlow": "Upper left, down into the three cards from left to right, then lower left and lower right.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper left, about half the page width and a fifth of the page height."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The middle half of the page at full width. The cards are tall and tilted a little, and the third one breaks out over the lower border."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, half the page width."
+        },
+        {
+          "panel": 4,
+          "role": "quiet",
+          "scale": "small",
+          "placement": "Lower right, narrower and set lower, under the corner of the third card."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "White space at the upper right, beside panel 1",
+          "purpose": "a pause before the cards come down"
+        }
+      ],
+      "lettering": {
+        "strategy": "Whitaker's long balloon goes in three joined parts across the top of panel 2, one above each card as he names it.",
+        "reservedZone": "Bare tabletop above the cards in panel 2"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.academy.aven.teral",
-        "text": "One guaranteed crossing."
+        "handle": "@starsplit.leon.whitaker",
+        "text": "Here's one more. A road's about to close, and there's time for one safe crossing."
       },
       {
-        "handle": "@starsplit.academy.aven.teral",
-        "text": "Medicine for a clinic. Relay parts that may reopen two routes tomorrow. Forty-eight civilians who can evacuate now."
+        "handle": "@starsplit.leon.whitaker",
+        "text": "You've got medicine for a clinic. You've got relay parts that could open two more roads by tomorrow. And you've got forty-eight people who need to get out. Only one of them crosses."
       },
       {
-        "handle": "@starsplit.academy.aven.teral",
-        "text": "One crosses first."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "And there's no service road this time."
       },
       {
-        "handle": "@starsplit.academy.corin.bale",
-        "text": "There is no maintenance spur."
+        "handle": "@starsplit.leon.whitaker",
+        "text": "No. I looked."
       },
       {
-        "handle": "@starsplit.academy.aven.teral",
-        "text": "There is always a moment when the clever answer runs out."
-      },
-      {
-        "handle": "@starsplit.academy.aven.teral",
-        "text": "Sign your decision."
+        "handle": "@starsplit.leon.whitaker",
+        "text": "Both of you sign it."
       }
     ],
-    "continuityFrom": "RFA_CW_I01_P20",
     "directionInline": [
-      "Do not invent manifest labels or statistics beyond the exact dialogue. The three choices should be visually clear through objects and people, not extra text."
+      {
+        "text": "The cards are ordinary painted cards with no words or numbers on them."
+      }
     ],
-    "unit": "PAGE",
-    "issue": 1,
-    "page": 21
+    "continuityFrom": "RFA_CW_I01_P20"
   },
   {
     "id": "RFA_CW_I01_P22",
-    "summary": "The cadets stop searching for a symbolic winner and build a network response: prioritize repair parts while using the Core's reserves and prestige capacity to mitigate the human costs elsewhere.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 22,
+    "title": "Both Names",
+    "summary": "They argue it out across the table and sign one page, and Desmond takes the job of telling the people who have to wait.",
     "setting": "S_AcademyCartography",
     "region": "R_BastionSpire",
     "factions": [
       "F_RFAcademy"
     ],
     "characters": [
-      "C_aven_teral",
-      "C_lysa_renn",
-      "C_corin_bale",
-      "C_jalen_kesh"
+      "C_leon_whitaker",
+      "C_camille_dupree",
+      "C_desmond_creel"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "The cadets argue around the decision slate, no one sitting now."
+        "panel": 1,
+        "action": "Desmond is on his feet on the left side of the table, both hands flat on it, leaning across. The card with the families is under one of his hands.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "text": "Jalen taps the medicine case; Corin points to the relay parts; Lysa studies the wider map instead of either object."
+        "panel": 2,
+        "action": "Camille is on her feet on the right side, facing him and just as far forward. One hand holds down the card with the crate of parts. The other points back at Meridian on the wall behind her.",
+        "dialogueIndices": [
+          1
+        ]
       },
       {
-        "text": "Lysa begins moving resource markers from Meridian and a ceremonial Fleet launch into the plan."
+        "panel": 3,
+        "action": "Both of them across the table. Desmond, at the left, has picked up the card with the families and holds it out so she has to look at it. Camille, at the right, does look. With her free hand she slides little ships folded from notebook paper in beside it, one after another.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
       },
       {
-        "text": "All three lean over the slate and sign the same decision."
-      },
-      {
-        "text": "Aven reads it without giving them an easy smile."
+        "panel": 4,
+        "action": "The signed page lies in front, large, on the table: two handwritten names under a few unreadable lines, one small and exact, one loose and slanting. Behind it Whitaker, at the left, leans on his knuckles and asks. Desmond, at the right, answers with the pen still in his hand, not looking up. Camille, beside Desmond, has turned to watch him.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "grid",
+      "visualPriority": "The two of them face to face over the table, each filling half the page's width.",
+      "readingFlow": "Desmond, then Camille across the slanted gutter, then lower left and lower right.",
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Upper left, half the page width and half the page height. Its right border is a slanted gutter that follows the line of the table."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Upper right, the mirror of panel 1 across the slanted gutter, the same size."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, slightly less than half the page width."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, slightly wider, with the signed page breaking out over the bottom border."
+        }
+      ],
+      "lettering": {
+        "strategy": "Camille's long balloon goes in three joined parts down the outer right edge of panel 2, behind her. Desmond's is upper left in panel 1. Whitaker speaks first in panel 4.",
+        "reservedZone": "Upper and outer edges of panels 1 and 2"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.academy.jalen.kesh",
-        "text": "People are waiting on the medicine."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Take the people. I'm not telling forty-eight of them they lost to a box of parts."
       },
       {
-        "handle": "@starsplit.academy.corin.bale",
-        "text": "If the relay stays dead, more people wait tomorrow."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Those parts could open two roads by tomorrow, and there are a lot more than forty-eight people stuck out there. The clinic gets medicine out of Meridian's own stock, the long way around. Meridian's going to hate that. I'll tell them myself."
       },
       {
-        "handle": "@starsplit.academy.lysa.renn",
-        "text": "Relay parts first."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "And the forty-eight sit there all night?"
       },
       {
-        "handle": "@starsplit.academy.jalen.kesh",
-        "text": "Lysa—"
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "They don't get left by themselves. Take the escort ships off the parade launch and park them alongside until morning."
       },
       {
-        "handle": "@starsplit.academy.lysa.renn",
-        "text": "Pull Meridian's reserve stock for the clinic. Delay the ceremonial launch and use its escort capacity for the evacuation."
+        "handle": "@starsplit.leon.whitaker",
+        "text": "Who tells the forty-eight?"
       },
       {
-        "handle": "@starsplit.academy.jalen.kesh",
-        "text": "You are spending Core privilege."
-      },
-      {
-        "handle": "@starsplit.academy.lysa.renn",
-        "text": "Yes. That's what it's for."
-      },
-      {
-        "handle": "@starsplit.academy.aven.teral",
-        "text": "Sign it."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I will."
       }
     ],
-    "continuityFrom": "RFA_CW_I01_P21",
-    "unit": "PAGE",
-    "issue": 1,
-    "page": 22
+    "directionInline": [
+      {
+        "text": "The only readable writing in the picture is the two signatures in panel 4: Camille Dupree and Desmond Creel."
+      }
+    ],
+    "continuityFrom": "RFA_CW_I01_P21"
   },
   {
     "id": "RFA_CW_I01_P23",
-    "summary": "On the ferry after class, Meridian still looks like the center; the difference is that the cadets now recognize the viewpoint built into that impression.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 23,
+    "title": "From Here",
+    "summary": "On the ferry that evening Meridian still looks like the center, and they realize what they forgot to ask.",
     "setting": "S_MeridianFerry",
     "region": "R_Meridian",
     "factions": [
-      "F_RFAcademy"
+      "F_CoreCivil"
     ],
     "characters": [
-      "C_lysa_renn",
-      "C_corin_bale",
-      "C_jalen_kesh"
+      "C_camille_dupree",
+      "C_desmond_creel"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Quiet evening ferry panel: Meridian glows through the observation glass, still visually enormous and beautiful."
+        "panel": 1,
+        "action": "The evening ferry, almost empty, its lamps turned low. Camille and Desmond sit side by side facing the big window, Camille on the left, with the three maps spread across both their laps and one long tail of taped sheets running off down the seats. Meridian is bright in the glass, and around it hang other lights: stations, ships, small far worlds.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
       },
       {
-        "text": "The three cadets sit together with their now-crowded multi-layer map between them."
+        "panel": 2,
+        "action": "Looking down on the maps in their laps. Camille's finger has stopped in a blank space on one of them.",
+        "dialogueIndices": [
+          2
+        ]
       },
       {
-        "text": "Lysa looks from the planet to the map."
+        "panel": 3,
+        "action": "Desmond, head back against the seat, turned toward her. He's tired and pleased.",
+        "dialogueIndices": [
+          3
+        ]
       },
       {
-        "text": "Final wide panel pulls back enough to show other orbital lights and route nodes around Meridian rather than isolating it as the only meaningful object."
+        "panel": 4,
+        "action": "From outside, in space. The little ferry goes by with its one long lit window, and in it are two small figures, Camille on the left and Desmond on the right, heads together over the paper. Meridian is off to one side now, no longer in the middle of the picture. Lights are strung out in every direction, near and far, as far as we can see.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "quiet",
+      "visualPriority": "The last picture: a small lit window among a great many lights, with Meridian only one of them.",
+      "readingFlow": "The seats at the top, two small panels, then out into space.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, three quarters of the page width and a quarter of the page height."
+        },
+        {
+          "panel": 2,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Under panel 1 at the left, half the page width."
+        },
+        {
+          "panel": 3,
+          "role": "quiet",
+          "scale": "small",
+          "placement": "Beside panel 2 at the right, starting a little higher and reaching out past the right end of panel 1."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The lower half of the page with no border, off the sides and the bottom. Meridian is at the far left edge, partly cut off, and the ferry is right of center."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "Dark space all through panel 4",
+          "purpose": "the scattered lights, so they read one by one"
+        }
+      ],
+      "lettering": {
+        "strategy": "In panel 4 the two balloons sit in dark space above the ferry, tails pointing to the lit window, Camille's first.",
+        "reservedZone": "Dark space above the ferry in panel 4"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.academy.lysa.renn",
+        "handle": "@starsplit.academy.camille.dupree",
         "text": "It still looks like the center."
       },
       {
-        "handle": "@starsplit.academy.corin.bale",
+        "handle": "@starsplit.academy.desmond.creel",
         "text": "From here."
       },
       {
-        "handle": "@starsplit.academy.jalen.kesh",
-        "text": "Tomorrow we draw it from somewhere else."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Whitaker's world isn't on any of these. We drew three maps and never asked him where he's from."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "We'll ask him tomorrow. We can draw it from there."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "And after that, from the coat hook."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "You'll need more paper."
       }
-    ],
-    "continuityFrom": "RFA_CW_I01_P22",
-    "unit": "PAGE",
-    "issue": 1,
-    "page": 23
+    ]
   },
   {
     "id": "RFA_CW_I01_P24",
-    "summary": "Closing Academy teaser converts the lesson into the next problem: safe corridors are scarce civic capacity, and allocation determines who moves and who waits.",
-    "setting": "S_AcademyCartography",
-    "region": "R_BastionSpire",
-    "factions": [
-      "F_RFAcademy"
-    ],
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 24,
+    "title": "Next Lecture",
+    "summary": "One ship gets the safe road and another one waits.",
+    "settingText": "Open space outside a station in the Core, at the start of a safe road marked by two lines of small beacon lights. Deep blue, clean and clear, with a scatter of stars.",
+    "region": "R_CoreWorlds",
+    "factions": [],
     "characters": [],
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Single full-page editorial/Academy teaser. Use a clean network image with several equally weighted Core nodes joined by verified green corridors; no node should visually dominate the page as an obvious universal center."
-      },
-      {
-        "text": "Reserve strong negative space for the exact teaser copy. This is back-matter framing, not an additional character scene."
+        "panel": 1,
+        "action": "Open space at the mouth of a road. On the right, one small freighter is already sailing off down a long double line of green road lights that narrows into the distance. On the left, nearer to us, a second ship just like it hangs still, its nose at a single red light. There are people at its lit windows, watching the other one go.",
+        "dialogueIndices": [
+          0,
+          1,
+          2,
+          3
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "splash",
+      "visualPriority": "The two matching ships: one leaving on green, the other stopped at red with people at the windows.",
+      "readingFlow": "The lettering at the top, down to the waiting ship at the left, along the green lights to the one that's going, then the last line at the foot of the page.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "One full-bleed picture. The upper two fifths is plain deep blue space for the lettering. The waiting ship is large at the lower left, and the green road runs from the lower middle up to the right."
+        }
+      ],
+      "lettering": {
+        "strategy": "All four captions are set as clean page lettering, not balloons. The first is small, the second is the large title, the third is a sentence under it, all in the upper dark space. The fourth is small, at the foot of the page.",
+        "reservedZone": "Plain deep blue space in the upper two fifths"
+      }
+    },
     "dialogueInline": [
       {
         "speaker": "CAPTION",
@@ -1340,22 +2665,17 @@
       },
       {
         "speaker": "CAPTION",
-        "text": "A safe route is not just geometry."
+        "text": "Every time one ship gets a safe road, another one waits."
       },
       {
         "speaker": "CAPTION",
-        "text": "It is time, food, medicine, trade, authority—and the decision that someone else will wait."
-      },
-      {
-        "speaker": "CAPTION",
-        "text": "Rex Fleet Academy: The Core Worlds continues."
+        "text": "NEXT: DOCTRINE OF MANY CROWNS"
       }
     ],
     "directionInline": [
-      "Treat all CAPTION entries as exact integrated editorial typography, not speech balloons. No other readable environmental text."
-    ],
-    "unit": "PAGE",
-    "issue": 1,
-    "page": 24
+      {
+        "text": "The four captions are the only readable words. This is a teaser page, not a scene: the two cadets aren't in it."
+      }
+    ]
   }
 ]

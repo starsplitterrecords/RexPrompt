@@ -1,25 +1,95 @@
 [
   {
     "id": "RFAPL_I01_P01",
-    "summary": "The first Physics of the Lattice lecture opens with an apparently childish question—what is the shortest path between two points?—and Tomas answers too quickly.",
-    "setting": "S_AcademyLectureHall",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 1,
+    "title": "The License Flight",
+    "summary": "Desmond, Camille and Amadi board the training ship for his license flight.",
+    "setting": "S_TrainingBay",
     "region": "R_CoreAcademy",
     "factions": [
       "F_RexFleetAcademy"
     ],
     "characters": [
-      "C_SeraKade",
-      "C_TomasRhee",
-      "C_MiraSen",
-      "C_JoVale",
-      "C_KellanAru"
+      "C_desmond_creel",
+      "C_camille_dupree",
+      "C_joyce_amadi"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Full-width opening view of the Academy lecture hall with Kade alone on the demonstration floor and the four cadets scattered among the front rows.",
-      "Kade places two small points of light into the empty volumetric plotting space, nothing else.",
-      "Close on Tomas, already half-smiling because the question seems beneath the room.",
-      "End on Kade looking at him rather than the display."
+      {
+        "panel": 1,
+        "action": "A tall view up the boarding ramp, which rises from the bottom left to the ship's open side hatch at the upper right. Amadi stands at the foot of the ramp at the lower left, speaking up to the other two. Camille is a third of the way up with a rolled paper chart under her arm. Desmond is already past halfway, flight jacket on, walking backward to grin down at them. Technicians and other small ships in daylight behind.",
+        "dialogueIndices": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Desmond at the top of the ramp, one hand flat on the frame of the hatch as if the ship were already his, looking down at Amadi, who is out of the picture.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Amadi walking up the ramp, patting the buttoned chest pocket of her uniform. The clip of a pen shows at its edge. She doesn't smile, but she's enjoying this.",
+        "dialogueIndices": [
+          4
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Camille ducks through the hatch past Desmond, turning her shoulder so the rolled chart clears him, and speaks back toward Amadi. Desmond, squeezed against the hatch frame, looks at the ceiling.",
+        "dialogueIndices": [
+          5
+        ]
+      }
     ],
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "The long climb of the ramp into the little ship; Desmond is already ahead of everybody.",
+      "readingFlow": "Down the tall left picture from the captions to Amadi, then down the three small panels on the right.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Tall panel filling the left three-fifths of the page from top to bottom."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top of the narrow right column, about a third of its height."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Middle of the right column, directly under panel 2."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom of the right column, finishing level with the foot of panel 1."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "upper left of panel 1, open hangar roof and sky",
+          "purpose": "title captions"
+        }
+      ],
+      "lettering": {
+        "strategy": "Title captions stacked in the open hangar air at the top left of panel 1; Amadi's balloon low and left, beside her. In the right column one balloon sits at the top of each panel."
+      }
+    },
     "dialogueInline": [
       {
         "speaker": "CAPTION",
@@ -27,1033 +97,2636 @@
       },
       {
         "speaker": "CAPTION",
-        "text": "ISSUE ONE — THE SHORTEST PATH"
+        "text": "ISSUE ONE: THE SHORTEST PATH"
       },
       {
-        "handle": "@starsplit.sera.kade",
-        "text": "Shortest path between two points?"
+        "handle": "@starsplit.joyce.amadi",
+        "text": "Desmond flies. Camille plots, and tells him where he's going."
       },
       {
-        "handle": "@starsplit.tomas.rhee",
-        "text": "Straight line."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "And if I get us to the last beacon and back without a scratch, you sign my license."
       },
       {
-        "handle": "@starsplit.sera.kade",
-        "text": "Good. Now forget it."
+        "handle": "@starsplit.joyce.amadi",
+        "text": "I've got it in my pocket. I brought a pen."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "He can't put in for survey pilot without it. It's all I've heard about since breakfast."
       }
     ],
     "directionInline": [
-      "Treat the title copy as integrated editorial typography, not environmental signage. The joke lands because Kade is matter-of-fact, not theatrical."
-    ],
-    "promptIncludeFactions": true
+      {
+        "text": "The two title captions are clean printed title lettering in white boxes, the series title larger than the issue title. Desmond keeps his flight jacket on for the whole book."
+      }
+    ]
   },
   {
     "id": "RFAPL_I01_P02",
-    "summary": "Kade draws the straight coordinate-space answer, then adds a second route that looks longer on the diagram but represents less Lattice distance.",
-    "setting": "S_AcademyLectureHall",
-    "region": "R_CoreAcademy",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 2,
+    "title": "Right Down the Middle",
+    "summary": "The ship flies exactly on the line of green lights while huge freighters use the whole road.",
+    "setting": "S_ShipOnGreenRoad",
+    "region": "R_PublicCorridor",
     "factions": [
+      "F_BHA",
       "F_RexFleetAcademy"
     ],
     "characters": [
-      "C_SeraKade",
-      "C_TomasRhee",
-      "C_MiraSen"
+      "C_desmond_creel",
+      "C_camille_dupree",
+      "C_joyce_amadi"
     ],
-    "continuityFrom": "RFAPL_I01_P01",
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Two lights remain fixed while a straight white line appears between them.",
-      "A second pale-green path bows far away from the straight line in ordinary coordinates.",
-      "Mira leans forward, studying the relation between the two paths instead of Kade.",
-      "Tomas points at the visibly longer curve."
+      {
+        "panel": 1,
+        "action": "Outside, seen from behind and a little above. The tiny white and blue ship sits exactly on the single line of small green lamps, which runs away up the page into the distance. Enormous freighters in worn red, blue, yellow and gray paint are spread far out to the left and right, with a great deal of empty black space between them and the lamps. Desmond's voice comes from the ship.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "In the cabin, from behind the seats. Desmond sits very upright in the left seat with both hands on the stick. Camille lounges in the right seat, chart open on her knees, and tips her head toward all the empty space outside the glass. Amadi's gray-threaded curls and shoulder are at the near edge.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Camille, close, looking sideways at Desmond's hands with a straight face.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Desmond in front and Amadi behind him, from the front glass. He doesn't take his eyes off the lights. She looks out of the side of the glass at a passing freighter.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
+      }
     ],
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "The size of the road: one tiny ship glued to the lights with giants spread out wide around it.",
+      "readingFlow": "Enter at the ship's first balloon, follow the lights down to the cabin, then the two small panels at lower right.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Full page, running to every edge; the ship just above the middle, the freighters left and right in the upper two-thirds."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "large",
+          "placement": "Wide inset across the lower left, a little more than half the page wide.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Small inset at the lower right, above panel 4 and level with the top of panel 2.",
+          "insetOf": 1
+        },
+        {
+          "panel": 4,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Bottom right corner, directly under panel 3, as wide as panel 3 and finishing level with panel 2.",
+          "insetOf": 1
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "black space between the ship and the freighters",
+          "purpose": "shows how wide the road is"
+        }
+      ],
+      "lettering": {
+        "strategy": "Balloon 1 tails to the ship in the black space at the upper left. Inset balloons stay inside their insets, clear of faces."
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.tomas.rhee",
-        "text": "That is longer."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Right down the middle."
       },
       {
-        "handle": "@starsplit.sera.kade",
-        "text": "On this picture."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "This road's built for freighters. You could fly it sideways."
       },
       {
-        "handle": "@starsplit.mira.sen",
-        "text": "Not in the Lattice?"
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I like the middle."
       },
       {
-        "handle": "@starsplit.sera.kade",
-        "text": "Now we can start."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "You're flying like there's a full glass of water on the dashboard."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "That's how you get a license."
+      },
+      {
+        "handle": "@starsplit.joyce.amadi",
+        "text": "The middle usually works."
       }
     ],
     "directionInline": [
-      "The display is geometric and visual; do not fill it with equations or labels."
+      {
+        "text": "The green comes from the lamps only. No green tube, haze or walls around the road."
+      }
     ]
   },
   {
     "id": "RFAPL_I01_P03",
-    "summary": "Kade strips away the common tunnel metaphor: a corridor is a changing relationship between places, not a tube punched through another dimension.",
-    "setting": "S_AcademyLectureHall",
-    "region": "R_CoreAcademy",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 3,
+    "title": "What Are You Following?",
+    "summary": "Amadi asks what Desmond is following and doesn't like the answer.",
+    "setting": "S_ShipOnGreenRoad",
+    "region": "R_PublicCorridor",
+    "factions": [
+      "F_BHA",
+      "F_RexFleetAcademy"
+    ],
     "characters": [
-      "C_SeraKade",
-      "C_JoVale",
-      "C_KellanAru"
+      "C_desmond_creel",
+      "C_camille_dupree",
+      "C_joyce_amadi"
     ],
-    "continuityFrom": "RFAPL_I01_P02",
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "The two points become tiny star systems; the bowed path changes shape as Kade rotates the model.",
-      "Jo watches a measurement trace rather than the pretty route.",
-      "Kellan folds his arms as the model shortens without either endpoint moving.",
-      "Close on Kade deleting a stylized tunnel icon that a cadet has called up."
+      {
+        "panel": 1,
+        "action": "In the cabin from the side. Amadi, at the left behind the seats, has leaned forward with her forearms on the back of Desmond's seat. Desmond, at the right, answers without turning around.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Camille looks up from the chart on her knees. One green lamp goes by outside the glass beside her.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Desmond, one hand on the stick, flicks the glass of a round gauge with a fingernail, remembering worse ones. He's easy about it, half smiling.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Very close on Amadi, looking past us at the back of Desmond's head. A band of green light from a passing lamp slides over the scar through her left eyebrow. The rest of her face is in plain white cabin light. She isn't angry.",
+        "dialogueIndices": [
+          4
+        ]
+      }
     ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "Amadi's face at the end, with the green light going over the scar.",
+      "readingFlow": "Across the top two panels, down into Desmond's narrow panel at the left, then right to Amadi.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, nearly two-thirds of the page wide and a third of its height."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right, the remaining third of the width, level with panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Tall narrow panel on the left under panel 1, a third of the page wide, running to the bottom."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower right, two-thirds of the page wide and two-thirds of its height, running off the bottom and right edges."
+        }
+      ],
+      "lettering": {
+        "strategy": "Balloons at the top of panels 1 and 2. Desmond's long balloon fills the upper half of panel 3 above his head. In panel 4 one small balloon low on the left, clear of the eyebrow."
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.sera.kade",
-        "text": "A corridor is not a tunnel."
+        "handle": "@starsplit.joyce.amadi",
+        "text": "What are you following?"
       },
       {
-        "handle": "@starsplit.jo.vale",
-        "text": "No walls."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "The road."
       },
       {
-        "handle": "@starsplit.sera.kade",
-        "text": "No fixed inside."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "He's following the lights."
       },
       {
-        "handle": "@starsplit.kellan.aru",
-        "text": "So what are we flying through?"
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Same thing. Half the gauges were dead in every ship I learned on. You found a light and you flew at it."
       },
       {
-        "handle": "@starsplit.sera.kade",
-        "text": "A relationship."
+        "handle": "@starsplit.joyce.amadi",
+        "text": "That's killed people."
       }
     ],
     "directionInline": [
-      "Make the concept legible through changing geometry, not lecture-wall prose."
-    ]
+      {
+        "text": "The humor stops at the last panel without anybody raising a voice."
+      }
+    ],
+    "continuityFrom": "RFAPL_I01_P02"
   },
   {
     "id": "RFAPL_I01_P04",
-    "summary": "The beacon line appears inside a much wider green volume, and Kade makes the distinction the entire issue will test: beacons verify a route; they do not create it.",
-    "setting": "S_AcademyLectureHall",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 4,
+    "title": "Two Dots",
+    "summary": "That morning, before the flight, Amadi asks for the shortest path between two points.",
+    "setting": "S_Classroom",
     "region": "R_CoreAcademy",
     "factions": [
-      "F_BHA"
+      "F_RexFleetAcademy"
     ],
     "characters": [
-      "C_SeraKade",
-      "C_MiraSen",
-      "C_TomasRhee",
-      "C_JoVale"
+      "C_desmond_creel",
+      "C_camille_dupree",
+      "C_joyce_amadi"
     ],
-    "continuityFrom": "RFAPL_I01_P03",
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "A chain of green beacons appears through a broad translucent cylindrical volume around the centerline.",
-      "Tomas traces the centerline with one finger.",
-      "Kade expands the cross-section until the safe volume visibly dwarfs the beacon itself.",
-      "Jo notices one beacon pulse red in Kade's demonstration and the entire class looks up."
+      {
+        "panel": 1,
+        "action": "The classroom from high in one corner, looking down on the single big table in morning light. Amadi stands at its left side, straightening up from the paper with a pencil in her hand; she has just drawn two black dots, far apart. Desmond, flight jacket already on, leans on the near edge, half turned to the door. Camille stands at the right side with her rolled chart under her arm, studying the dots.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Desmond has taken a pencil and is dragging a quick straight line from one dot to the other, looking up at Amadi before he's finished it.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Camille, her eyes on Amadi's face and not on the paper, suspicious.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Amadi bends over the finished straight line, puts one fingertip on the paper beside it and glances up.",
+        "dialogueIndices": [
+          4
+        ]
+      }
     ],
+    "pageLayout": {
+      "composition": "open",
+      "visualPriority": "One huge sheet of white paper with two dots on it, and three people standing around it.",
+      "readingFlow": "From the caption down to the table, then the three panels below, left to right.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Upper three-fifths of the page with no border, the white tabletop spreading out into the page around it."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, tucked up against the foot of the open picture, the widest of the three lower panels."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower middle, narrow, set a little lower than panel 2."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right corner, set a little lower than panel 3 and running off the bottom of the page."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "empty floor and wall around the table",
+          "purpose": "keeps the start of the morning quiet"
+        }
+      ],
+      "lettering": {
+        "strategy": "Caption at the top left on the plain wall; Amadi's question beside her at the left. In the lower panels each balloon sits at the top."
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.sera.kade",
-        "text": "Green means verified low tension."
+        "speaker": "CAPTION",
+        "text": "THAT MORNING"
       },
       {
-        "handle": "@starsplit.tomas.rhee",
-        "text": "So stay on the line."
+        "handle": "@starsplit.joyce.amadi",
+        "text": "Shortest path between two points?"
       },
       {
-        "handle": "@starsplit.sera.kade",
-        "text": "Stay in the volume."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "We've got a ship waiting, and that's the question? A straight line."
       },
       {
-        "handle": "@starsplit.jo.vale",
-        "text": "And red?"
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "She wouldn't ask if it was that easy."
       },
       {
-        "handle": "@starsplit.sera.kade",
-        "text": "Unsafe—or we stopped knowing."
+        "handle": "@starsplit.joyce.amadi",
+        "text": "He's right, on a sheet of paper."
       }
     ],
     "directionInline": [
-      "Green and red must follow the established corridor color grammar. The safe volume is broad; never depict the corridor as a narrow glowing pipe."
+      {
+        "text": "This is the same day, a few hours before the flight. Bright, cool morning daylight. The paper shows only the dots and the straight line."
+      }
     ]
   },
   {
     "id": "RFAPL_I01_P05",
-    "summary": "Minutes later the cadets discover the lecture was preflight: they meet Lt. Oris in the training bay and board Vector Three for a live corridor practicum.",
-    "setting": "S_AcademyTrainingBay",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 5,
+    "title": "A Mountain in the Middle",
+    "summary": "Amadi draws a longer curve, then pushes a mountain up under the straight line.",
+    "setting": "S_Classroom",
     "region": "R_CoreAcademy",
     "factions": [
       "F_RexFleetAcademy"
     ],
     "characters": [
-      "C_TomasRhee",
-      "C_MiraSen",
-      "C_JoVale",
-      "C_KellanAru",
-      "C_RennOris",
-      "C_SeraKade"
+      "C_desmond_creel",
+      "C_camille_dupree",
+      "C_joyce_amadi"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Hard cut from abstract geometry to the real Vector Three on its cradle with technicians finishing checks.",
-      "Oris hands Tomas the training-cutter manifest slate without ceremony.",
-      "Kellan runs a palm over an access seam as he walks, already listening to the ship.",
-      "Kade follows last, carrying no lecture materials."
+      {
+        "panel": 1,
+        "action": "Amadi's hand draws a wide pencil curve between the same two dots, swinging far out to the left of Desmond's straight line. Desmond, across the table, points at the curve with his pencil.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Amadi has her fist under the sheet and pushes it up into a sharp white peak between the dots. Desmond's straight line now runs up one side of the peak and down the other. The curve lies flat around the peak's foot. Amadi is at the left with her arm under the paper to the elbow; Camille is at the right and traces around the foot in the air with one finger.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Desmond walks two fingers up the straight line on the steep side of the peak, enjoying himself.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Camille's finger has already come around the foot of the peak to the far dot and stopped there. Amadi, her arm still under the paper, nods toward Camille and looks at Desmond.",
+        "dialogueIndices": [
+          4
+        ]
+      },
+      {
+        "panel": 5,
+        "action": "Desmond, arms folded over his flight jacket, sure he's got her. The paper peak stands blurred in front of him.",
+        "dialogueIndices": [
+          5
+        ]
+      }
     ],
+    "pageLayout": {
+      "composition": "freeform",
+      "visualPriority": "The paper peak jumping up between the dots.",
+      "readingFlow": "Panel 1 at the upper left, the peak at the right, then the lower three panels left to right.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, two-fifths of the page wide and a third of its height."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Right side and center, more than half the page tall. The tip of the paper peak breaks up out of the top border and the panel's lower left corner steps under panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower left, narrow."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower middle, the widest of the lower three."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower right corner, narrow."
+        }
+      ],
+      "lettering": {
+        "strategy": "Balloons in the white wall space above heads, never over the lines on the paper. Amadi's balloon 2 to the left of the peak and Camille's balloon 3 to the right."
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.renn.oris",
-        "text": "Rhee flies. Sen plots. Vale reads the network. Aru reads the ship."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "That way's longer."
       },
       {
-        "handle": "@starsplit.tomas.rhee",
-        "text": "And Dr. Kade?"
+        "handle": "@starsplit.joyce.amadi",
+        "text": "Now there's a mountain in the middle."
       },
       {
-        "handle": "@starsplit.sera.kade",
-        "text": "Asks annoying questions."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "You'd go around it."
       },
       {
-        "handle": "@starsplit.kellan.aru",
-        "text": "So nothing changed."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I'd go over. That's what the engine's for."
+      },
+      {
+        "handle": "@starsplit.joyce.amadi",
+        "text": "You'd still be climbing, and she'd be down on the other side with her feet up."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "There aren't any mountains in space."
       }
     ],
     "directionInline": [
-      "The humor is dry and familiar; these students have had Kade before."
-    ]
+      {
+        "text": "The paper drawing must read at a glance: straight line over the peak, longer curve around its foot, the same two dots."
+      }
+    ],
+    "continuityFrom": "RFAPL_I01_P04"
   },
   {
     "id": "RFAPL_I01_P06",
-    "summary": "Vector Three enters a normal green public corridor, beautiful precisely because nothing dramatic should happen there.",
-    "setting": "S_VectorThreeBridge",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 6,
+    "title": "The Lattice",
+    "summary": "The creased paper becomes a landscape and Amadi explains the mountains nobody can see.",
+    "setting": "S_Classroom",
+    "region": "R_CoreAcademy",
+    "factions": [
+      "F_RexFleetAcademy"
+    ],
+    "characters": [
+      "C_desmond_creel",
+      "C_camille_dupree",
+      "C_joyce_amadi"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "The paper on the table has grown into a huge landscape of steep peaks and folds, drawn only in thin blue-gray pencil lines on white paper. A tiny, solid white and blue training ship sits on the floor of a wide valley that winds between the peaks. At the upper left, Amadi, Camille and Desmond lean on the table's wooden edge as if it were a balcony rail and look down on it. Amadi is speaking, Camille points down into the valley, and Desmond is leaning out the furthest.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Back at the table. Desmond holds a pencil upright in his fist like a control stick and shakes it. Amadi looks at the pencil, then at him.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Camille holds up her rolled chart, pleased with the answer. Amadi, beside her, presses one crease of the paper flat with her thumb and pinches up a new one next to it.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "The jump from a sheet of paper to a country of mountains with one ship in the valley.",
+      "readingFlow": "Amadi's words at the top left, down across the landscape to the valley, then the two insets at the bottom, left and right.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Full page to every edge; the three people small at the upper left, the valley sweeping down from the upper right to the lower center."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Bottom left, just under half the page wide.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Bottom right, just under half the page wide and set slightly higher than panel 2.",
+          "insetOf": 1
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "white paper sky at the upper right",
+          "purpose": "Amadi's long balloon"
+        }
+      ],
+      "lettering": {
+        "strategy": "Amadi's long balloon in the open white at the top center and right, with a clear tail to her; Camille's balloon under it."
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.joyce.amadi",
+        "text": "There are. You just can't see them. Underneath everything there's what we call the Lattice. In some places it pulls hard on a ship. String enough of the easy places together and you've got a road."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "The road's a valley, and the mountains are where it pulls."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I'd feel that. It'd come right up through the stick."
+      },
+      {
+        "handle": "@starsplit.joyce.amadi",
+        "text": "You would. By that time you're on the mountain."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "That's why you bring a chart. It shows you where the valley is."
+      },
+      {
+        "handle": "@starsplit.joyce.amadi",
+        "text": "It shows you where the valley was. They move."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "The landscape is pencil on white paper made huge. No glow, no neon grid and no stars. The peaks stand by themselves now because the paper is creased."
+      }
+    ],
+    "continuityFrom": "RFAPL_I01_P05"
+  },
+  {
+    "id": "RFAPL_I01_P07",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 7,
+    "title": "Green and Red",
+    "summary": "Amadi sets lamps along the paper valley and tells them when to stop.",
+    "setting": "S_Classroom",
+    "region": "R_CoreAcademy",
+    "factions": [
+      "F_RexFleetAcademy"
+    ],
+    "characters": [
+      "C_desmond_creel",
+      "C_camille_dupree",
+      "C_joyce_amadi"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "Amadi sets tiny green lamps, each the size of a thimble, one after another along the floor of the paper valley. Her hand and sleeve come in from the left. The lamps wind away down the paper.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Desmond, at the left, puts a fingertip on the first lamp and hops it to the next. Amadi, at the right, lays her whole open hand across the valley to show how much wider it is.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Camille, elbows on the table, watches the last lamp in Amadi's fingers as it comes on red.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "The three of them low over the table, faces close to the red lamp standing at the end of the green row. Its light catches the undersides of all three faces. Camille on the left, Amadi in the middle, Desmond on the right. Amadi is looking at Desmond. The room behind them is still daylight.",
+        "dialogueIndices": [
+          4
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "montage",
+      "visualPriority": "A row of little lamps winding down the page to one red one.",
+      "readingFlow": "Follow the lamps from the top to the bottom; each panel sits beside a bend.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Across the top and running down the middle of the page: the paper valley with its lamps is the unbordered ground the other panels sit on."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "On the right side, just above the middle, beside the first bend of the lamps."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "On the left side, just below panel 2, beside the second bend."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The bottom two-fifths of the page, edge to edge, where the row of lamps arrives."
+        }
+      ],
+      "lettering": {
+        "strategy": "Balloon 1 on the clean paper at the top right. Balloon 5 beside Amadi, clear of the lamp."
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.joyce.amadi",
+        "text": "When a beacon's green, it means we measured that stretch and it's easy going."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Fine. I'll follow the lights."
+      },
+      {
+        "handle": "@starsplit.joyce.amadi",
+        "text": "The lights are where we had room to hang them. The valley's a lot wider than that."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "And red means it's bad out there."
+      },
+      {
+        "handle": "@starsplit.joyce.amadi",
+        "text": "Or that we can't tell. You stop for both."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "The lamps are small real bulbs with little metal bases. The red touches only the faces close to it."
+      }
+    ],
+    "continuityFrom": "RFAPL_I01_P06"
+  },
+  {
+    "id": "RFAPL_I01_P08",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 8,
+    "title": "Two Degrees",
+    "summary": "Back on the flight, Camille talks Desmond off the lights and the stick stops shaking.",
+    "setting": "S_ShipOnGreenRoad",
     "region": "R_PublicCorridor",
     "factions": [
       "F_BHA",
       "F_RexFleetAcademy"
     ],
     "characters": [
-      "C_TomasRhee",
-      "C_MiraSen",
-      "C_JoVale",
-      "C_KellanAru",
-      "C_RennOris",
-      "C_SeraKade"
+      "C_desmond_creel",
+      "C_camille_dupree",
+      "C_joyce_amadi"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Bridge during approach: green beacon chain centered beyond the forward viewport.",
-      "Exterior inset of Vector Three entering the wide verified low-tension volume with ordinary traffic comfortably dispersed around the centerline.",
-      "Mira watches a curved field contour on her plot while Tomas aligns on the beacon line.",
-      "Kade sits behind them, deliberately silent."
+      {
+        "panel": 1,
+        "action": "In the cabin, from the front glass. Camille, on the left of the picture, reads from the paper chart spread over her knees and tilts her flat hand a little toward her own left. Desmond, on the right, looks at her as if she'd asked him to jump. Amadi watches the two of them from behind.",
+        "dialogueIndices": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Outside, from high behind the ship. The single line of green lamps runs straight up the panel. The ship has eased a short way to the LEFT of the lamps and flies level beside them. Far out on both sides, freighters show how much road is left.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 3,
+        "action": "Close on Desmond's hand on the stick, which is standing perfectly still. His fingers have opened a little.",
+        "dialogueIndices": [
+          4
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Camille turns a corner of the chart over, not looking up, very pleased. Desmond, beside her, is still looking down at the stick.",
+        "dialogueIndices": [
+          5
+        ]
+      }
     ],
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "The ship just to the left of the lights, with plenty of road still around it.",
+      "readingFlow": "Left to right across three upright panels, the right one split in two.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Tall panel on the left, a third of the page wide, full height."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Center panel, the widest, full height and running off the top and bottom edges."
+        },
+        {
+          "panel": 3,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Upper right, a narrow panel, the top two-fifths of the height."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, under panel 3, the remaining height."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "black space in panel 2",
+          "purpose": "a silent look at the road"
+        }
+      ],
+      "lettering": {
+        "strategy": "The NOW caption at the very top left. The three balloons in panel 1 step down the panel above the heads. Panel 2 has no lettering."
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.tomas.rhee",
-        "text": "Centered."
+        "speaker": "CAPTION",
+        "text": "NOW"
       },
       {
-        "handle": "@starsplit.mira.sen",
-        "text": "Volume is wider than that."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Come left two degrees."
       },
       {
-        "handle": "@starsplit.tomas.rhee",
-        "text": "Centered still works."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "That takes us off the lights."
       },
       {
-        "handle": "@starsplit.sera.kade",
-        "text": "Usually."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "It's downhill. The chart says so."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Huh. The stick quit shaking."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "You're welcome."
       }
     ],
     "directionInline": [
-      "This page establishes public-corridor normality. Avoid ominous visual effects."
-    ],
-    "promptIncludeFactions": true
-  },
-  {
-    "id": "RFAPL_I01_P07",
-    "summary": "Tomas treats the beacon chain as the route while Mira notices the local low-tension gradient already bending away from the visible centerline.",
-    "setting": "S_VectorThreeBridge",
-    "region": "R_PublicCorridor",
-    "factions": [
-      "F_BHA"
-    ],
-    "characters": [
-      "C_TomasRhee",
-      "C_MiraSen",
-      "C_JoVale",
-      "C_SeraKade"
-    ],
-    "continuityFrom": "RFAPL_I01_P06",
-    "panelPlan": [
-      "Tomas makes a small correction toward the visual beacon centerline.",
-      "Mira's plot shows the lowest-tension contour bowing a few degrees off-center.",
-      "Jo checks that all current beacons remain green.",
-      "Kade asks without looking up from the hull-load trace."
-    ],
-    "dialogueInline": [
       {
-        "handle": "@starsplit.sera.kade",
-        "text": "What are you following?"
-      },
-      {
-        "handle": "@starsplit.tomas.rhee",
-        "text": "The corridor."
-      },
-      {
-        "handle": "@starsplit.mira.sen",
-        "text": "The beacon line."
-      },
-      {
-        "handle": "@starsplit.tomas.rhee",
-        "text": "Same thing."
-      },
-      {
-        "handle": "@starsplit.sera.kade",
-        "text": "That answer has killed people."
+        "text": "The move is small. The ship is still well inside the road. No curve or valley is visible in space."
       }
-    ],
-    "directionInline": [
-      "Kade's last line is sober, not melodramatic. The disagreement is technical and immediately consequential."
-    ]
-  },
-  {
-    "id": "RFAPL_I01_P08",
-    "summary": "Mira overlays the field estimate and shows that the ship can remain safely inside the verified volume while flying off the beacon line; Tomas reluctantly gives her the nose.",
-    "setting": "S_VectorThreeBridge",
-    "region": "R_PublicCorridor",
-    "characters": [
-      "C_MiraSen",
-      "C_TomasRhee",
-      "C_KellanAru"
-    ],
-    "continuityFrom": "RFAPL_I01_P07",
-    "panelPlan": [
-      "Mira expands the field contour so the safe cross-section becomes obvious across the bridge display.",
-      "Tomas glances from the visual beacon chain to Mira's bowed solution.",
-      "Exterior: Vector Three drifts gently off the centerline but remains deep inside the broad green volume.",
-      "Kellan watches structural load numbers ease."
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@starsplit.mira.sen",
-        "text": "Two degrees port."
-      },
-      {
-        "handle": "@starsplit.tomas.rhee",
-        "text": "Away from center."
-      },
-      {
-        "handle": "@starsplit.mira.sen",
-        "text": "Toward lower tension."
-      },
-      {
-        "handle": "@starsplit.kellan.aru",
-        "text": "Hull likes her answer."
-      }
-    ],
-    "directionInline": [
-      "Make the off-center motion visibly modest; this is not leaving the corridor."
     ]
   },
   {
     "id": "RFAPL_I01_P09",
-    "summary": "The next BHA beacon flips from green to red, forcing the cadets to confront the canon rule that red can mean danger or failed verification—either way, they no longer have authority to treat the next segment as safe.",
-    "setting": "S_VectorThreeBridge",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 9,
+    "title": "Next Beacon: Red",
+    "summary": "The last beacon is red and Desmond stops.",
+    "setting": "S_ShipAtRedBeacon",
     "region": "R_PublicCorridor",
-    "factions": [
-      "F_BHA"
-    ],
-    "characters": [
-      "C_TomasRhee",
-      "C_MiraSen",
-      "C_JoVale",
-      "C_RennOris"
-    ],
-    "continuityFrom": "RFAPL_I01_P08",
-    "panelPlan": [
-      "Forward beacon changes from green to red while the beacons behind remain green.",
-      "Tomas immediately takes thrust out and holds inside the last verified volume.",
-      "Jo's diagnostics split into several disagreeing sensor channels.",
-      "Oris leans forward for the first time."
-    ],
-    "dialogueInline": [
-      {
-        "speaker": "SYSTEM",
-        "text": "Forward verification lost."
-      },
-      {
-        "handle": "@starsplit.tomas.rhee",
-        "text": "Holding."
-      },
-      {
-        "handle": "@starsplit.jo.vale",
-        "text": "Beacon can’t close the read."
-      },
-      {
-        "handle": "@starsplit.renn.oris",
-        "text": "Segment goes red."
-      },
-      {
-        "handle": "@starsplit.tomas.rhee",
-        "text": "Even if it might be fine."
-      },
-      {
-        "handle": "@starsplit.renn.oris",
-        "text": "That's exactly when it matters."
-      }
-    ],
-    "directionInline": [
-      "Red is an operational state, not proof of catastrophe. Keep the ship calm and controlled."
-    ]
-  },
-  {
-    "id": "RFAPL_I01_P10",
-    "summary": "Jo separates sensor failure from physical danger: local readings remain smooth inside the current pocket, but nobody can honestly certify what lies ahead.",
-    "setting": "S_VectorThreeBridge",
-    "region": "R_PublicCorridor",
-    "factions": [
-      "F_BHA"
-    ],
-    "characters": [
-      "C_JoVale",
-      "C_MiraSen",
-      "C_SeraKade",
-      "C_TomasRhee"
-    ],
-    "continuityFrom": "RFAPL_I01_P09",
-    "panelPlan": [
-      "Jo isolates the failed forward verification channel and compares it with Vector Three's local instruments.",
-      "Mira marks the boundary of what they actually know rather than extending the old route.",
-      "Tomas looks at the red beacon visible ahead in otherwise ordinary space.",
-      "Kade finally stands behind Jo."
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@starsplit.jo.vale",
-        "text": "Local field is quiet."
-      },
-      {
-        "handle": "@starsplit.tomas.rhee",
-        "text": "So it is safe."
-      },
-      {
-        "handle": "@starsplit.jo.vale",
-        "text": "No. Quiet is what we measured."
-      },
-      {
-        "handle": "@starsplit.sera.kade",
-        "text": "Safe is what you'd still have to prove."
-      }
-    ],
-    "directionInline": [
-      "This is a core Academy principle: measurement and interpretation are distinct. Do not add extra explanatory dialogue."
-    ]
-  },
-  {
-    "id": "RFAPL_I01_P11",
-    "summary": "Oris refuses forward transit but authorizes a diagnostic hold and drone deployment inside the still-verified volume, preserving the safety rule while giving the lesson a real problem.",
-    "setting": "S_VectorThreeBridge",
-    "region": "R_PublicCorridor",
-    "characters": [
-      "C_RennOris",
-      "C_SeraKade",
-      "C_MiraSen",
-      "C_JoVale",
-      "C_KellanAru"
-    ],
-    "continuityFrom": "RFAPL_I01_P10",
-    "panelPlan": [
-      "Oris marks a hard no-go plane before the red beacon.",
-      "Kade asks for permission to use the remaining verified volume rather than cross the boundary.",
-      "Jo pulls a compact calibration drone from its rack.",
-      "Kellan secures the drone launcher and checks the mechanical interlock."
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@starsplit.renn.oris",
-        "text": "No one crosses red."
-      },
-      {
-        "handle": "@starsplit.sera.kade",
-        "text": "Agreed."
-      },
-      {
-        "handle": "@starsplit.mira.sen",
-        "text": "What are we solving, if nobody crosses?"
-      },
-      {
-        "handle": "@starsplit.sera.kade",
-        "text": "Where the path is while we wait."
-      }
-    ],
-    "directionInline": [
-      "Do not imply Kade or Oris bends the safety rule. The experiment stays inside the last verified volume."
-    ]
-  },
-  {
-    "id": "RFAPL_I01_P12",
-    "summary": "The cadets launch a calibration drone laterally across the broad corridor cross-section and discover that its easiest motion is not parallel to the beacon line.",
-    "setting": "S_VectorThreeBridge",
-    "region": "R_PublicCorridor",
-    "factions": [
-      "F_BHA"
-    ],
-    "characters": [
-      "C_MiraSen",
-      "C_JoVale",
-      "C_KellanAru"
-    ],
-    "continuityFrom": "RFAPL_I01_P11",
-    "panelPlan": [
-      "Exterior: the small drone leaves Vector Three sideways, clearly remaining inside the broad green-safe volume behind the red forward beacon.",
-      "Mira's display plots the drone's tiny thrust pulses against its unexpectedly curved actual motion.",
-      "Jo compares the result with local tension readings.",
-      "Kellan taps the hull-load strip as Vector Three reacts to the same gradient."
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@starsplit.mira.sen",
-        "text": "It is drifting port."
-      },
-      {
-        "handle": "@starsplit.jo.vale",
-        "text": "Thrusters are balanced."
-      },
-      {
-        "handle": "@starsplit.kellan.aru",
-        "text": "Ship feels it too."
-      },
-      {
-        "handle": "@starsplit.mira.sen",
-        "text": "So the field moved."
-      }
-    ],
-    "directionInline": [
-      "The drift is subtle and measurable, not a violent current."
-    ]
-  },
-  {
-    "id": "RFAPL_I01_P13",
-    "summary": "Mira reconstructs the local inverse-tension gradient: the low-tension pocket has bowed within the verified volume, making the visually indirect route physically easier.",
-    "setting": "S_VectorThreeBridge",
-    "region": "R_PublicCorridor",
-    "characters": [
-      "C_MiraSen",
-      "C_SeraKade",
-      "C_TomasRhee",
-      "C_JoVale"
-    ],
-    "continuityFrom": "RFAPL_I01_P12",
-    "panelPlan": [
-      "Mira combines the drone samples into a simple curved trough-like field visualization.",
-      "Kade removes the beacon centerline from the display, leaving only the measured gradient.",
-      "Tomas stares at the curve without the comforting straight reference.",
-      "Jo highlights the point of lowest local tension."
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@starsplit.mira.sen",
-        "text": "The inversion bowed."
-      },
-      {
-        "handle": "@starsplit.tomas.rhee",
-        "text": "Inside a green corridor."
-      },
-      {
-        "handle": "@starsplit.sera.kade",
-        "text": "Green never meant flat."
-      },
-      {
-        "handle": "@starsplit.jo.vale",
-        "text": "It meant verified."
-      }
-    ],
-    "directionInline": [
-      "Use 'inversion' as established operating language. Visualize a field relationship, not literal liquid or wind."
-    ]
-  },
-  {
-    "id": "RFAPL_I01_P14",
-    "summary": "Kellan proves the geometry through the ship itself: when Tomas points Vector Three slightly away from the destination, structural load falls.",
-    "setting": "S_VectorThreeBridge",
-    "region": "R_PublicCorridor",
-    "characters": [
-      "C_KellanAru",
-      "C_TomasRhee",
-      "C_MiraSen"
-    ],
-    "continuityFrom": "RFAPL_I01_P13",
-    "panelPlan": [
-      "Kellan calls up hull strain across the cutter frame.",
-      "Tomas rotates the nose a few degrees away from the direct line to the next beacon.",
-      "Strain indicators visibly settle.",
-      "Exterior: the cutter is angled 'wrong' relative to the beacon chain but is moving more cleanly through the verified volume."
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@starsplit.kellan.aru",
-        "text": "Hold that heading."
-      },
-      {
-        "handle": "@starsplit.tomas.rhee",
-        "text": "It points away."
-      },
-      {
-        "handle": "@starsplit.kellan.aru",
-        "text": "And the frame stopped arguing."
-      },
-      {
-        "handle": "@starsplit.mira.sen",
-        "text": "Because this is the shorter path."
-      }
-    ],
-    "directionInline": [
-      "The page should make mechanics validate navigation. No one needs a speech explaining structural strain."
-    ]
-  },
-  {
-    "id": "RFAPL_I01_P15",
-    "summary": "Kade names the practical technique—riding the inversion—and makes Tomas articulate why a longer coordinate-space curve can be the shorter Lattice route.",
-    "setting": "S_VectorThreeBridge",
-    "region": "R_PublicCorridor",
-    "characters": [
-      "C_SeraKade",
-      "C_TomasRhee",
-      "C_MiraSen"
-    ],
-    "continuityFrom": "RFAPL_I01_P14",
-    "panelPlan": [
-      "Kade stands between Tomas and Mira, looking forward rather than at a display.",
-      "Mira shows the direct coordinate line crossing higher-tension contours.",
-      "Tomas redraws his route as a gentle curve along the low-tension trough.",
-      "Kade accepts the answer with a small nod."
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@starsplit.sera.kade",
-        "text": "Name it."
-      },
-      {
-        "handle": "@starsplit.mira.sen",
-        "text": "Riding the inversion."
-      },
-      {
-        "handle": "@starsplit.sera.kade",
-        "text": "Rhee—why?"
-      },
-      {
-        "handle": "@starsplit.tomas.rhee",
-        "text": "Because straight is only shortest if the geometry stays ordinary."
-      },
-      {
-        "handle": "@starsplit.sera.kade",
-        "text": "Better."
-      }
-    ],
-    "directionInline": [
-      "This is the issue's central conceptual payoff, delivered as earned dialogue rather than narration."
-    ]
-  },
-  {
-    "id": "RFAPL_I01_P16",
-    "summary": "The calibration drone abruptly begins sliding toward the steep outer gradient of the verified volume, turning the lesson into a recovery problem without requiring anyone to cross the red segment.",
-    "setting": "S_VectorThreeBridge",
-    "region": "R_PublicCorridor",
-    "factions": [
-      "F_BHA"
-    ],
-    "characters": [
-      "C_JoVale",
-      "C_RennOris",
-      "C_TomasRhee",
-      "C_MiraSen"
-    ],
-    "continuityFrom": "RFAPL_I01_P15",
-    "panelPlan": [
-      "Drone track bends faster toward the edge of the currently verified green volume.",
-      "Jo tries a remote correction and gets only partial response.",
-      "Oris marks the corridor boundary and confirms the drone has not crossed it yet.",
-      "Tomas reaches for thrust; Mira stops his hand short of committing."
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@starsplit.jo.vale",
-        "text": "Drone is sliding."
-      },
-      {
-        "handle": "@starsplit.renn.oris",
-        "text": "Still inside green. Not for long."
-      },
-      {
-        "handle": "@starsplit.tomas.rhee",
-        "text": "I can catch it."
-      },
-      {
-        "handle": "@starsplit.mira.sen",
-        "text": "Not straight."
-      }
-    ],
-    "directionInline": [
-      "Keep the stakes proportionate: losing the drone is acceptable; crossing an unverified boundary is not."
-    ]
-  },
-  {
-    "id": "RFAPL_I01_P17",
-    "summary": "Tomas proposes the obvious direct intercept, but Mira demonstrates that it would cut across the steepest part of the tension gradient and increase both travel time and load.",
-    "setting": "S_VectorThreeBridge",
-    "region": "R_PublicCorridor",
-    "characters": [
-      "C_TomasRhee",
-      "C_MiraSen",
-      "C_KellanAru",
-      "C_SeraKade"
-    ],
-    "continuityFrom": "RFAPL_I01_P16",
-    "panelPlan": [
-      "Tomas throws a straight intercept line to the drone.",
-      "Mira overlays the local tension contours and the direct line cuts across them nearly perpendicular.",
-      "Kellan points to projected strain rising along Tomas's plan.",
-      "Kade says nothing; Tomas deletes his own line."
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@starsplit.tomas.rhee",
-        "text": "Direct gets us there first."
-      },
-      {
-        "handle": "@starsplit.mira.sen",
-        "text": "In coordinates."
-      },
-      {
-        "handle": "@starsplit.kellan.aru",
-        "text": "In metal, it hurts."
-      },
-      {
-        "handle": "@starsplit.tomas.rhee",
-        "text": "Fine. Give me the ugly route."
-      },
-      {
-        "handle": "@starsplit.mira.sen",
-        "text": "Pretty route, actually."
-      }
-    ],
-    "directionInline": [
-      "Let the cadets correct one another; Kade should not solve this page for them."
-    ]
-  },
-  {
-    "id": "RFAPL_I01_P18",
-    "summary": "Mira plots a counterintuitive curve that initially moves Vector Three away from the drone so the ship can enter the lower-tension trough and let the geometry carry the intercept.",
-    "setting": "S_VectorThreeBridge",
-    "region": "R_PublicCorridor",
-    "characters": [
-      "C_MiraSen",
-      "C_TomasRhee",
-      "C_JoVale"
-    ],
-    "continuityFrom": "RFAPL_I01_P17",
-    "panelPlan": [
-      "Mira draws a hooked curve that first bends away from the drone's visible position.",
-      "Tomas studies it, then commits without another argument.",
-      "Exterior wide shot: Vector Three turns away while the drone continues toward the edge.",
-      "Jo watches the predicted separation briefly increase."
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@starsplit.mira.sen",
-        "text": "Port twelve. Let it widen."
-      },
-      {
-        "handle": "@starsplit.tomas.rhee",
-        "text": "We are losing distance."
-      },
-      {
-        "handle": "@starsplit.mira.sen",
-        "text": "Coordinate distance."
-      },
-      {
-        "handle": "@starsplit.jo.vale",
-        "text": "Tension is dropping."
-      },
-      {
-        "handle": "@starsplit.tomas.rhee",
-        "text": "I know. I still hate it."
-      }
-    ],
-    "directionInline": [
-      "The suspense comes from the ship apparently moving the wrong way while the measurements improve."
-    ]
-  },
-  {
-    "id": "RFAPL_I01_P19",
-    "summary": "Once inside the low-tension trough, Tomas needs less thrust and the ship's path bends naturally toward the drone; the 'longer' route becomes the faster intercept.",
-    "setting": "S_VectorThreeBridge",
-    "region": "R_PublicCorridor",
-    "characters": [
-      "C_TomasRhee",
-      "C_MiraSen",
-      "C_KellanAru"
-    ],
-    "continuityFrom": "RFAPL_I01_P18",
-    "panelPlan": [
-      "Kellan reports a clean drop in structural load and drive demand.",
-      "Exterior: Vector Three's curve begins closing on the drone without a hard turn.",
-      "Tomas makes small restrained corrections instead of chasing the target.",
-      "Mira watches the two tracks converge inside the safe boundary."
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@starsplit.kellan.aru",
-        "text": "Drive load down eighteen."
-      },
-      {
-        "handle": "@starsplit.tomas.rhee",
-        "text": "And now it comes to us."
-      },
-      {
-        "handle": "@starsplit.mira.sen",
-        "text": "We came to it."
-      },
-      {
-        "handle": "@starsplit.tomas.rhee",
-        "text": "Let me enjoy one thing."
-      }
-    ],
-    "directionInline": [
-      "Show the concept in motion: less force, cleaner curve, faster effective intercept."
-    ]
-  },
-  {
-    "id": "RFAPL_I01_P20",
-    "summary": "Jo captures the drone telemetry while Tomas brings Vector Three alongside; the recovery works because every discipline contributes a different measurement of the same geometry.",
-    "setting": "S_VectorThreeBridge",
-    "region": "R_PublicCorridor",
-    "characters": [
-      "C_JoVale",
-      "C_TomasRhee",
-      "C_MiraSen",
-      "C_KellanAru",
-      "C_RennOris"
-    ],
-    "continuityFrom": "RFAPL_I01_P19",
-    "panelPlan": [
-      "Jo locks onto the drone's short-range telemetry and stabilizes its attitude.",
-      "Tomas holds the cutter alongside instead of overtaking.",
-      "Kellan opens the recovery cradle while monitoring frame load.",
-      "Oris watches the boundary remain safely outside their track."
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@starsplit.jo.vale",
-        "text": "I have attitude control."
-      },
-      {
-        "handle": "@starsplit.tomas.rhee",
-        "text": "Matching."
-      },
-      {
-        "handle": "@starsplit.kellan.aru",
-        "text": "Cradle open."
-      },
-      {
-        "handle": "@starsplit.renn.oris",
-        "text": "Boundary remains clear."
-      },
-      {
-        "handle": "@starsplit.mira.sen",
-        "text": "Bring it home."
-      }
-    ],
-    "directionInline": [
-      "The recovery is procedural and cooperative, not heroic stunt flying."
-    ]
-  },
-  {
-    "id": "RFAPL_I01_P21",
-    "summary": "The drone is recovered and Vector Three retraces the low-tension curve back toward the green verified route, proving the lesson without crossing the red beacon.",
-    "setting": "S_VectorThreeBridge",
-    "region": "R_PublicCorridor",
-    "factions": [
-      "F_BHA"
-    ],
-    "characters": [
-      "C_TomasRhee",
-      "C_MiraSen",
-      "C_JoVale",
-      "C_KellanAru",
-      "C_SeraKade"
-    ],
-    "continuityFrom": "RFAPL_I01_P20",
-    "panelPlan": [
-      "Drone slides safely into the cradle.",
-      "Exterior: Vector Three arcs back toward the cluster of green beacons behind it while the unresolved forward beacon remains red.",
-      "Inside, Tomas relaxes his grip only after the load trace settles.",
-      "Kade looks at the four cadets, not the recovered hardware."
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@starsplit.tomas.rhee",
-        "text": "Recovered."
-      },
-      {
-        "handle": "@starsplit.sera.kade",
-        "text": "What did you follow?"
-      },
-      {
-        "handle": "@starsplit.tomas.rhee",
-        "text": "Not the line."
-      },
-      {
-        "handle": "@starsplit.jo.vale",
-        "text": "Not the drone."
-      },
-      {
-        "handle": "@starsplit.mira.sen",
-        "text": "The measured path."
-      }
-    ],
-    "directionInline": [
-      "Leave the red beacon unresolved. The point is disciplined operation under uncertainty, not conveniently fixing infrastructure."
-    ]
-  },
-  {
-    "id": "RFAPL_I01_P22",
-    "summary": "Back in the Academy, Kade reconstructs the flight with the beacon line hidden and asks the opening question again.",
-    "setting": "S_AcademyLectureHall",
-    "region": "R_CoreAcademy",
-    "factions": [
-      "F_RexFleetAcademy"
-    ],
-    "characters": [
-      "C_SeraKade",
-      "C_TomasRhee",
-      "C_MiraSen",
-      "C_JoVale",
-      "C_KellanAru"
-    ],
-    "panelPlan": [
-      "Return to the same hall composition as Page 1, now with the cadets clustered close to the floor.",
-      "The volumetric display shows only their curved actual track and the field contours, no beacons.",
-      "Kade restores the two endpoint lights from the opening page.",
-      "Tomas does not answer first this time."
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@starsplit.sera.kade",
-        "text": "Shortest path between two points?"
-      },
-      {
-        "handle": "@starsplit.kellan.aru",
-        "text": "Depends what the ship feels."
-      },
-      {
-        "handle": "@starsplit.jo.vale",
-        "text": "Depends what we actually know."
-      },
-      {
-        "handle": "@starsplit.mira.sen",
-        "text": "Depends on the Lattice."
-      },
-      {
-        "handle": "@starsplit.tomas.rhee",
-        "text": "So the answer is not a line."
-      }
-    ],
-    "directionInline": [
-      "Mirror Page 1 visually, but show changed student behavior instead of announcing growth."
-    ]
-  },
-  {
-    "id": "RFAPL_I01_P23",
-    "summary": "Kade gives the durable rule: the map is a record of verified geometry, not a promise that geometry will stay put; the cadets finally separate beacon, corridor, and path.",
-    "setting": "S_AcademyLectureHall",
-    "region": "R_CoreAcademy",
     "factions": [
       "F_BHA",
       "F_RexFleetAcademy"
     ],
     "characters": [
-      "C_SeraKade",
-      "C_MiraSen",
-      "C_TomasRhee",
-      "C_JoVale"
+      "C_desmond_creel",
+      "C_camille_dupree",
+      "C_joyce_amadi"
     ],
-    "continuityFrom": "RFAPL_I01_P22",
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Kade restores the green beacon chain around the actual flight track.",
-      "The actual path sits visibly off-center while remaining inside the verified volume.",
-      "Jo marks the red forward beacon separately from the safe region behind it.",
-      "Final small panel: Kade erases the beacon line again but leaves the measured field."
+      {
+        "panel": 1,
+        "action": "Close on the cabin's small panel screen, lettered exactly as scripted, with Desmond's hand pulling the engine lever all the way back beneath it.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Outside, from high behind the ship. The ship hangs stopped, tiny, at the bottom center of the picture, nose toward one small red lamp at the top center. Past the lamp are plain stars. The last green lamp is behind the ship at the lower edge.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 3,
+        "action": "Camille, on the left, runs a finger along a row of round gauges whose needles all point different ways. Amadi watches over her shoulder.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "From the front glass: Desmond, on the right, stares out at the red lamp, his hand still on the lever. Amadi, behind him at the left, has put one hand on the back of his seat.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
+      }
     ],
+    "pageLayout": {
+      "composition": "open",
+      "visualPriority": "One very small ship, one red light and a road that looks perfectly fine.",
+      "readingFlow": "The small panel at the top left, down through the empty space, then the two panels at the bottom.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Small panel at the top left, a third of the page wide."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "The whole page is this picture, with no border; the red lamp sits right of panel 1, high in the center, and the ship just below the middle."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, laid over the bottom of the open picture."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, beside panel 3 and a little taller."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the center of the page between ship and lamp",
+          "purpose": "the empty road that looks safe"
+        }
+      ],
+      "lettering": {
+        "strategy": "Screen lettering only on the panel screen in panel 1. No lettering over the open space. Balloons at the top of panels 3 and 4."
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.sera.kade",
-        "text": "A beacon is a verification."
+        "speaker": "DISPLAY",
+        "text": "NEXT BEACON: RED"
       },
       {
-        "handle": "@starsplit.mira.sen",
-        "text": "The corridor is the low-tension volume."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I'm stopping."
       },
       {
-        "handle": "@starsplit.jo.vale",
-        "text": "The path is what the field allows now."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "The beacon can't tell what's out there. Its sensors don't agree with each other."
       },
       {
-        "handle": "@starsplit.tomas.rhee",
-        "text": "And the map?"
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "It might be fine. That's the last one. I only have to get there and back."
       },
       {
-        "handle": "@starsplit.sera.kade",
-        "text": "Yesterday's promise, checked again today."
+        "handle": "@starsplit.joyce.amadi",
+        "text": "It might be. You're not taking my ship to find out."
       }
     ],
     "directionInline": [
-      "Do not turn the final line into mystical philosophy. It is an operational statement with cultural resonance."
+      {
+        "text": "The danger must not be visible. Space past the red lamp looks exactly like the space on this side."
+      },
+      {
+        "text": "Real red light comes from the beacon ahead and touches only the edges that face it. The cabin keeps its white light and true skin and uniform colors."
+      }
     ],
-    "promptIncludeFactions": true
+    "continuityFrom": "RFAPL_I01_P08"
   },
   {
-    "id": "RFAPL_I01_P24",
-    "summary": "A closing Academy teaser introduces the next problem: two equally competent teams can measure the same corridor and disagree if the field loses coherence.",
-    "setting": "S_AcademyLectureHall",
-    "region": "R_CoreAcademy",
+    "id": "RFAPL_I01_P10",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 10,
+    "title": "Look at Yours",
+    "summary": "Amadi tells them about the ship that went on anyway.",
+    "setting": "S_ShipAtRedBeacon",
+    "region": "R_PublicCorridor",
+    "factions": [
+      "F_BHA",
+      "F_RexFleetAcademy"
+    ],
     "characters": [
-      "C_SeraKade",
-      "C_MiraSen"
+      "C_desmond_creel",
+      "C_camille_dupree",
+      "C_joyce_amadi"
     ],
-    "continuityFrom": "RFAPL_I01_P23",
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Single full-page closing composition: Kade and Mira stand small beneath a volumetric field that has split into two nearly identical but incompatible route solutions.",
-      "Reserve clean negative space for the exact teaser copy; keep the visual elegant and unsettling rather than catastrophic."
+      {
+        "panel": 1,
+        "action": "From the front glass, looking back at them. Camille, on the left, has a hand resting on her gauges, whose needles lie nearly flat. Desmond, on the right, leans toward the glass, hopeful. Amadi sits back in shadow behind them. Red light on the edge of the seats.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Camille, close, chin down, correcting him.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "From the front glass. Amadi has leaned in between the two front seats, an elbow on each seat back, and talks straight ahead to the red lamp outside, which is behind us. Camille's shoulder at the left edge and Desmond's at the right edge frame her. Red light along one side of her face; her scar is plain.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Camille has turned all the way around in her seat, knees up, one hand on the seat back, to look at Amadi, who is out of the picture.",
+        "dialogueIndices": [
+          4
+        ]
+      },
+      {
+        "panel": 5,
+        "action": "Amadi, close, tips her head toward Camille's gauges. She isn't going to say more.",
+        "dialogueIndices": [
+          5
+        ]
+      }
     ],
+    "pageLayout": {
+      "composition": "grid",
+      "visualPriority": "Amadi leaning in between the seats, telling it plainly.",
+      "readingFlow": "Top row left to right, down to Amadi, then the two panels beside her from top to bottom.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, two-thirds of the page wide and a third of its height."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right, the remaining third of the width."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower left, two-thirds of the page wide and two-thirds of its height."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Right column under panel 2, the upper half of what's left."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Right column, bottom, finishing level with panel 3."
+        }
+      ],
+      "lettering": {
+        "strategy": "Amadi's long balloon takes the upper third of panel 3 over the dark cabin roof. One balloon at the top of each small panel."
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "It's quiet where we are. There's hardly any pull at all."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "So it's safe up ahead."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "I said where we are."
+      },
+      {
+        "handle": "@starsplit.joyce.amadi",
+        "text": "I was in Camille's seat on a ship that went on anyway. The pilot was the best I ever saw. He stayed dead center on the lights, all the way in. The valley had moved."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "What did your numbers say?"
+      },
+      {
+        "handle": "@starsplit.joyce.amadi",
+        "text": "Look at yours."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "Nobody performs the story. No flashback picture."
+      },
+      {
+        "text": "Real red light comes from the beacon ahead and touches only the edges that face it. The cabin keeps its white light and true skin and uniform colors."
+      }
+    ],
+    "continuityFrom": "RFAPL_I01_P09"
+  },
+  {
+    "id": "RFAPL_I01_P11",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 11,
+    "title": "Which Way Is Downhill?",
+    "summary": "They can't go on, but they can roll a drone and find out where the road went.",
+    "setting": "S_ShipAtRedBeacon",
+    "region": "R_PublicCorridor",
+    "factions": [
+      "F_BHA",
+      "F_RexFleetAcademy"
+    ],
+    "characters": [
+      "C_desmond_creel",
+      "C_camille_dupree",
+      "C_joyce_amadi"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "Desmond has let go of the stick and slumped back, looking at the cabin roof.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Outside, looking BACK the other way for once, from in front of the ship. The training ship is small in the lower left with its nose toward us. Behind it a long line of enormous freighters stands stopped, one behind another into the distance toward the upper right, all with their lights on. A last few green lamps run between them. Amadi's voice comes from the ship.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "In the cabin, Camille, on the left, has put her pencil down on the slope of the open chart and lets it roll off her knee while she explains. Desmond, on the right, watches it go.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "From behind the seats. Desmond, on the left, reaches up to the drone's release handle. Camille, on the right, checks the chart and points firmly to the RIGHT.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
+      },
+      {
+        "panel": 5,
+        "action": "Outside, close under the ship. The belly hatch is open, the padded cradle has swung down, and the suitcase-size drone drops free with its engine off.",
+        "dialogueIndices": []
+      }
+    ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "Everybody who's stuck behind them, then one small box dropping out of the ship.",
+      "readingFlow": "The inset at the top left, across the freighters, down the two panels at the left, and into the tall drop at the right.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Small panel at the top left corner, overlapping the sky of panel 2."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The upper half of the page, edge to edge, its lower border slanting down to the right."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, directly under panel 2, half the page wide."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom left, under panel 3, half the page wide."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Tall panel on the lower right, the full height of panels 3 and 4, the drone falling toward the foot of the page."
+        }
+      ],
+      "lettering": {
+        "strategy": "Amadi's long balloon in the black space at the upper right of panel 2 with a clear tail down to the ship. Panel 5 is silent."
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "That's it, I guess. We go home, and I don't get a license."
+      },
+      {
+        "handle": "@starsplit.joyce.amadi",
+        "text": "I didn't say go home. There are freighters stopped behind us, and they can't move until we find out where the road went. We can do that from this side of the light."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Put the drone out and shut its engine off. It'll roll downhill, like a ball."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Which way's downhill?"
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Right. It's on the chart."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "Panel 2 is the one outside view that looks back toward home. No red lamp is in it."
+      },
+      {
+        "text": "Real red light comes from the beacon ahead and touches only the edges that face it. The cabin keeps its white light and true skin and uniform colors."
+      }
+    ],
+    "continuityFrom": "RFAPL_I01_P10"
+  },
+  {
+    "id": "RFAPL_I01_P12",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 12,
+    "title": "Sliding Left",
+    "summary": "The drone goes the wrong way, and Desmond admits he's been feeling it all along.",
+    "setting": "S_ShipAtRedBeacon",
+    "region": "R_PublicCorridor",
+    "factions": [
+      "F_BHA",
+      "F_RexFleetAcademy"
+    ],
+    "characters": [
+      "C_desmond_creel",
+      "C_camille_dupree",
+      "C_joyce_amadi"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "Outside, from high behind the ship. The ship points up the page toward the small red lamp at the top. The drone has drifted well out to the ship's LEFT, engine off, slowly tipping as it goes. Nothing in the empty space explains why. Camille's voice comes from the ship.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Very close on Desmond's hand holding the stick pushed well over to the RIGHT, knuckles tight.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Camille has turned from the glass and stares at him across the cabin, her pencil stopped in the air.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Desmond, close, eyes on the stick. He shrugs with one shoulder.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 5,
+        "action": "From behind the seats, Amadi's hand on Desmond's shoulder at the left, Camille at the right looking down at her chart, less sure of it than she was.",
+        "dialogueIndices": [
+          4
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "The drone drifting off to the left while everybody expected the right.",
+      "readingFlow": "The ship's balloon first, across to the drone, then down the four insets on the right.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Full page; the ship just left of center, the drone far over near the left edge, only a little farther up the page than the ship, the right third left dark for the insets."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Upper right, narrow.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Right side, below panel 2, the same width.",
+          "insetOf": 1
+        },
+        {
+          "panel": 4,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Right side, below panel 3, the same width.",
+          "insetOf": 1
+        },
+        {
+          "panel": 5,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Bottom right corner, a little wider than the insets above it.",
+          "insetOf": 1
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "lower left, empty black space",
+          "purpose": "the drone's drift"
+        }
+      ],
+      "lettering": {
+        "strategy": "Balloon 1 in the black at the upper left with its tail to the ship. Each inset balloon at the top of its own inset."
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "It's going left. There must be something wrong with the drone."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "The drone's fine. We're sliding left, too. I've been leaning on the stick ever since we stopped."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "You felt that the whole time, and you didn't say anything?"
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "You had a chart."
+      },
+      {
+        "handle": "@starsplit.joyce.amadi",
+        "text": "Next time, tell her."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "The drone goes to the left of the page and the stick leans to the right. Both must be plain at a glance."
+      },
+      {
+        "text": "Real red light comes from the beacon ahead and touches only the edges that face it. The cabin keeps its white light and true skin and uniform colors."
+      }
+    ],
+    "continuityFrom": "RFAPL_I01_P11"
+  },
+  {
+    "id": "RFAPL_I01_P13",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 13,
+    "title": "A New Valley",
+    "summary": "Camille gives up on the printed chart and pencils in where the valley really is.",
+    "setting": "S_ShipAtRedBeacon",
+    "region": "R_PublicCorridor",
+    "factions": [
+      "F_BHA",
+      "F_RexFleetAcademy"
+    ],
+    "characters": [
+      "C_desmond_creel",
+      "C_camille_dupree",
+      "C_joyce_amadi"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "Looking down over Camille's shoulder at the paper chart across her knees. Small printed marks run up the middle: a dot for the ship at the bottom and a red dot for the beacon at the top. The thin printed valley goes from the ship off to the RIGHT. Camille's hand is drawing a new valley over it in thick pencil, going from the ship off to the LEFT and around. She has shaded a long mountain in pencil across the middle, reaching far to the right, over the printed valley.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Desmond, on the left, looks out through the front glass at the red lamp straight ahead. Amadi, behind on the right, looks where he's looking.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Desmond and Camille bent over the chart, heads nearly touching. His finger is on the middle of the pencil mountain; the point of her pencil is on the right part of the same mountain. They're both looking at how close together they are.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "The chart, with a thick new pencil line going the opposite way from the printed one.",
+      "readingFlow": "The big tilted chart first, then the two panels below, left to right.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The upper three-fifths of the page, tilted a few degrees and running off the top and right edges, the left end of the pencil mountain clear of her hand."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, under the chart, half the page wide."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, taller than panel 2 so its top overlaps the chart's lower edge."
+        }
+      ],
+      "lettering": {
+        "strategy": "Balloon 1 in the dark cabin corner at the upper left, off the edge of the tilted paper, so no lines are covered. Balloons 2 and 3 on the dark cabin roof; 4 and 5 above the two heads."
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "The chart's no good here. The easy part isn't where they drew it, and it isn't in the middle, either. It's all the way over on the left."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "The lights don't show that."
+      },
+      {
+        "handle": "@starsplit.joyce.amadi",
+        "text": "They can't. We haven't moved them yet."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I'd have gone right down the middle."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "I'd have sent you right. We'd both have ended up on the mountain."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "The chart has no words or numbers, only lines, two dots and pencil shading. The real space outside the glass is empty."
+      },
+      {
+        "text": "Real red light comes from the beacon ahead and touches only the edges that face it. The cabin keeps its white light and true skin and uniform colors."
+      }
+    ],
+    "continuityFrom": "RFAPL_I01_P12"
+  },
+  {
+    "id": "RFAPL_I01_P14",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 14,
+    "title": "Quiet Stick",
+    "summary": "Desmond turns away from the beacon and the stick goes quiet.",
+    "setting": "S_ShipAtRedBeacon",
+    "region": "R_PublicCorridor",
+    "factions": [
+      "F_BHA",
+      "F_RexFleetAcademy"
+    ],
+    "characters": [
+      "C_desmond_creel",
+      "C_camille_dupree",
+      "C_joyce_amadi"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "Outside, from high behind. The ship has turned its nose well to the LEFT, so the red lamp is now off beyond its right side at the upper right of the picture. Two short puffs from its small steering jets. Camille's and Desmond's voices come from the ship.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Close on Desmond's hand gone loose around the stick, which stands upright by itself between his fingers.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Camille's head has come up sharply from the chart. Red light now falls on the side of her face away from Desmond.",
+        "dialogueIndices": [
+          4
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Desmond, looking ahead with great innocence, folds his fingers around the stick again.",
+        "dialogueIndices": [
+          5
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "The nose of the ship pointed well away from the red light, on purpose.",
+      "readingFlow": "Down the tall left picture, then down the right column.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Tall panel on the left, three-fifths of the page wide and full height; the ship below the middle pointing at the left edge."
+        },
+        {
+          "panel": 2,
+          "role": "detail",
+          "scale": "medium",
+          "placement": "Upper right, the top third of the right column."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Right column, middle."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Right column, bottom, finishing level with panel 1."
+        }
+      ],
+      "lettering": {
+        "strategy": "Balloons 1 and 2 in the black at the top left, stepping down toward the ship. In panel 2 one balloon above the hand and one below it. One balloon in each panel after that."
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Turn left until I tell you."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "That points us away from the beacon."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "How's the stick?"
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Quiet. I could let go of it."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Don't."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I said I could."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "The red light now comes in from the right side of the ship because the nose has turned left. The cabin keeps its white light."
+      }
+    ],
+    "continuityFrom": "RFAPL_I01_P13"
+  },
+  {
+    "id": "RFAPL_I01_P15",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 15,
+    "title": "Riding the Inversion",
+    "summary": "Camille holds up her chart so they can see what's between them and the beacon.",
+    "setting": "S_ShipAtRedBeacon",
+    "region": "R_PublicCorridor",
+    "factions": [
+      "F_BHA",
+      "F_RexFleetAcademy"
+    ],
+    "characters": [
+      "C_desmond_creel",
+      "C_camille_dupree",
+      "C_joyce_amadi"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "From behind the front seats. The ship still points left, so the red lamp shows through the RIGHT side of the front glass. Camille, in the right seat, holds her chart flat up against that side of the glass with both hands. Her shaded pencil mountain covers the space straight below the red lamp, which shows just over the top edge of the paper. Desmond, in the left seat, leans across to look along her arm.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Desmond, close, working it out. His finger draws a bend in the air, out to the left and around.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "From the front glass. Camille on the left is lowering the chart into her lap. Desmond on the right has turned to her with a straight face. Amadi, between and behind them, has sat back with her arms folded.",
+        "dialogueIndices": [
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "open",
+      "visualPriority": "A pencil mountain standing exactly between them and the red light.",
+      "readingFlow": "The chart at the top, then down to the two faces, then the three-way joke at the lower right.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "The upper two-thirds of the page with no border, the curve of the front glass making the top edge."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, set up into the dark cabin floor of panel 1, narrow and tall."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Lower right, twice as wide as panel 2, finishing level with it."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "stars at the upper left of the glass",
+          "purpose": "where the valley goes, though nothing shows"
+        }
+      ],
+      "lettering": {
+        "strategy": "Balloon 1 in the dark cabin to the left of Camille's arm. The three balloons in panel 3 run left to right in order: Amadi's at the top center, Desmond's at the right, Camille's lowest at the left."
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "If you went straight at that beacon, you'd go right over the top."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "And if I went around, it'd be farther, and I'd get there sooner."
+      },
+      {
+        "handle": "@starsplit.joyce.amadi",
+        "text": "Pilots call that riding the inversion."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "What do navigators call it?"
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Listening to the navigator."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "Outside the glass there's nothing but stars and the red lamp. The mountain is only pencil on paper."
+      }
+    ],
+    "continuityFrom": "RFAPL_I01_P14"
+  },
+  {
+    "id": "RFAPL_I01_P16",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 16,
+    "title": "Way Over There",
+    "summary": "The drone has rolled around the end of the mountain and is about to be lost.",
+    "setting": "S_ShipAtRedBeacon",
+    "region": "R_PublicCorridor",
+    "factions": [
+      "F_BHA",
+      "F_RexFleetAcademy"
+    ],
+    "characters": [
+      "C_desmond_creel",
+      "C_camille_dupree",
+      "C_joyce_amadi"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "The whole map from high above. Real black space with Camille's thin, light pencil lines laid faintly over it. The ship is below the center, its nose swinging around to the RIGHT. The long pencil mountain lies across the middle and reaches far to the right. The drone's track, a fine dotted pencil line, leaves the ship to the LEFT, goes around the left end of the mountain and curls back to the right along the far side. The drone is at its end, at the upper right, small and bright. The red lamp is at the top center, with a thin red line running through it from side to side, above the drone. Camille's and Amadi's voices come from the ship.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Camille holds a radio earpiece to one ear and writes a small mark on the chart with the other hand.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Desmond's hand shoves the stick over to the right; his eyes are fixed on something far off to that side.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Camille's flat hand comes down on top of the engine lever before Desmond's hand can push it.",
+        "dialogueIndices": [
+          4
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "The whole map in one look: ship, mountain, valley, drone and red lamp.",
+      "readingFlow": "From the ship, left along the drone's track, around the end of the mountain to the drone, then the three insets along the bottom.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Full page; the lamp and red line near the top, the mountain across the middle, the ship about two-thirds of the way down."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Bottom left, the widest of the three insets.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Bottom center.",
+          "insetOf": 1
+        },
+        {
+          "panel": 4,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Bottom right corner.",
+          "insetOf": 1
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "right of the ship, below the mountain",
+          "purpose": "the two ship balloons"
+        }
+      ],
+      "lettering": {
+        "strategy": "Balloons 1 and 2 in the empty black to the right of the ship, below the mountain, with tails to the ship. No lettering on the drone's track. Inset balloons at the tops of the insets."
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "The drone's speeding up. It followed the valley left, around the end of the mountain, and now it's way over there on our right."
+      },
+      {
+        "handle": "@starsplit.joyce.amadi",
+        "text": "It's still on our side of the red line. It won't be for long."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "All the radio gives me is where it is. How hard it got pulled along the way, that's stored inside. Without that, the freighters sit here."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I can catch it."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Not that way."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "This page sets the map the reader will use to the end. The mountain has to lie across the straight way from the ship to the drone, and the drone has to be on the near side of the red line."
+      },
+      {
+        "text": "The pencil lines are thin and pale. No glow, colored fog, letters or arrows."
+      }
+    ],
+    "continuityFrom": "RFAPL_I01_P15"
+  },
+  {
+    "id": "RFAPL_I01_P17",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 17,
+    "title": "The Pretty Route",
+    "summary": "Desmond wants to go straight at it; Camille wants him to go the other way.",
+    "setting": "S_ShipAtRedBeacon",
+    "region": "R_PublicCorridor",
+    "factions": [
+      "F_BHA",
+      "F_RexFleetAcademy"
+    ],
+    "characters": [
+      "C_desmond_creel",
+      "C_camille_dupree",
+      "C_joyce_amadi"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "From behind the front seats. The nose has swung back most of the way: the red lamp is just left of the middle of the front glass, and the drone is a bright speck at the right side, level with it. Camille's light pencil line is laid over the view, starting at the bottom of the glass and going off toward the LEFT edge, away from the drone. Desmond, in the left seat, points at the drone with his whole arm. Camille, in the right seat, still has her hand on the engine lever between them.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Desmond, close, turned to her, impatient.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Camille, close, holding his look.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "From the front glass. Desmond, on the right, has dropped back in his seat with both hands on the stick, giving in. Camille, on the left, is already turning the chart around to follow it. Amadi, behind, looks from one to the other and says nothing.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "grid",
+      "visualPriority": "The two ways to go, both in the front glass: the drone at the right, the pencil line heading off left.",
+      "readingFlow": "The wide view first, down the right column, then the last panel across the lower part.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Upper left, two-thirds of the page wide and three-fifths of its height."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right, half the height of panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Right column under panel 2, ending level with panel 1."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "The lower two-fifths of the page, inset from the left edge and running off the right and bottom edges."
+        }
+      ],
+      "lettering": {
+        "strategy": "Desmond's balloon at the upper left of panel 1 and Camille's at its lower right. In panel 4 Desmond's balloon comes first and highest at the upper left with a tail across to him; Camille's is lower, under it."
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "It's right there. Straight at it, full power."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "That's over the top of the mountain. You'll bend the ship."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "It can't be that big a mountain."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "How would you know? You can't see it."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I can see the drone. Fine. Give me the ugly route."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "It's the pretty route, actually."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "Straight at the drone is to the right. The pencil line goes left. The reader has to see that they're opposites."
+      },
+      {
+        "text": "Real red light comes from the beacon ahead and touches only the edges that face it. The cabin keeps its white light and true skin and uniform colors."
+      }
+    ],
+    "continuityFrom": "RFAPL_I01_P16"
+  },
+  {
+    "id": "RFAPL_I01_P18",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 18,
+    "title": "Turn Your Back on It",
+    "summary": "Desmond turns away from the one thing he has to catch.",
+    "setting": "S_ShipAtRedBeacon",
+    "region": "R_PublicCorridor",
+    "factions": [
+      "F_BHA",
+      "F_RexFleetAcademy"
+    ],
+    "characters": [
+      "C_desmond_creel",
+      "C_camille_dupree",
+      "C_joyce_amadi"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "Outside, from the ship's starting side. The ship is large in the left half of the picture, seen from its left side, heading off toward the LEFT edge with both engines lit small. Far away behind its tail, at the upper right, the drone is a shrinking speck. The red lamp is tiny at the top center. Camille's and Desmond's voices come from the ship.",
+        "dialogueIndices": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Desmond, on the left, has twisted around to look back over his right shoulder and finds only the white cabin wall there. Camille, on his right, keeps her eyes on the chart and her finger moving along the pencil line.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Close on Desmond's two hands, tight on the stick. Out of focus behind him, Amadi has unbuttoned her chest pocket and taken out her pen.",
+        "dialogueIndices": [
+          5
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "The ship going the wrong way with the drone shrinking behind it.",
+      "readingFlow": "From the drone at the upper right down to the ship, then the two insets at the lower right.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Full page; the ship across the left and center at mid-height, a long empty distance between its tail and the drone at the upper right."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Lower right, below the drone and the ship's tail, less than half the page wide.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "large",
+          "placement": "Bottom right corner, under panel 2 and wider than it, reaching past the middle of the page.",
+          "insetOf": 1
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the black gap between tail and drone",
+          "purpose": "the distance getting longer"
+        }
+      ],
+      "lettering": {
+        "strategy": "Balloons 1, 2 and 3 step down the empty space at the upper left, above the ship, with tails to it. Balloon 6 sits at the left of panel 3, clear of the pen."
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Hard left. Turn your back on it."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "It's getting farther away."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "I know. Keep going."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I can't even see it now. If you've got this backward, it's gone."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "I had it backward once today. I don't now."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "My hands don't believe a word of this."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "Nobody notices Amadi's pen and no line points to it. No pencil lines on this page; the reader should feel how wrong it looks."
+      }
+    ],
+    "continuityFrom": "RFAPL_I01_P17"
+  },
+  {
+    "id": "RFAPL_I01_P19",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 19,
+    "title": "The Bend",
+    "summary": "With the engine barely on, the valley carries them around to the drone.",
+    "setting": "S_ShipAtRedBeacon",
+    "region": "R_PublicCorridor",
+    "factions": [
+      "F_BHA",
+      "F_RexFleetAcademy"
+    ],
+    "characters": [
+      "C_desmond_creel",
+      "C_camille_dupree",
+      "C_joyce_amadi"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "In the cabin from the front glass, Camille on the left with her finger well along the pencil line. Desmond, on the right, holds the stick with two fingers and looks down at the engine lever, which is almost all the way back.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "From high above, one long smooth curve in Camille's thin, light pencil line on black space. It starts at the lower center, runs out to the LEFT, bends up around the left end of the faint pencil mountain and sweeps back to the RIGHT along its far side. The same ship is drawn three times along it, each time pointing along the curve: heading left at the lower left, banking around the end at the left edge, and heading right along the far side near the upper right. Just ahead of the third ship is the drone. The red lamp is at the top center, above the curve, with clear space between.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 3,
+        "action": "In the cabin from behind the seats. The drone is in the middle of the front glass and growing; the red light now comes in from the LEFT. Desmond, in the left seat, lifts one hand to show it to them. Camille, in the right seat, turns her head to him.",
+        "dialogueIndices": [
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "freeform",
+      "visualPriority": "One long curve, with the ship on it three times.",
+      "readingFlow": "The cabin at the upper left, then along the curve from the bottom, up the left side and across to the drone at the upper right, then down to the last panel.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left corner, under half the page wide and a quarter of its height."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "The whole page behind the other two panels, no border; the bend passes below panel 1 at the left edge."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Lower right corner, half the page wide and a third of its height, on the near side of the mountain where the curve doesn't go."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "black space around the curve",
+          "purpose": "a clean run for the eye"
+        }
+      ],
+      "lettering": {
+        "strategy": "No lettering on the curve. Balloons 1 and 2 inside panel 1. In panel 3 Desmond's first balloon at the upper left, Camille's at the right, his last one at the lower left."
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I've hardly got the engine on, and we're speeding up."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "That's the valley. There's a bend coming. Let it take us around."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "There's the drone. And now it comes to us."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "We came to it."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Let me enjoy one thing."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "The three ships are one ship at three moments, all the same size and design."
+      },
+      {
+        "text": "The curve must match the map page: left, around the end of the mountain, back to the right."
+      }
+    ],
+    "continuityFrom": "RFAPL_I01_P18"
+  },
+  {
+    "id": "RFAPL_I01_P20",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 20,
+    "title": "Bring Us In",
+    "summary": "They come up beside the drone, close to the red line.",
+    "setting": "S_ShipAtRedBeacon",
+    "region": "R_PublicCorridor",
+    "factions": [
+      "F_BHA",
+      "F_RexFleetAcademy"
+    ],
+    "characters": [
+      "C_desmond_creel",
+      "C_camille_dupree",
+      "C_joyce_amadi"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "From behind the seats. The drone fills the front glass, a scratched white box with its deep blue stripe, slowly turning. Red light runs along its LEFT side. Desmond, a dark shape in the left seat, has both hands on the stick. Camille, a dark shape in the right seat, has one hand on the cradle lever.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Tight on both of them from just behind the seats, faces in profile. Desmond, on the left, speaks out of the side of his mouth and doesn't dare look away from the drone. Camille, on the right, has a gauge in front of her and is looking at him.",
+        "dialogueIndices": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Outside, close to the ship's belly. The padded cradle hangs open under the hatch and the drone floats a hand's width from it. The red lamp is well off to the upper left. Amadi's voice comes from the ship.",
+        "dialogueIndices": [
+          4
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "The drone, huge and scratched, turning slowly right outside the glass.",
+      "readingFlow": "The drone first, then the two of them at the lower left, then outside at the right.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "The upper three-fifths of the page, running off the top and both sides, the frame of the front glass making its lower edge."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Lower left, half the page wide."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, half the page wide, taller than panel 2 so its top pushes up into the frame of the glass."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "panel 3, black space around the cradle",
+          "purpose": "the slow last hand's width"
+        }
+      ],
+      "lettering": {
+        "strategy": "Balloon 1 in the dark cabin at the lower right of panel 1. The three short balloons in panel 2 step down between the two heads. Balloon 5 in the black at the lower left of panel 3."
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "The drone's steady, and the cradle's open. Bring us in next to it."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "How close are we to the red line?"
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Do you want the number?"
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "No."
+      },
+      {
+        "handle": "@starsplit.joyce.amadi",
+        "text": "You've got room. Take your time."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "The ship now heads to the right of the page along the far side of the mountain, so the red lamp is on its left. The red line isn't drawn."
+      }
+    ],
+    "continuityFrom": "RFAPL_I01_P19"
+  },
+  {
+    "id": "RFAPL_I01_P21",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 21,
+    "title": "I Could Hear You",
+    "summary": "They fly home past the freighters and Desmond says what he was following.",
+    "setting": "S_ShipOnGreenRoad",
+    "region": "R_PublicCorridor",
+    "factions": [
+      "F_BHA",
+      "F_RexFleetAcademy"
+    ],
+    "characters": [
+      "C_desmond_creel",
+      "C_camille_dupree",
+      "C_joyce_amadi"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "Outside, looking up the road from low behind. The training ship, very small, flies away from us and home along the green lamps at the left. The long line of stopped freighters, bows toward us, rises beside it like a lit cliff on the right. No red lamp is in the picture; it's behind us. Camille's voice comes from the ship.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "In the cabin from the side. Amadi, at the left, sits back in her seat with her hands folded. Desmond, at the right in front of her, answers without turning.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Camille, close, already shaking her head, winding the radio earpiece cord around two fingers.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "From the front glass. Desmond, on the right, keeps his eyes forward, jaw set, a little embarrassed. Camille, on the left, has stopped winding the cord and is looking over at him.",
+        "dialogueIndices": [
+          4
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "The little ship going home past huge lit hulls.",
+      "readingFlow": "Down the tall picture at the left, then down the three panels at the right.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Tall panel on the left, half the page wide and full height."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top of the right column, a third of its height."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Right column, middle, the smallest."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Bottom of the right column, the largest of the three, its left edge overlapping panel 1."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "strip of black sky above the ship",
+          "purpose": "Camille's balloon"
+        }
+      ],
+      "lettering": {
+        "strategy": "Balloon 1 in the black sky at the top of panel 1. Desmond's last balloon is on its own at the upper right of panel 4, away from Camille's face."
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "It's in. I'm sending the readings to the beacon crews, so they'll know where to hang the new lights."
+      },
+      {
+        "handle": "@starsplit.joyce.amadi",
+        "text": "Desmond. What were you following back there?"
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Her."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "You were following the valley."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I couldn't see the valley. I could hear you. I hated it."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "Freighter lights are white and many-colored on painted hulls. Quiet ending to the flight; nobody cheers."
+      }
+    ]
+  },
+  {
+    "id": "RFAPL_I01_P22",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 22,
+    "title": "The Same Two Points",
+    "summary": "Desmond gets a different answer and his license, and Camille asks Amadi the question she dodged.",
+    "setting": "S_Classroom",
+    "region": "R_CoreAcademy",
+    "factions": [
+      "F_RexFleetAcademy"
+    ],
+    "characters": [
+      "C_desmond_creel",
+      "C_camille_dupree",
+      "C_joyce_amadi"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "The same table as that morning, late in the day with clear low daylight and long blue shadows. The big creased sheet still lies on it with its two dots, the straight line and the curve. Amadi, at the left, has a finger beside one dot. Desmond, at the right with his flight jacket open, looks at the paper and doesn't touch it. Camille sits on a stool at the end of the table with her rolled chart across her knees.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Desmond holds a small plain license card by its edges, careful as if it were wet. Amadi's hand is just leaving the picture at the left. The ink of the signature on the card is an unreadable scrawl.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Camille at the end of the table, not leaving. She's looking straight at Amadi, who is out of the picture.",
+        "dialogueIndices": [
+          4
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Amadi alone at the big table, looking down and smoothing the creased paper flat with the side of her hand. The place where the peak stood won't lie down.",
+        "dialogueIndices": [
+          5
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "quiet",
+      "visualPriority": "Amadi alone at the table, smoothing the paper flat.",
+      "readingFlow": "Across the top two panels, down to Camille, then the wide last picture.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Upper left, two-thirds of the page wide and a third of its height."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Upper right, the remaining third of the width and taller than panel 1, reaching down to the last panel."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Left, directly under panel 1 and the same width, shallow."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The bottom two-fifths of the page, edge to edge, Amadi left of center with the long white sheet running away to the right."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the right half of the last panel, bare paper and empty room",
+          "purpose": "a silence after her last line"
+        }
+      ],
+      "lettering": {
+        "strategy": "One balloon for each speaker at the top of the small panels, Amadi's balloon 3 at the upper left of panel 2 with its tail to the hand at the edge. Balloon 6 in the plain wall space at the upper left of the last panel, then nothing."
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.joyce.amadi",
+        "text": "Shortest path between two points?"
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I'd have to go and look."
+      },
+      {
+        "handle": "@starsplit.joyce.amadi",
+        "text": "Here's your license. I signed it when you turned away from the drone."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "We hadn't caught it yet."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "You never told me what your numbers said. On that other ship."
+      },
+      {
+        "handle": "@starsplit.joyce.amadi",
+        "text": "They said to turn. I told him once, and I wasn't very loud."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "No music, no tears. The daylight is clear and neutral, not golden."
+      },
+      {
+        "text": "The license card has no readable text."
+      }
+    ]
+  },
+  {
+    "id": "RFAPL_I01_P23",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 23,
+    "title": "Next: Anomalies of Broken Space",
+    "summary": "The teaser for the next course: one road, two answers.",
+    "setting": "S_NextIssueDisplay",
+    "region": "R_CoreAcademy",
+    "factions": [
+      "F_RexFleetAcademy"
+    ],
+    "characters": [
+      "C_desmond_creel",
+      "C_camille_dupree",
+      "C_joyce_amadi"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "Camille, Desmond and Amadi stand small at the bottom of the page under the huge wall display, seen from behind and to one side. Camille, at the left, has stepped closest and is pointing from one of the two roads to the other. Desmond, in the middle, has turned to knock on the front glass of the training ship at the right edge. Amadi, a step back between Desmond and the ship, already has a hand out toward the door.",
+        "dialogueIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "splash",
+      "visualPriority": "One white road that splits into two that don't line up.",
+      "readingFlow": "Captions at the top, down the split road, then the three small people from left to right.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Full page; the display fills the upper two-thirds and the people stand in the lower quarter."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "plain wall above the display",
+          "purpose": "the three captions"
+        }
+      ],
+      "lettering": {
+        "strategy": "The three captions stacked at the top, above the display. The three balloons run left to right just above the people, in script order."
+      }
+    },
     "dialogueInline": [
       {
         "speaker": "CAPTION",
-        "text": "NEXT LECTURE — COHERENCE"
+        "text": "NEXT: ANOMALIES OF BROKEN SPACE"
       },
       {
         "speaker": "CAPTION",
-        "text": "A path can be measured."
+        "text": "Two good instruments can measure the same road"
       },
       {
         "speaker": "CAPTION",
-        "text": "A path can be verified."
+        "text": "and come back with two different answers."
       },
       {
-        "speaker": "CAPTION",
-        "text": "And two correct instruments can still stop agreeing about where it is."
-      },
-      {
-        "handle": "@starsplit.mira.sen",
+        "handle": "@starsplit.academy.camille.dupree",
         "text": "Which one is wrong?"
       },
       {
-        "handle": "@starsplit.sera.kade",
-        "text": "That is the next question."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Both of them. That's why they put glass in the front."
+      },
+      {
+        "handle": "@starsplit.joyce.amadi",
+        "text": "Go and ask Jia Morgan."
       }
     ],
     "directionInline": [
-      "Treat CAPTION entries as exact integrated editorial typography. No environmental lettering or extra explanatory labels."
+      {
+        "text": "The captions are clean printed editorial lettering in white boxes, the NEXT line largest. The display has no letters or numbers."
+      }
     ]
   }
 ]

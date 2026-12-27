@@ -1,23 +1,64 @@
 [
   {
     "id": "RFA_RR_I01_P01",
-    "summary": "Opening Academy splash introduces Reach and Resolve as a paired doctrine whose familiar wording conceals two different ways a civilization can fail.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 1,
+    "title": "The Two Failures",
+    "summary": "Merrill and her two students stand on the route map in the classroom floor. One town is dark.",
     "setting": "RRA_Academy_Lecture",
     "region": "AcademyCore",
     "factions": [
       "F_Academy"
     ],
     "characters": [
-      "C_merin",
-      "C_oren",
-      "C_jo",
-      "C_senn",
-      "C_nadi"
+      "C_diane_merrill",
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Single full-page opening splash: the doctrine seminar is already in session, with Merin on the floor among four cadets and a broad route map split between connected worlds and isolated settlements.",
-      "Integrate the complete title and opening copy into deliberate negative space without turning the page into a poster detached from the room."
+      {
+        "panel": 1,
+        "action": "Seen from high in the room. A route map as wide as the classroom is set into the floor: small round lamps for towns, thin green lines for the roads between them. Merrill stands in the middle of it with her hands behind her back, looking at the one lamp that is dark, far out near the edge with no line running to it. Desmond has walked out along a road and stopped close to the dark lamp, looking down at it. Camille crouches among the lit towns at the center, tracing a road with one finger. Tall glass on the far side lets in morning daylight, with Academy ships at their docks outside.",
+        "dialogueIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
     ],
+    "pageLayout": {
+      "composition": "splash",
+      "visualPriority": "The one dark town on a floor full of lit ones, and three people who each stand somewhere different on the map.",
+      "readingFlow": "Titles across the top, down through the three people to the dark lamp near the lower right, with the last captions beside it.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "The whole page, one image from high above. The lit towns fill the center and left; the dark lamp sits alone at the lower right with bare floor around it."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the plain upper wall above the glass",
+          "purpose": "the first three captions, set as the title"
+        },
+        {
+          "where": "the bare blue floor at the lower left and beside the dark lamp",
+          "purpose": "the last four captions, in reading order"
+        }
+      ],
+      "lettering": {
+        "strategy": "The first three captions are title lettering. The other four are small white caption boxes stepping down the page toward the dark lamp."
+      }
+    },
     "dialogueInline": [
       {
         "speaker": "CAPTION",
@@ -33,6 +74,10 @@
       },
       {
         "speaker": "CAPTION",
+        "text": "After the Shattering broke the roads between worlds, every cadet in the Fleet learned two lines."
+      },
+      {
+        "speaker": "CAPTION",
         "text": "Reach outward or be forgotten."
       },
       {
@@ -41,147 +86,413 @@
       },
       {
         "speaker": "CAPTION",
-        "text": "Every cadet can repeat the words."
-      },
-      {
-        "speaker": "CAPTION",
-        "text": "This course is about what happens when they pull in opposite directions."
+        "text": "This is about a ship that couldn't do both."
       }
     ],
     "directionInline": [
-      "Treat all CAPTION entries as exact integrated opening typography.",
-      "The page must feel like the first moment of a dramatic seminar, not a textbook title card.",
-      "No environmental readable text beyond the supplied copy."
-    ],
-    "sceneId": "RFA_RR_I01_S01",
-    "promptIncludeFactions": true
+      {
+        "text": "Three people only. They are looking at the map, not at the reader."
+      },
+      {
+        "text": "Merrill is a tall, heavyset woman in late middle age with medium-brown skin, short silver-black curls and round red-framed glasses, in deep Fleet blue. Desmond is in his early twenties, medium-brown skin, close-cropped curly hair, athletic, a plain worn flight jacket over his white and blue cadet uniform. Camille is in her early twenties, warm brown skin, dark curly hair to the jaw, a neat white and blue cadet uniform with a pen in the chest pocket."
+      },
+      {
+        "text": "White gutters and clean, neutral light. Keep the real color of every material; no tan, sepia, amber or gold wash. No readable lettering except the scripted words."
+      }
+    ]
   },
   {
     "id": "RFA_RR_I01_P02",
-    "summary": "Merin opens by asking which half of the doctrine actually kept civilization alive, baiting the class into the safe answer.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 2,
+    "title": "This Town Didn't",
+    "summary": "Merrill holds out two old route tokens, and Camille answers with the doctrine.",
     "setting": "RRA_Academy_Lecture",
     "region": "AcademyCore",
     "factions": [
       "F_Academy"
     ],
     "characters": [
-      "C_merin",
-      "C_oren",
-      "C_jo",
-      "C_senn",
-      "C_nadi"
+      "C_diane_merrill",
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Wide classroom panel with Merin holding two old physical route tokens, one intact and one deliberately darkened.",
-      "Medium on Oren answering from a carefully prepared slate while Jo glances sideways at him.",
-      "Close on Merin, neither approving nor correcting him."
-    ],
-    "dialogueInline": [
       {
-        "handle": "@starsplit.academy.talia.merin",
-        "text": "Which one kept us alive? Reach or Resolve?"
+        "panel": 1,
+        "action": "Merrill faces her two students on the floor map and holds out both hands, palms up. On each palm lies an old route token, a thick enameled metal disk with a small round lamp in the middle. The one in her right hand shines clear white. The one in her left is dead. Desmond and Camille stand at the right edge, seen from behind, leaning in to look.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "handle": "@starsplit.academy.oren.pell",
-        "text": "Both. That's the approved answer."
+        "panel": 2,
+        "action": "Camille, sure of herself, looks up from the tokens to Merrill's face. Behind her the tall glass and the docks.",
+        "dialogueIndices": [
+          1
+        ]
       },
       {
-        "handle": "@starsplit.academy.talia.merin",
-        "text": "It is."
+        "panel": 3,
+        "action": "Desmond has not looked up. He is looking at the dark token, his hand half out toward it.",
+        "dialogueIndices": []
       },
       {
-        "handle": "@starsplit.academy.talia.merin",
-        "text": "Now earn it."
+        "panel": 4,
+        "action": "Merrill's left hand closes around the dark token. Her face is above it, level and a little tired.",
+        "dialogueIndices": [
+          2
+        ]
       }
     ],
-    "sceneId": "RFA_RR_I01_S01"
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "Merrill's two open hands, one token shining and one dead.",
+      "readingFlow": "Down the tall panel on the left, then the right column from top to bottom.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The left three-fifths of the page, full height. Merrill nearly head to knee, her hands in the center of the panel."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top of the right column: Camille, head and shoulders."
+        },
+        {
+          "panel": 3,
+          "role": "quiet",
+          "scale": "small",
+          "placement": "Middle of the right column, the smallest panel: Desmond's face and his reaching hand."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom of the right column: Merrill's closed fist low in the frame, her face above."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the bright wall above Merrill's head in panel 1",
+          "purpose": "her first balloon"
+        }
+      ],
+      "lettering": {
+        "strategy": "One balloon to a panel, always above the speaker. Panel 3 is silent."
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.diane.merrill",
+        "text": "I used to decide where the relief ships went. This town got one. This town didn't."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "You'd have gone by the doctrine, Professor. Reach and Resolve."
+      },
+      {
+        "handle": "@starsplit.diane.merrill",
+        "text": "I did. It's two lines long. It doesn't tell you who to leave."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "Merrill is a tall, heavyset woman in late middle age with medium-brown skin, short silver-black curls and round red-framed glasses, in deep Fleet blue. Desmond is in his early twenties, medium-brown skin, close-cropped curly hair, athletic, a plain worn flight jacket over his white and blue cadet uniform. Camille is in her early twenties, warm brown skin, dark curly hair to the jaw, a neat white and blue cadet uniform with a pen in the chest pocket."
+      },
+      {
+        "text": "White gutters and clean, neutral light. Keep the real color of every material; no tan, sepia, amber or gold wash. No readable lettering except the scripted words."
+      }
+    ],
+    "continuityFrom": "RFA_RR_I01_P01"
   },
   {
     "id": "RFA_RR_I01_P03",
-    "summary": "The cadets immediately fracture the slogan along regional experience: connection can mean survival, dependence, intrusion, or simply one more clock running out.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 3,
+    "title": "What Did the Town Say?",
+    "summary": "Desmond asks the one thing Merrill won't answer, and she walks to the door.",
     "setting": "RRA_Academy_Lecture",
     "region": "AcademyCore",
     "factions": [
       "F_Academy"
     ],
     "characters": [
-      "C_merin",
-      "C_oren",
-      "C_jo",
-      "C_senn",
-      "C_nadi"
+      "C_diane_merrill",
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Jo leans forward over the route map and taps an isolated Verge cluster rather than looking at Merin.",
-      "Senn turns the intact route token in one hand while questioning who controls the route.",
-      "Nadi pulls the discussion back to a timing display showing reserves declining.",
-      "Merin watches the disagreement become useful."
-    ],
-    "dialogueInline": [
       {
-        "handle": "@starsplit.academy.jo.ardin",
-        "text": "Depends where you were."
+        "panel": 1,
+        "action": "Camille, on the left, stands with her notebook open, working it out. Merrill is down on one knee beside the dark lamp in the floor, setting the dark token on top of it. The lit token is in her other hand.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
       },
       {
-        "handle": "@starsplit.academy.senn.tal",
-        "text": "Depends who was doing the reaching."
+        "panel": 2,
+        "action": "Camille has finished her sum and is satisfied. She caps her pen.",
+        "dialogueIndices": [
+          2
+        ]
       },
       {
-        "handle": "@starsplit.academy.nadi.voss",
-        "text": "And how long you had."
+        "panel": 3,
+        "action": "Desmond crouches by the dark token and looks up from it, straight at Merrill.",
+        "dialogueIndices": [
+          3
+        ]
       },
       {
-        "handle": "@starsplit.academy.talia.merin",
-        "text": "Better."
+        "panel": 4,
+        "action": "Merrill on her feet, close, already turning away, her eyes on the door and not on him.",
+        "dialogueIndices": [
+          4
+        ]
+      },
+      {
+        "panel": 5,
+        "action": "Across the wide map floor, Merrill is in the open doorway with her back to them, small. Near us, Desmond stands with the dark token in his hand, talking sideways to Camille and watching Merrill go. Camille watches her too, her notebook forgotten.",
+        "dialogueIndices": [
+          5
+        ]
       }
     ],
-    "continuityFrom": "RFA_RR_I01_P02",
-    "sceneId": "RFA_RR_I01_S01"
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "The empty floor between Merrill's back in the doorway and the two students.",
+      "readingFlow": "Left to right across the top, left to right through the two faces, then the big last panel from Desmond in front to Merrill far away.",
+      "primaryPanel": 5,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top left, two-thirds of the page width."
+        },
+        {
+          "panel": 2,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Top right, one-third wide, the same height as panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Second row, left half, a shallow panel: Desmond low in the frame, looking up to the right."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Second row, right half: Merrill's face turning out of the frame to the right."
+        },
+        {
+          "panel": 5,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The bottom half of the page, running off the left, right and lower edges. Students large at the lower left, the doorway small at the upper right."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the bare floor in the middle of panel 5",
+          "purpose": "quiet; leave it empty so the distance reads"
+        }
+      ],
+      "lettering": {
+        "strategy": "Desmond's last balloon sits just above his head at the left of panel 5, well away from Merrill."
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "How long could the dark one have held out?"
+      },
+      {
+        "handle": "@starsplit.diane.merrill",
+        "text": "Three weeks. I worked it out from their last order. No ship could have reached them in time, so I sent it to the town I could save."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "That's how I'd have done it."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "What did the town say?"
+      },
+      {
+        "handle": "@starsplit.diane.merrill",
+        "text": "The archive's this way."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "She didn't answer me."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "Merrill is a tall, heavyset woman in late middle age with medium-brown skin, short silver-black curls and round red-framed glasses, in deep Fleet blue. Desmond is in his early twenties, medium-brown skin, close-cropped curly hair, athletic, a plain worn flight jacket over his white and blue cadet uniform. Camille is in her early twenties, warm brown skin, dark curly hair to the jaw, a neat white and blue cadet uniform with a pen in the chest pocket."
+      },
+      {
+        "text": "White gutters and clean, neutral light. Keep the real color of every material; no tan, sepia, amber or gold wash. No readable lettering except the scripted words."
+      }
+    ],
+    "continuityFrom": "RFA_RR_I01_P02"
   },
   {
     "id": "RFA_RR_I01_P04",
-    "summary": "Merin moves the class into the archive lab and assigns two linked cases from the first multiworld rescue vessel launched after the Resolve Circle.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 4,
+    "title": "It Hasn't Got a Name",
+    "summary": "In the archive lab the first rescue ship hangs overhead, and the two of them start choosing.",
     "setting": "RRA_Academy_ArchiveLab",
     "region": "AcademyCore",
     "factions": [
       "F_Academy"
     ],
     "characters": [
-      "C_merin",
-      "C_oren",
-      "C_jo",
-      "C_senn",
-      "C_nadi"
+      "C_diane_merrill",
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Transition into the archive lab as Merin places a battered early-relief route packet on the central table.",
-      "The projection resolves into the unfinished first rescue vessel seen at the end of Shattering, preserving its mismatched construction and unresolved command lineage.",
-      "Two destination lights appear on the route reconstruction: Orison and Varda.",
-      "End on the cadets reading the same mission brief from different sides of the table."
-    ],
-    "dialogueInline": [
       {
-        "handle": "@starsplit.academy.talia.merin",
-        "text": "First rescue vessel out of the Resolve Circle."
+        "panel": 1,
+        "action": "The first rescue ship hangs in the air of the tall lab at nearly full size, a lifelike full-color projection: small, blunt-nosed, plated in mismatched rust and white, rags tied to its rails. Merrill stands at the lower left with a hand on the table rail, looking up at it. Desmond walks underneath with his head tipped back, reading the patches welded to its belly. Camille is small on the far side, bent over a long route chart on a table.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
       },
       {
-        "handle": "@starsplit.academy.oren.pell",
-        "text": "The unnamed prototype."
+        "panel": 2,
+        "action": "Merrill points up at a bare riveted plate beside the ship's hatch, the place where a name would go. There is nothing on it.",
+        "dialogueIndices": [
+          2
+        ]
       },
       {
-        "handle": "@starsplit.academy.talia.merin",
-        "text": "At launch, yes."
+        "panel": 3,
+        "action": "Camille leans over the route chart with a pair of steel dividers, one point on the ship's mark and the other on the nearer of two towns.",
+        "dialogueIndices": [
+          3
+        ]
       },
       {
-        "handle": "@starsplit.academy.talia.merin",
-        "text": "Same ship. Same week. Opposite mistakes."
+        "panel": 4,
+        "action": "Desmond has come out from under the ship and leans on the opposite side of the chart table, both hands flat on it. Camille holds up the dividers, still set to the shorter distance.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
       }
     ],
-    "sceneId": "RFA_RR_I01_S02"
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "The patched belly of the little ship over Desmond's head.",
+      "readingFlow": "The large image from Merrill up to the ship and down to Desmond, then the three insets along the bottom from left to right.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "The whole page. The ship fills the upper half, nose to the left; the three people stand in the band just below the middle."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Bottom left corner, a small upright panel.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Bottom center, a square panel set slightly lower than panel 2.",
+          "insetOf": 1
+        },
+        {
+          "panel": 4,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Bottom right, the widest inset, a two-shot across the table.",
+          "insetOf": 1
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the dark ceiling of the lab around the ship's nose",
+          "purpose": "the first two balloons"
+        }
+      ],
+      "lettering": {
+        "strategy": "First balloon at the upper left above Merrill, the second at the center above Desmond."
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.diane.merrill",
+        "text": "This is the first rescue ship anybody built after the Shattering. Here it's three years old and still hauling."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I've flown worse. What's it called?"
+      },
+      {
+        "handle": "@starsplit.diane.merrill",
+        "text": "It hasn't got a name. They kept meaning to. One ship, one week, two towns. Orison and Varda."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Orison's closer. Go there first."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "You don't know what's wrong with either of them."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "I know which one's closer."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "The projection looks like a solid ship in real colors, with no glow, haze or scan lines. The lab around it is an ordinary well-lit workroom."
+      },
+      {
+        "text": "Match the approved rescue vessel sheet from Shattering."
+      },
+      {
+        "text": "Merrill is a tall, heavyset woman in late middle age with medium-brown skin, short silver-black curls and round red-framed glasses, in deep Fleet blue. Desmond is in his early twenties, medium-brown skin, close-cropped curly hair, athletic, a plain worn flight jacket over his white and blue cadet uniform. Camille is in her early twenties, warm brown skin, dark curly hair to the jaw, a neat white and blue cadet uniform with a pen in the chest pocket."
+      },
+      {
+        "text": "White gutters and clean, neutral light. Keep the real color of every material; no tan, sepia, amber or gold wash. No readable lettering except the scripted words."
+      }
+    ]
   },
   {
     "id": "RFA_RR_I01_P05",
-    "summary": "The archive reconstruction drops into the prototype's first route, where Ava and Ruben discover that the next two settlements need incompatible kinds of help.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 5,
+    "title": "Nothing from Varda",
+    "summary": "Aboard the ship, Ava and Ruben count what's in the hold against what two towns have asked for.",
     "setting": "RRA_Prototype_Interior",
     "region": "EarlyPostBreak",
     "factions": [
@@ -191,72 +502,235 @@
       "C_ava",
       "C_ruben"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Wide inside the prototype: patched consoles, hand-carried route packets, and mixed-origin systems make the ship feel assembled under deadline.",
-      "Ava marks Orison as immediate life-support risk and Varda as dark but transmitting local power stability.",
-      "Ruben opens the cargo inventory and realizes they cannot fully supply both destinations.",
-      "End on the ship turning toward Orison."
+      {
+        "panel": 1,
+        "action": "The cramped hold of the rescue ship. Ava sits on a crate at the left with a wide board on her knees that has two metal clips; the left clip holds a fat bundle of paper slips. Ruben kneels on the deck at the right, counting heavy steel pipe couplers out of an open crate. Around them: sacks of food, a stack of flat white air filters, straps, a wrench on a hook. Through the hatch behind them, the small cockpit and stars.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Ruben sits back on his heels with one coupler in each hand. The bottom of the crate shows.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Close on the board. The clip on the left is stuffed with slips. The clip on the right is empty. Ava's thumb rests on it.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 4,
+        "action": "Ava holds the board out so Ruben can see the empty clip. He has stopped counting. He looks at it, a coupler still in his hand.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
+      }
     ],
+    "pageLayout": {
+      "composition": "open",
+      "visualPriority": "Two people packed in among not very much cargo.",
+      "readingFlow": "The wide hold first, then along the bottom from Ruben to the clips to the two of them.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The top three-fifths of the page, full width, running off the top and sides with no border."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Bottom left, a narrow upright panel."
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "small",
+          "placement": "A small square laid over the lower edge of panel 1 at the center of the page, above and between panels 2 and 4.",
+          "insetOf": 1
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom right, half the page wide."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the dim upper hull in panel 1",
+          "purpose": "Ava's first balloon"
+        }
+      ],
+      "lettering": {
+        "strategy": "In panel 4 Ava's balloon is upper left and Ruben's is lower right."
+      }
+    },
     "dialogueInline": [
       {
         "handle": "@starsplit.ava.seltos",
-        "text": "Orison is asking for couplers, food, and scrubber media."
+        "text": "Orison wants pipe couplers, food and air filters."
       },
       {
         "handle": "@starsplit.ruben.markham",
-        "text": "That's three cargos."
+        "text": "We've got a little of each. It won't last them a month."
       },
       {
         "handle": "@starsplit.ava.seltos",
-        "text": "Varda is asking for nothing."
+        "text": "Varda isn't asking for anything."
       },
       {
         "handle": "@starsplit.ruben.markham",
         "text": "That worries me more."
       }
     ],
-    "sceneId": "RFA_RR_I01_S03"
+    "directionInline": [
+      {
+        "text": "Cool white work lamps. The ship is worn, tidy and small, built from several other ships."
+      },
+      {
+        "text": "Ava is a middle-aged woman with a gray-blond braided crown of hair, gold drop earrings and a plum wrap over a pale tunic with crossed leather straps. Ruben is a middle-aged man with medium-length curly gray hair, gray stubble, a patched rust-red jacket and a strip of red and yellow rag tied around one arm."
+      },
+      {
+        "text": "White gutters and clean, neutral light. Keep the real color of every material; no tan, sepia, amber or gold wash. No readable lettering except the scripted words."
+      }
+    ]
   },
   {
     "id": "RFA_RR_I01_P06",
-    "summary": "Orison looks orderly at first glance, but its entire survival model is still waiting for a network that no longer exists.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 6,
+    "title": "There Is No Convoy",
+    "summary": "On Orison's clean, empty dock, Yolanda is still keeping the arrivals board.",
     "setting": "RRA_Orison",
     "region": "EarlyPostBreak",
     "factions": [
       "F_Orison"
     ],
     "characters": [
-      "C_mira"
+      "C_yolanda_cruz"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Establish Orison as a beautiful standardized habitat under visible strain: empty replacement racks, ration queues, and untouched fabrication space.",
-      "Mira checks an arrival board whose expected convoy times have been crossed out by hand again and again.",
-      "A technician presents a failed scrubber module that the habitat was designed to replace rather than rebuild.",
-      "A child carries a food tray past sealed hydroponic bays that were never sized to feed the station."
+      {
+        "panel": 1,
+        "action": "Orison's arrivals dock, enormous, white and spotless. A long wall of curved glass shows stars and the blue edge of a planet. Every berth is empty. Yolanda stands on a step at a tall slate board on the left, a piece of chalk in her hand, one more row crossed out. Behind her, people sit along the benches with empty baskets and carriers, looking at the berths.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "The red-haired technician sits on a tool case below her, a gray, clogged air filter across his knees. He says it to the filter.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Yolanda in profile, chalk against the board, already writing the next row.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "The technician has stood up and put his hand on the edge of the step, looking at her. She has stopped writing. Far out in the stars behind them, through the glass, is one small moving light. Neither of them has seen it.",
+        "dialogueIndices": [
+          3
+        ]
+      }
     ],
+    "pageLayout": {
+      "composition": "quiet",
+      "visualPriority": "The great clean dock with nothing in it, and one woman still writing up the arrivals.",
+      "readingFlow": "From the board on the left across the empty berths, then the three small panels stepping down to the light in the glass.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The upper two-thirds of the page, full width. Yolanda at the left, the row of empty berths running away to the right."
+        },
+        {
+          "panel": 2,
+          "role": "quiet",
+          "scale": "small",
+          "placement": "Bottom left, a quarter of the page wide."
+        },
+        {
+          "panel": 3,
+          "role": "quiet",
+          "scale": "small",
+          "placement": "Bottom center left, a quarter of the page wide, the same height."
+        },
+        {
+          "panel": 4,
+          "role": "quiet",
+          "scale": "medium",
+          "placement": "Bottom right, half the page wide, with the glass filling the space behind the two of them."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the white ceiling at the upper left of panel 1",
+          "purpose": "Yolanda's balloon"
+        }
+      ],
+      "lettering": {
+        "strategy": "One short balloon to a panel, with plenty of air around it."
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.academy.case.mira.cale",
+        "handle": "@starsplit.yolanda.cruz",
         "text": "The relief convoy is late."
       },
       {
-        "speaker": "TECHNICIAN",
+        "speaker": "THE TECHNICIAN",
         "text": "There is no relief convoy."
       },
       {
-        "handle": "@starsplit.academy.case.mira.cale",
+        "handle": "@starsplit.yolanda.cruz",
         "text": "There's always a next one."
       },
       {
-        "speaker": "TECHNICIAN",
-        "text": "Mira."
+        "speaker": "THE TECHNICIAN",
+        "text": "Yolanda."
       }
     ],
-    "sceneId": "RFA_RR_I01_S04"
+    "directionInline": [
+      {
+        "text": "The Orison technician is a thin young man with short red hair and a white and coral dock vest."
+      },
+      {
+        "text": "The marks on the slate board are unreadable."
+      },
+      {
+        "text": "Yolanda is a woman in her forties with brown skin, black hair tied tightly back and tired eyes, in a white coordinator's jacket with coral lapels over work clothes."
+      },
+      {
+        "text": "White gutters and clean, neutral light. Keep the real color of every material; no tan, sepia, amber or gold wash. No readable lettering except the scripted words."
+      }
+    ]
   },
   {
     "id": "RFA_RR_I01_P07",
-    "summary": "When the prototype docks, Ruben discovers that Orison's celebrated standardization left almost no local repair authority or raw-material practice.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 7,
+    "title": "Who Fixes These?",
+    "summary": "The ship docks. Ruben finds a spotless rack with nothing in it and a machine shop nobody uses.",
     "setting": "RRA_Orison",
     "region": "EarlyPostBreak",
     "factions": [
@@ -264,45 +738,102 @@
       "F_EarlyRelief"
     ],
     "characters": [
-      "C_mira",
+      "C_yolanda_cruz",
       "C_ruben",
       "C_ava"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Cargo doors open to residents expecting finished replacement modules.",
-      "Ruben examines the failed scrubber beside an immaculate empty standardized rack.",
-      "Mira points toward the replacement slots as if the missing parts are the whole problem.",
-      "Ruben turns instead toward the dormant fabrication bay."
+      {
+        "panel": 1,
+        "action": "The little rust and white ship sits in one of the huge berths with its ramp down. Orison people crowd up to it with their baskets. Yolanda leads Ruben out through them, talking over her shoulder; he has a toolbag on his shoulder. Ava, at the top of the ramp behind them, passes the first sack down.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 2,
+        "action": "Ruben stands beside a tall white storage rack, polished, perfectly made, and completely empty. He turns a dead gray filter over in his hands, looking for a way to open it. Yolanda stands facing him with a hand on an empty shelf. Behind them is a wide doorway with the lights off; the shapes of a lathe and a drill press show inside.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Ruben, close, still holding the filter. He isn't looking at Yolanda now. He is looking past her at the dark machine shop.",
+        "dialogueIndices": [
+          2
+        ]
+      }
     ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "Ruben and the dead filter against the beautiful empty rack.",
+      "readingFlow": "The arrival at the upper left, down into the large panel, and out on Ruben's face.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, two-thirds of the page wide and a third of its height."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The lower two-thirds of the page, full width, with its upper right corner rising beside panel 1 so that the empty rack stands the full height of the page at the right."
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Bottom left corner, laid over panel 2: Ruben's face and the filter's edge.",
+          "insetOf": 2
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the white rack doors at the upper right of panel 2",
+          "purpose": "the two balloons, Ruben's first and higher"
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1 is silent. In panel 2 Ruben stands left of Yolanda."
+      }
+    },
     "dialogueInline": [
       {
         "handle": "@starsplit.ruben.markham",
-        "text": "Who rebuilds these?"
+        "text": "Who fixes these?"
       },
       {
-        "handle": "@starsplit.academy.case.mira.cale",
-        "text": "Central service."
-      },
-      {
-        "handle": "@starsplit.ruben.markham",
-        "text": "Here."
-      },
-      {
-        "handle": "@starsplit.academy.case.mira.cale",
-        "text": "We don't rebuild them here."
+        "handle": "@starsplit.yolanda.cruz",
+        "text": "Nobody. You throw it out, and Central sends a new one."
       },
       {
         "handle": "@starsplit.ruben.markham",
-        "text": "Central is gone."
+        "text": "There's been no Central for three years."
       }
     ],
-    "continuityFrom": "RFA_RR_I01_P06",
-    "sceneId": "RFA_RR_I01_S04",
-    "promptIncludeFactions": true
+    "directionInline": [
+      {
+        "text": "Yolanda is not foolish. She is telling him how it has always worked."
+      },
+      {
+        "text": "Yolanda is a woman in her forties with brown skin, black hair tied tightly back and tired eyes, in a white coordinator's jacket with coral lapels over work clothes. Ruben is a middle-aged man with medium-length curly gray hair, gray stubble, a patched rust-red jacket and a strip of red and yellow rag tied around one arm. Ava is a middle-aged woman with a gray-blond braided crown of hair, gold drop earrings and a plum wrap over a pale tunic with crossed leather straps."
+      },
+      {
+        "text": "White gutters and clean, neutral light. Keep the real color of every material; no tan, sepia, amber or gold wash. No readable lettering except the scripted words."
+      }
+    ]
   },
   {
     "id": "RFA_RR_I01_P08",
-    "summary": "Ava offers Orison both immediate relief and the less welcome cargo of seed stock, machine patterns, and training time.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 8,
+    "title": "After It's Gone",
+    "summary": "Ava gives Orison all the food aboard, and then something they didn't ask for.",
     "setting": "RRA_Orison",
     "region": "EarlyPostBreak",
     "factions": [
@@ -310,44 +841,122 @@
       "F_EarlyRelief"
     ],
     "characters": [
-      "C_mira",
       "C_ava",
+      "C_yolanda_cruz",
       "C_ruben"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Ava opens one cargo pallet of food and medical consumables; relief is tangible and desperately needed.",
-      "She opens the next pallet to reveal seed stock, raw feed material, and physical fabrication patterns.",
-      "Mira looks from hungry residents to tools that will not solve tonight.",
-      "Ruben starts laying out the failed scrubber for a local repair team rather than taking it back aboard."
+      {
+        "panel": 1,
+        "action": "At the foot of the ramp Ava swings a sack of flour down into Yolanda's arms. Beside them, neighbors unpack crates onto the clean dock floor: loaves, apples, jars of beans, bunches of greens. Behind them, crates of finished steel pipe couplers wait by the ramp.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Seen from straight above: a second pallet with its lid off. Cloth bags of seed on one side, flat steel cutting patterns and rolled shop drawings on the other. Ava's hands hold the lid. Yolanda's shoes are at the edge of the pallet, not coming nearer.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Yolanda looks up from the pallet with the flour sack still in her arms. Behind her a boy sits on the floor eating an apple as fast as he can.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Ava crouches and closes Yolanda's free hand around a bag of seed. Her face is kind, and she isn't giving way. Past them, small, Ruben walks toward the dark machine shop with a steel pattern under his arm.",
+        "dialogueIndices": [
+          4
+        ]
+      }
     ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "The food going into people's hands, set against the pallet nobody asked for.",
+      "readingFlow": "From the handoff at the top, down the right side, to the seed in Yolanda's hand.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The upper left, three-quarters of the page wide and just over half its height."
+        },
+        {
+          "panel": 2,
+          "role": "detail",
+          "scale": "medium",
+          "placement": "A tall upright panel down the right side, from a little below the top edge to the middle of the lower half, overlapping the right edge of panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower left, one-third of the page wide."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower center to the right corner, tucked beneath panel 2."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the open dock above the two women in panel 1",
+          "purpose": "both of the first balloons"
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 2 has its balloon in the plain floor at the top, its tail running to Ava's hands. In panel 4 the balloon is above Ava."
+      }
+    },
     "dialogueInline": [
       {
         "handle": "@starsplit.ava.seltos",
         "text": "Food first."
       },
       {
-        "handle": "@starsplit.academy.case.mira.cale",
-        "text": "Good."
+        "handle": "@starsplit.yolanda.cruz",
+        "text": "Thank you."
       },
       {
         "handle": "@starsplit.ava.seltos",
-        "text": "Then seed stock and machine patterns."
+        "text": "And that's seed, and patterns for your machine shop."
       },
       {
-        "handle": "@starsplit.academy.case.mira.cale",
+        "handle": "@starsplit.yolanda.cruz",
         "text": "We asked for food."
       },
       {
         "handle": "@starsplit.ava.seltos",
-        "text": "I'm bringing both."
+        "text": "That's all the food we have. This is for after it's gone."
       }
     ],
-    "continuityFrom": "RFA_RR_I01_P07",
-    "sceneId": "RFA_RR_I01_S04"
+    "directionInline": [
+      {
+        "text": "Ava is a middle-aged woman with a gray-blond braided crown of hair, gold drop earrings and a plum wrap over a pale tunic with crossed leather straps. Yolanda is a woman in her forties with brown skin, black hair tied tightly back and tired eyes, in a white coordinator's jacket with coral lapels over work clothes. Ruben is a middle-aged man with medium-length curly gray hair, gray stubble, a patched rust-red jacket and a strip of red and yellow rag tied around one arm."
+      },
+      {
+        "text": "White gutters and clean, neutral light. Keep the real color of every material; no tan, sepia, amber or gold wash. No readable lettering except the scripted words."
+      }
+    ],
+    "continuityFrom": "RFA_RR_I01_P07"
   },
   {
     "id": "RFA_RR_I01_P09",
-    "summary": "Mira accuses the crew of turning emergency relief into conditions, while Ruben insists that leaving only consumables would recreate the same emergency.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 9,
+    "title": "Somebody Else Needs Them",
+    "summary": "Ruben takes the finished couplers back aboard, and Orison's machine shop comes on.",
     "setting": "RRA_Orison",
     "region": "EarlyPostBreak",
     "factions": [
@@ -355,163 +964,511 @@
       "F_EarlyRelief"
     ],
     "characters": [
-      "C_mira",
-      "C_ruben",
-      "C_ava"
+      "C_yolanda_cruz",
+      "C_ruben"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Mira blocks a pallet being redirected from finished couplers toward raw fabrication stock.",
-      "Behind her, Orison residents unload food while a local team gathers around Ruben's opened scrubber assembly.",
-      "Ava keeps the manifest visible so the dispute is about finite cargo, not abstract virtue.",
-      "End on Mira looking at the first locally machined replacement piece coming off the dormant fabrication bay."
-    ],
-    "dialogueInline": [
       {
-        "handle": "@starsplit.academy.case.mira.cale",
-        "text": "You're holding back what we asked for."
+        "panel": 1,
+        "action": "A hand truck loaded with crates of finished pipe couplers is halfway up the ship's ramp. Yolanda, on the left, has stepped onto the ramp in front of it with her hand flat on the top crate. Ruben is on the other side with both hands on the bars, stopped.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
       },
       {
-        "handle": "@starsplit.ruben.markham",
-        "text": "I'm leaving you what we have."
+        "panel": 2,
+        "action": "Ruben and Yolanda close across the crate, one coupler lying between them on the lid. Behind her, faces from the dock are watching.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
       },
       {
-        "handle": "@starsplit.academy.case.mira.cale",
-        "text": "That's not the same thing."
+        "panel": 3,
+        "action": "Ruben has let go of the bars. He puts his palm on the crate next to hers and speaks low.",
+        "dialogueIndices": [
+          4
+        ]
       },
       {
-        "handle": "@starsplit.ruben.markham",
-        "text": "No."
-      },
-      {
-        "handle": "@starsplit.ruben.markham",
-        "text": "I'm trying not to come back to the same emergency."
+        "panel": 4,
+        "action": "Later. The machine shop's lights are all on, bright white. A lathe is turning with a young Orison woman bent over it, bright curls of steel on the floor, a steel pattern clamped to the bench. In front, Yolanda holds a coupler, rough and new and still wet with cutting oil, and turns it over to look at it. The spotless empty rack stands behind her.",
+        "dialogueIndices": []
       }
     ],
-    "continuityFrom": "RFA_RR_I01_P08",
-    "sceneId": "RFA_RR_I01_S04"
+    "pageLayout": {
+      "composition": "open",
+      "visualPriority": "The lit machine shop, after a page of argument on a narrow ramp.",
+      "readingFlow": "The ramp, the faces, the two hands, and then the wide bright shop.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top left, half the page wide, a slanted panel following the slope of the ramp."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top right, half the page wide, its left edge cut to fit the slant of panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "detail",
+          "scale": "small",
+          "placement": "A small panel set into the upper left corner of panel 4, just below panel 1."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The lower half of the page, running off the sides and bottom. Yolanda and the coupler right of center, the lathe behind her at the left, the empty rack at the far right."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the bright shop ceiling in panel 4",
+          "purpose": "quiet; no lettering"
+        }
+      ],
+      "lettering": {
+        "strategy": "In panel 1 Yolanda's balloon is upper left and Ruben's lower right. Panel 4 is silent."
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.yolanda.cruz",
+        "text": "Those are finished couplers. Why are they going back on your ship?"
+      },
+      {
+        "handle": "@starsplit.ruben.markham",
+        "text": "Somebody else needs them this week. I'm leaving you the patterns to make your own."
+      },
+      {
+        "handle": "@starsplit.yolanda.cruz",
+        "text": "That isn't what we asked for."
+      },
+      {
+        "handle": "@starsplit.ruben.markham",
+        "text": "No. It isn't."
+      },
+      {
+        "handle": "@starsplit.ruben.markham",
+        "text": "I don't want to come back in a year and have this same talk."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "This is an argument between two decent people. Neither is a bully."
+      },
+      {
+        "text": "Yolanda is a woman in her forties with brown skin, black hair tied tightly back and tired eyes, in a white coordinator's jacket with coral lapels over work clothes. Ruben is a middle-aged man with medium-length curly gray hair, gray stubble, a patched rust-red jacket and a strip of red and yellow rag tied around one arm."
+      },
+      {
+        "text": "White gutters and clean, neutral light. Keep the real color of every material; no tan, sepia, amber or gold wash. No readable lettering except the scripted words."
+      }
+    ],
+    "continuityFrom": "RFA_RR_I01_P08"
   },
   {
     "id": "RFA_RR_I01_P10",
-    "summary": "Back at the Academy, Jo sees Resolve in the Orison response while Oren objects that relief became coercive the moment outsiders decided what the habitat should become.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 10,
+    "title": "Are You Still Talking About Orison?",
+    "summary": "The same dock, stopped still in the lab. Each student defends a different half of it.",
     "setting": "RRA_Academy_ArchiveLab",
     "region": "AcademyCore",
     "factions": [
       "F_Academy"
     ],
     "characters": [
-      "C_merin",
-      "C_oren",
-      "C_jo",
-      "C_senn",
-      "C_nadi"
+      "C_diane_merrill",
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "The Orison reconstruction freezes on food unloading beside the first locally fabricated part.",
-      "Jo points to the fabrication bay while Oren points to the withheld finished cargo.",
-      "Senn watches Merin rather than joining either side.",
-      "Merin closes Orison's file and opens Varda's."
-    ],
-    "dialogueInline": [
       {
-        "handle": "@starsplit.academy.jo.ardin",
-        "text": "That's Resolve."
+        "panel": 1,
+        "action": "The Orison dock stands frozen all around the lab at life size, solid and in full color: people stopped with loaves in their arms, the ship's ramp, the machine shop with its lights on. Camille stands in the shop doorway at the left, one hand on the door frame, delighted. Desmond is across the dock at the right, at the foot of the ramp beside the crates of couplers. The lab's own dark blue floor shows at the near edge.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "handle": "@starsplit.academy.oren.pell",
-        "text": "That's a relief crew deciding how Orison should live."
+        "panel": 2,
+        "action": "Desmond crouches beside a frozen little boy with an apple, at the boy's height, looking from him to the couplers on the ramp.",
+        "dialogueIndices": [
+          1
+        ]
       },
       {
-        "handle": "@starsplit.academy.senn.tal",
-        "text": "Both can be true."
+        "panel": 3,
+        "action": "Camille has come out to the middle of the dock and stands over Desmond. He gets to his feet, brushing off his knees.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
       },
       {
-        "handle": "@starsplit.academy.talia.merin",
-        "text": "Good. Case two."
+        "panel": 4,
+        "action": "Camille, arms folded, eyebrows up, waiting.",
+        "dialogueIndices": [
+          4
+        ]
+      },
+      {
+        "panel": 5,
+        "action": "Merrill holds back a heavy blue curtain in the lab's side wall. Hard, clear daylight and green hillside show through the gap beside her. She has been listening.",
+        "dialogueIndices": [
+          5
+        ]
       }
     ],
-    "sceneId": "RFA_RR_I01_S05"
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "Two students on opposite sides of a crowd that isn't moving.",
+      "readingFlow": "Camille at the left of the large image, across to Desmond, then the four insets from left to right along the lower part of the page.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "The whole page. The frozen dock fills the upper two-thirds, Camille small in the bright doorway at the left, Desmond small by the ramp at the right."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Lower left, the largest inset, an upright panel.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Lower center, a wide panel, its top level with panel 2.",
+          "insetOf": 1
+        },
+        {
+          "panel": 4,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Directly beneath panel 3, the same width, a shallow close-up.",
+          "insetOf": 1
+        },
+        {
+          "panel": 5,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Bottom right, a tall narrow panel lit by the daylight through the curtain.",
+          "insetOf": 1
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the white dock ceiling at the upper left",
+          "purpose": "Camille's first balloon"
+        }
+      ],
+      "lettering": {
+        "strategy": "Desmond's long balloon in panel 2 takes the top third of that inset, over plain dock."
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "He was right. They had a whole machine shop in there, and they'd never turned it on."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "He took parts back off their dock with hungry people watching. They wait three years for a ship, and the man who gets off it has opinions about how they live."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Are you still talking about Orison?"
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "You'd have left them a chart."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "That isn't an answer."
+      },
+      {
+        "handle": "@starsplit.diane.merrill",
+        "text": "Come and see the other town."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "Everyone from Orison is motionless. Only Desmond, Camille and Merrill move."
+      },
+      {
+        "text": "Projected people and things look solid and lifelike, with no glow or haze."
+      },
+      {
+        "text": "Merrill is a tall, heavyset woman in late middle age with medium-brown skin, short silver-black curls and round red-framed glasses, in deep Fleet blue. Desmond is in his early twenties, medium-brown skin, close-cropped curly hair, athletic, a plain worn flight jacket over his white and blue cadet uniform. Camille is in her early twenties, warm brown skin, dark curly hair to the jaw, a neat white and blue cadet uniform with a pen in the chest pocket."
+      },
+      {
+        "text": "White gutters and clean, neutral light. Keep the real color of every material; no tan, sepia, amber or gold wash. No readable lettering except the scripted words."
+      }
+    ]
   },
   {
     "id": "RFA_RR_I01_P11",
-    "summary": "Varda appears to be the success Orison was not: fed, powered, repaired, locally manufactured—and deliberately disconnected.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 11,
+    "title": "Tell Them No",
+    "summary": "Varda feeds itself, fixes its own pumps and doesn't want company.",
     "setting": "RRA_Varda",
     "region": "EarlyPostBreak",
     "factions": [
       "F_Varda"
     ],
     "characters": [
-      "C_eshen"
+      "C_anton_lazar"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Wide establishing view of Varda's productive civic space: food growing, workshops, locally made machinery, and residents moving with practiced self-sufficiency.",
-      "A dark route receiver stands beside a locally built communications mast.",
-      "Eshen signs off on a repaired pump using a hand-kept tolerance book.",
-      "In the far distance, the prototype rescue vessel appears but does not cross the marked landing boundary."
-    ],
-    "dialogueInline": [
       {
-        "speaker": "TECHNICIAN",
-        "text": "Offworld ship is holding outside the line."
+        "panel": 1,
+        "action": "Varda in clear morning light: green terraces climbing a slope of dark rock, workshops with blue and red doors, a windmill, people carrying baskets of beans. In front, on the flat roof of the stone pump house at the left, the technician bends to a brass spotting scope and calls down through the open roof hatch. Beyond the houses is a wide, bare landing field with a thick white painted line all the way around it. Low in the sky, well past the line, hangs one small bright dot.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "handle": "@starsplit.academy.case.eshen.varr",
-        "text": "Good."
+        "panel": 2,
+        "action": "Inside the pump house below, Anton lies on his side under a big blue-painted pump, tightening a bolt with a long wrench. He doesn't stop.",
+        "dialogueIndices": [
+          1
+        ]
       },
       {
-        "speaker": "TECHNICIAN",
-        "text": "They're requesting approach."
+        "panel": 3,
+        "action": "The technician hangs upside down from the waist through the roof hatch with a radio headset around her neck, one hand on the ladder.",
+        "dialogueIndices": [
+          2
+        ]
       },
       {
-        "handle": "@starsplit.academy.case.eshen.varr",
-        "text": "Decline it."
+        "panel": 4,
+        "action": "Anton has slid out and sits against the pump, wiping his hands on a rag. He looks up at her.",
+        "dialogueIndices": [
+          3
+        ]
       }
     ],
-    "sceneId": "RFA_RR_I01_S06"
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "A green, busy, working town, and one dot in the sky it doesn't want.",
+      "readingFlow": "The view of the town first, then down through the roof into the pump house.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "An L-shaped image: the full width of the upper half, continuing down the right side to the bottom of the page, so that the terraces and the landing field run down the right edge."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, just under the pump house roof in panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower center, a narrow upright panel, its top edge at the level of the roof hatch."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Bottom left, running under panels 2 and 3 to the edge of the L."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the open blue sky at the upper left of panel 1",
+          "purpose": "the technician's first balloon"
+        }
+      ],
+      "lettering": {
+        "strategy": "Every balloon is short. Leave the dot in the sky clear of lettering."
+      }
+    },
+    "dialogueInline": [
+      {
+        "speaker": "THE TECHNICIAN",
+        "text": "There's a ship sitting outside the line."
+      },
+      {
+        "handle": "@starsplit.anton.lazar",
+        "text": "It can stay there."
+      },
+      {
+        "speaker": "THE TECHNICIAN",
+        "text": "They want to land."
+      },
+      {
+        "handle": "@starsplit.anton.lazar",
+        "text": "Tell them no."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "The Varda technician is a stocky woman in her thirties with a green headscarf and yellow coveralls."
+      },
+      {
+        "text": "Varda is outdoors, green, stone, wind and hand-painted doors. Nothing here looks like Orison's white halls."
+      },
+      {
+        "text": "Anton is a lean older man with weathered pale-brown skin, short white hair and deep-set eyes, in a heavy bottle-green coat with many careful patches."
+      },
+      {
+        "text": "White gutters and clean, neutral light. Keep the real color of every material; no tan, sepia, amber or gold wash. No readable lettering except the scripted words."
+      }
+    ]
   },
   {
     "id": "RFA_RR_I01_P12",
-    "summary": "Ava requests docking only to exchange updated route and engineering data; Eshen refuses because Varda's survival began by stopping trust in external systems.",
-    "setting": "RRA_Varda",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 12,
+    "title": "Everyone Who Trusted a Green Light",
+    "summary": "Ava offers charts by radio. Anton answers from beside the graves.",
+    "setting": "RRA_Ship_And_Varda",
     "region": "EarlyPostBreak",
     "factions": [
-      "F_Varda",
-      "F_EarlyRelief"
+      "F_EarlyRelief",
+      "F_Varda"
     ],
     "characters": [
-      "C_eshen",
-      "C_ava"
+      "C_ava",
+      "C_anton_lazar"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Split the page between Eshen at Varda's physical boundary station and Ava aboard the prototype; neither side is visually dominant.",
-      "Ava keeps the request narrow: data exchange and inspection, no transfer of authority.",
-      "Eshen looks past the comm screen toward graves or a memorial wall built from early corridor-loss names.",
-      "The landing field remains empty."
+      {
+        "panel": 1,
+        "action": "Aboard the ship, Ava sits at a scratched radio set with the handset at her ear, rolled charts under one arm, spreading a sheet of printed tables flat with her elbow. Through the small round port beside her is the sunlit curve of the world, with one patch of green.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Anton stands in the wind at the edge of the landing field with a handset on a cord from a weathered radio box on a post. The painted line runs past his boots. The field behind him is empty.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Ava leans closer to the set and lets go of the charts. She's not selling anything now.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Anton has turned around with the handset still at his ear. In front of him, in short green grass right beside the field, are rows of plain stone markers, more than a town this size should have, with fresh flowers on some of them. An old beacon mast stands over them, its lamp smashed.",
+        "dialogueIndices": [
+          3
+        ]
+      }
     ],
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "Two people with a radio between them, and then what he's looking at.",
+      "readingFlow": "Ava, then Anton side by side, then Ava again, and across to the graves.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "The upper left, a tall panel half the page wide and just over half its height."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "The upper right, a matching tall panel. The horizon in panel 2 lines up with the edge of the radio desk in panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower left, one-third of the page wide."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower right, two-thirds of the page wide, running off the bottom and the right edge, with rows of stones leading away."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the gray sky above the mast in panel 4",
+          "purpose": "Anton's balloon"
+        }
+      ],
+      "lettering": {
+        "strategy": "One balloon to a panel. Everyone is drawn where they are; each voice belongs to the person in the picture."
+      }
+    },
     "dialogueInline": [
       {
         "handle": "@starsplit.ava.seltos",
-        "text": "We have newer route drift and component tables."
+        "text": "We've got new route charts and new parts tables. You can have them."
       },
       {
-        "handle": "@starsplit.academy.case.eshen.varr",
+        "handle": "@starsplit.anton.lazar",
         "text": "Keep them."
       },
       {
         "handle": "@starsplit.ava.seltos",
-        "text": "You don't have to take us."
+        "text": "You don't have to let us land."
       },
       {
-        "handle": "@starsplit.academy.case.eshen.varr",
+        "handle": "@starsplit.anton.lazar",
         "text": "We buried everyone who trusted a green light."
       }
     ],
-    "sceneId": "RFA_RR_I01_S06",
-    "promptIncludeFactions": true
+    "directionInline": [
+      {
+        "text": "The stone markers have no readable names."
+      },
+      {
+        "text": "Ava is a middle-aged woman with a gray-blond braided crown of hair, gold drop earrings and a plum wrap over a pale tunic with crossed leather straps. Anton is a lean older man with weathered pale-brown skin, short white hair and deep-set eyes, in a heavy bottle-green coat with many careful patches."
+      },
+      {
+        "text": "White gutters and clean, neutral light. Keep the real color of every material; no tan, sepia, amber or gold wash. No readable lettering except the scripted words."
+      }
+    ]
   },
   {
     "id": "RFA_RR_I01_P13",
-    "summary": "The prototype detects a debris migration that will soon narrow Varda's only safe launch volume, but the settlement refuses external navigation authority.",
-    "setting": "RRA_Prototype_Interior",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 13,
+    "title": "Tell Them",
+    "summary": "Ava sees the wreckage closing Varda's way out and sends the measurements. Anton doesn't open them.",
+    "setting": "RRA_Ship_And_Varda",
     "region": "EarlyPostBreak",
     "factions": [
       "F_EarlyRelief",
@@ -520,18 +1477,85 @@
     "characters": [
       "C_ava",
       "C_ruben",
-      "C_eshen"
+      "C_anton_lazar"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Ava overlays current drift measurements against Varda's older locally maintained route model.",
-      "Ruben sees the mismatch widening toward the settlement's only launch volume.",
-      "Ava transmits the raw measurements rather than an order.",
-      "Eshen receives the packet but leaves it unopened beside his local route book."
+      {
+        "panel": 1,
+        "action": "The ship's little cockpit, seen from behind the seats. Beyond the glass is the curve of the world with Varda's green patch on it, and a long loose band of broken hull plates and spars drifting across the sky above the town, glinting in sunlight. Ava, standing at the left, has circled the bigger pieces on the glass in white grease pencil, with short arrows. Ruben leans in from the right with a cup of tea.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Ruben, close, his cup lowered, his eyes following her arrows down to the town.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Ava sits at the radio set, reading her measurements off a notebook, one hand already on the sending key. Ruben stands behind her chair looking over her shoulder.",
+        "dialogueIndices": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "In Varda's pump house a long strip of paper has fed out of the radio's printer slot onto the bench. Anton's hands roll it up and tie it shut with string, unread.",
+        "dialogueIndices": []
+      }
     ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "The wreckage over the green town, with Ava's pencil marks on the glass in front of it.",
+      "readingFlow": "The view through the glass, Ruben's face, the radio, and a small last picture of what became of the message.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The upper three-fifths, full width, the cockpit frame curving around the view."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Laid over the lower right corner of panel 1: Ruben's face.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, two-thirds of the page wide."
+        },
+        {
+          "panel": 4,
+          "role": "quiet",
+          "scale": "small",
+          "placement": "Bottom right corner, one-third wide, with a wider white margin around it because it happens somewhere else."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the dark sky above the wreckage in panel 1",
+          "purpose": "Ava's balloon"
+        }
+      ],
+      "lettering": {
+        "strategy": "In panel 3 Ava's first balloon is at the left, Ruben's at the upper right, Ava's reply beneath it. Panel 4 is silent."
+      }
+    },
     "dialogueInline": [
       {
         "handle": "@starsplit.ava.seltos",
-        "text": "Their safe crossing is moving."
+        "text": "There's wreckage drifting across their only way out. A few more days and they're shut in."
       },
       {
         "handle": "@starsplit.ruben.markham",
@@ -539,42 +1563,132 @@
       },
       {
         "handle": "@starsplit.ava.seltos",
-        "text": "I did."
+        "text": "I'm sending it now."
       },
       {
         "handle": "@starsplit.ruben.markham",
-        "text": "And?"
+        "text": "Will they read it?"
       },
       {
         "handle": "@starsplit.ava.seltos",
-        "text": "They said it's their crossing."
+        "text": "I wouldn't count on it."
       }
     ],
-    "sceneId": "RFA_RR_I01_S07"
+    "directionInline": [
+      {
+        "text": "Pencil marks on the glass are circles and arrows only, with no readable numbers."
+      },
+      {
+        "text": "Ava is a middle-aged woman with a gray-blond braided crown of hair, gold drop earrings and a plum wrap over a pale tunic with crossed leather straps. Ruben is a middle-aged man with medium-length curly gray hair, gray stubble, a patched rust-red jacket and a strip of red and yellow rag tied around one arm. Anton is a lean older man with weathered pale-brown skin, short white hair and deep-set eyes, in a heavy bottle-green coat with many careful patches."
+      },
+      {
+        "text": "White gutters and clean, neutral light. Keep the real color of every material; no tan, sepia, amber or gold wash. No readable lettering except the scripted words."
+      }
+    ]
   },
   {
     "id": "RFA_RR_I01_P14",
-    "summary": "The relief crew considers crossing Varda's boundary to inspect the route receiver, then rejects forced help even as the margin shrinks.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 14,
+    "title": "We Keep Sending",
+    "summary": "Ruben is ready to go down anyway. Ava isn't, and he sits down and helps her send.",
     "setting": "RRA_Prototype_Interior",
     "region": "EarlyPostBreak",
     "factions": [
-      "F_EarlyRelief",
-      "F_Varda"
+      "F_EarlyRelief"
     ],
     "characters": [
-      "C_ava",
-      "C_ruben"
+      "C_ruben",
+      "C_ava"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Ruben studies the landing boundary and the dark receiver through the forward view.",
-      "Ava lays the time-to-debris estimate beside the explicit refusal message.",
-      "A small boarding team waits for a decision but never launches.",
-      "End on the prototype holding position outside the line while the clock runs."
+      {
+        "panel": 1,
+        "action": "Ruben stands at the ship's side hatch buckling a harness over his jacket, his toolbag packed at his feet. He looks over his shoulder toward Ava.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Ava at the radio set, turned around in her chair with one hand still on the key.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Ruben, close, at the little round port in the hatch, the green of Varda reflected on the glass in front of his face. His hand is on the hatch lever.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Ava has gone back to the key, her back straight. The harness lies on the deck. Ruben sits on his toolbag next to her, turning the hand crank that powers the set and looking at nothing.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 5,
+        "action": "Outside: the rescue ship, tiny and patched, alone in the dark on this side of the drifting wreckage, one small white lamp lit. Beyond the wreckage, far below, is the green patch that is Varda.",
+        "dialogueIndices": []
+      }
     ],
+    "pageLayout": {
+      "composition": "open",
+      "visualPriority": "The tiny ship staying where it is.",
+      "readingFlow": "Down the left side through the argument, and out to the right into open space.",
+      "primaryPanel": 5,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top left, the left half of the page, the hatch at the outer edge."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Left side, second row, a small square."
+        },
+        {
+          "panel": 3,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Second row, right next to panel 2, ending at the middle of the page."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom left, half the page wide."
+        },
+        {
+          "panel": 5,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The whole right half of the page, full height, with no border and running off three edges. The ship is near the top, Varda at the bottom, wreckage across the middle."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the dark space around the ship in panel 5",
+          "purpose": "quiet; no lettering"
+        }
+      ],
+      "lettering": {
+        "strategy": "All four balloons stay in the left half. The right half has no lettering at all."
+      }
+    },
     "dialogueInline": [
       {
         "handle": "@starsplit.ruben.markham",
-        "text": "We could be on that receiver in ten minutes."
+        "text": "We could be down there in ten minutes and show them."
       },
       {
         "handle": "@starsplit.ava.seltos",
@@ -582,455 +1696,1403 @@
       },
       {
         "handle": "@starsplit.ruben.markham",
-        "text": "They may lose the crossing."
+        "text": "They could be trapped in there, Ava."
       },
       {
         "handle": "@starsplit.ava.seltos",
-        "text": "We send every update anyway."
+        "text": "They said no. We keep sending."
       }
     ],
-    "continuityFrom": "RFA_RR_I01_P13",
-    "sceneId": "RFA_RR_I01_S07"
+    "directionInline": [
+      {
+        "text": "Ruben is a middle-aged man with medium-length curly gray hair, gray stubble, a patched rust-red jacket and a strip of red and yellow rag tied around one arm. Ava is a middle-aged woman with a gray-blond braided crown of hair, gold drop earrings and a plum wrap over a pale tunic with crossed leather straps."
+      },
+      {
+        "text": "White gutters and clean, neutral light. Keep the real color of every material; no tan, sepia, amber or gold wash. No readable lettering except the scripted words."
+      }
+    ],
+    "continuityFrom": "RFA_RR_I01_P13"
   },
   {
     "id": "RFA_RR_I01_P15",
-    "summary": "Varda's locally manufactured pump fails not because local engineering is poor, but because years of isolated measurement drift have moved its tolerances away from the surviving external standard.",
-    "setting": "RRA_Varda_Maintenance",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 15,
+    "title": "The Whole Book's Off",
+    "summary": "Varda's new bearing matches Varda's book, and the pump still shakes itself loose.",
+    "setting": "RRA_Varda_PumpHouse",
     "region": "EarlyPostBreak",
     "factions": [
       "F_Varda"
     ],
     "characters": [
-      "C_eshen"
+      "C_anton_lazar"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "A critical pump begins vibrating violently in the maintenance hall.",
-      "Eshen and local technicians strip it quickly and competently, revealing a replacement bearing that looks correct by their own book.",
-      "A micrometer comparison against an old preserved external gauge reveals accumulated calibration drift.",
-      "Eshen looks toward the unopened external component table on the bench."
+      {
+        "panel": 1,
+        "action": "The blue pump is shaking hard enough to blur, water spraying from a joint, wrenches jumping off the bench. The technician braces a boot on its base and hauls down a big lever to stop it, a shop book open on the floor beside her. Anton comes in through the door at the right, daylight behind him, his coat half on.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Anton points past her at the top shelf. His other hand is on the hot casing.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "The technician stands on a stool and takes down an old steel gauge, a heavy flat plate with one precise round hole, furry with dust. She looks doubtful.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Anton, close and flat.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 5,
+        "action": "Close on the bench. The new bearing, pulled out of the pump, is a thick bright steel ring. It has jammed on the edge of the hole in the old gauge and won't go through. The technician's thumbs press on it. The hand-written shop book lies open beside it. Anton's face, at the edge of the frame, has gone still.",
+        "dialogueIndices": [
+          4
+        ]
+      }
     ],
+    "pageLayout": {
+      "composition": "montage",
+      "visualPriority": "A shaking pump, and then a bright ring that won't go through a hole.",
+      "readingFlow": "The shaking pump, then a quick tumble of small panels down to the bench.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The upper left, two-thirds of the page wide and half its height, with a border that is slightly jarred out of true by the shaking."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right, a tall narrow panel."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Middle right, below panel 2, overlapping the lower corner of panel 1."
+        },
+        {
+          "panel": 4,
+          "role": "detail",
+          "scale": "micro",
+          "placement": "Center of the page, a small square just left of panel 3's lower edge."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "The lower two-fifths, full width, square and steady after the jarred panels above."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the plain bench top at the lower right of panel 5",
+          "purpose": "the technician's last balloon"
+        }
+      ],
+      "lettering": {
+        "strategy": "Short balloons, one to a panel. No sound-effect lettering."
+      }
+    },
     "dialogueInline": [
       {
-        "speaker": "TECHNICIAN",
-        "text": "Bearing fits the book."
+        "speaker": "THE TECHNICIAN",
+        "text": "The new bearing fits the book. The pump's still shaking."
       },
       {
-        "handle": "@starsplit.academy.case.eshen.varr",
-        "text": "Check the old gauge."
+        "handle": "@starsplit.anton.lazar",
+        "text": "Check it against the old gauge."
       },
       {
-        "speaker": "TECHNICIAN",
+        "speaker": "THE TECHNICIAN",
         "text": "We don't use that scale anymore."
       },
       {
-        "handle": "@starsplit.academy.case.eshen.varr",
+        "handle": "@starsplit.anton.lazar",
         "text": "Check it."
       },
       {
-        "speaker": "TECHNICIAN",
-        "text": "...We're out of tolerance."
+        "speaker": "THE TECHNICIAN",
+        "text": "It's off. The whole book's off."
       }
     ],
-    "sceneId": "RFA_RR_I01_S08"
+    "directionInline": [
+      {
+        "text": "The Varda technician is a stocky woman in her thirties with a green headscarf and yellow coveralls."
+      },
+      {
+        "text": "The writing in the shop book is unreadable."
+      },
+      {
+        "text": "Anton is a lean older man with weathered pale-brown skin, short white hair and deep-set eyes, in a heavy bottle-green coat with many careful patches."
+      },
+      {
+        "text": "White gutters and clean, neutral light. Keep the real color of every material; no tan, sepia, amber or gold wash. No readable lettering except the scripted words."
+      }
+    ]
   },
   {
     "id": "RFA_RR_I01_P16",
-    "summary": "Varda asks for data rather than rescue; the prototype responds with full repair tables and the route model without demanding docking rights.",
-    "setting": "RRA_Varda",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 16,
+    "title": "Nobody Lands",
+    "summary": "Anton asks for the table he's had since yesterday. Everyone stays where they are.",
+    "setting": "RRA_Ship_And_Varda",
     "region": "EarlyPostBreak",
     "factions": [
       "F_Varda",
       "F_EarlyRelief"
     ],
     "characters": [
-      "C_eshen",
+      "C_anton_lazar",
       "C_ava",
       "C_ruben"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Eshen opens the previously rejected packet and sends a short return request from the boundary station.",
-      "Ava receives it aboard the prototype and immediately expands the transfer to include raw measurements and provenance.",
-      "Ruben adds field notes explaining which tolerances can safely vary and which cannot.",
-      "No shuttle launches; the exchange happens across the boundary."
+      {
+        "panel": 1,
+        "action": "Anton sits at the pump house radio with the handset held by his shoulder, cutting the string on yesterday's roll of paper with a pocketknife. The bearing and the old gauge are at his elbow. The stopped pump stands behind him.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Ava, aboard the ship, sits up fast at the radio set and pulls her notebook of measurements toward her, handset at her ear.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Anton's face close, the knife closed in his fist.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Ava's face close, turned the other way so that they seem to face each other. She means it.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 5,
+        "action": "Ruben leans across Ava's shoulder to talk into her handset, holding up a parts sheet covered with thick red pencil circles. Ava tips the handset toward him and feeds the previous sheet into the slot on the radio with her free hand. The ship's closed hatch is behind them, his toolbag still sitting beside it.",
+        "dialogueIndices": [
+          4
+        ]
+      }
     ],
+    "pageLayout": {
+      "composition": "grid",
+      "visualPriority": "Two faces, a radio apart, who finally agree on something.",
+      "readingFlow": "Left to right across each pair, Varda on the left and the ship on the right, then the wide panel at the bottom.",
+      "primaryPanel": 5,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top left."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top right, the same size as panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Second row left, a tight close-up, half the height of the panel above."
+        },
+        {
+          "panel": 4,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Second row right, matching panel 3."
+        },
+        {
+          "panel": 5,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The bottom two-fifths, the full width of the page."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the bare hull above Ava and Ruben in panel 5",
+          "purpose": "Ruben's balloon"
+        }
+      ],
+      "lettering": {
+        "strategy": "One balloon to a panel. Panels 3 and 4 put the two short lines at the same height, side by side."
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.academy.case.eshen.varr",
-        "text": "Send the component table."
+        "handle": "@starsplit.anton.lazar",
+        "text": "Send me your parts table."
       },
       {
         "handle": "@starsplit.ava.seltos",
-        "text": "Sending the table and the raw measurements."
+        "text": "You've had it since yesterday. I'll send the measurements behind it too."
       },
       {
-        "handle": "@starsplit.academy.case.eshen.varr",
-        "text": "No inspection team."
+        "handle": "@starsplit.anton.lazar",
+        "text": "Nobody lands."
       },
       {
         "handle": "@starsplit.ava.seltos",
-        "text": "No inspection team."
+        "text": "Nobody lands."
       },
       {
         "handle": "@starsplit.ruben.markham",
-        "text": "I'm adding failure limits. Don't ignore those."
+        "text": "I'm the one who fixes things on this ship. I've marked the parts that'll kill you if you guess."
       }
     ],
-    "sceneId": "RFA_RR_I01_S09"
+    "directionInline": [
+      {
+        "text": "Ruben is still aboard the ship, and the sheet's circles are the only marks that can be made out."
+      },
+      {
+        "text": "Anton is a lean older man with weathered pale-brown skin, short white hair and deep-set eyes, in a heavy bottle-green coat with many careful patches. Ava is a middle-aged woman with a gray-blond braided crown of hair, gold drop earrings and a plum wrap over a pale tunic with crossed leather straps. Ruben is a middle-aged man with medium-length curly gray hair, gray stubble, a patched rust-red jacket and a strip of red and yellow rag tied around one arm."
+      },
+      {
+        "text": "White gutters and clean, neutral light. Keep the real color of every material; no tan, sepia, amber or gold wash. No readable lettering except the scripted words."
+      }
+    ],
+    "continuityFrom": "RFA_RR_I01_P15"
   },
   {
     "id": "RFA_RR_I01_P17",
-    "summary": "After repairing the pump and correcting its launch model, Varda sends back a locally developed repair method the prototype does not have, turning one-way assistance into exchange.",
-    "setting": "RRA_Varda_Maintenance",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 17,
+    "title": "What We Do Instead",
+    "summary": "Varda gets its way out back, and sends Ruben a repair he has never seen.",
+    "setting": "RRA_Ship_And_Varda",
     "region": "EarlyPostBreak",
     "factions": [
       "F_Varda",
       "F_EarlyRelief"
     ],
     "characters": [
-      "C_eshen",
+      "C_anton_lazar",
       "C_ruben",
       "C_ava"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Varda machines a corrected bearing using the external tolerance reference while retaining its own local fabrication method.",
-      "The pump returns to stable operation.",
-      "Eshen records a Varda field repair for a casing fracture that the prototype's standardized table marks only as replace.",
-      "Ava receives the return packet aboard the ship; Ruben smiles despite himself."
+      {
+        "panel": 1,
+        "action": "Varda's landing field in bright daylight. Two people on their knees are painting a new stretch of white line on the ground, angled away from the old one, which has been scrubbed to a ghost. Anton stands over them at the radio post, handset at his ear, watching the band of wreckage glint across one side of the sky. The other side is clear.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Anton in the pump house with the handset, a printed sheet in his hand, frowning at an iron pump casing on the bench with a long crack down it.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Ruben sits on the deck of the ship with his back against the crates, handset at his ear, giving a short laugh.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Anton feeds a pencil drawing into the radio's slot. Beside him the technician hammers short steel stitches across the crack in the casing, a neat row of them, like a mended coat.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 5,
+        "action": "Ruben is on his feet in the ship, holding the drawing up to the lamp with both hands: a cracked casing with a row of stitches across it. He is grinning. Ava has got up from the radio to look around his arm at it.",
+        "dialogueIndices": [
+          4
+        ]
+      }
     ],
+    "pageLayout": {
+      "composition": "freeform",
+      "visualPriority": "The stitched iron casing, and Ruben's face when he understands it.",
+      "readingFlow": "From the field, down the left through Anton's question and Ruben's answer, across to the repair, and up into Ruben's grin at the lower right.",
+      "primaryPanel": 5,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top, full width but shallow, tilted slightly so the painted line leads down to the left."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Left side, just under panel 1, one-third of the page wide."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Left side, under panel 2, the same width."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Center, a tall panel beside panels 2 and 3, one-third of the page wide, the stitches at its middle."
+        },
+        {
+          "panel": 5,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Right side and bottom: a tall panel one-third wide beside panel 4 that opens out along the whole lower quarter of the page."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the clear half of the sky in panel 1",
+          "purpose": "Anton's first balloon"
+        },
+        {
+          "where": "the dark hull above Ruben in panel 5",
+          "purpose": "his last balloon"
+        }
+      ],
+      "lettering": {
+        "strategy": "One balloon to a panel, always next to the speaker."
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.academy.case.eshen.varr",
-        "text": "Your table says replace the casing."
+        "handle": "@starsplit.anton.lazar",
+        "text": "We moved our launch line. You were right about the wreckage."
+      },
+      {
+        "handle": "@starsplit.anton.lazar",
+        "text": "Your table says to replace a cracked pump casing."
       },
       {
         "handle": "@starsplit.ruben.markham",
         "text": "If you can get one."
       },
       {
-        "handle": "@starsplit.academy.case.eshen.varr",
-        "text": "We don't."
-      },
-      {
-        "handle": "@starsplit.academy.case.eshen.varr",
-        "text": "Sending you what we do instead."
+        "handle": "@starsplit.anton.lazar",
+        "text": "We can't. I'm sending you what we do instead."
       },
       {
         "handle": "@starsplit.ruben.markham",
-        "text": "Now we're talking."
-      }
-    ],
-    "sceneId": "RFA_RR_I01_S09"
-  },
-  {
-    "id": "RFA_RR_I01_P18",
-    "summary": "The Academy returns to the paired cases, where Senn identifies the Varda exchange as Reach without physical entry or political incorporation.",
-    "setting": "RRA_Academy_ArchiveLab",
-    "region": "AcademyCore",
-    "factions": [
-      "F_Academy"
-    ],
-    "characters": [
-      "C_merin",
-      "C_oren",
-      "C_jo",
-      "C_senn",
-      "C_nadi"
-    ],
-    "panelPlan": [
-      "The two case projections sit side by side: Orison's reopened fabrication bay and Varda's still-empty landing field.",
-      "Senn stands between them rather than on either side.",
-      "Oren studies the dark Varda landing field with visible surprise.",
-      "Merin lets Senn state the point."
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@starsplit.academy.senn.tal",
-        "text": "They reached Varda without entering it."
-      },
-      {
-        "handle": "@starsplit.academy.oren.pell",
-        "text": "And Varda reached back."
-      },
-      {
-        "handle": "@starsplit.academy.talia.merin",
-        "text": "Yes."
-      },
-      {
-        "handle": "@starsplit.academy.senn.tal",
-        "text": "So Reach isn't Fleet presence."
-      },
-      {
-        "handle": "@starsplit.academy.talia.merin",
-        "text": "Correct."
-      }
-    ],
-    "sceneId": "RFA_RR_I01_S10"
-  },
-  {
-    "id": "RFA_RR_I01_P19",
-    "summary": "Merin names the paired failure plainly: Orison had connection without independent capacity; Varda had capacity without exchange.",
-    "setting": "RRA_Academy_ArchiveLab",
-    "region": "AcademyCore",
-    "factions": [
-      "F_Academy"
-    ],
-    "characters": [
-      "C_merin",
-      "C_oren",
-      "C_jo",
-      "C_senn",
-      "C_nadi"
-    ],
-    "panelPlan": [
-      "Merin places the intact route token over Orison and the dark token over Varda.",
-      "Jo moves the tokens away from a simple left-right opposition and overlaps them at the center of the map.",
-      "Nadi brings up survival timelines showing both settlements approaching failure for different reasons.",
-      "End on Oren realizing neither case is the 'good' example."
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@starsplit.academy.talia.merin",
-        "text": "Orison had Reach without Resolve."
-      },
-      {
-        "handle": "@starsplit.academy.talia.merin",
-        "text": "Varda had Resolve without Reach."
-      },
-      {
-        "handle": "@starsplit.academy.oren.pell",
-        "text": "They both survived."
-      },
-      {
-        "handle": "@starsplit.academy.nadi.voss",
-        "text": "Barely."
-      }
-    ],
-    "continuityFrom": "RFA_RR_I01_P18",
-    "sceneId": "RFA_RR_I01_S10"
-  },
-  {
-    "id": "RFA_RR_I01_P20",
-    "summary": "The class argues over whether aid may ever carry requirements and whether refusal remains sovereign when delay threatens lives.",
-    "setting": "RRA_Academy_ArchiveLab",
-    "region": "AcademyCore",
-    "factions": [
-      "F_Academy"
-    ],
-    "characters": [
-      "C_merin",
-      "C_oren",
-      "C_jo",
-      "C_senn",
-      "C_nadi"
-    ],
-    "panelPlan": [
-      "Jo points to Orison's consumption curve and argues that unrestricted relief would have repeated the dependency.",
-      "Senn points to Varda's boundary and argues that survival does not erase consent.",
-      "Nadi puts the debris clock between them.",
-      "Merin refuses to settle the dispute for them."
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@starsplit.academy.jo.ardin",
-        "text": "If you keep bringing finished parts, they never build the shop."
-      },
-      {
-        "handle": "@starsplit.academy.senn.tal",
-        "text": "If you force the shop on them, it's not theirs."
-      },
-      {
-        "handle": "@starsplit.academy.nadi.voss",
-        "text": "If the pump fails tonight, none of that matters."
-      },
-      {
-        "handle": "@starsplit.academy.talia.merin",
-        "text": "Now you're in the course."
-      }
-    ],
-    "continuityFrom": "RFA_RR_I01_P19",
-    "sceneId": "RFA_RR_I01_S10"
-  },
-  {
-    "id": "RFA_RR_I01_P21",
-    "summary": "Merin removes the historical answer and turns the cases into a live simulation: one ship, two settlements, insufficient cargo, one refusal to land.",
-    "setting": "RRA_Academy_ArchiveLab",
-    "region": "AcademyCore",
-    "factions": [
-      "F_Academy"
-    ],
-    "characters": [
-      "C_merin",
-      "C_oren",
-      "C_jo",
-      "C_senn",
-      "C_nadi"
-    ],
-    "panelPlan": [
-      "Historical projections collapse into a neutral simulation with altered names and no visible outcome.",
-      "A cargo inventory appears physically limited: food, medical media, raw feed stock, one fabrication head, and one navigation packet.",
-      "One simulated settlement requests everything; the other refuses landing but faces a moving route hazard.",
-      "Merin steps back and starts the clock."
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@starsplit.academy.talia.merin",
-        "text": "No archive now."
-      },
-      {
-        "handle": "@starsplit.academy.nadi.voss",
-        "text": "How long?"
-      },
-      {
-        "handle": "@starsplit.academy.talia.merin",
-        "text": "Forty-seven minutes to the first route loss."
-      },
-      {
-        "handle": "@starsplit.academy.oren.pell",
-        "text": "Cargo?"
-      },
-      {
-        "handle": "@starsplit.academy.talia.merin",
-        "text": "Not enough."
-      }
-    ],
-    "continuityFrom": "RFA_RR_I01_P20",
-    "sceneId": "RFA_RR_I01_S11"
-  },
-  {
-    "id": "RFA_RR_I01_P22",
-    "summary": "The cadets assemble a compromise that separates help from obedience: immediate consumables, local-production tools, raw data to the refusing settlement, and transparent handoffs rather than jurisdictional conditions.",
-    "setting": "RRA_Academy_ArchiveLab",
-    "region": "AcademyCore",
-    "factions": [
-      "F_Academy"
-    ],
-    "characters": [
-      "C_merin",
-      "C_oren",
-      "C_jo",
-      "C_senn",
-      "C_nadi"
-    ],
-    "panelPlan": [
-      "Oren allocates emergency consumables while Jo redirects part of the cargo to the fabrication head and raw feed stock.",
-      "Senn creates a neutral unmanned transfer point outside the refusing settlement's boundary.",
-      "Nadi transmits raw route measurements with confidence bands rather than a command course.",
-      "The four cadets realize their plan still depends on the corridor remaining usable long enough for another contact."
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@starsplit.academy.oren.pell",
-        "text": "Food and scrubber media now."
-      },
-      {
-        "handle": "@starsplit.academy.jo.ardin",
-        "text": "And the fabrication head. Not all finished parts."
-      },
-      {
-        "handle": "@starsplit.academy.senn.tal",
-        "text": "No forced landing. Put the transfer outside their line."
-      },
-      {
-        "handle": "@starsplit.academy.nadi.voss",
-        "text": "Send the route data raw. Let them choose the course."
-      },
-      {
-        "handle": "@starsplit.academy.talia.merin",
-        "text": "Good."
-      }
-    ],
-    "continuityFrom": "RFA_RR_I01_P21",
-    "sceneId": "RFA_RR_I01_S11"
-  },
-  {
-    "id": "RFA_RR_I01_P23",
-    "summary": "Merin changes one assumption after the cadets think they have solved the exercise: the corridor may never reopen, forcing them to define the purpose of connection and self-sufficiency together.",
-    "setting": "RRA_Academy_ArchiveLab",
-    "region": "AcademyCore",
-    "factions": [
-      "F_Academy"
-    ],
-    "characters": [
-      "C_merin",
-      "C_oren",
-      "C_jo",
-      "C_senn",
-      "C_nadi"
-    ],
-    "panelPlan": [
-      "Merin removes the future-resupply line from the simulation with one quiet gesture.",
-      "The cadets' carefully balanced plan suddenly shows a permanent break rather than a delay.",
-      "Nadi looks at the local-production package; Senn looks at the still-open communications channel.",
-      "End on the two route tokens from the first page now sitting together in the center of the table."
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@starsplit.academy.talia.merin",
-        "text": "New information."
-      },
-      {
-        "handle": "@starsplit.academy.talia.merin",
-        "text": "The corridor may never reopen."
-      },
-      {
-        "handle": "@starsplit.academy.oren.pell",
-        "text": "That changes everything."
-      },
-      {
-        "handle": "@starsplit.academy.nadi.voss",
-        "text": "Whatever we leave has to work without us."
-      },
-      {
-        "handle": "@starsplit.academy.senn.tal",
-        "text": "And something that lets them call us anyway."
-      },
-      {
-        "handle": "@starsplit.academy.talia.merin",
-        "text": "That's the beginning."
-      }
-    ],
-    "continuityFrom": "RFA_RR_I01_P22",
-    "sceneId": "RFA_RR_I01_S11"
-  },
-  {
-    "id": "RFA_RR_I01_P24",
-    "summary": "Closing teaser turns from survival after disconnection to the opposite danger: what happens when reconnection begins reshaping the people being connected.",
-    "setting": "RRA_Academy_Lecture",
-    "region": "AcademyCore",
-    "factions": [
-      "F_Academy"
-    ],
-    "characters": [
-      "C_merin"
-    ],
-    "panelPlan": [
-      "Single full-page closing image: a modern green corridor opens between a polished Core docking standard and a smaller locally built port whose old hardware is already being removed for compatibility.",
-      "Merin appears only as a small figure observing the case image from the darkened Academy floor.",
-      "Reserve clean space for the exact teaser copy."
-    ],
-    "dialogueInline": [
-      {
-        "speaker": "CAPTION",
-        "text": "NEXT: THE COST OF CONNECTION"
-      },
-      {
-        "speaker": "CAPTION",
-        "text": "Reach can reopen a world."
-      },
-      {
-        "speaker": "CAPTION",
-        "text": "It can also begin deciding the shape of the world it connects."
-      },
-      {
-        "speaker": "CAPTION",
-        "text": "Rex Fleet Academy: Reach and Resolve — Issue 2"
+        "text": "I've never seen anybody do that."
       }
     ],
     "directionInline": [
-      "Treat CAPTION entries as exact integrated teaser typography.",
-      "Do not depict the Core standard as obviously villainous or the local port as obviously superior; the tension is interoperability versus autonomy.",
-      "No incidental readable environmental text."
+      {
+        "text": "The Varda technician is a stocky woman in her thirties with a green headscarf and yellow coveralls."
+      },
+      {
+        "text": "The drawing shows a picture of the repair and no readable writing."
+      },
+      {
+        "text": "Anton is a lean older man with weathered pale-brown skin, short white hair and deep-set eyes, in a heavy bottle-green coat with many careful patches. Ruben is a middle-aged man with medium-length curly gray hair, gray stubble, a patched rust-red jacket and a strip of red and yellow rag tied around one arm. Ava is a middle-aged woman with a gray-blond braided crown of hair, gold drop earrings and a plum wrap over a pale tunic with crossed leather straps."
+      },
+      {
+        "text": "White gutters and clean, neutral light. Keep the real color of every material; no tan, sepia, amber or gold wash. No readable lettering except the scripted words."
+      }
+    ]
+  },
+  {
+    "id": "RFA_RR_I01_P18",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 18,
+    "title": "I'd Have Landed",
+    "summary": "Varda's empty field fills the lab. Camille walks out onto it. Desmond stops at the line.",
+    "setting": "RRA_Academy_ArchiveLab",
+    "region": "AcademyCore",
+    "factions": [
+      "F_Academy"
     ],
-    "sceneId": "RFA_RR_I01_TEASER"
+    "characters": [
+      "C_diane_merrill",
+      "C_desmond_creel",
+      "C_camille_dupree"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "Varda's landing field covers the whole floor of the lab at life size: packed gray ground, green terraces beyond it, open sky overhead. Camille has marched out to the middle and turned back with her arms wide. Desmond has stopped at the thick white painted line in the foreground, with the toes of his boots just short of it. The lab's blue floor shows behind his heels.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Desmond, seen from the side, thumbs in his jacket pockets, not stepping over.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Camille has come partway back toward him, angry now, a hand flung out at the houses.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Low down at the painted line: Camille's neat boots on one side, Desmond's scuffed ones on the other.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 5,
+        "action": "Merrill sits on the lab's steps behind them, elbows on her knees, the lit token turning in her fingers.",
+        "dialogueIndices": [
+          4
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "The painted line, with one of them over it and one of them not.",
+      "readingFlow": "From Camille far out on the field to Desmond at the line, then down the insets on the right and along the bottom.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "The whole page. Camille small at the upper left on the bare field; the white line sweeps across the lower part, with Desmond standing at it, left of center, seen from behind."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Right side, just below the middle of the page.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Right side, directly beneath panel 2.",
+          "insetOf": 1
+        },
+        {
+          "panel": 4,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Bottom center, a shallow wide panel, following the line itself.",
+          "insetOf": 1
+        },
+        {
+          "panel": 5,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Bottom right corner.",
+          "insetOf": 1
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the open sky at the upper right",
+          "purpose": "Camille's long first balloon, its tail running left to her"
+        }
+      ],
+      "lettering": {
+        "strategy": "Desmond's words in panel 4 come from above the frame, over his own boots."
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "I'd have landed. He had the right chart for a whole day and wouldn't open it. I'd have walked in and put it on his desk."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "And he'd have thrown you out, and we'd never have seen how he fixes a casing."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "They could have died in there."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "It's their town. They said no."
+      },
+      {
+        "handle": "@starsplit.diane.merrill",
+        "text": "Orison built its own air filter that year. Varda let its first ship land eleven years later."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "The field looks solid and real, in ordinary daylight, with no glow or haze."
+      },
+      {
+        "text": "Merrill is a tall, heavyset woman in late middle age with medium-brown skin, short silver-black curls and round red-framed glasses, in deep Fleet blue. Desmond is in his early twenties, medium-brown skin, close-cropped curly hair, athletic, a plain worn flight jacket over his white and blue cadet uniform. Camille is in her early twenties, warm brown skin, dark curly hair to the jaw, a neat white and blue cadet uniform with a pen in the chest pocket."
+      },
+      {
+        "text": "White gutters and clean, neutral light. Keep the real color of every material; no tan, sepia, amber or gold wash. No readable lettering except the scripted words."
+      }
+    ]
+  },
+  {
+    "id": "RFA_RR_I01_P19",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 19,
+    "title": "The One That Got It Right",
+    "summary": "Desmond tries Varda's bearing in the old gauge again and again.",
+    "setting": "RRA_Academy_ArchiveLab",
+    "region": "AcademyCore",
+    "factions": [
+      "F_Academy"
+    ],
+    "characters": [
+      "C_desmond_creel",
+      "C_camille_dupree",
+      "C_diane_merrill"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "Close at a workbench in the lab. Desmond holds the real Varda bearing, a thick steel ring now dulled with age, against the round hole in the old steel gauge. It won't go through. His head is bent over it. Camille leans on her elbows across the bench, watching his hands.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Camille has pulled the old shop book toward her and laid a finger on the open page. She says it gently.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Very close: the ring jammed on the lip of the hole, Desmond's thumb pressing it, white at the knuckle.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Merrill, on the other side of the lab, slides a steel coupler back into its drawer. An empty foam bed beside it is waiting for the bearing.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 5,
+        "action": "Camille sits down on the stool. Her notebook is open on the bench with a line ruled down the middle and one side left blank. Desmond has put the bearing down next to it.",
+        "dialogueIndices": [
+          4
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "quiet",
+      "visualPriority": "Desmond's hands and a ring that won't fit.",
+      "readingFlow": "The big close view, across to Camille and the ring, then down to Merrill and the notebook.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The left two-thirds of the page and the upper two-thirds of its height, close in on hands and faces."
+        },
+        {
+          "panel": 2,
+          "role": "quiet",
+          "scale": "small",
+          "placement": "Upper right, one-third of the page wide."
+        },
+        {
+          "panel": 3,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Middle right, directly beneath panel 2, the same width."
+        },
+        {
+          "panel": 4,
+          "role": "quiet",
+          "scale": "medium",
+          "placement": "Bottom left, two-fifths of the page wide."
+        },
+        {
+          "panel": 5,
+          "role": "quiet",
+          "scale": "medium",
+          "placement": "Bottom right, three-fifths of the page wide."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the plain dark bench behind Desmond's head in panel 1",
+          "purpose": "his first balloon"
+        }
+      ],
+      "lettering": {
+        "strategy": "Desmond's balloon in panel 3 sits at the top edge, away from the ring."
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I was pulling for Varda. They grew their own food, fixed their own pumps and kept strangers out. That's how I was raised."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Their book was wrong, and they were making every part from it."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I'd have trusted that book. That's what bothers me."
+      },
+      {
+        "handle": "@starsplit.diane.merrill",
+        "text": "Both of those towns came close to dying that month."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "I kept looking for the one that got it right."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "The writing in the shop book and the notebook is unreadable."
+      },
+      {
+        "text": "Desmond is in his early twenties, medium-brown skin, close-cropped curly hair, athletic, a plain worn flight jacket over his white and blue cadet uniform. Camille is in her early twenties, warm brown skin, dark curly hair to the jaw, a neat white and blue cadet uniform with a pen in the chest pocket. Merrill is a tall, heavyset woman in late middle age with medium-brown skin, short silver-black curls and round red-framed glasses, in deep Fleet blue."
+      },
+      {
+        "text": "White gutters and clean, neutral light. Keep the real color of every material; no tan, sepia, amber or gold wash. No readable lettering except the scripted words."
+      }
+    ]
+  },
+  {
+    "id": "RFA_RR_I01_P20",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 20,
+    "title": "This One's Yours",
+    "summary": "Merrill gives them one ship, two towns and two order sheets.",
+    "setting": "RRA_Academy_ArchiveLab",
+    "region": "AcademyCore",
+    "factions": [
+      "F_Academy"
+    ],
+    "characters": [
+      "C_diane_merrill",
+      "C_desmond_creel",
+      "C_camille_dupree"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "Merrill sweeps an armful of drawings off a glass-topped table in the middle of the lab. The only thing left on it is an old desk radio with a corded handset, at the left-hand end. On the dark wall behind her, two towns have just lit up on a big route map, far apart, joined by one long road. Desmond and Camille have turned around from the workbench.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Desmond takes the dark token out of his jacket pocket and sets it down on the right-hand end of the table, looking at Merrill.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Merrill sets the lit token beside it, close to his hand.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Camille, already pulling out her pen, comes around to the radio's end of the table.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 5,
+        "action": "Merrill holds out two thin paper order sheets to Camille across the table. One is covered from top to bottom. The other has only a few lines. Camille has hold of them, and Merrill hasn't quite let go.",
+        "dialogueIndices": [
+          4
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "Two lit towns, far apart, over a nearly empty table.",
+      "readingFlow": "The table and the wall first, the two tokens going down one after the other, then the order sheets.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The top half of the page, full width, running off the edges. One town shines at the far left of the wall and one at the far right, with Merrill between them at the table."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Left side, just below panel 1, a third of the page wide and shallow."
+        },
+        {
+          "panel": 3,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Left side, directly beneath panel 2, the same size, close on the two tokens, down to the bottom of the page."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Center, a tall narrow panel beside panels 2 and 3, a quarter of the page wide."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Bottom right, the rest of the width, as tall as panel 4, its top edge overlapping panel 1 a little."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the dark wall between the two towns in panel 1",
+          "purpose": "Merrill's long first balloon"
+        }
+      ],
+      "lettering": {
+        "strategy": "Merrill's first balloon sits at the top center. Panel 3's balloon tail runs to Merrill's hand at the edge of the frame."
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.diane.merrill",
+        "text": "This one's yours. Two towns and one ship. The first town is asking for everything. The second only wants medicine, and it won't let you land."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "How long do we have to decide?"
+      },
+      {
+        "handle": "@starsplit.diane.merrill",
+        "text": "Forty-seven minutes. That's what I had."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "What's aboard?"
+      },
+      {
+        "handle": "@starsplit.diane.merrill",
+        "text": "Food, filters, medicine, and a machine that makes parts. Not enough. Here's the last thing each town ordered."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "The writing on the order sheets is unreadable. The old radio is easy to see and nobody looks at it."
+      },
+      {
+        "text": "Merrill is a tall, heavyset woman in late middle age with medium-brown skin, short silver-black curls and round red-framed glasses, in deep Fleet blue. Desmond is in his early twenties, medium-brown skin, close-cropped curly hair, athletic, a plain worn flight jacket over his white and blue cadet uniform. Camille is in her early twenties, warm brown skin, dark curly hair to the jaw, a neat white and blue cadet uniform with a pen in the chest pocket."
+      },
+      {
+        "text": "White gutters and clean, neutral light. Keep the real color of every material; no tan, sepia, amber or gold wash. No readable lettering except the scripted words."
+      }
+    ]
+  },
+  {
+    "id": "RFA_RR_I01_P21",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 21,
+    "title": "Write Down the Time",
+    "summary": "They have an answer they both like, and Merrill closes the road behind the ship.",
+    "setting": "RRA_Academy_ArchiveLab",
+    "region": "AcademyCore",
+    "factions": [
+      "F_Academy"
+    ],
+    "characters": [
+      "C_camille_dupree",
+      "C_desmond_creel",
+      "C_diane_merrill"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "Seen from straight above: the glass tabletop is now lit from below as a route map, with a town at each end and one thin green road between them. A toy-size model of the rescue ship sits on the road. Camille, on the left, slides the ship toward the first town with one finger. Desmond, on the right, points to a spot just short of the second. The old radio stands at Camille's end of the table and the two tokens lie at Desmond's.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Camille, pleased, pushes her notebook over to Desmond and holds out her pen. He is almost smiling as he takes it.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Merrill's hand turns a plain switch under the edge of the table. Her face, above it, gives nothing away.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "The toy ship sits between the towns, and the road behind it has gone dark. Desmond, on the right, leans over the table on his fists. Camille, on the left, has straightened up with her arms folded tight. Neither one is touching the ship.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "montage",
+      "visualPriority": "The little ship on the table with a dark road behind it.",
+      "readingFlow": "The table from above, the shared pen, the switch, and the table again from its own height.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "The upper left, a big square panel two-thirds of the page wide."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right, one-third wide, half the height of panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Right side, directly beneath panel 2, down to the lower edge of panel 1."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The lower half of the page, running off the sides and bottom. The toy ship is large and close in the center, the two students behind it on either side, the dark road coming toward us."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the dim lab above the two of them in panel 4",
+          "purpose": "Desmond's balloon high at the right and Camille's lower at the left"
+        }
+      ],
+      "lettering": {
+        "strategy": "In panel 1 Camille's balloon is upper left and Desmond's lower right. In panel 4 Desmond's balloon sits clearly higher so that it's read first."
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Drop food and filters at the first town, then take the medicine straight to the second."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Leave it outside their line. They can come out and get it."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "We agree. Write down the time."
+      },
+      {
+        "handle": "@starsplit.diane.merrill",
+        "text": "One more thing. The road closes behind the ship, and it doesn't open again."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "The first town will run out of filters, and we can't bring more. We'd have to stay and teach them to run that machine."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "That's two days. The medicine would be late."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "Camille is in her early twenties, warm brown skin, dark curly hair to the jaw, a neat white and blue cadet uniform with a pen in the chest pocket. Desmond is in his early twenties, medium-brown skin, close-cropped curly hair, athletic, a plain worn flight jacket over his white and blue cadet uniform. Merrill is a tall, heavyset woman in late middle age with medium-brown skin, short silver-black curls and round red-framed glasses, in deep Fleet blue."
+      },
+      {
+        "text": "White gutters and clean, neutral light. Keep the real color of every material; no tan, sepia, amber or gold wash. No readable lettering except the scripted words."
+      }
+    ],
+    "continuityFrom": "RFA_RR_I01_P20"
+  },
+  {
+    "id": "RFA_RR_I01_P22",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 22,
+    "title": "Call the Second Town",
+    "summary": "They stop arguing about the map, and Camille pushes the radio across the table.",
+    "setting": "RRA_Academy_ArchiveLab",
+    "region": "AcademyCore",
+    "factions": [
+      "F_Academy"
+    ],
+    "characters": [
+      "C_camille_dupree",
+      "C_desmond_creel",
+      "C_diane_merrill"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "Camille on the left side of the table, the two order sheets fanned in her hand, tapping the first town on the lit tabletop. She is quick and certain.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Desmond on the right side, both hands on the table's edge, looking down at the second town and not at her. He says it quietly.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "The two of them, close, leaning in from opposite sides with the lit road between them. She has lowered the sheets. He has looked up.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Camille looks down at the order sheet in her hand, the one with only a few lines on it, as if it had just gone blank.",
+        "dialogueIndices": [
+          4
+        ]
+      },
+      {
+        "panel": 5,
+        "action": "The order sheet lies on the glass. Camille has both hands on the old desk radio and has pushed it across the table until it stands in front of Desmond, next to the two tokens. He is looking at it. Behind them, Merrill, who had been walking past with her arms full of drawings, has stopped completely.",
+        "dialogueIndices": [
+          5
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "The old radio arriving in front of Desmond.",
+      "readingFlow": "Two tall panels facing each other, the two faces between and below them, then the large last panel.",
+      "primaryPanel": 5,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, a tall panel two-fifths of the page wide, Camille facing right."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right, a matching tall panel two-fifths of the page wide, Desmond facing left, with a slim white gap between the two."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "The center of the page, a wide panel that overlaps the lower corners of panels 1 and 2."
+        },
+        {
+          "panel": 4,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Lower left, a tall narrow panel."
+        },
+        {
+          "panel": 5,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower right, three-quarters of the page wide and two-fifths of its height, running off the bottom corner."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the dim lab between Camille and Merrill in panel 5",
+          "purpose": "Camille's last balloon"
+        }
+      ],
+      "lettering": {
+        "strategy": "In panel 3 Camille's balloon is upper left and Desmond's lower right. In panel 5 the balloon must not cover Merrill or the radio."
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "We stop and teach. The first town's bigger. The second ordered plenty of medicine in the spring, so it can wait."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "They're in trouble, and they won't say so. They'll tell you they're fine."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Is that this town, or your mother's?"
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "My mother's. I don't know a thing about this one."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "I don't, either. I got it off an order sheet."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Call the second town. Ask how long they can hold out. You talk. You'll know if they're lying."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "Camille stays on the left of the table and Desmond on the right for the whole page, as on the page before."
+      },
+      {
+        "text": "Camille is in her early twenties, warm brown skin, dark curly hair to the jaw, a neat white and blue cadet uniform with a pen in the chest pocket. Desmond is in his early twenties, medium-brown skin, close-cropped curly hair, athletic, a plain worn flight jacket over his white and blue cadet uniform. Merrill is a tall, heavyset woman in late middle age with medium-brown skin, short silver-black curls and round red-framed glasses, in deep Fleet blue."
+      },
+      {
+        "text": "White gutters and clean, neutral light. Keep the real color of every material; no tan, sepia, amber or gold wash. No readable lettering except the scripted words."
+      }
+    ],
+    "continuityFrom": "RFA_RR_I01_P21"
+  },
+  {
+    "id": "RFA_RR_I01_P23",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 23,
+    "title": "No Class Has Ever Called",
+    "summary": "There's no one on the other end. Merrill never called, either.",
+    "setting": "RRA_Academy_ArchiveLab",
+    "region": "AcademyCore",
+    "factions": [
+      "F_Academy"
+    ],
+    "characters": [
+      "C_desmond_creel",
+      "C_diane_merrill",
+      "C_camille_dupree"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "Desmond sits on the table's edge with the handset at his ear, his eyes lifting to Merrill. Camille has come around the table and stands next to him with the order sheet in her hand again, trying to hear. Merrill, at the right, is setting her armful of drawings on a chair.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Desmond lowers the handset to his chest. It's a plain question.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Merrill has come to the table and stands with her fingertips on top of the old radio. She talks to the radio, not to them. She has taken off her glasses.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Camille looks up from the short order sheet to Merrill.",
+        "dialogueIndices": [
+          4
+        ]
+      },
+      {
+        "panel": 5,
+        "action": "Merrill, close, with a small dry look, putting her glasses back on.",
+        "dialogueIndices": [
+          5
+        ]
+      },
+      {
+        "panel": 6,
+        "action": "On the tabletop: the old radio with its handset back in place, and beside it the lit token and the dark one. Merrill's hand rests on the glass, very close to the dark one, not touching it. The lit road map under them has gone out.",
+        "dialogueIndices": []
+      }
+    ],
+    "pageLayout": {
+      "composition": "grid",
+      "visualPriority": "Merrill with her hand on the radio, and at the end the two tokens beside it.",
+      "readingFlow": "Left to right, row by row, slowing down to the still picture at the bottom.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top left, three-fifths of the page wide."
+        },
+        {
+          "panel": 2,
+          "role": "quiet",
+          "scale": "small",
+          "placement": "Top right, two-fifths of the page wide, the same height."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Middle left, three-fifths of the page wide and the tallest panel on the page."
+        },
+        {
+          "panel": 4,
+          "role": "quiet",
+          "scale": "small",
+          "placement": "Middle right, upper half of the row."
+        },
+        {
+          "panel": 5,
+          "role": "quiet",
+          "scale": "small",
+          "placement": "Middle right, lower half of the row, directly beneath panel 4."
+        },
+        {
+          "panel": 6,
+          "role": "quiet",
+          "scale": "medium",
+          "placement": "Bottom, the full width, with a wide white margin above it."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the plain lab wall above Merrill's head in panel 3",
+          "purpose": "her long balloon"
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 6 is silent, with nothing over the radio or the tokens."
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "There's no answer."
+      },
+      {
+        "handle": "@starsplit.diane.merrill",
+        "text": "I never set one up. No class has ever called."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Did you call, when it was real?"
+      },
+      {
+        "handle": "@starsplit.diane.merrill",
+        "text": "No. The radio was right on my desk. They hadn't ordered much food, and I took that for a town that was nearly finished. They'd started growing their own."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "What happened to them?"
+      },
+      {
+        "handle": "@starsplit.diane.merrill",
+        "text": "They got through. They don't take my calls."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "Merrill's sorry and doesn't ask to be forgiven. No tears."
+      },
+      {
+        "text": "Desmond is in his early twenties, medium-brown skin, close-cropped curly hair, athletic, a plain worn flight jacket over his white and blue cadet uniform. Merrill is a tall, heavyset woman in late middle age with medium-brown skin, short silver-black curls and round red-framed glasses, in deep Fleet blue. Camille is in her early twenties, warm brown skin, dark curly hair to the jaw, a neat white and blue cadet uniform with a pen in the chest pocket."
+      },
+      {
+        "text": "White gutters and clean, neutral light. Keep the real color of every material; no tan, sepia, amber or gold wash. No readable lettering except the scripted words."
+      }
+    ],
+    "continuityFrom": "RFA_RR_I01_P22"
+  },
+  {
+    "id": "RFA_RR_I01_P24",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 24,
+    "title": "Next Course",
+    "summary": "A quiet closing teaser for Navigating the Mirrorfold.",
+    "settingText": "Deep space at the edge of the Mirrorfold: Warp Black, with only a little Nova Blue, Plasma Violet and Ion White where space folds. The green road is an ordinary, trusted Fleet road until the seam.",
+    "characters": [],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "One quiet image, full page, no people. Black space. A thin green road enters at the bottom of the page and runs straight up into the dark. A very small white and blue Fleet ship is on it, about a third of the way up, lit from its left. High on the right, where there is no road, is the same ship again, the same size, turned to face the first one and lit from the wrong side. Between them, one faint curved seam of blue and violet light runs through the stars, and the stars on either side of it don't line up.",
+        "dialogueIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "splash",
+      "visualPriority": "The same small ship twice, once on the road and once where it cannot be.",
+      "readingFlow": "The two heading lines at the top, down the left side through the short lines of text, and out at the bottom beside the road.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "The whole page, nearly all of it black. The road and the first ship are just right of center in the lower half; the second ship is alone at the upper right."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "the plain black left half of the page, from top to bottom",
+          "purpose": "all of the teaser text"
+        },
+        {
+          "where": "the black around the second ship",
+          "purpose": "quiet; keep it empty"
+        }
+      ],
+      "lettering": {
+        "strategy": "Clean white type set straight on the black, one column down the left, with a line of space between captions so each short line stands alone. The second caption is the largest, the last is set apart at the bottom. No boxes and no balloons."
+      }
+    },
+    "dialogueInline": [
+      {
+        "speaker": "CAPTION",
+        "text": "NEXT COURSE"
+      },
+      {
+        "speaker": "CAPTION",
+        "text": "REX FLEET ACADEMY: NAVIGATING THE MIRRORFOLD"
+      },
+      {
+        "speaker": "CAPTION",
+        "text": "Between the beacons, a navigator can trust a few basic things: distance, direction, sequence, reference."
+      },
+      {
+        "speaker": "CAPTION",
+        "text": "Usually."
+      },
+      {
+        "speaker": "CAPTION",
+        "text": "The Mirrorfold is where those stop holding."
+      },
+      {
+        "speaker": "CAPTION",
+        "text": "A route seems to continue straight."
+      },
+      {
+        "speaker": "CAPTION",
+        "text": "The instruments say it does not."
+      },
+      {
+        "speaker": "CAPTION",
+        "text": "A ship appears where it cannot be."
+      },
+      {
+        "speaker": "CAPTION",
+        "text": "The stars insist on one answer."
+      },
+      {
+        "speaker": "CAPTION",
+        "text": "The clocks insist on another."
+      },
+      {
+        "speaker": "CAPTION",
+        "text": "At the Academy, the first rule is simple:"
+      },
+      {
+        "speaker": "CAPTION",
+        "text": "When your eyes and your instruments disagree, trust the instruments."
+      },
+      {
+        "speaker": "CAPTION",
+        "text": "Then the instruments disagree."
+      },
+      {
+        "speaker": "CAPTION",
+        "text": "NEXT: THE FIRST INSTRUMENT"
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "This is an editorial teaser, not a scene. It shows no story event, no named character and no answer."
+      },
+      {
+        "text": "The strangeness is exact and calm: no portal, tunnel, kaleidoscope, swirl or fog."
+      },
+      {
+        "text": "Set every caption exactly as written, in order, and add no other lettering. No tan, sepia, amber or gold."
+      }
+    ]
   }
 ]

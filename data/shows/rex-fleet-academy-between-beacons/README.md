@@ -4,9 +4,17 @@
 - Active issue: `rex-fleet-academy-between-beacons-i01`
 - Production unit: `PAGE`
 - Active source: empty `pages_base.json` plus `pages_i01.json` overlay
-- Issue length: 26 production pages — 1 editor opener + 24 story pages + 1 closing teaser
+- Issue length: 24 production pages: 1 editor's letter and 23 story pages
 
-This one-off explains corridor science, navigation culture, public infrastructure and the politics created by control of safe movement through dramatized Academy instruction. The story core remains 24 pages; premium editorial splashes now frame it at the beginning and end.
+This one-off explains corridor science, navigation, public beacons and the power that comes with control of safe movement. It does it through one day of instruction and one problem: nine ships carrying medicine stopped at a red light, and a town waited.
+
+## Cast
+- Desmond Creel, pilot, and Camille Dupree, navigator. They are the two students in all seven Academy courses.
+- Inspector Joan Sasaki, Beacon Harmonics Authority, teaches this course. Each course has one teacher.
+- Captain Lorna Beck, independent survey captain, who sells the maps she makes.
+- The repair ship's technician and the map broker are roles without names.
+
+Desmond's mother lives in the town that waited. He acts a little differently each time the town or the medicine comes up; nobody comments until it matters, and he says so on P23. The burned sensor lies by Sasaki's hand on P02, is explained on P16 and ends in Desmond's palm on P24.
 
 ## Canon carried by Issue 1
 - Corridors are measured three-dimensional low-tension volumes, not ocean channels.
@@ -36,14 +44,10 @@ This one-off explains corridor science, navigation culture, public infrastructur
 ## Continuity
 Present-day BHA is the **Beacon Harmonics Authority**. The historical Shattering package uses **Beacon Harmonization Authority** for its High-Era predecessor. Preserve the distinction.
 
-Jia Morgan shares her Rex Fleet identity, handle and visual anchor. The closing page points toward the already-established `Rex Fleet Academy: Navigating the Mirrorfold` series without changing its mechanics.
-
-
-## Editorial wrapper
-- P01 is a full-page **FROM THE EDITOR** splash introducing `Rex Fleet`, the purpose of `Between the Beacons`, and the science/culture/world-guide promise without previewing the lesson's answers.
-- P02–P25 are the original 24 story pages, preserved beat-for-beat and shifted only in production numbering and within-scene continuity references.
-- P26 is a full-page **NEXT COURSE** teaser for `Rex Fleet Academy: Navigating the Mirrorfold — The First Instrument`; it creates forward pressure without depicting that issue's plot or solution.
-- Editorial lettering is exact integrated typography and remains separate from in-world Academy narration.
+## Pages
+- P01 is the publisher's letter, a designed text page with no cast. Its lettering is exact page typography.
+- P02–P24 are the story, ending on the sensor in Desmond's palm.
+- The Verdant Tides, a green Verge freighter with an approved reference plate, is named in the panel text of P17 only.
 
 ## Cover production
 - Chef-facing cover shelf: `covers.json`.
@@ -55,4 +59,4 @@ Jia Morgan shares her Rex Fleet identity, handle and visual anchor. The closing 
 - Any later cover for this series must pixel-read that approved Issue 1 asset for masthead/trade-dress continuity while following its own issue-specific cover recipe for imagery.
 
 ### Academy cover doctrine
-Between the Beacons cover identity is **transfer of knowledge made visually irresistible**. Default toward a college science/engineering lecture demonstration, laboratory experiment, simulation, practicum, or comparable Academy learning event in which the reader can see an expert helping cadets make a difficult feature of the world physically or conceptually visible. Infrastructure may establish consequence and scale, but should not displace the human act of learning as the cover's emotional center. Avoid professor-at-podium staging, generic cast lineups, textbook/infographic covers, invented equations, and decorative pseudo-science. Scientific visualization must remain faithful to established technical canon.
+Between the Beacons cover identity is **transfer of knowledge made visually irresistible**. Default toward a college science/engineering lecture demonstration, laboratory experiment, simulation, practicum, or comparable Academy learning event in which the reader can see an expert helping the two students make a difficult feature of the world physically or conceptually visible. Infrastructure may establish consequence and scale, but should not displace the human act of learning as the cover's emotional center. Avoid professor-at-podium staging, generic cast lineups, textbook/infographic covers, invented equations, and decorative pseudo-science. Scientific visualization must remain faithful to established technical canon.

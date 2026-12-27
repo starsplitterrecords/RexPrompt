@@ -5,13 +5,55 @@
     "issue": 1,
     "page": 1,
     "title": "From the Editor",
-    "summary": "Opening editorial splash introduces Between the Beacons as the science-and-culture companion to Rex Fleet, inviting a new reader into the infrastructure, physics, places and human systems that make the wider series possible without giving away the lesson that follows.",
-    "settingText": "Full-page civilizational panorama of the mature Rex Fleet world: a vast green public corridor spans deep space between two clearly legible beacon stations, linking distant inhabited worlds. Civilian freighters, passenger craft and working Verge traffic use the green route; a blue-gold-white Fleet vessel protects the lane without visually owning it; a purple survey craft works outside the certified envelope; a yellow maintenance tender services one beacon. The image must make an unfamiliar reader feel that this road through impossible distance is ordinary infrastructure to the people who live here, while still looking spectacular enough to justify a whole civilization being built around it.",
-    "panelPlan": [
-      "Single full-page editorial splash. Use one cinematic full-bleed illustration rather than conventional story panels.",
-      "Reserve a deliberate, quiet column or field of negative space for the complete editorial copy. The route, worlds and ships should frame the typography rather than compete with it.",
-      "The visual hierarchy should read immediately even to a new reader: distant worlds; the green route connecting them; beacon infrastructure defining the route; ordinary ships depending on it; Fleet/survey/maintenance craft performing different jobs around it."
+    "summary": "The publisher's letter opens the book. It is a designed text page with one picture of the road and no cast.",
+    "settingText": "A printed letter page: clean white paper, deep-blue type, and one tall picture of ordinary cargo traffic passing between two green-lit beacons in black, star-filled space.",
+    "region": "Corridors",
+    "factions": [
+      "F_Fleet"
     ],
+    "characters": [],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "A designed letter page on clean white paper with deep-blue type. The complete letter fills the left two-thirds in one quiet column. Down the right edge runs a single tall picture of space: a tall beacon with a green light at the foot, a second beacon tiny in the distance at the top, and a few ordinary cargo ships of different colors strung out between them. No people appear on the page.",
+        "dialogueIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "splash",
+      "visualPriority": "The letter comes first and has to be easy to read; the tall picture gives it a place.",
+      "readingFlow": "Heading and subtitle at the top, then straight down the column to the signature. The picture is taken in at a glance.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "The whole page. The text column takes the left two-thirds with wide white margins; the picture is one unbroken vertical band on the right third, running off the top, right and bottom edges."
+        }
+      ],
+      "lettering": {
+        "strategy": "Set every CAPTION as page typography in one column with no boxes, balloons or tails. The second caption is the large title, the first a small heading above it, the third the subtitle beneath it. Keep each remaining caption as its own paragraph in the order given, and set the last at the foot of the column as the signature.",
+        "reservedZone": "The full white left two-thirds of the page"
+      }
+    },
     "dialogueInline": [
       {
         "speaker": "CAPTION",
@@ -43,18 +85,6 @@
       },
       {
         "speaker": "CAPTION",
-        "text": "This is our guide to the science, history, cultures, places and ideas behind the world of Rex Fleet—but we’re not going to hand you an encyclopedia."
-      },
-      {
-        "speaker": "CAPTION",
-        "text": "We’re going there."
-      },
-      {
-        "speaker": "CAPTION",
-        "text": "Into Academy classrooms. Onto survey ships. Across trading worlds and frontier stations. Into laboratories, old disasters, political arguments, engineering problems and the ordinary lives built around extraordinary technology."
-      },
-      {
-        "speaker": "CAPTION",
         "text": "Because a corridor isn’t just a glowing road through space."
       },
       {
@@ -71,10 +101,6 @@
       },
       {
         "speaker": "CAPTION",
-        "text": "For our first issue, we’re starting with the thing that makes the entire civilization of Rex Fleet possible."
-      },
-      {
-        "speaker": "CAPTION",
         "text": "Two places may be separated by light-years."
       },
       {
@@ -87,33 +113,25 @@
       },
       {
         "speaker": "CAPTION",
-        "text": "Welcome to Between the Beacons."
-      },
-      {
-        "speaker": "CAPTION",
-        "text": "The first lesson is about to begin."
-      },
-      {
-        "speaker": "CAPTION",
         "text": "—The Editor"
       }
     ],
     "directionInline": [
-      "Treat every CAPTION entry as exact integrated editorial typography, not speech balloons and not standard story narration boxes. Preserve wording, punctuation, paragraph order, headings and subtitle exactly.",
-      "This is a FROM THE EDITOR page, not an in-world Academy textbook page. The art may establish the world visually, but the voice must remain external editorial framing.",
-      "Prioritize legibility. Do not allow stars, ships, corridor glow, beacon hardware, lensing or interface detail to interfere with the text field.",
-      "No environmental lettering, labels, signage, logos or incidental readable text beyond the specified editorial copy.",
-      "Do not explain corridor mechanics beyond what the copy and visual relationship establish. The story pages earn those explanations."
-    ],
-    "status": "production-ready",
-    "source": "Editorial intro/teaser pass developed September 30, 2026."
+      {
+        "text": "This is a letter from the publisher and it stands outside the story. Reproduce the wording, punctuation and paragraph order exactly."
+      },
+      {
+        "text": "Render no other lettering anywhere: the ships and beacons carry no readable marks. The road between the beacons is open space, with no tube, glowing ribbon or walls."
+      }
+    ]
   },
   {
     "id": "RFA_BB_I01_P02",
     "unit": "PAGE",
     "issue": 1,
     "page": 2,
-    "title": "Whose Green?",
+    "title": "The Red One",
+    "summary": "Inspector Sasaki shows Desmond and Camille the light that stopped nine medicine ships and tells them they'll be making the decision this afternoon.",
     "setting": "RFA_LectureHall",
     "region": "Core",
     "factions": [
@@ -122,1095 +140,2112 @@
       "F_Verge"
     ],
     "characters": [
-      "C_jia_morgan",
-      "C_nia_voss",
-      "C_tomas_reed",
-      "C_elian_kade"
+      "C_joan_sasaki",
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
-    "summary": "Jia begins with the mature corridor map everyone in the Academy recognizes and immediately separates the green public network from the blue-gold Fleet authority layered over it.",
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Panel 1 — LARGE WIDE. The Academy volumetric map fills the room: inhabited worlds joined by widely used GREEN public corridors and working civilian traffic. Blue-gold Fleet patrol, rescue and maintenance markers sit over the network without replacing the green."
+        "panel": 1,
+        "action": "The great model of the roads fills the dark round hall from floor to ceiling, hundreds of small green lamps strung on wires. One lamp near the middle is red. Exactly nine tiny white ships hang stopped in a line in front of it, and beyond it the road runs on to a single small town at its very end. Inspector Sasaki stands at the rail at left, looking at the red lamp. Camille and Desmond have come up to the rail at right, small under all those lights.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
       },
       {
-        "text": "Panel 2 — MEDIUM. Nia, Tomas and Elian enter the front of the projection while Jia waits inside the map rather than behind a podium."
+        "panel": 2,
+        "action": "Close on Sasaki at the rail, side-lit by the lamps, turning toward the students. Her hand rests on the rail. Beside it lies a small burned metal part, thumb-sized, one end blackened and split, two short bare wires. She doesn't look at it.",
+        "dialogueIndices": [
+          2
+        ]
       },
       {
-        "text": "Panel 3 — Elian gestures to the green web as if naming something obvious."
+        "panel": 3,
+        "action": "Camille at left leans on the rail with her eyes on the nine ships, tipping her head toward Desmond as she teases him. Desmond, at right, isn't smiling and isn't looking at the ships. He looks past them, up and to the right.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
       },
       {
-        "text": "Panel 4 — Jia separates the display layers: green civilian routes remain while blue-gold Fleet authority markings lift above them."
-      },
-      {
-        "text": "Panel 5 — CLOSE on the three cadets recalibrating what they thought the colors meant."
+        "panel": 4,
+        "action": "Seen from beside the model: the tiny town at the end of the road is large in the foreground at right, a few painted roofs and one small white lamp. Beyond it at left, across the rail, Sasaki speaks. Desmond, next to her, is looking straight at the town.",
+        "dialogueIndices": [
+          5
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "The room full of green lights with one red one. The insets put a face on each person looking at it.",
+      "readingFlow": "Big room first, then the three insets left to right along the foot of the page.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Full-page view of the hall, running off all four edges. The red lamp sits a little above center, the nine ships to its left, the town far off at upper right, and the three people small along the rail two-thirds of the way down."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Lower left corner, a nearly square panel.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Lower center, wider than its neighbors and set slightly higher.",
+          "insetOf": 1
+        },
+        {
+          "panel": 4,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Lower right corner, a nearly square panel level with the first inset.",
+          "insetOf": 1
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "upper-left darkness of the hall",
+          "purpose": "Sasaki's long opening balloon and Camille's reply"
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1's two balloons go in the dark at upper left, clear of the red lamp and the ships. Each inset carries its balloons along its top edge.",
+        "reservedZone": "Dark space at the upper left"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.jia.morgan",
-        "text": "What are you looking at?"
+        "handle": "@starsplit.joan.sasaki",
+        "text": "I'm Joan Sasaki. I inspect beacons. That red one's mine. It went red last spring in front of nine ships taking medicine to a town in the Verge, and they stopped."
       },
       {
-        "handle": "@starsplit.academy.elian.kade",
-        "text": "The Fleet corridor network."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "It's red. You stop."
       },
       {
-        "handle": "@starsplit.jia.morgan",
-        "text": "No."
+        "handle": "@starsplit.joan.sasaki",
+        "text": "Plenty of people told them to go anyway."
       },
       {
-        "handle": "@starsplit.academy.nia.voss",
-        "text": "The public corridor network."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "This is where Desmond says he'd have gone."
       },
       {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Better."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Did anybody say why it was red?"
       },
       {
-        "handle": "@starsplit.academy.tomas.reed",
-        "text": "Green is the people who need it."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Now we can talk about the Fleet."
+        "handle": "@starsplit.joan.sasaki",
+        "text": "Not that day. This afternoon you two are going to decide for them."
       }
     ],
-    "direction": [
-      "academy-story",
-      "color-grammar"
-    ],
-    "sceneId": "RFA_BB_I01_S01",
-    "promptIncludeFactions": true
+    "directionInline": [
+      {
+        "text": "First appearances. Sasaki: Japanese American woman, mid-forties, square face, black hair cut close with a gray streak at the left temple, graphite-and-white field suit, yellow tool belt. Camille: early twenties, warm brown skin, dark curly hair to the jaw, neat white-and-blue uniform, notebook in the chest pocket. Desmond: early twenties, medium-brown skin, close-cropped curly dark hair, the same uniform with the sleeves pushed up."
+      },
+      {
+        "text": "The burned metal part is easy to see but nobody points it out and no line explains it."
+      },
+      {
+        "text": "All the lamps are green except the one red lamp and the town's small white one. The ships are painted models on wires."
+      }
+    ]
   },
   {
     "id": "RFA_BB_I01_P03",
-    "summary": "Jia opens with a deceptively simple question and exposes the cadets' first assumption: the line on a chart is not the corridor itself.",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 3,
+    "title": "A Dot",
+    "summary": "Seen from the end, the line Camille grew up with turns into a dot, and the dot opens into the calm a ship actually flies through.",
     "setting": "RFA_LectureHall",
+    "region": "Core",
+    "factions": [
+      "F_Fleet",
+      "F_BHA"
+    ],
+    "characters": [
+      "C_camille_dupree",
+      "C_joan_sasaki",
+      "C_desmond_creel"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "Side view of one road in the model: a level row of green lamps stretching across the dark. Camille, at left, runs one finger along the row in the air. Sasaki, at right, is already walking around the end of it and beckons over her shoulder. Desmond follows behind her.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "The same row seen exactly end-on. All the lamps have lined up behind the nearest one and make a single green dot in the dark. Desmond, at left, crouches with one eye shut to sight along it. Camille, at right, bends beside him, annoyed.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "What Sasaki asks them to picture. The dot has opened into a huge round calm of clear, still black space with sharp stars, and all around it a gray and white storm streams past. One big blue-and-white Fleet ship hangs nose-on in the middle, with half its own width of clear space on every side. Desmond, Sasaki and Camille stand around the inner rim of the calm, no bigger than the ship's hatches: Sasaki at upper left pointing across it, Desmond at right measuring the gap between ship and storm with his outstretched arms, Camille at lower left looking down past her own feet.",
+        "dialogueIndices": [
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "The round calm in the storm, a shape that surprises after the line and the dot.",
+      "readingFlow": "Line at upper left, dot at upper right, then down into the big circle.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, a long low panel two-thirds of the page wide, about a quarter of its height."
+        },
+        {
+          "panel": 2,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Upper right, a narrow panel the same height as the first, with the green dot at its exact center."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The whole lower three-quarters of the page, running off the left, right and bottom edges. The circle of calm nearly touches both sides; the storm fills the corners."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panels 1 and 2 carry balloons along their top edges. In panel 3 Sasaki's long balloon sits in the storm at upper left, and the last three balloons step down the right side, clear of the ship.",
+        "reservedZone": "The storm in the corners of panel 3"
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "This line's the road. You follow the lights."
+      },
+      {
+        "handle": "@starsplit.joan.sasaki",
+        "text": "That's where people draw it. Come around and look at it from the end."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "It's a dot."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "I grew up with this map on my wall."
+      },
+      {
+        "handle": "@starsplit.joan.sasaki",
+        "text": "Picture a storm, with one long calm patch running all the way through it. The calm's over your head and under your feet. You're in it, or you're out in the weather."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "How much room have I got?"
+      },
+      {
+        "handle": "@starsplit.joan.sasaki",
+        "text": "It's about twice as wide as the biggest ship we let through."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "That's a parking space."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "Panel 3 is imagined: the walls and floor of the hall are gone and the three stand on nothing. The calm has a soft, blowing edge and no wall, tube or painted border."
+      },
+      {
+        "text": "The clear space is about twice as wide as the ship."
+      }
+    ],
+    "continuityFrom": "RFA_BB_I01_P02"
+  },
+  {
+    "id": "RFA_BB_I01_P04",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 4,
+    "title": "Feeling the Edge",
+    "summary": "Desmond flies a model toward the edge of the calm, sure he'll feel the trouble. He does, and he keeps steering.",
+    "setting": "RFA_LectureHall",
+    "region": "Core",
+    "factions": [
+      "F_Fleet",
+      "F_BHA"
+    ],
+    "characters": [
+      "C_camille_dupree",
+      "C_desmond_creel",
+      "C_joan_sasaki"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "On the open floor of the hall stands a white hoop twice as tall as a man. Rows of light cloth streamers hang from it: the ones inside the hoop hang straight, and the ones outside blow hard sideways in the wind of big floor fans. A blue-and-white model ship as long as an arm floats on fine wires in the middle of the hoop. Camille, at left, walks up to where the streamers begin to blow. Desmond, center, already has the hand control strapped to his forearm. Sasaki, at right, folds her arms.",
+        "dialogueIndices": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Close on Desmond from the waist up, feet planted, jaw set, forearm braced against the pull of the hand control, elbow lifting. Behind him the model has slid toward the blowing streamers.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "The model, large, at the edge of the hoop. Its nose still points along the road, but its back half has begun to turn away, and the joint between the halves is opening. Camille, small beyond it at left, points at the tail. Desmond, small at right, leans the other way with his whole body and stares at the ship.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Sasaki has caught the model in both hands, twisted out of true, and holds it up. Desmond, beside her, lowers his arm and looks at the bent joint.",
+        "dialogueIndices": [
+          6
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "The model beginning to twist in panel 3.",
+      "readingFlow": "Three tall panels from left to right, then down to the low panel at the foot of the page.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Tall column at the left, about a third of the width, tall enough to show the whole hoop."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Narrow tall column beside it, tight on Desmond, its frame tipped a few degrees as he fights the control."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Widest and tallest column, running off the top and right edges, with the model filling it on a diagonal."
+        },
+        {
+          "panel": 4,
+          "role": "quiet",
+          "scale": "small",
+          "placement": "Low panel along the bottom under the first two columns, stopping where the third column comes down."
+        }
+      ],
+      "lettering": {
+        "strategy": "Stack panel 1's balloons down its top third. Panel 2 has one balloon at its foot. Panel 3 has one balloon at the top and one low, away from the open joint. Panel 4's balloon goes at its left end.",
+        "reservedZone": "Upper third of panel 1"
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "What do you hit at the edge?"
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Nothing. I'd feel it long before that."
+      },
+      {
+        "handle": "@starsplit.joan.sasaki",
+        "text": "Show me."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "It's getting heavy. I'm steering left just to go straight. I've got it, though."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Your tail's swinging around."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I'm not doing that."
+      },
+      {
+        "handle": "@starsplit.joan.sasaki",
+        "text": "No. That's the ship starting to twist. You felt the edge a while ago, and you kept steering."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "The hoop, streamers, fans and model are real objects. No glowing edge and no readouts. The model stays in one piece."
+      }
+    ],
+    "continuityFrom": "RFA_BB_I01_P03"
+  },
+  {
+    "id": "RFA_BB_I01_P05",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 5,
+    "title": "Leaning In",
+    "summary": "Desmond explains how an engine leans into the pull of space by leaning over himself, and Sasaki gives Camille the controls.",
+    "setting": "RFA_InversionLab",
     "region": "Core",
     "factions": [
       "F_Fleet"
     ],
     "characters": [
-      "C_jia_morgan",
-      "C_nia_voss",
-      "C_tomas_reed",
-      "C_elian_kade"
+      "C_joan_sasaki",
+      "C_desmond_creel",
+      "C_camille_dupree"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Wide establishing panel: Jia stands inside a volumetric display showing two distant green beacons connected by one clean green line; the three cadets occupy the front tier rather than a huge anonymous classroom.",
-      "Nia steps into the projection and traces the obvious line between the beacons with one finger.",
-      "Elian glances at Jia as if the question was too easy; Tomas watches the hardware instead of the map.",
-      "Jia rotates the display ninety degrees so the line becomes a tiny point in cross-section, ending on the students realizing the question has changed."
-    ],
-    "dialogueInline": [
       {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Where is the corridor?"
+        "panel": 1,
+        "action": "Daylight pours into the lab. A model ship hangs in the middle of a square steel rig taller than a person, held between springs, straining forward against the pull. Sasaki, at left, lays a hand along its side to show the strain. Desmond, center, sits sideways on the control stool in front of the rig. Camille, at right, bends to look along the ship.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "handle": "@starsplit.academy.nia.voss",
-        "text": "Between the beacons."
+        "panel": 2,
+        "action": "Desmond, up off the stool, leans forward at a silly angle with his arms out and his jacket hanging, one heel off the floor, about to go over. He's enjoying himself.",
+        "dialogueIndices": [
+          1
+        ]
       },
       {
-        "handle": "@starsplit.academy.elian.kade",
-        "text": "That line."
+        "panel": 3,
+        "action": "Camille, at left, asks Sasaki the question, and hasn't noticed that her own body has started to lean forward too. Sasaki, at right, answers with her palm flat and steady in the air. Behind them the model hangs level and still between slack springs.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
       },
       {
-        "handle": "@starsplit.jia.morgan",
-        "text": "That is where people draw it."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Try again."
+        "panel": 4,
+        "action": "Desmond, at left, has dropped back on the stool with one hand on the lever. Sasaki, center, hooks a thumb at him to get up. Camille, at right, is already reaching for the seat.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
       }
     ],
-    "direction": [
-      "academy-story"
-    ],
-    "sceneId": "RFA_BB_I01_S01",
-    "unit": "PAGE",
-    "issue": 1,
-    "page": 3,
-    "title": "Where Is the Corridor?",
-    "continuityFrom": "RFA_BB_I01_P02"
-  },
-  {
-    "id": "RFA_BB_I01_P04",
-    "summary": "The familiar flat route diagram becomes a three-dimensional safe envelope, eliminating the ocean-channel misconception.",
-    "setting": "RFA_LectureHall",
-    "region": "Corridors",
-    "factions": [
-      "F_Fleet",
-      "F_BHA"
-    ],
-    "characters": [
-      "C_jia_morgan",
-      "C_nia_voss",
-      "C_tomas_reed",
-      "C_elian_kade"
-    ],
-    "panelPlan": [
-      "Direct continuation: the display remains in cross-section. Nia tentatively draws two parallel boundaries on opposite sides of the point, like port and starboard channel markers.",
-      "Jia dismisses the parallel lines with a hand motion; they vanish while the point expands into a translucent circular safe envelope around the surveyed spine.",
-      "A scale silhouette of the largest certified cruiser appears centered inside the envelope, its beam visibly about half the usable diameter.",
-      "Tomas leans closer to the scale relationship while Elian circles the projection to see that the safe space surrounds the ship in every direction."
-    ],
+    "pageLayout": {
+      "composition": "open",
+      "visualPriority": "Desmond's ridiculous lean, drawn without a frame.",
+      "readingFlow": "Down the page in a loose zigzag: rig at upper left, Desmond at right, the pair at left, the stool at lower right.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Upper left, a framed panel about two-thirds of the width and a third of the height, with bright lab windows behind the rig."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Right of center in the middle of the page, no frame, full figure on white. Desmond's outstretched arm breaks over the bottom edge of panel 1."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Left side below panel 1, a framed upright panel whose tilted right edge runs parallel to Desmond's body."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower right corner under Desmond's feet, a small framed panel."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "white around the unframed figure",
+          "purpose": "Desmond's balloon and a clear view of the angle he makes"
+        }
+      ],
+      "lettering": {
+        "strategy": "Balloons sit in the white space around the unframed figure and along the tops of the framed panels.",
+        "reservedZone": "White space above Desmond in panel 2"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.academy.nia.voss",
-        "text": "Channel limits? Port and starboard?"
+        "handle": "@starsplit.joan.sasaki",
+        "text": "Out there, space pulls on a ship all the time. The engine leans into the pull."
       },
       {
-        "handle": "@starsplit.jia.morgan",
-        "text": "There is no port side of space."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "It's like walking in wind. Lean too little and it knocks you over. Lean too much and you fall on your face."
       },
       {
-        "handle": "@starsplit.jia.morgan",
-        "text": "The certified volume wraps the spine."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "And if you get it just right?"
       },
       {
-        "handle": "@starsplit.academy.tomas.reed",
-        "text": "How wide?"
+        "handle": "@starsplit.joan.sasaki",
+        "text": "Nothing's holding you back anymore. You cross in minutes what used to take years."
       },
       {
-        "handle": "@starsplit.jia.morgan",
-        "text": "The usable diameter is usually about twice the beam of the largest ship the route is certified to carry."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Until the wind changes."
+      },
+      {
+        "handle": "@starsplit.joan.sasaki",
+        "text": "It always does. You have a license, Mr. Creel. Get up and let her try it."
       }
-    ],
-    "continuityFrom": "RFA_BB_I01_P03",
-    "direction": [
-      "academy-story",
-      "corridor-physics"
-    ],
-    "sceneId": "RFA_BB_I01_S01",
-    "unit": "PAGE",
-    "issue": 1,
-    "page": 4,
-    "title": "No Port Side"
-  },
-  {
-    "id": "RFA_BB_I01_P05",
-    "summary": "Jia shows that the corridor edge is a physical rise in risk, not a wall; drifting outward increases correction load, shear and instability.",
-    "setting": "RFA_LectureHall",
-    "region": "Corridors",
-    "factions": [
-      "F_Fleet",
-      "F_BHA"
-    ],
-    "characters": [
-      "C_jia_morgan",
-      "C_nia_voss",
-      "C_tomas_reed",
-      "C_elian_kade"
-    ],
-    "panelPlan": [
-      "Direct continuation: the cruiser silhouette drifts off-center inside the translucent envelope.",
-      "Instrument overlays rise gradually rather than flashing at an arbitrary boundary: correction demand, shear and phase error worsen as the model approaches the edge.",
-      "Tomas reaches for the projection as if expecting a hard collision boundary and finds none.",
-      "Close on Nia watching the trend lines continue worsening beyond the certified envelope while Jia lets the implication land."
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@starsplit.academy.nia.voss",
-        "text": "What happens at the edge?"
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Nothing hits you."
-      },
-      {
-        "handle": "@starsplit.academy.tomas.reed",
-        "text": "So I can just keep going?"
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Correction load climbs. Shear climbs. Phase gets harder to hold."
-      },
-      {
-        "handle": "@starsplit.academy.nia.voss",
-        "text": "So the edge is physical, not painted."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Exactly."
-      }
-    ],
-    "continuityFrom": "RFA_BB_I01_P04",
-    "direction": [
-      "academy-story",
-      "corridor-physics"
-    ],
-    "sceneId": "RFA_BB_I01_S01",
-    "unit": "PAGE",
-    "issue": 1,
-    "page": 5,
-    "title": "The Edge Is Physical"
-  },
-  {
-    "id": "RFA_BB_I01_P06",
-    "summary": "In the inversion lab, the cadets move from route geometry to the reciprocal-field relationship that makes transit possible.",
-    "setting": "RFA_InversionLab",
-    "region": "Lattice",
-    "factions": [
-      "F_Fleet"
-    ],
-    "characters": [
-      "C_jia_morgan",
-      "C_nia_voss",
-      "C_tomas_reed",
-      "C_elian_kade"
-    ],
-    "panelPlan": [
-      "New scene establishing panel: a safe low-energy field visualizer surrounds a suspended ship model with paired tension-state curves, clearly a teaching instrument rather than a real transit engine.",
-      "Jia adjusts one control and the paired curves shift in opposite relationship around the model.",
-      "Nia studies the phase trace while Tomas watches the control response lag.",
-      "The final panel simplifies the display to the ship balanced on the stable side of a reciprocal relationship, preparing the phrase the cadets already know."
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "The local field has a tension state."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "The drive couples to its inverse state."
-      },
-      {
-        "handle": "@starsplit.academy.nia.voss",
-        "text": "Reciprocal tension."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Operationally, yes."
-      },
-      {
-        "handle": "@starsplit.academy.tomas.reed",
-        "text": "And if the relationship will not hold?"
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "You are not riding anything."
-      }
-    ],
-    "direction": [
-      "academy-story",
-      "corridor-physics"
-    ],
-    "sceneId": "RFA_BB_I01_S02",
-    "unit": "PAGE",
-    "issue": 1,
-    "page": 6,
-    "title": "Inverse Tension"
-  },
-  {
-    "id": "RFA_BB_I01_P07",
-    "summary": "A moving lab demonstration makes 'Riding the Inversion' literal without making it mystical: the ship maintains a dynamic relationship rather than traveling through a fixed tunnel.",
-    "setting": "RFA_InversionLab",
-    "region": "Lattice",
-    "factions": [
-      "F_Fleet"
-    ],
-    "characters": [
-      "C_jia_morgan",
-      "C_nia_voss",
-      "C_tomas_reed",
-      "C_elian_kade"
-    ],
-    "panelPlan": [
-      "Direct continuation: the field around the model slowly deforms while the ship remains centered by continuous small corrections.",
-      "Nia takes the controls and deliberately overcorrects; the model begins to oscillate against the changing field solution.",
-      "Jia steadies one control rather than taking over completely, letting Nia recover the phase relationship herself.",
-      "Close on the now-stable trace with the corridor envelope projected around the successful solution."
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "That is why we call it riding the inversion."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "You are not pushing through a tunnel."
-      },
-      {
-        "handle": "@starsplit.academy.nia.voss",
-        "text": "I am holding a moving relationship."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Yes."
-      },
-      {
-        "handle": "@starsplit.academy.elian.kade",
-        "text": "And the corridor is where that relationship stays manageable."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Manageable enough to certify."
-      }
-    ],
-    "continuityFrom": "RFA_BB_I01_P06",
-    "direction": [
-      "academy-story",
-      "corridor-physics"
-    ],
-    "sceneId": "RFA_BB_I01_S02",
-    "unit": "PAGE",
-    "issue": 1,
-    "page": 7,
-    "title": "Riding the Inversion"
-  },
-  {
-    "id": "RFA_BB_I01_P08",
-    "summary": "The students translate the field model back into navigation: fly as close as practical to the surveyed beacon-to-beacon spine while staying inside the measured safe envelope.",
-    "setting": "RFA_InversionLab",
-    "region": "Corridors",
-    "factions": [
-      "F_Fleet",
-      "F_BHA"
-    ],
-    "characters": [
-      "C_jia_morgan",
-      "C_nia_voss",
-      "C_tomas_reed",
-      "C_elian_kade"
-    ],
-    "panelPlan": [
-      "Direct continuation: the lab view expands from cross-section into a long three-dimensional route between successive green beacons.",
-      "A purely geometric straight line appears first; the measured safe spine sits almost on it but bends subtly with the local field.",
-      "Nia plots a course that remains centered on the measured spine rather than forcing the ship onto the geometric line.",
-      "Jia accepts the solution while a sequence of green beacons recedes into depth beyond the first pair."
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@starsplit.academy.elian.kade",
-        "text": "So we just fly straight to the next beacon?"
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "As close as the measured spine allows."
-      },
-      {
-        "handle": "@starsplit.academy.nia.voss",
-        "text": "Beacon to beacon. Stay centered on the field solution."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Shortest safe answer, not shortest geometric answer."
-      },
-      {
-        "handle": "@starsplit.academy.nia.voss",
-        "text": "Now it looks like navigation."
-      }
-    ],
-    "continuityFrom": "RFA_BB_I01_P07",
-    "direction": [
-      "academy-story",
-      "corridor-physics"
-    ],
-    "sceneId": "RFA_BB_I01_S02",
-    "unit": "PAGE",
-    "issue": 1,
-    "page": 8,
-    "title": "Shortest Safe Answer"
-  },
-  {
-    "id": "RFA_BB_I01_P09",
-    "summary": "At a BHA service gallery, Inspector Miko Saye turns green from a familiar traffic signal into a technical certification state.",
-    "setting": "RFA_BHA_Gallery",
-    "region": "Corridors",
-    "factions": [
-      "F_Fleet",
-      "F_BHA"
-    ],
-    "characters": [
-      "C_jia_morgan",
-      "C_nia_voss",
-      "C_tomas_reed",
-      "C_elian_kade",
-      "C_miko_veyr"
-    ],
-    "panelPlan": [
-      "New scene establishing panel: the group stands beside a full-scale beacon service assembly with redundant detector racks and a restrained green status element; working technicians continue maintenance in the background.",
-      "Miko opens a service panel to expose multiple independent sensor channels while Jia hangs back and lets the field inspector own the lesson.",
-      "Nia watches several traces converge inside the certified envelope rather than simply staring at the green light.",
-      "Close on Miko beside the green status as she defines what it does and does not mean."
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@starsplit.miko.veyr",
-        "text": "Green means the local channels agree the certified envelope is inside tolerance."
-      },
-      {
-        "handle": "@starsplit.academy.elian.kade",
-        "text": "Safe."
-      },
-      {
-        "handle": "@starsplit.miko.veyr",
-        "text": "Measured safe."
-      },
-      {
-        "handle": "@starsplit.miko.veyr",
-        "text": "Not the same thing."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Remember that difference."
-      }
-    ],
-    "direction": [
-      "academy-story",
-      "beacon-rules"
-    ],
-    "sceneId": "RFA_BB_I01_S03",
-    "unit": "PAGE",
-    "issue": 1,
-    "page": 9,
-    "title": "Measured Safe"
-  },
-  {
-    "id": "RFA_BB_I01_P10",
-    "summary": "Miko deliberately removes a sensor channel and the beacon turns red even though the modeled field itself has not changed, establishing the rule that unknown defaults to red.",
-    "setting": "RFA_BHA_Gallery",
-    "region": "Corridors",
-    "factions": [
-      "F_Fleet",
-      "F_BHA"
-    ],
-    "characters": [
-      "C_jia_morgan",
-      "C_nia_voss",
-      "C_tomas_reed",
-      "C_elian_kade",
-      "C_miko_veyr"
-    ],
-    "panelPlan": [
-      "Direct continuation: Miko disconnects one designated training sensor lead while the other field traces remain calm.",
-      "The status changes cleanly from green to red; nothing outside the service housing explodes or visibly distorts.",
-      "Tomas checks the still-normal secondary readings, confused by the red state.",
-      "Miko reseats the connector but waits before restoring green, emphasizing that certification follows verified evidence rather than intuition."
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@starsplit.academy.tomas.reed",
-        "text": "The field did not move."
-      },
-      {
-        "handle": "@starsplit.miko.veyr",
-        "text": "Our ability to prove it did not."
-      },
-      {
-        "handle": "@starsplit.academy.nia.voss",
-        "text": "Sensor failure defaults red."
-      },
-      {
-        "handle": "@starsplit.miko.veyr",
-        "text": "Unknown is red."
-      },
-      {
-        "handle": "@starsplit.academy.elian.kade",
-        "text": "Even if the route is actually fine."
-      },
-      {
-        "handle": "@starsplit.miko.veyr",
-        "text": "Especially then. That is when people are tempted."
-      }
-    ],
-    "continuityFrom": "RFA_BB_I01_P09",
-    "direction": [
-      "academy-story",
-      "beacon-rules"
-    ],
-    "sceneId": "RFA_BB_I01_S03",
-    "unit": "PAGE",
-    "issue": 1,
-    "page": 10,
-    "title": "Unknown Is Red"
-  },
-  {
-    "id": "RFA_BB_I01_P11",
-    "summary": "Archival Shattering footage separates the physical Sundering and corridor collapse from the social catastrophe that followed, while showing that extreme tension can literally destroy a beacon.",
-    "setting": "RFA_BHA_Gallery",
-    "region": "Corridors",
-    "factions": [
-      "F_Fleet",
-      "F_BHA"
-    ],
-    "characters": [
-      "C_jia_morgan",
-      "C_nia_voss",
-      "C_tomas_reed",
-      "C_elian_kade",
-      "C_miko_veyr"
-    ],
-    "panelPlan": [
-      "Direct continuation: the service gallery darkens into archival projection showing a High-Era green corridor developing violent timing and tension disagreement during the Sundering.",
-      "A historical beacon strains under extreme field conditions; its structure twists and physically fractures rather than producing a magical explosion.",
-      "The archive widens to chains of routes going red or dark and worlds losing dependable connection.",
-      "Return to the cadets' faces in the present gallery as Jia distinguishes the sequence of events."
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "During the Sundering, the field stopped behaving like the maps."
-      },
-      {
-        "handle": "@starsplit.miko.veyr",
-        "text": "Some beacons went red."
-      },
-      {
-        "handle": "@starsplit.miko.veyr",
-        "text": "Some never got the chance."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Enough tension can shatter the beacon itself."
-      },
-      {
-        "handle": "@starsplit.academy.elian.kade",
-        "text": "And that was the Shattering."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "No. That was physics."
-      },
-      {
-        "handle": "@starsplit.academy.nia.voss",
-        "text": "Sundering. Corridor collapse. Shattering."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "In that order."
-      }
-    ],
-    "continuityFrom": "RFA_BB_I01_P10",
-    "direction": [
-      "academy-story",
-      "beacon-rules"
     ],
     "directionInline": [
       {
-        "text": "Historical imagery should visually rhyme with the established Shattering package without importing mature Fleet uniforms or ship classes into the High Era."
+        "text": "The rig is springs, steel and a painted model. No projections and no glow."
       }
-    ],
-    "sceneId": "RFA_BB_I01_S03",
-    "unit": "PAGE",
-    "issue": 1,
-    "page": 11,
-    "title": "Physics, Then History"
+    ]
   },
   {
-    "id": "RFA_BB_I01_P12",
-    "summary": "The lesson moves to the survey dock, where Fleet and private purple ships make visible the profession that discovers routes before anyone can certify or sell them.",
-    "setting": "RFA_SurveyDock",
-    "region": "Lattice",
+    "id": "RFA_BB_I01_P06",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 6,
+    "title": "Small Moves",
+    "summary": "Camille chases the needle until Desmond gets her to look at the ship instead, and Sasaki means it as a compliment.",
+    "setting": "RFA_InversionLab",
+    "region": "Core",
     "factions": [
-      "F_Fleet",
-      "F_PrivateSurvey"
+      "F_Fleet"
     ],
     "characters": [
-      "C_jia_morgan",
-      "C_nia_voss",
-      "C_tomas_reed",
-      "C_elian_kade",
-      "C_rhea_calder"
+      "C_camille_dupree",
+      "C_desmond_creel",
+      "C_joan_sasaki"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "New scene wide panel: a disciplined Fleet survey craft and Rhea Orun's more weathered independent survey ship sit on adjacent service positions, both clearly purple-coded but with different registry language.",
-      "The cadets walk with Jia under calibration masts and instrument pods while crews continue loading sensor packages.",
-      "Rhea drops from her ship's boarding stair carrying a battered survey case and hears the end of Jia's introduction.",
-      "Nia looks from one purple ship to the other, recognizing a shared craft culture despite different institutions."
-    ],
-    "dialogueInline": [
       {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Surveyors leave the green network so everyone else does not have to."
+        "panel": 1,
+        "action": "Camille has the stool and grips the lever, frowning at the round needle gauge on the control desk. The model beside her swings nose-down in the rig.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "handle": "@starsplit.rhea.calder",
-        "text": "Until the field changes its mind."
+        "panel": 2,
+        "action": "Desmond, at left, leans over from beside the desk and puts his palm over the gauge. Camille, at right, looks up at him, exasperated. The model behind them swings nose-up.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
       },
       {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Captain Rhea Orun. Private survey."
+        "panel": 3,
+        "action": "Close on Camille's hand on the lever with her fingers loosening, only the fingertips left on it. Desmond talks to her from outside the panel, at left. The nose of the model is just coming level beyond.",
+        "dialogueIndices": [
+          3
+        ]
       },
       {
-        "handle": "@starsplit.academy.nia.voss",
-        "text": "Both ships are purple."
+        "panel": 4,
+        "action": "Camille, eyes up on the model at last. It hangs steady, and she has tipped her own head with it. A small, surprised smile.",
+        "dialogueIndices": [
+          4
+        ]
       },
       {
-        "handle": "@starsplit.rhea.calder",
-        "text": "The field does not care who signs our pay sheet."
+        "panel": 5,
+        "action": "Sasaki, at left, speaks with her eyes on the ship. Camille, at right, takes it as an insult and gives her a flat look without letting go of the lever.",
+        "dialogueIndices": [
+          5,
+          6
+        ]
+      },
+      {
+        "panel": 6,
+        "action": "Sasaki has turned to look at Camille directly, serious and warm. Over her shoulder the model rides level.",
+        "dialogueIndices": [
+          7
+        ]
       }
     ],
-    "direction": [
-      "academy-story",
-      "survey-culture",
-      "color-grammar"
+    "pageLayout": {
+      "composition": "grid",
+      "visualPriority": "Tiny changes in a hand, a face and a hanging ship. Equal panels make the small moves count.",
+      "readingFlow": "Two across and three down, left to right on each row.",
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Row one, left."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Row one, right."
+        },
+        {
+          "panel": 3,
+          "role": "detail",
+          "scale": "medium",
+          "placement": "Row two, left, the closest view on the page."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Row two, right."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Row three, left."
+        },
+        {
+          "panel": 6,
+          "role": "quiet",
+          "scale": "medium",
+          "placement": "Row three, right, with the calmest background on the page."
+        }
+      ],
+      "lettering": {
+        "strategy": "Balloons go along the top of each panel, over the plain lab wall. Keep the model's angle clear of them so the reader can follow it settling from panel to panel.",
+        "reservedZone": "The top quarter of every panel"
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "It won't stay put. I fix it, and it's off again."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "You're chasing the needle. Quit looking at it."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "What else would I look at?"
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "The ship. Small moves. Give it back a little at a time."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "There. It moves, I move."
+      },
+      {
+        "handle": "@starsplit.joan.sasaki",
+        "text": "That's about how a tired freighter pilot does it at the end of a bad day."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Thank you."
+      },
+      {
+        "handle": "@starsplit.joan.sasaki",
+        "text": "I mean it. That's who I put the lights up for."
+      }
     ],
-    "sceneId": "RFA_BB_I01_S04",
-    "unit": "PAGE",
-    "issue": 1,
-    "page": 12,
-    "title": "Beyond Green"
+    "directionInline": [
+      {
+        "text": "The same model hangs in every panel but the angle changes: nose down, nose up, coming level, level, level, level."
+      }
+    ],
+    "continuityFrom": "RFA_BB_I01_P05"
   },
   {
-    "id": "RFA_BB_I01_P13",
-    "summary": "Rhea explains why survey maps require repeated offset passes: a single transit proves only that one ship survived one solution at one time.",
-    "setting": "RFA_SurveyDock",
-    "region": "Lattice",
+    "id": "RFA_BB_I01_P07",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 7,
+    "title": "The Long Way Around",
+    "summary": "Camille's straight line runs through the storm. Desmond's way is longer and gets there.",
+    "setting": "RFA_InversionLab",
+    "region": "Core",
     "factions": [
       "F_Fleet",
-      "F_PrivateSurvey"
+      "F_BHA"
     ],
     "characters": [
-      "C_jia_morgan",
-      "C_nia_voss",
-      "C_tomas_reed",
-      "C_elian_kade",
-      "C_rhea_calder"
+      "C_camille_dupree",
+      "C_desmond_creel",
+      "C_joan_sasaki"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Direct continuation: Rhea opens her case into a layered three-dimensional route record showing multiple offset passes around one candidate spine.",
-      "First-pass data appears as a narrow uncertain trace; second and third passes begin defining width, drift and asymmetry rather than merely repeating the same line.",
-      "Tomas isolates mass-envelope notes and timestamped calibration data while Nia compares the route on different days.",
-      "Rhea collapses the model to show how little confidence remains if the repeated passes are removed."
-    ],
-    "dialogueInline": [
       {
-        "handle": "@starsplit.rhea.calder",
-        "text": "One pass tells me where the field was once."
+        "panel": 1,
+        "action": "From high above: a model of the road stretches the whole length of the lab floor, one small green lamp after another, with loose white hoops standing knee-high around it. Halfway along, the lamps and hoops bend to one side. Camille kneels at the near end, at lower left, pulling a white string dead straight to the far end. Desmond stands at the middle of the road with his hands in his jacket pockets, where the string leaves the hoops beside his knee. Sasaki waits at the far end, at upper right.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "handle": "@starsplit.rhea.calder",
-        "text": "Second pass tells me whether I got lucky."
+        "panel": 2,
+        "action": "Low, at floor level, at the bend. Desmond, at left, crouches and holds the taut white string between two fingers just where it runs out through the side of a hoop, level with his knee. Camille, at right, has come up on her hands and knees to see it.",
+        "dialogueIndices": [
+          1,
+          2,
+          3
+        ]
       },
       {
-        "handle": "@starsplit.academy.tomas.reed",
-        "text": "Third?"
-      },
-      {
-        "handle": "@starsplit.rhea.calder",
-        "text": "Third begins an argument."
-      },
-      {
-        "handle": "@starsplit.academy.tomas.reed",
-        "text": "With who?"
-      },
-      {
-        "handle": "@starsplit.rhea.calder",
-        "text": "Tomorrow."
-      },
-      {
-        "handle": "@starsplit.academy.nia.voss",
-        "text": "Route age matters as much as route shape."
+        "panel": 3,
+        "action": "Camille, at left, on her feet, holds up the slack string she's now laid around the bend and shows how much more of it there is. Desmond, center, shrugs. Sasaki, at right, steps over the last lamp to meet them.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
       }
     ],
-    "continuityFrom": "RFA_BB_I01_P12",
-    "direction": [
-      "academy-story",
-      "survey-culture"
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "The whole road from above, with the straight string leaving the bend.",
+      "readingFlow": "Follow the string up the page from Camille to Desmond, then drop to the two insets.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Full page, looking steeply down. The road climbs diagonally from lower left to upper right with the bend at the center."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Lower right, a wide panel tucked under the bend.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Bottom right corner, below the first inset and a little narrower.",
+          "insetOf": 1
+        }
+      ],
+      "lettering": {
+        "strategy": "Camille's first balloon hangs in the open floor at upper left. Each inset keeps its balloons along the top edge, in order from left to right.",
+        "reservedZone": "Bare lab floor at the upper left"
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Straight from this light to the next one. I've got it down to the meter."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "You've got us in the storm."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Where?"
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Halfway. The calm bends there, and your line doesn't."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Your way's longer."
+      },
+      {
+        "handle": "@starsplit.joan.sasaki",
+        "text": "A little. You arrive."
+      }
     ],
-    "sceneId": "RFA_BB_I01_S04",
-    "unit": "PAGE",
-    "issue": 1,
-    "page": 13,
-    "title": "Arguing With Tomorrow"
+    "directionInline": [
+      {
+        "text": "The road is a floor model of lamps and separate hoops with nothing stretched between them. The green lamps stay on the bent line; only the string is straight."
+      }
+    ],
+    "continuityFrom": "RFA_BB_I01_P06"
   },
   {
-    "id": "RFA_BB_I01_P14",
-    "summary": "Fleet and private surveyors share methods but diverge in obligation: Fleet work moves toward public certification, while private data remains a commodity and may be marked without becoming public.",
-    "setting": "RFA_SurveyDock",
-    "region": "Lattice",
+    "id": "RFA_BB_I01_P08",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 8,
+    "title": "Four Minutes",
+    "summary": "With her hand on a real beacon, Camille learns that a green light is only as fresh as the last look.",
+    "setting": "RFA_BHA_Gallery",
+    "region": "Core",
+    "factions": [
+      "F_Fleet",
+      "F_BHA"
+    ],
+    "characters": [
+      "C_joan_sasaki",
+      "C_camille_dupree",
+      "C_desmond_creel"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "A real beacon stands opened up in the repair shop, two stories tall, with ladders and work platforms around it and a green light burning at its top. At its foot Sasaki has climbed into an open hatch up to the waist, a flashlight in one hand, and calls back over her shoulder. Camille and Desmond stand beside her, tiny against the metal, each with a palm flat on it.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Camille, at left, looks straight up toward the green light with her hand on the beacon, certain. Sasaki, at right, has backed out of the hatch and wipes her hands on a rag, looking at Camille and not at the light.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Desmond, at left, has his ear almost against the metal, listening. Sasaki, at right, bends to look back in through the hatch, where rows of steel sensors all face the same way.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Close on Camille's palm and her face beside it. She's looking at her own hand. The green light is a small reflection in the metal.",
+        "dialogueIndices": [
+          5
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "The height of the beacon and how small the people are.",
+      "readingFlow": "The tall panel first from the light down to the people, then the three panels down the right side.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Full height of the page at the left, a little more than half its width, running off the top, left and bottom edges. The green light is at the top and the people are at the foot."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Right column, top."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Right column, middle."
+        },
+        {
+          "panel": 4,
+          "role": "quiet",
+          "scale": "small",
+          "placement": "Right column, bottom, cropped close, with plain metal around the face."
+        }
+      ],
+      "lettering": {
+        "strategy": "Sasaki's balloon in panel 1 sits just above the people, against plain metal. On the right, balloons stay at the top of each panel.",
+        "reservedZone": "Plain metal in the middle of the tall panel"
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.joan.sasaki",
+        "text": "Put your hand on the beacon. Every sensor in here is looking at the road. When they all agree a ship can get through, the light goes green and I sign for it."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "And once it's green, it's safe."
+      },
+      {
+        "handle": "@starsplit.joan.sasaki",
+        "text": "It was safe when they looked. That was four minutes ago."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "What about now?"
+      },
+      {
+        "handle": "@starsplit.joan.sasaki",
+        "text": "They're about to look again."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "I've been riding on green lights my whole life. I never once thought about the four minutes."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "The beacon is painted metal with bolts, hatches and worn paint, and no face. Any labels on it are too small to read."
+      }
+    ]
+  },
+  {
+    "id": "RFA_BB_I01_P09",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 9,
+    "title": "When We Don't Know",
+    "summary": "Sasaki pulls one wire and the beacon goes red. Desmond stops joking and asks about the people who wait.",
+    "setting": "RFA_BHA_Gallery",
+    "region": "Core",
     "factions": [
       "F_Fleet",
       "F_BHA",
+      "F_Verge"
+    ],
+    "characters": [
+      "C_camille_dupree",
+      "C_joan_sasaki",
+      "C_desmond_creel"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "Red light from the top of the beacon falls on three upturned faces. Camille, at left, turns to Sasaki. Sasaki, center, holds up the end of the wire she's just pulled loose from the open hatch. Desmond, at right, looks up at the light.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Desmond, at left in profile, has taken his hand off the beacon. Sasaki, at right, winds the loose wire around her fingers and answers him evenly.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Close on Desmond, face half red and half in cool shop light. All the humor has gone out of him and he looks off past us at nothing in the room. Sasaki is a small dark shape behind him at right, with the wire still in her hand.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "quiet",
+      "visualPriority": "Desmond's face when he thinks about the people at the other end.",
+      "readingFlow": "Across the top from left to right, then down to Desmond.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, about three-fifths of the width and two-fifths of the height, seen from slightly above."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Upper right, a narrower panel the same height."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The whole lower three-fifths of the page. Desmond's face is left of center, with dark empty shop to the right."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "right side of panel 3",
+          "purpose": "a silence before Sasaki's short reply"
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 3 has Desmond's balloon near his shoulder and Sasaki's short reply alone, far over in the dark at right.",
+        "reservedZone": "The dark right side of panel 3"
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "You pulled a wire and it went red. Nothing changed out there."
+      },
+      {
+        "handle": "@starsplit.joan.sasaki",
+        "text": "Probably not. But now this sensor can't tell me. It goes red when we don't know."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Even if the road's fine."
+      },
+      {
+        "handle": "@starsplit.joan.sasaki",
+        "text": "Especially then. That's when people are tempted."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "And whoever's at the other end just waits."
+      },
+      {
+        "handle": "@starsplit.joan.sasaki",
+        "text": "Yes. They do."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "The red is light falling on faces and metal. The shop keeps its own white light and real colors behind them."
+      },
+      {
+        "text": "Nobody remarks on the change in Desmond."
+      }
+    ],
+    "continuityFrom": "RFA_BB_I01_P08"
+  },
+  {
+    "id": "RFA_BB_I01_P10",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 10,
+    "title": "The Shattering",
+    "summary": "Sasaki tells how the calm moved everywhere at once, and what it left each world with.",
+    "setting": "RFA_BHA_Gallery",
+    "region": "Core",
+    "factions": [
+      "F_BHA"
+    ],
+    "characters": [
+      "C_joan_sasaki",
+      "C_camille_dupree",
+      "C_desmond_creel"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "The past. A sky crowded with roads: long curving rows of green lights running off in every direction between small worlds, with old rounded cargo ships traveling along them. On one side the rows have begun to bend out of line.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "The past. One old beacon close up in open space, its tower twisted like a wrung cloth and splitting along the seams. Behind it a few beacons have gone red and others are simply dark.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "The past. The roads come apart. Broken rows of lights scatter outward and go dark, and the worlds are left as separate small disks, each with a wide gap of black around it. Low in front, in the present, Camille at left and Sasaki at right are seen from behind, small dark figures side by side, as if standing before it.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "The past. A plain farmhouse kitchen in cold blue morning light. A mother in a rough blue work dress holds a cupboard door open. Inside stand a few jars, half a loaf and one bag of flour. A small boy beside her looks up at the shelves.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 5,
+        "action": "The present, the repair shop. Desmond stands alone by the open beacon with his hand on the edge of its hatch door, the way the mother held the cupboard.",
+        "dialogueIndices": [
+          4
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "montage",
+      "visualPriority": "The roads breaking apart in panel 3, cut down at the end to one cupboard.",
+      "readingFlow": "Down the left, across the broken roads, then to the two small kitchen-sized pictures at the bottom.",
+      "primaryPanel": 3,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper left, a wedge-shaped panel, its lower edge slanting down to the right."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right, a tall wedge fitted against the first, with the twisted tower on a diagonal."
+        },
+        {
+          "panel": 3,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Middle of the page and full width, with ragged white gutters like cracks above and below."
+        },
+        {
+          "panel": 4,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Bottom left, a small plain rectangle."
+        },
+        {
+          "panel": 5,
+          "role": "quiet",
+          "scale": "small",
+          "placement": "Bottom right, the same size and shape as the cupboard panel, so the two doors echo each other."
+        }
+      ],
+      "lettering": {
+        "strategy": "Sasaki's first two balloons in panels 1 and 2 are white narration boxes. Panel 3 uses balloons with tails to the two small figures. Panel 4 has no lettering. Desmond's line sits in the clear space above him.",
+        "reservedZone": "Black space at the top of panels 1 and 2"
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.joan.sasaki",
+        "text": "Once there were thousands of these, and all of them were green. One year the calm began to move, everywhere, faster than anybody could measure it."
+      },
+      {
+        "handle": "@starsplit.joan.sasaki",
+        "text": "Some beacons went red. Some never got the chance."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "And that was the Shattering."
+      },
+      {
+        "handle": "@starsplit.joan.sasaki",
+        "text": "The roads broke, and every world was on its own for generations."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "With whatever was in the cupboard that day."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "The past scenes have no Fleet uniforms, no Fleet crowns and no present-day ship types. The beacon breaks as metal breaks, with no explosion."
+      },
+      {
+        "text": "The past is in full natural color, not tinted brown."
+      }
+    ],
+    "continuityFrom": "RFA_BB_I01_P09"
+  },
+  {
+    "id": "RFA_BB_I01_P11",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 11,
+    "title": "Same Job",
+    "summary": "Captain Lorna Beck drops off her patched purple ship. She does the same work as the Fleet, without the pension.",
+    "setting": "RFA_SurveyDock",
+    "region": "Core",
+    "factions": [
+      "F_Fleet",
       "F_PrivateSurvey"
     ],
     "characters": [
-      "C_jia_morgan",
-      "C_nia_voss",
-      "C_tomas_reed",
-      "C_elian_kade",
-      "C_rhea_calder"
+      "C_joan_sasaki",
+      "C_lorna_beck",
+      "C_camille_dupree",
+      "C_desmond_creel"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Direct continuation: one side of Rhea's display shows a Fleet survey packet moving through repeat checks toward BHA certification and eventual public beacon placement.",
-      "The other side shows a private route packet stopping at a private registry seal rather than entering public certification.",
-      "Nia highlights private marker coordinates along the route, challenging the idea that private always means invisible.",
-      "Rhea closes the case while a Fleet survey crew and her own crew continue parallel preparations in the background."
-    ],
-    "dialogueInline": [
       {
-        "handle": "@starsplit.academy.elian.kade",
-        "text": "Fleet survey goes to the BHA."
+        "panel": 1,
+        "action": "The survey dock at midday, noisy and crowded. Two purple ships stand side by side: at left a clean Fleet survey ship with white and gold trim, at right Beck's, older, dented and patched in several shades of purple. Sasaki leads the way in from the left. Captain Beck jumps down from her own ship at right with a coil of cord on her shoulder. Camille walks behind Sasaki, and Desmond has already drifted off toward the battered ship.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
       },
       {
-        "handle": "@starsplit.rhea.calder",
-        "text": "After repeats, checks, mass limits, drift."
+        "panel": 2,
+        "action": "Camille, at left, looks from one purple hull to the other with her pen out. Beck, at right, slings the cord down onto a crate and jerks a thumb at the clean one.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
       },
       {
-        "handle": "@starsplit.academy.nia.voss",
-        "text": "And private means unmarked?"
-      },
-      {
-        "handle": "@starsplit.rhea.calder",
-        "text": "Sometimes."
-      },
-      {
-        "handle": "@starsplit.rhea.calder",
-        "text": "Sometimes privately marked."
-      },
-      {
-        "handle": "@starsplit.rhea.calder",
-        "text": "Marker is not certification."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "And certification is not the same thing as existence."
+        "panel": 3,
+        "action": "Desmond, at left, has his palm on a patch in Beck's hull: a whole cargo door welded flat, its handle still on it. He's delighted. Beck, at right, comes up beside him and gives the handle a tug to show that it isn't going anywhere.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
       }
     ],
-    "continuityFrom": "RFA_BB_I01_P13",
-    "direction": [
-      "academy-story",
-      "survey-culture"
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "The two purple ships side by side, one spotless and one mended.",
+      "readingFlow": "Across the two ships from left to right, down to the small panel, then across to the door.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Upper three-fifths of the page, running off the top and both sides. Beck's ship at the right comes further down the page than the Fleet ship."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower left, a small nearly square panel."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, twice as wide. Its top edge is cut away by the belly of Beck's ship hanging down from panel 1, so the welded door belongs to both."
+        }
+      ],
+      "lettering": {
+        "strategy": "Sasaki's balloon is at upper left, Beck's at right near her head. In panel 3 the question sits over Desmond and the answer to the right of the handle.",
+        "reservedZone": "Open dock roof at the top of panel 1"
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.joan.sasaki",
+        "text": "A light only works if you know where the calm is. Captain Beck goes out past the last beacon and finds it."
+      },
+      {
+        "handle": "@starsplit.lorna.beck",
+        "text": "And it moves, and I go out again. Lorna Beck. I own the ship and I sell the maps."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "The Fleet's survey ship is purple, too."
+      },
+      {
+        "handle": "@starsplit.lorna.beck",
+        "text": "It's the same job. They get a pension."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Is that a door?"
+      },
+      {
+        "handle": "@starsplit.lorna.beck",
+        "text": "It was. It's hull now."
+      }
     ],
-    "sceneId": "RFA_BB_I01_S04",
+    "directionInline": [
+      {
+        "text": "First appearance. Beck: middle-aged white woman, weathered narrow face, long dark braid threaded with silver, worn deep-purple coat over dark work clothes."
+      },
+      {
+        "text": "The dock is full of real color: orange cargo nets, blue drums, yellow repair carts, potted plants by a doorway, a crew eating lunch on a crate."
+      }
+    ]
+  },
+  {
+    "id": "RFA_BB_I01_P12",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 12,
+    "title": "Third Begins an Argument",
+    "summary": "Beck has the students lay down three passes with colored cord. No two of them match, which is her point.",
+    "setting": "RFA_SurveyDock",
+    "region": "Core",
+    "factions": [
+      "F_PrivateSurvey"
+    ],
+    "characters": [
+      "C_lorna_beck",
+      "C_desmond_creel",
+      "C_camille_dupree"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "Beck, in front at left, sits on a crate and points down the dock floor. Desmond walks away from her at right, paying out a long yellow cord from one steel mooring post to the other.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Camille backs along the floor on her knees, laying a blue cord between the same two posts. It curves a little differently from the yellow one. Beck's boots and pointing hand come in at the edge of the panel.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Desmond, at left, stands grinning with the end of a third, orange cord in his fist, raising it like a question. Beck, at right, leans back on her crate with her arms folded, giving him nothing but the answers.",
+        "dialogueIndices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "From above. The three cords lie along the dock floor between the two posts, yellow, blue and orange, touching at the posts and spreading apart between them. Camille, at left, is on her knees in the middle, trying to press all three together with both hands. Beck, at right, stands over her and points past the cords, out along the open dock. Desmond sits on the far post, still holding the orange end.",
+        "dialogueIndices": [
+          6,
+          7
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "freeform",
+      "visualPriority": "Three cords that won't line up.",
+      "readingFlow": "Three upright panels across the top as each cord goes down, then the wide view from above.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Top left, upright. The yellow cord runs out through its bottom edge."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Top center, upright and set slightly lower. The blue cord runs out through its bottom edge."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top right, upright and a little wider. The orange cord hangs down out of its bottom edge."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The lower half of the page and more, running off both sides and the bottom. The three cords come down into it from the panels above and sweep across to the far post."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 3's four short balloons step down the panel between the two faces. In panel 4 Camille's question is above her at left and Beck's answer at right, both off the cords.",
+        "reservedZone": "Clear dock floor at the upper corners of panel 4"
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.lorna.beck",
+        "text": "Run that cord from post to post. One pass tells me where the calm was, once."
+      },
+      {
+        "handle": "@starsplit.lorna.beck",
+        "text": "Now the blue one. Second pass tells me whether I got lucky."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Third?"
+      },
+      {
+        "handle": "@starsplit.lorna.beck",
+        "text": "Third begins an argument."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "With who?"
+      },
+      {
+        "handle": "@starsplit.lorna.beck",
+        "text": "Tomorrow."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "None of these line up. Which one do I fly?"
+      },
+      {
+        "handle": "@starsplit.lorna.beck",
+        "text": "The newest. And look out the front."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "Keep the colors straight: yellow is the first pass, blue the second, orange the third. The cords are thick, ordinary rope-like cord lying on the floor."
+      }
+    ],
+    "continuityFrom": "RFA_BB_I01_P11"
+  },
+  {
+    "id": "RFA_BB_I01_P13",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 13,
+    "title": "Porch Lights",
+    "summary": "Beck's hold is hung with homemade lights. Sasaki has taken some of them down, and she can't keep her hands off this one.",
+    "setting": "RFA_BeckHold",
+    "region": "Core",
+    "factions": [
+      "F_PrivateSurvey",
+      "F_BHA"
+    ],
+    "characters": [
+      "C_desmond_creel",
+      "C_lorna_beck",
+      "C_joan_sasaki",
+      "C_camille_dupree"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "Inside Beck's cargo hold, racks of homemade lights hang from the ceiling, dozens of them and no two alike: a brass porch lamp, a ship's lantern, a jar with a bulb in it, a bicycle light wired to a battery. They sway on their hooks. Desmond, at left, walks among them with his head back and one hand up to steady a lamp. Beck, center, ducks under a rack she's ducked under a thousand times. Sasaki and Camille are coming in through the hatch at the back, right.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Sasaki, at left, has unhooked one lamp and turned it over to see how it's wired. Her screwdriver is already on a loose screw. Beck, at right, watches her do it, more amused than angry.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Camille, at left, holds a small lamp at arm's length and looks across it. Beck, at right, meets her look squarely and hangs a lantern back on its hook without looking at it.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Close on Sasaki hanging the lamp back up, straight and tight. Her eyes are on Beck, off to the right.",
+        "dialogueIndices": [
+          6
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "A ceiling full of lights, every one different.",
+      "readingFlow": "Into the hold with Desmond, then down the three insets on the right side to the bottom.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Full page, seen from low down so the hanging lights fill the upper two-thirds and the deck runs back to the bright hatch."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Right side, just below the middle of the page.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Bottom center, a wide panel overlapping the corner of the one above.",
+          "insetOf": 1
+        },
+        {
+          "panel": 4,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Bottom right corner, close and upright.",
+          "insetOf": 1
+        }
+      ],
+      "lettering": {
+        "strategy": "The first two balloons go at upper left between hanging lamps. The insets keep their balloons at the top, off the hands and the lamps.",
+        "reservedZone": "Dark ceiling at the upper left"
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "You built these?"
+      },
+      {
+        "handle": "@starsplit.lorna.beck",
+        "text": "Out of porch lights, mostly. If a customer wants his road marked, I hang a few."
+      },
+      {
+        "handle": "@starsplit.joan.sasaki",
+        "text": "I've taken some of those down."
+      },
+      {
+        "handle": "@starsplit.lorna.beck",
+        "text": "I wondered who had them."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Who checks them?"
+      },
+      {
+        "handle": "@starsplit.lorna.beck",
+        "text": "I do, the day I hang them. After that I don't promise anybody anything."
+      },
+      {
+        "handle": "@starsplit.joan.sasaki",
+        "text": "The Fleet flies a road a couple dozen times before I'll hang one of mine. And I go back and look."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "Different lamps give different light: white, blue, pink, pale yellow. The purple hull and the people's clothes keep their true colors under them."
+      },
+      {
+        "text": "None of the lamps is red or beacon green."
+      }
+    ],
+    "continuityFrom": "RFA_BB_I01_P12"
+  },
+  {
+    "id": "RFA_BB_I01_P14",
     "unit": "PAGE",
     "issue": 1,
     "page": 14,
-    "title": "Marker Is Not Certification"
-  },
-  {
-    "id": "RFA_BB_I01_P15",
-    "summary": "A route-market case study shows how the same privately surveyed path can serve ordinary trade and illicit traffic once a broker separates the surveyor from later buyers.",
-    "setting": "RFA_RouteExchange",
-    "region": "Verge",
+    "title": "Who Else",
+    "summary": "Camille wants to know who else bought the map. Desmond, passing grain up to the crew, asks if the town should have gone without.",
+    "setting": "RFA_SurveyDock",
+    "region": "Core",
     "factions": [
       "F_PrivateSurvey",
       "F_Trade",
-      "F_Verge",
-      "F_Shards"
+      "F_Verge"
     ],
     "characters": [
-      "C_jia_morgan",
-      "C_nia_voss",
-      "C_tomas_reed",
-      "C_elian_kade",
-      "C_rhea_calder"
+      "C_camille_dupree",
+      "C_lorna_beck",
+      "C_desmond_creel"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "New scene: a reconstructed route transaction begins with Rhea's original survey packet sold to one broker with full provenance and age attached.",
-      "The broker node branches to a legitimate grain hauler serving a Verge settlement and separately to an unidentified fast trader using the same bypass.",
-      "A later branch reveals Shard-linked traffic without depicting every independent customer as criminal.",
-      "Elian studies the branching chain while Rhea remains matter-of-fact about where her direct knowledge ends."
-    ],
-    "dialogueInline": [
       {
-        "handle": "@starsplit.academy.elian.kade",
-        "text": "You know your customer?"
+        "panel": 1,
+        "action": "The next berth. A rusty blue hauler stands with its loading door down while its crew hands up sacks of grain in a chain. Camille, at left, has stopped to ask Beck a question. Beck, center, nods toward the bearded loader at the head of the chain. Desmond, at right, has stepped into the line and has a sack on his shoulder. Behind them all, a second ship, dark and unmarked, is loading with its doors half shut.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
       },
       {
-        "handle": "@starsplit.rhea.calder",
-        "text": "Usually the first one."
+        "panel": 2,
+        "action": "Camille, at left, has turned to stare at the second ship. Through its half-shut doors a covered load goes in, and a man's arm pulls the door closer. Beck, at right, doesn't turn around.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
       },
       {
-        "handle": "@starsplit.academy.tomas.reed",
-        "text": "The second?"
+        "panel": 3,
+        "action": "Camille, at left, close, faces Beck. Beck, at right, looks down and rubs some spilled grain between her finger and thumb.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
       },
       {
-        "handle": "@starsplit.rhea.calder",
-        "text": "Broker."
-      },
-      {
-        "handle": "@starsplit.academy.elian.kade",
-        "text": "The third?"
-      },
-      {
-        "handle": "@starsplit.rhea.calder",
-        "text": "Ask the broker."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "One route can feed a settlement at noon and move contraband at midnight."
+        "panel": 4,
+        "action": "Desmond, at left, swings the sack up to the loader's hands and looks back over his shoulder at Camille. He's asking seriously. Camille, at right, holds her ground, with the half-shut doors of the second ship behind her.",
+        "dialogueIndices": [
+          6,
+          7
+        ]
       }
     ],
-    "direction": [
-      "academy-story",
-      "survey-culture"
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "The grain going up hand to hand, with the other ship in back.",
+      "readingFlow": "The big loading scene, then the tall panel at the right, then left to right along the bottom.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Upper left, two-thirds of the page's width and nearly two-thirds of its height, running off the top and left edges."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right, a tall narrow panel beside it, shaped like the gap between the doors."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower left, close on the two faces."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, wider. The sack in the air breaks through its top edge."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1's balloons are at the top, over the hull. The tall panel has one balloon high and one low. The bottom panels keep theirs in the upper corners.",
+        "reservedZone": "The blue hull at the top of panel 1"
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Do you know who flies on your maps?"
+      },
+      {
+        "handle": "@starsplit.lorna.beck",
+        "text": "I know who buys them. It's mostly a broker. He sold one to the man loading that grain. It's going to a town the green doesn't reach."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Who else did he sell it to?"
+      },
+      {
+        "handle": "@starsplit.lorna.beck",
+        "text": "Somebody who won't say what he's hauling."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "That doesn't bother you?"
+      },
+      {
+        "handle": "@starsplit.lorna.beck",
+        "text": "The town got its grain."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Would you rather it didn't?"
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "I'd rather know who else is on the road."
+      }
     ],
-    "sceneId": "RFA_BB_I01_S05",
+    "directionInline": [
+      {
+        "text": "The sacks are plain cloth with green stripes and no lettering. The second ship shows no red marks and no Shard signs; the reader should be left wondering too."
+      }
+    ],
+    "continuityFrom": "RFA_BB_I01_P13"
+  },
+  {
+    "id": "RFA_BB_I01_P15",
     "unit": "PAGE",
     "issue": 1,
     "page": 15,
-    "title": "Who Bought the Route?",
-    "promptIncludeFactions": true
-  },
-  {
-    "id": "RFA_BB_I01_P16",
-    "summary": "The cadets watch an unscrupulous middleman make a route more profitable by stripping its age and provenance, revealing that information quality can be degraded deliberately without falsifying the coordinates themselves.",
-    "setting": "RFA_RouteExchange",
-    "region": "Verge",
+    "title": "The Corner",
+    "summary": "Desmond picks the map he'd fly. Camille sees that somebody has cut off the date.",
+    "setting": "RFA_SurveyDock",
+    "region": "Core",
     "factions": [
       "F_PrivateSurvey",
       "F_Trade"
     ],
     "characters": [
-      "C_jia_morgan",
-      "C_nia_voss",
-      "C_tomas_reed",
-      "C_elian_kade",
-      "C_rhea_calder"
+      "C_desmond_creel",
+      "C_camille_dupree",
+      "C_lorna_beck"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Direct continuation: the original private survey packet visibly contains survey date, repeat-pass count, vessel mass limits and provenance.",
-      "A broker reconstruction removes the timestamp and origin while leaving the attractive route coordinates intact.",
-      "Nia notices the missing fields first; Tomas compares the cleaned package to the original and looks more offended by the omission than by the sale.",
-      "Rhea watches the stripped package being offered at a higher price to several buyers."
-    ],
-    "dialogueInline": [
       {
-        "handle": "@starsplit.academy.nia.voss",
-        "text": "He changed the timestamp."
+        "panel": 1,
+        "action": "A broker's stall on the dock, hung with paper maps clipped to lines like washing. Desmond, at left, holds one up to the light and traces its curve with a finger, admiring it. Beck, at right, waits with her hands in her coat pockets. The broker, a thin man in a bright green vest, is busy with a customer at the back.",
+        "dialogueIndices": [
+          0
+        ]
       },
       {
-        "handle": "@starsplit.rhea.calder",
-        "text": "Worse."
+        "panel": 2,
+        "action": "Camille, at left, holds Desmond's map against another that's still on the line. The hanging one has a full corner with a small handwritten note. Desmond's has a clean slanted cut where that corner should be. Beck, at right, touches the place where the corner is missing.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
       },
       {
-        "handle": "@starsplit.rhea.calder",
-        "text": "He removed it."
+        "panel": 3,
+        "action": "Desmond, at left, looks at the map again, his pleasure gone. Beck, at right, looks out along the dock toward open space, and not at him.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
       },
       {
-        "handle": "@starsplit.academy.tomas.reed",
-        "text": "So the buyer cannot tell how old the route is."
-      },
-      {
-        "handle": "@starsplit.rhea.calder",
-        "text": "And pays more for confidence nobody earned."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Some brokers sell access."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Some sell ambiguity."
+        "panel": 4,
+        "action": "Only Desmond's hands, clipping the map back on the line among the others. Its cut corner shows against the light.",
+        "dialogueIndices": []
       }
     ],
-    "continuityFrom": "RFA_BB_I01_P15",
-    "direction": [
-      "academy-story",
-      "survey-culture"
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "The cut corner, first as evidence and then as a warning.",
+      "readingFlow": "Four upright panels read left to right, each hung a little lower than the last.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "First upright panel at the left, starting at the top edge and running two-thirds of the way down."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Second and widest panel, set a little lower, with the two map corners large at its center."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Third panel, set lower again, reaching the bottom margin."
+        },
+        {
+          "panel": 4,
+          "role": "quiet",
+          "scale": "small",
+          "placement": "Last panel, narrow, at far right, hung lowest. White space is left above it."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "above the narrow last panel",
+          "purpose": "a pause after Beck's last words"
+        }
+      ],
+      "lettering": {
+        "strategy": "Balloons go high in panels 1 and 2. In panel 3 Beck's long balloon has the lower half beside her. Panel 4 is silent.",
+        "reservedZone": "White page above the last panel"
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "This is one of yours, Captain. I'd fly this. It bends right where I'd bend."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "The corner's been cut off."
+      },
+      {
+        "handle": "@starsplit.lorna.beck",
+        "text": "That's where I write the date. The broker cuts it off. An old map sells better if you don't know it's old."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I thought it was new."
+      },
+      {
+        "handle": "@starsplit.lorna.beck",
+        "text": "You'd have paid extra, too. I went out looking for one of those pilots once. I found the ship."
+      }
     ],
-    "sceneId": "RFA_BB_I01_S05",
+    "directionInline": [
+      {
+        "text": "The maps are paper with inked curves. The handwriting is unreadable; no words or numbers can be made out."
+      }
+    ],
+    "continuityFrom": "RFA_BB_I01_P14"
+  },
+  {
+    "id": "RFA_BB_I01_P16",
     "unit": "PAGE",
     "issue": 1,
     "page": 16,
-    "title": "Selling Ambiguity"
+    "title": "The Burned Sensor",
+    "summary": "Sasaki shows them what turned the light red, and admits she never told the town.",
+    "setting": "RFA_SurveyDock",
+    "region": "Core",
+    "factions": [
+      "F_BHA",
+      "F_Verge"
+    ],
+    "characters": [
+      "C_joan_sasaki",
+      "C_desmond_creel",
+      "C_lorna_beck",
+      "C_camille_dupree"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "Large and close: Sasaki's open palm above a scratched workbench. In it lies a burned metal sensor no bigger than a thumb, a plain steel cylinder with one end blackened and split and two short bare wires. It's the part that lay on the rail this morning.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Around the workbench. Desmond, at left, has both hands on the edge of the bench. Sasaki, center, holds the sensor and looks at it as she explains. Beck, at right, leans on a toolbox with her arms crossed.",
+        "dialogueIndices": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Desmond, at left, stands very still, his eyes on Sasaki and nowhere else. Sasaki, at right, closes her fingers around the sensor. Between them, further back, Camille isn't looking at the sensor at all. She's watching Desmond.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Desmond at left and Sasaki at right, face to face across the bench. He hasn't moved. She looks straight back at him and doesn't make an excuse.",
+        "dialogueIndices": [
+          6,
+          7
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "quiet",
+      "visualPriority": "The small burned part in an open hand, and one young man who has gone still.",
+      "readingFlow": "The hand first, then three upright panels from left to right beneath it.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The upper two-fifths of the page, the hand nearly life-size, with the busy dock soft behind it."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Below at the left, upright."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Below at the center, upright and the widest of the three, with Camille in the gap between the other two."
+        },
+        {
+          "panel": 4,
+          "role": "quiet",
+          "scale": "small",
+          "placement": "Below at the right, upright and close, plain background."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1's balloon is at the left, clear of the hand. Keep the balloons in the lower panels at the top. Leave air around the last line.",
+        "reservedZone": "The left side of panel 1"
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.joan.sasaki",
+        "text": "This is out of the red light I showed you this morning. One sensor burned out. The others all said the road was fine."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "You knew that?"
+      },
+      {
+        "handle": "@starsplit.joan.sasaki",
+        "text": "I put it in a report. The report was supposed to stay in my office."
+      },
+      {
+        "handle": "@starsplit.lorna.beck",
+        "text": "The brokers had it the same day."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Did you tell the town?"
+      },
+      {
+        "handle": "@starsplit.joan.sasaki",
+        "text": "If I say it's only a sensor, people go. One day it won't be only a sensor."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "That isn't what I asked."
+      },
+      {
+        "handle": "@starsplit.joan.sasaki",
+        "text": "No. I didn't tell them."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "No one speaks to Desmond about how he's acting. Camille only notices."
+      }
+    ],
+    "continuityFrom": "RFA_BB_I01_P15"
   },
   {
     "id": "RFA_BB_I01_P17",
-    "summary": "A leaked BHA diagnostic demonstrates why internal harmonic data is so valuable: knowing that a red beacon reflects failed sensing rather than measured high tension changes the commercial risk calculation without restoring public certification.",
-    "setting": "RFA_RouteExchange",
-    "region": "Corridors",
-    "factions": [
-      "F_BHA",
-      "F_PrivateSurvey",
-      "F_Trade",
-      "F_Shards"
-    ],
-    "characters": [
-      "C_jia_morgan",
-      "C_nia_voss",
-      "C_tomas_reed",
-      "C_elian_kade",
-      "C_rhea_calder",
-      "C_miko_veyr"
-    ],
-    "panelPlan": [
-      "Direct continuation: Miko joins the exercise and loads a sanitized BHA incident record showing a public beacon red after primary detector failure while secondary field traces remain nominal.",
-      "The public-facing view contains only the red closure; a second internal layer reveals the sensor diagnosis and supporting measurements.",
-      "A simulated leak icon moves from the internal layer to a broker, then branches toward ordinary traders and Shard-linked buyers.",
-      "End on the cadets comparing the unchanged red public status to the suddenly valuable private knowledge."
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@starsplit.academy.elian.kade",
-        "text": "Public board says closed."
-      },
-      {
-        "handle": "@starsplit.academy.nia.voss",
-        "text": "Internal secondary says the field is nominal."
-      },
-      {
-        "handle": "@starsplit.miko.veyr",
-        "text": "Which is why that report stays inside BHA."
-      },
-      {
-        "handle": "@starsplit.rhea.calder",
-        "text": "Until somebody sells it."
-      },
-      {
-        "handle": "@starsplit.miko.veyr",
-        "text": "Or steals it."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Either way, the leak turns uncertainty into a market."
-      },
-      {
-        "handle": "@starsplit.academy.tomas.reed",
-        "text": "Still red, though."
-      },
-      {
-        "handle": "@starsplit.miko.veyr",
-        "text": "Still red."
-      }
-    ],
-    "continuityFrom": "RFA_BB_I01_P16",
-    "direction": [
-      "academy-story",
-      "survey-culture",
-      "beacon-rules"
-    ],
-    "sceneId": "RFA_BB_I01_S05",
     "unit": "PAGE",
     "issue": 1,
     "page": 17,
-    "title": "The Value of Why"
-  },
-  {
-    "id": "RFA_BB_I01_P18",
-    "summary": "Back in the strategic gallery, Jia corrects another color assumption: green belongs culturally to the Verge and ordinary connected life, not to the Fleet that maintains the network.",
-    "setting": "RFA_StrategyGallery",
-    "region": "Verge",
-    "factions": [
-      "F_Fleet",
-      "F_Verge",
-      "F_BHA"
-    ],
-    "characters": [
-      "C_jia_morgan",
-      "C_nia_voss",
-      "C_tomas_reed",
-      "C_elian_kade"
-    ],
-    "panelPlan": [
-      "New scene wide panel: a green corridor web connects working Verge ports, farms, markets and small habitats while blue-gold Fleet patrol and service markers sit over the network rather than replacing it.",
-      "Elian selects the green layer as if it were Fleet territory; Jia separates the blue-gold authority overlay from the green civilian network.",
-      "The map zooms into ordinary consequences: food pallets, passengers, medicine and family traffic moving because the route is open.",
-      "Close on Elian taking in the distinction between the institution and the life it supports."
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@starsplit.academy.elian.kade",
-        "text": "Green still isn't ours, is it?"
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "No. It never was."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Green is the Verge."
-      },
-      {
-        "handle": "@starsplit.academy.nia.voss",
-        "text": "The people who need the road."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Exactly."
-      },
-      {
-        "handle": "@starsplit.academy.tomas.reed",
-        "text": "Fleet is blue and gold."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Authority. Stewardship. Crown."
-      }
-    ],
-    "direction": [
-      "academy-story",
-      "color-grammar"
-    ],
-    "sceneId": "RFA_BB_I01_S06",
-    "unit": "PAGE",
-    "issue": 1,
-    "page": 18,
-    "title": "Green Is the Verge"
-  },
-  {
-    "id": "RFA_BB_I01_P19",
-    "summary": "The Crown metaphor becomes explicit: like King's Roads and Roman roads, corridor maintenance creates power because societies organize trade, relief and government around whoever can keep movement reliable.",
-    "setting": "RFA_StrategyGallery",
+    "title": "Green Is Freight",
+    "summary": "On the freight dock Sasaki tells them what green stands for. Camille asks Desmond when he was last home, and he goes to catch a crate that isn't falling.",
+    "setting": "RFA_FreightDock",
     "region": "Core",
     "factions": [
       "F_Fleet",
       "F_Verge"
     ],
     "characters": [
-      "C_jia_morgan",
-      "C_nia_voss",
-      "C_tomas_reed",
-      "C_elian_kade"
+      "C_camille_dupree",
+      "C_joan_sasaki",
+      "C_desmond_creel"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Direct continuation: Elian overlays Fleet logistics, relief timing and patrol reach on the same green civilian routes, showing how much institutional action follows the network.",
-      "A restrained historical teaching graphic briefly evokes an old terrestrial royal road and Roman road network as analogy, integrated into the gallery projection rather than becoming a separate textbook page.",
-      "Tomas notices maintenance depots and repair crews hidden beneath the strategic overlay while Elian watches political reach expand with the roads.",
-      "Jia returns the display to the present network, leaving the Crown marks visibly dependent on the underlying green routes."
+      {
+        "panel": 1,
+        "action": "The freight dock, bright and crowded. The Verdant Tides, a green Verge freighter, is moored along the whole length of it: a long pale hull with deep green panels, blue tanks and a glass section full of young trees. In front of it are trays of seedlings, stacked green crates, and families with bags. Camille, at left, carries a coil of cable and stares around her. Sasaki, center, carries her tool case and nods toward a mother and two children in the crowd. Desmond, at right, has a toolbox on his shoulder. A small yellow repair ship waits at the far end.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Camille, at left, turns to Desmond with a friendly question. Desmond, at right, has already looked away from her, toward a tall stack of crates.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Desmond, at left, has put down his toolbox and set his shoulder under the corner of the top crate. The crate sits square on its stack and was never going to fall. A dockworker beside it looks puzzled. Camille, at right, stands with the cable in her arms, watching him, not fooled.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
+      }
     ],
+    "pageLayout": {
+      "composition": "splash-with-insets",
+      "visualPriority": "A whole dock of farms, freight and families in front of one huge ship.",
+      "readingFlow": "Along the ship from left to right through the crowd, then down the two insets.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Full page. The ship runs back from the upper right corner to the left on a long diagonal, and the crowd fills the middle. The two insets cover only plain floor."
+        },
+        {
+          "panel": 2,
+          "role": "inset",
+          "scale": "small",
+          "placement": "Bottom left, a small wide panel.",
+          "insetOf": 1
+        },
+        {
+          "panel": 3,
+          "role": "inset",
+          "scale": "medium",
+          "placement": "Bottom right, taller than the first and rising into the crowd.",
+          "insetOf": 1
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "upper left, above the crowd",
+          "purpose": "Camille's remark and Sasaki's longer reply"
+        }
+      ],
+      "lettering": {
+        "strategy": "The two opening balloons go in the open air above the crowd at left. The insets hold short balloons along their tops.",
+        "reservedZone": "High open air at the left, under the dock roof"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.academy.elian.kade",
-        "text": "King's Road."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Everything on this dock is green. I thought the Fleet was blue and gold."
       },
       {
-        "handle": "@starsplit.jia.morgan",
-        "text": "That is the old analogy."
+        "handle": "@starsplit.joan.sasaki",
+        "text": "It is. Green is farms and freight and people going to see their mothers. Most of that's out in the Verge, at the far end of the roads."
       },
       {
-        "handle": "@starsplit.academy.tomas.reed",
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "That's you, Desmond. When were you last home?"
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "That crate's going to fall."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "You didn't answer me."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "It's a heavy crate."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "Follow the reference plate for the ship. No name is painted large on it; any marks are too small to read."
+      },
+      {
+        "text": "Green is the common note, but skin, clothes, fruit, bags and toys are every color."
+      }
+    ]
+  },
+  {
+    "id": "RFA_BB_I01_P18",
+    "unit": "PAGE",
+    "issue": 1,
+    "page": 18,
+    "title": "The Road Crew",
+    "summary": "Crammed into a repair ship, they argue about who the road belongs to. The technician has her own view.",
+    "setting": "RFA_RepairShip",
+    "region": "Corridors",
+    "factions": [
+      "F_Fleet",
+      "F_BHA",
+      "F_Verge"
+    ],
+    "characters": [
+      "C_camille_dupree",
+      "C_desmond_creel",
+      "C_joan_sasaki"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "The narrow cabin of the yellow repair ship, seen from the back toward the front glass. Beyond the glass a row of green lights leads away through black space. Spare parts are strapped to every wall. Camille, at left, has one arm in a white-and-blue space suit and gestures with the empty sleeve. Desmond, at right, hops on one foot, pulling up the legs of his suit, and grins at her.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Camille, at left, chin up, does up her collar as she says something she's proud of. Sasaki, at right, already suited to the neck, checks the clip on Camille's safety line and answers without looking up.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "The technician, a stocky woman in her forties with short sandy hair under a blue knit cap and yellow coveralls, is wedged at left between two crates of spare parts with her boots up on the opposite wall. Sasaki, at right, tucks a helmet under her arm and gives her a dry sideways look.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "asymmetric",
+      "visualPriority": "The cramped cabin and the bright row of green lights ahead.",
+      "readingFlow": "The deep view down the cabin, then the two panels down the right side.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Left three-fifths of the page, full height, looking down the length of the cabin so the walls close in toward the small bright glass at the upper center."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Upper right, a tight two-shot."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right. The technician's boots push out over the edge into panel 1."
+        }
+      ],
+      "lettering": {
+        "strategy": "In panel 1 the first balloon is at upper left and the second lower at right. The right-hand panels have balloons at the top, with Sasaki's last remark low.",
+        "reservedZone": "The cabin ceiling at the top left"
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "We keep the roads open. Don't we get to say who uses them?"
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Say that on a dock in the Verge. I'll hold your coat."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
         "text": "All roads lead to Rome."
       },
       {
-        "handle": "@starsplit.jia.morgan",
+        "handle": "@starsplit.joan.sasaki",
         "text": "And everyone remembers Rome."
       },
       {
-        "handle": "@starsplit.academy.tomas.reed",
+        "speaker": "TECHNICIAN",
         "text": "Nobody remembers the road crew."
       },
       {
-        "handle": "@starsplit.academy.elian.kade",
-        "text": "Whoever controls movement holds power."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Yes."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Which is why maintenance becomes political whether you want it to or not."
+        "handle": "@starsplit.joan.sasaki",
+        "text": "They remember who can close the road. I get the mail."
       }
     ],
-    "continuityFrom": "RFA_BB_I01_P18",
-    "direction": [
-      "academy-story",
-      "color-grammar"
+    "directionInline": [
+      {
+        "text": "On this page Desmond and Camille are changing from their uniforms into white space suits with blue shoulders. Sasaki's suit is white and gray with yellow gloves."
+      }
     ],
-    "sceneId": "RFA_BB_I01_S06",
+    "continuityFrom": "RFA_BB_I01_P17"
+  },
+  {
+    "id": "RFA_BB_I01_P19",
     "unit": "PAGE",
     "issue": 1,
     "page": 19,
-    "title": "The King's Road"
-  },
-  {
-    "id": "RFA_BB_I01_P20",
-    "summary": "Bright-red Shard space appears where public certainty fails: red and unmarked routes weaken Fleet control, and hostile actors can gain leverage simply by forcing a route outside safe certification.",
-    "setting": "RFA_StrategyGallery",
+    "title": "Other Ways Through",
+    "summary": "Clipped to a working beacon, they find red paint where a Shard ship scraped by. Desmond knows more about it than he was taught.",
+    "setting": "RFA_BeaconExterior",
     "region": "Corridors",
     "factions": [
       "F_Fleet",
@@ -1219,544 +2254,835 @@
       "F_Verge"
     ],
     "characters": [
-      "C_jia_morgan",
-      "C_nia_voss",
-      "C_tomas_reed",
-      "C_elian_kade",
-      "C_miko_veyr"
+      "C_camille_dupree",
+      "C_joan_sasaki",
+      "C_desmond_creel"
     ],
+    "promptPanelMode": "clean",
     "panelPlan": [
-      "Direct continuation: bright-red Shard routes and unmarked private traces appear beyond or between the green public chains, especially in sparsely patrolled regions.",
-      "A modeled local disturbance raises tension around one public spine until its beacon status turns red; the Shard force never needs to occupy the beacon itself.",
-      "Nearby Verge traffic backs away from the red route while alternate unmarked movement continues outside Fleet visibility.",
-      "Miko and Jia stand on opposite sides of the same map: technical closure and political consequence shown simultaneously."
-    ],
-    "dialogueInline": [
       {
-        "handle": "@starsplit.academy.nia.voss",
-        "text": "Bright red is Shard."
+        "panel": 1,
+        "action": "Outside in open space, on the side of a working beacon with its green light burning above. A long bright-red smear of paint runs down the dented metal. Camille, at left, clipped to a rung, lays her glove in the dent. The technician, at right, in a yellow space suit, hangs by one line and looks it over calmly. Sasaki and Desmond are higher up, small. Far below is a green-and-brown farm world.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
       },
       {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Fracture from the public network."
+        "panel": 2,
+        "action": "Sasaki, inside her helmet, points out past the last green light into empty dark.",
+        "dialogueIndices": [
+          2
+        ]
       },
       {
-        "handle": "@starsplit.academy.elian.kade",
-        "text": "They benefit when our routes go red."
+        "panel": 3,
+        "action": "Camille, at left, clings to the rung and frowns, working it out. Desmond, at right, hangs easily from his line with one hand, looking not at her but down at the farm world.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
       },
       {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Or when nobody certifies the route at all."
-      },
-      {
-        "handle": "@starsplit.academy.tomas.reed",
-        "text": "They can force one red?"
-      },
-      {
-        "handle": "@starsplit.miko.veyr",
-        "text": "If they disturb the local field enough."
-      },
-      {
-        "handle": "@starsplit.miko.veyr",
-        "text": "Easier where nobody is patrolling."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "They do not always have to take the road."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Sometimes they only have to make us stop using it."
+        "panel": 4,
+        "action": "The technician, at left, reaches out a hand without looking up from an open panel. Desmond, at right, already has the wrench out and is putting it in her glove.",
+        "dialogueIndices": [
+          5
+        ]
       }
     ],
-    "continuityFrom": "RFA_BB_I01_P19",
-    "direction": [
-      "academy-story",
-      "color-grammar",
-      "beacon-rules"
+    "pageLayout": {
+      "composition": "open",
+      "visualPriority": "The red scrape down the side of the beacon, and all the empty space around it.",
+      "readingFlow": "Down the red smear, across to Sasaki at the left, then the two panels on the right.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The upper three-fifths of the page, no frame, black space running off the top and sides. The beacon leans diagonally from lower left to upper right with the red smear along it."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Lower left, a narrow upright panel."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, a wide panel level with the top of panel 2."
+        },
+        {
+          "panel": 4,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Bottom right, a low panel under panel 3, close on the hands and the wrench."
+        }
+      ],
+      "lettering": {
+        "strategy": "Balloons in panel 1 sit in the black at upper left and lower right, off the red smear. Sasaki's long balloon fills the top half of her panel.",
+        "reservedZone": "Black space at the upper left"
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Something hit this."
+      },
+      {
+        "speaker": "TECHNICIAN",
+        "text": "A Shard ship scraped it, going by."
+      },
+      {
+        "handle": "@starsplit.joan.sasaki",
+        "text": "Shards live out past where the green stops, and they don't take orders from us. If they stir up the calm close to a beacon, the light goes red."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "That closes the road for them, too."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "They don't need the road. They know other ways through. All they have to do is make us stop using it."
+      },
+      {
+        "speaker": "TECHNICIAN",
+        "text": "Can one of you pass me that wrench?"
+      }
     ],
-    "sceneId": "RFA_BB_I01_S06",
+    "directionInline": [
+      {
+        "text": "Everyone is in a space suit with a clear helmet, faces easy to see: Desmond, Camille and Sasaki in white, the technician in yellow. Every person is clipped on by a visible line."
+      },
+      {
+        "text": "No Shard ship is shown. The bright red is paint."
+      }
+    ],
+    "continuityFrom": "RFA_BB_I01_P18"
+  },
+  {
+    "id": "RFA_BB_I01_P20",
     "unit": "PAGE",
     "issue": 1,
     "page": 20,
-    "title": "Make the Road Red",
-    "promptIncludeFactions": true
+    "title": "Your Command",
+    "summary": "The convoy from this morning, as an exercise. Camille has the chair, and for once Desmond has no opinion.",
+    "setting": "RFA_SimBridge",
+    "region": "Core",
+    "factions": [
+      "F_Fleet",
+      "F_BHA",
+      "F_Verge",
+      "F_PrivateSurvey",
+      "F_Shards"
+    ],
+    "characters": [
+      "C_joan_sasaki",
+      "C_camille_dupree",
+      "C_lorna_beck",
+      "C_desmond_creel"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "The practice bridge. Across the big front display runs the road: a row of green lights, one of them red, nine white ships stopped before it, and at the far end one small white light for the town. Sasaki, at left, stands beside the middle chair and gives Camille her orders. Camille, in the middle chair, sits up straight. Desmond is at the pilot's seat in front, his back to us. Beck leans on the chart table behind the chair, at right.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "At the chart table, Sasaki, close, puts one finger on her own printed report and slides it aside, toward the edge.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Beck, at left, has spread her own paper map on the table and traces a curve around the straight road. Camille, center, twists around in her chair and points up at the display, where a blurred bright-red speck hangs beside a thin purple line. Sasaki, at right, frowns at it.",
+        "dialogueIndices": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "From in front of the pilot's seat. Desmond, large at left, faces us with both hands flat on his knees, his eyes on the small white light we can see reflected in them. Behind him Camille leans out of the chair toward his back, waiting for the argument. She's soft in the distance, at right.",
+        "dialogueIndices": [
+          6,
+          7
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "grid",
+      "visualPriority": "The whole problem on the display in panel 1, answered by Desmond's flat hands in panel 4.",
+      "readingFlow": "Two columns with uneven breaks: upper left, upper right, lower left, lower right.",
+      "primaryPanel": 4,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "large",
+          "placement": "Upper left, tall, three-fifths of the page height, so the display towers over the people."
+        },
+        {
+          "panel": 2,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Upper right, short, no more than a quarter of the height."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left, short, below panel 1."
+        },
+        {
+          "panel": 4,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Lower right, tall, rising past the middle of the page beside panel 1, close enough to read his hands and his face."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1's two balloons go at the top left and at right beside Camille. In panel 4 her line is at upper right and his is low, near his hands.",
+        "reservedZone": "Dark display space at the top of panel 1"
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.joan.sasaki",
+        "text": "Here's the convoy from this morning. Ms. Dupree, you're in command. The town has six hours of medicine left."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "The light's red, and it's only a burned-out sensor."
+      },
+      {
+        "handle": "@starsplit.joan.sasaki",
+        "text": "That's from my report. It won't tell you what the road's doing now."
+      },
+      {
+        "handle": "@starsplit.lorna.beck",
+        "text": "There's my way around. It takes four hours. I flew it the day before yesterday."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Is that a Shard ship next to it?"
+      },
+      {
+        "handle": "@starsplit.joan.sasaki",
+        "text": "Maybe. We couldn't tell."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Desmond? You've argued with me all day."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I'll fly whatever you pick."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "Read in order 1, 2, 3, 4: keep the gutter under panel 1 lower than the gutter under panel 2 so the four panels turn like a pinwheel."
+      },
+      {
+        "text": "The only big screen is the front display. It shows lights, small ships and one purple line, with no words or numbers."
+      }
+    ]
   },
   {
     "id": "RFA_BB_I01_P21",
-    "summary": "A ship-lineup exercise completes the color grammar: survey purple, subtle-cyan blockade runners, yellow maintenance/science craft, dark-purple/gold Tempest and deep-crimson Fleet protectors all express different relationships to the corridor network.",
-    "setting": "RFA_StrategyGallery",
-    "region": "Corridors",
-    "factions": [
-      "F_Fleet",
-      "F_PrivateSurvey",
-      "F_BlockadeRunner",
-      "F_Tempest",
-      "F_Crimson",
-      "F_Shards"
-    ],
-    "characters": [
-      "C_jia_morgan",
-      "C_nia_voss",
-      "C_tomas_reed",
-      "C_elian_kade",
-      "C_rhea_calder",
-      "C_miko_veyr"
-    ],
-    "panelPlan": [
-      {
-        "text": "Panel 1 — LARGE WIDE in-world lineup built inside the strategic gallery, not a detached poster: a GREEN colony/ecology ship in the Verdant Tides tradition near civilian route traffic; PURPLE survey craft at the edge of mapped space; a blockade runner with only SUBTLE CYAN accents; YELLOW maintenance/geology craft servicing infrastructure; DARK-PURPLE-AND-GOLD Tempest beyond ordinary corridor protection; and DEEP-CRIMSON Fleet heavy protection with gold registry."
-      },
-      {
-        "text": "Panel 2 — Rhea stands beside the purple survey silhouette while Miko points out yellow service craft. The cadets connect color to function and relationship rather than simple faction ownership."
-      },
-      {
-        "text": "Panel 3 — Elian compares dark-purple/gold Tempest and deep-crimson Fleet ships to BRIGHT-RED Shard craft farther out. Fleet crown/registry cues keep Crimson visibly distinct and fully aligned."
-      },
-      {
-        "text": "Panel 4 — FINAL WIDE. The palette sits around the green public network: civilian life and ecology in green, stewardship in blue/gold/white, specialist work at the margins in purple/cyan/yellow, protective force in Tempest/Crimson, and fracture in bright red."
-      }
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@starsplit.academy.nia.voss",
-        "text": "Green ships too?"
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Colony and ecology work. Verdant Tides tradition."
-      },
-      {
-        "handle": "@starsplit.rhea.calder",
-        "text": "Purple goes where green has not been proven yet."
-      },
-      {
-        "handle": "@starsplit.academy.tomas.reed",
-        "text": "Yellow is work."
-      },
-      {
-        "handle": "@starsplit.miko.veyr",
-        "text": "Usually the expensive kind."
-      },
-      {
-        "handle": "@starsplit.academy.elian.kade",
-        "text": "And cyan?"
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "A sharpened echo of proto-Fleet navigation. Blockade runners are built around getting through."
-      },
-      {
-        "handle": "@starsplit.academy.elian.kade",
-        "text": "Tempest and Crimson are both Fleet."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Both Fleet. Tempest patrols the margins. Crimson protects like it expects a fight."
-      }
-    ],
-    "continuityFrom": "RFA_BB_I01_P20",
-    "direction": [
-      "academy-story",
-      "color-grammar"
-    ],
-    "directionInline": [
-      {
-        "text": "Crimson must read as a present-era allied Fleet formation: deep institutional red plus gold registry, not bright Shard red, and no sinister lighting or traitor staging."
-      }
-    ],
-    "sceneId": "RFA_BB_I01_S06",
     "unit": "PAGE",
     "issue": 1,
     "page": 21,
-    "title": "Colors at the Margin"
+    "title": "A Better Map",
+    "summary": "Camille asks Desmond outright. He tells her about the half doses, and she stops trying to choose between two bad maps.",
+    "setting": "RFA_SimBridge",
+    "region": "Core",
+    "factions": [
+      "F_Fleet",
+      "F_BHA",
+      "F_Verge",
+      "F_PrivateSurvey"
+    ],
+    "characters": [
+      "C_camille_dupree",
+      "C_desmond_creel",
+      "C_lorna_beck",
+      "C_joan_sasaki"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "Camille, at left, has left the middle chair and is coming around the pilot's seat to see his face. Desmond, at right, keeps his hands on his knees and his eyes ahead.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Camille, at left, has crouched beside the seat so she's level with him. Desmond, at right, large, still looks past her at the town's small white light, which shines on his face. He says it quietly.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Close on Camille, at left, searching his face. She has understood that he knows something. Desmond, at right in profile, doesn't turn.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "At the chart table, with the two paper maps lying side by side on it. Beck, at left, has her hand on her own map. Sasaki, at right, stands with her hands behind her back, not giving an inch.",
+        "dialogueIndices": [
+          6,
+          7
+        ]
+      },
+      {
+        "panel": 5,
+        "action": "Camille on her feet at the front of the bridge, standing straight, her back to the chart table and both maps, her face lit and decided. Beck and Sasaki are small behind her, looking up from the table.",
+        "dialogueIndices": [
+          8
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "quiet",
+      "visualPriority": "What Desmond tells her in panel 2, and Camille standing up because of it.",
+      "readingFlow": "A low panel across the top, two side by side in the middle, then left to right along the bottom.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Across the top, low and wide."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Middle left, two-thirds of the width and the tallest panel on the page."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Middle right, narrow and close."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower left."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Lower right, tall. Its top edge rises above panel 4 so Camille stands higher than the two behind her."
+        }
+      ],
+      "lettering": {
+        "strategy": "Desmond's long balloon has the dark space beside his head in panel 2, on the side away from Camille. The last panel has one balloon at the top.",
+        "reservedZone": "Dark bridge wall at the right of panel 2"
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "You've got an opinion about everything. Would you go?"
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Don't ask me this one."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "I'm asking. We've got six hours."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "You don't. They started giving half doses as soon as that light went red. You can see the light from the dock."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "That isn't in anything we were given."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "It wouldn't be."
+      },
+      {
+        "handle": "@starsplit.lorna.beck",
+        "text": "I'd fly my road myself. I wouldn't send nine ships down it on my word."
+      },
+      {
+        "handle": "@starsplit.joan.sasaki",
+        "text": "And I won't turn that light green for you."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "I keep trying to pick one of these maps. Let's go and get a better one."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "The red light is still red on the front display. Desmond never looks at Camille on this page."
+      }
+    ],
+    "continuityFrom": "RFA_BB_I01_P20"
   },
   {
     "id": "RFA_BB_I01_P22",
-    "summary": "The final bridge exercise combines every layer: a Verge medical convoy faces a red public beacon caused by sensor failure, a recent private bypass, leaked BHA diagnostics and possible Shard activity.",
-    "setting": "RFA_SimBridge",
-    "region": "Corridors",
-    "factions": [
-      "F_Fleet",
-      "F_BHA",
-      "F_Verge",
-      "F_PrivateSurvey",
-      "F_Trade",
-      "F_Shards"
-    ],
-    "characters": [
-      "C_jia_morgan",
-      "C_nia_voss",
-      "C_tomas_reed",
-      "C_elian_kade",
-      "C_rhea_calder",
-      "C_miko_veyr"
-    ],
-    "panelPlan": [
-      "New scene establishing panel: the cadets take navigation, engineering and command stations while Jia, Rhea and Miko stand behind them as evaluators rather than operators.",
-      "The shared display presents a Verge medical convoy holding at a red public beacon; diagnostics identify primary sensor failure, but only through an unauthorized leaked BHA layer.",
-      "A private bypass appears nearby with thirty-six-hour-old repeated survey data purchased through a broker; a faint Shard contact is reported near the margin but not confirmed.",
-      "A countdown on medical delivery urgency begins while Jia removes herself from the decision."
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "You are the duty watch."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Move the medicine."
-      },
-      {
-        "handle": "@starsplit.academy.nia.voss",
-        "text": "Public route red."
-      },
-      {
-        "handle": "@starsplit.academy.tomas.reed",
-        "text": "Sensor failure, not a measured field excursion."
-      },
-      {
-        "handle": "@starsplit.miko.veyr",
-        "text": "According to a report you were not supposed to have."
-      },
-      {
-        "handle": "@starsplit.rhea.calder",
-        "text": "Private bypass is thirty-six hours old. Repeated twice."
-      },
-      {
-        "handle": "@starsplit.academy.elian.kade",
-        "text": "Shard contact?"
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Unconfirmed."
-      }
-    ],
-    "direction": [
-      "academy-story",
-      "corridor-physics",
-      "beacon-rules",
-      "survey-culture"
-    ],
-    "sceneId": "RFA_BB_I01_S07",
     "unit": "PAGE",
     "issue": 1,
     "page": 22,
-    "title": "Duty Watch"
+    "title": "Go and Look",
+    "summary": "Camille holds the ships and sends everyone out to find out. The new sensor goes in, the light turns green, and nine ships go through without asking.",
+    "setting": "RFA_SimBridge",
+    "region": "Core",
+    "factions": [
+      "F_Fleet",
+      "F_BHA",
+      "F_Verge",
+      "F_PrivateSurvey",
+      "F_Shards",
+      "F_Tempest",
+      "F_Crimson"
+    ],
+    "characters": [
+      "C_camille_dupree",
+      "C_desmond_creel",
+      "C_lorna_beck",
+      "C_joan_sasaki"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "Camille, at left, points and gives orders from the front of the bridge. Desmond, at right, is already out of the pilot's seat and halfway to the door, pulling his jacket on.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "What the exercise shows: a yellow repair ship pulled up against the red-lit beacon, with two tiny figures in space suits at its open side. Along the lower edge runs a plain status bar with the medicine warning.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "What the exercise shows: a dark purple and gold patrol ship heads off into the dark, while a deep crimson and gold escort ship stands guard beside the nine waiting white ships.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 4,
+        "action": "What the exercise shows: a small purple survey ship turns around hard in a road that has shrunk to barely its own length, the gray storm tight on both sides and scraping its wingtip. Set into the corner, Desmond in the practice cockpit, both hands on the controls, calls back.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 5,
+        "action": "On the bridge. Beck, at left, stares at the front display and slowly folds up her map. Sasaki, at right, looks up from the station and gives a short nod. Green light has just come up on both faces.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
+      },
+      {
+        "panel": 6,
+        "action": "All nine white ships stream in under the beacon, its light now green, toward the small white light of the town. Camille, at left, and Sasaki, at right, stand small in front of the display with their backs to us, watching them go.",
+        "dialogueIndices": [
+          6,
+          7
+        ]
+      }
+    ],
+    "pageLayout": {
+      "composition": "montage",
+      "visualPriority": "Nine ships going in under the green at the foot of the page.",
+      "readingFlow": "Orders at the top, then left to right through the exercise in the middle, then the bridge and the ships.",
+      "primaryPanel": 6,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top left, two-thirds of the width. Desmond's trailing foot breaks out through the right edge."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Top right, narrow and upright."
+        },
+        {
+          "panel": 3,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Middle left, a slanted panel leaning in the direction the ships fly."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Middle center, the largest of the middle three, its two long sides squeezing in toward the ship."
+        },
+        {
+          "panel": 5,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Middle right, close on the two faces."
+        },
+        {
+          "panel": 6,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The lower two-fifths of the page, running off both sides and the bottom."
+        }
+      ],
+      "lettering": {
+        "strategy": "Camille's orders sit above her in panel 1, with Desmond's two words by the door. Panel 3 is silent. In panel 6 the two balloons are at upper left and right, off the ships and the green light.",
+        "reservedZone": "Dark space along the top of panel 6"
+      }
+    },
+    "dialogueInline": [
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "The convoy stays put. Get a repair crew to that beacon, leave an escort with the ships, and send a patrol after that Shard. I need Captain Beck's road flown again."
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I'm going."
+      },
+      {
+        "speaker": "DISPLAY",
+        "text": "MEDICINE LEFT: TWO HOURS"
+      },
+      {
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "Captain, your road's closed up. I barely got turned around."
+      },
+      {
+        "handle": "@starsplit.lorna.beck",
+        "text": "It was fine the day before yesterday."
+      },
+      {
+        "handle": "@starsplit.joan.sasaki",
+        "text": "The new sensor's in, and it agrees with the others. Now it's green."
+      },
+      {
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "The ships just went. They didn't even ask."
+      },
+      {
+        "handle": "@starsplit.joan.sasaki",
+        "text": "They never do. They build their whole lives on that light."
+      }
+    ],
+    "directionInline": [
+      {
+        "text": "The only lettering in the art is the status bar in panel 2, exactly as scripted."
+      },
+      {
+        "text": "The crimson escort is deep red with gold and clearly on the convoy's side. It isn't the bright red of the Shards. The patrol and escort never overlap the convoy's path."
+      },
+      {
+        "text": "Exactly nine ships. All nine are in view in panel 3 and panel 6."
+      }
+    ],
+    "continuityFrom": "RFA_BB_I01_P21"
   },
   {
     "id": "RFA_BB_I01_P23",
-    "summary": "Every available answer is partly defensible, forcing the cadets to distinguish evidence, certification and urgency instead of treating any one data source as permission.",
-    "setting": "RFA_SimBridge",
-    "region": "Corridors",
-    "factions": [
-      "F_Fleet",
-      "F_BHA",
-      "F_Verge",
-      "F_PrivateSurvey",
-      "F_Shards"
-    ],
-    "characters": [
-      "C_jia_morgan",
-      "C_nia_voss",
-      "C_tomas_reed",
-      "C_elian_kade",
-      "C_rhea_calder",
-      "C_miko_veyr"
-    ],
-    "panelPlan": [
-      "Direct continuation: Nia highlights the red public spine and proposes using secondary data; Miko leaves the red status unchanged.",
-      "Tomas highlights the old sensor fault and maintenance requirements while the medical clock continues to run.",
-      "Rhea opens the private bypass packet, showing its repeated passes and age without pretending it is public certification.",
-      "Elian studies the unconfirmed Shard contact and the available Fleet assets, then turns from choosing a route to choosing a response package."
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@starsplit.academy.nia.voss",
-        "text": "We can ride the public spine on the secondary data."
-      },
-      {
-        "handle": "@starsplit.miko.veyr",
-        "text": "You can."
-      },
-      {
-        "handle": "@starsplit.miko.veyr",
-        "text": "You cannot call it certified."
-      },
-      {
-        "handle": "@starsplit.academy.tomas.reed",
-        "text": "Private bypass is older."
-      },
-      {
-        "handle": "@starsplit.rhea.calder",
-        "text": "And independently repeated."
-      },
-      {
-        "handle": "@starsplit.academy.elian.kade",
-        "text": "And brokered."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Decision."
-      },
-      {
-        "handle": "@starsplit.academy.elian.kade",
-        "text": "Stop choosing between two bad maps."
-      }
-    ],
-    "continuityFrom": "RFA_BB_I01_P22",
-    "direction": [
-      "academy-story",
-      "beacon-rules",
-      "survey-culture"
-    ],
-    "sceneId": "RFA_BB_I01_S07",
     "unit": "PAGE",
     "issue": 1,
     "page": 23,
-    "title": "Two Bad Maps"
-  },
-  {
-    "id": "RFA_BB_I01_P24",
-    "summary": "The cadets solve the exercise as stewards rather than owners: hold the convoy briefly, verify the route, repair the beacon and protect the margin so a green status means something when traffic moves again.",
-    "setting": "RFA_SimBridge",
-    "region": "Corridors",
-    "factions": [
-      "F_Fleet",
-      "F_BHA",
-      "F_Verge",
-      "F_PrivateSurvey",
-      "F_Tempest",
-      "F_Crimson",
-      "F_Shards"
-    ],
-    "characters": [
-      "C_jia_morgan",
-      "C_nia_voss",
-      "C_tomas_reed",
-      "C_elian_kade",
-      "C_rhea_calder",
-      "C_miko_veyr"
-    ],
-    "panelPlan": [
-      "Direct continuation: Elian assigns a yellow maintenance tender to the failed beacon while Nia sends a purple survey craft to re-run the bypass and Tomas packages the secondary BHA measurements for comparison.",
-      "A dark-purple/gold Tempest patrol moves to the uncertain margin while a deep-crimson Fleet escort stays with the vulnerable medical convoy; both are visibly allied and task-specific.",
-      "Fresh survey returns, the beacon sensor is restored, and the route status moves from red through verification to green based on new evidence rather than narrative convenience.",
-      "Final wide panel: the medical convoy enters the green corridor toward a Verge settlement while Fleet ships remain outside the civilian traffic stream, supporting rather than visually possessing it."
-    ],
-    "dialogueInline": [
-      {
-        "handle": "@starsplit.academy.elian.kade",
-        "text": "Hold the convoy."
-      },
-      {
-        "handle": "@starsplit.academy.elian.kade",
-        "text": "Maintenance to the beacon. Survey the bypass again. Tempest checks the margin."
-      },
-      {
-        "handle": "@starsplit.academy.nia.voss",
-        "text": "Crimson stays with the convoy."
-      },
-      {
-        "handle": "@starsplit.academy.tomas.reed",
-        "text": "And we compare fresh survey against the secondary BHA channels."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "What did you control?"
-      },
-      {
-        "handle": "@starsplit.academy.elian.kade",
-        "text": "Not the road."
-      },
-      {
-        "handle": "@starsplit.academy.nia.voss",
-        "text": "But if we say it is green, people build their lives on that."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "That is the job."
-      }
-    ],
-    "continuityFrom": "RFA_BB_I01_P23",
-    "direction": [
-      "academy-story",
-      "beacon-rules",
-      "survey-culture",
-      "color-grammar"
-    ],
-    "sceneId": "RFA_BB_I01_S07",
-    "unit": "PAGE",
-    "issue": 1,
-    "page": 24,
-    "title": "That Is the Job"
-  },
-  {
-    "id": "RFA_BB_I01_P25",
-    "unit": "PAGE",
-    "issue": 1,
-    "page": 25,
-    "title": "One Hard Part",
+    "title": "She Was on the Dock",
+    "summary": "At the glass, Desmond tells Camille whose town it was.",
     "setting": "RFA_ObservationGallery",
     "region": "Core",
     "factions": [
-      "F_Fleet"
+      "F_Fleet",
+      "F_Verge"
     ],
     "characters": [
-      "C_jia_morgan",
-      "C_nia_voss",
-      "C_tomas_reed",
-      "C_elian_kade"
+      "C_camille_dupree",
+      "C_desmond_creel",
+      "C_joan_sasaki"
     ],
-    "summary": "After the exercise, Jia lets the cadets reduce the day's lesson to one sentence, then reveals the next limit of ordinary corridor logic: places where the reference frame itself stops behaving.",
+    "promptPanelMode": "clean",
     "panelPlan": [
       {
-        "text": "Panel 1 — WIDE. Jia and the three cadets walk through the Academy observation gallery while ordinary Core traffic follows familiar green routes beyond the glass."
+        "panel": 1,
+        "action": "The long gallery in the evening, one side of it all glass. Outside, the real road runs off in a row of green lights with small ships moving along it. Camille, at left, and Desmond, at right, stand close to the glass, shoulder to shoulder and small in the tall room. Sasaki comes along behind with her tool case, a few steps back.",
+        "dialogueIndices": [
+          0,
+          1,
+          2
+        ]
       },
       {
-        "text": "Panel 2 — Tomas looks back at the route display from the simulation; the repaired beacon is green again."
+        "panel": 2,
+        "action": "Desmond, at right, keeps his eyes on the road outside and tells her. Camille, at left, has turned all the way around to him, with one hand flat on the glass. Behind them Sasaki has stopped where she is. She has heard.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
       },
       {
-        "text": "Panel 3 — Jia changes one distant section of the display from a clean corridor map to a restrained Mirrorfold training image where distance, direction and repeated geometry no longer agree. Do not invent new mechanics beyond established Mirrorfold visual canon."
+        "panel": 3,
+        "action": "Desmond, turning at last to face Camille, open and a little ashamed. The green lights are reflected in the glass beside him.",
+        "dialogueIndices": [
+          5
+        ]
       },
       {
-        "text": "Panel 4 — Nia and Elian stop. Jia keeps walking, leaving them to follow."
-      },
-      {
-        "text": "Panel 5 — FINAL WIDE. The normal green network remains dominant in the foreground; the Mirrorfold problem sits beyond it as the next course of study."
+        "panel": 4,
+        "action": "Camille, at left, asks gently. Desmond, at right, lets out half a laugh and leans his forehead near the glass.",
+        "dialogueIndices": [
+          6,
+          7
+        ]
       }
     ],
+    "pageLayout": {
+      "composition": "vertical",
+      "visualPriority": "Desmond telling her, with Sasaki stopped behind them.",
+      "readingFlow": "The tall view of the gallery, then the tall center panel, then down the right side.",
+      "primaryPanel": 2,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Tall narrow panel at the left, full height, with the glass rising the whole way up and the people at its foot."
+        },
+        {
+          "panel": 2,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "Tall wide panel at the center, about half the page width and the full height, drawn close."
+        },
+        {
+          "panel": 3,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Right column, upper half."
+        },
+        {
+          "panel": 4,
+          "role": "quiet",
+          "scale": "small",
+          "placement": "Right column, lower half."
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 1's three balloons step down the dark glass above the people. In panel 2 Desmond's line is high at right and Camille's is low at left, with Sasaki clear between them.",
+        "reservedZone": "The tall glass in panel 1"
+      }
+    },
     "dialogueInline": [
       {
-        "handle": "@starsplit.jia.morgan",
-        "text": "What did today teach you?"
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "What did they do last spring? The real ones?"
       },
       {
-        "handle": "@starsplit.academy.tomas.reed",
-        "text": "Green means somebody did the work."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "They waited five hours. All the medicine got there."
       },
       {
-        "handle": "@starsplit.academy.nia.voss",
-        "text": "And keeps doing it."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "The Inspector hasn't told us that yet."
       },
       {
-        "handle": "@starsplit.academy.elian.kade",
-        "text": "And whoever can keep the roads open has power."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "My mother lives in that town. She was standing on the dock."
       },
       {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Good."
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "I asked you. I asked you twice."
       },
       {
-        "handle": "@starsplit.jia.morgan",
-        "text": "Now lose the road."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "I'd have told you to go. I've been mad at that light since last spring. I wanted to see what somebody would do who wasn't."
       },
       {
-        "handle": "@starsplit.academy.nia.voss",
-        "text": "Meaning?"
+        "handle": "@starsplit.academy.camille.dupree",
+        "text": "Is she all right?"
       },
       {
-        "handle": "@starsplit.jia.morgan",
-        "text": "What happens when distance, direction, sequence, and reference stop agreeing?"
-      },
-      {
-        "handle": "@starsplit.academy.tomas.reed",
-        "text": "That sounds like a different class."
-      },
-      {
-        "handle": "@starsplit.jia.morgan",
-        "text": "It is."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "She's fine. She's still mad at it, too."
       }
-    ],
-    "direction": [
-      "academy-story"
     ],
     "directionInline": [
       {
-        "text": "This page may point toward the established Rex Fleet Academy: Navigating the Mirrorfold series, but must not rewrite or pre-empt its mechanics."
+        "text": "Clear night outside the glass and soft white light inside. The green is only the row of real lights and their reflections."
       }
-    ],
-    "sceneId": "RFA_BB_I01_S08"
+    ]
   },
   {
-    "id": "RFA_BB_I01_P26",
+    "id": "RFA_BB_I01_P24",
     "unit": "PAGE",
     "issue": 1,
-    "page": 26,
-    "title": "Next Course",
-    "summary": "Closing editorial teaser carries the Academy reader from ordinary corridor logic into Navigating the Mirrorfold by making the next problem feel impossible before explaining any of its answers.",
-    "settingText": "Full-page teaser in deep Warp Black space at the edge of a Mirrorfold training visualization. A familiar green route enters from the lower foreground and then becomes spatially uncertain without turning into fantasy: one distant ship silhouette appears in two plausible positions, star depth and route perspective no longer agree, and restrained Nova Blue, Plasma Violet and Ion White refractions suggest folded geometry. Keep the image readable and elegant rather than kaleidoscopic. Do not stage a specific scene from Navigating the Mirrorfold and do not reveal a solution.",
-    "panelPlan": [
-      "Single full-page editorial teaser splash. Use one cinematic full-bleed illustration rather than conventional story panels.",
-      "Reserve a deliberate field of clean negative space for the complete teaser copy.",
-      "Let the normal green corridor remain visible at the edge of the composition so the reader can feel the transition from a known road into geometry that no longer gives the same answers."
+    "page": 24,
+    "title": "For Your Mother",
+    "summary": "Sasaki gives Desmond the burned sensor to take home, with the answer she should have sent.",
+    "setting": "RFA_ObservationGallery",
+    "region": "Core",
+    "factions": [
+      "F_Fleet",
+      "F_BHA",
+      "F_Verge"
     ],
+    "characters": [
+      "C_desmond_creel",
+      "C_joan_sasaki",
+      "C_camille_dupree"
+    ],
+    "promptPanelMode": "clean",
+    "panelPlan": [
+      {
+        "panel": 1,
+        "action": "Desmond, at left, has turned from the glass to face Sasaki. Sasaki, at right, has put her tool case down on the floor. Camille stands back by the glass between them, keeping quiet.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Desmond, at left, tells her flatly, with no anger left in it. Sasaki, at right, close, takes it in. She knows the form.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "The tool case open on the floor. Sasaki, kneeling, lifts out the small burned sensor.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 4,
+        "action": "Sasaki, at left, on her feet, presses the sensor into Desmond's hand and holds on to it a moment while she talks. Desmond, at right, looks at her and not at the part. Camille, beyond them, has started to smile.",
+        "dialogueIndices": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "panel": 5,
+        "action": "Desmond's open palm, very large, with the burned sensor lying in it, one end blackened and split, two short bare wires. The green light of the road, from outside the glass, falls across the part and his fingers.",
+        "dialogueIndices": []
+      }
+    ],
+    "pageLayout": {
+      "composition": "open",
+      "visualPriority": "The burned sensor in his palm with green light on it.",
+      "readingFlow": "Two panels across the top, two across the middle, then the hand.",
+      "primaryPanel": 5,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Top left, a little more than half the width."
+        },
+        {
+          "panel": 2,
+          "role": "supporting",
+          "scale": "small",
+          "placement": "Top right, close on the two faces."
+        },
+        {
+          "panel": 3,
+          "role": "detail",
+          "scale": "small",
+          "placement": "Middle left, small and square."
+        },
+        {
+          "panel": 4,
+          "role": "supporting",
+          "scale": "medium",
+          "placement": "Middle right, twice as wide, the hands at its center."
+        },
+        {
+          "panel": 5,
+          "role": "dominant",
+          "scale": "large",
+          "placement": "The lower half of the page with no frame. The hand comes up from the bottom edge against the dark glass, with one row of green lights out of focus far behind."
+        }
+      ],
+      "negativeSpace": [
+        {
+          "where": "dark glass around the hand",
+          "purpose": "silence at the end of the book"
+        }
+      ],
+      "lettering": {
+        "strategy": "Panel 4's long balloon is at upper left over Sasaki, with the two short ones at right. Panels 3 and 5 have no lettering at all.",
+        "reservedZone": "The top of panel 4"
+      }
+    },
     "dialogueInline": [
       {
-        "speaker": "CAPTION",
-        "text": "NEXT COURSE"
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "She wrote to your office, Inspector. She asked why the ships stopped."
       },
       {
-        "speaker": "CAPTION",
-        "text": "REX FLEET ACADEMY: NAVIGATING THE MIRRORFOLD"
+        "handle": "@starsplit.joan.sasaki",
+        "text": "What did we tell her?"
       },
       {
-        "speaker": "CAPTION",
-        "text": "Between the beacons, a navigator can trust a few basic things: distance, direction, sequence, reference."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "You sent a form. It said the light was red."
       },
       {
-        "speaker": "CAPTION",
-        "text": "Usually."
+        "handle": "@starsplit.joan.sasaki",
+        "text": "That's my form."
       },
       {
-        "speaker": "CAPTION",
-        "text": "The Mirrorfold is where those stop holding."
+        "handle": "@starsplit.joan.sasaki",
+        "text": "Give her this. It's the sensor that burned out. Tell her the rest of them said the road was fine, and I still couldn't sign for it. I should have told her last spring."
       },
       {
-        "speaker": "CAPTION",
-        "text": "A route seems to continue straight."
+        "handle": "@starsplit.academy.desmond.creel",
+        "text": "She'll have questions."
       },
       {
-        "speaker": "CAPTION",
-        "text": "The instruments say it does not."
-      },
-      {
-        "speaker": "CAPTION",
-        "text": "A ship appears where it cannot be."
-      },
-      {
-        "speaker": "CAPTION",
-        "text": "The stars insist on one answer."
-      },
-      {
-        "speaker": "CAPTION",
-        "text": "The clocks insist on another."
-      },
-      {
-        "speaker": "CAPTION",
-        "text": "At the Academy, the first rule is simple:"
-      },
-      {
-        "speaker": "CAPTION",
-        "text": "When your eyes and your instruments disagree, trust the instruments."
-      },
-      {
-        "speaker": "CAPTION",
-        "text": "Then the instruments disagree."
-      },
-      {
-        "speaker": "CAPTION",
-        "text": "NEXT: THE FIRST INSTRUMENT"
+        "handle": "@starsplit.joan.sasaki",
+        "text": "She knows where to write."
       }
     ],
     "directionInline": [
-      "Treat every CAPTION entry as exact integrated editorial typography, not speech balloons and not standard story narration boxes. Preserve wording, punctuation, paragraph order and headings exactly.",
-      "This is an editorial teaser, not a scene from Navigating the Mirrorfold. Suggest the next problem without depicting plot beats, named characters, outcomes or solutions from that issue.",
-      "Prioritize legibility and controlled negative space. The geometry should feel physically strange but visually comprehensible enough to support the text.",
-      "No environmental lettering, labels, signage, logos or incidental readable text beyond the specified teaser copy.",
-      "Preserve established Mirrorfold visual grammar: Warp Black depth with restrained Nova Blue, Plasma Violet and Ion White refractions; no random kaleidoscope, magical portal or generic hyperspace tunnel."
+      {
+        "text": "The green light falls only on the hand and the sensor. No text follows the last panel."
+      }
     ],
-    "status": "production-ready",
-    "source": "Editorial intro/teaser pass developed September 30, 2026."
+    "continuityFrom": "RFA_BB_I01_P23"
   }
 ]
