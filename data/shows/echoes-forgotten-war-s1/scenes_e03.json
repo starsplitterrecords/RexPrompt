@@ -81,21 +81,21 @@
       {
         "panel": 1,
         "action": "Large establishing panel of Vael-Tor as a working rainy port city, not a cosmic ruin. Wide, from high on a mezzanine under the glass roof: commuters, vendors, luggage carts, wet glass, layered old stone under newer transit construction, ordinary families waiting on platforms. Theo, Rae and Adrian enter as small figures in the crowd at lower left, Rae a step ahead.",
-        "dialogueIndices": []
-      },
-      {
-        "panel": 2,
-        "action": "Medium shot at the mouth of a branching corridor: Rae slows while everyone else keeps moving, commuters blurring past her on both sides. She admits she has never been there. Theo carries his worn research gear on a strap and watches as her attention fixes on the corridor ahead.",
         "dialogueIndices": [
           0
         ]
       },
       {
-        "panel": 3,
-        "action": "Close, over Rae's shoulder: Rae studies an old structural arch half-hidden inside the modern wall, a curve of worn dark stone half buried under tile and conduit. Her fingertips rest on the old stone where the tile stops. The architecture, not a vision effect, carries the recognition.",
+        "panel": 2,
+        "action": "Medium shot at the mouth of a branching corridor: Rae slows while everyone else keeps moving, commuters blurring past her on both sides. She admits she has never been there. Theo carries his worn research gear on a strap and watches as her attention fixes on the corridor ahead.",
         "dialogueIndices": [
           1
         ]
+      },
+      {
+        "panel": 3,
+        "action": "Close, over Rae's shoulder: Rae studies an old structural arch half-hidden inside the modern wall, a curve of worn dark stone half buried under tile and conduit. Her fingertips rest on the old stone where the tile stops. The architecture, not a vision effect, carries the recognition.",
+        "dialogueIndices": []
       },
       {
         "panel": 4,
@@ -115,11 +115,11 @@
     "dialogueInline": [
       {
         "handle": "@ech.rae",
-        "text": "I've never been here."
+        "text": "Back in that war, a little girl named Iva was put on a transport to this city, with a blue case and a stranger holding her hand. If she got off it, somebody wrote her name down. I want to see it."
       },
       {
         "handle": "@ech.rae",
-        "text": "I know where that corridor goes."
+        "text": "I've never been here in my life, and I know where that corridor goes. There's a step halfway down that everybody trips on."
       },
       {
         "handle": "@ech.adrian",
@@ -127,7 +127,7 @@
       },
       {
         "handle": "@ech.rae",
-        "text": "That hasn't worked for either of us yet."
+        "text": "The last man who told me to leave it was my boss. I quit."
       }
     ],
     "directionInline": [
@@ -188,12 +188,18 @@
       {
         "panel": 1,
         "action": "Wide shot inside a public archive above active transit platforms. Current civic maps are mounted in frames against older masonry, the frames bolted into blocks far older than the building; commuters are visible through rain-streaked windows below. Rae and Theo are two figures at a long reading table by the glass.",
-        "dialogueIndices": []
+        "dialogueIndices": [
+          0,
+          1
+        ]
       },
       {
         "panel": 2,
         "action": "Medium two-shot over the reading table: Rae, in borrowed white cotton archive gloves, compares a physical archival image, an old print on stiff card, to the modern plan unrolled beside it, while Theo watches from across the table, chin on his fist.",
-        "dialogueIndices": []
+        "dialogueIndices": [
+          2,
+          3
+        ]
       },
       {
         "panel": 3,
@@ -204,24 +210,42 @@
         "panel": 4,
         "action": "Close two-shot across the table: Rae names Atlas; Theo answers too quickly, and Rae denies knowing him. Both react to his name before either can explain why; Theo has half risen out of his chair.",
         "dialogueIndices": [
-          0,
-          1,
-          2
+          4
         ]
       }
     ],
     "dialogueInline": [
       {
+        "speaker": "ARCHIVE CLERK",
+        "text": "That's all that's left of them. The basement floods."
+      },
+      {
         "handle": "@ech.rae",
-        "text": "Atlas."
+        "text": "You take that one, Theo. We want a little girl, on her own or with an old man who can't do stairs."
       },
       {
         "handle": "@ech.theo",
-        "text": "You know him?"
+        "text": "It's all by hand. Everybody in here stood at a desk and said their name to somebody."
       },
       {
         "handle": "@ech.rae",
-        "text": "No."
+        "text": "And somebody got it down right, with that whole line waiting. Look how small it is. I can read every word of this."
+      },
+      {
+        "handle": "@ech.rae",
+        "text": "It's been cut out. Right down at the spine, nice and straight. My old boss cuts them just like that."
+      },
+      {
+        "handle": "@ech.theo",
+        "text": "Maybe she wasn't on it."
+      },
+      {
+        "handle": "@ech.rae",
+        "text": "You don't bother cutting out a page with nobody on it."
+      },
+      {
+        "handle": "@ech.adrian",
+        "text": "I didn't know they'd done that here."
       }
     ],
     "directionInline": [
@@ -284,30 +308,51 @@
         "panel": 1,
         "action": "Medium close across the table: Theo's raised finger, which had been pointing at the plan, stops in mid-gesture.",
         "dialogueIndices": [
-          0
+          0,
+          4
         ]
       },
       {
         "panel": 2,
         "action": "Small close on Theo: he looks down at the route he identified instantly on the plan, then back at Rae with his certainty visibly shaken.",
-        "dialogueIndices": []
+        "dialogueIndices": [
+          1
+        ]
       },
       {
         "panel": 3,
         "action": "Wide, eye level, the table and the old print between them. Hold them on opposite sides of the old image, each possessing a different missing piece, Rae standing on the left and Theo sitting on the right. End on shared recognition without shared memory. In the rain-streaked window behind them, far out over the arrival field, a pair of landing lights wobbles low in the gray.",
         "dialogueIndices": [
-          1
+          2,
+          3,
+          5
         ]
       }
     ],
     "dialogueInline": [
       {
-        "handle": "@ech.theo",
-        "text": "You didn't hesitate."
+        "handle": "@ech.rae",
+        "text": "That's the arch in the corridor, the one I had to touch. Look how it bends."
       },
       {
         "handle": "@ech.rae",
-        "text": "Neither did you."
+        "text": "Atlas."
+      },
+      {
+        "handle": "@ech.theo",
+        "text": "You know him?"
+      },
+      {
+        "handle": "@ech.rae",
+        "text": "No."
+      },
+      {
+        "handle": "@ech.theo",
+        "text": "You said it like he owes you money."
+      },
+      {
+        "handle": "@ech.rae",
+        "text": "And you said \"him.\" All I said was a name, Theo. It could've been the name of the building."
       }
     ],
     "directionInline": [
@@ -388,19 +433,19 @@
       },
       {
         "handle": "@ech.theo",
-        "text": "You know what this place used to be."
+        "text": "What are those? They weren't there when we came in."
       },
       {
         "handle": "@ech.adrian",
-        "text": "I know what it did."
+        "text": "They're guns, Theo. They were put there in the war, to shoot at ships coming in, and nobody ever told them to stop."
       },
       {
         "handle": "@ech.rae",
-        "text": "There are people on that ship."
+        "text": "There are people on that ship. I can see their hands on the glass."
       },
       {
         "handle": "@ech.adrian",
-        "text": "Go help them. The history can wait."
+        "text": "Go help them down. I'm going to see about the guns."
       }
     ],
     "directionInline": [
@@ -473,7 +518,7 @@
     "dialogueInline": [
       {
         "handle": "@ech.starbreaker",
-        "text": "You can't hold a world forever."
+        "text": "You can't keep this up, Atlas. [NAME] is coming apart under your feet."
       },
       {
         "handle": "@ech.atlas",
@@ -481,7 +526,7 @@
       },
       {
         "handle": "@ech.starbreaker",
-        "text": "And when saving them carries this into the next system?"
+        "text": "This started under one town, at the Marker. It follows the roads. You hold this one open so they can leave, and it'll leave right behind them. What do you do when it gets to the next place?"
       }
     ],
     "directionInline": [
@@ -652,11 +697,11 @@
     "dialogueInline": [
       {
         "handle": "@ech.theo",
-        "text": "You just saw him."
+        "text": "You saw him too. The big man with the road on his back."
       },
       {
         "handle": "@ech.rae",
-        "text": "I also see them."
+        "text": "Yes. Get the other end of this. There's a kid stuck behind it."
       },
       {
         "handle": "@ech.theo",
@@ -664,7 +709,7 @@
       },
       {
         "handle": "@ech.rae",
-        "text": "Neither do they."
+        "text": "Nobody does. That's why I want these people out from under it."
       },
       {
         "handle": "@ech.theo",
@@ -739,13 +784,14 @@
       {
         "panel": 1,
         "action": "Tall shot looking down a stairwell: Theo descends through ordinary maintenance access, current pipes and electrical runs bolted into much older stone, fresh repair labels too small to read beside surfaces nobody can date. The Marker fragment is a carried clue, not a glowing detector: a dull black shard held in his bandaged hand.",
-        "dialogueIndices": []
+        "dialogueIndices": [
+          0
+        ]
       },
       {
         "panel": 2,
         "action": "Medium two-shot at the bottom of the flight: Adrian is waiting at a sealed lower stair, his coat still wet from outside. His attempt at containment is personal, not authoritative; he stands in Theo's way like a relative, not a guard.",
         "dialogueIndices": [
-          0,
           1
         ]
       },
@@ -753,40 +799,45 @@
         "panel": 3,
         "action": "Medium shot: Theo tries to make sense of the structure beneath them, one palm flat on the wall. Adrian looks toward the old wall as the explanation shifts from a city structure to something built for war; let the architecture carry the ominous answer: the old blocks are fitted in a long ribbed curve, too regular for any cellar.",
         "dialogueIndices": [
-          2
+          2,
+          3
         ]
       },
       {
         "panel": 4,
         "action": "Close on Theo, Adrian at the edge of the frame: Theo tests the scale of what Adrian means. Adrian cannot keep the secret smaller anymore.",
         "dialogueIndices": [
-          3
+          4
         ]
       },
       {
         "panel": 5,
         "action": "Final image: high angle straight down the blocked stair into darkness, past the sealed grate, where modern utility lines continue onto an unseen curved surface, turning a word into a physical possibility.",
         "dialogueIndices": [
-          4
+          5
         ]
       }
     ],
     "dialogueInline": [
       {
         "handle": "@ech.theo",
-        "text": "What's under us?"
+        "text": "Adrian? There's a ship coming down, and you went down a hole."
       },
       {
         "handle": "@ech.adrian",
-        "text": "Something older than the city."
-      },
-      {
-        "handle": "@ech.adrian",
-        "text": "It isn't a foundation."
+        "text": "I thought I could shut the guns off from here. Go back up, Theo."
       },
       {
         "handle": "@ech.theo",
-        "text": "What is it?"
+        "text": "This isn't a cellar. What's under us?"
+      },
+      {
+        "handle": "@ech.adrian",
+        "text": "It's older than the city. They dug down for footings, hit something flat that wouldn't move, and built on it. I'd have done the same."
+      },
+      {
+        "handle": "@ech.theo",
+        "text": "Built on what?"
       },
       {
         "handle": "@ech.adrian",
@@ -872,12 +923,20 @@
     ],
     "dialogueInline": [
       {
-        "handle": "@ech.rae",
-        "text": "They're already here."
+        "speaker": "LOUDSPEAKER",
+        "text": "Tower to the field. Wave it off. The guns are following it. It can put down in the harbor."
       },
       {
         "handle": "@ech.rae",
-        "text": "They're people. Not wreckage. Keep that gate open."
+        "text": "It won't make the harbor. Look at it. If it comes in low along the wall, the guns can't point down that far."
+      },
+      {
+        "speaker": "PORT WORKER",
+        "text": "They're saying to clear the field."
+      },
+      {
+        "handle": "@ech.rae",
+        "text": "Tell the tower I can see faces in that ship's windows. Keep that gate open, and get those carts away from the wall."
       }
     ],
     "directionInline": [
@@ -938,47 +997,58 @@
       {
         "panel": 1,
         "action": "Reveal by scale, not glow. Wide shot from behind Theo and Adrian as they step into a foundation chamber where ordinary columns, water pipes, cable trays and apartment supports terminate against a vast curved black hull surface that fills the far side and curves away overhead. Generations of construction have treated it as bedrock.",
-        "dialogueIndices": []
+        "dialogueIndices": [
+          0,
+          1
+        ]
       },
       {
         "panel": 2,
         "action": "Medium close at the seam: Theo touches a patch where old masonry and ancient hull meet. Show mundane repair dates painted across hardware attached directly to the forgotten warship.",
         "dialogueIndices": [
-          0
+          2
         ]
       },
       {
         "panel": 3,
         "action": "Pull wider to show plumbing, stair footings and residential load paths literally dependent on the hull: an extreme wide, the two men tiny at the bottom of the curve with a forest of pipes and footings rising off it.",
         "dialogueIndices": [
-          1
+          3
         ]
       },
       {
         "panel": 4,
         "action": "End on ordinary occupied windows far above, seen straight up a light well, physically supported by forgotten war matter. The horror is coexistence, not activation.",
         "dialogueIndices": [
-          2,
-          3
+          4,
+          5
         ]
       }
     ],
     "dialogueInline": [
       {
         "handle": "@ech.theo",
-        "text": "How long has this been here?"
+        "text": "And you thought you could shut its guns off."
       },
       {
         "handle": "@ech.adrian",
-        "text": "Long enough for people to build homes on it without knowing."
+        "text": "I can't. I thought it might still listen to me. It doesn't."
       },
       {
         "handle": "@ech.theo",
-        "text": "How?"
+        "text": "There's a stroller chained to that pipe. People live on top of this."
       },
       {
         "handle": "@ech.adrian",
-        "text": "The Reset removed meaning. It didn't move the ship."
+        "text": "They've got no idea. Somebody up there has hung a picture on a gun deck."
+      },
+      {
+        "handle": "@ech.theo",
+        "text": "How does a whole city forget it's sitting on a warship?"
+      },
+      {
+        "handle": "@ech.adrian",
+        "text": "We took the war out of everybody's heads. The ships were too heavy."
       }
     ],
     "directionInline": [
@@ -1045,7 +1115,9 @@
       {
         "panel": 2,
         "action": "Medium: port workers signal manually with hand lamps around civilian service vehicles and emergency crews; Rae is soaked and exhausted in the middle of coordinated human activity, the long side of her hair plastered flat, one arm up.",
-        "dialogueIndices": []
+        "dialogueIndices": [
+          0
+        ]
       },
       {
         "panel": 3,
@@ -1056,7 +1128,7 @@
         "panel": 4,
         "action": "The same crack continues across the gutter into this panel: the ship beneath the city becomes clear, a black curved back of hull showing in the opened pavement, as Rae continues guiding workers and Theo stares at the exposed hull; a worker squeezes past carrying emergency supplies.",
         "dialogueIndices": [
-          0
+          1
         ]
       },
       {
@@ -1068,14 +1140,18 @@
         "panel": 6,
         "action": "Rae turns to Theo, and he joins emergency crews moving toward the damaged transport. End with the rescue taking priority even as the city itself starts to move: behind them a row of field lights on the far edge leans out of true.",
         "dialogueIndices": [
-          1
+          2
         ]
       }
     ],
     "dialogueInline": [
       {
+        "speaker": "PORT WORKER",
+        "text": "The guns can't get that low! Bring it in!"
+      },
+      {
         "handle": "@ech.theo",
-        "text": "There's a ship under the city."
+        "text": "There's a warship under the street."
       },
       {
         "handle": "@ech.rae",
@@ -1158,20 +1234,35 @@
       {
         "panel": 3,
         "action": "Medium shot: Rae, Theo and Adrian stand inside the same frightened civilian crowd, shoulder to shoulder with strangers, rain on everyone.",
-        "dialogueIndices": []
+        "dialogueIndices": [
+          1
+        ]
       },
       {
         "panel": 4,
         "action": "Close on Adrian over Rae's shoulder, Rae speaking to him. Behind him multiple people point phones, lights and bare hands toward the exposed hull; Adrian has nowhere private to move the conversation.",
         "dialogueIndices": [
-          0
+          0,
+          2
         ]
       }
     ],
     "dialogueInline": [
       {
         "handle": "@ech.rae",
-        "text": "Everyone can see it."
+        "text": "Who was in the street when it went?"
+      },
+      {
+        "speaker": "PORT WORKER",
+        "text": "Nobody. They were all out on the field, hauling carts for you."
+      },
+      {
+        "handle": "@ech.theo",
+        "text": "They can all see it. I've been drawing things nobody believed in since I was a kid, and there it is, with laundry on it."
+      },
+      {
+        "handle": "@ech.adrian",
+        "text": "You're relieved. That won't last. Look at the man with the little girl. He just found out what he's been living on."
       }
     ],
     "directionInline": [
@@ -1241,12 +1332,7 @@
         "text": "Panel 3 — Adrian: 'You're relieved. That won't last.' Wide, from behind the crowd at a railing: end on the dreadnought as part of an inhabited city, not a weapon ready for action, its black hull running under lit kitchens, laundry lines and a bus shelter. Public truth has consequences beyond vindication."
       }
     ],
-    "dialogueInline": [
-      {
-        "handle": "@ech.adrian",
-        "text": "You're relieved. That won't last."
-      }
-    ],
+    "dialogueInline": [],
     "directionInline": [
       {
         "text": "Make the dreadnought reveal city-scale. Homes, utilities and residents remain visible so the object is evidence inside ordinary life."
@@ -1322,7 +1408,7 @@
       },
       {
         "handle": "@ech.rae",
-        "text": "I had to tell the truth."
+        "text": "I counted the stretchers."
       },
       {
         "handle": "@ech.theo",
@@ -1402,23 +1488,19 @@
     "dialogueInline": [
       {
         "handle": "@ech.theo",
-        "text": "You erased this?"
+        "text": "You said \"we.\" Down there. \"We took the war out of everybody's heads.\""
       },
       {
         "handle": "@ech.adrian",
-        "text": "No."
+        "text": "They called it the Reset, and I'm the one who did it. I stood on a hill a lot like this afterward and watched the lights come on. Nobody down there was afraid. I thought it had worked."
       },
       {
         "handle": "@ech.rae",
-        "text": "You erased what it meant."
-      },
-      {
-        "handle": "@ech.adrian",
-        "text": "Yes."
+        "text": "There was a little girl in that war with a blue case. You took her out of it, too."
       },
       {
         "handle": "@ech.theo",
-        "text": "And you thought that was enough."
+        "text": "And you thought that was all right."
       },
       {
         "handle": "@ech.adrian",
