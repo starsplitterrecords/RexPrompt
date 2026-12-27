@@ -4,8 +4,11 @@
     "summary": "Corridor geometry begins to distort across active civilian and freight traffic, turning network failure into a civilization-scale emergency.",
     "settingText": "Full-page civilization-scale corridor vista in active distortion: ships, ports, inhabited worlds, and logistics remain visible while luminous route geometry folds, slips, and disagrees with itself. Daily life is still moving inside the failure.",
     "panelPlan": [
-      "Single full-page story-world splash. Use one cinematic full-bleed illustration rather than conventional story panels. Extreme wide from high above a busy Cooperative port ring at the edge of a world: dozens of corridor lanes leave the port like ribbons of green-white light, and each one is wrong in its own way, one kinked, one doubled, one sliding off its beacons, one folding back over itself; ships of every size are still in them, freighters, liners and small shuttles, with faint delayed duplicates trailing behind.",
-      "Build the beat entirely through environment, infrastructure, equipment, and human activity. No reserved text area and no readable copy. Daily life is still moving on the port ring's open terraces below: cargo loaders keep loading, a market awning flaps, a queue still forms at a gate, and one small child at a rail points up at a ship and its copy while the adults beside her are still looking down at their slates."
+      {
+        "panel": 1,
+        "action": "Single full-page story-world splash. Use one cinematic full-bleed illustration rather than conventional story panels. Extreme wide from high above a busy Cooperative port ring at the edge of a world: dozens of corridor lanes leave the port like ribbons of green-white light, and each one is wrong in its own way, one kinked, one doubled, one sliding off its beacons, one folding back over itself; ships of every size are still in them, freighters, liners and small shuttles, with faint delayed duplicates trailing behind. Build the beat entirely through environment, infrastructure, equipment, and human activity. No reserved text area and no readable copy. Daily life is still moving on the port ring's open terraces below: cargo loaders keep loading, a market awning flaps, a queue still forms at a gate, and one small child at a rail points up at a ship and its copy while the adults beside her are still looking down at their slates.",
+        "dialogueIndices": []
+      }
     ],
     "dialogueInline": [],
     "directionInline": [
@@ -14,7 +17,22 @@
       "Preserve the established historical period, faction precursor design, technology state, and accumulated damage for this point in continuity.",
       "Use the visible situation itself to carry the beat.",
       "Light and color: the gold-and-ivory port in late daylight against black space; the lanes' green-white light bent and doubled. Accent: the cold, pale echoes of the ships, a beat behind."
-    ]
+    ],
+    "promptPanelMode": "clean",
+    "pageLayout": {
+      "composition": "splash",
+      "visualPriority": "Dozens of bright lanes leaving one busy port, every one of them bent, doubled or folded in a different way.",
+      "readingFlow": "One picture: from the bent lanes and their pale doubled ships down to the port terraces, and to the one small child who is pointing up.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Full page, edge to edge, one single picture with no gutters and no inset frames."
+        }
+      ]
+    }
   },
   {
     "id": "SHAT_I04_P02",
@@ -31,9 +49,28 @@
       "C_alan"
     ],
     "panelPlan": [
-      "Full-width space panel: several ships cross a corridor field whose stars and beacon reflections shear sideways, with one vessel trailing a delayed version of its own silhouette. Wide strip: a loose line of Convoy freighters in a lane, the starfield behind them sliced into sideways-shifted bands like a torn photograph, beacon reflections smeared across their hulls; the captain's freighter, its cargo ring lit warm amber, trails its own pale see-through outline.",
-      "Interior/exterior paired panel: the captain reports the impossible reflection while Liora and Alan compare the ship's stable hull telemetry to unstable corridor geometry. One panel split down the middle by the curve of the hull: on the left, on the bridge, the captain at the viewport with one hand flat on the glass; on the right, Liora and Alan at a Control console under emergency work lamps, Alan with a fresh dressing taped over his brow from the night before, holding two traces side by side, a flat steady hull trace and a corridor trace that skids.",
-      "Final wide panel lets the distortion itself dominate the page as the delayed silhouettes multiply across more than one vessel. Borderless, the bottom half of the page: every ship in the lane now has a pale echo behind it, some two, the echoes overlapping into a ghostly crowd of hulls while the sheared star bands slide further apart."
+      {
+        "panel": 1,
+        "action": "Full-width space panel: several ships cross a corridor field whose stars and beacon reflections shear sideways, with one vessel trailing a delayed version of its own silhouette. Wide strip: a loose line of Convoy freighters in a lane, the starfield behind them sliced into sideways-shifted bands like a torn photograph, beacon reflections smeared across their hulls; the captain's freighter, its cargo ring lit warm amber, trails its own pale see-through outline.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Interior/exterior paired panel: the captain reports the impossible reflection while Liora and Alan compare the ship's stable hull telemetry to unstable corridor geometry. One panel split down the middle by the curve of the hull: on the left, on the bridge, the captain at the viewport with one hand flat on the glass; on the right, Liora and Alan at a Control console under emergency work lamps, Alan with a fresh dressing taped over his brow from the night before, holding two traces side by side, a flat steady hull trace and a corridor trace that skids.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Final wide panel lets the distortion itself dominate the page as the delayed silhouettes multiply across more than one vessel. Borderless, the bottom half of the page: every ship in the lane now has a pale echo behind it, some two, the echoes overlapping into a ghostly crowd of hulls while the sheared star bands slide further apart.",
+        "dialogueIndices": [
+          3
+        ]
+      }
     ],
     "directionInline": [
       "Escalate from one trailing silhouette to a field-wide navigational hazard affecting multiple ships.",
@@ -86,18 +123,19 @@
       "negativeSpace": [
         {
           "where": "the sheared starfield above the ships in panel 1",
-          "purpose": "the captain's line about the stars"
+          "purpose": "one balloon: the captain"
         },
         {
           "where": "the top of each half of panel 2",
-          "purpose": "Liora's question and the captain's answer, each on its own side of the split"
+          "purpose": "2 balloons in this order: Liora, the captain"
         },
         {
           "where": "the open black above the echoes in panel 3",
-          "purpose": "Alan's line"
+          "purpose": "one balloon: Alan"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I04_P03",
@@ -114,10 +152,32 @@
       "C_alan"
     ],
     "panelPlan": [
-      "Liora receives overlapping ship feeds from the damaged network. Close: Liora's face in the glow of a dozen small ship feeds overlapping on cracked glass.",
-      "She freezes a distortion map and orders the reporting ship to keep engines idle. Medium: Liora slaps her palm flat on the console to freeze the map, its moving lines stopping mid-slide; her other hand is on the comm key.",
-      "The captain’s vessel drifts relative to a corridor marker even without thrust. Exterior: the freighter's engines dark and cold with no exhaust, yet the ship sits visibly off its lane line, the bronze corridor marker that was beside its bow now beside its stern.",
-      "End on Liora trying to construct one stable geometry from contradictory positions. The big image, overhead on the console: Liora's hands laying clear position overlays one over another, each a slightly different shape of the same lane and none of them lining up; a grease pencil held in her teeth."
+      {
+        "panel": 1,
+        "action": "Close: Liora's face in the glow of a dozen small ship feeds overlapping on cracked glass, the comm handset at her mouth.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Medium: Liora slaps her palm flat on the console to freeze the map, its moving lines stopping mid-slide.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 3,
+        "action": "The captain’s vessel drifts relative to a corridor marker even without thrust. Exterior: the freighter's engines dark and cold with no exhaust, yet the ship sits visibly off its lane line, the bronze corridor marker that was beside its bow now beside its stern.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "End on Liora trying to construct one stable geometry from contradictory positions. The big image, overhead on the console: Liora's hands laying clear position overlays one over another, each a slightly different shape of the same lane and none of them lining up; a grease pencil in her hand, the handset clamped at her shoulder.",
+        "dialogueIndices": [
+          2
+        ]
+      }
     ],
     "directionInline": [
       "Her instruction is a controlled response to unknown geometry, not passivity.",
@@ -173,22 +233,23 @@
       "negativeSpace": [
         {
           "where": "the dark top edge of panel 1",
-          "purpose": "Liora's order to idle engines"
+          "purpose": "one balloon: Liora"
         },
         {
           "where": "the black space around the freighter in panel 3",
-          "purpose": "the captain's two lines"
+          "purpose": "one balloon: the captain"
         },
         {
           "where": "the dark console edge in panel 4",
-          "purpose": "Liora's last line"
+          "purpose": "one balloon: Liora"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I04_P04",
-    "summary": "Alan realizes even idling ships are unsafe because the anchor points themselves are slipping.",
+    "summary": "Alan sees that the beacons themselves are moving, so no pilot can steer by them. The lane runs out to the big junction, which is full of people, and he's going.",
     "setting": "S_StressField",
     "region": "CollapseZone",
     "factions": [
@@ -201,10 +262,35 @@
       "C_alan"
     ],
     "panelPlan": [
-      "Alan compares the ship’s fixed engine state to the moving anchor reference. Medium: Alan at the console, dressing on his brow, holding his stylus level across the screen like a ruler: the ship's engine trace a dead flat line, the anchor reference beside it sliding.",
-      "A supposedly stationary reference marker jumps between positions. The big image, exterior: a bronze beacon anchor, a heavy marker with a lamp, shown three times in one frame like a strobe exposure, hard and sharp at three different places along the lane with no blur between them; the freighter holding still beside it.",
-      "Liora sees that navigation cannot solve a failure of the coordinate frame. Close: Liora sitting back from the overlays she built, pencil dropped, arms folded tight.",
-      "End on the map losing another reliable anchor as Alan states the problem. Medium on the network map: one more anchor light winking out on a lane, the lane's line going slack between its neighbors; Alan's finger on the gap."
+      {
+        "panel": 1,
+        "action": "Alan compares the ship’s fixed engine state to the moving anchor reference. Medium: Alan at the console, dressing on his brow, holding his stylus level across the screen like a ruler, Liora turning to him from her overlays: the ship's engine trace a dead flat line, the anchor reference beside it sliding.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "A supposedly stationary reference marker jumps between positions. The big image, exterior: a bronze beacon anchor, a heavy marker with a lamp, shown three times in one frame like a strobe exposure, hard and sharp at three different places along the lane with no blur between them; the freighter holding still beside it.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Liora sees that navigation cannot solve a failure of the coordinate frame. Close: Liora sitting back from the overlays she built, pencil dropped, arms folded tight.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 4,
+        "action": "Medium on the network map, one more anchor light winking out on a lane and the lane's line going slack between its neighbors. Alan, on the right, already has his coat in his hand and is answering the captain's face on a small feed; Liora, on the left, has looked up from the map at him.",
+        "dialogueIndices": [
+          3,
+          4,
+          5
+        ]
+      }
     ],
     "directionInline": [
       "This closes the possibility that skilled pilots can simply wait out the crisis.",
@@ -272,22 +358,23 @@
       "negativeSpace": [
         {
           "where": "the dark above Alan's stylus in panel 1",
-          "purpose": "Alan's line about the anchor and Liora's reply"
+          "purpose": "2 balloons in this order: Alan, Liora"
         },
         {
           "where": "the black space between the three anchors in panel 2",
-          "purpose": "Alan's line about the second anchor"
+          "purpose": "one balloon: Alan"
         },
         {
           "where": "the dark beside the map in panel 4",
-          "purpose": "the captain's question and Alan's answer"
+          "purpose": "3 balloons in this order: the captain, Alan, Alan"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I04_P05",
-    "summary": "At Orban Port, every departure board closes in cascading waves and civilians finally see the transport network stop functioning.",
+    "summary": "At Orban every board goes gray, and the traveler's sister is still out there. Ava knows the sister's name.",
     "setting": "S_OrbanPort",
     "region": "HighEraNetwork",
     "factions": [
@@ -299,14 +386,39 @@
       "C_ava"
     ],
     "panelPlan": [
-      "Wide concourse with boards graying out row by row above packed travelers. The tall image of the page, low from the packed concourse floor up to Orban-Tier's great arrival and departure boards: the same ivory terraces and gold rails as before, the boards going gray from the top row down like a blind being lowered, hundreds of faces turned up.",
-      "People look for alternate gates only to watch those close too. Medium: a stream of travelers with bags hurrying toward a side gate as its gate lamp drops from green to gray in front of them; a man stops so short his rolling case tips over.",
-      "The concerned traveler from earlier finds no live route at all. Medium close: the traveler from Issue 1, the woman whose sister's convoy arrived twice, holding up her pass slate toward the last board with every route on it gray; the staffer beside her checking her own slate.",
-      "End on the question of where the ships have gone. Wide and quiet: the great glass wall of the docks beyond the concourse, every berth empty, the corridor mouths dark; Ava at the glass with her back to the empty berths, turned toward the travelers."
+      {
+        "panel": 1,
+        "action": "The tall image of the page, low from the packed concourse floor up to Orban-Tier's great arrival and departure boards: the same ivory terraces and gold rails as before, the boards going gray from the top row down like a blind being lowered, hundreds of faces turned up. The traveler, in her red coat, is the nearest of them, large at the bottom of the frame.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "People look for alternate gates only to watch those close too. Medium: a stream of travelers with bags hurrying toward a side gate as its gate lamp drops from green to gray in front of them; a man stops so short his rolling case tips over. The staffer, at the edge of the flow, is hunting through her route slate.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "The concerned traveler from earlier finds no live route at all. Medium close: the traveler from Issue 1, the woman whose sister's convoy arrived twice, holding up her pass slate toward the last board with every route on it gray; the staffer beside her checking her own slate.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Wide and quiet: the great glass wall of the docks beyond the concourse, the berths empty and the corridor mouths dark, except for one ship: the medical ship, its ramp lit ice blue. Ava stands at the glass with her back to it, turned to the traveler, one hand held out to her.",
+        "dialogueIndices": [
+          3
+        ]
+      }
     ],
     "directionInline": [
       "Use visual continuity with earlier Orban scenes so the loss of normal function is obvious.",
-      "Light and color: Orban's ivory and gold under bright transit light, the boards' rows going from green to flat gray. Accent: the last green gate lamp, gone by panel 2."
+      "Light and color: Orban's ivory and gold under bright transit light, the boards' rows going from green to flat gray. Accent: the last green gate lamp, gone by panel 2.",
+      "LOOK — The traveler is a woman with short gray curls and a red coat, the same in every panel and in every issue."
     ],
     "dialogueInline": [
       {
@@ -330,7 +442,7 @@
     "pageLayout": {
       "composition": "vertical",
       "visualPriority": "Hundreds of upturned faces under departure boards going gray row by row, like a blind being lowered.",
-      "readingFlow": "The tall left panel carries the boards from ceiling to crowd; the right column steps down from the closing side gate to the traveler's slate to the empty docks, where Ava turns back to the people.",
+      "readingFlow": "The tall left panel carries the boards from ceiling to crowd; the right column steps down from the closing side gate to the traveler's slate to the nearly empty docks, where Ava turns back to the people.",
       "primaryPanel": 1,
       "panels": [
         {
@@ -355,28 +467,29 @@
           "panel": 4,
           "role": "supporting",
           "scale": "medium",
-          "placement": "Right column, bottom: the empty docks and Ava."
+          "placement": "Right column, bottom: Ava at the glass, one lit ship behind her."
         }
       ],
       "negativeSpace": [
         {
           "where": "the gray upper boards in panel 1",
-          "purpose": "the traveler's line that they are all closed"
+          "purpose": "one balloon: the traveler"
         },
         {
           "where": "the closed gate's frame in panel 2",
-          "purpose": "the staffer's line about alternates"
+          "purpose": "one balloon: the staffer"
         },
         {
           "where": "the board behind the traveler in panel 3",
-          "purpose": "the traveler's reply"
+          "purpose": "one balloon: the traveler"
         },
         {
           "where": "the empty glass above Ava in panel 4",
-          "purpose": "Ava's instruction"
+          "purpose": "one balloon: Ava"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I04_P06",
@@ -392,14 +505,39 @@
       "C_ava"
     ],
     "panelPlan": [
-      "A staffer asks civilians to remain in the concourse while internal route tools also show uncertainty. Medium: the port staffer at the service counter, one hand raised to the crowd, her internal route slate in the other showing the same searching, unlocked traces as the boards.",
-      "A few travelers begin moving toward exits or restricted access points. Medium wide, slightly high: a few travelers peeling off the crowd toward a staff-only door and a service exit, one tugging a child by the hand.",
-      "Ava steps into the flow and physically turns people back toward a common waiting zone. The big image, eye level in the middle of the crowd: Ava, coat on and sleeves pushed up, standing in the flow with her arms open, one hand gently on a father's shoulder turning him around, the other pointing to an open stretch of benches under the terraces; people slow around her like water around a stone.",
-      "End on the crowd staying together because of Ava, not because the boards recovered. Wide, high from the terraces: the crowd gathered into one waiting area, families sitting on their luggage, someone sharing a thermos; overhead the boards are still gray."
+      {
+        "panel": 1,
+        "action": "A staffer asks civilians to remain in the concourse while internal route tools also show uncertainty. Medium: the port staffer at the service counter, one hand raised to the crowd, Ava just arriving at her side, her internal route slate in the other showing the same searching, unlocked traces as the boards.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "A few travelers begin moving toward exits or restricted access points. Medium wide, slightly high: a few travelers peeling off the crowd toward a staff-only door and a service exit, one tugging a child by the hand.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 3,
+        "action": "Ava steps into the flow and physically turns people back toward a common waiting zone. The big image, eye level in the middle of the crowd: Ava, coat on and sleeves pushed up, standing in the flow with her arms open, one hand gently on a father's shoulder turning him around, the other pointing to an open stretch of benches under the terraces; people slow around her like water around a stone.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "Wide, high from the terraces: the crowd gathered into one waiting area, families sitting on their luggage, someone sharing a thermos. In front, large enough to read, the traveler sits on the end of a bench looking up at Ava, who stands beside her counting heads. Overhead the boards are still gray.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
+      }
     ],
     "directionInline": [
       "Shift authority from system information to trusted human presence.",
-      "Light and color: the same ivory and gold, flatter now that the boards are gray. Accent: warm light pooling on the gathered waiting area."
+      "Light and color: the same ivory and gold, flatter now that the boards are gray. Accent: warm light pooling on the gathered waiting area.",
+      "LOOK — The traveler is a woman with short gray curls and a red coat, the same in every panel and in every issue."
     ],
     "continuityFrom": "SHAT_I04_P05",
     "dialogueInline": [
@@ -459,18 +597,19 @@
       "negativeSpace": [
         {
           "where": "the gray boards above the counter in panel 1",
-          "purpose": "the staffer's line"
+          "purpose": "one balloon: the staffer"
         },
         {
           "where": "the terrace railing above the crowd in panel 3",
-          "purpose": "Ava's two lines"
+          "purpose": "2 balloons in this order: Ava, Ava"
         },
         {
           "where": "the gray boards above the waiting area in panel 4",
-          "purpose": "the traveler's question and Ava's answer"
+          "purpose": "2 balloons in this order: the traveler, Ava"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I04_P07",
@@ -485,14 +624,37 @@
       "C_lochran"
     ],
     "panelPlan": [
-      "Establish the former BHA command floor under emergency lighting. Wide, oblique across the former BHA command floor: cracked floor plates, a fallen ceiling panel exposing structural ribs, half the tiered consoles dead and chairs pushed back where the staff left; red emergency strips and uneven spill from a broken corridor window. Owen, in a crisp BHA field uniform, stands at the one lit station.",
-      "Owen sends a standard lockout across multiple approaches. Close on Owen's hands: three practiced, precise strokes keying the same lockout to three approaches, by the book; Lochran's face on a small comm screen at the edge of the console.",
-      "Every command returns dead authority or silent red failure. The big image, over Owen's shoulder: a wall of approach indicators answering one after another with nothing, small red failure marks blooming silently down the whole wall, no reply symbols and no text.",
-      "End on Owen recognizing that his procedural control no longer reaches the network. Close: Owen's face lit red from below, still standing at attention, his hand coming slowly off the keys."
+      {
+        "panel": 1,
+        "action": "Establish the former BHA command floor under emergency lighting. Wide, oblique across the former BHA command floor: cracked floor plates, a fallen ceiling panel exposing structural ribs, half the tiered consoles dead and chairs pushed back where the staff left; red emergency strips and uneven spill from a broken corridor window. Owen, in a crisp BHA field uniform, stands at the one lit station.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Owen sends a standard lockout across multiple approaches. Close on Owen's hands: three practiced, precise strokes keying the same lockout to three approaches, by the book; Lochran's face on a small comm screen at the edge of the console.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Every command returns dead authority or silent red failure. The big image, over Owen's shoulder: a wall of approach indicators answering one after another with nothing, small red failure marks blooming silently down the whole wall, no reply symbols and no text.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 4,
+        "action": "End on Owen recognizing that his procedural control no longer reaches the network. Close: Owen's face lit red from below, still standing at attention, his hand coming slowly off the keys.",
+        "dialogueIndices": [
+          2
+        ]
+      }
     ],
     "directionInline": [
       "The failure is institutional and technical at once: the command exists, but nothing answers it.",
-      "Light and color: red emergency strips and dim, uneven corridor spill; most consoles dark. Accent: the steady white of Owen's one live station, and the small red failure marks that answer it."
+      "Light and color: red emergency strips and dim, uneven corridor spill; most consoles dark. Accent: the steady white of Owen's one live station, and the small red failure marks that answer it.",
+      "LOOK — Lochran has short silver hair combed back."
     ],
     "dialogueInline": [
       {
@@ -543,22 +705,23 @@
       "negativeSpace": [
         {
           "where": "the dark ceiling ribs in panel 1",
-          "purpose": "Owen's line about three lockout sends"
+          "purpose": "one balloon: Owen"
         },
         {
           "where": "the edge of the small comm screen in panel 2",
-          "purpose": "Lochran's order"
+          "purpose": "one balloon: Lochran"
         },
         {
           "where": "the shadow above Owen's face in panel 4",
-          "purpose": "Owen's reply"
+          "purpose": "one balloon: Owen"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I04_P08",
-    "summary": "Lochran demands that Owen enforce closures anyway, clinging to boundaries that the physical system can no longer recognize.",
+    "summary": "Owen shows Lochran that his orders aren't even being received. Lochran still has the law. Owen asks to go out to the junction and stand in the road.",
     "setting": "S_PreBHA_Ruins",
     "region": "HighEraCore",
     "factions": [
@@ -569,14 +732,41 @@
       "C_lochran"
     ],
     "panelPlan": [
-      "Lochran joins or calls into the failed command floor demanding closure enforcement. Medium: Lochran joins in person, striding through the cracked doorway with his robe and composure intact and dust on his hem.",
-      "Owen demonstrates that the lockout requests are not merely delayed but unregistered. Close on the console: Owen pulls up the send log; his three sends sit there with no receipt mark at all, not pending, simply absent on the other side; his finger taps the empty column.",
-      "Lochran points to the mapped corridor boundaries as if authority can restore them. Medium, low angle: Lochran at the great wall map of legal closure lines, arm extended, finger on a crisp gold boundary line.",
-      "End on a map line remaining crisp while the live status beneath it goes blank. The big image, close on the map: the gold legal boundary drawn sharp and perfect across the frame while the live status layer under it drains to flat black; Lochran's fingertip still on the line, Owen's reflection beside him in the glass."
+      {
+        "panel": 1,
+        "action": "Medium: Lochran joins in person, striding through the cracked doorway with his robe and composure intact and dust on his hem.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Owen demonstrates that the lockout requests are not merely delayed but unregistered. Close on the console: Owen pulls up the send log; his three sends sit there with no receipt mark at all, not pending, simply absent on the other side; his finger taps the empty column.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Lochran points to the mapped corridor boundaries as if authority can restore them. Medium, low angle: Lochran at the great wall map of legal closure lines, arm extended, finger on a crisp gold boundary line, Owen at attention beside him on the right.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "End on a map line remaining crisp while the live status beneath it goes blank. The big image, close on the map: the gold legal boundary drawn sharp and perfect across the frame while the live status layer under it drains to flat black; Lochran's fingertip still on the line, Owen's reflection beside him in the glass.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
+      }
     ],
     "directionInline": [
       "Make the gap between mapped authority and physical reality explicit.",
-      "Light and color: red emergency light and dark consoles; the legal boundary lines on the wall map in crisp gold. Accent: the gold line staying bright while the live layer under it goes black."
+      "Light and color: red emergency light and dark consoles; the legal boundary lines on the wall map in crisp gold. Accent: the gold line staying bright while the live layer under it goes black.",
+      "LOOK — Lochran has short silver hair combed back."
     ],
     "continuityFrom": "SHAT_I04_P07",
     "dialogueInline": [
@@ -637,10 +827,26 @@
           "placement": "Bottom half, full width: the gold line over black."
         }
       ],
-      "lettering": {
-        "strategy": "Six short alternating lines: Lochran's first and Owen's reply over panels 1 and 2, the second exchange over panel 3, the last exchange in the black under the gold line in panel 4."
-      }
-    }
+      "negativeSpace": [
+        {
+          "where": "the quietest background above the heads in panel 1",
+          "purpose": "one balloon: Lochran"
+        },
+        {
+          "where": "the quietest background above the heads in panel 2",
+          "purpose": "one balloon: Owen"
+        },
+        {
+          "where": "the quietest background above the heads in panel 3",
+          "purpose": "2 balloons in this order: Lochran, Owen"
+        },
+        {
+          "where": "the quietest background above the heads in panel 4",
+          "purpose": "2 balloons in this order: Lochran, Owen"
+        }
+      ]
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I04_P09",
@@ -657,9 +863,29 @@
       "C_shipCaptain"
     ],
     "panelPlan": [
-      "Large reveal panel: a major convergence node begins physically separating along one structural arm while occupied sections remain attached and people are still moving through them. The page's image, extreme wide in vacuum: a huge star-shaped junction where many corridor lanes once met, its arms of ivory-and-bronze structure each the size of a city block; one arm is pulling away at its root, a widening crack of black space opening across the joint with debris and frozen vapor glittering out of it, and along the arm's lit windows tiny figures still walk the corridors.",
-      "Inside the node, Alan and Owen see the arm's displacement cross the evacuation threshold; the captain confirms people remain in the lower section. Inset, medium: Alan, dressing on his brow, at a junction console with a displacement gauge past its marked line; Owen beside him already turning to the evacuation controls; the captain's face on a small comm screen.",
-      "Final panel gives the failing joint major visual scale as evacuation lights come on across the still-occupied arm. Wide strip along the bottom, close along the joint: the crack running away from us down the whole length of the arm, and down that arm, window by window, evacuation lights coming on in a running line of red-orange, the occupied sections lit from inside."
+      {
+        "panel": 1,
+        "action": "Large reveal panel: a major convergence node begins physically separating along one structural arm while occupied sections remain attached and people are still moving through them. The page's image, extreme wide in vacuum: a huge star-shaped junction where many corridor lanes once met, its arms of ivory-and-bronze structure each the size of a city block; one arm is pulling away at its root, a widening crack of black space opening across the joint with debris and frozen vapor glittering out of it, and along the arm's lit windows tiny figures still walk the corridors. One small, bright control room at the hub is where Alan and Owen are: the balloons in this panel come from its window.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Inside the node, Alan and Owen see the arm's displacement cross the evacuation threshold; the captain confirms people remain in the lower section. Inset, medium: Alan, dressing on his brow, at a junction console with a displacement gauge past its marked line; Owen beside him already turning to the evacuation controls; the captain's face on a small comm screen.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Wide strip along the bottom, close along the joint: the crack running away from us down the whole length of the arm, and down that arm, window by window, evacuation lights coming on in a running line of red-orange, the occupied sections lit from inside.",
+        "dialogueIndices": [
+          4
+        ]
+      }
     ],
     "directionInline": [
       "Give the convergence-node collapse major visual scale while keeping occupied sections and evacuation stakes readable.",
@@ -717,18 +943,19 @@
       "negativeSpace": [
         {
           "where": "the black space above the node in panel 1",
-          "purpose": "Alan's and Owen's first exchange"
+          "purpose": "2 balloons in this order: Alan, Owen"
         },
         {
           "where": "the edge of the inset in panel 2",
-          "purpose": "Alan's order to evacuate and the captain's line"
+          "purpose": "2 balloons in this order: Alan, the captain"
         },
         {
           "where": "the dark vacuum above the arm in panel 3",
-          "purpose": "Alan's last line"
+          "purpose": "one balloon: Alan"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I04_P10",
@@ -745,10 +972,35 @@
       "C_shipCaptain"
     ],
     "panelPlan": [
-      "Alan converts a traffic display into an evacuation map. Close on Alan's hands: two sweeps wipe the lane traffic off the junction display and one finger draws a single bold route down the node's maintenance spine.",
-      "Survivors move toward the remaining stable connection while structural panels tear free behind them. The big image, tall, looking down the length of the maintenance spine: a narrow tube of ribs and handholds, people moving hand over hand toward us, a worker with a child on her back, someone towing an older man by the belt; at the far end, wall panels tearing free and tumbling into the dark.",
-      "Rescue craft try to hold relative position in a drifting debris field. Exterior, medium: two small rescue craft firing thrusters in short bursts, holding station beside the arm while debris tumbles between them.",
-      "End on the last group reaching the junction as the arm moves out of alignment. Medium: the last few people pulled through the junction hatch by hands reaching from the junction side, the hatch rim visibly sliding out of line with the arm's mouth behind them."
+      {
+        "panel": 1,
+        "action": "Alan converts a traffic display into an evacuation map. Close on Alan's hands: two sweeps wipe the lane traffic off the junction display and one finger draws a single bold route down the node's maintenance spine.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Survivors move toward the remaining stable connection while structural panels tear free behind them. The big image, tall, looking down the length of the maintenance spine: a narrow tube of ribs and handholds, people moving hand over hand toward us, a worker with a child on her back, someone towing an older man by the belt; at the far end, wall panels tearing free and tumbling into the dark. At our end Owen, on the left, braces in the hatch frame and shouts to Alan, on the right, who is hauling the first of them in.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Rescue craft try to hold relative position in a drifting debris field. Exterior, medium: the captain's freighter, its cargo ring lit amber, and one small rescue craft firing thrusters in short bursts, holding station beside the arm while debris tumbles between them.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "End on the last group reaching the junction as the arm moves out of alignment. Medium: the last few people pulled through the junction hatch by Alan and two others reaching from the junction side, the hatch rim visibly sliding out of line with the arm's mouth behind them.",
+        "dialogueIndices": [
+          4
+        ]
+      }
     ],
     "directionInline": [
       "Keep the rescue procedural and physical, not abstract.",
@@ -812,26 +1064,27 @@
       "negativeSpace": [
         {
           "where": "the dark display edge in panel 1",
-          "purpose": "Alan's line about the maintenance spine"
+          "purpose": "one balloon: Alan"
         },
         {
           "where": "the black tube end beyond the people in panel 2",
-          "purpose": "Owen's question and Alan's answer"
+          "purpose": "2 balloons in this order: Owen, Alan"
         },
         {
           "where": "the debris field in panel 3",
-          "purpose": "the captain's line about rescue two"
+          "purpose": "one balloon: the captain"
         },
         {
           "where": "the dark above the hatch in panel 4",
-          "purpose": "Alan's last line"
+          "purpose": "one balloon: Alan"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I04_P11",
-    "summary": "Owen discovers he cannot close the approach, leaving incoming pilots to enter a dead junction without authoritative warning.",
+    "summary": "Owen can't close the lane from the junction either, and two ships are on it. One of them has already crossed the stop line, because the stop line has gone dark.",
     "setting": "S_BrokenNode",
     "region": "CollapseZone",
     "factions": [
@@ -844,10 +1097,35 @@
       "C_shipCaptain"
     ],
     "panelPlan": [
-      "Owen repeatedly sends closure commands through failing channels. Medium: Owen at the node's control station, sending again and again with the same precise keystroke, his jaw tighter each time.",
-      "Incoming craft remain visible on approach vectors that should have been blocked. Wide through the station's viewport: two ships' running lights coming in along an approach lane toward the broken junction, small and steady and unaware.",
-      "He attempts direct contact as the automated authority path dies. Close: Owen pulling a handset off its cradle to call direct, the automated authority indicator beside him going dark.",
-      "End on one incoming ship crossing the point where a functioning lockout would have stopped it. The big image, exterior: a line of dead stop-beacons across the approach lane, unlit, and one incoming freighter sliding across that line, its nose just past it, toward the tumbling arm."
+      {
+        "panel": 1,
+        "action": "Owen repeatedly sends closure commands through failing channels. Medium: Owen at the node's control station, sending again and again with the same precise keystroke, his jaw tighter each time, Alan looking over from the next console on the right.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Incoming craft remain visible on approach vectors that should have been blocked. Wide through the station's viewport: two ships' running lights coming in along an approach lane toward the broken junction, small and steady and unaware.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "He attempts direct contact as the automated authority path dies. Close: Alan's arm across the frame, pointing; Owen pulling a handset off its cradle to call direct, the automated authority indicator beside him going dark.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "End on one incoming ship crossing the point where a functioning lockout would have stopped it. The big image, exterior: a line of dead stop-beacons across the approach lane, unlit, and one incoming freighter sliding across that line, its nose just past it, toward the tumbling arm.",
+        "dialogueIndices": [
+          4
+        ]
+      }
     ],
     "directionInline": [
       "This pays off the dead-authority problem from Pages 7–8.",
@@ -872,7 +1150,7 @@
         "text": "Call them. Use the handset."
       },
       {
-        "handle": "@starsplit.capt",
+        "handle": "@starsplit.owen.hale",
         "text": "One of them just crossed the stop line. The line's gone dark, so they never saw it."
       }
     ],
@@ -880,57 +1158,58 @@
     "pageLayout": {
       "composition": "asymmetric",
       "visualPriority": "A freighter's nose sliding past a row of dead stop-beacons toward the broken junction.",
-      "readingFlow": "Three narrowing strips stacked across the top half, Owen trying harder in each; the broad lower half shows the ship crossing the dead line, the image the reader turns the page on.",
+      "readingFlow": "Two frames side by side across the top, Owen sending and the two ships still coming; then a narrow upright frame at the left for the handset, beside the large picture of the ship crossing the dead line, the one the reader turns the page on.",
       "primaryPanel": 4,
       "panels": [
         {
           "panel": 1,
           "role": "supporting",
           "scale": "medium",
-          "placement": "Top strip, full width: Owen sending."
+          "placement": "Top left: Owen sending, Alan at the next console."
         },
         {
           "panel": 2,
           "role": "supporting",
           "scale": "medium",
-          "placement": "Second strip, slightly narrower: the viewport and the two ships."
+          "placement": "Top right: the viewport and the two ships."
         },
         {
           "panel": 3,
           "role": "supporting",
           "scale": "small",
-          "placement": "Third strip, narrowest: the handset and the dying indicator."
+          "placement": "Lower left, narrow and tall: the handset and the dying indicator."
         },
         {
           "panel": 4,
           "role": "dominant",
           "scale": "large",
-          "placement": "Bottom half, full width: the ship crossing the dead stop-line."
+          "placement": "Lower right, two-thirds of the width and well over half the height: the ship crossing the dead stop line."
         }
       ],
       "negativeSpace": [
         {
           "where": "the dark station wall in panel 1",
-          "purpose": "Owen's line and Alan's question"
+          "purpose": "2 balloons in this order: Owen, Alan"
         },
         {
           "where": "the black space around the two ships in panel 2",
-          "purpose": "Owen's line about two ships"
+          "purpose": "one balloon: Owen"
         },
         {
           "where": "the edge of panel 3",
-          "purpose": "Alan's instruction to call them direct"
+          "purpose": "one balloon: Alan"
         },
         {
           "where": "the empty space beyond the stop-beacons in panel 4",
-          "purpose": "the captain's line"
+          "purpose": "one balloon: Owen"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I04_P12",
-    "summary": "A blinded incoming captain asks for manual guidance as the shattered node spins and Alan becomes the human replacement for the failed network.",
+    "summary": "A pilot nobody has met comes into the broken junction with every needle pointing somewhere different. Alan talks him in by the one beacon that isn't moving.",
     "setting": "S_BrokenNode",
     "region": "CollapseZone",
     "factions": [
@@ -939,23 +1218,47 @@
     ],
     "characters": [
       "C_alan",
-      "C_owen",
-      "C_shipCaptain"
+      "C_owen"
     ],
     "panelPlan": [
-      "Inside the incoming ship, nav references collapse into contradictory vectors. Close on the bridge: the nav display a starburst of arrows pointing every way at once, their lines crossing; the captain's hands gripping the controls.",
-      "The captain calls for guidance before the ship enters the node’s spin. Medium: the captain leaning to the comm, the viewport filled by the huge node arm slowly turning toward them.",
-      "Alan finds one surviving beacon and gives a narrow manual path through the debris. The big image: Alan at the node console, dressing on his brow, his face lit by one steady gold point on a screen full of dead markers, his finger on that one beacon; through the window behind him, the actual beacon, a small steady gold lamp in the debris.",
-      "End on the ship committing to the improvised guidance while the broken node turns around it. Exterior, wide: the freighter threading a narrow gap between tumbling debris and the turning arm, nose held two degrees off that one gold beacon lamp."
+      {
+        "panel": 1,
+        "action": "Close on the bridge of the incoming ship: the nav display a starburst of arrows pointing every way at once, their lines crossing; the pilot's thick hands gripping the controls.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 2,
+        "action": "Medium: the incoming pilot, gray-bearded, in a knit watch cap, leaning to the comm, the viewport filled by the huge node arm slowly turning toward them.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Alan finds one surviving beacon and gives a narrow manual path through the debris. The big image: Alan at the node console, dressing on his brow, his face lit by one steady gold point on a screen full of dead markers, his finger on that one beacon, the handset at his mouth; through the window behind him, the actual beacon, a small steady gold lamp in the debris.",
+        "dialogueIndices": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "End on the ship committing to the improvised guidance while the broken node turns around it. Exterior, wide: the freighter threading a narrow gap between tumbling debris and the turning arm, nose held two degrees off that one gold beacon lamp.",
+        "dialogueIndices": [
+          4
+        ]
+      }
     ],
     "directionInline": [
       "The transition from centralized automation to person-to-person rescue should be unmistakable.",
-      "Light and color: the bridge in cold blue nav glow; outside, black and tumbling debris in white flashes. Accent: the single steady gold beacon, the same gold in panels 3 and 4."
+      "Light and color: the bridge in cold blue nav glow; outside, black and tumbling debris in white flashes. Accent: the single steady gold beacon, the same gold in panels 3 and 4.",
+      "LOOK — The incoming pilot is not the freighter captain: a stocky man of about fifty with a short gray beard and a knit watch cap, on a small, older, cramped bridge."
     ],
     "continuityFrom": "SHAT_I04_P11",
     "dialogueInline": [
       {
-        "handle": "@starsplit.capt",
+        "speaker": "INCOMING PILOT",
         "text": "Junction, every needle I've got is pointing somewhere different. Give me something."
       },
       {
@@ -963,7 +1266,7 @@
         "text": "There's one beacon still lit. The gold one. Keep it two degrees port."
       },
       {
-        "handle": "@starsplit.capt",
+        "speaker": "INCOMING PILOT",
         "text": "One beacon? I can hardly see it."
       },
       {
@@ -992,7 +1295,7 @@
           "panel": 2,
           "role": "supporting",
           "scale": "medium",
-          "placement": "Top right, tilted further: the captain and the turning arm."
+          "placement": "Top right, tilted further: the incoming pilot and the turning arm."
         },
         {
           "panel": 3,
@@ -1010,18 +1313,19 @@
       "negativeSpace": [
         {
           "where": "the dark bridge ceiling in panel 2",
-          "purpose": "the captain's call for guidance"
+          "purpose": "one balloon: INCOMING PILOT"
         },
         {
           "where": "the dead screen around the gold point in panel 3",
-          "purpose": "Alan's line, the captain's question and Alan's answer"
+          "purpose": "3 balloons in this order: Alan, INCOMING PILOT, Alan"
         },
         {
           "where": "the black above the gap in panel 4",
-          "purpose": "Alan's last line"
+          "purpose": "one balloon: Alan"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I04_P13",
@@ -1036,10 +1340,34 @@
       "C_trafficCtrl"
     ],
     "panelPlan": [
-      "Back at Orban, Ava identifies one intermittent path among otherwise dead routes. Close over the controller's shoulder at his console: a lane map of gray dead routes and one thin line blinking on, off, on; Ava's finger lands on it.",
-      "Medicine pallets are loaded while the route flickers between open and unknown. Medium: the ice-blue cold-chain pallets from Issue 2 rolling up the ramp into the waiting ship, loaders in shirt sleeves, and over the dock the lane indicator blinking between green and gray.",
-      "Ava weighs the route against the destination’s medical need. Close on Ava: holding the convoy manifest against her chest, eyes on the blinking lane indicator, the pallets' ice-blue glow behind her shoulder.",
-      "End on the convoy preparing for Sector 9 despite no guarantee. The big image, borderless across the bottom of the page, wide from the dock floor: the medical ship's ramp, the ice-blue pallets aboard, its running lights coming up, and beyond it the corridor mouth that stayed dark through Issue 2 now flickering faintly, on and off."
+      {
+        "panel": 1,
+        "action": "Back at Orban, Ava identifies one intermittent path among otherwise dead routes. Close over the controller's shoulder at his console: a lane map of gray dead routes and one thin line blinking on, off, on; Ava's finger lands on it.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Medicine pallets are loaded while the route flickers between open and unknown. Medium: the ice-blue cold-chain pallets from Issue 2 rolling up the ramp into the waiting ship, loaders in shirt sleeves, and over the dock the lane indicator blinking between green and gray. In front Ava, on the left, points up at it; the controller, on the right, has come out with his slate.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Ava weighs the route against the destination’s medical need. Close on Ava: holding the convoy manifest against her chest, eyes on the blinking lane indicator, the pallets' ice-blue glow behind her shoulder.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 4,
+        "action": "End on the convoy preparing for Sector 9 despite no guarantee. The big image, borderless across the bottom of the page, wide from the dock floor: the medical ship's ramp, the ice-blue pallets aboard, its running lights coming up, and beyond it the corridor mouth that stayed dark through Issue 2 now flickering faintly, on and off.",
+        "dialogueIndices": [
+          4
+        ]
+      }
     ],
     "directionInline": [
       "Stage Ava's choice against visible medicine crates and an intermittently available route; the guaranteed harm of waiting must be readable without explanatory text.",
@@ -1102,22 +1430,23 @@
       "negativeSpace": [
         {
           "where": "the gray dead routes in panel 1",
-          "purpose": "Ava's instruction and the controller's reply"
+          "purpose": "2 balloons in this order: Ava, the traffic controller"
         },
         {
           "where": "the dock air above the blinking indicator in panel 2",
-          "purpose": "Ava's line and the controller's 'Sometimes.'"
+          "purpose": "2 balloons in this order: Ava, the traffic controller"
         },
         {
           "where": "the dim far dock above the ship in panel 4",
-          "purpose": "Ava's last line"
+          "purpose": "one balloon: Ava"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I04_P14",
-    "summary": "The traffic controller warns that Sector 9 may not even know it is open, but Ava commits to the gamble because waiting guarantees loss.",
+    "summary": "The controller warns Ava that the lane could shut on the crew halfway. She has told them so, and they're going anyway. She asks him to write down who went and where.",
     "setting": "S_OrbanPort",
     "region": "HighEraNetwork",
     "factions": [
@@ -1128,14 +1457,40 @@
       "C_trafficCtrl"
     ],
     "panelPlan": [
-      "The controller shows intermittent alignment with no confirmation from the far end. Medium: the traffic controller turning his screen toward Ava, the lane's alignment blinking and the far-end confirmation box empty and dark.",
-      "Ava steadies against the console as the port floor vibrates under another distant failure. Close: Ava's hand flat on the console, a cup rattling across it, her knees braced.",
-      "The convoy crew look to Ava rather than the system for the go/no-go choice. Medium wide, from behind Ava: the convoy crew at the bottom of the ramp, helmets under their arms, every face turned to her and none to the boards.",
-      "End on the first medical ship entering the uncertain route. The big image, wide from the port's glass wall: the medical ship sliding into the flickering corridor mouth, its running lights receding; in the foreground, the traffic controller alone at the glass, writing the convoy's route down by hand on his slate."
+      {
+        "panel": 1,
+        "action": "The controller shows intermittent alignment with no confirmation from the far end. Medium: the traffic controller, on the left, turning his screen toward Ava, on the right, the lane's alignment blinking and the far-end confirmation box empty and dark.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Ava steadies against the console as the port floor vibrates under another distant failure. Close: Ava's hand flat on the console, a cup rattling across it, the controller's hand catching it; both of them braced, their faces near each other above it.",
+        "dialogueIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Medium wide, over Ava's and the controller's shoulders: the convoy crew at the bottom of the ramp, helmets under their arms, every face turned to her and none to the boards; the controller's face in profile beside hers. Jalen stands in front, nearest Ava.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "The big image, wide from the port's glass wall: the medical ship sliding into the flickering corridor mouth, its running lights receding. In the foreground Ava stands at the glass watching it go, and beside her the traffic controller writes its route down by hand on his slate.",
+        "dialogueIndices": []
+      }
     ],
     "directionInline": [
       "Finish on action: Ava’s model of authority is becoming practical trust under uncertainty.",
-      "Light and color: bright port white dimming with each tremor; the ice-blue cargo glow; the corridor mouth's faint flicker. Accent: the small warm lamp over the controller's slate in the last panel."
+      "Light and color: bright port white dimming with each tremor; the ice-blue cargo glow; the corridor mouth's faint flicker. Accent: the small warm lamp over the controller's slate in the last panel.",
+      "LOOK — Jalen, a Convoy pilot: tall, early thirties, dark brown skin, shaved head, short black beard, patched dark-orange flight jacket, helmet under one arm."
     ],
     "continuityFrom": "SHAT_I04_P13",
     "dialogueInline": [
@@ -1167,54 +1522,51 @@
     "sceneId": "SCN_SHAT_I04_S05",
     "pageLayout": {
       "composition": "asymmetric",
-      "visualPriority": "The medical ship disappearing into the flicker while the controller, alone at the glass, writes down where it went.",
-      "readingFlow": "Three stacked bands that get shorter as the argument gets shorter, then the broad silent bottom panel where the ship goes and someone keeps the record.",
+      "visualPriority": "The medical ship disappearing into the flicker while Ava watches at the glass and the controller, beside her, writes down where it went.",
+      "readingFlow": "Two frames side by side across the top for the argument, a shorter one for the crew under them at the left, then the broad silent picture that wraps under it and up the right side, where the ship goes and somebody keeps the record.",
       "primaryPanel": 4,
       "panels": [
         {
           "panel": 1,
           "role": "supporting",
           "scale": "medium",
-          "placement": "Top band, full width: the controller turning his screen."
+          "placement": "Top left: the screen turned toward Ava."
         },
         {
           "panel": 2,
           "role": "supporting",
           "scale": "small",
-          "placement": "Second band, shorter: Ava's hand and the rattling cup."
+          "placement": "Top right: the shaking console and the rattling cup."
         },
         {
           "panel": 3,
           "role": "supporting",
           "scale": "medium",
-          "placement": "Third band, shorter still, wide: the crew looking at Ava."
+          "placement": "Middle left, half the page wide: the crew at the ramp, with Ava and the controller."
         },
         {
           "panel": 4,
           "role": "dominant",
           "scale": "large",
-          "placement": "Bottom half, full width and silent: the ship leaving and the controller at the glass."
+          "placement": "The bottom half of the page, rising up the right side beside panel 3, silent: the ship leaving, Ava and the controller at the glass."
         }
       ],
       "negativeSpace": [
         {
           "where": "the dark top of the screen in panel 1",
-          "purpose": "the controller's warning and Ava's reply"
+          "purpose": "2 balloons in this order: the traffic controller, Ava"
         },
         {
           "where": "the console edge in panel 2",
-          "purpose": "the controller's line about permission and Ava's answer"
+          "purpose": "2 balloons in this order: the traffic controller, Ava"
         },
         {
           "where": "the high dock above the crew in panel 3",
-          "purpose": "the controller's question and Ava's last line"
-        },
-        {
-          "where": "the glass wall in panel 4",
-          "purpose": "silence; no balloon"
+          "purpose": "2 balloons in this order: the traffic controller, Ava"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I04_P15",
@@ -1229,10 +1581,34 @@
       "C_outerTech"
     ],
     "panelPlan": [
-      "Wide outer habitat cycling from light to darkness in uneven sections. The big image: a long curving view down the Outer Ring's inhabited deck, sections of it blinking dark and back in uneven blocks like a failing street of lamps; laundry, hydroponic racks and hatches with shoes outside visible in the lit blocks, a family closing a hatch in a dark one.",
-      "Ruben’s crew sees atmosphere and power loads spike across local systems. Medium: Ruben and the technician at a patched panel, two gauges side by side jumping in opposite directions, air load up and power down.",
-      "A major conduit bucks under the surge. Close: a thick conduit along the ceiling jerking against its brackets, one bracket snapping, the panel border cracked where the conduit kicks through it.",
-      "End on Ruben warning that one more hit could drop atmosphere. Medium close: Ruben's face in a dark section, lit only by the technician's hand lamp, already pulling on his gloves."
+      {
+        "panel": 1,
+        "action": "Wide outer habitat cycling from light to darkness in uneven sections. The big image: a long curving view down the Outer Ring's inhabited deck, sections of it blinking dark and back in uneven blocks like a failing street of lamps; laundry, hydroponic racks and hatches with shoes outside visible in the lit blocks, a family closing a hatch in a dark one.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 2,
+        "action": "Ruben’s crew sees atmosphere and power loads spike across local systems. Medium: Ruben and the technician at a patched panel, two gauges side by side jumping in opposite directions, air load up and power down.",
+        "dialogueIndices": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "A major conduit bucks under the surge. Close: a thick conduit along the ceiling jerking against its brackets, one bracket snapping, Tavi ducking under it with an arm over her head, the panel border cracked where the conduit kicks through it.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "End on Ruben warning that one more hit could drop atmosphere. Medium close: Ruben's face in a dark section, lit only by the technician's hand lamp, already pulling on his gloves.",
+        "dialogueIndices": [
+          4
+        ]
+      }
     ],
     "directionInline": [
       "Keep the threat domestic and bodily: light, air, pressure.",
@@ -1294,23 +1670,20 @@
       ],
       "negativeSpace": [
         {
-          "where": "a dark block of the deck in panel 1",
-          "purpose": "Ruben's line about atmosphere load"
-        },
-        {
           "where": "the panel above the gauges in panel 2",
-          "purpose": "the technician's line and Ruben's reply"
+          "purpose": "3 balloons in this order: Ruben, Tavi, Ruben"
         },
         {
           "where": "the dark ceiling in panel 3",
-          "purpose": "the technician's warning"
+          "purpose": "one balloon: Tavi"
         },
         {
           "where": "the dark around Ruben's face in panel 4",
-          "purpose": "Ruben's last line"
+          "purpose": "one balloon: Ruben"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I04_P16",
@@ -1325,10 +1698,30 @@
       "C_outerTech"
     ],
     "panelPlan": [
-      "The outer technician rejects waiting for remote assistance and starts stripping usable support material nearby. Medium: the technician pulls off her comm headset and drops it, then sets a pry bar to the handrail of a hydroponic rack.",
-      "Ruben redirects workers to a failing conduit while others isolate nonessential loads. Medium wide: Ruben pointing with a wrench, six workers in mismatched coveralls splitting two ways, some to the conduit and some throwing switches dark along a wall.",
-      "Improvised braces take strain as the habitat remains partially powered. The big image: a column of mismatched braces, a railing, a bed frame, a section of ladder, wedged under the bucking conduit and taking its weight as it settles onto them; half the lights on.",
-      "End on the crew holding the system together by hand. Wide strip: the six workers, Ruben among them, leaning shoulders and palms into the braces in a line, faces turned away, the lights steady above them."
+      {
+        "panel": 1,
+        "action": "The outer technician rejects waiting for remote assistance and starts stripping usable support material nearby. Medium: the technician pulls off her comm headset and drops it, then sets a pry bar to the handrail of a hydroponic rack.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Ruben redirects workers to a failing conduit while others isolate nonessential loads. Medium wide: Ruben pointing with a wrench, six workers in mismatched coveralls splitting two ways, some to the conduit and some throwing switches dark along a wall.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Improvised braces take strain as the habitat remains partially powered. The big image: a column of mismatched braces, a railing, a bed frame, a section of ladder, wedged under the bucking conduit and taking its weight as it settles onto them; half the lights on.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 4,
+        "action": "End on the crew holding the system together by hand. Wide strip: the six workers, Ruben among them, leaning shoulders and palms into the braces in a line, faces turned away, the lights steady above them.",
+        "dialogueIndices": []
+      }
     ],
     "directionInline": [
       "Keep the repair improvised, local, and materially grounded: mismatched braces, hand tools, and worn outer infrastructure; do not introduce mature post-Break faction insignia.",
@@ -1347,51 +1740,52 @@
     ],
     "sceneId": "SCN_SHAT_I04_S06",
     "pageLayout": {
-      "composition": "vertical",
+      "composition": "asymmetric",
       "visualPriority": "A column of mismatched braces, a railing, a bed frame and a ladder section, holding up a bucking conduit.",
-      "readingFlow": "Four full-width bands stacked down the page, the third the tallest for the braces taking the load; the last is a long, low strip of six people leaning into the work.",
+      "readingFlow": "The left side holds two frames one above the other, Tavi letting go of the headset and Ruben splitting the crew; the right side is the tall picture of the braces taking the load, and a low strip along the bottom holds the six of them by hand.",
       "primaryPanel": 3,
       "panels": [
         {
           "panel": 1,
           "role": "supporting",
           "scale": "medium",
-          "placement": "Top band: the technician drops the headset and takes the pry bar."
+          "placement": "Top left: the technician drops the headset and takes the pry bar."
         },
         {
           "panel": 2,
           "role": "supporting",
           "scale": "medium",
-          "placement": "Second band: Ruben splitting the crew."
+          "placement": "Left, under panel 1: Ruben splitting the crew."
         },
         {
           "panel": 3,
           "role": "dominant",
           "scale": "large",
-          "placement": "Third band, the tallest on the page: the braces taking the strain."
+          "placement": "Right side, more than half the width and three-quarters of the height: the braces taking the strain."
         },
         {
           "panel": 4,
           "role": "supporting",
           "scale": "medium",
-          "placement": "Bottom band, long and low: the crew holding by hand."
+          "placement": "Bottom, long and low, full width: the crew holding by hand."
         }
       ],
       "negativeSpace": [
         {
           "where": "the dark above the dropped headset in panel 1",
-          "purpose": "the technician's line"
+          "purpose": "one balloon: Tavi"
         },
         {
           "where": "the wall of switches behind Ruben in panel 2",
-          "purpose": "Ruben's line"
+          "purpose": "one balloon: Ruben"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I04_P17",
-    "summary": "The Council gathers inside a communications storm while Lochran still argues that projecting command is essential to preventing panic.",
+    "summary": "In the Council chamber Lochran wants the ports back up on the wall. Damian tells him they can hear him and have stopped answering.",
     "setting": "S_CoopHall",
     "region": "HighEraCore",
     "factions": [
@@ -1404,14 +1798,37 @@
       "C_damian"
     ],
     "panelPlan": [
-      "Wide Council chamber with overlapping alarms, broken feeds, and delegates receiving contradictory world reports. Wide, high: the Council chamber's tiers half full, delegates standing in clusters around their own slates, each cluster lit a different color by its own world's feed; the floor map dark and torn.",
-      "Lochran tries to reestablish a single command channel and calls for visible authority. Medium: Lochran at the presentation rail, both hands on it, the central display above him.",
-      "Several world feeds drop while he speaks. Small: a row of world feeds along the chamber wall blinking out to black one after another behind his head.",
-      "End on the chamber unable to behave like one center anymore. The big image, straight down on the chamber floor: the delegates scattered into separate islands of light, each around its own feed, with dark empty floor between them; nobody stands at the center."
+      {
+        "panel": 1,
+        "action": "Wide Council chamber with overlapping alarms, broken feeds, and delegates receiving contradictory world reports. Wide, high: the Council chamber's tiers half full, delegates standing in clusters around their own slates, each cluster lit a different color by its own world's feed; the floor map dark and torn.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 2,
+        "action": "Lochran tries to reestablish a single command channel and calls for visible authority. Medium: Lochran at the presentation rail, both hands on it, the central display above him.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Small: a row of world feeds along the chamber wall blinking out to black one after another. Damian stands under them, half turned to Lochran, a dead slate in his hand.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "The big image, from high above the chamber floor: the delegates scattered into separate huddles, each around its own light with their backs turned, dark empty floor between them. Lochran is alone at the rail at the near edge, looking up at the dark wall of feeds.",
+        "dialogueIndices": [
+          2
+        ]
+      }
     ],
     "directionInline": [
       "Play both truths at once: social panic is dangerous, and the old command structure is no longer capable of containing the physical crisis.",
-      "Light and color: the Council's gold mostly dark; each delegation lit by its own feed in a slightly different hue. Accent: the empty, unlit center of the floor."
+      "Light and color: the Council's gold mostly dark; each delegation lit by its own feed in a slightly different hue. Accent: the empty, unlit center of the floor.",
+      "LOOK — Lochran has short silver hair combed back. Damian has dark hair. Keep the two men easy to tell apart."
     ],
     "dialogueInline": [
       {
@@ -1430,8 +1847,8 @@
     "sceneId": "SCN_SHAT_I04_S07",
     "pageLayout": {
       "composition": "montage",
-      "visualPriority": "From straight overhead, the Council floor broken into separate islands of colored light with nobody at the center.",
-      "readingFlow": "Frames arranged like islands with wide dark gutters between them; the reader moves from cluster to cluster to the speaking Chair and the dying feeds, then down into the large overhead where the center is empty.",
+      "visualPriority": "From high above, the Council floor broken into separate islands of colored light, and one man alone at the rail with his face turned up to a dead wall.",
+      "readingFlow": "Frames arranged like islands with wide dark gutters between them; the reader moves from cluster to cluster to the speaking Chair and the dying feeds, then out into the large high view where the center is empty.",
       "primaryPanel": 4,
       "panels": [
         {
@@ -1456,13 +1873,25 @@
           "panel": 4,
           "role": "dominant",
           "scale": "large",
-          "placement": "Bottom half, the largest frame: overhead on the scattered floor."
+          "placement": "Bottom half, the largest frame: from high above, the scattered floor and Lochran alone at the rail."
         }
       ],
-      "lettering": {
-        "strategy": "Six lines in three quick exchanges: Lochran and Iskara over panel 1's dark upper tiers, Lochran and Damian beside panels 2 and 3, Lochran's order and Damian's answer in the empty center of panel 4."
-      }
-    }
+      "negativeSpace": [
+        {
+          "where": "the quietest background above the heads in panel 2",
+          "purpose": "one balloon: Lochran"
+        },
+        {
+          "where": "the quietest background above the heads in panel 3",
+          "purpose": "one balloon: Damian"
+        },
+        {
+          "where": "the quietest background above the heads in panel 4",
+          "purpose": "one balloon: Lochran"
+        }
+      ]
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I04_P18",
@@ -1479,14 +1908,39 @@
       "C_damian"
     ],
     "panelPlan": [
-      "Iskara brings casualty and failure reports into the same space as Lochran’s command plan. Medium: Iskara laying three report slates down on top of Lochran's command plan on the rail, one by one, each with its own image: a gray port board, a dark habitat, a crack in a node arm.",
-      "She confronts him at close range rather than through procedural debate. The big image, close two-shot in profile at eye level, the two faces a hand's width apart; Iskara's chin up, Lochran upright.",
-      "Delegates around them stop pretending this is a normal Council disagreement. Medium wide: delegates on the nearby tiers have stopped talking and turned to watch; an aide lowers a slate.",
-      "End on Lochran’s practiced composure finally cracking. Close on Lochran: a small thing, his hand on the rail trembling once, his eyes dropping to the floor."
+      {
+        "panel": 1,
+        "action": "Iskara brings casualty and failure reports into the same space as Lochran’s command plan. Medium: Iskara laying three report slates down on top of Lochran's command plan on the rail, one by one, each with its own image: a gray port board, a dark habitat, a crack in a node arm.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "She confronts him at close range rather than through procedural debate. The big image, close two-shot in profile at eye level, the two faces a hand's width apart; Iskara's chin up, Lochran upright.",
+        "dialogueIndices": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Delegates around them stop pretending this is a normal Council disagreement. Medium wide: delegates on the nearby tiers have stopped talking and turned to watch; an aide lowers a slate.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 4,
+        "action": "End on Lochran’s practiced composure finally cracking. Close on Lochran: a small thing, his hand on the rail trembling once, his eyes dropping to the floor.",
+        "dialogueIndices": [
+          4
+        ]
+      }
     ],
     "directionInline": [
       "This is moral accusation grounded in consequences already shown.",
-      "Light and color: dim gold; the report slates' cold light on both faces. Accent: Lochran's hand on the rail."
+      "Light and color: dim gold; the report slates' cold light on both faces. Accent: Lochran's hand on the rail.",
+      "LOOK — Lochran has short silver hair combed back. Damian has dark hair. Keep the two men easy to tell apart."
     ],
     "continuityFrom": "SHAT_I04_P17",
     "dialogueInline": [
@@ -1546,18 +2000,19 @@
       "negativeSpace": [
         {
           "where": "the dark tiers above the slates in panel 1",
-          "purpose": "Iskara's list of what is happening"
+          "purpose": "one balloon: Iskara"
         },
         {
           "where": "the dark above the two profiles in panel 2",
-          "purpose": "Lochran's reply, Iskara's answer and Lochran's line about a center"
+          "purpose": "3 balloons in this order: Lochran, Iskara, Lochran"
         },
         {
           "where": "the wide gutter around panel 4",
-          "purpose": "Iskara's last line"
+          "purpose": "one balloon: Iskara"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I04_P19",
@@ -1574,14 +2029,41 @@
       "C_damian"
     ],
     "panelPlan": [
-      "Damian scans world channels with different needs and different surviving capabilities. Medium: Damian at a comms bank, a grid of world channels in front of him, each square a different kind of place: a port, a ring habitat, a farm world, a relay station.",
-      "He stops editing one central statement and begins routing practical guidance outward. Close: Damian pushing the single long central statement off his screen and opening many short ones, sleeves rolled, a stylus behind his ear.",
-      "Lochran and Iskara remain divided behind him while the communications work becomes decentralized. Medium: Damian in the foreground working; behind him, out of focus, Lochran and Iskara standing apart on either side of the rail, not looking at each other.",
-      "End on multiple separate world messages leaving the chamber instead of one Cooperative broadcast. The big image: from the comms bank, many small separate lines of light leave through the chamber's high windows, each a different color for its world, fanning out like the triage orders at the end of Issue 3, while the great central broadcast mast above the hall stays dark."
+      {
+        "panel": 1,
+        "action": "Damian scans world channels with different needs and different surviving capabilities. Medium: Damian at a comms bank, a grid of world channels in front of him, each square a different kind of place: a port, a ring habitat, a farm world, a relay station.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "He stops editing one central statement and begins routing practical guidance outward. Close: Damian pushing the single long central statement off his screen and opening many short ones, sleeves rolled, a stylus behind his ear; Lochran at his shoulder, reading over it.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Lochran and Iskara remain divided behind him while the communications work becomes decentralized. Medium: Damian in the foreground working; behind him, out of focus, Lochran and Iskara standing apart on either side of the rail, not looking at each other.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "End on multiple separate world messages leaving the chamber instead of one Cooperative broadcast. The big image: Damian and Lochran are two dark figures at the comms bank in the foreground; from it, many small separate lines of light leave through the chamber's high windows, each a different color for its world, fanning out like the triage orders at the end of Issue 3, while the great central broadcast mast above the hall stays dark.",
+        "dialogueIndices": [
+          4,
+          5
+        ]
+      }
     ],
     "directionInline": [
       "Show Damian changing what he does, not only what he believes.",
-      "Light and color: dim Council gold; each world channel in its own color. Accent: the many colored message lines leaving, and the dark central mast."
+      "Light and color: dim Council gold; each world channel in its own color. Accent: the many colored message lines leaving, and the dark central mast.",
+      "LOOK — Lochran has short silver hair combed back. Damian has dark hair. Keep the two men easy to tell apart."
     ],
     "continuityFrom": "SHAT_I04_P18",
     "dialogueInline": [
@@ -1642,10 +2124,26 @@
           "placement": "Bottom right cell, enlarged to half the page: the messages leaving."
         }
       ],
-      "lettering": {
-        "strategy": "Six lines: Damian and Lochran's first exchange over panels 1 and 2, Damian's line about bracing a conduit and Iskara's over panel 3, Lochran's question and Damian's answer over the high windows in panel 4."
-      }
-    }
+      "negativeSpace": [
+        {
+          "where": "the quietest background above the heads in panel 1",
+          "purpose": "one balloon: Damian"
+        },
+        {
+          "where": "the quietest background above the heads in panel 2",
+          "purpose": "2 balloons in this order: Lochran, Damian"
+        },
+        {
+          "where": "the quietest background above the heads in panel 3",
+          "purpose": "one balloon: Iskara"
+        },
+        {
+          "where": "the quietest background above the heads in panel 4",
+          "purpose": "2 balloons in this order: Lochran, Damian"
+        }
+      ]
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I04_P20",
@@ -1661,10 +2159,35 @@
       "C_shipCaptain"
     ],
     "panelPlan": [
-      "Establish a calm pocket surrounded by visibly warped corridor space and drifting debris. The big image, borderless across the top two-thirds: a round, still bubble of clear starfield around the steady gold beacon from page 12, and all around it, outside the bubble, space smeared and warped, debris tumbling.",
-      "Alan anchors rescue traffic to one surviving beacon rather than the dead network. Small floating frame: Alan at the node console, dressing on his brow, drawing lines from the one gold beacon to each rescue craft marker, a cold cup within reach.",
-      "Captains take assigned sectors and move toward scattered survivors. Small floating frame: three small rescue craft peeling away in three directions from the beacon, each toward a tiny tumbling figure in a suit.",
-      "End on the first rescue craft crossing into the pocket. Small floating frame: a rescue craft's nose breaking through the bubble's edge, the smear of warped space sliding off its hull into clean starlight."
+      {
+        "panel": 1,
+        "action": "Establish a calm pocket surrounded by visibly warped corridor space and drifting debris. The big image, borderless across the top two-thirds: a round, still bubble of clear starfield around the steady gold beacon from page 12, and all around it, outside the bubble, space smeared and warped, debris tumbling.",
+        "dialogueIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Alan anchors rescue traffic to one surviving beacon rather than the dead network. Small floating frame: Alan at the node console, dressing on his brow, drawing lines from the one gold beacon to each rescue craft marker, a cold cup within reach.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Captains take assigned sectors and move toward scattered survivors. Small floating frame: three small rescue craft peeling away in three directions from the beacon, each toward a tiny tumbling figure in a suit.",
+        "dialogueIndices": [
+          3
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "End on the first rescue craft crossing into the pocket. Small floating frame: a rescue craft's nose breaking through the bubble's edge, the smear of warped space sliding off its hull into clean starlight.",
+        "dialogueIndices": [
+          4
+        ]
+      }
     ],
     "directionInline": [
       "The rescue cluster is a practical replacement for centralized routing.",
@@ -1726,15 +2249,24 @@
       ],
       "negativeSpace": [
         {
-          "where": "the clean black inside the pocket in panel 1",
-          "purpose": "Alan's line about Beacon Seven and the captain's question"
+          "where": "the clean black inside the pocket in panel 1: radio balloons",
+          "purpose": "2 balloons in this order: Alan, the captain"
         },
         {
-          "where": "the dark between the floating frames",
-          "purpose": "Alan's answer, the captain's reply and Alan's sector assignment"
+          "where": "the quietest background above the heads in panel 2",
+          "purpose": "one balloon: Alan"
+        },
+        {
+          "where": "the dark above the three craft in panel 3",
+          "purpose": "one balloon: the captain"
+        },
+        {
+          "where": "the clean starlight in panel 4",
+          "purpose": "one balloon: Alan"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I04_P21",
@@ -1750,12 +2282,45 @@
       "C_shipCaptain"
     ],
     "panelPlan": [
-      "Rescue craft crosses the temporary pocket boundary. Small: the rescue craft pushing through the bubble wall.",
-      "Debris shifts and forces a second craft to roll away. Medium, tilted: a tumbling hull plate sweeping in and a second craft rolling hard away, thrusters flaring.",
-      "Two survivors transfer across a maintenance tether. The big image: two suited survivors going hand over hand along a thin tether between a broken arm hatch and the rescue craft's open lock, a crew member leaning out of the lock with one hand stretched for the first of them; the gold beacon far behind.",
-      "The stable pocket contracts on Alan's live map. Small, close: the round bubble on Alan's map shrinking, its edge pulling in.",
-      "A captain reports four people still outside the line; Alan refuses to reduce the count to fit the time. Medium: Alan with four fingers held up to the comm screen, not three.",
-      "Final panel: the rescue craft turns back toward the moving boundary. Narrow, exterior: the rescue craft banking around, nose back toward the bubble's edge."
+      {
+        "panel": 1,
+        "action": "Rescue craft crosses the temporary pocket boundary. Small: the rescue craft pushing through the bubble wall.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 2,
+        "action": "Debris shifts and forces a second craft to roll away. Medium, tilted: a tumbling hull plate sweeping in and a second craft rolling hard away, thrusters flaring.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Two survivors transfer across a maintenance tether. The big image: two suited survivors going hand over hand along a thin tether between a broken arm hatch and the rescue craft's open lock, a crew member leaning out of the lock with one hand stretched for the first of them; the gold beacon far behind.",
+        "dialogueIndices": [
+          1
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "The stable pocket contracts on Alan's live map. Small, close: the round bubble on Alan's map shrinking, its edge pulling in.",
+        "dialogueIndices": [
+          2
+        ]
+      },
+      {
+        "panel": 5,
+        "action": "Medium: Alan at the console with two fingers of each hand held up, two and two. The captain, on the small comm screen on the left, has already started to nod.",
+        "dialogueIndices": [
+          3,
+          4
+        ]
+      },
+      {
+        "panel": 6,
+        "action": "Final panel: the rescue craft turns back toward the moving boundary. Narrow, exterior: the rescue craft banking around, nose back toward the bubble's edge.",
+        "dialogueIndices": []
+      }
     ],
     "directionInline": [
       "Keep action readable and spatially coherent.",
@@ -1788,7 +2353,7 @@
     "pageLayout": {
       "composition": "freeform",
       "visualPriority": "Two small suited figures on a thin tether between a broken hatch and an open lock, a hand reaching out for them.",
-      "readingFlow": "Small frames tumble around the large tether panel at the center like debris; the four fingers come just before a narrow last frame at the right edge where the craft turns back, the pull to the next page.",
+      "readingFlow": "Small frames tumble around the large tether panel at the center like debris; Alan's raised hands come just before a narrow last frame at the right edge where the craft turns back, the pull to the next page.",
       "primaryPanel": 3,
       "panels": [
         {
@@ -1819,7 +2384,7 @@
           "panel": 5,
           "role": "supporting",
           "scale": "medium",
-          "placement": "Frame below at center: Alan's four fingers."
+          "placement": "Frame below at center: Alan's hands, two fingers up on each."
         },
         {
           "panel": 6,
@@ -1831,18 +2396,23 @@
       "negativeSpace": [
         {
           "where": "the black space beyond the rolling craft in panel 2",
-          "purpose": "the captain's line about the moving boundary"
+          "purpose": "one balloon: the captain"
         },
         {
           "where": "the clear dark around the tether in panel 3",
-          "purpose": "the captain's line about four survivors"
+          "purpose": "one balloon: the captain"
         },
         {
-          "where": "the dark beside the map in panel 4 and Alan's raised hand in panel 5",
-          "purpose": "Alan's line, the captain's refusal and Alan's order"
+          "where": "the quietest background above the heads in panel 4",
+          "purpose": "one balloon: Alan"
+        },
+        {
+          "where": "the quietest background above the heads in panel 5",
+          "purpose": "2 balloons in this order: the captain, Alan"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I04_P22",
@@ -1858,10 +2428,30 @@
       "C_shipCaptain"
     ],
     "panelPlan": [
-      "The captain watches the pocket boundary move against the beacon. Medium: the captain at the viewport, the bubble's edge visibly sliding past the gold beacon.",
-      "Alan orders the last transfer completed before withdrawal. Close: Alan at the console, one hand pressed flat to his bandaged brow, the other on the comm key.",
-      "A final survivor is pulled aboard as the field distorts across the rescue path. The big image: in the open airlock, a crew member hauling the last suited survivor in by the harness, both falling backward into the lock together, while the warped smear of space rolls in across the tether like fog.",
-      "End on the cluster breaking formation and escaping just before the pocket shifts. Wide strip: the rescue craft scattering outward in every direction from the beacon, the bubble collapsing behind them."
+      {
+        "panel": 1,
+        "action": "The captain watches the pocket boundary move against the beacon. Medium: the captain at the viewport, the bubble's edge visibly sliding past the gold beacon.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 2,
+        "action": "Alan orders the last transfer completed before withdrawal. Close: Alan at the console, one hand pressed flat to his bandaged brow, the other on the comm key.",
+        "dialogueIndices": []
+      },
+      {
+        "panel": 3,
+        "action": "A final survivor is pulled aboard as the field distorts across the rescue path. The big image: in the open airlock, a crew member hauling the last suited survivor in by the harness, both falling backward into the lock together, while the warped smear of space rolls in across the tether like fog.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 4,
+        "action": "End on the cluster breaking formation and escaping just before the pocket shifts. Wide strip: the rescue craft scattering outward in every direction from the beacon, the bubble collapsing behind them.",
+        "dialogueIndices": [
+          1
+        ]
+      }
     ],
     "directionInline": [
       "The rescue succeeds locally while the larger system continues failing.",
@@ -1913,14 +2503,15 @@
       "negativeSpace": [
         {
           "where": "the warm lock interior above the two figures in panel 3",
-          "purpose": "the captain's line"
+          "purpose": "one balloon: the captain"
         },
         {
           "where": "the black space above the scattering craft in panel 4",
-          "purpose": "Alan's order"
+          "purpose": "one balloon: Alan"
         }
       ]
-    }
+    },
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I04_P23",
@@ -1935,9 +2526,28 @@
       "C_owen"
     ],
     "panelPlan": [
-      "Small opening panel: Owen Hale in the doorway behind Liora, a hand lamp held low, his BHA coat torn at the shoulder; Liora does not turn around, her hand closing over the notebook in her coat pocket, her eyes on the map.",
-      "Nearly full-page panel: Liora watches the five remaining network nodes blink out one by one across an otherwise dark system map, each loss leaving more empty space than the last. A vast dark system map filling the page, Liora a small silhouette standing in front of it and Owen a second, smaller one by the door, both lit only by its last green-white points; the eye counts them down across the map, each one gone leaving a fading ring of afterglow in a wider stretch of dark.",
-      "Small final panel: the last trace disappears and Liora is left reflected in a dead display. Inset, close: the black glass of the dead map with nothing on it but Liora's own faint reflection, her face tired, one hand raised toward the glass."
+      {
+        "panel": 1,
+        "action": "Small opening panel: Owen Hale in the doorway behind Liora, a hand lamp held low, his BHA coat torn at the shoulder; Liora does not turn around, her hand closing over the notebook in her coat pocket, her eyes on the map.",
+        "dialogueIndices": [
+          0
+        ]
+      },
+      {
+        "panel": 2,
+        "action": "Nearly full-page panel: Liora watches the five remaining network nodes blink out one by one across an otherwise dark system map, each loss leaving more empty space than the last. A vast dark system map filling the page, Liora a small silhouette standing in front of it and Owen a second, smaller one by the door, both lit only by its last green-white points; the eye counts them down across the map, each one gone leaving a fading ring of afterglow in a wider stretch of dark.",
+        "dialogueIndices": [
+          1,
+          2
+        ]
+      },
+      {
+        "panel": 3,
+        "action": "Small final panel: the last trace disappears and Liora is left reflected in a dead display. Inset, close: the black glass of the dead map with nothing on it but Liora's own faint reflection, her face tired, one hand raised toward the glass.",
+        "dialogueIndices": [
+          3
+        ]
+      }
     ],
     "dialogueInline": [
       {
@@ -1987,38 +2597,56 @@
       "negativeSpace": [
         {
           "where": "the dark doorway above Owen in panel 1",
-          "purpose": "Owen's request"
+          "purpose": "one balloon: Owen"
         },
         {
           "where": "the dark map near the remaining points in panel 2",
-          "purpose": "'Five.' and 'Four.', each beside a light as it goes"
+          "purpose": "2 balloons in this order: Liora, Liora"
         },
         {
           "where": "the black glass above the reflection in panel 3",
-          "purpose": "Liora's last line"
+          "purpose": "one balloon: Liora"
         }
       ]
     },
     "directionInline": [
       "Light and color: almost total dark; a handful of small green-white points and their fading afterglow, then none. The last panel's only light is the faint room light on her reflection.",
       "Owen's request is quiet, not a threat, and Liora does not answer; he stays and watches with her. This seeds why she is in hiding in Issue 5. The page ends on her last line."
-    ]
+    ],
+    "promptPanelMode": "clean"
   },
   {
     "id": "SHAT_I04_P24",
-    "summary": "Post-collapse recovery takes shape through local repair, witnessed routes, supply movement, and accountable safety practices.",
-    "settingText": "Full-page post-collapse nightscape made of islands of human light: a damaged habitat braced by hand, a rough route board built from witness reports, supplies moving between local groups, and a newly painted safety mark whose use is still being negotiated.",
+    "summary": "The first dark after the network goes. A few hand lamps come on in a black port and a black habitat.",
+    "settingText": "Full-page nightscape on the first night after the network dies: a port and a habitat ring completely dark, with a few people close around hand lamps.",
     "panelPlan": [
-      "Single full-page story-world splash. Use one cinematic full-bleed illustration rather than conventional story panels. Extreme wide, at night, the dark after the network: across a black field of space and structure, small separate islands of warm human light: an Outer habitat section braced with mismatched struts and lit by hand lamps; a port concourse where people have built a rough route board on a wall from pinned slips and hand-drawn lines based on what returning pilots tell them, too far away to read, with figures crowding in to add to it; a small cargo shuttle carrying crates between two lit decks, guided in by a person waving a lamp.",
-      "Build the beat entirely through environment, infrastructure, equipment, and human activity. No reserved text area and no readable copy. In the foreground a worker with a brush and a single pot of paint is finishing a newly painted safety mark, the shared safety sigil, on a bulkhead beside a hatch, while two others stand with folded arms, one nodding and one not: its use is still being negotiated."
+      {
+        "panel": 1,
+        "action": "Single full-page story-world splash, one full-bleed picture. Extreme wide, the first dark after the network. A black port at the left and a black habitat ring at the right, their windows and lanes all out, stars showing between them. Here and there a hand lamp has come on, no more than a dozen in the whole picture, each with one or two faces close to its light: a mother and a boy at a gate, two dockworkers on a crate, an old man in a hatchway with his shoes in his hand. In the near foreground, largest, a girl of about nine holds a lamp up in both hands to see who else is there, and across the gap a second small lamp is being held up back to her. Nothing has been repaired. Nobody has started anything yet.",
+        "dialogueIndices": []
+      }
     ],
     "dialogueInline": [],
     "directionInline": [
-      "No captions or speech balloons.",
-      "No environmental lettering, labels, signage, logos, or incidental readable text.",
+      "No captions or speech balloons. No lettering, signs, screens, marks or emblems anywhere.",
+      "It is the first night. No repairs, no route board, no painted safety mark, no supplies moving.",
       "Preserve the established historical period, faction precursor design, technology state, and accumulated damage for this point in continuity.",
-      "Use the visible situation itself to carry the beat.",
-      "Light and color: deep blue-black night; separate islands of warm amber hand-lamp light with darkness between them and no unifying network glow. Accent: the fresh paint of the safety mark, still wet and catching the lamp."
-    ]
+      "Light and color: deep blue-black, a few small separate pools of white and amber lamplight, skin and coats keeping their own colors inside them. Accent: the girl's bright green jacket."
+    ],
+    "promptPanelMode": "clean",
+    "pageLayout": {
+      "composition": "splash",
+      "visualPriority": "A girl holding up one hand lamp in total darkness, and another lamp answering from across the gap.",
+      "readingFlow": "One picture: the near lamp and the girl's face first, then across the dark to the lamp that answers, then the few others scattered through the black.",
+      "primaryPanel": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "role": "dominant",
+          "scale": "splash",
+          "placement": "Full page, edge to edge, one single picture with no gutters and no inset frames."
+        }
+      ]
+    }
   }
 ]
