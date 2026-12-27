@@ -51,6 +51,12 @@ The publisher, 2026-12-21, after the one-page form test:
 - "Hold" for something staying the same ("something wrong that holds still," "it'll hold"). Say what it does: it stays, it doesn't move, it works.
 - Commentary on the words themselves ("I asked for nicer words," "as long as nobody calls it a part"). This was already banned. Characters talk about things, not about the vocabulary for things.
 
+### Habits to watch for (publisher, 2026-12-27)
+
+- **No soup.** Claude reaches for soup whenever a scene needs a joke or a homely detail. Stardust Station Issues 1 and 2 keep theirs. Nothing new gets soup, broth or stew, in the dialogue or in the pictures. Don't replace it everywhere with one other food.
+- **Don't open a reply with "Then..."** as a comeback ("Then give me five minutes..."). Say the line without it. It's fine in a caption that tells events in order, or as a real answer to "what if?"
+- **A reply has to answer what was just said.** If a quip would work after any line, it doesn't belong after this one.
+
 ## Comps by series
 
 | Series | Comps |
