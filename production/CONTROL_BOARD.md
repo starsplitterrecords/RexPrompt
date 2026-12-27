@@ -1,10 +1,10 @@
 # Visions Production Control Board
 
-Snapshot: 2026-12-26
+Snapshot: 2026-12-27
 
 This file is an operational snapshot, not a new creative authority. The weekly production audit writes it with `node tools/audit_all_series_production.cjs --board production/CONTROL_BOARD.md --visions <StarSplitterVisions checkout>`. Do not edit it by hand. Live state is on the production dashboard, and current work is in `operations/assignments.json`.
 
-**Generated from:** RexPrompt `38db44b4` and StarSplitterVisions `02791dc2`.
+**Generated from:** RexPrompt `d668b470` and StarSplitterVisions `02791dc2`.
 
 **Boundary:** Approved-draft counts come from the manifest only. They are not a measure of IMG artwork that exists elsewhere, visual continuity, lettering quality, mastering or print readiness. The file bytes are compared only to find duplicates.
 
@@ -26,7 +26,7 @@ State terms:
 
 ## Portfolio totals
 
-- **Approved-draft records:** 698. Every referenced file exists.
+- **Approved-draft records:** 700. Every referenced file exists.
 - **Byte duplicates:** none.
 - **Registered:** 118 show entries across 26 series, 3527 recipe units.
 - **Keeper references:** 468 records.
@@ -39,7 +39,7 @@ State terms:
 | Series | Released on Visions `main` | Approved drafts | First missing page / gaps |
 |---|---|---|---|
 | **Azure Reach** | Coming-soon entry only. | I1: 25/25. I2: 25/25. | Next to start: I3. |
-| **Backyard Rockets** | Issue 01: The Oxidizer Gap (20 reader pages + PDF). Issues 01–02: Combined Edition (47 reader pages + PDF). | I1: 21/23. I2: 25/27. I3: 8/22. | I1: `BR_S1E01_EDITOR_OPEN`, 2 missing, 20 approved after it. I2: `BR_S1E02_EDITOR_OPEN`, 2 missing, 24 approved after it. I3: `BR_S1E03_COVER`, 14 missing, 8 approved after it. Next to start: I4. |
+| **Backyard Rockets** | Issue 01: The Oxidizer Gap (20 reader pages + PDF). Issues 01–02: Combined Edition (47 reader pages + PDF). | I1: 23/23. I2: 25/27. I3: 8/22. | I2: `BR_S1E02_EDITOR_OPEN`, 2 missing, 24 approved after it. I3: `BR_S1E03_COVER`, 14 missing, 8 approved after it. Next to start: I4. |
 | **Division Threshold** | Coming-soon entry only. | I1: 29/29. | Next to start: I2. |
 | **Echoes of a Forgotten War** | Coming-soon entry only. | I1: 24/24. I2: 17/21. I3: 1/18. I4: 1/19. I5: 1/19. I6: 1/18. I7: 1/19. I8: 1/21. | I2: `EFW_S1E02_S07`, 4 missing, 7 approved after it. I3: `EFW_S1E03_EDITOR_OPEN`, 17 missing. I4: `EFW_S1E04_EDITOR_OPEN`, 18 missing. I5: `EFW_S1E05_EDITOR_OPEN`, 18 missing. I6: `EFW_S1E06_EDITOR_OPEN`, 17 missing. I7: `EFW_S1E07_EDITOR_OPEN`, 18 missing. I8: `EFW_S1E08_EDITOR_OPEN`, 20 missing. |
 | **The Forces of Darkness, LLC.** | Strips 1–26. Scheduled through strip 50 (2027-01-19). | V1: 25/25. V2: 25/25. | None. |
@@ -55,11 +55,11 @@ No approved drafts and not on Visions (14): Rex Fleet Academy: Anomalies of Brok
 
 ## Cross-project findings
 
-1. **Ready (4):** The Forces of Darkness, LLC. V1, The Forces of Darkness, LLC. V2, Rex Fleet I1, Low Tide C2.
-2. **Fully covered but not ready (15):** Shattering I1 (2 pages), Rex Fleet I3 (30 pages), Rex Fleet I4 (2 pages, 1 issue-level item), Azure Reach I1 (24 pages), Azure Reach I2 (1 page, 1 issue-level item), Stardust Station I1 (1 page), Stardust Station I2 (5 pages, 1 issue-level item), Stardust Station I3 (1 page), Vikings 2026 I1 (1 page), Vikings 2026 I2 (18 pages, 1 issue-level item), Vikings 2026 I4 (1 issue-level item), Low Tide C1 (5 pages), Division Threshold I1 (1 page), Sunforge Outlaw I1 (8 pages, 1 issue-level item), Echoes of a Forgotten War I1 (3 pages, 1 issue-level item).
+1. **Ready (7):** The Forces of Darkness, LLC. V1, The Forces of Darkness, LLC. V2, Rex Fleet I1, Stardust Station I1, Low Tide C2, Division Threshold I1, Backyard Rockets I1.
+2. **Fully covered but not ready (13):** Shattering I1 (1 page), Rex Fleet I3 (30 pages), Rex Fleet I4 (2 pages, 1 issue-level item), Azure Reach I1 (12 pages), Azure Reach I2 (1 page, 1 issue-level item), Stardust Station I2 (5 pages, 1 issue-level item), Stardust Station I3 (1 page), Vikings 2026 I1 (1 page), Vikings 2026 I2 (18 pages, 1 issue-level item), Vikings 2026 I4 (1 issue-level item), Low Tide C1 (5 pages), Sunforge Outlaw I1 (7 pages, 1 issue-level item), Echoes of a Forgotten War I1 (3 pages, 1 issue-level item).
 3. **Fully covered and unreleased (14):** Shattering I1, Rex Fleet I3, Rex Fleet I4, Azure Reach I1, Azure Reach I2, Stardust Station I2, Stardust Station I3, Vikings 2026 I2, Vikings 2026 I4, Low Tide C1, Low Tide C2, Division Threshold I1, Sunforge Outlaw I1, Echoes of a Forgotten War I1.
 4. **One unit short (2):** Rex Fleet I2 (`RF_I02_CAST`), Vikings 2026 I3 (`VIK_S1E03_P21`).
-5. **Approved pages after a gap (10):** Rex Fleet I2, Rex Fleet I5, Rex Fleet I6, Vikings 2026 I5, Sunforge Outlaw I2, Rex Fleet — Full Performance I1, Echoes of a Forgotten War I2, Backyard Rockets I1, Backyard Rockets I2, Backyard Rockets I3. An approved later page does not move the frontier past an earlier gap.
+5. **Approved pages after a gap (9):** Rex Fleet I2, Rex Fleet I5, Rex Fleet I6, Vikings 2026 I5, Sunforge Outlaw I2, Rex Fleet — Full Performance I1, Echoes of a Forgotten War I2, Backyard Rockets I2, Backyard Rockets I3. An approved later page does not move the frontier past an earlier gap.
 
 ## Production-frontier rule
 
