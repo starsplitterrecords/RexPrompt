@@ -7,6 +7,6 @@ for u in U:
     if u.endswith(('COVER','INTRO')): i=i.resize((992,1586),3)
     else: i=D.fit(i)[0]
     assert i.size==(992,1586); i.save(f'{N}fix/{u}.png')
-z=Image.new('RGB',(6*404+4,4*646+4),'white')
+z=Image.new('RGB',(6*404+4,5*646+4),'white')
 for k,u in enumerate(U): z.paste(Image.open(f'{N}fix/{u}.png').resize((400,640),3),(4+k%6*404,4+k//6*646))
-z.save(N+'division-threshold-7-part.jpg',quality=90); print(U)
+z.save(N+'division-threshold-7.jpg',quality=90); print(U)
