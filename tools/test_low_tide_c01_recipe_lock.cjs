@@ -43,13 +43,18 @@ if (process.argv.includes('--write')) {
   process.exit(0);
 }
 
-// Every unit is approved, so every recipe is locked.
+// Every unit is approved or taken down by the publisher, and every recipe is locked.
 const drafts = JSON.parse(fs.readFileSync(path.join(root, 'production/drafts/manifest.json'), 'utf8')).drafts;
 const approved = new Set(Object.values(drafts)
   .filter(d => d.seriesId === 'low-tide' && d.issueId === 'low-tide-c01' && d.status === 'approved-production-draft')
   .map(d => d.recipeId));
 assert.equal(order.length, EXPECTED_UNITS, `Issue 1 should have ${EXPECTED_UNITS} units, has ${order.length}`);
-for (const id of order) assert(approved.has(id), `${id} is not an approved production draft`);
+// A page the publisher took down on purpose is recorded under `cleared` in the approved-bytes lock.
+// Its slot may be empty until the redraw is approved; its recipe stays locked below.
+const cleared = new Set(JSON.parse(fs.readFileSync(path.join(root, 'tools/fixtures/approved-draft-blob-locks.json'), 'utf8')).cleared
+  .filter(c => c.key.startsWith(KEY + '::') && c.by === 'publisher' && c.reason)
+  .map(c => c.key.split('::')[2]));
+for (const id of order) assert(approved.has(id) || cleared.has(id), `${id} is not an approved production draft`);
 
 const fixture = JSON.parse(fs.readFileSync(FIXTURE, 'utf8'));
 assert.equal(fixture.issue, KEY);
@@ -57,4 +62,4 @@ assert.deepEqual(order, fixture.order, 'Issue 1 unit order changed');
 const changed = order.filter(id => units[id] !== fixture.units[id]);
 assert.deepEqual(changed, [], 'Low Tide Issue 1 assembled recipe text changed for: ' + changed.join(', ') +
   '. Issue 1 is approved; move the edit to a C02+ entry instead (see operations/art-direction/brief.md).');
-console.log(`Low Tide Issue 1 recipe lock: ${order.length} approved units byte-identical to the fixture.`);
+console.log(`Low Tide Issue 1 recipe lock: ${order.length} units byte-identical to the fixture.`);
