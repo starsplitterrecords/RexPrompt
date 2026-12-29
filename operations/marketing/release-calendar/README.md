@@ -32,4 +32,6 @@ It runs after the morning Forces of Darkness release.
 5. COS reviews the diff, checks that the JSON parses and the page draws, republishes both files to the same artifact, and merges.
 6. COS tells the publisher only about a moved date, a missed post or a gap coming up in the next two weeks.
 
+Finished issues are packed on the site ahead of time and stay hidden until their release dates (publisher, 2026-12-29). The daily release puts out whatever is due. To hold one, move its date here and in the site's `content/issue-release-plan.json`.
+
 The calendar is a plan. A date on it doesn't approve a release or a post; the publisher still approves each one. The page names unreleased issues, so it isn't shared outside.
