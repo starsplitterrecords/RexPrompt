@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-30T17:28:35Z",
+  "updatedAt": "2026-12-30T17:31:25Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -12576,7 +12576,7 @@
       "role": "prod",
       "series": "forces-of-darkness-llc",
       "priority": "P1",
-      "status": "in_progress",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -12589,9 +12589,11 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "RexPrompt c6a71c93 holds 25 of 25 strips; Visions d6205337 schedules strips 51 to 75 daily, January 20 to February 13; 13 of 13 checks passed."
+      ],
       "createdAt": "2026-12-30T12:41:54Z",
-      "updatedAt": "2026-12-30T17:28:35Z",
+      "updatedAt": "2026-12-30T17:31:25Z",
       "checkpoints": [
         {
           "at": "2026-12-30T12:41:54Z",
@@ -12609,6 +12611,42 @@
           "at": "2026-12-30T17:28:35Z",
           "by": "cos",
           "status": "in_progress"
+        },
+        {
+          "at": "2026-12-30T17:31:25Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0239",
+      "title": "Forces of Darkness Volume 4, strips 76 to 100",
+      "role": "prod",
+      "series": null,
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "claude-code",
+        "context": null
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "All 25 strips returned, checked, approved by the publisher, saved and scheduled daily from February 14 to March 10, 2027"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2026-12-30T17:31:25Z",
+      "updatedAt": "2026-12-30T17:31:25Z",
+      "checkpoints": [
+        {
+          "at": "2026-12-30T17:31:25Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
         }
       ]
     }
