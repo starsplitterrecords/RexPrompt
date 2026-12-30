@@ -3,17 +3,6 @@
   "description": "Open items that keep an issue from being READY although its units may have approved drafts: superseded approved drafts (re-letter, redraw, repair), units with no usable art (new), and items awaiting a publisher decision or a return disposition. Each unit item records the Git blob SHA of the approved draft it supersedes; storing a different approved draft resolves it (tools/issue_readiness.cjs prune, also run by approved_bytes_lock.cjs update/accept). Edit with tools/issue_readiness.cjs, not by hand. See docs/issue-readiness.md.",
   "open": [
     {
-      "key": "azure-reach::azure-reach-s1-e02",
-      "kind": "decision",
-      "reason": "Title, date and \"current\" wording for the release (WEB #183).",
-      "decision": null,
-      "ledger": "OPS-0198",
-      "coverage": null,
-      "recordedAt": "2026-12-14",
-      "recordedBy": "eng (seeded from QA readiness audit 2026-12-14)",
-      "draftBlobSha": null
-    },
-    {
       "key": "backyard-rockets::backyard-rockets-s1-e03::BR_S1E03_COVER",
       "kind": "new",
       "reason": "No draft and no package.",
@@ -179,56 +168,12 @@
       "draftBlobSha": null
     },
     {
-      "key": "echoes-forgotten-war::echoes-forgotten-war-s1-e01",
-      "kind": "awaiting-disposition",
-      "reason": "QA open: facing pages and page-turn reveals after the S15 reorder.",
-      "decision": null,
-      "ledger": "OPS-0168",
-      "coverage": null,
-      "recordedAt": "2026-12-14",
-      "recordedBy": "eng (seeded from QA readiness audit 2026-12-14)",
-      "draftBlobSha": null
-    },
-    {
-      "key": "echoes-forgotten-war::echoes-forgotten-war-s1-e01::EFW_S1E01_EDITOR_CLOSE",
-      "kind": "redraw",
-      "reason": "Closing page to be drawn again at 5:8.",
-      "decision": null,
-      "ledger": null,
-      "coverage": "With Craig: echoes-forgotten-war-s1-e01__2026-12-22-close-5x8",
-      "recordedAt": "2026-12-26",
-      "recordedBy": "cos",
-      "draftBlobSha": "d84e89bff892fa02fb5769fb7ae3b82b27ae1c9a"
-    },
-    {
-      "key": "echoes-forgotten-war::echoes-forgotten-war-s1-e01::EFW_S1E01_S11",
-      "kind": "repair",
-      "reason": "Theo's bandage is on the wrong hand; it belongs on the right.",
-      "decision": null,
-      "ledger": null,
-      "coverage": "Not packaged yet",
-      "recordedAt": "2026-12-26",
-      "recordedBy": "cos",
-      "draftBlobSha": "c12524bce1200aff7a71ea7ecefb25e586c51ed1"
-    },
-    {
-      "key": "echoes-forgotten-war::echoes-forgotten-war-s1-e01::EFW_S1E01_S17",
-      "kind": "repair",
-      "reason": "Theo's bandage is missing in panel 5.",
-      "decision": null,
-      "ledger": null,
-      "coverage": "Not packaged yet",
-      "recordedAt": "2026-12-26",
-      "recordedBy": "cos",
-      "draftBlobSha": "2be9eb14ecf2552fb7c4fb59ec3aafc055a7c759"
-    },
-    {
       "key": "low-tide::low-tide-c01::LT_C01_P02",
       "kind": "redraw",
       "reason": "FIX-5: old cast; P03 duplicates P05-P06.",
       "decision": null,
       "ledger": "OPS-0112",
-      "coverage": "HOLD: low-tide-c01__2026-12-20-reletter-part1 changes the lettering only; no current package redraws the page",
+      "coverage": "With Craig: vikings-3-low-tide-1__2026-12-30",
       "recordedAt": "2026-12-14",
       "recordedBy": "eng (seeded from QA readiness audit 2026-12-14)",
       "draftBlobSha": "757ee19a4a29936b5e662b3092e3679be6a41412"
@@ -520,37 +465,15 @@
       "draftBlobSha": "4b0f378b0af5ba2b69a9d77e62d0fd661ef6954e"
     },
     {
-      "key": "rex-fleet::rex-fleet-i04",
-      "kind": "decision",
-      "reason": "Numbering: I4 ahead of I2/I3 (WEB #182).",
-      "decision": null,
-      "ledger": "OPS-0198",
-      "coverage": null,
-      "recordedAt": "2026-12-14",
-      "recordedBy": "eng (seeded from QA readiness audit 2026-12-14)",
-      "draftBlobSha": null
-    },
-    {
-      "key": "rex-fleet::rex-fleet-i04::RF_I04_CAST",
-      "kind": "redraw",
-      "reason": "Publisher 11-30: regenerate. The cast template (#513) is name-only caps with \"ISSUE FOUR · THE CAST\"; the art still carries ranks (seen by eye).",
-      "decision": "Publisher 2026-11-30",
-      "ledger": "OPS-0069",
-      "coverage": null,
-      "recordedAt": "2026-12-14",
-      "recordedBy": "eng (seeded from QA readiness audit 2026-12-14)",
-      "draftBlobSha": "deae9dd7504102f5e5d140acf9ab5a4470406383"
-    },
-    {
-      "key": "shattering::shattering-i01::SHAT_I01_P16",
+      "key": "rex-fleet::rex-fleet-i04::RF_I04_P11",
       "kind": "repair",
-      "reason": "FIX-2: redraw the readable board area.",
+      "reason": "The braided woman at Billie's table in panels 1 and 4 looks like Abby. Keep the two repaired balloon tails.",
       "decision": null,
-      "ledger": "OPS-0201",
-      "coverage": "HOLD: shattering-i01__2026-12-17-reletter includes this repair; Shattering waits on new writing (img-exchange INDEX)",
-      "recordedAt": "2026-12-14",
-      "recordedBy": "eng (seeded from QA readiness audit 2026-12-14)",
-      "draftBlobSha": "62f02156c74187db7d5513ca3356a34f90aba444"
+      "ledger": null,
+      "coverage": "Goes with the Rex Fleet 3 images",
+      "recordedAt": "2026-12-30",
+      "recordedBy": "cos",
+      "draftBlobSha": "76fcd1845e0b47e66535607be62fb9da683e88fb"
     },
     {
       "key": "sunforge-outlaw::sunforge-outlaw-s1-e01",
@@ -861,26 +784,15 @@
       "draftBlobSha": "473e3b7ec9892e94bfff5c9a5c2c7a1feb091f8b"
     },
     {
-      "key": "vikings-2026::vikings-2026-s1-e03",
-      "kind": "decision",
-      "reason": "Credits page: OPS-0065 default is to start credits at the next unreleased issue.",
+      "key": "vikings-2026::vikings-2026-s1-e03::VIK_S1E03_P03",
+      "kind": "redraw",
+      "reason": "The bare room is furnished and Bjorn has dark hair; every other page shows a bare room and a fair Bjorn.",
       "decision": null,
-      "ledger": "OPS-0065",
-      "coverage": null,
-      "recordedAt": "2026-12-14",
-      "recordedBy": "eng (seeded from QA readiness audit 2026-12-14)",
-      "draftBlobSha": null
-    },
-    {
-      "key": "vikings-2026::vikings-2026-s1-e03::VIK_S1E03_P06",
-      "kind": "repair",
-      "reason": "Panel 1 shows Carrie where the script has Astrid. Lettering is fixed; the art still needs the right person.",
-      "decision": null,
-      "ledger": "OPS-0126",
-      "coverage": null,
-      "recordedAt": "2026-12-24",
+      "ledger": null,
+      "coverage": "With Craig: vikings-3-low-tide-1__2026-12-30",
+      "recordedAt": "2026-12-30",
       "recordedBy": "cos",
-      "draftBlobSha": "5174d10c4e407878abd9a957d8d2522491cd0e40"
+      "draftBlobSha": "1a8058f02f87f7e6f7c034beca286b6cd682c817"
     },
     {
       "key": "vikings-2026::vikings-2026-s1-e03::VIK_S1E03_P21",
@@ -888,18 +800,7 @@
       "reason": "P19 and P20 of the package were ingested 12-12; P21 is still out.",
       "decision": null,
       "ledger": null,
-      "coverage": "OUT: vikings-2026-s1-e03__2026-12-10",
-      "recordedAt": "2026-12-14",
-      "recordedBy": "eng (seeded from QA readiness audit 2026-12-14)",
-      "draftBlobSha": null
-    },
-    {
-      "key": "vikings-2026::vikings-2026-s1-e04",
-      "kind": "decision",
-      "reason": "Credits page (OPS-0065; WEB #176).",
-      "decision": null,
-      "ledger": "OPS-0065",
-      "coverage": null,
+      "coverage": "With Craig: vikings-3-low-tide-1__2026-12-30",
       "recordedAt": "2026-12-14",
       "recordedBy": "eng (seeded from QA readiness audit 2026-12-14)",
       "draftBlobSha": null
@@ -4467,6 +4368,149 @@
       "recordedBy": "eng (seeded from QA readiness audit 2026-12-14)",
       "draftBlobSha": null,
       "resolvedAt": "2026-12-29",
+      "resolution": "decided"
+    },
+    {
+      "key": "echoes-forgotten-war::echoes-forgotten-war-s1-e01::EFW_S1E01_EDITOR_CLOSE",
+      "kind": "redraw",
+      "reason": "Closing page to be drawn again at 5:8.",
+      "decision": null,
+      "ledger": null,
+      "coverage": "With Craig: echoes-forgotten-war-s1-e01__2026-12-22-close-5x8",
+      "recordedAt": "2026-12-26",
+      "recordedBy": "cos",
+      "draftBlobSha": "d84e89bff892fa02fb5769fb7ae3b82b27ae1c9a",
+      "resolvedAt": "2026-12-30",
+      "resolution": "replacement draft stored (blob 4c6c036d3d)"
+    },
+    {
+      "key": "echoes-forgotten-war::echoes-forgotten-war-s1-e01::EFW_S1E01_S11",
+      "kind": "repair",
+      "reason": "Theo's bandage is on the wrong hand; it belongs on the right.",
+      "decision": null,
+      "ledger": null,
+      "coverage": "Not packaged yet",
+      "recordedAt": "2026-12-26",
+      "recordedBy": "cos",
+      "draftBlobSha": "c12524bce1200aff7a71ea7ecefb25e586c51ed1",
+      "resolvedAt": "2026-12-30",
+      "resolution": "replacement draft stored (blob 4c6bed4a81)"
+    },
+    {
+      "key": "echoes-forgotten-war::echoes-forgotten-war-s1-e01::EFW_S1E01_S17",
+      "kind": "repair",
+      "reason": "Theo's bandage is missing in panel 5.",
+      "decision": null,
+      "ledger": null,
+      "coverage": "Not packaged yet",
+      "recordedAt": "2026-12-26",
+      "recordedBy": "cos",
+      "draftBlobSha": "2be9eb14ecf2552fb7c4fb59ec3aafc055a7c759",
+      "resolvedAt": "2026-12-30",
+      "resolution": "replacement draft stored (blob ff4153105f)"
+    },
+    {
+      "key": "rex-fleet::rex-fleet-i04::RF_I04_CAST",
+      "kind": "redraw",
+      "reason": "Publisher 11-30: regenerate. The cast template (#513) is name-only caps with \"ISSUE FOUR · THE CAST\"; the art still carries ranks (seen by eye).",
+      "decision": "Publisher 2026-11-30",
+      "ledger": "OPS-0069",
+      "coverage": null,
+      "recordedAt": "2026-12-14",
+      "recordedBy": "eng (seeded from QA readiness audit 2026-12-14)",
+      "draftBlobSha": "deae9dd7504102f5e5d140acf9ab5a4470406383",
+      "resolvedAt": "2026-12-30",
+      "resolution": "replacement draft stored (blob 3ef6bdd63c)"
+    },
+    {
+      "key": "shattering::shattering-i01::SHAT_I01_P16",
+      "kind": "repair",
+      "reason": "FIX-2: redraw the readable board area.",
+      "decision": null,
+      "ledger": "OPS-0201",
+      "coverage": "HOLD: shattering-i01__2026-12-17-reletter includes this repair; Shattering waits on new writing (img-exchange INDEX)",
+      "recordedAt": "2026-12-14",
+      "recordedBy": "eng (seeded from QA readiness audit 2026-12-14)",
+      "draftBlobSha": "62f02156c74187db7d5513ca3356a34f90aba444",
+      "resolvedAt": "2026-12-30",
+      "resolution": "replacement draft stored (blob 0ca6c80a90)"
+    },
+    {
+      "key": "vikings-2026::vikings-2026-s1-e03::VIK_S1E03_P06",
+      "kind": "repair",
+      "reason": "Panel 1 shows Carrie where the script has Astrid. Lettering is fixed; the art still needs the right person.",
+      "decision": null,
+      "ledger": "OPS-0126",
+      "coverage": null,
+      "recordedAt": "2026-12-24",
+      "recordedBy": "cos",
+      "draftBlobSha": "5174d10c4e407878abd9a957d8d2522491cd0e40",
+      "resolvedAt": "2026-12-30",
+      "resolution": "replacement draft stored (blob 7e39a97e4e)"
+    },
+    {
+      "key": "azure-reach::azure-reach-s1-e02",
+      "kind": "decision",
+      "reason": "Title, date and \"current\" wording for the release (WEB #183).",
+      "decision": "Issues do not need titles (publisher 12-29). Out March 4.",
+      "ledger": "OPS-0198",
+      "coverage": null,
+      "recordedAt": "2026-12-14",
+      "recordedBy": "eng (seeded from QA readiness audit 2026-12-14)",
+      "draftBlobSha": null,
+      "resolvedAt": "2026-12-30",
+      "resolution": "decided"
+    },
+    {
+      "key": "echoes-forgotten-war::echoes-forgotten-war-s1-e01",
+      "kind": "awaiting-disposition",
+      "reason": "QA open: facing pages and page-turn reveals after the S15 reorder.",
+      "decision": "Checked 12-30: the order S19, S15, S20 works for facing pages, light and clothing.",
+      "ledger": "OPS-0168",
+      "coverage": null,
+      "recordedAt": "2026-12-14",
+      "recordedBy": "eng (seeded from QA readiness audit 2026-12-14)",
+      "draftBlobSha": null,
+      "resolvedAt": "2026-12-30",
+      "resolution": "checked"
+    },
+    {
+      "key": "rex-fleet::rex-fleet-i04",
+      "kind": "decision",
+      "reason": "Numbering: I4 ahead of I2/I3 (WEB #182).",
+      "decision": "Rex Fleet releases in number order; Issue 4 waits for Issue 3.",
+      "ledger": "OPS-0198",
+      "coverage": null,
+      "recordedAt": "2026-12-14",
+      "recordedBy": "eng (seeded from QA readiness audit 2026-12-14)",
+      "draftBlobSha": null,
+      "resolvedAt": "2026-12-30",
+      "resolution": "decided"
+    },
+    {
+      "key": "vikings-2026::vikings-2026-s1-e03",
+      "kind": "decision",
+      "reason": "Credits page: OPS-0065 default is to start credits at the next unreleased issue.",
+      "decision": "COS 12-30: the issue goes out without a credits page unless the publisher asks for one.",
+      "ledger": "OPS-0065",
+      "coverage": null,
+      "recordedAt": "2026-12-14",
+      "recordedBy": "eng (seeded from QA readiness audit 2026-12-14)",
+      "draftBlobSha": null,
+      "resolvedAt": "2026-12-30",
+      "resolution": "decided"
+    },
+    {
+      "key": "vikings-2026::vikings-2026-s1-e04",
+      "kind": "decision",
+      "reason": "Credits page (OPS-0065; WEB #176).",
+      "decision": "COS 12-30: the issue goes out without a credits page unless the publisher asks for one.",
+      "ledger": "OPS-0065",
+      "coverage": null,
+      "recordedAt": "2026-12-14",
+      "recordedBy": "eng (seeded from QA readiness audit 2026-12-14)",
+      "draftBlobSha": null,
+      "resolvedAt": "2026-12-30",
       "resolution": "decided"
     }
   ]
