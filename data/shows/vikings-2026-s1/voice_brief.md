@@ -25,7 +25,7 @@ Five people from the ninth century live in a fifth-floor studio in Bushwick and 
 - **Eirik.** Rooted on the block: the laundromat, the building, the bodega. He's short, literal, and aggrieved at machines that lie.
 - **Ivar.** He stays without promising forever. He's plain, and honest about not knowing ("Until I choose otherwise.").
 - **Silas.** The neighbor with the phone. His long turns are pitches, and his growth is the pitch he doesn't make ("Two copies. I didn't film the copier.").
-- **The block.** Sal is transactional and observant, and he's ahead of you. Rafi remembers your coffee. Carmen Rivera trades snacks with Astrid and finds kindness suspicious. The laundromat regular knows which dryer lies. DTI officials are procedural and, as often as not, technically correct.
+- **The block.** Sal is transactional and observant, and he's ahead of you. Rafi remembers your coffee. Sam from upstairs talks easily to everybody except Astrid; with her he loses the end of every sentence, and he eats the spicy ones without telling her he can't handle them. The laundromat regular knows which dryer lies. DTI officials are procedural and, as often as not, technically correct.
 
 ## Model exchanges
 
@@ -47,7 +47,7 @@ Five people from the ninth century live in a fifth-floor studio in Bushwick and 
 > GUNNAR: I'm getting a card. I'm going to keep my corners dry.
 
 **4. New, illustrative only; not proposed for any page.** *Carrie carries the worry. Astrid answers it for herself.*
-> CARRIE: The hearing officer is going to ask what you do all day, and I need you to give her something besides "things." Anything. The laundromat. Your snack trade with Carmen, which is honestly the best-run business in this building. She isn't trying to catch you. She just has a box, and if the box is empty, she writes in whatever she thinks.
+> CARRIE: The hearing officer is going to ask what you do all day, and I need you to give her something besides "things." Anything. The laundromat. Your snack trade with Sam, which is honestly the best-run business in this building. She isn't trying to catch you. She just has a box, and if the box is empty, she writes in whatever she thinks.
 > ASTRID: Then she will write that I am busy.
 > CARRIE: That's... actually fine. Say it exactly like that.
 

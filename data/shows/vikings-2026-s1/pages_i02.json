@@ -1627,7 +1627,7 @@
     "issue": 2,
     "page": 10,
     "title": "The Neighbor Has the Other End",
-    "summary": "Carmen returns the misplaced snare cord; Astrid offers a packaged snack from the still-unpacked groceries, settling the immediate complaint before cooking begins.",
+    "summary": "Sam from upstairs returns the misplaced snare cord, annoyed; Astrid holds out a packaged snack from the still-unpacked groceries, and he forgets why he was annoyed. It is the first time they meet.",
     "settingText": "Fifth-floor hallway outside apartment 5B, before the first meal",
     "charactersInline": [
       {
@@ -1652,7 +1652,7 @@
       },
       {
         "handle": "@vik.UpstairsNeighbor",
-        "name": "Carmen Rivera"
+        "name": "Sam"
       }
     ],
     "panelPlan": [
@@ -1660,7 +1660,7 @@
         "panel": 1,
         "location": "Fifth-floor hallway outside apartment 5B, before the first meal",
         "shotType": "SEQUENTIAL",
-        "action": "Medium wide, from down the hall: knock at 5B. Carmen Rivera stands in the hall holding a separate length of cord she removed from beside her window. Carrie opens the door; Ivar is visible behind her and recognizes it immediately.",
+        "action": "Medium wide, from down the hall: knock at 5B. Sam, the neighbor from the floor above, stands in the hall holding a separate length of cord he removed from beside his window. Carrie opens the door; Ivar is visible behind her and recognizes it immediately.",
         "dialogueIndices": [
           0
         ]
@@ -1669,7 +1669,7 @@
         "panel": 2,
         "location": "Fifth-floor hallway outside apartment 5B, before the first meal",
         "shotType": "SEQUENTIAL",
-        "action": "Medium over Ivar's shoulder: Carmen Rivera, a woman with dark curly hair pinned up and hoop earrings, holds the cord out at arm's length. Ivar, in front at left, points back toward his own window and then stops.",
+        "action": "Medium over Ivar's shoulder: Sam holds the cord out at arm's length, still annoyed. Ivar, in front at left, points back toward his own window and then stops.",
         "dialogueIndices": [
           1,
           2,
@@ -1691,21 +1691,21 @@
         "panel": 4,
         "location": "Fifth-floor hallway outside apartment 5B, before the first meal",
         "shotType": "SEQUENTIAL",
-        "action": "Close across the threshold at hand height: Astrid, at left, holds out the snack bag. Carmen, at right, takes hold of it but looks at it with doubt. Bjorn fills the doorway behind them, serious and helpful.",
+        "action": "Close across the threshold at hand height: Astrid, at left, holds out the snack bag, watching the bag and not him. Sam, at right, has taken hold of it and is looking at her, the complaint gone out of his face. Bjorn fills the doorway behind them, serious and helpful.",
         "dialogueIndices": [
           7,
           8,
           9,
-          10
+          10,
+          11
         ]
       },
       {
         "panel": 5,
         "location": "Fifth-floor hallway outside apartment 5B, before the first meal",
         "shotType": "SEQUENTIAL",
-        "action": "Wide down the hallway: Carmen walks away from us toward the far window with the snack in her hand, small in the long hall. At the near left Carrie eases the door shut, and Ivar, behind her, looks at the cord now back in his own hand.",
+        "action": "Wide down the hallway: Sam walks away from us toward the stairs with the snack held in both hands, small in the long hall, looking back over his shoulder. At the near left Carrie eases the door shut, and Ivar, behind her, looks at the cord now back in his own hand.",
         "dialogueIndices": [
-          11,
           12
         ]
       }
@@ -1755,7 +1755,7 @@
       },
       {
         "fid": "VIK_S1E02_P10_L08",
-        "text": "What is it?",
+        "text": "Oh. It wasn't that much trouble. What is it?",
         "subtext": "Panel 4",
         "handle": "@vik.UpstairsNeighbor"
       },
@@ -1764,6 +1764,12 @@
         "text": "Spicy.",
         "subtext": "Panel 4",
         "handle": "@vik.Astrid"
+      },
+      {
+        "fid": "VIK_S1E02_P10_L10",
+        "text": "I love spicy.",
+        "subtext": "Panel 4",
+        "handle": "@vik.UpstairsNeighbor"
       },
       {
         "fid": "VIK_S1E02_P10_L11",
@@ -1782,24 +1788,18 @@
         "text": "Briefly.",
         "subtext": "Panel 5",
         "handle": "@vik.Carrie"
-      },
-      {
-        "fid": "VIK_S1E02_P10_L14",
-        "text": "Keep it that way.",
-        "subtext": "Panel 5",
-        "handle": "@vik.UpstairsNeighbor"
       }
     ],
     "continuityFrom": "VIK_S1E02_P09",
     "directionInline": [
-      "WHO IS WHO: Carrie is in her forties, with a messy bun streaked with gray, a gray turtleneck and a navy jacket with a collar and the round hourglass seal. Her jacket has no hood in any panel, from any side. Bjorn has close-cropped hair, a short beard and fur across the shoulders with a round brooch. Astrid has blonde braids and a sleeveless blue dress. Ivar (@vik.KinMan2) has blond hair tied back and wears a green tunic. Carmen Rivera is a woman with dark curly hair pinned up, hoop earrings, a gray hoodie under a dark jacket and a backpack.",
+      "WHO IS WHO: Carrie is in her forties, with a messy bun streaked with gray, a gray turtleneck and a navy jacket with a collar and the round hourglass seal. Her jacket has no hood in any panel, from any side. Bjorn has close-cropped hair, a short beard and fur across the shoulders with a round brooch. Astrid has blonde braids and a sleeveless blue dress. Ivar (@vik.KinMan2) has blond hair tied back and wears a green tunic. Sam is the man on his character sheet, early thirties, slim, clean-shaven, always in the same jacket. He is shy only around Astrid.",
       "LIGHT: Plain cool white hall light. No amber, gold or sepia light on walls, skin or clothes."
     ],
     "status": "production-ready",
     "panelCount": 5,
     "pageLayout": {
       "composition": "asymmetric",
-      "visualPriority": "A bag of chips changes hands across a doorway.",
+      "visualPriority": "A bag of chips changes hands across a doorway, and the neighbor forgets he came to complain.",
       "readingFlow": "Left to right along the top, then the narrow apology, the big handover, and the empty hall at the bottom.",
       "primaryPanel": 4,
       "panels": [
@@ -1836,16 +1836,16 @@
       ],
       "negativeSpace": [
         {
-          "where": "the hallway wall above Carmen in panel 1",
-          "purpose": "her long opening line"
+          "where": "the hallway wall above Sam in panel 1",
+          "purpose": "his long opening line"
         },
         {
           "where": "the plain wall behind the handover in panel 4",
-          "purpose": "four lines around the snack bag"
+          "purpose": "five lines around the snack bag"
         }
       ],
       "lettering": {
-        "strategy": "Carmen's opening line goes high in panel 1 with its tail on her. Every balloon stays inside its own panel."
+        "strategy": "Sam's opening line goes high in panel 1 with its tail on him. Every balloon stays inside its own panel."
       }
     },
     "promptPanelMode": "clean",
