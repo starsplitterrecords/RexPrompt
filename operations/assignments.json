@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Visions operations ledger. Maintained by COS with tools/ops_ledger.cjs; see operations/README.md.",
-  "updatedAt": "2026-12-31T18:02:45Z",
+  "updatedAt": "2027-01-02T12:26:27Z",
   "assignments": [
     {
       "id": "OPS-0001",
@@ -445,7 +445,7 @@
       "role": "web",
       "series": null,
       "priority": "P1",
-      "status": "blocked",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": "Claude Code session"
@@ -461,9 +461,11 @@
       "dependsOn": [
         "OPS-0007"
       ],
-      "evidence": [],
+      "evidence": [
+        "Rex Fleet 2 and Vikings 2: Packed on Visions main and hidden until its date (6daec6c, 4790a81, 554695e); listed by release-issue.mjs --list on 2027-01-02"
+      ],
       "createdAt": "2026-11-28T15:00:00Z",
-      "updatedAt": "2026-12-18T03:23:12Z",
+      "updatedAt": "2027-01-02T12:25:45Z",
       "checkpoints": [
         {
           "at": "2026-11-28T15:00:00Z",
@@ -500,14 +502,20 @@
           "by": "cos",
           "status": "blocked",
           "note": "NEXT: Vikings I2 now runs under OPS-0193 (#174 supersedes #165); WEB rebuilds the Rex Fleet I2 candidate (#164) once OPS-0038 repairs are approved."
+        },
+        {
+          "at": "2027-01-02T12:25:45Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Superseded by the hidden-issue system."
+        },
+        {
+          "at": "2027-01-02T12:25:45Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
-      ],
-      "blockedBy": {
-        "on": "OPS-0038",
-        "kind": "quality-gate",
-        "detail": "Rex Fleet I2 release candidate (Visions #164) staged; QA found 6 blockers needing image-system repair. Vikings I2 (Visions #165) awaits its QA.",
-        "since": "2026-11-28T21:03:23Z"
-      }
+      ]
     },
     {
       "id": "OPS-0009",
@@ -2262,7 +2270,7 @@
       "role": "img",
       "series": "vikings-2026",
       "priority": "P1",
-      "status": "in_progress",
+      "status": "done",
       "executor": {
         "platform": "image-system",
         "context": "Image production system"
@@ -2277,9 +2285,11 @@
       ],
       "approvalBoundary": "Find the first causal defect (P09) and repair forward; do not use drifted pages as references.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "issue_readiness report at d3127353: Vikings 2 24/24 READY. The optional P10 with Sam is with the publisher in its own assignment"
+      ],
       "createdAt": "2026-11-28T21:05:02Z",
-      "updatedAt": "2026-12-26T17:14:48Z",
+      "updatedAt": "2027-01-02T12:25:45Z",
       "checkpoints": [
         {
           "at": "2026-11-28T21:05:02Z",
@@ -2322,6 +2332,12 @@
           "by": "COS",
           "status": "in_progress",
           "note": "Lines approved by the publisher 2026-12-26, in the recipes with RexPrompt PR 897. Packages resent with the final words, now with P06 and P07."
+        },
+        {
+          "at": "2027-01-02T12:25:45Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
@@ -6074,7 +6090,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-07T05:43:17Z",
-      "updatedAt": "2026-12-28T18:05:34Z",
+      "updatedAt": "2027-01-02T12:25:45Z",
       "checkpoints": [
         {
           "at": "2026-12-07T05:43:17Z",
@@ -6147,6 +6163,12 @@
           "by": "cos",
           "status": "queued",
           "note": "12-28: LT_C01_P03 is saved. NEXT: LT_C01_P02 redraw, RF_I03_CAST and RF_I04_CAST."
+        },
+        {
+          "at": "2027-01-02T12:25:45Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "NEXT: LT_C01_P02 and RF_I04_CAST are saved. Only RF_I03_CAST is left, with the Rex Fleet 3 package."
         }
       ]
     },
@@ -10384,7 +10406,7 @@
       "role": "web",
       "series": null,
       "priority": "P2",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -10396,9 +10418,11 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "Vikings 2, Vikings 4 and Stardust 2: Packed on Visions main and hidden until its date (6daec6c, 4790a81, 554695e); listed by release-issue.mjs --list on 2027-01-02"
+      ],
       "createdAt": "2026-12-14T14:21:36Z",
-      "updatedAt": "2026-12-18T03:23:39Z",
+      "updatedAt": "2027-01-02T12:25:45Z",
       "checkpoints": [
         {
           "at": "2026-12-14T14:21:36Z",
@@ -10417,6 +10441,12 @@
           "by": "cos",
           "status": "queued",
           "note": "NEXT: IMG returns the VIK I2 12-17 fix, VIK I4 re-letter and SDS I2 fix re-letter; then WEB rebuilds #174, #176 and #175."
+        },
+        {
+          "at": "2027-01-02T12:25:45Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
@@ -10560,7 +10590,7 @@
       "role": "prod",
       "series": null,
       "priority": "P2",
-      "status": "in_progress",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -10572,9 +10602,11 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "issue_readiness report at d3127353: Rex Fleet 2 24/24, Vikings 2 24/24, Vikings 4 27/27, Stardust 2 25/25, all READY"
+      ],
       "createdAt": "2026-12-14T21:09:26Z",
-      "updatedAt": "2026-12-26T12:27:56Z",
+      "updatedAt": "2027-01-02T12:25:45Z",
       "checkpoints": [
         {
           "at": "2026-12-14T21:09:26Z",
@@ -10593,6 +10625,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "Weekly audit 12-26: the RF I3 P10 duplicate is cleared (OPS-0066). NEXT: Craig returns the RF I2 cast page and the VIK I4 re-letters still owed."
+        },
+        {
+          "at": "2027-01-02T12:25:45Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
@@ -10707,7 +10745,7 @@
       ],
       "evidence": [],
       "createdAt": "2026-12-14T22:11:29Z",
-      "updatedAt": "2026-12-27T00:24:35Z",
+      "updatedAt": "2027-01-02T12:25:45Z",
       "checkpoints": [
         {
           "at": "2026-12-14T22:11:29Z",
@@ -10726,6 +10764,12 @@
           "by": "cos",
           "status": "queued",
           "note": "Backyard Rockets 1 half built: Visions #198 swaps the card at reader page 1 for the drawn opening page and rebuilds both PDFs. It is held for February 2, 2027. NEXT: the Issue 2 card goes with the March 2 update."
+        },
+        {
+          "at": "2027-01-02T12:25:45Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "NEXT: Backyard Rockets 1 and 2 are packed with the drawn editor pages and hidden until February 2 and March 2. This closes when Issue 2 goes out."
         }
       ]
     },
@@ -10773,7 +10817,7 @@
       "role": "prod",
       "series": null,
       "priority": "P2",
-      "status": "in_progress",
+      "status": "done",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -10785,9 +10829,11 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "issue_readiness report at d3127353: FoD V01, Shattering 1, Low Tide 1, Backyard Rockets 1 and 2 READY; Vikings 1 is released and waits only on the P18 name decision"
+      ],
       "createdAt": "2026-12-14T22:39:47Z",
-      "updatedAt": "2026-12-27T00:24:35Z",
+      "updatedAt": "2027-01-02T12:25:45Z",
       "checkpoints": [
         {
           "at": "2026-12-14T22:39:47Z",
@@ -10818,6 +10864,12 @@
           "by": "cos",
           "status": "in_progress",
           "note": "Backyard Rockets 1 P11, P15, P18, opening and closing pages, and the Shattering 1, Sunforge 1, Stardust 1 and Backyard Rockets 1 covers saved 2026-12-26 (RexPrompt d668b470). NEXT: Craig returns the Backyard Rockets 2 opening and closing pages and LT1 P07 P08."
+        },
+        {
+          "at": "2027-01-02T12:25:45Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
@@ -12252,7 +12304,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-26T12:27:56Z",
-      "updatedAt": "2026-12-27T00:24:35Z",
+      "updatedAt": "2027-01-02T12:25:45Z",
       "checkpoints": [
         {
           "at": "2026-12-26T12:27:56Z",
@@ -12265,6 +12317,12 @@
           "by": "cos",
           "status": "queued",
           "note": "Site version rebuilt with the redrawn P22 on 2026-12-27; checks pass. NEXT: publisher's yes, then merge Visions #196 and RexPrompt #891 on January 26, 2027."
+        },
+        {
+          "at": "2027-01-02T12:25:45Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "NEXT: nothing to draw or build. Division Threshold 1 is packed and hidden; the daily release puts it out on January 26. Visions #196 is closed. RexPrompt #891 carries its site links for that day."
         }
       ]
     },
@@ -12288,7 +12346,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-26T12:27:56Z",
-      "updatedAt": "2026-12-26T12:28:31Z",
+      "updatedAt": "2027-01-02T12:25:45Z",
       "checkpoints": [
         {
           "at": "2026-12-26T12:27:56Z",
@@ -12301,6 +12359,12 @@
           "by": "cos",
           "status": "blocked",
           "note": "Blocked on publisher: NEXT: publisher signs in to Instagram and TikTok with Craig and gives Craig the go-ahead, before noon Eastern on December 28."
+        },
+        {
+          "at": "2027-01-02T12:25:45Z",
+          "by": "cos",
+          "status": "blocked",
+          "note": "NEXT: the December 28 start passed without the sign-in. Craig starts from the current day once the publisher has signed in to Instagram and TikTok."
         }
       ],
       "blockedBy": {
@@ -12448,7 +12512,7 @@
       "role": "img",
       "series": "forces-of-darkness-llc",
       "priority": "P1",
-      "status": "queued",
+      "status": "done",
       "executor": {
         "platform": "chatgpt",
         "context": "The approved schedule ends with strip 50 on 2027-01-19. The scripts are approved. Extend the website schedule once the new strips are saved."
@@ -12460,15 +12524,23 @@
       ],
       "approvalBoundary": "Within the role charter; no creative approval or publication.",
       "dependsOn": [],
-      "evidence": [],
+      "evidence": [
+        "Strips 51-100 saved (c6a71c93, 932d1dd8) and scheduled through 2027-03-10 (Visions d620533, 1b1d568)"
+      ],
       "createdAt": "2026-12-27T14:40:47Z",
-      "updatedAt": "2026-12-27T14:40:47Z",
+      "updatedAt": "2027-01-02T12:25:45Z",
       "checkpoints": [
         {
           "at": "2026-12-27T14:40:47Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
+        },
+        {
+          "at": "2027-01-02T12:25:45Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
         }
       ]
     },
@@ -12549,7 +12621,7 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-30T02:36:22Z",
-      "updatedAt": "2026-12-30T13:05:09Z",
+      "updatedAt": "2027-01-02T12:25:45Z",
       "checkpoints": [
         {
           "at": "2026-12-30T02:36:22Z",
@@ -12567,6 +12639,12 @@
           "at": "2026-12-30T13:05:09Z",
           "by": "cos",
           "status": "in_progress"
+        },
+        {
+          "at": "2027-01-02T12:25:45Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "NEXT: seven of the eight are READY. Rex Fleet 4 needs one edit to P11, which waits with Rex Fleet 3."
         }
       ]
     },
@@ -12670,7 +12748,7 @@
       "role": "cos",
       "series": null,
       "priority": "P2",
-      "status": "queued",
+      "status": "in_progress",
       "executor": {
         "platform": "claude-code",
         "context": null
@@ -12684,10 +12762,120 @@
       "dependsOn": [],
       "evidence": [],
       "createdAt": "2026-12-31T18:02:45Z",
-      "updatedAt": "2026-12-31T18:02:45Z",
+      "updatedAt": "2027-01-02T12:25:45Z",
       "checkpoints": [
         {
           "at": "2026-12-31T18:02:45Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2027-01-02T12:25:45Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "Started."
+        },
+        {
+          "at": "2027-01-02T12:25:45Z",
+          "by": "cos",
+          "status": "in_progress",
+          "note": "NEXT: Issue 6 was rewritten (draft 7, #931, #932) and the publisher settled its look on 2027-01-01. P02, P10, P18 and P28 are saved; five small edits are with Craig. Issues 7 to 12 need laundry taken out and the same lively rewrite before drawing."
+        }
+      ]
+    },
+    {
+      "id": "OPS-0241",
+      "title": "Weekly production audit, 2027-01-02",
+      "role": "cos",
+      "series": null,
+      "priority": "P2",
+      "status": "done",
+      "executor": {
+        "platform": "claude-code",
+        "context": "COS session"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "operations/audits/2027-01-02.md, the control board and the ledger are merged"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [
+        "operations/audits/2027-01-02.md, production/CONTROL_BOARD.md and the ledger, RexPrompt #933"
+      ],
+      "createdAt": "2027-01-02T12:25:45Z",
+      "updatedAt": "2027-01-02T12:26:27Z",
+      "checkpoints": [
+        {
+          "at": "2027-01-02T12:25:45Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        },
+        {
+          "at": "2027-01-02T12:26:27Z",
+          "by": "cos",
+          "status": "done",
+          "note": "Verified complete"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0242",
+      "title": "Vikings 2026: decide which finished pages to save (Issue 6 P03; Issue 2 P10 with Sam; eight Issue 5 pages; nine Issue 7 library pages)",
+      "role": "publisher",
+      "series": "vikings-2026",
+      "priority": "P2",
+      "status": "queued",
+      "executor": {
+        "platform": "human",
+        "context": "Publisher"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher says save or redo for each group"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2027-01-02T12:25:45Z",
+      "updatedAt": "2027-01-02T12:25:45Z",
+      "checkpoints": [
+        {
+          "at": "2027-01-02T12:25:45Z",
+          "by": "cos",
+          "status": "queued",
+          "note": "Assigned"
+        }
+      ]
+    },
+    {
+      "id": "OPS-0243",
+      "title": "Rex Fleet 3: open the 23 remaining pages for Craig, or move its March 25 date",
+      "role": "publisher",
+      "series": "rex-fleet",
+      "priority": "P1",
+      "status": "queued",
+      "executor": {
+        "platform": "human",
+        "context": "Publisher"
+      },
+      "assignedBy": "cos",
+      "sourceRevision": null,
+      "acceptance": [
+        "Publisher opens the pages or names a new date"
+      ],
+      "approvalBoundary": "Within the role charter; no creative approval or publication.",
+      "dependsOn": [],
+      "evidence": [],
+      "createdAt": "2027-01-02T12:25:45Z",
+      "updatedAt": "2027-01-02T12:25:45Z",
+      "checkpoints": [
+        {
+          "at": "2027-01-02T12:25:45Z",
           "by": "cos",
           "status": "queued",
           "note": "Assigned"
